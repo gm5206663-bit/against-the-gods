@@ -59,3 +59,32 @@ Twelve years have passed since the ravine; their present realms are not set unti
 | Twin Circulation | none | practised |
 | Hengliu | restored; no consciousness | the same |
 | Talent tier | 1 | 1 |
+
+## 5 · Yuan's battle power (separate from his realm)
+
+Label: WORKING (OPEN-18; Sara decides, the author may overrule). Realm and combat strength are separate (TECHNIQUES rule 4).
+
+**Canon yardsticks:**
+- Ling Yuefeng says that for an ordinary genius, "under the Earth Profound Realm, three levels is essentially the maximum limit one could go" (canon Ch.207).
+- Yun Che, with every advantage canon gives him, blocked three strikes from Spirit 3 while at True 3 (Ch.207). He beat True 9 at True 2 (Ch.153) and beat Spirit opponents at the Blue Wind tournament as a True 10 (Ch.211).
+- Yuanba's body lets him fight two levels up at Elementary 4 (Ch.4).
+
+**Yuan's levers:**
+- 54 open entrances, the same count as the Evil God veins.
+- Sword Intent at sixteen, which is rare below Spirit, and a distinct Sword Mind.
+- Five Returning Forms and Five Returns, One Severing.
+- 3 Sword Souls.
+- Pure Scarlet Flame True Dragon blood with seven manifestations.
+- Hengliu, a high-grade Spirit artifact.
+
+**Not his:** Yun Che's Golden Crow fire, the Pearl, the Overlord sword, and the Dragon God bone. So his reach sits a little below Yun Che's at the same level.
+
+| Condition | At True 4 (now) | At True 6 (when she leaves) |
+|---|---|---|
+| Unarmed, holding back | about True 10 | about Spirit 1 |
+| Hengliu and the Five Forms | beats any True-realm cultivator of ordinary talent, Situ Nan (True 10) included | the same, with margin |
+| Everything: Sword Souls, Severing and dragon manifestation | **early Spirit (1–2): a costly win**. Spirit 3–4: he survives and escapes, but cannot win | Spirit 3–4 winnable at cost; Spirit 5–6 survivable |
+| Hopeless | Spirit 10 (Xiao Lie) and anyone at Earth or above: the first strike can kill him | the same |
+| Against Qingyue (True 10, then Spirit 1) | she wins; he makes it close if she lets him read her | close either way; the open question for their spar |
+
+**Costs:** a full fight drains his Profound Strength for days. A dragon manifestation is visible and draws eyes, which matters for S-02. The Severing needs room to read one opponent.

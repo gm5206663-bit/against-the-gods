@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — Yuan's battle power set (Sara, thirtieth pass)
+
+- **The author:** "What level of is his battle power overall". No file held it. `foundation/CHARACTER_STATS.md` §5, WORKING (OPEN-18), measured against canon yardsticks (Ch.4, 153, 207, 211). At True 4: about True 10 unarmed; with everything, a costly win against early Spirit; Spirit 10 and Earth are hopeless. Indexed in POWER_MAP.
+
 ## 2026-12-01 — Powers audited; Chapters 03 and 04 corrected (Sara, twenty-ninth pass)
 
 - **The author:** "I think you seriously need to understand Yuan power's and others All things to this point." Every power record re-read (OC, TALENT, NATURAL_TALENTS, TECHNIQUES, SWORD_PATH, CHARACTER_STATS, the studies, the character files, KNOWLEDGE) and checked line by line against Chapters 01–04. Ch.01–02 (accepted) needed no change.
