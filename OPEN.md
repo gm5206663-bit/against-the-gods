@@ -16,7 +16,7 @@ Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can
 
 ### OPEN-19 · The Phoenix God and Dragon God trials and the Dragon-Phoenix God bloodline (O041, O042) — **DIRECTION DECIDED 2026-12-01 by Sara under the author's delegation (W-47, OPEN-18)**
 
-The author fixed the future (O041): Yuan takes part in both sets of trials and makes a Dragon-Phoenix God bloodline. Sara's working direction (O042, `canon/study/TRIALS.md` §5): his inborn Scarlet Flame line stays; he earns what each trial gives by its own rules; who receives what, Yuan or Yun Che, is decided by the scene's causes; the Adaptation Talent joins the three lines, at a cost. The full design is written after the full canon chapters (Ch.104–119, 174–193, 316, 450–457) are read, before the arc reaches them. Overrule any part at any time.
+The author fixed the future (O041): Yuan takes part in both sets of trials and makes a Dragon-Phoenix God bloodline. Sara's working direction (O042, `canon/study/TRIALS.md` §5), corrected in W-48 after the author pointed out that "once in life" is per person: both trials let more than one challenger pass (Ch.107, Ch.191), so Yuan passes them as his own challenger and takes nothing from Yun Che; only the true one-time gifts (each phoenix spirit's soul and origin energy, the Azure Dragon's extra gifts) are decided by a scene's causes; the Adaptation Talent joins the three lines, at a cost. The full design is written after Ch.111–119, 182–190 and 316 are read, before the arc reaches them. Overrule any part at any time.
 
 ---
 

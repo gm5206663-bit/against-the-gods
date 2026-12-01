@@ -2,7 +2,7 @@
 
 **Owns: what the novel says about the Phoenix trials and the Dragon God's Trial, and the author's future fact that Yuan takes part in both and makes a Dragon-Phoenix God bloodline (O041, O042, OPEN-19).**
 
-Read 2026-12-01 (W-47). Sources: novel Ch.108 (the Phoenix Trial's rules), Ch.180 (the Dragon God's Trial, first stage), Ch.450 and Ch.457 (the two phoenix spirits), read as English excerpts; the fan wiki *Timeline* (volumes 1–2) for chapter spans and realm changes. These are excerpts, so the rows are **provisional** (C035, C036): the full chapters are read before the arc that uses them (OPEN-19).
+Read 2026-12-01. W-47 used excerpts. **W-48 read the full chapters** (inkeast translation): Ch.106, 107, 108, 109, 110 (Phoenix), 180, 181, 191, 192 (Dragon God), 450 and 457 (the two phoenix spirits). The fan wiki *Timeline* was used only for the realm changes. Ch.111–119, 182–190 and 316 are still to be read before the arc that uses them.
 
 ---
 
@@ -17,40 +17,44 @@ Read 2026-12-01 (W-47). Sources: novel Ch.108 (the Phoenix Trial's rules), Ch.18
 
 | Fact | Anchor |
 |---|---|
-| The **Phoenix Trial Ground** lies inside the Phoenix Clan's grounds in the Ten Thousand Beast Mountain Range, in the Blue Wind Empire. Yun Che reaches it about eight months after the wedding | Timeline (Ch.101–108) |
-| It opens **once a month**, and each challenger may enter **once in a lifetime**, pass or fail | Ch.108 |
-| Its keeper is the **Phoenix Spirit**: "an immortal soul left here by the phoenix, yet also an existence independent of the phoenix" | Ch.108 |
-| **Three stages:** the Purgatory Flame Demon; the Arrows of the Phoenix; the Corruption of the Heart's Flame. A trial "mainly of fire" | Ch.108 |
-| Yun Che was "the first challenger without the phoenix bloodline in a thousand years". He relied on the fire immunity of the Evil God's Fire Seed | Ch.108 |
-| A bloodline that misused the phoenix's power had it stripped and cursed; no one passed after that | Ch.108 |
-| He passes and receives the **Phoenix inheritance**, studies the *World Ode of the Phoenix* fragments (stages five and six) and leaves at the tenth level of the Nascent Profound Realm, from the second | Timeline (Ch.108–119) |
-| A Phoenix God's spirit can give its **phoenix soul and origin energy only once in its life**. With pure phoenix blood they show as a golden phoenix imprint between the brows | Ch.450 |
-| **There are two phoenix spirits.** The Divine Phoenix Sect's "Lord Phoenix God" broke away, attacked the other spirit, regretted it, and died when Feng Xue'er was thirteen; it gave her its soul and energy. The other spirit survived in Blue Wind and gave Yun Che its own | Ch.457 |
-
-So "the Phoenix God trials" can mean the Blue Wind trial ground, the Divine Phoenix Sect's line, or both. The plural fits both.
+| The phoenix "left many trial grounds. **Those who went through the trial could inherit its bloodline**, and this bloodline was something that could be inherited by their future generations." In the Profound Sky Continent there are **two**: the Divine Phoenix Empire's and the Blue Wind one in the Ten Thousand Beast Mountain Range | Ch.107 |
+| **Many people have passed.** The Phoenix Clan's ancestors passed the Blue Wind trial; the Divine Phoenix Sect's ground admits "only the disciples of the highest grade". Their whole clan and sect bloodlines come from passing | Ch.107 |
+| **The once-in-a-lifetime rule is per person:** "This trial ground can only be opened once a month, and no matter success or failure, **one cannot enter for a second time in their entire life**." It limits each challenger to one attempt. It does not limit how many people can pass | Ch.108 |
+| Entry is one person at a time; the clan elders feared offending the spirit by entering together | Ch.106 |
+| A challenger can forfeit and leave alive; those who died forced themselves past their limit | Ch.108 |
+| The keeper is the Phoenix Spirit. Yun Che was "the first challenger without the phoenix bloodline in these past thousand years" | Ch.108 |
+| **Three stages:** the Purgatory Flame Demon; the Arrows of the Phoenix (phoenix silhouettes); the trial of the heart ("if you are firm enough towards the pursuit for power… there is a chance you can easily pass") | Ch.108–110 |
+| "Perhaps the trials are varied for each person" (Feng Baichuan's guess) | Ch.110 |
+| The curse: an ancestor's phoenix flames burned a town of 32,000; the spirit sealed the whole clan at Elementary 10 and turned the mark dark red, passed down to their children | Ch.107 |
+| **The one-time gift is something else.** A Phoenix God's spirit can give its **phoenix soul and origin energy** "only once in its life". With pure phoenix blood these show as a golden phoenix imprint. Yun Che has the Blue Wind spirit's; Feng Xue'er has the Divine Phoenix Sect spirit's | Ch.450, Ch.457 |
+| The Divine Phoenix spirit once left its ground, attacked the Blue Wind spirit, later regretted it, and died when Feng Xue'er was thirteen | Ch.457 |
 
 ## 3 · The Dragon God's Trial (CANON, C036)
 
 | Fact | Anchor |
 |---|---|
-| The **Dragon God's Legacy** cave in the **Wasteland of Death**; the voice is the Primordial Azure Dragon's | Ch.180; Timeline (Ch.174–192) |
-| **Three stages.** In the first, Stone Dragon Warriors at the challenger's own realm come in growing numbers | Ch.180 |
+| The Dragon God's Legacy in the Wasteland of Death; the voice is the Primordial Azure Dragon's residual soul | Ch.180, Ch.192 |
+| **Three stages.** Stage 1: Stone Dragon Warriors at the challenger's own realm, doubling every wave (2, 4, 8 … 256). Stage 2: kill 99,999 profound beasts (Yun Che burned a forest). Stage 3: a trial of character, "we would never let our bloodline be passed onto a human of inferior morals" | Ch.180, 181, 191 |
 | 129 challengers before Yun Che died in it | Ch.180 |
-| Yun Che entered with the crippled Chu Yuechan: "this is not a trial of mine alone… it relates to both of our destinies" | Ch.180 |
-| He passed all three stages and received **six drops of Dragon God's blood**, True Profound 4 → 7, then 10 after the fusion | Timeline (Ch.188–192) |
-| Six drops make the **Virgin Dragon Seed**; later he gains the Dragon God's marrow and soul | Ch.193, Ch.316 (`DRAGONS.md` §2) |
+| **More than one person can pass, and two can enter together.** "**Challengers who have passed the Dragon God Trial could obtain three drops of the Dragon God's blood.** And since you two have entered this trial as a pair, you may obtain three drops." Entering as a pair doubles the difficulty. Yun Che did the double trial alone, so he was given all six | Ch.180, Ch.191 |
+| The residual soul's role is "to watch over and conduct the **trials and bestowals** of your blood inheritance". Jasmine: it "will disappear in a few years". **This time window is the real limit** | Ch.192 |
+| Fusing six drops took seven days, True 7 → 10, and was "ten times more difficult" than fusing phoenix blood because the Dragon God's blood has no element | Ch.192 |
+| One-time things: the **Virgin Dragon Seed** ("only a single… in your entire life", needs six drops); the extra gifts the Azure Dragon chose to give Yun Che (marrow and soul, Ch.316) | Ch.192, Ch.193, Ch.316 (`DRAGONS.md` §2) |
 
 ## 4 · Why the fusion is possible, and why it costs (CANON basis)
 
-- Divine bloodlines normally refuse each other unless one is erased; Golden Crow and Phoenix flames repel each other in everyone but Yun Che, in whom they blend into a new crimson flame (Ch.1223, `DRAGONS.md` §3).
+- Divine bloodlines normally refuse each other unless one is erased; Golden Crow and Phoenix flames repel each other in everyone but Yun Che (Ch.1223, `DRAGONS.md` §3).
+- Even for Yun Che, fusing Dragon God blood on top of phoenix blood was "ten times more difficult" (Ch.192).
 - Dragon yang helps a phoenix bloodline awaken (Ch.852).
-- In Yuan the Adaptation Talent is what lets bloodlines that should refuse each other fuse (TALENT "Fuses", O032). By WRITING §9 the fusion is never free: the bloodlines fight first, and he pays for it on the page.
+- In Yuan the Adaptation Talent lets bloodlines that should refuse each other fuse (TALENT "Fuses", O032). By WRITING §9 the fusion is never free: the bloodlines fight first, and he pays for it on the page.
 
 ## 5 · The working direction (WORKING, O042, OPEN-19)
 
-Decided by Sara under the author's delegation (OPEN-18). The final design is written after the full canon chapters are read, before the arc reaches them.
+Decided by Sara under the author's delegation (OPEN-18), corrected after W-48.
 
 1. **His foundation stays.** His inborn line is the Scarlet Flame True Dragon (O005). The Dragon-Phoenix God bloodline is made later, from it.
-2. **What he gains, he earns by the trial's own rules.** One entry per challenger; one soul and origin energy per phoenix spirit; the Dragon God's reward as the trial gives it. Who receives what (Yuan, Yun Che, both, or neither in part) is decided by the scene's causes, never handed to either brother by default (archive 38 §9; CHARACTER_STATS §5).
-3. **The bloodline:** Scarlet Flame True Dragon (inborn) + phoenix power taken from the Phoenix God trials + dragon-god power taken from the Dragon God trials, joined by the Adaptation Talent into a Dragon-Phoenix God bloodline. The bloodlines reject each other first, and the joining costs him (WRITING §9).
-4. **Butterflies to resolve in the design:** Yun Che's canon Phoenix and Dragon God inheritances (and through them Feng Xue'er, Chu Yuechan and the Virgin Dragon Seed); Qingyue and the Virgin Seed (MARRIAGE, O022); whether "Dragon God trials" includes later trials in the Realm of the Gods.
+2. **He passes the trials as his own challenger.** Both trials let more than one person pass, so Yuan earns his own phoenix inheritance and his own Dragon God blood **without taking anything from Yun Che**. Yun Che's canon passes stay possible.
+3. **He keeps to the rules.** One attempt each at a Phoenix ground (two grounds, so two possible trials, which fits the author's "trials"). Three drops for a solo pass at the Dragon God's Trial, six for a doubled one, and only while the residual soul lasts.
+4. **Only the true one-time gifts are contested:** each phoenix spirit's soul and origin energy, the Azure Dragon's extra gifts, and the timing of the residual soul. If a scene puts these in play, its causes decide who gets them, never a default (archive 38 §9; CHARACTER_STATS §5).
+5. **The bloodline:** Scarlet Flame True Dragon (inborn) + phoenix blood from the Phoenix trials + Dragon God blood from the Dragon God's Trial, joined by the Adaptation Talent into a Dragon-Phoenix God bloodline. The bloodlines reject each other first, and the joining costs him (WRITING §9).
+6. **Butterflies to settle in the arc design:** whether Yuan enters the Dragon God's Trial alone or alongside Yun Che (a pair doubles the difficulty); whether the Divine Phoenix ground (Sect disciples only) is one of his trials; Qingyue and the Virgin Seed (MARRIAGE, O022).

@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — The trials' once-in-life rule read properly (Sara, thirty-ninth pass)
+
+- **The author (W-48):** "once in life" means each person can enter only once, not that only one person can get it. Check properly.
+- **He was right.** Full chapters read: Ch.106–110, 180, 181, 191, 192, 450, 457. Ch.107: those who pass inherit the phoenix bloodline, and the clan's ancestors and the Divine Phoenix Sect passed. Ch.108: "one cannot enter for a second time in their entire life", a per-person limit. Ch.191: "Challengers who have passed the Dragon God Trial could obtain three drops"; pairs may enter at double difficulty. The only true one-time gifts are each phoenix spirit's soul and origin energy (Ch.450, 457) and the Virgin Dragon Seed.
+- **Corrected:** C035, C036 (now verified), O042, OPEN-19, `canon/study/TRIALS.md`. Yuan passes as his own challenger; Yun Che's canon passes are not taken. Lesson L38.
+
 ## 2026-12-01 — The Phoenix God and Dragon God trials, and the Dragon-Phoenix God bloodline (Sara, thirty-eighth pass)
 
 - **The author (W-47):** Yuan takes part in the Phoenix God trials and the Dragon God trials in the future, and makes a Dragon-Phoenix God bloodline.
