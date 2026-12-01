@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-01 — The adaptations used in full; Chapter 01 revised (Sara, eighth pass)
+
+- **The author:** "I clearly said to use novel manuha donghua and others everything possible." It was Sara's mistake; the order already stood (OPEN-02).
+- **Viewed:** manhua ch.1–4 panel by panel (W-04); donghua ep.1 through iQIYI's official recap clips and stills (W-05); Chinese Ch.2–3 in full (W-01).
+- **Chapter 01 revised (still unaccepted):** adaptation staging adopted under O029 (WORKING, OPEN-15); the realm error fixed (Xiao Lie is one opening short of *Earth* Profound, C031); the slap, the Yuwen/City Lord groups and Yulong's closing line follow the Chinese. Seven new contests in CANON §3.
+- **Tools:** coverage_check gains the adaptation inventory gate (C18); selftest 59 mutations. **New debt:** P-005 (full donghua episode unwatched). P-002 narrowed.
+
 ## 2026-12-01 — Ch.1–6 read; Chapter 01 drafted (Sara, seventh pass)
 
 - **Read:** canon Ch.1–6 in full (English translation; Ch.1 checked in the Chinese, Ch.2 names only). C019 verified. New C029 (the poison chain is canon, Ch.3) and C030 (the household at the wedding morning). O018 corrected: the chain is canon, and only the AU aim is ours. KNOWLEDGE S-08 and RELATIONSHIPS relabelled to match. CANON §3 records the timing contest (Chinese half an hour vs English "two hours"; the Chinese governs). Adaptations: donghua synopsis and a still (Lingxi's dress); the manhua was located but not viewed (gap declared).

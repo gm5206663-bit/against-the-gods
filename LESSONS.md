@@ -62,6 +62,7 @@
 | C15 | **Never average conflicting sources;** record the contest, rule it, keep the ruling. | THE TWIN L-06 | `CANON.md` §5 |
 | C16 | **Check timings and numbers in the original language.** The English translation of Ch.1 says Xiao Che blacked out "two hours" before waking; the Chinese says 两刻钟, about half an hour. When the novel governs, the novel is the Chinese text. | Chapter 01 reading, 2026-12-01 | `CANON.md` §3 · `SCENE_COVERAGE_*` |
 | C17 | **Read canon before labelling a design "ours".** The poison chain (Yulong orders, Xiao Yang administers) was filed as an authored design (O018), but it is printed in Ch.3. A row labelled ours that canon already holds misstates what is ours. | Chapter 01 reading, 2026-12-01 (C029) | `label_gate.py` · reading |
+| C18 | **"Use the adaptations" means look at them.** Chapter 01's first draft named the manhua and donghua as witnesses but used one still; the author had to repeat the order. Get the panels and the footage (official clips, stills and scans count), view them for the whole span, record what each adds and what the novel refuses, and build it into the chapter. A located-but-unviewed adaptation is an unread source. | Author, 2026-12-01 ("I clearly said to use novel manuha donghua and others everything possible") | `coverage_check.py` § Adaptation inventory |
 
 ## D · Butterflies and divergence
 

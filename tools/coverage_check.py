@@ -14,6 +14,9 @@ FAIL  drafted chapter with no coverage file
 FAIL  a drafted (non-skeleton) chapter's coverage still has 'pending read' rows
 FAIL  an 'altered' beat whose Notes cite no O### / D## row (unpaid change)
 FAIL  a coverage row citing a C###/O### that does not exist
+FAIL  no '## Adaptation inventory', or it lacks a manhua row or a donghua row (C18)
+FAIL  an adaptation row whose Status is not 'viewed' or 'unavailable' (located-but-unseen is unread)
+WARN  an adaptation row marked 'unavailable' — say what was tried, and pay it later
 WARN  'deferred' beats never later picked up as retained/altered — owed beats listed
 
 Usage: python3 tools/coverage_check.py [--quiet]
@@ -37,6 +40,22 @@ def inventory(n):
         c = [x.strip() for x in line.strip().strip("|").split("|")]
         if len(c) >= 5 and c[1].lower() in TYPES and c[0] not in {"—", "-", ""}:
             rows.append(dict(beat=c[0], type=c[1].lower(), source=c[2], status=c[3].lower(), notes=c[4]))
+    return rows
+
+
+ADAPT_STATUS = {"viewed", "unavailable"}
+
+
+def adaptations(n):
+    t = C.read(f"canon/SCENE_COVERAGE_{n:03d}.md") or ""
+    sec = re.search(r"## Adaptation inventory\s*\n(.*?)(?=\n## |\Z)", t, re.S)
+    if not sec:
+        return None
+    rows = []
+    for line in sec.group(1).splitlines():
+        c = [x.strip() for x in line.strip().strip("|").split("|")]
+        if len(c) >= 5 and line.strip().startswith("|") and c[0].lower() not in {"adaptation", ""} and not set(c[0]) <= set("-: "):
+            rows.append(dict(kind=c[0].lower(), span=c[1], status=c[2].lower(), used=c[3], notes=c[4]))
     return rows
 
 
@@ -67,6 +86,20 @@ def run():
                 picked.add(r["beat"].lower())
         if inv:
             rep.ok(f"{tag}: {len(inv)} beats inventoried")
+        ad = adaptations(ch.num)
+        if ad is None:
+            rep.bad(f"{tag}: no '## Adaptation inventory' — view the manhua and donghua for the span (C18)")
+        else:
+            for kind in ("manhua", "donghua"):
+                if not any(r["kind"].startswith(kind) for r in ad):
+                    rep.bad(f"{tag}: adaptation inventory has no {kind} row (C18)")
+            for r in ad:
+                if r["status"] not in ADAPT_STATUS:
+                    rep.bad(f"{tag}: adaptation {r['kind']} {r['span']} is '{r['status']}' — located-but-unseen is an unread source (C18)")
+                elif r["status"] == "unavailable":
+                    rep.warn(f"{tag}: adaptation {r['kind']} {r['span']} unavailable — say what was tried; pay it later")
+            if ad:
+                rep.ok(f"{tag}: {len(ad)} adaptation rows ({sum(r['status'] == 'viewed' for r in ad)} viewed)")
     for n, b in deferred:
         if b.lower() not in picked:
             rep.warn(f"owed beat from Chapter {n:02d}: '{b[:60]}' (deferred, not yet dramatized)")

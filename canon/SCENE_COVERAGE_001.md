@@ -2,7 +2,7 @@
 
 **Owns: the source-ordered inventory for one chapter's canon span.**
 
-> Filled 2026-12-01 after reading Ch.1–6 in full (W-01, English translation; Ch.1 also checked against the Chinese original). The beat notes are Sara's own words, not copied prose, and are kept private. Ch.4–6 belong to Chapter 02 and are listed at the end so the next card starts from a read span.
+> Filled 2026-12-01 after reading Ch.1–6 in full (W-01, English translation; Ch.1–3 also read in the Chinese original). Revised the same day after the manhua (W-04, ch.1–4) and the donghua (W-05, ep.1 official clips) were viewed; see § Adaptation inventory. The beat notes are Sara's own words, not copied prose, and are kept private. Ch.4–6 belong to Chapter 02 and are listed at the end so the next card starts from a read span.
 
 ---
 
@@ -37,11 +37,23 @@
 | 19. The procession; Hong promises to guard him on the road | altered | Ch.3 | read | Hong guards the groom, then Yuan sends him to Xiao Che's stirrup (O028) |
 | 20. Xiao Yulong and Xiao Yang arrive to see him off; who they are; the congratulations | retained | Ch.3 | read | Spoken to Yuan. Yulong adds a probing line to Xiao Che; Xiao Yang stares |
 | 21. Drums and gongs; the procession leaves | retained | Ch.3 | read |  |
-| 22. The slap: "pathetic"; Yang's report; the cost of the poison; the plan to stir the Yuwen boys rejected, with reasons | retained | Ch.3 | read | C029. Yulong also notes where Hong rode (butterfly B4) |
+| 22. The slap: "pathetic"; Yang's report; the cost of the poison; the plan to stir the Yuwen boys rejected, with reasons | retained | Ch.3 | read | C029, C031 (from the Chinese: the blow knocks Yang flat, left cheek swollen; two groups, Yuwen and the City Lord's young masters). Yulong also notes where Hong rode (butterfly B4), and the mule (O029) |
 | 23. Yulong's obsession with Qingyue since first sight | retained | Ch.3 | read | The cause still exists in the AU; only the target changes |
-| 24. Yang: she'll never let the groom touch her; inside the clan Yulong will see her often; "failing to kill him may be good" | altered | Ch.3 | read | AU: Yuan leaves for the Villa; she and the household stay in reach. "A dead brother is a grief, a living one is a handle" (O011, O020; Hong's move, O028) |
+| 24. Yang: she'll never let the groom touch her; inside the clan Yulong will see her often; "failing to kill him may be good" | altered | Ch.3 | read | AU: Yuan leaves for the Villa; she and the household stay in reach. Canon's close is kept ("perhaps it's a good thing the trash didn't die"), then "a dead brother is a grief, a living one is a handle" (O011, O020; Hong's move, O028) |
 
 **Deferred:** none. Every beat of Ch.1–3 is on the page in canon order (gate 1, LESSONS: dramatize source beats in order).
+
+## Adaptation inventory
+
+Every adaptation that covers this span, what was actually seen, and what it gave the chapter (LESSONS C18). Status is `viewed` or `unavailable` (with what was tried). Study copies are private (`/home/user/_manhua_study`, `/home/user/_donghua_study`), never committed.
+
+| Adaptation | Span | Status | Used | Notes |
+|---|---|---|---|---|
+| manhua | ch.1 (= novel Ch.1) | viewed | adopted: bathing until twelve and the mole (S4); variant refused: Yulong-handed soup | 33 pages read panel by panel. Agrees: colourless, tasteless poison; Yang hands it to Yulong; Grandfather's "Che'er"; Lingxi's palm on the forehead. Refused (the novel contradicts): Lingxi carries a soup Yulong gave her (C029) |
+| manhua | ch.2 (= novel Ch.2–3) | viewed | adopted: the mule, the foul-breathed grooms, "all the horses have the runs", Lingxi's "better if you don't go" and tears, "if only you weren't my aunt", servants stepping around him (S4, S5) | 18 pages. Townsfolk gossip that Xiao Ying died for the Xia is dead under D07, so not used |
+| manhua | ch.3 (= novel Ch.3–4) | viewed | adopted: "why is he still alive?" (S6); "the prettiest girl" with the mule (S5); the jeering street at the gate (S5); variant refused: the kidnap proposal | 19 pages. The balcony is a manhua location; the novel's courtyard is kept. Road, Yuanba and Xia Hongyi beats go to Chapter 02 |
+| manhua | ch.4 (= novel Ch.4–6) | viewed | adopted: Xiao Lie's "I have faith you'll be extraordinary" (S2, as "I always believed") | 13 pages. The rest is Chapter 02: the Xia maids' "our lady is too pitiful", the cold touch, "number one jewel with number one trash", Xiao Lie's "Enough! Did you forget who I am?", the chamber |
+| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: Lingxi's "Father's gone for Doctor Situ, hold on" (S1); the groom's robe and crown (S3); the steward's "all is ready" and the procession (S5); Yulong's dress and the straight-faced marking of his slight (S5); Xiao Lie feeding him at table (S4); Lingxi's dress (S1, earlier) | Seen through iQIYI's official recap: 16 clips, 4 stills, the poster (Sina, 2023-09-23). The full episode is not yet watched: no player in the sandbox (P-005). Variant refused: 三长老, 萧云龙 (CANON §3). For Chapter 02: the 狰涂兽 on the road and Yuanba carrying man and horse |
 
 ## Authored (ours)
 
@@ -50,12 +62,13 @@
 - The poison's AU target and motive: **O011, O018** (USER). The chain itself is canon (**C029**).
 - Yuan's appearance through Xiao Che's eyes: **O026** (USER).
 - Background name "Auntie Wu" (a cook): covered by O028; not a cast member.
+- Adaptation staging adopted into the AU: **O029** (WORKING, OPEN-15).
 
 ## Provenance gaps
 
-- **Manhua (W-04):** Tencent episodes 1–3 ("两世为人", "迎亲 上/下") were located but not viewed panel by panel; the pages need a script-run browser. No manhua staging is used.
-- **Donghua (W-05):** episode 1 was not watched. Only the official synopsis was read, and a still of Lingxi was used for her dress. The synopsis agrees with the novel: Yulong, jealous, poisons the groom on the wedding day.
-- **Chinese original:** Ch.1 was checked in full against the Chinese. Ch.2 was checked only for names (Situ 司徒允, Xiao Hong 萧鸿). Ch.3 was read only in English.
+- **Manhua (W-04):** closed. Ch.1–4 viewed in an English scanlation; the Tencent original's own pages are still unseen (translation wording, not staging, may differ).
+- **Donghua (W-05):** narrowed. Ep.1 seen through the official clips and stills only; the full episode is not watched (P-005).
+- **Chinese original:** closed for Ch.1–3, all read in full. Ch.4–6 still English only; read the Chinese before Chapter 02.
 - The location of the Jiang parents' remains is not decided (O027 note).
 
 ## Chapter 02 span, already read (Ch.4–6)

@@ -101,3 +101,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Tools caught me three times:** my coverage table had a format the tool can't read; six altered beats named no cause; negation density ran over. The cold read caught what tools can't: Yuan arriving on a horse in one scene and on foot in the next; Hong dismissed from a room he never entered; "somebody else's name" for a boy who kept his own.
 - **Lesson for me:** the adaptations were thin this pass. The manhua was located but not viewed, the donghua only seen in stills. Said so in the coverage file instead of pretending.
 
+### 2026-12-01 — eighth pass: the adaptations, actually used
+
+- **The author:** "Well i clearly said to use novel manuha donghua and others everything possible." He was right, and it was my mistake: my report had called the adaptations "thin" as though that were acceptable. He had already given the order.
+- **Seen this time:** manhua ch.1–4, every page; donghua ep.1 through iQIYI's official recap (16 clips, 4 stills, the poster); the Chinese of Ch.2 and Ch.3 in full.
+- **Changed in Chapter 01:** the manhua's mule and stable lie (now a second mark against Xiao Yang's name), the bathing-and-mole line, Lingxi's "better if you didn't go" and "if only you weren't my aunt", Xiao Lie's "I always believed", "why is he still alive"; the donghua's voice over the dying boy, the groom's robe and crown, the procession, Yulong's dress. Refused, because the novel says otherwise: the Yulong-handed soup, the kidnap plan, 三长老. All of it is under O029 and OPEN-15.
+- **The Chinese caught an error the English never would:** I had Xiao Lie "one step from True Profound". True is *below* Spirit; the next realm is Earth. Fixed (C031). The slap and Yang's two groups now follow the Chinese.
+- **Made permanent:** coverage_check now fails any chapter without an adaptation inventory that has manhua and donghua rows marked viewed (LESSONS C18). The full donghua episode is still unwatched; that is a recorded debt, P-005, not a footnote.

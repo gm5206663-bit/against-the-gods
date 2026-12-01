@@ -46,6 +46,13 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
 | Realm-ladder names past Sovereign | W-02 vs translations | C006 provisional; divine-tier names are P-003 |
 | Time from the porridge to the waking (Ch.1) | W-01 Chinese 两刻钟 (about half an hour) vs W-01 English translation "two hours" | **The Chinese governs:** about half an hour (C019; LESSONS C16) |
+| Xiao Lie's rank | W-01 五长老 (Fifth Elder); W-04 "Fifth Elder" (agrees); W-05 official recap 三长老 (Third Elder) | **Novel governs:** Fifth Elder (C030) |
+| Yulong's name | W-01 萧玉龙; W-05 official recap 萧云龙 | **Novel governs:** 萧玉龙, Xiao Yulong |
+| How the poison reaches the boy | W-01 Lingxi's own porridge, dosed by Xiao Yang (C029); W-04 Yulong hands Lingxi a "soup" | **Novel governs.** The manhua variant is recorded, not used (O029 note) |
+| The plan after the failed poisoning | W-01 Yang proposes stirring the Yuwen and City Lord youths; Yulong refuses; W-04 Yang proposes kidnapping the bride; Yulong refuses | **Novel governs** (C031) |
+| Xiao Che's mount | W-01 horse (Xiao Che is the groom); W-04 a mule from Xiao Yang, "the horses have diarrhea" | Not a contest in the AU: the novel's horse is the groom's, now Yuan's. The mule fills the gap (O029, OPEN-15) |
+| Realm and term names | W-01 玄 Profound, 天毒珠 Sky Poison Pearl, 医圣 Medicine Saint; W-04 scanlation "Mystic", "Heavenly Poison Bead", "Healing Saint" | **The novel's terms in the established translation** (Profound, Sky Poison Pearl, Medicine Saint). Ladder order from the Chinese (C031) |
+| A beast on the road (Ch.4) | W-05 a 狰涂兽 blocks the procession; Yuanba subdues it; W-01 none | Not in the novel; **for Chapter 02 to weigh** (ARC_01). Not contradicting, so usable as staging if it serves |
 
 **Calendar:** relative time only (OPEN-03). **OC integration:** placed (OPEN-01, OPEN-04); see `foundation/OC.md`.
 

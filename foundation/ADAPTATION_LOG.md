@@ -40,5 +40,6 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 ## Holds and payments — Chapter 01 (2026-12-01)
 
 - **Paid:** D04 (the wedding red is Yuan's, and the groom rides as a matter of course), D05 (the poison read as a lever on the groom), D06 (collapse and waking, no second death), D07 dead (Xiao Ying's death told without the Xia rescue).
+- **Adaptation material (2026-12-01, after the author's order):** manhua ch.1–4 viewed panel by panel; donghua ep.1 through iQIYI's official clips. Adopted staging: O029 (OPEN-15). Contests: `CANON.md` §3. The inventory: `canon/SCENE_COVERAGE_001.md` § Adaptation inventory. These are staging, not divergences, so no D-row moves.
 - **HOLD E04, Frozen Cloud (Chu Yueli):** canon brings her on stage at Ch.31. Qingyue enters in Chapter 02 carrying the sect's secret (S-07).
 - **HOLD E06, Xiao Sect (Kuangyun):** canon brings the sect at Ch.14 onward. Nothing in Ch.1–6 calls for it.

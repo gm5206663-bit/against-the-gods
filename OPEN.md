@@ -20,6 +20,10 @@ Chapter 01 needed two things no file had decided. Both are **WORKING**, and one 
 
 The canon wedding (Ch.4–6) runs on the city treating the groom as worthless. That is the mockery on the road, the Elders' barbs, and Xiao Lie's fallen standing. If the city knows Yuan is True 3, the strongest of his generation and beyond Xiao Yulong, every one of those beats turns over. Chapter 01 doesn't need to decide, so it never states his realm in public. **Sara's suggestion:** Xiao Lie has kept the boy's strength quiet since Ashen Pine Ravine, for D12's sake. The city sees a capable young swordsman, an outsider with a Villa father, and nothing like the truth. The elders sneer at the Jiang name rather than at a cripple. Qingyue is the one person who measures him truly at the wedding.
 
+### OPEN-15 · Adaptation staging adopted in Chapter 01 (O029) — **open since 2026-12-01; Sara's choices stand until the author drops any**
+
+After his order ("use novel manhua donghua and others everything possible"), Chapter 01 now carries the manhua's mule and stable lie, the bathing-and-mole line, Lingxi's "better if you didn't go", Xiao Lie's "I always believed", Yulong's "why is he still alive", and the donghua's dying-boy voice, groom's robe, procession and Yulong's dress. Every item agrees with the novel or fills a gap the AU opens; the full list and what was refused are in `canon/SCENE_COVERAGE_001.md` § Adaptation inventory. **The one he may want to weigh:** the mule is the manhua's invention, not the novel's. In the AU the novel's horse belongs to the groom, so Xiao Che's mount is a gap the manhua fills.
+
 ---
 
 ## Resolved

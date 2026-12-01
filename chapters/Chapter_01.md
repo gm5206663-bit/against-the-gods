@@ -4,8 +4,8 @@
 STATUS: unaccepted
 CANON BASE: Ch.1 "Yun Che, Xiao Che" (云澈、萧澈) · Ch.2 "Losing Control" (情不自禁) · Ch.3 "Marry Me?" (你娶我？) — waking, poison and Pearl; Doctor Situ; the horse; Lingxi's dressing, kiss and promise; the procession leaves; Yulong and Xiao Yang
 EVIDENCE: I
-WITNESS: W-01 (Ch.1 checked in the Chinese original; Ch.1–3 in the English translation), W-05 (donghua stills: Lingxi's dress), W-07 (author archive: the corridor handoff, file 36)
-STAGING: O027 (WORKING: the dawn visit to the Jiang stone); O028 (WORKING: Yun Che's narrow warning, Lingxi's corridor list, Hong moved to Xiao Che's stirrup); O011, O018 (USER: the AU target and motive of a canon poison chain, C029)
+WITNESS: W-01 (Ch.1–3 read in the Chinese original and the English translation), W-04 (manhua ch.1–4, viewed panel by panel), W-05 (donghua ep.1, iQIYI's official clips and stills: Lingxi over the dying boy, the groom's robe, the procession, Yulong's dress), W-07 (author archive: the corridor handoff, file 36)
+STAGING: O027 (WORKING: the dawn visit to the Jiang stone); O028 (WORKING: Yun Che's narrow warning, Lingxi's corridor list, Hong moved to Xiao Che's stirrup); O029 (WORKING: adaptation staging adopted — the mule and the stable lie, Lingxi's "better if you don't go", the bathing-and-mole line, the dying-boy voice, Xiao Lie's "I always believed", the groom's robe and Yulong's dress, "why is he still alive"); O011, O018 (USER: the AU target and motive of a canon poison chain, C029)
 OC PRESENT: yes — the groom; he comes down from his parents' stone at first light and finds his brother poisoned
 ```
 
@@ -43,6 +43,8 @@ His eyes went flat.
 Soul grass, and the purple striae of the cherry-apple, ground together. Murdering Heart Powder. Colourless in water, tasteless on the tongue, it stops a heart in ten-odd breaths and leaves a body that looks like it simply gave up. Rare. Very expensive. In the Azure Cloud years he could have named any poison under heaven by its smell, and he had once rated this one *crude but honest*: it did one thing and did not bother hiding it from anyone who knew.
 
 Half an hour ago, no more, the girl in green had shaken him awake in the dark. His little aunt, Lingxi. She had put a bowl of porridge in his hands, rice she had stood over herself before the cooks were up, because today was a big day for the house and she wanted him fed before the noise started. He had eaten it. Then his limbs had gone to water and the world had shut.
+
+Somewhere in the dark after that there had been a voice, very close, saying *Father's gone for Doctor Situ, hold on, Little Che, you have to hold on*, over and over, as if saying it could hold him in place.
 
 So someone had put death in Lingxi's porridge. Not Lingxi. The memory of her face over the bowl, bright and bossy and proud of herself, was the one thing in either life he was sure of.
 
@@ -120,7 +122,7 @@ Situ heard something in that and found an urgent need to close the clasps of his
 
 Xiao Lie did not move from the bedside. He looked down at Xiao Che, and his brows, white like everything else on his head, drew in.
 
-Yuan watched him. He had watched Grandfather all his life the way he watched a sword: for the weight under the stillness. Xiao Lie was fifty-five, and had stood at the peak of the tenth level of the Spirit Profound Realm for five years, one step from True Profound, the strongest man in the clan and very likely in the city. His hair had gone white in a single night sixteen years ago, when his son Xiao Ying, the greatest genius Floating Cloud City had ever produced, was cut down by assassins a month after Xiao Che was born. The killer had never been found. Grandmother had followed her son out of grief, a month after Lingxi came into the world. Everyone in the city knew the story of that hair. Yuan knew what it looked like at three in the morning, bent over a lamp and a list of every physician in the empire who had ever claimed to mend a broken vein.
+Yuan watched him. He had watched Grandfather all his life the way he watched a sword: for the weight under the stillness. Xiao Lie was fifty-five, and had stood at the peak of the tenth level of the Spirit Profound Realm for five years, one opening short of the Earth Profound Realm, the strongest man in the clan and very likely in the city. His hair had gone white in a single night sixteen years ago, when his son Xiao Ying, the greatest genius Floating Cloud City had ever produced, True Profound at twenty-three, was cut down by assassins a month after Xiao Che was born. Xiao Che's mother had severed her own heart meridians to follow her husband. The killer had never been found. Grandmother had followed her son out of grief, a month after Lingxi came into the world. Everyone in the city knew the story of that hair. Yuan knew what it looked like at three in the morning, bent over a lamp and a list of every physician in the empire who had ever claimed to mend a broken vein.
 
 The old man was unconvinced. Yuan could see it. *Cold as a well,* Lingxi had said, and Grandfather had felt it with his own hands. Nerves did not do that.
 
@@ -144,7 +146,7 @@ The pause stretched. Then Xiao Lie's face did something that made him look ten y
 
 "Good."
 
-He went out. The door closed softly behind him. Lingxi lingered by it a moment, said, "I'll lay out your red, Yuan, don't you dare touch it with those hands," and was gone after him.
+At the door he stopped with one hand on the frame and said, without turning round, "I always believed you'd be someone, Che'er. Always." Then he went out, and the door closed softly behind him. Lingxi lingered by it a moment, said, "I'll lay out your red, Yuan, don't you dare touch it with those hands," and was gone after him.
 
 Yuan let his breath out.
 
@@ -192,7 +194,7 @@ The red was waiting on his bed like something alive.
 
 Grandfather and Lingxi had done his room last night after he was meant to be asleep; he had lain awake listening to them argue in whispers over where the big double-happiness characters should hang. Now red silk covered every wall, the bedposts wore red cloth, and the lamp threw red back from everything until the room glowed like the inside of a coal. It had stopped being his room. It was going to be *theirs*, tonight. That thought arrived and settled low in his stomach, hot, and he grinned at the wall like a fool before he could stop himself.
 
-The groom's robe was the most complicated garment he had ever been asked to wear. Lingxi stood him in the middle of the floor and went at it with both hands: inner robe, outer robe, the long sash, the overrobe stiff with gold thread, ties at the side that did not seem to go where they ought to.
+The groom's robe was the most complicated garment he had ever been asked to wear. Lingxi stood him in the middle of the floor and went at it with both hands: inner robe, outer robe, the long sash, the overrobe stiff with gold thread worked into a rising flame across the breast, its broad lapels the colour of amber, ties at the side that did not seem to go where they ought to.
 
 "Hold *still*. You're worse than a cat. This thing was made by someone who hated grooms."
 
@@ -238,7 +240,7 @@ She laughed wetly against his shoulder and hit him once, not hard.
 
 Two knocks at the door. Hong's voice: "Young Master Yuan. It's near the hour to go for the bride."
 
-"Coming," Yuan called. Lingxi pulled away, scrubbing at her eyes with her sleeve, and gave the robe one last brutal straightening.
+"Coming," Yuan called. Lingxi pulled away, scrubbing at her eyes with her sleeve, and gave the robe one last brutal straightening. Then she dragged his hair up into a high knot, pinned a small red-gold crown through it, and left two dark locks loose at his temples, because, she said, that was the fashion and he was not to argue.
 
 "Go," she said. "I have to make the other one decent. If he's riding behind you he is not doing it with his collar inside out."
 
@@ -246,11 +248,15 @@ Two knocks at the door. Hong's voice: "Young Master Yuan. It's near the hour to 
 
 Xiao Che stood in the middle of his own room with his festive robe half on and let his little aunt fight it.
 
-In the Azure Cloud life his master had raised him, and then his master had died, and after that people came near him only with blades. Lingxi's hands were brisk and clumsy and very warm now that the fear had gone out of them. She flipped his collar the right way, re-knotted a sash he had tied like a sack, muttered at him for his posture, licked her thumb and scrubbed at a mark on his cheek as though he were five.
+In the Azure Cloud life his master had raised him, and then his master had died, and after that people came near him only with blades. Lingxi's hands were brisk and clumsy and very warm now that the fear had gone out of them. She flipped his collar the right way, re-knotted a sash he had tied like a sack, muttered at him for his posture, licked her thumb and scrubbed at a mark on his cheek as though he were five. When she tugged his inner robe open to straighten it, he caught the edges without thinking.
+
+"Oh, don't you dare," Lingxi said. "We bathed together until you were twelve. I know exactly where your mole is. You haven't got anything in there I haven't seen."
+
+Xiao Che's memories confirmed it, mortifyingly, mole and all. He let go of the robe.
 
 His eyes stung.
 
-Twenty-four years of dreams, he thought, and this had been missing from every one of them. A grandfather who had gone white in a night and spent the sixteen years since searching for a cure that did not exist, because he refused to be disappointed in a crippled boy. A girl who, the year his broken veins were confirmed, had stopped being his shadow and started training like a madwoman so she could stand between him and the world. A brother who had come through the door with his Sword Intent shaking the lamps: dark straight brows drawn down hard, the lamplight finding the red under the black of his hair, a warm hand clamped on Xiao Che's wrist as though a pulse could be held in place by force.
+Twenty-four years of dreams, he thought, and this had been missing from every one of them. A grandfather who had gone white in a night and spent the sixteen years since searching for a cure that did not exist, because he refused to be disappointed in a crippled boy, and who still, at every meal, put the best piece in the boy's bowl before he touched his own. In this house even the servants had learned to step around Xiao Che; that old man never once had. A girl who, the year his broken veins were confirmed, had stopped being his shadow and started training like a madwoman so she could stand between him and the world. A brother who had come through the door with his Sword Intent shaking the lamps: dark straight brows drawn down hard, the lamplight finding the red under the black of his hair, a warm hand clamped on Xiao Che's wrist as though a pulse could be held in place by force.
 
 *I came back to this,* he thought. *Even if all I ever do with this second life is let that old man stop worrying, it's enough. And a medical saint's disciple, given the right herbs and three weeks, can mend profound veins.*
 
@@ -312,9 +318,27 @@ Behind him, Lingxi stood very still for a long moment. Then her mouth curved, an
 
 ---
 
-The procession filled the front court: drummers, gong-bearers, the red-draped carriage that would bring the bride home, outriders in the Xiao colours, and a tall white horse with red silk knotted into its mane, waiting for him.
+The procession filled the front court: drummers, gong-bearers, the red-draped carriage that would bring the bride home, outriders in the Xiao colours, and a tall white horse with red silk knotted into its mane, waiting for him. "Young Master," the steward said, bowing, "all is ready."
 
-Yuan swung up. The gold-stitched robe made it an undignified business, and he heard Lingxi's outraged intake of breath from the steps and grinned at her over his shoulder. Hong brought his own mount alongside, a thick-necked grey, and set himself at the groom's left stirrup the way he had been told to.
+All was not. Behind the white horse, where a second horse should have stood for the groom's brother, stood a mule. It was grey, patient, and enormous in the ears, and someone had tied a red ribbon round its neck as if that settled the matter. Holding its bridle were two grooms Yuan had never seen in the Xiao stables, with faces like dropped dumplings and breath that reached him from six paces.
+
+"Young Master Xiao Yang came down to the stables before light to help," the head stableman said wretchedly. "He said all the horses have the runs this morning, sir. Every one. He found these two to lead the young master's mount, and—"
+
+"All of them?" Lingxi had come down the steps like a squall. "All of them have the runs except the groom's?"
+
+"Except the groom's, miss. And Hong's grey."
+
+Yuan looked at the mule, and then at the stableman, and the stableman found the flagstones very interesting. Grandfather was out at the great gate with the Xia runners and the master of ceremonies. Yuan could have him here in twenty breaths and the whole stable turned out on its ear.
+
+"Don't," Xiao Che said. He walked up to the mule in his festive robe and scratched it between the ears, and it leaned into his hand. "Look at her. She's the prettiest girl in the procession, after the bride."
+
+"Little Che." Lingxi's voice had gone small. Her eyes were filling. "Maybe it'd be better if you didn't go. They'll laugh at you the whole road. All the way there and all the way back."
+
+He looked at her with that new, steady face, and then he smiled. "If only you weren't my little aunt," he said, and while she was still spluttering at that he put a foot in the stirrup and swung up onto the mule as though it were a warhorse.
+
+Yuan filed it, under the same name as before. A bowl that passed through Xiao Yang's hands, and now a mule that came from them. Two was still not proof. It was a direction.
+
+He swung up onto the white horse. The gold-stitched robe made it an undignified business, and he heard Lingxi's outraged intake of breath behind him and grinned at her over his shoulder. Hong brought his own mount alongside, a thick-necked grey, and set himself at the groom's left stirrup the way he had been told to.
 
 "Young master. I'll be at your side the whole road," the old man said. "Though I expect a quiet road. Today there's only good things ahead."
 
@@ -324,11 +348,11 @@ Hong's eyes went to him.
 
 "I'll have a hundred people watching me all the way there and back," Yuan said. "Him, they'll forget. Ride at his stirrup, and stay there till he's home."
 
-Hong held his gaze for a moment. He had served Xiao Lie since before Yuan was born, and he did not ask questions in front of drummers. He bowed in the saddle and reined back toward the second horse, where Xiao Che sat in his festive robe, straight-backed, looking at the waiting street with that new, thoughtful calm.
+Hong held his gaze for a moment. He had served Xiao Lie since before Yuan was born, and he did not ask questions in front of drummers. He bowed in the saddle and reined back toward the mule, where Xiao Che sat in his festive robe, straight-backed between his two grooms, looking at the waiting street with that new, thoughtful calm.
 
 "Looks like I came at just the right time!"
 
-The voice was warm and cultured. Two young men were crossing the court: one of middle height and very handsome in an easy way, clear-eyed, smiling broadly; the other thinner, a half step behind, keeping pace as if he had been trained to it.
+The voice was warm and cultured. Two young men were crossing the court: one of middle height and very handsome in an easy way, black hair worn long and half tied, black robes under a brocade overcoat the colour of old gold, clear-eyed, smiling broadly; the other thinner, a half step behind, keeping pace as if he had been trained to it.
 
 "Brother Jiang, off to fetch your bride? Felicitations."
 
@@ -338,7 +362,7 @@ Xiao Yulong was twenty and already at the third level of the Nascent Profound Re
 
 Xiao Yang, nineteen, was the Second Elder's youngest grandson, at the ninth level of the Elementary Profound Realm, and Yulong's shadow since they were boys. He had a smile for Yulong and none for anyone else. Usually, when Xiao Che spoke to him, he looked over his head.
 
-Now he was staring straight at him. Sitting a horse in the morning light with good colour in his face, Xiao Che seemed to hold Xiao Yang's eyes like a hook. Something moved across the young man's face, too fast to name, and was gone.
+Now he was staring straight at him. Sitting a mule in the morning light with good colour in his face, Xiao Che seemed to hold Xiao Yang's eyes like a hook. Something moved across the young man's face, too fast to name, and was gone.
 
 Yuan saw it. He kept smiling.
 
@@ -346,15 +370,17 @@ Yuan saw it. He kept smiling.
 
 "Brother Yulong's joking," Yuan said. "With your talent you could have your pick of any girl in the city."
 
-"Any but one, today." Yulong's smile did not move. He turned it on the second horse. "And Brother Xiao Che! Riding too. Good, good. We heard a rumour you'd been taken ill this morning, I'm glad to see it was nonsense."
+"Any but one, today." Yulong's smile did not move. He turned it on the second horse. "And Brother Xiao Che! Riding too, and on—" The smallest pause. "Well. A steady mount is a wise choice, with your health. We heard a rumour you'd been taken ill this morning, I'm glad to see it was nonsense."
 
 "Rumours," said Xiao Che agreeably. "This city runs on them."
+
+His face stayed perfectly pleasant. Yuan had seen that face on moneylenders: the look of a man writing a debt down in a book he means to keep.
 
 "Young Master," Hong said, "we must go."
 
 "Off you go, Brother Jiang," Yulong said. "We'll be waiting to see you bring her through the gate."
 
-Yuan touched his heels to the white horse. The drums started, then the gongs, a crash of sound that sent pigeons up off every roof in the compound, and the procession moved out through the great gate onto the red carpet that ran from the Xiao doorstep, twisting away through the waking streets toward the Xia Clan.
+Yuan touched his heels to the white horse. The drums started, then the gongs, a crash of sound that sent pigeons up off every roof in the compound, and the procession moved out through the great gate onto the red carpet that ran from the Xiao doorstep, twisting away through the waking streets toward the Xia Clan. The street outside was already packed to the walls, and the first thing that came over the drums was a man's delighted voice: "Look, look, the cripple's on a donkey!" The laughter ran ahead of them down the road like a cart with no driver.
 
 He kept his eyes on the road. The air behind him, for a few strides, sat as tight as a drawn bowstring, and every person near the gate felt it without knowing what they felt, until he put it away.
 
@@ -366,13 +392,13 @@ He turned and struck Xiao Yang across the face with an open hand. The crack of i
 
 "Useless," he said, very quietly.
 
-Xiao Yang's cheek bloomed red. He went down on one knee in the dust before he could think about it, his voice a hiss. "Boss, I— I put the powder in, I swear it, all of it, I had the tray in my hands— and the message came, he went down, he was cold, they said—"
+Xiao Yang's cheek bloomed red. The blow lifted him off his feet and dropped him in the dust, and his left cheek was swelling before he had stopped rolling. He scrambled back on hands and knees to Yulong's feet, his voice a hiss. "Boss, I— I put the powder in, I swear it, all of it, I had the tray in my hands— and the message came, he went down, he was cold, they said—"
 
-"And there he sits on a horse." Yulong flexed his fingers. The knuckles popped one after another. "Do you know what I paid for that? A poison even Situ couldn't cure, that leaves nothing on the body. I could have bought a house. You put it in his bowl and he's asking me about rumours."
+"And there he sits on a mule, laughing. Why is he still alive?" Yulong flexed his fingers. The knuckles popped one after another. "Do you know what I paid for that? A poison even Situ couldn't find, that leaves nothing on the body. I could have bought a house. You put it in his bowl and he's asking me about rumours."
 
-"There's still the road," Xiao Yang said quickly. "We can't move ourselves, but the Yuwen boys, the city lord's sons, half of them have been chewing their tongues over this marriage for a month. A word in the right ears—"
+"There's still the road," Xiao Yang said quickly. "We can't move ourselves, but the Yuwen boys, those young masters up at the City Lord's manor, half of them have been chewing their tongues over this marriage for a month. A word in the right ears—"
 
-"Think." Yulong's voice was mild, and that was worse. "Who on that road would touch a procession under Xiao Lie's eye? He's at the tenth level of Spirit Profound and that household is all he has left in the world. Xia Hongyi wants this marriage. Every family in this city will lock its sons in the cellar before it lets them offend the Xias today. And the Jiang boy carries his dead father's sword like he's been waiting his whole life for a reason to draw it." He looked at the gate. "Did you see where the old dog Hong rode out?"
+"Think." Yulong's voice was mild, and that was worse. "Who on that road would touch a procession under Xiao Lie's eye? He's at the tenth level of Spirit Profound and that household is all he has left in the world. Xia Hongyi wants this marriage. Every family in this city will lock its sons in the cellar before it lets them offend the Xias today. And the Jiang boy carries his dead father's sword like he's been waiting his whole life for a reason to draw it." He looked at the gate. "And the mule. That was you too, wasn't it? Very funny. The stableman will say your name to anyone who asks, and someone will ask." He breathed out through his nose. "Did you see where the old dog Hong rode out?"
 
 Xiao Yang hesitated. "At the… at the cripple's stirrup."
 
@@ -386,9 +412,9 @@ Yulong did not answer. Xiao Yang licked his lip, tasted blood, and went on caref
 
 "If the cripple had died this morning, every eye in the clan would be on that bowl. As it is, nobody's dead. Situ said nerves; the whole city will laugh about how the useless brother swooned at the wedding. And in a month the Villa takes Jiang Yuan away, and she stays here in the Xiao compound, and the old man and that girl and the cripple stay with her, and *we* stay, Boss. Every day. However hard the Jiang boy's sword is, he can't hold it over a house he isn't living in."
 
-Slowly, the dark went out of Yulong's face. He touched the side of his nose with one finger.
+Slowly, the dark went out of Yulong's face. His long eyes narrowed, and he touched the side of his nose with one finger.
 
-"A dead brother is a grief," he murmured. "A living one is a handle." He looked down at Xiao Yang, and smiled, and offered him a hand up out of the dust as kindly as he did everything. "Get some ice on that. We have a wedding to attend."
+"That," he said, "is not without sense. Perhaps it's a good thing the trash didn't die." He was quiet a moment. "A dead brother is a grief," he murmured. "A living one is a handle." He looked down at Xiao Yang, and smiled, and offered him a hand up out of the dust as kindly as he did everything. "Get some ice on that. We have a wedding to attend."
 
 ## Footer
 ### State
@@ -408,12 +434,12 @@ Slowly, the dark went out of Yulong's face. He touched the side of his nose with
 - B4 O028 -> Hong rides at Xiao Che's stirrup, not the groom's; Yulong reads it ("someone in that house is thinking") and turns from murder to patience ("a living one is a handle")
 - B5 D07 dead -> Xiao Ying's death is told without the Xia rescue; the promise belongs to Jiang Yancheng
 ### Wires
-SPENT: — · ALIVE: the poison and who carried it (S-08; Yuan suspects, nothing proven); Yun Che's changed manner (S-06; Yuan suspects); Yulong's "handle" on the household; Lingxi's guilt over the bowl; Xiao Lie's unspoken doubt; "she said yes" — Qingyue's choice, still to be seen · RESTED: Hengliu's growth; the Villa; the Shen faction
+SPENT: — · ALIVE: the poison and who carried it (S-08; Yuan suspects, nothing proven); the mule and the stable lie (Xiao Yang's name a second time; the stableman will talk); the two grooms with the breath (road, Chapter 02); Yun Che's changed manner (S-06; Yuan suspects); Yulong's "handle" on the household; Lingxi's guilt over the bowl; Xiao Lie's unspoken doubt; "she said yes" — Qingyue's choice, still to be seen · RESTED: Hengliu's growth; the Villa; the Shen faction
 ### Panels
-- S1 · focal: Yun Che · source: Ch.1
-- S2 · focal: Jiang Yuan · source: Ch.2 (altered by D04, D05); AU O027, O028
-- S3 · focal: Jiang Yuan · source: Ch.2 (Lingxi's dressing and wistfulness, moved to the groom); AU O028
-- S4 · focal: Yun Che · source: Ch.2-3
-- S5 · focal: Jiang Yuan · source: Ch.3; AU O028
-- S6 · focal: Xiao Yulong · source: Ch.3 (motive re-aimed by O011, O018)
+- S1 · focal: Yun Che · source: Ch.1; donghua ep.1 (the voice over the dying boy, W-05)
+- S2 · focal: Jiang Yuan · source: Ch.2 (altered by D04, D05); manhua ch.4 (Xiao Lie's "I always believed", W-04); AU O027, O028, O029
+- S3 · focal: Jiang Yuan · source: Ch.2 (Lingxi's dressing and wistfulness, moved to the groom); donghua ep.1 (the groom's robe, W-05); AU O028, O029
+- S4 · focal: Yun Che · source: Ch.2-3; manhua ch.1-2 (bathing until twelve, the mole; servants, W-04); donghua ep.1 (the table, W-05); AU O029
+- S5 · focal: Jiang Yuan · source: Ch.3; manhua ch.2-3 (the mule, the ugly grooms, "better if you don't go", "if only you weren't my aunt", the jeering street, W-04); donghua ep.1 (the procession, Yulong's dress, the straight face, W-05); AU O028, O029
+- S6 · focal: Xiao Yulong · source: Ch.3 (motive re-aimed by O011, O018); manhua ch.3 ("why is he still alive", W-04); AU O029
 SPECTATOR TEST: PASS — Yuan rides home into the crisis, reads the room, takes his brother's warning, questions the bowl's path, moves the guard, and goes to his wedding by choice; the poisoner changes plan because of what Yuan did

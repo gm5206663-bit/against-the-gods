@@ -20,12 +20,12 @@
    "good_for": "beat order, appearance list"
   },
   "W-04": {
-   "source": "manhua adaptation",
+   "source": "manhua adaptation (Tencent original; English scanlation read at mangafreak, ch.1-4 viewed panel by panel 2026-12-01)",
    "class": "M",
    "good_for": "adaptation staging only"
   },
   "W-05": {
-   "source": "donghua adaptation",
+   "source": "donghua adaptation (iQIYI 2023, 3D; ep.1 seen through iQIYI's official recap clips and stills 2026-12-01; the full episode not yet watched)",
    "class": "M",
    "good_for": "adaptation staging only"
   },
@@ -339,7 +339,17 @@
    "grade": "verified",
    "owner": "CANON.md",
    "status": "canon",
-   "note": "Text-checked Ch.2-3 (2026-12-01); names checked in the Chinese text of Ch.2. Canon ties Xiao Ying's weakened last fight to his rescue of the Xia daughter; that cause is dead in this AU (D07), so the assassination is told without it."
+   "note": "Text-checked Ch.2-3 in the Chinese original and the English translation (2026-12-01). Canon ties Xiao Ying's weakened last fight to his rescue of the Xia daughter; that cause is dead in this AU (D07), so the assassination is told without it."
+  },
+  {
+   "id": "C031",
+   "claim": "From the Chinese Ch.2: the realm ladder runs Elementary (初玄) < Nascent (入玄) < True (真玄) < Spirit (灵玄) < Earth (地玄); Xiao Lie at Spirit 10 peak is one opening short of Earth Profound. Xiao Ying broke into Elementary at 17, reached Nascent 5 at 20 and True Profound at 23. Xiao Che's mother severed her own heart meridians to follow Xiao Ying in death. Xiao Che estimates three weeks to mend his veins once he has the herbs. In the Chinese Ch.3 the slap knocks Xiao Yang off his feet (left cheek swollen) and he crawls back; Yang names two groups to stir, the Yuwen family and the young masters of the City Lord's manor; Yulong closes: 'perhaps not poisoning him is a good thing'. Ch.4: Qingyue turns sixteen on the wedding day.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Read 2026-12-01 in the Chinese (zongheng). Chapter 01's first draft wrote Xiao Lie as 'one step from True Profound', which is wrong (True is below Spirit); corrected."
   }
  ],
  "authored_facts": [
@@ -650,6 +660,17 @@
    "ruling": "Sara 2026-12-01; builds out archive file 36 §5.6 ('a narrow warning, if the scene calls for it') and §7 (Xiao Yang's access can expose him); suspicion only, no discovery of S-08 · OPEN-13 (the author can overrule)",
    "witness": "W-07",
    "note": "Revisable. Auntie Wu is a background name, not a cast member."
+  },
+  {
+   "id": "O029",
+   "claim": "Chapter 01 adopts adaptation staging that agrees with the novel or fills a gap the AU opens. From the manhua (W-04): Xiao Yang gives the groom's brother a mule and two foul-breathed grooms ('all the horses have the runs'); Xiao Che takes it ('the prettiest girl in the procession, after the bride'); Lingxi's 'better if you didn't go' and his 'if only you weren't my little aunt'; 'we bathed together until you were twelve; I know where your mole is'; Xiao Lie's 'I always believed you'd be someone'; Yulong's 'why is he still alive?'; the jeering street ('the cripple's on a donkey'). From the donghua (W-05): Lingxi's 'Father's gone for Doctor Situ, hold on' over the dying boy; the groom's robe (gold flame on the breast, amber lapels, a red-gold crown in a high knot with loose locks); the steward's 'all is ready'; Yulong in black under old-gold brocade; Xiao Che keeping a straight face and marking the slight; Xiao Lie feeding him the best piece at table. Yuan files the mule under Xiao Yang's name a second time, and Yulong sees the stableman as a risk.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "canon/SCENE_COVERAGE_001.md",
+   "ruling": "Sara 2026-12-01 under the author's order to use the novel, manhua, donghua and every other source as much as possible (OPEN-02); OPEN-15 (the author can drop any item)",
+   "witness": "W-04, W-05",
+   "note": "Not adopted because the novel contradicts it: the manhua's Yulong-handed 'soup' (the novel: Lingxi's own porridge, C029); the manhua's kidnap proposal (the novel: the Yuwen ambush, rejected); the donghua's 三长老 for Xiao Lie (the novel: 五长老). Both adaptations agree with the novel that the poison comes from Yulong."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

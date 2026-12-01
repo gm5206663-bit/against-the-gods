@@ -51,8 +51,9 @@ def run():
     for rid, r in rows.items():
         if not re.fullmatch(r"[CO]\d{3}", rid):
             rep.bad(f"FACTS: row id '{rid}' is not C### / O###"); bad_rows += 1
-        if r.get("witness") and r["witness"] not in witnesses:
-            rep.bad(f"FACTS: {rid} names witness {r['witness']} which is not registered"); bad_rows += 1
+        for w in [x.strip() for x in str(r.get("witness") or "").split(",") if x.strip()]:
+            if w not in witnesses:  # a row may cite several witnesses: "W-04, W-05"
+                rep.bad(f"FACTS: {rid} names witness {w} which is not registered"); bad_rows += 1
         if r.get("grade") not in GRADES:
             rep.bad(f"FACTS: {rid} grade '{r.get('grade')}' not in {sorted(GRADES)}"); bad_rows += 1
         own = r.get("owner")
