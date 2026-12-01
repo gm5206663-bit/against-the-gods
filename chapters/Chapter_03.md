@@ -429,4 +429,4 @@ SPENT: the two grooms with the breath (road) · ALIVE: the poison and who carrie
 - S4 · focal: Xia Qingyue · source: Ch.5 (her eyes behind the beads); Ch.7 (the month); AU O040, O038
 - S5 · focal: Jiang Yuan · source: Ch.5-6; AU O036, O039
 - S6 · focal: Jiang Yuan · source: Ch.6; AU O040, O017
-SPECTATOR TEST: PASS — Yuan clears a road with his blood and is frightened by it, answers his father-in-law with his bride's freedom, keeps his oldest secret with her in a cold palm, holds his anger for his grandfather because she asks him to, and lets her open the door he held shut all day
+SPECTATOR TEST: PASS — Yuan clears a road with his blood and is frightened by it, answers his father-in-law with his bride's freedom, keeps his oldest secret with her in a cold palm, holds his anger for his grandfather because she asks him to, and lets her loosen the bottleneck he held down all day
