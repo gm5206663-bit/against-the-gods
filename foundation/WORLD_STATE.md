@@ -2,21 +2,21 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 03 — the bridal chamber, early evening)
+## Current checkpoint (end of Chapter 04 — dawn of the first day)
 
 | Entity | Location | State | Source |
 |---|---|---|---|
-| Jiang Yuan | Xiao compound, his own room (the bridal chamber) | married; True 3 at the edge of 4, the breakthrough beginning under Qingyue's hand (O017); all 54 open; Hengliu on the chamber wall. Used the dragon presence once in public (the zhengtu, O038). Has stopped wanting to keep silent about her true realm (S-07); watching Xiao Che "gently"; does not know about the poison | O001, O009, O017, O027, O028, O030 |
-| Xia Qingyue | Xiao compound, the bridal chamber | married by her own choice; True 10 (hidden; Yuan feels it as far above Elementary 10); 21 natural entrances; has read the changed Xiao Che and told Yuan to watch him | C009, C010 |
-| Xiao Che / Yun Che | Xiao compound, the banquet | rode the mule to the Xia gate; read the groom's liver from his eyes; noticed by Xia Hongyi and Qingyue; knows it was Murdering Heart Powder; has said nothing of the Pearl | C019, D05, D06, O028 |
+| Jiang Yuan | Xiao Lie's courtyard, his own room | married; True 4 at dawn (first paired circulation, O017); all 54 open; knows her sect and realm (S-07); promised to wait (O022). Has seen Che pour wine from his hand and heard his vow; has the footprints toward the Second Elder's courtyard and the steaming cup (S-08 suspicion of Xiao Yang, no proof of poison) | O001, O009, O017, O027, O028, O030 |
+| Xia Qingyue | Xiao Lie's courtyard, Yuan's room | married by choice; True 10 (hidden from the city; Yuan knows); the month confirmed by Chu Yueli; has kept from her master that ice and fire coexist in Yuan | C009, C010 |
+| Xiao Che / Yun Che | Xiao Lie's courtyard, his own room | sober after twenty cups (the Pearl's storage); poured the wine out in the yard; vowed the Elders will be sorry; his vein broken at birth by another; needs three treasures he cannot find here; felt ice and fire through the wall | C019, D05, D06, O028 |
 | Xiao Lie, Xiao Lingxi | Xiao compound, the banquet | free. Xiao Lie took the Elders' barbs and the Third Elder's exit at his own table, white-knuckled and smiling | C008, C030 |
-| Xiao Yulong, Xiao Yang | Xiao compound, the banquet | attended the ceremony; Yulong smiling, patient; Xiao Yang's eyes on Xiao Che; Xiao Bo (Yang's grandfather) mocked the mule in the hall | C029, O018, O028 |
+| Xiao Yulong, Xiao Yang | Xiao compound, Yulong's rooms | Yang scouted Yuan's courtyard at night and left footprints in the frost; Yulong admits the bride chose, aims at the promise itself, and orders nightly watching | C029, O018, O028 |
 | Xiao Clan (Floating Cloud branch) | Floating Cloud City | the Xiao Sect's visit is ahead | C021 |
-| Chu Yueli | off-stage (comes for Qingyue) | Sky Profound 7 | C012 |
+| Chu Yueli | near Floating Cloud City (will not go far) | Sky Profound 7; visited her disciple on the wedding night; confirmed the month; believes ice and fire cannot share a channel; felt Yuan's heat from the hall roof | C012 |
 | Heavenly Sword Villa | off-stage | knows Yancheng's son; formal standing after the marriage | O020 |
 | Shen Bloodline Steward faction | off-stage | believes Yuan dead | O015, S-03 |
 | The Ancestral Will | off-stage, beyond the story's reach | its work (Layer B) is done; it is not watching | O021 |

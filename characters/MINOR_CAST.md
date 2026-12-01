@@ -22,3 +22,4 @@
 | Xiao Li, Xiao Bo | First and Second Elders; sour congratulations at the hall (Ch.5–6); Xiao Bo is Xiao Yang's grandfather | they cannot call the groom trash, so they hit Xiao Lie through Yuan's Jiang name, the Villa that will take him, and Xiao Che's mule (Chapter 03, B-16) | CANON + WORKING (OPEN-18) |
 | The Third Elder, Xiao Chengzhi | the Third Elder leaves the wedding to stabilise his grandson Chengzhi, Elementary 7 at seventeen (Ch.5) | same exit; his brag adds "not True Profound, of course, but a Xiao" (Chapter 03). The donghua's 三长老 variant is refused (`CANON.md` §3) | CANON + WORKING (OPEN-18) |
 | Young Master Yuwen | a rejected suitor the crowd expects to make trouble (Ch.4) | the crowd's gossip; he stays at home (Chapter 03) | CANON |
+| Seventh Uncle Liu | the father's best friend, toasted first (Ch.8) | Jiang Yancheng's hunting friend: "he never once let me carry the heavier pack" (Chapter 04) | CANON + WORKING (OPEN-18) |

@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Chapter 04 drafted (Sara, twenty-eighth pass)
+
+- **The author:** "Next." Chapter 04 "Frost Under the Window" drafted from canon Ch.7 to the middle of Ch.9 at ~5k words: she tells Yuan her sect, realm and rule; the wedlock cup; Chu Yueli and the month; the toasts and the drinking challenge; Che's vow and the wine poured out; "five steps"; the first paired circulation (non-explicit, O022); Yulong and Xiao Yang; Che's Pearl; True 4 at dawn and footprints in her frost.
+- Manhua ch.5–6 viewed panel by panel (27 pages; kept in /tmp only). `canon/SCENE_COVERAGE_004.md` (beats 43–65). S-07: Yuan now knows. MINOR_CAST gains Seventh Uncle Liu. Sync core refreshed.
+
 ## 2026-12-01 — Chapter 03 drafted (Sara, twenty-seventh pass)
 
 - **The author:** "Next chapter." Chapter 03 "The Cold Hand" drafted from canon Ch.4–6 at ~5k words: the road (the zhengtu bows to the dragon line), Yuanba, Xia Hongyi, the cold hand (O040), Qingyue's sedan panel, the three bows and the Elders' barbs with Situ Xuan in the hall, and the bridal chamber, where her two fingers begin True 3 → 4.

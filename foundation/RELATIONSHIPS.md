@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -48,6 +48,14 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Qingyue and Xiao Che:** she sees the change in him first and tells Yuan to watch him gently (B-10).
 - **Situ Xuan and Qingyue:** the first open barb, aimed at the bride in Yuan's hearing (O036).
 - **Xiao Lie and the Elders:** the slights are spoken at his own table; the Third Elder walks out.
+
+## What Chapter 04 moved (draft, 2026-12-01)
+
+- **Yuan and Qingyue:** no secret of hers stands between them now (sect, realm, the rule); the wedlock cup; "then we wait"; the first paired circulation. She keeps one thing from her master for him.
+- **Qingyue and Chu Yueli:** the month is hers; the master's "not possible" is the first thing the disciple means to disprove.
+- **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
+- **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
+- **Xiao Yulong and Qingyue:** he admits she chose; he will attack the promise itself.
 
 ## Rule
 

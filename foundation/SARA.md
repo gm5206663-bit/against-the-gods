@@ -188,3 +188,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-seventh pass: Chapter 03
 
 - **The author:** "Next chapter." Chapter 03 drafted (canon Ch.4–6, ~5k words); SCENE_COVERAGE_003; sync core refreshed; MINOR_CAST extended.
+
+### 2026-12-01 — twenty-eighth pass: Chapter 04
+
+- **The author:** "Next." Chapter 04 drafted (canon Ch.7–9 first half, ~5k words); manhua ch.5–6 viewed; SCENE_COVERAGE_004; S-07 knower updated; sync core refreshed.

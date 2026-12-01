@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) -->
+<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted, W-33) -->
 
 ---
 
@@ -15,7 +15,7 @@
 | Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
 | canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–02 accepted** (author, 2026-12-01, W-33) | canon Ch.1–3, split in two (W-31); Chapter 03 drafted (canon Ch.4–6), awaiting the author |
+| chapters/ | **Chapters 01–02 accepted** (author, 2026-12-01, W-33) | canon Ch.1–3, split in two (W-31); Chapters 03–04 drafted (canon Ch.4–9), awaiting the author |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -26,19 +26,20 @@
 | 01 | A Good Beginning | **accepted** | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, split and deepened, W-31) |
 | 02 | The Procession | **accepted** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, split and deepened, W-31) |
 | 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-36; ~5k words) |
+| 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-01 (Sara, W-37; ~5k words) |
 
 ## Current state
 
-Mirrors `python3 tools/state.py --current` (Chapter 03 footer).
+Mirrors `python3 tools/state.py --current` (Chapter 04 footer).
 
-- Yuan realm: True Profound 3, at the edge of the fourth (the breakthrough begins at the chapter's end; completed in Chapter 04, O017)
+- Yuan realm: True Profound 4 (dawn after the wedding, the first paired circulation, O017)
 - Entrances open: 54 (held; not on the page)
-- Sword Tribulations: 3 (the first and third remembered on the page)
+- Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held)
-- Hengliu: restored high-grade Spirit Profound Artifact (on the wall of the bridal chamber, red ribbon on the hilt)
-- Virgin Seed: intact (held)
-- Qingyue realm: True Profound 10, hidden (felt by Yuan as far above Elementary 10; not yet named)
-- Location: the Xiao compound → the red carpet → the Xia gate → the Xiao central hall → Yuan's room
+- Hengliu: restored high-grade Spirit Profound Artifact (on the chamber wall; rang at the breakthrough)
+- Virgin Seed: intact (the wait promised on the page, O022)
+- Qingyue realm: True Profound 10, hidden from the city (told to Yuan on the page; S-07 now known to him)
+- Location: Yuan's room in Xiao Lie's courtyard, dawn of the first day
 - Wounds: none
 
 ## Open threads (pointer)
