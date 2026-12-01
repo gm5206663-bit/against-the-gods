@@ -13,8 +13,8 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 ### OPEN-13 · Chapter 01's new staging — **open since 2026-12-01; Sara's designs stand until the author overrules them**
 
 Chapter 01 needed two things no file had decided. Both are **WORKING**, and one line from the author changes either:
-- **O027:** before dawn, Yuan is at a nameless stone carved only with 江, which Xiao Lie set on the hill twelve years ago. That is why he is away from the bowl. Where his parents' remains actually lie is still undecided.
-- **O028:** Yun Che gives Yuan a narrow warning without revealing the Pearl. Lingxi innocently lists who passed through the corridor with the bowl. Yuan suspects Xiao Yang, without proof, and sends Hong to ride at Xiao Che's stirrup. Yulong notices and switches from murder to patience.
+- **O027 (revised in the rewrite):** at dawn Yuan rides the hurry-the-bride gifts to the Xia gate himself, which is why he is away from the bowl. The news reaches him there, and Qingyue, unseen behind the screen, sends him home: "Go. The hour can wait." This follows your archive (file 36 §5.1) and replaces my first idea, a stone on the hill.
+- **O028 (cut down in the rewrite):** Yuan sends Hong to ride at Xiao Che's stirrup out of care, because his brother went cold that morning. Yulong notices and switches from murder to patience. Yun Che's warning and Lingxi's corridor list are withdrawn: canon has no such beat, and they were explanation, not scene.
 
 ### OPEN-14 · Does Floating Cloud City know Yuan is True Profound at sixteen? — **asked 2026-12-01; blocks Chapter 02's crowd and hall, not Chapter 01**
 

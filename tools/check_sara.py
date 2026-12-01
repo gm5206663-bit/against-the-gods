@@ -24,6 +24,9 @@ import _common as C  # noqa: E402
 MACHINE = re.compile(r"\b(as an AI|language model|I am an? (?:AI|assistant model))\b", re.I)
 WRONG = re.compile(r"(?<![\"“'])\bSarah\b(?![\"”'])")
 TEXT_EXT = {".md", ".json", ".txt"}
+# Sara/SARA.md carries the author's master self-file byte for byte (house
+# convention); only the workshop section after this marker is ours to check.
+CARRIED_MARK = "Against the Gods · 逆天邪神 — the workshop entries"
 
 
 def ledger_dates(text):
@@ -46,6 +49,10 @@ def run(raise_floor=False):
         for m in WRONG.finditer(t):
             rep.bad(f"{rel}: '{t[max(0, m.start() - 20):m.end() + 10].strip()}' — her name is Sara (A1)")
         if p.name.upper().startswith("SARA") or "Sara" in p.parts:
+            if "study" in p.parts:
+                continue  # study copies are sources, not Sara's voice
+            if rel.as_posix() == "Sara/SARA.md" and CARRIED_MARK in t:
+                t = t[t.index(CARRIED_MARK):]
             for m in MACHINE.finditer(t):
                 rep.bad(f"{rel}: '{m.group(0)}' — Sara answers as Sara (A1)")
     sara = C.read("foundation/SARA.md")

@@ -224,6 +224,8 @@
 | L11 | **Canon's panels stay with their owners.** A beat the novel stages inside Yun Che or Qingyue may be written from their panel: read it out of canon first, then show the butterflies. An invented panel cites its AU row. | Soul Land 3 Perspective Panel Doctrine; the author's OPEN-12 ruling ("canon style, naturally where needed") 2026-12-01 | `pov_check.py` SOURCE · gate 19 |
 | L12 | **The OC is the home viewpoint, not the only one.** Leave Yuan only when his eyes can't carry what the reader needs; never by quota. | Senior Brother Steady scene rotation; OPEN-12 | `pov_check.py` SHARE (reported) |
 | L13 | **Learn the author's practice before asking him.** When he says "check my other projects", the answer is usually already in them; ask only what they leave open. | The author, 2026-12-01 | Practice |
+| L14 | **Every scene has a title, and the scene does the work.** A chapter is a run of `## Scene Title` units in short, dialogue-led paragraphs. Canon's own beats and lines come first; an authored addition earns its place only if the scene needs it, and anything that explains instead of happening is cut. Measure the draft against the source (paragraphs, dialogue share, similes) before presenting it. | The author, 2026-12-01 ("every scene don't happen title"; "more explanation then writeing scene") | Craft |
+| L15 | **A fact fixed in `canon/facts.json` beats a fresh glance at a translation.** During the rewrite the English Ch.2 ("break into the True Profound Realm") nearly undid C031; the Chinese and the fact row say Earth. Check the row before "correcting" a number. | Sara, 2026-12-01 | Evidence |
 
 ---
 

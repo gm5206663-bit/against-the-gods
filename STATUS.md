@@ -30,14 +30,14 @@
 
 Mirrors `python3 tools/state.py --current` (Chapter 01 footer).
 
-- Yuan realm: True Profound 3 (not shown on the page; held)
+- Yuan realm: True Profound 3 (held; not on the page)
 - Entrances open: 54 (held; not on the page)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held)
-- Hengliu: restored high-grade Spirit Profound Artifact (on the page at the stone)
+- Hengliu: restored high-grade Spirit Profound Artifact (held; not on the page)
 - Virgin Seed: intact (held)
-- Qingyue realm: True Profound 10, hidden (held; not on the page — she enters in Chapter 02)
-- Location: the Jiang stone on the hill → the Xiao compound → the red carpet to the Xia gate
+- Qingyue realm: True Profound 10, hidden (held; heard behind the Xia screen, not seen; she enters in Chapter 02)
+- Location: the Xia gate → the Xiao compound → the red carpet toward the Xia gate
 - Wounds: none
 
 ## Open threads (pointer)

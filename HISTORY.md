@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-01 — Chapter 01 rejected and rewritten; the workshop folded into the project (Sara, ninth pass)
+
+- **The author** rejected Chapter 01: no scene titles, missing beats, many mistakes, not canon style, more explanation than scene. He also ordered: only `against-the-gods` in the workspace; a note file of his every word (`Sara/AUTHOR_WORDS.md`); the missing Sara files; extra files deleted; everything organised and pleasant to read.
+- **Studied first:** canon Ch.1–6 in English, measured (paragraphs, dialogue share, sentence length); the house chapter format in his senior-brother-steady project and his how-to-write doc 11; the opening-day continuity in his archive (files 31, 36).
+- **Chapter 01 rewritten (unaccepted):** eight titled scenes. Restored canon beats: Lingxi's pout, "Little Aunt is prettier", her pride, her age and realm, the horse-or-carriage answer, the courtyard few visit, the resolve to live for his grandfather, and canon's own close ("women are the root of trouble… a good beginning"). O027 revised to his archive's placement (Yuan at the Xia gate with the dawn gifts; Qingyue's "the hour can wait"); O028 cut down (warning and corridor list withdrawn). Coverage, KNOWLEDGE S-08, OPEN-13, STATUS and ARC_01 synced.
+- **Removed:** the three dated audit files; the study folders moved into `Sara/study/`. `tools/check_sara.py` now skips the author's carried master text in `Sara/SARA.md` and the study copies (disclosed).
+- **New lessons:** L14, L15.
+
 ## 2026-12-01 — The adaptations used in full; Chapter 01 revised (Sara, eighth pass)
 
 - **The author:** "I clearly said to use novel manuha donghua and others everything possible." It was Sara's mistake; the order already stood (OPEN-02).

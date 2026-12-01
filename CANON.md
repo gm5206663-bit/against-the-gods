@@ -116,4 +116,3 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/RESEARCH.md` | what has been read, what is owed, and the reading plan |
 | `canon/SOURCE_ARCHIVE.md` | the map of the author's Yuan archive (W-07) and what it did and didn't establish |
 | `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage of the canon span behind Chapter 01. One `SCENE_COVERAGE_NNN.md` per chapter |
-| `canon/CANON_AUDIT_2026-12-01.md` | the dated founding canon audit (a record; superseded by this file and RESEARCH for the current state) |

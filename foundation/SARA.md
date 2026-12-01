@@ -108,3 +108,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Changed in Chapter 01:** the manhua's mule and stable lie (now a second mark against Xiao Yang's name), the bathing-and-mole line, Lingxi's "better if you didn't go" and "if only you weren't my aunt", Xiao Lie's "I always believed", "why is he still alive"; the donghua's voice over the dying boy, the groom's robe and crown, the procession, Yulong's dress. Refused, because the novel says otherwise: the Yulong-handed soup, the kidnap plan, 三长老. All of it is under O029 and OPEN-15.
 - **The Chinese caught an error the English never would:** I had Xiao Lie "one step from True Profound". True is *below* Spirit; the next realm is Earth. Fixed (C031). The slap and Yang's two groups now follow the Chinese.
 - **Made permanent:** coverage_check now fails any chapter without an adaptation inventory that has manhua and donghua rows marked viewed (LESSONS C18). The full donghua episode is still unwatched; that is a recorded debt, P-005, not a footnote.
+
+### 2026-12-01 — ninth pass: rejected, and rewritten as scenes
+
+- **The author:** Chapter 01 had no scene titles, was missing beats, had too many mistakes, and explained more than it showed. He was right on every count. I had written a chapter that passed sixteen checks and still did not read like the novel.
+- **What I did differently:** measured canon Ch.1–6 first; studied the house format in his own projects; put canon's beats and lines back in order (Lingxi's pout and pride, the horse, the few who visit the courtyard, the resolve for Grandfather, "a good beginning"); cut my own additions that only explained (the warning, the corridor list); gave all eight scenes titles; cut similes toward canon's rate.
+- **Caught on my own cold read:** I nearly "corrected" Xiao Lie back to "one step from True Profound" from the English. The fact row (C031) stopped me. Lesson L15.
+- **Changed my own design:** O027 now follows his archive (Yuan at the Xia gate with the dawn gifts), not my stone on the hill. Disclosed in OPEN-13.
+- **Still open:** his acceptance of the rewrite; OPEN-13, OPEN-14, OPEN-15; the rest of his clean-up order (Sara's missing files, the survey, Drive and GitHub).
