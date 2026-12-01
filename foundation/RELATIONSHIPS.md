@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -39,6 +39,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Lingxi:** she blamed her porridge under the eaves, and he talked her out of it as family (Chapter 01). She gasped at what he did to the groom's robe (Chapter 02).
 - **Xiao Che and Lingxi:** canon's sweethearts, and in this AU closer: he is engaged to no one, so only the word *aunt* stands between them. The kiss, "marry me" (said half in earnest, not taken back) and the door promise. Her new clause aims at the match Xiao Lie will seek for him next (B11).
 - **Yuan and Xiao Yang:** a name set apart, suspicion only.
+
+## What Chapter 03 moved (draft, 2026-12-01)
+
+- **Yuan and Qingyue:** married. The cold hand is their old greeting (O040); his blood answered it harder than she expected. In the hall her cold through the sash stilled his anger; in the chamber she read his whole day back to him and opened the door he had held shut. He no longer wants to keep their silence about her realm (S-07).
+- **Yuan and Yuanba:** "brother-in-law" made true; Yuanba's first anger of the day is for Che's mule.
+- **Yuan and Xia Hongyi:** father-in-law; Hongyi speaks to Yancheng's son, and Yuan answers for Qingyue's freedom.
+- **Qingyue and Xiao Che:** she sees the change in him first and tells Yuan to watch him gently (B-10).
+- **Situ Xuan and Qingyue:** the first open barb, aimed at the bride in Yuan's hearing (O036).
+- **Xiao Lie and the Elders:** the slights are spoken at his own table; the Third Elder walks out.
 
 ## Rule
 

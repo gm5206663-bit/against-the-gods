@@ -121,3 +121,4 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/study/DUAL_CULTIVATION.md` | yin, yang, vital essences, cauldrons and every dual-cultivation case; the Yuan–Qingyue design checked (W-34) |
 | `canon/study/XIA_QINGYUE_LIFE.md` | Qingyue's whole canon life, who she is across it, and what it asks of her here (W-34) |
 | `canon/SCENE_COVERAGE_002.md` | the same for Chapter 02 (beats 13–24 of the old single Chapter 01, split W-31) |
+| `canon/SCENE_COVERAGE_003.md` | the same for Chapter 03 (beats 25–42, canon Ch.4–6) |

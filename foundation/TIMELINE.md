@@ -2,7 +2,7 @@
 
 **Owns: the order of events, the branch boundary, and what is written versus only designed.**
 
-<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -33,14 +33,14 @@ Status: **designed** = ruled or approved (or WORKING, for any design newer than 
 | T5 | ~14 | Xiao Lie takes Yuan to the smith; Hengliu restored | USER (approved) | O016, O020 | designed |
 | T6 | ~15 | Gu Yunting first meets Yuan | USER (approved) | O020 | designed |
 | T7 | by 16 | All 54 of Yuan's entrances permanently open | USER | O009 | designed |
-| **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER + CANON | O011, O018, C019, C029, D04–D06, O027, O028 | **drafted: Chapters 01–02** (Ch.1–3, split W-31; unaccepted). The ceremony itself is Chapter 03 (Ch.4–6) |
-| T9 | 16 | Wedding night: affectionate, non-explicit; first paired circulation; True 3 → 4 | USER | O017, O022 | designed |
+| **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER + CANON | O011, O018, C019, C029, D04–D06, O027, O028 | **written: Chapters 01–02** (Ch.1–3, split W-31; accepted W-33); **drafted: Chapter 03** (Ch.4–6: road, ceremony, bridal chamber; W-36) |
+| T9 | 16 | Wedding night: affectionate, non-explicit; first paired circulation; True 3 → 4 | USER | O017, O022 | designed; the breakthrough begins at the end of Chapter 03 (her two fingers), completed in Chapter 04 |
 | T10 | 16 | First several mornings: Yuan opens and purifies Qingyue's 54 entrances | USER | O019, D08 | designed |
 | T11 | 16 | Xiao Sect visit; Ch.30 parentage reveal and expulsion; Ch.31 marriage pressure; Ch.32 accusation and Reflection Gorge; Yun Che's own retaliation; the Xiao Ying history | CANON order + USER (approved rebuild) | C021, D13 | designed |
 | T12 | 16 | Yuan True 5 (week two), True 6 the last night before she leaves; Qingyue Spirit 1 before she leaves | USER (approved) | O017 | designed |
 | T13 | 16 | Third week, the afternoon Kuangyun's party leaves: Qingyue goes with Chu Yueli, before the planned month is out; Yuanba's New Moon path discussed; Yuan moves to the Villa | CANON trigger + USER (approved) | O025, C015, C016, D11 | designed (OPEN-08 resolved) |
 
-Only T8 is on the page (Chapters 01–02, accepted); everything else above is designed.
+T8 is on the page (Chapters 01–02 accepted, Chapter 03 drafted), and T9 begins at Chapter 03's last line; everything else above is designed.
 
 ## Forward arcs (planned for later arcs; not resolved in arc 1)
 

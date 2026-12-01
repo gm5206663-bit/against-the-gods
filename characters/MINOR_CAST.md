@@ -17,3 +17,8 @@
 | Feng Qianhui | later warns about Qingyue's vital Yin and the Frozen End Divine Arts (Ch.382) | the warning is why the one-time exchange waits (O022) | CANON |
 | Yue Wugou, Yue Wuya | the Artifact's blood and Moon God bloodline (Ch.1930) | unchanged; nobody in arc 1 knows | CANON |
 | The Xia household servants, wedding guests, the procession crowd | the city that watches the wedding (Ch.4–6) | they watch a genius marry a genius, not a jewel marry trash; envy and calculation, not pity (O031) | USER |
+| Xia Dongling (夏冬菱) | Qingyue's maid; "Miss, we have arrived"; leaves the bridal chamber (Ch.5–6) | same; has served Qingyue since they were both small (Chapter 03) | CANON |
+| Xiao De | the logistics steward, master of ceremonies at the wedding (Ch.5) | same; his voice climbs eight notes at the bows and cracks over the Third Elder's exit (Chapter 03) | CANON |
+| Xiao Li, Xiao Bo | First and Second Elders; sour congratulations at the hall (Ch.5–6); Xiao Bo is Xiao Yang's grandfather | they cannot call the groom trash, so they hit Xiao Lie through Yuan's Jiang name, the Villa that will take him, and Xiao Che's mule (Chapter 03, B-16) | CANON + WORKING (OPEN-18) |
+| The Third Elder, Xiao Chengzhi | the Third Elder leaves the wedding to stabilise his grandson Chengzhi, Elementary 7 at seventeen (Ch.5) | same exit; his brag adds "not True Profound, of course, but a Xiao" (Chapter 03). The donghua's 三长老 variant is refused (`CANON.md` §3) | CANON + WORKING (OPEN-18) |
+| Young Master Yuwen | a rejected suitor the crowd expects to make trouble (Ch.4) | the crowd's gossip; he stays at home (Chapter 03) | CANON |

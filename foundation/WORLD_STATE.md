@@ -2,19 +2,19 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 02 — the procession just out of the Xiao gate)
+## Current checkpoint (end of Chapter 03 — the bridal chamber, early evening)
 
 | Entity | Location | State | Source |
 |---|---|---|---|
-| Jiang Yuan | on the red carpet toward the Xia gate, riding at the head of the procession | groom; True 3, known to the whole city (O030); all 54 open; Hengliu restored. Blames Xiao Yang for the mule; does not know about the poison | O001, O009, O017, O027, O028, O030 |
-| Xia Qingyue | Floating Cloud City, Xia household | bride; True 10 (hidden); 21 natural entrances | C009, C010 |
-| Xiao Che / Yun Che | riding behind the groom with Hong at his stirrup | woke with the Azure Cloud life and the Pearl; knows it was Murdering Heart Powder; has warned Yuan without revealing the Pearl | C019, D05, D06, O028 |
-| Xiao Lie, Xiao Lingxi | Xiao household | free. Xiao Lie doubts Situ's 'nerves' and says nothing; Lingxi half-fears her porridge made Xiao Che ill | C008, C030 |
-| Xiao Yulong, Xiao Yang | Xiao compound | the poisoning failed; they won't move on the road; Yulong reads Hong's place and switches to patience ('a living one is a handle') | C029, O018, O028 |
+| Jiang Yuan | Xiao compound, his own room (the bridal chamber) | married; True 3 at the edge of 4, the breakthrough beginning under Qingyue's hand (O017); all 54 open; Hengliu on the chamber wall. Used the dragon presence once in public (the zhengtu, O038). Has stopped wanting to keep silent about her true realm (S-07); watching Xiao Che "gently"; does not know about the poison | O001, O009, O017, O027, O028, O030 |
+| Xia Qingyue | Xiao compound, the bridal chamber | married by her own choice; True 10 (hidden; Yuan feels it as far above Elementary 10); 21 natural entrances; has read the changed Xiao Che and told Yuan to watch him | C009, C010 |
+| Xiao Che / Yun Che | Xiao compound, the banquet | rode the mule to the Xia gate; read the groom's liver from his eyes; noticed by Xia Hongyi and Qingyue; knows it was Murdering Heart Powder; has said nothing of the Pearl | C019, D05, D06, O028 |
+| Xiao Lie, Xiao Lingxi | Xiao compound, the banquet | free. Xiao Lie took the Elders' barbs and the Third Elder's exit at his own table, white-knuckled and smiling | C008, C030 |
+| Xiao Yulong, Xiao Yang | Xiao compound, the banquet | attended the ceremony; Yulong smiling, patient; Xiao Yang's eyes on Xiao Che; Xiao Bo (Yang's grandfather) mocked the mule in the hall | C029, O018, O028 |
 | Xiao Clan (Floating Cloud branch) | Floating Cloud City | the Xiao Sect's visit is ahead | C021 |
 | Chu Yueli | off-stage (comes for Qingyue) | Sky Profound 7 | C012 |
 | Heavenly Sword Villa | off-stage | knows Yancheng's son; formal standing after the marriage | O020 |

@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 03 (drafted 2026-12-01, W-36; Chapters 01–02 accepted, W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -14,10 +14,10 @@ Read by `tools/divergence_engine.py`. Type ∈ break · bend · current · storm
 
 | ID | Type | Status | Thread | Opened | Cause | Ruling | Last paid |
 |---|---|---|---|---|---|---|---|
-| D01 | bend | ACTIVE | Qingyue's newborn rescuer is Jiang Yancheng, not Xiao Ying | Chapter 00 (pre-story) | Yuan's family exists and Yancheng is at the attack on the Xia carriage (O006, O007) | author O007 · OPEN-04 | foundation |
-| D02 | bend | ACTIVE | The marriage promise is to Yancheng's son, Yuan | Chapter 00 (pre-story) | Xia Hongyi's gratitude follows D01 | author O007 | foundation |
+| D01 | bend | ACTIVE | Qingyue's newborn rescuer is Jiang Yancheng, not Xiao Ying | Chapter 00 (pre-story) | Yuan's family exists and Yancheng is at the attack on the Xia carriage (O006, O007) | author O007 · OPEN-04 | Chapter 03 |
+| D02 | bend | ACTIVE | The marriage promise is to Yancheng's son, Yuan | Chapter 00 (pre-story) | Xia Hongyi's gratitude follows D01 | author O007 | Chapter 03 |
 | D03 | current | ACTIVE | Yuan grows up in Xiao Lie's household as Xiao Che's brother and Lingxi's family | Chapter 00 (age 4) | Parents' deaths and Yancheng's prior arrangement with Xiao Lie (O006) | author O001, O006 | foundation |
-| D04 | bend | ACTIVE | Yuan is the groom; Xiao Che is Qingyue's brother-in-law | Chapter 00 (wedding) | Follows from D02: the promise binds Qingyue to Yancheng's son, so Yuan stands as groom | author O011 | Chapter 01 |
+| D04 | bend | ACTIVE | Yuan is the groom; Xiao Che is Qingyue's brother-in-law | Chapter 00 (wedding) | Follows from D02: the promise binds Qingyue to Yancheng's son, so Yuan stands as groom | author O011 | Chapter 03 |
 | D05 | bend | ACTIVE | The poison targets Xiao Che *because he is Yuan's brother* (chain: Xiao Yulong orders, Xiao Yang administers) | Chapter 00 (wedding morning) | D04 moves the old motive away; approved chain O018 | author O011 · OPEN-11 (chain, approved 2026-12-01); the chain itself is canon, Ch.3 (C029) | Chapter 01 |
 | D06 | bend | ACTIVE | Restored opening: the present poisoning causes a collapse, not a second death; the fatal death belongs to the pre-intervention history | Chapter 00 (wedding morning) | The archive's reading of Ch.1 and Ch.1930 (C019, C024); the Pearl protects him | OPEN-11 (archive files 35-36) | Chapter 01 |
 | D07 | break | DEAD | Ch.31 annulment argument built on Xiao Ying's rescue · probe: Xiao Ying rescued; Xiao Ying saved Qingyue; Xiao Ying's rescue of | Chapter 00 | D01 removes its premise; Yulong's pressure is re-aimed at the Jiang–Xia promise itself | author O007 · OPEN-11 (archive file 34) | Chapter 01 |
@@ -43,3 +43,10 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Adaptation material (2026-12-01, after the author's order):** manhua ch.1–4 viewed panel by panel; donghua ep.1 through iQIYI's official clips. Adopted staging: O029 (OPEN-15). Contests: `CANON.md` §3. The inventory: `canon/SCENE_COVERAGE_001.md` § Adaptation inventory. These are staging, not divergences, so no D-row moves.
 - **HOLD E04, Frozen Cloud (Chu Yueli):** canon brings her on stage at Ch.31. Qingyue enters in Chapter 03 carrying the sect's secret (S-07).
 - **HOLD E06, Xiao Sect (Kuangyun):** canon brings the sect at Ch.14 onward. Nothing in Ch.1–6 calls for it.
+
+## Holds and payments — Chapter 03 (draft, 2026-12-01)
+
+- **Paid:** D01 (the crowd tells Yancheng's rescue), D02 (Hongyi's speech to Yancheng's son; Yuan's answer for her choice), D04 (genius marries genius; Yuanba's "brother-in-law" was always Yuan's).
+- **Adaptation material:** manhua ch.3–4 and donghua ep.1 (recap; P-005) per `canon/SCENE_COVERAGE_003.md`; the zhengtu and Yuanba's lift adopted under O029.
+- **HOLD E04, Frozen Cloud (Chu Yueli):** named in Qingyue's panel (the month); on stage at Ch.31.
+- **HOLD E06, Xiao Sect (Kuangyun):** still not due in Ch.4–6; first pressure in Chapter 04 onward (Ch.14).

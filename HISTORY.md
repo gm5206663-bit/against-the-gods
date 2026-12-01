@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — Chapter 03 drafted (Sara, twenty-seventh pass)
+
+- **The author:** "Next chapter." Chapter 03 "The Cold Hand" drafted from canon Ch.4–6 at ~5k words: the road (the zhengtu bows to the dragon line), Yuanba, Xia Hongyi, the cold hand (O040), Qingyue's sedan panel, the three bows and the Elders' barbs with Situ Xuan in the hall, and the bridal chamber, where her two fingers begin True 3 → 4.
+- `canon/SCENE_COVERAGE_003.md` (beats 25–42, adaptation inventory); B-04, B-10, B-12 paid or carried; MINOR_CAST gains Dongling, Xiao De, the Elders, Chengzhi, Young Master Yuwen. Sync core refreshed in STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, ADAPTATION_LOG.
+- Fixed in passing: two stale "Chapter 02" labels in `canon/SCENE_COVERAGE_002.md` (the road and the manhua ch.4 beats belong to Chapter 03).
+
 ## 2026-12-01 — Delegation; every waiting item decided (Sara, twenty-sixth pass)
 
 - **The author:** ask only when genuinely needed; what he leaves unanswered, Sara understands and decides. OPEN-18 records the delegation; OPEN-16 and OPEN-17 decided; TALENT §4.2 stands; the raiders framing stands as written in the accepted Chapter 02.

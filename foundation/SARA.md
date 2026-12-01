@@ -184,3 +184,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-sixth pass: delegation
 
 - **The author:** questions only when genuinely needed; his silence means Sara decides. OPEN-18; OPEN-16/17 decided; archive closed out; O039, O040; L29, L30.
+
+### 2026-12-01 — twenty-seventh pass: Chapter 03
+
+- **The author:** "Next chapter." Chapter 03 drafted (canon Ch.4–6, ~5k words); SCENE_COVERAGE_003; sync core refreshed; MINOR_CAST extended.
