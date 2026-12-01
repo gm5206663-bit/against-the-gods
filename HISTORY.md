@@ -12,6 +12,7 @@
 - **Organisation:** CRAFT.md merged into WRITING §7 and removed (its POV default contradicted §6). CANON.md rebuilt (witness status, contest table, withdrawn rows, canon/ index). RESEARCH.md rebuilt (read/owed, reading plan with adaptations). FOUNDATION.md re-indexed with a map of how the modules feed each other. New `foundation/ARC_01.md` (arc plan) and `foundation/CAST.md` (canon cast). The dated audits are marked superseded. STATUS, README, STORY, PROBLEMS (P-002, P-003) and SOURCE_ARCHIVE brought current.
 - **Tools:** `coherence_check.py` (layer 15, gate 20) and `publish_check.py` (layer 16, gate 21); `.gitignore`. label_gate also reads CAST and ARC_01. Selftest: 56 mutations + 2 warn probes across 16 layers. LESSONS B15 and H16.
 - **Fixed in my own files:** 16 coherence faults on the first run; the SARA ledger order (fifth pass sat above fourth).
+- **GitHub:** the author asked for an authorised method and approved GitHub's device sign-in in his browser (public-repo scope). Sara created the public repository https://github.com/gm5206663-bit/against-the-gods and pushed it; `publish_check` passed first. The token was kept outside the project and is not stored.
 - No chapter written or accepted. Next: read Ch.1–6 with the manhua and donghua (P-002), then Chapter 01.
 
 ## 2026-12-01 — Rulings applied; point of view learned; fourteenth layer (Sara, fifth pass)

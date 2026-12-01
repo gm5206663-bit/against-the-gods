@@ -17,7 +17,7 @@
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
 | chapters/ | **skeleton only** | Chapter 01 |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
-| GitHub mirror | **prepared locally, public** | `.gitignore` in place; the push waits on the author's route (OPEN-06) |
+| GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
 ## Chapter ledger
 

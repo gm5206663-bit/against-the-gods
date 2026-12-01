@@ -93,7 +93,7 @@ None yet. Chapter 01 is a skeleton in `chapters/`: the wedding morning, canon-st
 ## Links & backups
 
 - Drive root: created 2026-12-01 under "Against the Gods — Project (Current)".
-- GitHub: the author ruled the mirror **public** (OPEN-06). The local repository is prepared with `.gitignore`; the push waits on the author's route (no GitHub connector here). Each push is a deliberate snapshot, never auto-sync, and never carries a credential.
+- GitHub (public, OPEN-06): https://github.com/gm5206663-bit/against-the-gods. First pushed 2026-12-01 through GitHub's device sign-in, which the author approved in his browser (public-repo scope only). Each push is a deliberate snapshot, never auto-sync, and never carries a credential. `Sara/` is never pushed.
 - Sara's private files (`Sara/`) and the private workshop manifest are excluded from any public snapshot.
 
 ## Honesty notes (carried from the house system)
