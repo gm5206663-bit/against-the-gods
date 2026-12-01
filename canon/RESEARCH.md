@@ -12,7 +12,9 @@
 | *Ni Tian Xie Shen*, Ch.38 | W-01 | read, verified | Chu Yueli at Sky 7 (C012); the needles (C013); the Villa's suppression (C014); Yuanba (C015); the departure (C016) |
 | *Ni Tian Xie Shen*, Ch.214 | W-01 | read, verified | Qingyue's true cultivation at the marriage (C009) |
 | *Ni Tian Xie Shen*, Ch.1–6 | W-01 | **read** (English, Chinese Ch.2–3), 2026-12-01 | the wedding morning and the wedding (C019, C029–C031); `Sara/study/novel/READING_CH01-06.md` |
-| *Ni Tian Xie Shen*, Ch.7–36 | W-01 | **owed** | Frozen Cloud, the Xiao Sect, the expulsion: read span by span before the chapters that use them (P-002) |
+| *Ni Tian Xie Shen*, Ch.7–38 | W-01 | **text saved** (English, `Sara/study/novel/en/`, 2026-12-01); searched for the Situ house (Ch.9, 22) and the realm lines; full study owed span by span before the chapters that use them (P-002) | C034 |
+| *Ni Tian Xie Shen*, Ch.1891–1892, 1929–1931 | W-01 | **read in full** (English: novelbuddy, novgo; Chinese lines: lnmtl, hjwzw), 2026-12-01 | Situ Xuan in both timelines; the Will's account (C024, C032, C033) |
+| *Ni Tian Xie Shen*, Ch.2 (Chinese) | W-01 | read for the physician's name, 2026-12-01 | 司徒允, first physician (C034) |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
 | Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
 | Manhua | W-04 | **ch.1–4 viewed** | read with each novel span (OPEN-02) |
@@ -52,6 +54,7 @@ Earlier claims from summaries need checking against the source (LESSONS A-series
 
 | Topic | Chapters | Finding | Used in |
 |---|---|---|---|
+| Situ Xuan | 1892, 1929–1930 | the erased timeline's bride; still alive in the restored history, a faint face in Xiao Che's memory | SITU_XUAN, SITU_HOUSE, FATE §3 |
 | Frozen Cloud and marriage | 32 | the arts need restraint and abstinence; marriage is not forbidden | MARRIAGE §2, CHU_YUELI |
 | Vital Yin and Frozen End | 382 | Feng Qianhui: finish Frozen End before consummation, or the loss of vital Yin bottlenecks her Ice path | MARRIAGE §7, O022 |
 | Dragon God's Virgin Seed | 193 | one per lifetime; Yun Che's carries Dragon God inheritance; not Yuan's origin | MARRIAGE §3 |

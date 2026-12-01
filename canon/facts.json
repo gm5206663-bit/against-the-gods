@@ -350,6 +350,36 @@
    "owner": "CANON.md",
    "status": "canon",
    "note": "Read 2026-12-01 in the Chinese (zongheng). Chapter 01's first draft wrote Xiao Lie as 'one step from True Profound', which is wrong (True is below Spirit); corrected."
+  },
+  {
+   "id": "C032",
+   "claim": "Situ Xuan (司徒萱) in the timeline the Will erased: daughter of Governor Situ Nan, born not long after Xiao Che to an ill mother and barely breathing; saving her needed at least a Spirit Profound cultivator; only Xiao Ying agreed and nearly emptied himself; Situ Nan swore brotherhood and publicly promised her to Xiao Ying's son; the city said half the cause of Xiao Ying's death was that rescue. At fifteen or sixteen: tall, slim, luxurious clothes, heavy makeup. She never acknowledged Xiao Che until five months before the wedding, then called him a toad and a cripple, said the Situ family's dignity would not suffer, called him fit to be a 'boy toy' for his looks, and told him to learn obedience. Lingxi found her aloof. For two years the city said the governor would give her to Xiao Yulong instead.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "characters/SITU_XUAN.md",
+   "status": "canon",
+   "note": "Read 2026-12-01: Ch.1892 in full (English, novelbuddy) with lnmtl's Chinese lines; Ch.1929-1931 in full (novgo)."
+  },
+  {
+   "id": "C033",
+   "claim": "In the restored history Situ Xuan still exists: 'In his actual memory, Situ Xuan was the daughter of Governor Situ and had resided in Floating Cloud City just like him. Naturally, he had met her before.' His memory of her was so faint he could not recall her face; when the fog lifted, the remembered girl was identical to the dream girl.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "characters/SITU_XUAN.md",
+   "status": "canon",
+   "note": "Ch.1892. This answers the question the W-31 report wrongly left open."
+  },
+  {
+   "id": "C034",
+   "claim": "The Situ house in the restored history: Governor Situ Nan (司徒南) greets Xiao Kuangyun with gifts, trembling and sweating (Ch.22); the governor's manor's young masters court Qingyue and she disdains them (Ch.9; Ch.3 Chinese 城主府); the physician of Ch.2 is Situ Yun (司徒允), 'the first physician of Floating Cloud City, known to everyone', addressed as 司徒大师. The novel does not state his relation to the governor.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "characters/SITU_HOUSE.md",
+   "status": "canon",
+   "note": "Ch.2 Chinese (zongheng / sina); Ch.9 and Ch.22 English (wuxiaworld), read 2026-12-01."
   }
  ],
  "authored_facts": [
@@ -737,6 +767,17 @@
    "ruling": "author: USER-CONFIRMED (2026-12-01, W-31, pointing to archive files 09 §6 and 20 §7)",
    "witness": "W-07",
    "note": "With W-29: Xiao Che is engaged to no one, so he and Lingxi are closer."
+  },
+  {
+   "id": "O036",
+   "claim": "Situ Xuan in this AU: alive, sixteen, the governor's only daughter. She lived through a year of her kinsman Situ Yun's medicine (Situ Yun is the governor's younger cousin; that year made his name). No engagement, no debt to the Xiao. Same nature as canon, lighter because never chained to a cripple. She wanted Yuan as the best prize in the city; he was promised and in love; at last year's Lantern Festival he declined her invitation to the governor's pavilion. She resents Qingyue, who never noticed her. Xiao Che is invisible to her; his memory of her is faint (the Will's fog), Yuan's is clear. Situ Nan (True Profound 10) is negotiating her match with Xiao Yulong, which stalls on Yulong. She is texture in arc 1: the Xiao hall in our Ch.03, her father's side in Ch.22, the assembly in Ch.25-32.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/SITU_XUAN.md",
+   "ruling": "Sara's design from C032-C034 (W-32: understand, then design); stands until the author overrules it (OPEN-16)",
+   "witness": "W-01",
+   "note": "Replaces B-12 'open'. The novel does not say how the restored history kept her alive; this row decides it."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

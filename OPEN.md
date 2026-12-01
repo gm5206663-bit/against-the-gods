@@ -4,7 +4,7 @@
 
 ---
 
-## Blocking Chapter 01
+## Blocking the next chapter
 
 Nothing. The first page and the point of view are ruled (below, Resolved).
 
@@ -21,6 +21,10 @@ Chapter 01 needed two things no file had decided. Both are **WORKING**, and one 
 After his order ("use novel manhua donghua and others everything possible"), Chapters 01–02 (one chapter until the W-31 split) now carry the manhua's mule and stable lie, the bathing-and-mole line, Lingxi's "better if you didn't go", Xiao Lie's "I always believed", Yulong's "why is he still alive", and the donghua's dying-boy voice, groom's robe, procession and Yulong's dress. Every item agrees with the novel or fills a gap the AU opens; the full list and what was refused are in `canon/SCENE_COVERAGE_001.md` § Adaptation inventory. **The one he may want to weigh:** the mule is the manhua's invention, not the novel's. In the AU the novel's horse belongs to the groom, so Xiao Che's mount is a gap the manhua fills.
 
 ---
+
+### OPEN-16 · Situ Xuan and the governor's house (O036) — **open since 2026-12-01; Sara's design stands until the author overrules it**
+
+The novel shows Situ Xuan still lives in the restored history (Ch.1892) but never says how she survived without Xiao Ying, or what she is to anyone now. Sara's design, from Ch.1892, 1929–1931, 2, 9 and 22: her kinsman Situ Yun (the Ch.2 physician, made the governor's cousin) kept her alive with medicine; no engagement; same nature, lighter; she wanted Yuan and he declined her once at the Lantern Festival; her father bargains her toward Yulong. Texture only in arc 1. Full file: `characters/SITU_XUAN.md`.
 
 ## Resolved
 

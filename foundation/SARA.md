@@ -168,3 +168,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-second pass: every file type, Chapter 01 split
 
 - **The author:** study everything first and carry every file type. Built `characters/` and seven foundation files from the archive; O033–O035; corrected the Ch.38 identity, the departure week and the needles; split Chapter 01 in two and gave Yuan three new beats. LESSONS L26.
+
+### 2026-12-01 — twenty-third pass: Situ Xuan
+
+- **The author:** understand before designing; nothing stays open for lack of study. Read Ch.1891–1892 and 1929–1931 in full; Situ Xuan lives in the restored history. Designed her and her house (O036, OPEN-16). LESSONS L27.

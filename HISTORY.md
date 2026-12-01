@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — Situ Xuan studied and designed (Sara, twenty-third pass)
+
+- **The author:** I had left Situ Xuan's present life open. Research and understand everything, sources and my own knowledge; understanding is what lets me design naturally.
+- Read Ch.1929–1931 and Ch.1891–1892 in full, the Chinese Ch.2 for the physician's name, and searched Ch.7–38 (now saved in `Sara/study/novel/en/`). Found that the novel keeps her alive in the restored history (Ch.1892), that the physician is Situ Yun (司徒允) and that the governor is Situ Nan (Ch.22).
+- New rows C032–C034 and O036 (WORKING, OPEN-16). New files `characters/SITU_XUAN.md` and `characters/SITU_HOUSE.md`. B-12 closed as re-caused; MINOR_CAST, CAST, RELATIONSHIPS, CHARACTER_STATS, FATE §3 and RESEARCH updated. LESSONS L27.
+
 ## 2026-12-01 — Every file type restored; Chapter 01 split (Sara, twenty-second pass)
 
 - **The author:** study everything first; carry every source file's information before setting it aside; every file type must exist (research, butterfly effects, characters and others). Yuan and Qingyue love each other before the marriage, and she chose it because she wanted it. Yuan–Lingxi is in his files. Space is like the Fire affinity. Split Chapter 01. Lingxi's Ch.30 turn is Sara's to write.

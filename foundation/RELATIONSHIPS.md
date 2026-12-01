@@ -29,6 +29,8 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Xiao Che / Yun Che | grandson of / nephew of (until Ch.30) | Xiao Lie / Xiao Lingxi | CANON | C017 | Not Xiao Ying's son (S-10). After Ch.30 the word *aunt* is gone (`characters/XIAO_LINGXI.md` §3) |
 | Frozen Cloud | rival of (suppressed by, several hundred years) | Heavenly Sword Villa | CANON | C014 | Live pressure on the marriage (D10) |
 | Xiao Yulong | instigator against | Xiao Che (to strike Yuan) | CANON + USER (approved) | C029, O011, O018, S-08 | The chain is canon (Ch.3), and the aim at Yuan is ours. After Chapter 01 he waits: 'a living one is a handle' |
+| Situ Xuan | wanted, and was declined by | Jiang Yuan | WORKING | O036 | Lantern Festival a year ago: a maid's invitation to the governor's pavilion; he thanked her and went back to Qingyue and Che. He is courteous to her and does not seek her out |
+| Situ Xuan | resents | Xia Qingyue | INFERENCE | O036 | one-sided; Qingyue has never noticed her |
 | Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (provisional) | C021 | Ch.31 pressure re-aimed (D07, D13) |
 
 ## What Chapters 01–02 moved (2026-12-01)

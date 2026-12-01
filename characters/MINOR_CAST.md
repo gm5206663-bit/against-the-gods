@@ -6,8 +6,8 @@
 
 | Person | In the novel | In this AU | Label |
 |---|---|---|---|
-| Doctor Situ (司徒) | the physician Xiao Lie sends for when Xiao Che collapses (Ch.2) | same call, same doubt; examines a boy who should be dead and is not (Chapter 01) | CANON |
-| Situ Xuan | named in the Will's account (Ch.1930) as the woman Xiao Che was to marry on the morning he first died; Lingxi asks that the Artifact replace her | in the restored history the Artifact is Qingyue, who married Yuan by choice; Xiao Che is engaged to no one (W-29). Situ Xuan's present life is not established and is not invented; see `foundation/BUTTERFLY_EFFECTS.md` B-12 | CANON + open |
+| Doctor Situ = Situ Yun (司徒允) | the city's first physician, Master Situ; Xiao Lie fetches him when Xiao Che collapses (Ch.2) | same call, same doubt; flatters the genius groom; the governor's cousin (O036). Full entry: `SITU_HOUSE.md` | CANON + WORKING |
+| Situ Xuan, Situ Nan | the governor's daughter (the bride the Artifact replaced, Ch.1892, 1930) and the governor (Ch.22) | full entries: `SITU_XUAN.md`, `SITU_HOUSE.md` (C032–C034, O036) | CANON + WORKING |
 | Xiao Yunhai | Clan Head; Yulong's father; expels Xiao Che (Ch.30); imposes the Gorge sentence (Ch.32) | same acts; his son's poisoning order is unknown to him | CANON |
 | The Xiao elders | outraged at the concealment (Ch.30) | same; Yuan's Jiang birth was never hidden, so their anger cannot turn on him | CANON + WORKING (archive 34 §2) |
 | Xiao Ying (萧应) | Xiao Lie's son; in canon saved newborn Qingyue; swapped infants with sworn brother Yun Qinghong; murdered refusing to tell where the couple went (Ch.2, Ch.36) | **did not** save Qingyue (Yancheng did); the infant exchange and murder stand on their own causes and are unchanged | CANON + USER (O007) |

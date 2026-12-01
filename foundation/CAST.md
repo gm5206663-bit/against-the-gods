@@ -30,6 +30,7 @@
 | Xiao Ying | the dead son; the favour to the Yun family; the infant carried away (C018). Not Xiao Che's father (S-10) | C018, C022 | CANON |
 | Jiang Yancheng, Shen Ruyan | Yuan's parents, dead at Ashen Pine Ravine (O006, O015) | O006, O015 | USER |
 | The Shen Bloodline Steward faction | believe Yuan died (D12) | O015 | USER |
+| Situ Xuan, Situ Nan, Situ Yun | the governor's daughter (wanted Yuan; refused once), the governor (True 10, bows to power), the physician of Chapter 01 (the governor's cousin) | C032–C034, O036 | CANON + WORKING |
 | The Ancestral Will | its work is done; it is not watching (O021) | O021, C024 | USER |
 
 ## 3 · Rules for writing them

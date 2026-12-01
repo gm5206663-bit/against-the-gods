@@ -17,6 +17,8 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 | **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
 | **Xia Yuanba** | 15 | Elementary 4; fights on par with sixth | *to read* | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
 | **Xia Hongyi** | *to read* | *to read* | | | | | | |
+| **Situ Xuan** | 16 | Elementary 8 (O036) | the same | not measured | weak at birth; raised on medicine | | | C032, C033, O036 |
+| **Situ Nan** | about 45 | True 10 (O036) | the same | | | | | C034, O036 |
 
 ## 2 · The clan, the Sect, the sects
 

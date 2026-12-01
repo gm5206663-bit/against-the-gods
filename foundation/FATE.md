@@ -31,6 +31,7 @@ The original death is the cause that woke the Will. It does not happen again on 
 - Built from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy. Raised as Xia Hongyi's daughter; Frozen Cloud assigned as her sect.
 - Lingxi asked for her to replace Situ Xuan as Xiao Che's bride: talented, strong-willed, cool outside, soft inside, able to protect him until he can protect himself.
 - **The Will cannot control what she becomes.** This is the canon foundation of the divergence.
+- Situ Xuan was not erased. She lives in the restored history without the engagement, a faint face in Xiao Che's memory (C033). How she lives in this AU is in `characters/SITU_XUAN.md` (O036).
 
 **In this AU (USER, O007, O021, O034):** Yancheng's rescue, the conditional promise, the shared childhood, the love and the marriage to Yuan are real events in the one restored history. Not an illusion; not the Will's choice. The Will did shape the karma; the novel does not say how each encounter was reconciled, and this project does not invent a memory spell. The Will never selected Yuan. Qingyue did.
 
