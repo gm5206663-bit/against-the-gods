@@ -23,7 +23,7 @@ Yuan's natural talents come from four places:
 | Scarlet Flame True Dragon bloodline (O005) | Fire affinity; dragon physique |
 | Born with him | comprehension (*approved*) |
 
-A fifth source opens through life: talents the Adaptation Talent **creates** from repeated experience (§3).
+Life adds more: talents the Adaptation Talent **creates** from repeated experience (§3), and bloodlines, energies or inheritances he acquires, which it can **fuse** with his own (O032).
 
 ---
 
@@ -55,7 +55,7 @@ A fifth source opens through life: talents the Adaptation Talent **creates** fro
 - **Source:** Sword Heart Body.
 - **At sixteen:** every weapon resonates with him at first touch. Only swords and bladed weapons suit his cultivation (O013). Hengliu restored, used and repaired (O014).
 - **In a scene:** he knows a weapon's balance and flaw on lifting it. Other weapons answer him, and he puts them down.
-- **Grows into:** command of many blades at once; Hengliu's immature consciousness emerging (Tier 3).
+- **Grows into:** command of many blades at once. Hengliu awakens gradually toward an immature consciousness (O014).
 
 ### 2.5 Fire affinity
 
@@ -69,7 +69,7 @@ A fifth source opens through life: talents the Adaptation Talent **creates** fro
 - **Source:** Scarlet Flame True Dragon bloodline (O005), complete and pure, human-born.
 - **At sixteen:** a warm body; high vitality; dragon strength; quick, clean recovery from injury. Seven dragon manifestations at initial mastery (O023). The Virgin Seed, one time, after adulthood (O022).
 - **In a scene:** he outlasts men twice his size; cuts close within days; his hands are warm.
-- **Grows into:** manifestations at higher mastery; Dragon King at Tier 3 and Dragon Emperor at Tier 4 (*approved*).
+- **Grows into:** manifestations at higher mastery. Beyond that the bloodline's future is open: it can grow, change, or fuse with bloodlines he acquires, for example into a dragon-phoenix line (O032).
 
 ### 2.7 Comprehension (*approved*)
 
@@ -122,16 +122,16 @@ When Yuan does something again and again with genuine desire, the Adaptation Tal
 
 ## 4 · Growth by tier
 
-The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them.
+The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them. The table shows the likely direction. Opportunities, change and fusion can alter any of it (O032).
 
 | Talent | Tier 1 (now) | Tier 2 | Tier 3 | Tier 4 |
 |---|---|---|---|---|
 | Cultivation | 54 entrances open; True 3 | Spirit–Sky | Emperor–Sovereign | Divine realms |
 | Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
 | Metal and Space | Metal active; Space latent | Space awakens (*approved*) | Both at Intent | Both at law |
-| Weapon resonance | all weapons answer; Hengliu used | many blades | Hengliu stirs to consciousness | Hengliu rebuilt with him |
+| Weapon resonance | all weapons answer; Hengliu used | many blades | command of many blades | weapons answer his will |
 | Fire | broad resistance; easy Fire arts | Scarlet Flame fire | Fire Intent | Fire laws |
-| Dragon physique | seven manifestations, initial | manifestations grow | Dragon King | Dragon Emperor |
+| Dragon physique | seven manifestations, initial | manifestations grow | open (O032) | open (O032) |
 | Comprehension | arts and forms | Intent | laws | the Great Dao |
 
 ---

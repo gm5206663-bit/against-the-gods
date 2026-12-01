@@ -399,14 +399,14 @@
   },
   {
    "id": "O005",
-   "claim": "Complete, pure Scarlet Flame True Dragon bloodline through the Shen maternal line, with the one-time Scarlet Flame True Dragon Virgin Seed; future stages Scarlet Flame Dragon King, then Emperor. Not Dragon God, Phoenix or Heretic God's fire. Never 'a diluted trace'.",
+   "claim": "Complete, pure Scarlet Flame True Dragon bloodline through the Shen maternal line, with the one-time Scarlet Flame True Dragon Virgin Seed. His inborn bloodline is not Dragon God, Phoenix or Heretic God's fire. Never 'a diluted trace'. Its future is open (O032).",
    "authority": "USER",
    "grade": "verified",
    "status": "ours",
    "owner": "foundation/OC.md",
    "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 05, 37)",
    "witness": "W-07",
-   "note": ""
+   "note": "2026-12-01 (author, W-28): the fixed future stages 'Scarlet Flame Dragon King, then Emperor' are deleted from the claim; see O032."
   },
   {
    "id": "O006",
@@ -693,6 +693,17 @@
    "ruling": "USER-CONFIRMED author 2026-12-01 (W-23): \"Yuan is orphan good but he is most telented and handsome (naturally, you should degine that naturally because he does)\"",
    "witness": "W-07",
    "note": "Lesson L19: every approved trait ripples through every reaction; re-derive canon reactions from AU causes."
+  },
+  {
+   "id": "O032",
+   "claim": "Yuan's future is open. No fixed path is set for his bloodline, natural talents or foundations; opportunities, encounters and change shape what they become. Bloodlines, energies and inheritances he acquires can be fused with his own through the Adaptation Talent (author's example: acquired Fire Phoenix blood fused with his True Dragon blood could become a dragon-phoenix line, or something else).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-28)",
+   "witness": "W-07",
+   "note": "Replaces the deleted Dragon King → Dragon Emperor stage path (O005 note)."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

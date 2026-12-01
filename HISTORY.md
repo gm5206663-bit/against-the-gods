@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — The fixed bloodline path deleted (Sara, nineteenth pass)
+
+- **The author:** the Dragon King → Dragon Emperor path was a mistake. The future is open: opportunities, change, fusion (his example: acquired Fire Phoenix blood fused through the Adaptation Talent into a dragon-phoenix line, or anything else). Delete it.
+- Deleted from O005, OC, TALENT, NATURAL_TALENTS, TECHNIQUES, TIMELINE. New O032 (USER): open future; acquired bloodlines, energies and inheritances can fuse. TALENT §2 gains a fourth action, **Fuses**. Hengliu's tier timings removed for the same reason (O014 keeps the gradual awakening). LESSONS L23.
+
 ## 2026-12-01 — Plain-language sweep (Sara, eighteenth pass)
 
 - **The author:** "Okay go" to the sweep; approved comprehension as inborn, Space at Tier 2, Dragon King at Tier 3 and Dragon Emperor at Tier 4 (marked *approved* in NATURAL_TALENTS and TALENT; OC follows).

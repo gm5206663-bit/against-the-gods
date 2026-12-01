@@ -24,13 +24,14 @@ It reaches every part of him: body, blood, bones, meridians, Profound Veins, Pro
 
 Yuan's natural talents are his own inborn aptitudes: cultivation, sword, Metal and Space, weapon resonance, Fire, dragon physique and comprehension. They are recorded in `NATURAL_TALENTS.md`.
 
-The Adaptation Talent acts on them in three ways:
+The Adaptation Talent acts on them in four ways:
 
 | Action | Meaning | Example |
 |---|---|---|
 | **Strengthens** | Raises a natural talent above its inborn level, and keeps raising it | Sword Intent is already strong at sixteen; his entrances stayed stable as they opened |
 | **Harmonizes** | Makes his natural talents work as one | The constitution's Sword Qi and the bloodline's Fire live in one body without harming it |
 | **Creates** | Turns repeated genuine experience into a new natural talent: practice → skill → instinct → natural talent → growing talent | Opening Qingyue's entrances can become a talent for treating Profound Veins (`NATURAL_TALENTS.md` §3) |
+| **Fuses** | Joins a bloodline, energy or inheritance he acquires with what he already has, making something new (O032) | Acquired Fire Phoenix blood fused with his True Dragon blood could become a dragon-phoenix line |
 
 ---
 
@@ -55,7 +56,7 @@ The Adaptation Talent grows stronger as Yuan grows. When his realm rises, when h
 | A level within a realm | Scale and reach |
 | A major realm | Everything; his whole existence is refined to the new realm |
 | A Sword Tribulation (nine, Elementary to Sovereign) | Scale; harmony between the three foundations |
-| A bloodline stage (True Dragon → Dragon King → Dragon Emperor) | Body, vitality and harmony |
+| The bloodline growing stronger, or fusing with an acquired one (O032) | Body, vitality and harmony |
 | Deeper comprehension (Sword Intent → Sword Mind → profundities → laws) | Reach and precision |
 | A stronger soul | Firmness, and how much it can handle at once |
 | Experience: battles, defeats, journeys, new worlds | Speed, and how well one lesson carries over to others |
@@ -203,14 +204,15 @@ The three are separate foundations. Each one strengthens the others.
 | What it is | Innate talent of adaptation | Supreme innate constitution: Sword, Metal, Space | Complete, pure True Dragon bloodline, human-born |
 | What it gives | Growth of everything in him | Sword Qi, the 54 sword-sheath entrances, nine Sword Tribulations | Fire, dragon strength, dragon manifestations, the Virgin Seed |
 | What the Talent does for it | — | Helps his meridians bear the Sword Qi; makes each tribulation's gains permanent | Helps his body carry the blood; strengthens the manifestations |
-| What it gives the Talent | — | Each tribulation strengthens the Talent | Each bloodline stage strengthens the Talent |
+| What it gives the Talent | — | Each tribulation strengthens the Talent | Each step of the bloodline's growth strengthens the Talent |
 
-| Tier | Sword Heart Body | Bloodline (stage timing approved 2026-12-01) | Hengliu |
-|---|---|---|---|
-| 1 | Tribulations 1–3; childhood pain ended when 30 entrances were open | True Dragon | Restored; used and repaired |
-| 2 | Tribulations 4–6 | Manifestations grow | Begins to stir |
-| 3 | Tribulations 7–9 | Dragon King | Immature consciousness can emerge |
-| 4 | Rebuilt divine | Dragon Emperor | Rebuilt with him |
+| Tier | Sword Heart Body (O004) |
+|---|---|
+| 1 | Tribulations 1–3; childhood pain ended when 30 entrances were open |
+| 2 | Tribulations 4–6 |
+| 3 | Tribulations 7–9 |
+
+The bloodline is True Dragon now, and its future is open (O032). Hengliu is restored, used and repaired; it awakens gradually toward an immature consciousness (O014), at no fixed tier.
 
 ---
 

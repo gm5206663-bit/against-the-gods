@@ -152,3 +152,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — eighteenth pass: plain-language sweep
 
 - Riddle-lines, slogans and needless negations rewritten as plain statements across the foundation and root files and LESSONS. Three designs approved (comprehension inborn; Space at Tier 2; Dragon King Tier 3, Dragon Emperor Tier 4). Stale status lines fixed.
+
+### 2026-12-01 — nineteenth pass: the future stays open
+
+- **The author:** the Dragon King → Dragon Emperor path is deleted; the future is open and acquired bloodlines can fuse (O032). Removed everywhere; TALENT gains **Fuses**. LESSONS L23.

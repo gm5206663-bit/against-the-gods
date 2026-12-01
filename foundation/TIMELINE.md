@@ -44,7 +44,7 @@ Nothing above is *written* yet. Chapter 01 is a skeleton.
 
 ## Forward arcs (planned for later arcs; not resolved in arc 1)
 
-Villa life · Qingyue at Frozen Cloud · the long-distance marriage · the Shen faction's discovery · Hengliu's awakening · the fourth Sword Tribulation at Spirit Profound · Myriad Swords toward 54 · Yuan's own art beyond Returning Current · the Chain's real consequences · Frozen End completion and the adult union · Dragon King and Emperor · Yuanba's path · the Yun family and the wider Blue Wind / Profound Sky conflicts · the Ancestral God and the Abyss.
+Villa life · Qingyue at Frozen Cloud · the long-distance marriage · the Shen faction's discovery · Hengliu's awakening · the fourth Sword Tribulation at Spirit Profound · Myriad Swords toward 54 · Yuan's own art beyond Returning Current · the Chain's real consequences · Frozen End completion and the adult union · the bloodline's growth and any fusion (O032) · Yuanba's path · the Yun family and the wider Blue Wind / Profound Sky conflicts · the Ancestral God and the Abyss.
 
 ## Realm and cosmology floor
 
