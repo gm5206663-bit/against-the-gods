@@ -26,7 +26,7 @@ After his order ("use novel manhua donghua and others everything possible"), Cha
 
 ### OPEN-14 · Does the city know Yuan's realm? — **RESOLVED 2026-12-01 (author: "Yes, this is natural thing, you should not ask this")**
 
-The city knows he is True Profound at sixteen (O030). The scorn at the wedding falls on his orphan birth and outsider standing. My mistake was asking: it follows naturally from what was already approved (LESSONS L17).
+The city knows he is True Profound at sixteen (O030). How the city treats him is O031 (author, W-23: admired and envied; my earlier "scorn for his birth" was wrong). My mistake was asking: it follows naturally from what was already approved (LESSONS L17).
 
 ### OPEN-02 · Source hierarchy: novel, manhua, donghua — **RESOLVED 2026-12-01 (author)**
 

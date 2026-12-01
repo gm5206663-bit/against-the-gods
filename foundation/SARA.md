@@ -132,3 +132,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — thirteenth pass: the Talent, designed
 
 - **The author:** study the Adaptation Talent fully, then design one proper to this world and to Yuan. Read the whole source and the archive's talent files first; built `foundation/TALENT.md` around Yuan's five grains (sword, fire, comprehension, want, bond) and this world's own laws. Wired it in. LESSONS L18.
+
+### 2026-12-01 — fourteenth pass: ripples
+
+- **The author:** the world must react to Yuan as the genius and handsome young man he is; canon lines written for a trash groom do not fit. Checked all of Chapter 01; O031; footer B6–B10; LESSONS L19.

@@ -674,14 +674,25 @@
   },
   {
    "id": "O030",
-   "claim": "Floating Cloud City knows Yuan's realm: True Profound at sixteen, a full realm above Xiao Yulong (Nascent 3) and the strongest of his generation in the city. The wedding's mockery and the Elders' barbs aim at his orphan birth and outsider standing, not at weakness.",
+   "claim": "Floating Cloud City knows Yuan's realm: True Profound at sixteen, a full realm above Xiao Yulong (Nascent 3) and the strongest of his generation in the city. How the city treats him: see O031.",
    "authority": "USER",
    "grade": "verified",
    "status": "ours",
    "owner": "foundation/OC.md",
    "ruling": "author 2026-12-01 (W-20): \"Yes, this is natural thing, you should not ask this\" — resolves OPEN-14",
    "witness": "W-07",
-   "note": "Lesson L17: a natural consequence of an approved design is decided, not asked."
+   "note": "Lesson L17: a natural consequence of an approved design is decided, not asked. The earlier second sentence (scorn aimed at his orphan birth) was Sara's addition, corrected by the author 2026-12-01 (W-23) and moved to O031."
+  },
+  {
+   "id": "O031",
+   "claim": "Yuan is an orphan, and he is also the most talented and the handsomest young man of his generation in Floating Cloud City. The world reacts naturally: admiration, envy, flattery (Situ), girls on balconies, the match called 'the first beauty and the first genius'. Canon's contempt for a trash groom does not transfer to him; it falls on the crippled brother. Jabs at his orphan birth or Jiang surname come only from envy and clan politics (Yulong, rival young masters, Elders protective of Xiao blood), never as the city's general view or as contempt for his worth.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "USER-CONFIRMED author 2026-12-01 (W-23): \"Yuan is orphan good but he is most telented and handsome (naturally, you should degine that naturally because he does)\"",
+   "witness": "W-07",
+   "note": "Lesson L19: every approved trait ripples through every reaction; re-derive canon reactions from AU causes."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

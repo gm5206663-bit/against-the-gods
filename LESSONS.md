@@ -229,6 +229,7 @@
 | L16 | **Keep the workshop and the chat light.** Pictures, zips and copies of Drive files do not live in the workspace; they stay on Drive and are fetched when needed. Replies are short, tool output is quiet, and nothing already known is re-read or re-listed. A heavy chat is compressed, and what is compressed is lost. | The author, 2026-12-01 ("you make workshop and chat too heavy") | Practice |
 | L17 | **Don't ask what follows naturally.** If an answer follows from what is already approved (a True Profound prodigy is known in his own city), decide it, write it and record it. Ask the author only real choices that the story and his files leave open. | The author, 2026-12-01 ("this is natural thing, you should not ask this") | Practice |
 | L18 | **Every holder's Talent is its own.** A universal source (the Master Foundation) gives the laws; each world gets its own module, built from the holder's foundations, wants and that world's laws (`foundation/TALENT.md`). Nothing travels between projects. Read the source whole before designing. |
+| L19 | **Every approved trait ripples through every reaction.** A canon line was written for canon's causes: Situ's contempt and his "too excited" fit a trash groom, not a genius groom's brother. Before keeping any canon reaction, ask who now stands in that place and what *they* would naturally say. Small ripples (a doctor's diagnosis, a servant's sneer kept out of earshot, an alibi in the stables) grow into large ones; write them in. |
 
 ---
 

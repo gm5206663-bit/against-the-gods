@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Chapter 01 checked for ripples (Sara, fourteenth pass)
+
+- **The author:** Yuan is an orphan but the most talented and handsome, and the world must react naturally; Situ's "too excited" does not fit a brother; many small butterfly effects are missing. Check the entire chapter.
+- O031 (USER) added; O030's second sentence (my "scorn for his birth") withdrawn. Chapter 01: Situ flatters instead of sneering and reads the faint as a late night; Lingxi's pout follows; Xiao Che's memory gives Yuan's talent and looks and the Yancheng promise; Qingyue shares the generation's title; the street cheers the groom before it jeers the mule; Yulong eclipsed since Yuan's True at thirteen; Xiao Yang sneers out of Yuan's hearing; the stable is Xiao Yang's alibi and the mule his cover; Yuan's boyhood revenge for Che. Footer B6–B10. ARC_01, OPEN, SCENE_COVERAGE, OC, TALENT follow. LESSONS L19.
+
 ## 2026-12-01 — The Adaptation Talent designed for this world (Sara, thirteenth pass)
 
 - **The author:** study the Adaptation Talent seriously, then design a proper one for this world and Yuan, fitting its laws and system; every holder's Talent is different.

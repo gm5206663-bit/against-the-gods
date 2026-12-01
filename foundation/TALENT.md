@@ -276,7 +276,7 @@ When growth comes from love, fear, loss or defeat, the scene belongs to the feel
 | Injuries and debts | none open |
 | Resources | Floating Cloud medicines; family means |
 | Secrets | the Talent as a thing (S-01) |
-| Public knowledge | True 3 at sixteen, a full realm above Yulong (O030, Chapter 01) |
+| Public knowledge | True 3 at sixteen, a full realm above Yulong (O030, Chapter 01); admired and envied as the city's first genius (O031) |
 | Enemy knowledge | Yulong and Xiao Yang know his realm, not his nature |
 
 ### 10.2 Log format: one row per chapter where it matters (SOURCE §70)

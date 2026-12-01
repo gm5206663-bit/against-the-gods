@@ -53,7 +53,7 @@ Each feature comes from something already true of him. Nothing here is decoratio
 | Presence | At rest he reads relaxed, even lazy. When he chooses, there is an edge people feel before they see it: his Sword Intent leaking into the room | The Sword Heart Body and a strong, unperfected Sword Intent | USER (approved) | O026, O024 |
 | Dress | Everyday: dark, plain, practical robes with the sleeves tied for the sword, and Hengliu at his hip in a plain scabbard. Wedding morning: the groom's red | His father's sword; the day itself | USER (approved) | O026, O014 |
 
-**How it reaches the page.** People look twice. Strangers take him for older than sixteen. The household stopped noticing years ago, except when he smiles. His looks are carried by the voices around him and never by his own narration, which doesn't admire itself (the master self-file: legend builds in outside voices). Desire is written as desire (the 2026-11-12 order), and his attraction to Qingyue includes her strength and will, not only her face (O008).
+**How it reaches the page.** He is an orphan, and he is also the city's first genius and its handsomest young man; the world treats him accordingly: admiration, envy, flattery, never scorn for his birth except from the envious (O031). People look twice. Strangers take him for older than sixteen. The household stopped noticing years ago, except when he smiles. His looks are carried by the voices around him and never by his own narration, which doesn't admire itself (the master self-file: legend builds in outside voices). Desire is written as desire (the 2026-11-12 order), and his attraction to Qingyue includes her strength and will, not only her face (O008).
 
 ### The three foundations — separate, influencing one another, never merged
 
