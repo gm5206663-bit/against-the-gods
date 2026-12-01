@@ -1,0 +1,98 @@
+# MARRIAGE — Yuan and Qingyue
+
+**Owns: the love before the wedding, the choice, the wedding night, the four distinctions between affection and cultivation, the 54-entrance treatment, the first month's progression, and the long-distance marriage after it.**
+
+Qingyue herself is in `characters/XIA_QINGYUE.md`; the promise in `FAMILY_HISTORY.md` §3; the Will's side in `FATE.md`. Source: archive v1.7 files 09, 21, 25, 26, 37, 39; the author's W-31 ruling (O034). Superseded in those files: the fixed Dragon King / Dragon Emperor stages (W-28, O032).
+
+---
+
+## 1 · Love before the wedding (USER, O034)
+
+They love each other before the marriage. Qingyue chose it because she wanted it: not obedience to her father, not gratitude for the rescue, not a shield against suitors. The promise had a condition (*if the children accept it*), and she accepted.
+
+| Age | What happened between them | Label |
+|---|---|---|
+| infancy | Yancheng saves her; the promise is made | USER (O007) |
+| childhood | visits between the houses through Xiao Lie and Hongyi; they know each other as children, not as a betrothed pair performing for adults | WORKING (archive 21) |
+| ~12 | she enters Frozen Cloud under Chu Yueli but stays based in Floating Cloud City | CANON (C020) + WORKING |
+| 12–16 | they grow up in the same city, each the other's equal in talent; the attraction is mutual and known to both of them | USER (O034); WORKING (archive 21) |
+| before the wedding | she tells him she accepts; he says the promise binds no one who does not choose it, and she answers that she is choosing | WORKING (archive 21 §2) |
+
+**How each loves.** Yuan: long-established feeling, very strong attraction, possessive; drawn to her strength, talent, will and ability as much as her beauty. Qingyue: proud, private, certain; her desire and choices are her own. Cold to the room, never to him. (USER, O008, O012; WORKING, archive 09, 26 §2.)
+
+**On the wedding morning the city sees** a genius marrying a genius: envy, calculation, gossip about two cold beauties. Not pity (O031).
+
+## 2 · The wedding night (USER, O022)
+
+Both are sixteen. **Non-explicit.** The page may show kisses, embraces, close contact, tenderness, his possessiveness, her response, and the promise to wait for the final union. Desire is present; the wait is a cultivation decision, not a lack of wanting.
+
+After the private part of the night, they begin their first deliberate paired circulation. **Yuan goes from True 3 to True 4 in that session** because he was already at the edge of the next level and the exchange gave the catalyst. Qingyue does not break through that night.
+
+## 3 · The four distinctions (never merge them)
+
+| # | Act | Effect | Never |
+|---|---|---|---|
+| 1 | **Affection**: kisses, embraces, touch | emotional; their auras grow familiar | a breakthrough |
+| 2 | **Breath resonance**: a kiss when breath and intention align | a trace of Profound Breath passes; small, subtle | credited with a realm |
+| 3 | **Paired circulation**: Scarlet Flame–Frozen Cloud Twin Circulation (赤焰冰云双循环), the AU method | the real cultivation gains | sexual union; a canon Frozen Cloud art |
+| 4 | **The one-time exchange**: his Scarlet Flame True Dragon Virgin Seed and her vital Yin | see §7 | before adulthood and Frozen End |
+
+### The paired-circulation sequence
+
+1. **Settle:** each steadies their own circulation.
+2. **Harmonise breath** until their auras recognise each other's rhythm.
+3. **Open:** joined palms or another fitting point of contact; a controlled current passes.
+4. **Receive:** the receiver examines, refines and assimilates it through their own foundation; nothing is just stored.
+5. **Return:** the current alternates; reciprocal, never one-sided.
+6. **Fire and Ice coexist** in complementary currents, not forced into one.
+7. **Settle and refine** before another exchange.
+
+Yuan's Adaptation Talent is part of his whole side of it (perception, body, veins, blood, sword body, will), not a switch he turns on (TALENT §1). Qingyue's Exquisite Body, Heart of Snow Glazed Glass, will and comprehension do her side. Neither is a resource for the other.
+
+## 4 · Days 2–4: the 54 entrances (USER, O019)
+
+Why Yuan can: he lived through all 54 of his own entrances opening under the Sword Heart Body, so he knows their structure from the inside; his comprehension and Talent extend that knowledge to her veins. Fine silver needles can guide the flow. Not the Sky Poison Pearl method; not Yun Che's medicine.
+
+| Day | Work |
+|---|---|
+| 2 | she agrees; he examines all 54 and the connected veins, confirms the 21, maps the 33; first controlled portion |
+| 3 | he opens the 33 gradually, adapting his circulation to her Ice channels instead of forcing Dragon Fire through them; her foundation receives |
+| 4 | the last openings; he purifies the 21 already open; **Heavenly God's Spiritual Veins**, permanent |
+
+The Veins are not a realm. Days 5–7 she feels the new speed and smoothness; she still has to cultivate the breakthrough herself. Neither one-time essence is touched.
+
+## 5 · The weeks before she leaves
+
+| When | Yuan | Qingyue |
+|---|---|---|
+| wedding | True 3 | True 10 (presents Elementary 10) |
+| wedding night | **True 4** | settling |
+| days 2–4 | gives the treatment | 54 open |
+| days 5–7 | stabilises True 4; sword practice with Gu Yunting | learning the new circulation |
+| week 2 | **True 5** through his own cultivation, the 54, the blood, the sword body, the paired sessions and first Villa instruction together | stabilising |
+| week 3 | Fire and Ice side by side in his circulation; Intent learns to carry both without fusing | her own training; **Spirit 1** before she leaves |
+| last night before she leaves (week 3) | **True 6** | |
+
+(USER, O017, O025. The archive's "end of the month" is superseded by O025: she leaves in the third week, the afternoon Kuangyun's party goes.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
+
+## 6 · The long-distance marriage
+
+- She leaves with Chu Yueli in the third week, the afternoon Kuangyun's party leaves, because Chu Yueli has found all 54 open and will not leave her outside the sect another day (USER, O025). He moves to the Villa after she leaves (O020).
+- Two cultivation lives, two sects, one method. Letters and visits keep the bond and the paired sessions; distance is a strain shown on the page, not erased (WORKING, archive 26 §8, 39).
+- Frozen Cloud does not become Yuan's; the Villa does not become hers. Each sect reads the other's spouse with its own politics (C014).
+
+## 7 · Later, as adults (not in arc 1)
+
+Conditions: both adults; Qingyue has fully cultivated the Frozen End Divine Arts (CANON Ch.382); they are strong and independent enough to withstand outside pressure. Then:
+
+- his Virgin Seed gives her genuine Scarlet Flame True Dragon inheritance, which changes her foundation without erasing her own body;
+- her vital Yin forms an Exquisite World in his dantian (CANON Ch.226 precedent) and carries the Frozen Cloud inheritance associated with it.
+
+What that inheritance makes of his bloodline, and of hers, is open (O032).
+
+## 8 · Rules
+
+- Her agency first, in every scene.
+- No explicit content at sixteen; intensity of feeling is allowed.
+- Track realm, entrances, Intent, Sword Mind, bloodline development, paired-circulation proficiency and Hengliu separately.
+- The Seed is intact when she leaves.

@@ -1,0 +1,59 @@
+# CHARACTER_STATS — measurable state of every arc-1 person
+
+**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning and when Qingyue leaves (week 3).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
+
+Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span not yet read; it is never guessed.
+
+---
+
+## 1 · The household and the wedding
+
+| Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
+|---|---|---|---|---|---|---|---|---|
+| **Jiang Yuan** | 16 | True 3 | True 6 | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
+| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | Spirit 1 | 21 natural → 54 open (day 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
+| **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | his own path (canon) | *to read* | crippled veins; Sky Poison Pearl after waking | Azure Cloud medicine and poison knowledge | none | CANON Ch.1 |
+| **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
+| **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
+| **Xia Yuanba** | 15 | Elementary 4; fights on par with sixth | *to read* | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
+| **Xia Hongyi** | *to read* | *to read* | | | | | | |
+
+## 2 · The clan, the Sect, the sects
+
+| Person | Age | Realm | Notes | Rows |
+|---|---|---|---|---|
+| Xiao Yulong | 20 | Nascent 3 | Clan Head's son; dantian stabbed Ch.34 (canon) | C029 |
+| Xiao Yang | 19 | Elementary 9 | Second Elder's youngest grandson | C029 |
+| Xiao Yunhai | *to read* | *to read* | Clan Head | |
+| Xiao Kuangyun, Xiao Ba, Xiao Jiu | *to read* | *to read* | Xiao Sect visitors | C021 |
+| Chu Yueli | *to read* | Sky 7 | Frozen Cloud Seven Fairies | C012 |
+| Gu Yunting | *Sara designs* | Sky (level open) | Villa elder | O020 |
+| Qiu Shouyi | *Sara designs* | *open* | Villa forging hall | archive 28 |
+
+## 3 · The dead and the distant (AU; WORKING, archive 27)
+
+| Person | Realm (at the ravine) | Arts |
+|---|---|---|
+| Jiang Yancheng | Earth 4, ~35 | Returning Current; Five Returns, One Severing |
+| Shen Ruyan | Earth 2 | Scarlet Scale art and Guard; Coiling Dragon Flame; Scarlet Dragon Veil |
+| Shen Wenyuan | late Earth | |
+| Shen Taicang | Earth 6 | |
+| Shen Ziming | high Spirit | |
+| Shen Yushen | Earth 3 | Five-Ember Locking Formation |
+
+Twelve years have passed since the ravine; their present realms are not set until the story needs them.
+
+## 4 · Yuan's separate tracks (never merge)
+
+| Track | At the wedding | When she leaves |
+|---|---|---|
+| Profound realm | True 3 | True 6 |
+| Entrances | 54 | 54 |
+| Sword Tribulations | 3 of 9 | 3 of 9 |
+| Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit |
+| Sword Souls | 3 | 3 |
+| Bloodline | complete and pure; development open (O032) | the same |
+| Virgin Seed | intact | intact |
+| Twin Circulation | none | practised |
+| Hengliu | restored; no consciousness | the same |
+| Talent tier | 1 | 1 |

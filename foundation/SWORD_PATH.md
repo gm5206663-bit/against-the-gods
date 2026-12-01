@@ -1,0 +1,84 @@
+# SWORD_PATH — Hengliu, the Returning Current, and how Yuan learned the sword
+
+**Owns: Yancheng's sword method as Yuan inherited it, the Hengliu Sword's whole history, Yuan's sword milestones from age three to Qingyue's departure, and how the inheritance separates from Yuan's own art.**
+
+Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa and Gu Yunting in `characters/VILLA.md`; the techniques' classification rows in `TECHNIQUES.md`; the inborn sword talent in `NATURAL_TALENTS.md` §2.2. Source: archive v1.7, files 07, 28 (revised), 29 and 30.
+
+---
+
+## 1 · The Returning Current method (WORKING, archive 28)
+
+| Part | What it is | What it is not |
+|---|---|---|
+| Returning Current Profound Art (回川玄诀) | cultivation method: Profound Energy returns steadily through arms and sword hand | a law that bends any attack |
+| Returning Current Sword Intent (回川剑意) | keeps the sword line whole through every change of angle and contact | water power |
+| The rhythm | **probe** (a narrow cut tests the guard) → **turn** (meet the blade off its strongest line) → **pass** (a short step outside the attack line) → **return** (through the opening the opponent made) → **finish** (all gathered force in one straight cut or thrust) | passive defence |
+| Strong against | heavy, committed, direct attackers | |
+| Weak against | several angles at once; a foe who will not commit | |
+
+### The Five Returning Forms (五回剑式)
+
+| # | Form | Use |
+|---|---|---|
+| 1 | Opening Current (启流) | low-to-high cut that tests the guard and draws the first answer |
+| 2 | Backwash (回涌) | short angled contact that guides a committed blade off the centre line; all timing |
+| 3 | Divided River (分川) | two crossing lines, weapon hand and upper body; the foe must choose |
+| 4 | Cut the Shoal (断汊) | close thrust after stepping past the foe's strongest line, into a real opening in stance |
+| 5 | Return to the Deep (归渊) | everything gathered in one direct line of Intent; decisive, costly if avoided |
+
+**Five Returns, One Severing (五回一断):** all five as one continuous exchange. Not a sixth form. Strongest with room to read one opponent; the Five-Ember Formation took that room from Yancheng.
+
+## 2 · Hengliu Sword (衡流剑) (USER name, O014; WORKING detail, archive 28 §6–10)
+
+| Field | Record |
+|---|---|
+| Grade | high-grade Spirit Profound Artifact, forged and restored; not Earth grade |
+| Maker | Qiu Shouyi, senior smith of the Villa's forging hall |
+| Why forged | Yancheng's old sword kept breaking its edge at the end of the Severing; Qiu studied his wrist, forearm and energy and forged Hengliu to hold balance through the return stroke |
+| Paid with | Yancheng's Villa contribution and years of service |
+| Form | one-handed straight double-edged jian; slightly narrow through the middle, broadening toward the last third for a strong thrusting point; simple guard curved slightly toward the blade; dark wood grip in black cord; plain dark lacquered scabbard with one metal fitting at the mouth |
+| Look | muted silver-grey; a faint dark line along the spine seen only in side light; no engravings, no gems |
+| Inside | refined Profound Iron and compatible high-grade Spirit metal, tuned to the Returning Current art; ores not given invented names |
+| Not | a sacred Villa sword; Dragon Fault; home to a sealed soul or divine legacy |
+
+### Its history
+
+| When | What happened |
+|---|---|
+| Ashen Pine Ravine | Taicang's palm: spine crack from the middle toward the guard, chip near the tip, inner pattern ruptured; one piece, unsafe for Return to the Deep |
+| Yuan 4–7 | wrapped and stored; Yuan learns its weight under supervision; edge cared for, crack untouched |
+| Yuan 8 | a local smith stabilises the chip and secures the guard; preservation only |
+| Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays near the spine |
+| Yuan 16 | restored to full original performance; closely attuned to Yuan; no consciousness yet |
+| Forward | a gradual inner awakening toward an immature consciousness (USER, O014) |
+
+Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 54 sheaths inside Yuan; any consciousness the sword grows later.
+
+## 3 · Yuan's milestones (WORKING, archive 29; USER where cited)
+
+| Age | Sword | Cultivation |
+|---|---|---|
+| ~3 | first small practice sword under Yancheng; unusual ease with balance and line; first internal Sword Qi pain after repeated practice | |
+| 4 | parents die; training pauses | |
+| 4–5 | Xiao Lie restarts: handling, stance, grip, drawing and sheathing, care of Hengliu, the simplest moves of the forms | |
+| 6 | | Elementary 1; **first Sword Tribulation**; severe internal pain |
+| 9 | | Nascent 1; **second Tribulation**, worse |
+| 10 | forms 1–3 physically exact | |
+| ~11 | Sword Intent first visible; understands the forms as one exchange | |
+| 13 | | True 1; **third Tribulation**, worst of his childhood |
+| childhood | the thirty-entrance threshold: open sheaths start carrying the Sword Qi; the constant self-cutting ends | |
+| 14 | all five forms linked in practice; Hengliu restored | entrances keep opening |
+| ~15 | Sword Mind becomes distinct; Gu Yunting's test | |
+| by 16 | the Severing with real Intent against a foe who commits; three Sword Souls | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
+
+The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.
+
+## 4 · What is Yancheng's and what is Yuan's
+
+- **Inherited:** the Returning Current art, Intent and forms; Hengliu; the notes.
+- **Yuan's own:** the Nine-Tribulation Sword Heart Body (O004); **Myriad Swords Return to Origin (万剑归源)**: the 54 entrances are sheaths; the art releases all 54 sheath-mouths at once; 54 autonomous Sword Souls can each take a target or merge into one strike; at its far end, through the Space affinity (O033), the strike cuts spatial barriers. At sixteen: three Sword Souls, simple assigned lines, or merged into one short strike (USER, O010). Not a sixth form of his father's method; not a Villa secret.
+- His father's method is where he began, not his limit. He may change its order or build new principles from it.
+
+## 5 · Writing a sword exchange
+
+Show the movement, the grip, the form and where it came from, whether and how Intent is released, what the opponent's blade and energy do, what a watcher can and cannot see, and what it costs. No empty labels ("control type", "burst"), no modern terms. Perception, comprehension, execution and mastery are four different things (archive 12 §3–4).

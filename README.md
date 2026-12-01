@@ -18,7 +18,7 @@ Single working folder for the **Against the Gods** adaptation of the Chinese web
 4. Read `CANON.md` — how we know what we know: witness classes, the witness registry, what is contested, what is ours, what has been withdrawn.
 5. Read `LESSONS.md` — every lesson the author's earlier serials paid for, with what enforces each one here. Then `PROBLEMS.md` — everything known to be wrong or owed.
 6. Read `WRITING.md` for voice, point of view and scene craft; `foundation/ARC_01.md` for the arc plan; `foundation/CAST.md` for the canon people.
-7. Before drafting run `python3 tools/brief.py`. Work in `chapters/`. Track research in `canon/`. Keep character/state modules in `foundation/`. Run tools from `tools/`.
+7. Before drafting run `python3 tools/brief.py`. Work in `chapters/`. Track research in `canon/`. Keep state modules in `foundation/` and one file per person in `characters/`. Run tools from `tools/`.
 
 ## Project shape
 
@@ -41,7 +41,10 @@ Against the Gods — Project (Current)/
 │                        OC, TALENT (Adaptation Talent), NATURAL_TALENTS, TECHNIQUES,
 │                        KNOWLEDGE (who knows what),
 │                        RELATIONSHIPS, TIMELINE, WORLD_STATE, ADAPTATION_MODULE,
-│                        ADAPTATION_LOG, SARA
+│                        ADAPTATION_LOG, BUTTERFLY_EFFECTS, OPENING_MATRIX,
+│                        MARRIAGE, FAMILY_HISTORY, SWORD_PATH, FATE,
+│                        CHARACTER_STATS, SARA
+├── characters/          one full file per person (README is the index and template)
 ├── canon/               RESEARCH, facts.json, scene coverage,
 │                        SOURCE_ARCHIVE (map of the author's Yuan archive in Drive)
 ├── tools/               the sixteen-layer suite + brief, accept, seal (table below)
@@ -69,7 +72,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | 12 | `tools/knowledge_check.py` | who knows what: every secret has probes and a discovery path; secrets spoken beside the unaware are flagged unless a discovery is recorded |
 | 13 | `tools/technique_ledger.py` | every ability classified (type, origin, grade or 'no canon grade stated', mastery, execution, cost, growth); config skills classified; no withdrawn rank-equivalence wording |
 | 14 | `tools/pov_check.py` | point of view: one focal line per unit (scene or `* * *` break) in the footer `### Panels`; the focal character is on the page; every panel cites Ch.N or AU with an O/D row; OC share reported |
-| 15 | `tools/coherence_check.py` | the files work as one system: every path a living doc names exists; no resolved OPEN question treated as open; every foundation/ and canon/ file in its folder index |
+| 15 | `tools/coherence_check.py` | the files work as one system: every path a living doc names exists; no resolved OPEN question treated as open; every foundation/, canon/ and characters/ file in its folder index |
 | 16 | `tools/publish_check.py` | the public tree is safe: no credentials, no e-mail addresses, `Sara/` ignored and untracked |
 | — | `tools/selftest.py` | mutation red-tests prove each checker still turns red; warn probes prove the report-only layer still responds (counts printed by the run) |
 | — | `tools/run_all.py` | runs every layer, aggregates honestly |

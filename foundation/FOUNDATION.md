@@ -22,7 +22,16 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `WORLD_STATE.md` | who and what is where now; the world registry | `tools/world_tick.py` |
 | `ADAPTATION_MODULE.md` | the divergence rules: canon is the ore, the trajectory is ours | `ADAPTATION_LOG.md` |
 | `ADAPTATION_LOG.md` | the dated ledger of every divergence (D##) | `tools/divergence_engine.py` |
+| `MARRIAGE.md` | Yuan and Qingyue: love before the wedding, the wedding night, the four distinctions, the 54 treatment, the weeks before she leaves, the long-distance marriage | XIA_QINGYUE, OC, TALENT; chapters 03–04, 11 |
+| `FAMILY_HISTORY.md` | the Jiang and Shen families, the dragon line, the rescue of Qingyue, Ashen Pine Ravine, who knows it | OC, KNOWLEDGE, `characters/` |
+| `SWORD_PATH.md` | the Returning Current, Hengliu's history, Yuan's sword milestones, inherited versus his own | TECHNIQUES, NATURAL_TALENTS |
+| `FATE.md` | the Ancestral Will, the Artifact, the Chain, how Yuan changes Yun Che's fate, what the Will knows | KNOWLEDGE, XIAO_LINGXI, XIA_QINGYUE |
+| `BUTTERFLY_EFFECTS.md` | every ripple (B-##) downstream of the divergences, and whether the page carried it | each chapter footer; PROBLEMS |
+| `OPENING_MATRIX.md` | canon Ch.1–38 one row each; the wedding-morning order; knowledge across that morning | ARC_01, chapter cards |
+| `CHARACTER_STATS.md` | the checkable numbers per person (realm, entrances, arts, weapon) at the wedding and at her departure | OC, CAST, `characters/` |
 | `SARA.md` | Sara's operating file and dated ledger | `tools/check_sara.py` |
+
+The people themselves (canon and AU) each have a full file in `characters/` (index: `characters/README.md`). `CAST.md` stays the one-page summary of them.
 
 ## How they fit
 
@@ -30,9 +39,12 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 canon/facts.json (C### canon · O### ours)
       │
       ├─ OC · TALENT · NATURAL_TALENTS · TECHNIQUES · KNOWLEDGE ── who Yuan is, how he grows, what he can do, what he knows
-      ├─ CAST · RELATIONSHIPS ─────────── who everyone else is, and to each other
+      ├─ CAST · RELATIONSHIPS · characters/ ── who everyone else is, and to each other
+      ├─ MARRIAGE · FAMILY_HISTORY · SWORD_PATH · FATE ── the four deep histories
+      ├─ CHARACTER_STATS ──────────────── the numbers
       ├─ TIMELINE · WORLD_STATE ───────── when and where
-      ├─ ADAPTATION_MODULE · _LOG ─────── what changed because he exists
+      ├─ ADAPTATION_MODULE · _LOG · BUTTERFLY_EFFECTS ── what changed because he exists, and what it touched
+      ├─ OPENING_MATRIX ───────────────── canon chapter by chapter
       │
       └─ ARC_01 ── arranges all of it ──► chapter card ──► chapter ──► footer ──► tools
 ```
@@ -43,4 +55,4 @@ Change every dependent file in the same pass (RULES §2 and §5). When a fact ro
 
 ## Reading order (before writing a chapter)
 
-1. `ARC_01.md`: the span and its panels → 2. `CAST.md`, `OC.md`, `TALENT.md` and `NATURAL_TALENTS.md`: the people → 3. `KNOWLEDGE.md`: who may know what → 4. `TECHNIQUES.md`: what may be used → 5. `TIMELINE.md` and `WORLD_STATE.md`: where things stand → 6. `ADAPTATION_LOG.md`: the bends in play. Then `python3 tools/brief.py`.
+1. `ARC_01.md` and `OPENING_MATRIX.md`: the span, its canon rows and panels → 2. `CAST.md`, the `characters/` files of everyone on the page, `OC.md`, `TALENT.md`, `NATURAL_TALENTS.md` and `CHARACTER_STATS.md`: the people → 3. `KNOWLEDGE.md` and `FATE.md`: who may know what → 4. `TECHNIQUES.md` and `SWORD_PATH.md`: what may be used → 5. `TIMELINE.md` and `WORLD_STATE.md`: where things stand → 6. `ADAPTATION_LOG.md` and `BUTTERFLY_EFFECTS.md`: the bends in play and the ripples owed. `MARRIAGE.md` and `FAMILY_HISTORY.md` whenever Qingyue or Yuan's past is on the page. Then `python3 tools/brief.py`.

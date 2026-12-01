@@ -11,12 +11,13 @@
 | *Ni Tian Xie Shen*, Ch.37 | W-01 | read, verified | the 54 entrances and natural counts (C010, C011); the tablet and Yun Che's vow (C017, C018) |
 | *Ni Tian Xie Shen*, Ch.38 | W-01 | read, verified | Chu Yueli at Sky 7 (C012); the needles (C013); the Villa's suppression (C014); Yuanba (C015); the departure (C016) |
 | *Ni Tian Xie Shen*, Ch.214 | W-01 | read, verified | Qingyue's true cultivation at the marriage (C009) |
-| *Ni Tian Xie Shen*, Ch.1–36 | W-01 | **owed** | the wedding morning, Frozen Cloud, the Xiao Sect, the expulsion: read span by span before the chapters that use them (P-002) |
+| *Ni Tian Xie Shen*, Ch.1–6 | W-01 | **read** (English, Chinese Ch.2–3), 2026-12-01 | the wedding morning and the wedding (C019, C029–C031); `Sara/study/novel/READING_CH01-06.md` |
+| *Ni Tian Xie Shen*, Ch.7–36 | W-01 | **owed** | Frozen Cloud, the Xiao Sect, the expulsion: read span by span before the chapters that use them (P-002) |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
 | Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
 | Manhua | W-04 | **ch.1–4 viewed** | read with each novel span (OPEN-02) |
 | Donghua | W-05 | **ep.1 clips viewed** | full episode owed (P-005); read with each novel span (OPEN-02) |
-| The author's Yuan archive v1.7 | W-07 | read in full | the OC and the AU (O001–O026); `canon/SOURCE_ARCHIVE.md` |
+| The author's Yuan archive v1.7 | W-07 | **partly studied** (see §6) | the OC and the AU (O001–O035); `canon/SOURCE_ARCHIVE.md` |
 
 ## 2 · Source limits (declare, don't hide)
 
@@ -46,3 +47,46 @@ Each chapter's source span is read before the chapter is drafted, never after. F
 ## 4 · Provenance correction discipline
 
 Earlier claims from summaries need checking against the source (LESSONS A-series). Two copies of one text count as one source. Provisional means read through a secondary witness, not verified on the page. Keep the source and continuity attached to every claim. When a reading overturns a row, strike it in place with the date (`CANON.md` §7).
+
+## 5 · Canon findings by topic (cited through the archive or read directly)
+
+| Topic | Chapters | Finding | Used in |
+|---|---|---|---|
+| Frozen Cloud and marriage | 32 | the arts need restraint and abstinence; marriage is not forbidden | MARRIAGE §2, CHU_YUELI |
+| Vital Yin and Frozen End | 382 | Feng Qianhui: finish Frozen End before consummation, or the loss of vital Yin bottlenecks her Ice path | MARRIAGE §7, O022 |
+| Dragon God's Virgin Seed | 193 | one per lifetime; Yun Che's carries Dragon God inheritance; not Yuan's origin | MARRIAGE §3 |
+| Nine Profound Exquisite Body | 226 | her partner's dantian forms an Exquisite World at the union | MARRIAGE §7 |
+| 54 entrances | 37–38, 45–46 | all 54 open = Heavenly God's Spiritual Veins; Yun Che opens his own (45) and could without the Pearl (46) | MARRIAGE §4 |
+| Qingyue's real realm | 214 | True 10 at the wedding | CHARACTER_STATS |
+| The Will's intervention | 1930–1931 | time reversal, Azure Cloud life, pause, Artifact, karma in five years, six hundred cycles; the Will cannot control her; Situ Xuan was the bride she replaced | FATE §2–3, MINOR_CAST |
+| Heavenly Sword Villa | 218, 230, 232, 241, 278, 293–294 | swords as a way of life; the three Sky swords; forms versus Intent; Ling Jie's arts are his; Dragon Fault; the Sword Management Terrace | VILLA §1 |
+| Scarlet Flame True Dragon | 40–53 | the Flame Dragon of the Scarlet Dragon Mountain Range is the species of the Shen Blood Source | SHEN_FAMILY §2 |
+| Xiao Ying's history | 35–36 | infant exchange with Yun Qinghong; murdered refusing to tell | MINOR_CAST, XIAO_LIE |
+
+Rows not yet read directly (only through the archive's citations) are re-read before a chapter spends them.
+
+## 6 · Study status of the author's sources (W-31: study fully before summarising or deleting)
+
+| Source | Status |
+|---|---|
+| v1.7 project files 01, 02, 08, 09, 10, 12, 13, 16, 20–23, 25, 26, 29, 30 | read |
+| v1.7 files 03–07, 11, 14, 15, 17–19, 24 | **not fully read** (17, 18, 24: headings only); owed before the files that draw on them are final |
+| v1.7 files 27, 28, 31–33 (original copies) | superseded by the revised copies (27R, 28R, 31R, 32R, 33R); 33R not yet read |
+| Current Story and Audit v1.7: 00, 27R, 28R, 31R, 32R, 34, 35, 36, 37 | read (36 and 37 partly) |
+| Update 38–40 | read |
+| v1.4, v1.5, v1.6 zips | **not yet downloaded**; earlier versions, superseded by v1.7, but owed a diff for anything dropped |
+| other "Hmm " files (WHOLE_PROSE_REASSESSMENT, README, story_systems, studio, visual_*, study_notes, the .py tools) | **unread**; likely another project; to classify |
+| XUAN_YUAN, TIMELINE, research-notes, THREE_CHAPTER_DRAMATIC_REBUILD | read; not ATG (the Senior Brother project) |
+| adaptation_talent_framework.zip | read; the generic framework |
+
+## 7 · Conflicts found inside the archive, and which side governs
+
+| Conflict | Files | Governs |
+|---|---|---|
+| Ch.38: Qingyue *identifies* Yuan as practitioner / *protects his identity* | 22 / 31R, 34 | 31R and 34 (22 names 31 as controlling) |
+| Departure at month end / in week 3 | 22, 26, 31R / O025 | O025 (author-approved) |
+| Fixed Dragon King and Dragon Emperor stages | 05, 25, 26, 38 | W-28: none (O032) |
+| Lingxi's "marry me" as play / as unretracted | 22 / W-29 | W-29 |
+| Hengliu written 横流 / 衡流 | 28 / 38 | 衡流 (the project's form) |
+| Needles in Yuan's treatment: none / optional guides | project D08 (Sara's) / 25 §9, 31R §5 | the archive: needles may guide; corrected W-31 |
+

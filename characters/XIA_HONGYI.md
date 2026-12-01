@@ -1,0 +1,43 @@
+# Xia Hongyi (夏弘义)
+
+**Owns: Xia Hongyi's full record: Qingyue's father, Yancheng's friend, the man who made the promise.**
+
+---
+
+## 1 · In the novel
+
+- Head of the Xia family of Floating Cloud City, a merchant family. Father of Qingyue and Yuanba. CANON (Ch.4–6; C022)
+- Promised Qingyue to Xiao Ying's son because Xiao Ying saved her as a newborn. CANON (Ch.2)
+- Not Qingyue's blood father: the Artifact's blood is Yue Wugou's and Yue Wuya's. He does not know. CANON (Ch.1930)
+
+## 2 · In this AU
+
+| Change | Cause | Label |
+|---|---|---|
+| Yancheng saved Qingyue from road raiders who attacked his carriage near the city | Yancheng was passing; the raiders wanted valuables and knew nothing of the child | USER (O007); WORKING (archive 27 §8) |
+| He and Yancheng were already friends before the rescue | the promise is between friends, made privately and sincerely | USER (O006, O007) |
+| The promise had a condition: *if the children grow up and accept it* | he would not own his daughter's future | WORKING (archive 21 §2, 27 §8) |
+| After Yancheng's death he kept caring for his friend's son | duty and affection | WORKING (archive 09 §8) |
+| In Ch.31 he confirms the promise was to Yancheng's son, then lets Qingyue's own choice decide | the promise is not ownership | WORKING (archive 34 §5) |
+
+## 3 · Wants and fears
+
+- **Wants:** his daughter happy and safe; his friend's son well; the Xia name respected.
+- **Fears:** Qingyue taken by a man like Kuangyun; Yuanba overlooked.
+
+## 4 · Voice
+
+A merchant's courtesy over a father's worry. Polite to everyone, careful with the powerful, unguarded only with his children.
+
+## 5 · Bonds
+
+| With | Bond |
+|---|---|
+| Xia Qingyue | father in every lived sense |
+| Xia Yuanba | father; proud of his strength, worried by his size |
+| Jiang Yuan | son-in-law; his dead friend's son |
+| Jiang Yancheng | friend; saviour of his daughter |
+
+## 6 · Forward
+
+The Artifact truth, if it ever reaches him, does not change that he raised her (archive 35 §5).

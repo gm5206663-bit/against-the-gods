@@ -46,9 +46,9 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 ### 2.3 Metal and Space affinity
 
 - **Source:** Nine-Tribulation Sword Heart Body (O004).
-- **At sixteen:** Metal is active in his sword work. Space is latent.
-- **In a scene:** a blade's edge holds better in his hands. Space shows nothing yet.
-- **Grows into:** Metal Intent; Space awakening at Tier 2 (*approved*).
+- **At sixteen:** both are inborn and active, the way Fire is active from his blood (O033). Metal shows in his sword work. Space shows in his sense of distance and position.
+- **In a scene:** a blade's edge holds better in his hands. He knows where everyone in a room stands without turning. His cut arrives exactly where he meant it, at the distance he meant. A gap in a guard looks wider to him than to others.
+- **Grows into:** Metal Intent and Space Intent, then their laws. Space grows with use; no tier unlocks it. Its far end is Myriad Swords' spatial cut (O010).
 
 ### 2.4 Weapon resonance
 
@@ -128,7 +128,7 @@ The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rise
 |---|---|---|---|---|
 | Cultivation | 54 entrances open; True 3 | Spirit–Sky | Emperor–Sovereign | Divine realms |
 | Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
-| Metal and Space | Metal active; Space latent | Space awakens (*approved*) | Both at Intent | Both at law |
+| Metal and Space | both active: Metal in the edge, Space in distance and position (O033) | both deepen with use | Both at Intent | Both at law |
 | Weapon resonance | all weapons answer; Hengliu used | many blades | command of many blades | weapons answer his will |
 | Fire | broad resistance; easy Fire arts | Scarlet Flame fire | Fire Intent | Fire laws |
 | Dragon physique | seven manifestations, initial | manifestations grow | open (O032) | open (O032) |

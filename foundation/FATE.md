@@ -1,0 +1,80 @@
+# FATE — the Ancestral Will, the Artifact of Fate and the Chain in this AU
+
+**Owns: what the Will did in canon, in order; what the Artifact and the Chain are; how Yancheng, Yuan and the marriage sit inside the restored history; how Yuan changes Yun Che's fate; what the Will knows; and what the young characters know at month end.**
+
+Lingxi's two layers are in `characters/XIAO_LINGXI.md`; Qingyue's construction in `characters/XIA_QINGYUE.md`; the Talent's reach in `TALENT.md`. Source: archive v1.7 files 17, 18, 24, 32 (revised), 35; CANON Ch.1930–1931 (C024 and related rows).
+
+---
+
+## 1 · Three identities, never merged (CANON)
+
+| | Who | Note |
+|---|---|---|
+| The Ancestral God | the original being; the larger mission | absent from arc 1 |
+| The Ancestral Will | the incomplete will carried in Lingxi's line | wakes through her grief |
+| Xiao Lingxi | the thousandth incarnation; her own current-life will | refuses to be merged; insists on saving Little Che |
+
+## 2 · The canon intervention, in order (Ch.1930)
+
+1. Xiao Che dies of Murdering Heart Powder before his wedding; Lingxi's grief wakes the Will.
+2. The Will cannot undo death, so it reverses the world's time to before he died.
+3. A Sacred Body of Nothingness needs one samsara cycle; the Mirror of Samsara is forced awake.
+4. Yun Che lives the Azure Cloud life (about twenty-four years; real, not a dream).
+5. The rest of the world's time is paused. The Will creates the Artifact of Fate, rationalises her existence, and corrects the karma; Floating Cloud City is small enough to fit inside five years.
+6. Yun Che returns to Xiao Che's body; Azure Cloud's time is reversed; the world restarts.
+7. Cost: six hundred samsara cycles.
+
+The original death is the cause that woke the Will. It does not happen again on the page.
+
+## 3 · The Artifact (CANON) and her place in this AU
+
+- Built from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy. Raised as Xia Hongyi's daughter; Frozen Cloud assigned as her sect.
+- Lingxi asked for her to replace Situ Xuan as Xiao Che's bride: talented, strong-willed, cool outside, soft inside, able to protect him until he can protect himself.
+- **The Will cannot control what she becomes.** This is the canon foundation of the divergence.
+
+**In this AU (USER, O007, O021, O034):** Yancheng's rescue, the conditional promise, the shared childhood, the love and the marriage to Yuan are real events in the one restored history. Not an illusion; not the Will's choice. The Will did shape the karma; the novel does not say how each encounter was reconciled, and this project does not invent a memory spell. The Will never selected Yuan. Qingyue did.
+
+## 4 · The Chain
+
+- A fate arrangement tying the Artifact to Yun Che: his extraordinary fortune is balanced by her misfortune, which can fall on what she values (siblings, sect, parents, children, land). CANON
+- It is not a marriage contract. The intended marriage was only the Will's route to keep her near him. CANON reading
+- In this AU it stays tied to Yun Che; marriage to Yuan neither erases it nor moves it onto Yuan. WORKING interpretation
+- Yuan is now one of the people she values most, so he is a possible route for her misfortune. INFERENCE from the canon list
+- Not a curse aura, not a schedule of disasters, not a command to love Yun Che. Every misfortune needs a real cause on the page.
+
+## 5 · How Yuan changes Yun Che's fate (shown through causes, never declared)
+
+| | Change |
+|---|---|
+| A | Yun Che wakes into a house with a real brother who can act, investigate, bargain, protect and fight. Not his guardian |
+| B | Qingyue is his sister-in-law, not his wife; any help she gives him is her own choice |
+| C | Yuan, not Yun Che, opens her 33 entrances; Yun Che still opens his own (Ch.45) by his own means |
+| D | The Xiao crisis has another participant with his own stakes and limits; Yun Che's retaliation stays his |
+| E | The Chain works through a different web of people she values |
+| F | Yuan changes what people attempt, trust, risk and hide, not just outcomes |
+
+Lingxi: the bond between her and Xiao Che grows without an engagement in the way (W-29); her Ch.30 turn is in `characters/XIAO_LINGXI.md` §3.
+
+## 6 · The Talent and fate (USER)
+
+The Adaptation Talent is part of Yuan's whole existence and ultimately reaches fate, luck, causality and time; future Yuan surpasses the Ancestral God (O003). It is not a switchable shield. Two limits at sixteen:
+
+- **Integrated is not omniscient.** He is not told a setback came from the Chain.
+- **Ultimate scope is not early mastery.** He does not consciously command it now.
+
+When a Chain event reaches him, write the real cause, what he wants, how his whole existence meets it, and the result. "Luck cannot be made from nothing" describes the Will's present state, not Yuan's ceiling.
+
+## 7 · What the Will knows (O021)
+
+Knows: its intervention, the Artifact, the intended link, the balance. Cannot control the Artifact's future. **Not established, so not written:** that it watches events, watches Yuan, understands the Talent, or revises its plan. Whether it ever notices the divergence stays open until a scene earns it.
+
+## 8 · When Qingyue leaves (third week, O025)
+
+| Who | Knows |
+|---|---|
+| Yun Che | both lives' memories; not the Will's explanation |
+| Yuan, Qingyue | nothing of the Artifact or the Chain |
+| Lingxi | nothing; the Will is asleep in her |
+| Everyone | the changed family, the changed marriage, the changed crisis: visible, unexplained |
+
+The Abyss-scale mission is a separate layer; Yuan's future need not oppose it.

@@ -1,0 +1,70 @@
+# Xiao Lingxi (萧泠汐)
+
+**Owns: Lingxi's full record: the girl, the Ancestral God's last incarnation, her bond with Xiao Che and with Yuan, and her turn at Chapter 30.**
+
+---
+
+## 1 · In the novel
+
+- Xiao Lie's daughter; Xiao Che's "little aunt" by generation, though at fifteen she is a year younger than him (Elementary 6). Beautiful, bright, stubborn for the people she loves. CANON (Ch.2–3; C030)
+- Cooks Xiao Che's wedding-morning porridge in good faith; the powder was put in after. CANON (Ch.1; Ch.1930)
+- Teases him before the wedding: "marry me" in Ch.3 is play inside a close bond. CANON (Ch.3)
+- Framed for stealing Profound Opening Powder; sentenced to fifteen years in Reflection Gorge; Xiao Lie goes with her. CANON (Ch.32)
+- The one-thousandth and final incarnation of the Ancestral God. Her grief at Xiao Che's death woke the Ancestral Will; her current self refused to merge and lose her love for him, and commanded: save Little Che. CANON (Ch.1928–1931)
+
+## 2 · In this AU
+
+| Change | Cause | Label |
+|---|---|---|
+| Yuan has lived in her house since he was four | Xiao Lie adopted him | USER (O001) |
+| **She and Xiao Che are closer than in canon** | he is engaged to no one; only *aunt* stands between them | USER (W-29) |
+| "Marry me" is said half in earnest and not taken back | the same cause | USER (W-29); Chapter 02 |
+| Her bond with Yuan is family and **open** | they grew up together; nothing is forbidden or forced | USER (O035) |
+| She dressed the groom (Yuan) and cried over it | he is her family too | Chapter 02 |
+| She fears the porridge did it; Yuan shields her from her own fear | Xiao Che collapsed after eating it | Chapter 01 |
+
+**What does not change:** her innocence about the powder, her love for Xiao Che as the centre of her life, the frame-up, the sentence, her metaphysical layer.
+
+## 3 · The Chapter 30 turn (SARA, delegated, W-31)
+
+The author said to write it naturally. The decision:
+
+1. **In public** she refuses the clan's verdict, not the fact. When Xiao Lie cannot swear on Xiao Ying's honour, she says Che is her family and nobody's blood test changes that. She does not cry in front of the elders.
+2. **Understanding arrives as he walks to the gate.** Not her nephew means the one word between them is gone. She does not say so in front of the clan; it would hand Yulong a second weapon.
+3. **She says it once, at the gate, to him alone.** She calls back the door promise from Chapter 02 in words only he understands. She does not use the title *aunt* again.
+4. **Yuan sees it.** He is her family and Che's brother. He keeps her secret, does not tease her about it, and lets it be theirs. Whether anything more ever grows between Yuan and her stays open (O035).
+5. **The frame-up and the sentence come the same day** (Ch.31–32). The understanding goes into Reflection Gorge with her.
+
+## 4 · Wants and fears
+
+- **Wants:** Xiao Che alive and happy; the house whole; Xiao Lie safe.
+- **Fears:** that her porridge killed him; being parted from Che; the house breaking.
+
+## 5 · Voice
+
+Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fierce, not tearful, when someone she loves is attacked. With Yuan: sisterly bossiness, fixing his collar, scolding him for not eating.
+
+## 6 · Knows / does not know
+
+| | Wedding morning | When Qingyue leaves (week 3) |
+|---|---|---|
+| Knows | she made the porridge; Che collapsed | Che is not Xiao Ying's son; she was framed; fifteen years |
+| Does not know | Xiao Yang tampered with it; the reversed death; the Will inside her | Yun Che stabbed Yulong; the Will |
+
+## 7 · Bonds
+
+| With | Bond |
+|---|---|
+| Xiao Che / Yun Che | the centre of her heart; after Ch.30, free of the word *aunt* |
+| Jiang Yuan | family since she was small; open (O035); he means to free her from the Gorge |
+| Xiao Lie | adopted father; goes into the Gorge with her |
+| Xia Qingyue | family by marriage; Qingyue asks Chu Yueli to keep her from the Xiao Sect |
+| Xiao Kuangyun | predator; wants her taken to the Xiao Sect (Ch.32) |
+
+## 8 · Layers that must stay separate
+
+The girl's will, the Ancestral Will, and the Ancestral God are three things (archive 17, 35 §2). The girl's will is the strongest in her; the Will cannot defy it (Ch.1931). Nothing in arc 1 shows the Will.
+
+## 9 · Forward
+
+Reflection Gorge; Yuan's promise to free her and Xiao Lie; the Will awake in a different world from the one it planned.

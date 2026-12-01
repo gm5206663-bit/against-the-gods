@@ -14,7 +14,7 @@ those are records of a moment and are never rewritten)
            (private, absent from a public clone) are skipped
   STALE    a line that names a RESOLVED OPEN-NN must not call it awaiting,
            pending, blocking, unplaced or "until … resolves" (G1, G3)
-  INDEX    every file in foundation/ is named in foundation/FOUNDATION.md, and
+  INDEX    every file in foundation/ is named in foundation/FOUNDATION.md, every file in characters/ in characters/README.md, and
            every file in canon/ is named in CANON.md (one index per folder)
 
 Usage: python3 tools/coherence_check.py [--quiet]
@@ -26,7 +26,7 @@ sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(_
 import _common as C  # noqa: E402
 
 RECORDS = {"HISTORY.md", "LESSONS.md", "OPEN.md"}
-LIVING = ["", "foundation", "canon", "chapters"]
+LIVING = ["", "foundation", "canon", "characters", "chapters"]
 DATED = re.compile(r"\d{4}-\d{2}-\d{2}")
 PATH = re.compile(r"`([A-Za-z0-9_./-]+\.(?:md|py|json|sha256))`")
 STALE_WORDS = re.compile(
@@ -86,7 +86,7 @@ def run():
         rep.ok(f"STALE: no living doc treats a resolved question as open ({len(resolved)} resolved)")
 
     ibad = 0
-    for folder, index in (("foundation", "foundation/FOUNDATION.md"), ("canon", "CANON.md")):
+    for folder, index in (("foundation", "foundation/FOUNDATION.md"), ("canon", "CANON.md"), ("characters", "characters/README.md")):
         idx = C.read(index)
         if not idx or not (root / folder).is_dir():
             continue
@@ -95,7 +95,7 @@ def run():
                 rep.bad(f"INDEX: {index} does not name {folder}/{p.name}")
                 ibad += 1
     if not ibad:
-        rep.ok("INDEX: every foundation/ and canon/ file is named in its folder index")
+        rep.ok("INDEX: every foundation/, canon/ and characters/ file is named in its folder index")
 
     # TALENT: the Talent's current tier must match Yuan's realm in STATUS (TALENT.md Part III, law G1)
     tiers = {1: ("Elementary", "Nascent", "True"), 2: ("Spirit", "Earth", "Sky"),

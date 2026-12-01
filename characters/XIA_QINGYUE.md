@@ -1,0 +1,83 @@
+# Xia Qingyue (夏倾月)
+
+**Owns: Qingyue's full record: canon, AU changes, her love for Yuan and her own choice, cultivation, knowledge and bonds.**
+
+---
+
+## 1 · In the novel
+
+- Raised in Floating Cloud City as Xia Hongyi's daughter, elder sister of Xia Yuanba. CANON (Ch.1–6)
+- The city's first beauty and first talent. Publicly Elementary Profound level 10 at sixteen; in truth True Profound level 10, hidden. CANON (Ch.1; Ch.214)
+- 21 Profound Entrances open from birth: extraordinary in the Blue Wind Empire. CANON (Ch.37)
+- Joined Frozen Cloud Immortal Palace at twelve under Chu Yueli; stayed in the city until sixteen to keep the marriage promise. Frozen Cloud arts demand restraint and abstinence, but the sect does not forbid marriage. CANON (Ch.32)
+- Married Xiao Che because Xiao Ying saved her as a newborn. Chu Yueli called the motive kindness and commitment, not passion. CANON (Ch.2, Ch.32)
+- Nine Profound Exquisite Body; Heart of Snow Glazed Glass. Feng Qianhui later warns she must finish the Frozen End Divine Arts before giving up her vital Yin. CANON (Ch.226, Ch.382; archive 25)
+- Revealed at the end as the Artifact of Fate: made by the Ancestral Will from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy, meant to marry and protect Yun Che and to carry the misfortune that balances his fortune. The Will says it cannot control what she becomes. CANON (Ch.1930–1931)
+- Cool on the outside, soft underneath, very strong-willed: this is the temperament Lingxi asked the Will for. CANON (Ch.1930)
+
+## 2 · In this AU
+
+| Change | Cause | Label |
+|---|---|---|
+| Jiang Yancheng, not Xiao Ying, saved her from road raiders as a newborn | Yancheng was near the city when the Xia carriage was attacked | USER (O007); WORKING (archive 27 §8) |
+| Xia Hongyi promised her to Yancheng's son, *if the children grow up and accept it* | gratitude between friends | USER (O007) |
+| She grew up knowing Yuan: visits, family meals, the same small city | the two fathers were friends; after Yancheng's death Hongyi kept caring for his friend's son | WORKING (archive 21 §3–5) |
+| **She loves Yuan before the wedding, and she married him because she wanted to** | twelve years of shared life and her own choice | **USER (O034, W-31)** |
+| She waited in the city from twelve to sixteen for Yuan, not to repay a debt | the same canon chronology, a different reason | USER (O008, O034) |
+| Yuan opens her other 33 entrances after the wedding, not Yun Che | he is her husband and has done it to his own 54 | USER (O019) |
+| She stays a Frozen Cloud disciple; Yuan goes to Heavenly Sword Villa | the sects do not merge | USER (O012, O020) |
+| She is still the Artifact of Fate; she does not know it | the Will's construction is unchanged; her life inside it is different | WORKING (archive 32, 35) |
+| Xiao Che is her brother-in-law, never her husband | Yuan is the groom | USER (O011) |
+
+**What does not change:** her talent, her cold face, her pride, her hidden True 10, her 21 natural entrances, her master, her sect's rules, her origin.
+
+## 3 · Her love and her choice (O034)
+
+Yuan loved her through all their years; that is his side (O008). Her side is just as real and is her own:
+
+- **Why she wants him.** He is the one person in the city who never treated her as a prize or a jewel to stand beside. He matches her: talent for talent, will for will. He says what he wants straight out, and she has never had to guess with him. He looks at her strength first. She likes that he is not afraid of her.
+- **How it shows.** Not in words in public. She shows it by decisions: she stayed in Floating Cloud City four years when Frozen Cloud wanted her; she put her hand in his when the whole city was watching; she speaks for the marriage herself when Yulong attacks it (Ch.31). In private she is direct, teasing back, and possessive in her own quiet way.
+- **What she will not do.** She will not give up her path to prove her love, and she will not let anyone, Yuan included, decide her road for her.
+- **Her reasons are not:** obedience to her father, gratitude for Yancheng, or a shield against Yulong and Kuangyun.
+
+## 4 · Wants and fears (wedding morning)
+
+- **Wants:** Yuan; the Frozen Cloud path; to stay strong enough that no one can take either from her.
+- **Fears:** being made someone's possession: by a sect, by Kuangyun's kind of man, by fate. Losing her freedom to a rule.
+- **Hidden:** her True 10. She lets the city believe Elementary 10.
+
+## 5 · Voice
+
+Few words, exact ones. Statements, rarely questions. Cold to the city, dry with Yuan: she teases flatly and lets him catch it. She does not explain herself. Under strain her voice gets quieter, not louder. Body: still, upright, eyes that measure. With Yuan alone: closer, warmer, sometimes the first to reach.
+
+## 6 · Knows / does not know
+
+| | Wedding morning | When Qingyue leaves (week 3) |
+|---|---|---|
+| Knows | Yuan loves her; she chose him; her true realm; her sect's rule; Xiao Che collapsed | Yuan opened her 54; the Xiao Clan crisis; Xiao Lie and Lingxi are confined; she leaves as his wife |
+| Does not know | the poisoner; Yun Che's return; she is the Artifact; the Chain | the same; Yun Che's attack on Yulong |
+
+## 7 · Bonds
+
+| With | Bond | Notes |
+|---|---|---|
+| Jiang Yuan | wife, by her choice; in love before the wedding | serious, physically affectionate, committed across distance (archive 39); see `foundation/MARRIAGE.md` |
+| Xia Hongyi | daughter | he is her father in every lived sense; her origin does not change that |
+| Xia Yuanba | elder sister | protective; he adores her |
+| Chu Yueli | disciple | Chu protects her own disciple; Qingyue asks her to protect Lingxi (Ch.32) |
+| Xiao Che / Yun Che | sister-in-law | new bond; built from family position and her own judgment, not the canon marriage |
+| Xiao Lingxi | family by marriage | she asks Chu to stop Lingxi being taken to the Xiao Sect (Ch.32) |
+| Xiao Lie | grandfather by marriage | respect |
+| Xiao Yulong, Xiao Kuangyun | contempt | they want her as a prize; she refuses them in her own voice (Ch.31) |
+
+## 8 · Arc 1
+
+- **Wedding day (Ch.1–6):** dressed with the phoenix coronet; three bows; the city watching. Learns of Xiao Che's collapse through the wedding arrangements; concern for Yuan's family. Marries Yuan by choice.
+- **Wedding night (Ch.8):** non-explicit closeness; first paired circulation; Yuan True 3 → 4. Her vital Yin stays intact (O022).
+- **Days 2–4:** consents to the treatment; Yuan opens her 33 closed entrances; all 54 open by day 4. Heavenly God's Spiritual Veins.
+- **Ch.30–32:** speaks for the marriage herself; asks Chu Yueli to protect Lingxi.
+- **Third week (Ch.37–38; O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); reaches Spirit 1; leaves with Chu as Yuan's wife. They agree on letters and family channels.
+
+## 9 · Forward
+
+Frozen Cloud Asgard and her rise; the long-distance marriage; the Frozen End Divine Arts and the later one-time exchange (O022); the Chain's misfortune reaching the people she values, which now includes Yuan (WORKING, archive 35 §7); the Artifact truth, revealed far later.

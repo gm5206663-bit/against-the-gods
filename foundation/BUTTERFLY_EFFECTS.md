@@ -1,0 +1,64 @@
+# BUTTERFLY_EFFECTS — every ripple Yuan causes, and whether the page has carried it
+
+**Owns: the ripples: for each change Yuan's existence makes, who it reaches, what it changes in them, and where the page has shown it or still owes it.** Read before every chapter; update after every chapter. A ripple created and never carried is a failure equal to a broken rule.
+
+`ADAPTATION_LOG.md` owns the divergences themselves (D01–D13: what changed from canon and why). This file owns their consequences downstream. Source method: archive v1.7 file 16 §1, §15; O031 (ripples).
+
+---
+
+## 1 · Method
+
+For each event, sort it:
+
+| Kind | Meaning | What to write |
+|---|---|---|
+| **kept** | its independent cause still exists | it happens; check who is now present |
+| **re-caused** | the event stays, the cause changes | write the new cause; drop the old motive |
+| **removed** | its cause is gone | it does not happen; nothing replaces it by default |
+| **new** | Yuan's existence creates it | write it with a cause |
+| **open** | can go more than one way | decide when the page reaches it |
+
+After every major event record: witnesses; what each person knows, suspects or misreads; which family or sect hears; evidence left; debts, injuries, promises, suspicions; canon events now impossible, delayed or altered; whether the Talent touched it and whether anyone noticed.
+
+## 2 · The ledger
+
+Status: **carried** (shown on the page, chapter cited) · **owed** (must be shown by the chapter named) · **standing** (true in the background; show when relevant).
+
+| # | Cause | Ripple | Reaches | Kind | Status |
+|---|---|---|---|---|---|
+| B-01 | D01 Yancheng rescues Qingyue | Xiao Ying never saved her; the Xia house owes the Jiang name, not the Xiao | Hongyi, Xiao Lie, the city | re-caused | standing; Ch.31 owed |
+| B-02 | D02 conditional promise | Qingyue grew up free to refuse; her yes is a choice the city half-knows about | Qingyue, Yuan, Hongyi | new | carried (Ch.01 Prettier, Marry Me?) |
+| B-03 | D03 Yuan in Xiao Lie's house | Xiao Che is not alone; mockery of him is weighed against a brother with a sword | Xiao Che, the clan's young men | new | carried (Ch.01 Situ); standing |
+| B-04 | D04 Yuan is the groom | the city sees a genius marrying a genius: envy and calculation, not pity; "jewel and trash" lines are dead | the procession crowd, guests | re-caused | carried (Ch.01); owed in Ch.02 procession |
+| B-05 | D04 | Xiao Che is unengaged (W-29); he and Lingxi are closer; canon lines that make him the groom are dead | Xiao Che, Lingxi | removed + new | carried (Ch.01 Situ, Mule); standing |
+| B-06 | D05 poison aimed at Yuan through Xiao Che | Yulong does not attack Yuan openly; a living brother becomes a handle | Yulong, Yang, Yuan | re-caused | carried (Ch.01 Pathetic) |
+| B-07 | D05 | Lingxi's guilt over the porridge without responsibility; Yuan's suspicion of who touched it after her | Lingxi, Yuan | kept + new | carried (Ch.01 Powder); evidence trail owed by Ch.30 |
+| B-08 | D06 collapse, not death, in the restored day | Situ examines a boy who should be dead; the household's fear is for a living patient | Situ, Xiao Lie, Lingxi | re-caused | carried (Ch.01 Situ) |
+| B-09 | Yuan at the wedding while Che lies collapsed | the groom is torn between the procession and his brother; who told him, when, and what he chose | Yuan, Qingyue | new | carried (Ch.01); refine in split Ch.02 |
+| B-10 | Yun Che wakes into a house with a brother | his first days include someone who notices the change in him; he must decide how much to hide from Yuan | Yun Che, Yuan | new | owed (first meeting after waking) |
+| B-11 | Yun Che's new self vs Qingyue | she is his sister-in-law; no rival-groom tension; his sharp tongue meets a woman who owes him nothing | Yun Che, Qingyue | re-caused | owed (first family meal) |
+| B-12 | the Artifact replaced Situ Xuan (Ch.1930) and married Yuan | Situ Xuan's present life is unknown; not invented until needed | (none yet) | open | standing |
+| B-13 | D08 Yuan opens her 54 | Chu Yueli's question "who did this" has a different answer; Yun Che keeps his own Ch.45 | Chu Yueli, Yun Che | re-caused | owed (Ch.38 equivalent) |
+| B-14 | D09 True 3→6, Spirit 1 | both are stronger than canon expects at departure; observers who measure (Chu Yueli) see it | Chu Yueli, the Villa | new | owed |
+| B-15 | D10 Villa disciple married to Frozen Cloud talent | each sect weighs the other's spouse; Chu Yueli's view of Yuan is shaded by the Villa's suppression | Chu Yueli, Gu Yunting | new | standing |
+| B-16 | Yuan's Jiang birth never hidden | the Ch.30 parentage reveal can only wound Xiao Che; the elders' anger cannot reach Yuan | Xiao elders, Yulong | re-caused | owed (Ch.30) |
+| B-17 | Ch.30 "not your nephew" | Lingxi's word *aunt* goes; she tells Che once at the gate (XIAO_LINGXI §3) | Lingxi, Che, Yuan | new | owed (Ch.30) |
+| B-18 | Ch.31 promise argument | Yulong cannot use Xiao Ying's rescue; attacks the Jiang promise instead; Qingyue claims it herself | Yulong, Qingyue, Hongyi, Kuangyun | re-caused | owed (Ch.31) |
+| B-19 | Ch.32 frame-up | Yuan present and ready; Xiao Lie stops him; Chu Yueli's legal point still ends it | Yuan, Xiao Lie, Chu Yueli | kept + new | owed (Ch.32) |
+| B-20 | Ch.34 Yun Che stabs Yulong | his act, his choice; Yuan learns afterward and judges it himself | Yun Che, Yuan | kept | owed |
+| B-21 | D12 Shen faction believes Yuan dead | every visible Dragon Aura or Scarlet Flame is a risk of recognition | Shen Taicang's people | standing | standing |
+| B-22 | Qingyue's love for Yuan (O034) | the Chain's misfortune now has Yuan as a route (FATE §4) | Qingyue, Yuan | new | standing; never shown as a curse |
+| B-23 | Xia Yuanba's nine-tenths (Ch.1930) | unchanged cost; whether Yuan's medicine or Talent ever sees it is open | Yuanba | kept | open |
+| B-24 | Yuan's Space affinity active (O033) | his sword can carry space from the start in small ways; observers of a sword exchange may see something they cannot name | sparring partners, Gu Yunting | new | owed (first visible use) |
+
+## 3 · Removed for good (do not write)
+
+- "Number one jewel marries number one trash" as said of this wedding.
+- Xiao Ying as Qingyue's saviour; the Ch.31 argument built on it (D07).
+- Xiao Che as groom, fiancé, or the man whose wife was taken.
+- The Sky Poison Pearl in Qingyue's treatment.
+- Any line in which Qingyue married from obedience, gratitude or as a shield (O034).
+
+## 4 · Rule
+
+Every chapter footer lists the B-rows it carried. A row that stays **owed** past its named chapter is a defect and goes into PROBLEMS.md.

@@ -1,0 +1,35 @@
+# Xiao Yulong (萧玉龙) and Xiao Yang (萧阳)
+
+**Owns: the poisoner and his hand: who they are, the changed motive, what they know.**
+
+---
+
+## 1 · In the novel
+
+- **Xiao Yulong:** twenty, Nascent 3; son of Clan Head Xiao Yunhai; the clan's heir in waiting. Warm and cultured in public, cold in private. Desired Qingyue from first sight; paid for the Murdering Heart Powder. CANON (Ch.3; C029)
+- **Xiao Yang:** nineteen, Elementary 9; the Second Elder's youngest grandson; Yulong's shadow; put the powder in the porridge. CANON (Ch.3; C029)
+- Yulong exposes Xiao Che's birth (Ch.30), argues the marriage should be undone (Ch.31), plots with Kuangyun to frame Lingxi (Ch.32–33). Yun Che stabs his dantian (Ch.34). CANON
+
+## 2 · In this AU
+
+| Change | Cause | Label |
+|---|---|---|
+| He poisons Xiao Che **to wound Yuan** | Yuan married the woman Yulong wanted, has his own sword and a Villa invitation; Yulong will not face him openly while Yuan is ready and surrounded | USER (O011, O018); WORKING (archive 23 §2) |
+| After the poison fails he waits: a living brother is a handle on Yuan | the Chapter 01 change of plan | Chapter 01 |
+| In Ch.31 he cannot use Xiao Ying's rescue; he attacks the old Jiang–Xia promise instead: a promise made over infants, a dead father, an adopted son, a sect path that "forbids" marriage | the canon argument no longer works | WORKING (archive 34 §5) |
+| His aim in Ch.31 is to make Qingyue renounce the document so Kuangyun can press his suit | he serves Kuangyun to rise | WORKING (archive 34 §5) |
+
+## 3 · What they know
+
+| | Knows | Does not know |
+|---|---|---|
+| Yulong | he ordered it; the intended result | why it failed; the Pearl; the Will; that Che and Yuan suspect Yang |
+| Xiao Yang | his own act and who ordered it | why Che lived |
+
+## 4 · The case against them
+
+Evidence comes in layers (archive 23 §5, 36 §7): the porridge's route; Yun Che naming the powder (the poison, not the man); who had access after Lingxi made it; Yang's account of his movements; any packet, witness or payment. Motive is not proof. At month end the chain from Yang to Yulong is suspected, not proven. Yun Che's stab is not the case's resolution.
+
+## 5 · Voice
+
+Yulong: flawless manners, a mild voice, slaps instead of shouting. Yang: deferential up, contemptuous down, quick to scheme when frightened.

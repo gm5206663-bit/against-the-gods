@@ -1,0 +1,36 @@
+# Shen Ruyan (沈如烟)
+
+**Owns: Yuan's mother: her line, her arts, her choice, her death.** All AU.
+
+---
+
+## 1 · Who she was
+
+| Field | Record | Label |
+|---|---|---|
+| Name | Shen Ruyan (沈如烟) | USER (O006, name approved) |
+| Family | daughter of Shen Wenyuan, patriarch of the Shen; younger sister of Shen Ziming | WORKING (archive 27 §4) |
+| Line | one of the strongest living bearers of the Shen Scarlet Flame Dragon inheritance | WORKING (archive 27 §3) |
+| Cultivation | human Fire-Attribute cultivator; Earth Profound 2 at death | USER (O006); WORKING (archive 27 §6) |
+| Character | intelligent, self-directed, strong-willed; knew the inheritance better than most of her generation and refused the faction's claim on her marriage and child | USER (O006); WORKING |
+
+## 2 · Her arts (WORKING, archive 27 §6)
+
+| Art | Type | What it does |
+|---|---|---|
+| Scarlet Scale Profound Art (赤鳞玄诀) | family cultivation method | runs Fire Profound Energy through the meridians and uses the dragon nature to harden the body |
+| Scarlet Scale Guard (赤鳞护身) | defensive skill | overlapping scale-shaped layers of Fire energy close to the body; not literal scales |
+| Coiling Dragon Flame (盘龙焰) | attack / covering skill | a curling stream of Fire that forces a foe to move and covers a retreat; cannot hold a stronger cultivator |
+| Scarlet Dragon Veil (赤龙隐幕) | last art | spends her remaining dragon vitality to lay a thin hidden shell that masks heat and Dragon Aura; it hid Yuan under the stone shelf and cost her life |
+
+## 3 · Her love
+
+Ordinary parental warmth and a fierce will that her son grow up owned by no one. She accepted Hongyi's promise as a bond of trust, never as a command over the children.
+
+## 4 · Death
+
+At Ashen Pine Ravine she put Yuan in the hollow beneath a fallen stone shelf, laid the Veil over him, and drew the pursuers away with Coiling Dragon Flame. She was struck as the formation collapsed and died within moments of Yancheng. See `foundation/FAMILY_HISTORY.md` §5.
+
+## 5 · What Yuan keeps of her
+
+A red light around him, her voice, the smell of hot stone (fragments, not a story). Her family's name. The blood, in him complete and pure (O005); in her a strong but ordinary expression of the line.

@@ -704,6 +704,39 @@
    "ruling": "author: USER-CONFIRMED (2026-12-01, W-28)",
    "witness": "W-07",
    "note": "Replaces the deleted Dragon King → Dragon Emperor stage path (O005 note)."
+  },
+  {
+   "id": "O033",
+   "claim": "Space is an inborn affinity of the Sword Heart Body, active from birth the same way Fire is active from the bloodline. It works now in his sense of distance and position and in how his cuts arrive. It grows with use; there is no fixed tier at which it awakens.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/NATURAL_TALENTS.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-31: 'like fire affinity')",
+   "witness": "W-07",
+   "note": "Replaces the W-27 design line 'Space awakens at Tier 2'."
+  },
+  {
+   "id": "O034",
+   "claim": "Yuan and Qingyue already love each other before the wedding. The marriage is not the start of their love. Qingyue married Yuan because she wanted to: not from obedience to Xia Hongyi, not from gratitude for Yancheng's rescue, and not as a shield against Xiao Yulong or Xiao Kuangyun.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/MARRIAGE.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-31; archive files 21 and 39)",
+   "witness": "W-07",
+   "note": "Strengthens O008. Her own way of showing it stays hers (cool outside, decisive inside)."
+  },
+  {
+   "id": "O035",
+   "claim": "Yuan and Xiao Lingxi grew up in the same house from his fourth year. She is family to him and he to her. Their bond is open: no direction is forbidden in advance and none is forced. It grows from their shared life and each one's will. Her love for Xiao Che stays her own and stays central to her.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "characters/XIAO_LINGXI.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-31, pointing to archive files 09 §6 and 20 §7)",
+   "witness": "W-07",
+   "note": "With W-29: Xiao Che is engaged to no one, so he and Lingxi are closer."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

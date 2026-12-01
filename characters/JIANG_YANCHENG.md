@@ -1,0 +1,43 @@
+# Jiang Yancheng (江延成)
+
+**Owns: Yuan's father: his life, his sword, his friends, his death.** All of this is AU; nothing about him is in the novel.
+
+---
+
+## 1 · Who he was
+
+| Field | Record | Label |
+|---|---|---|
+| Name | Jiang Yancheng (江延成) | USER (O006, name approved) |
+| Family | the Jiang family: modest, respected Blue Wind cultivators with a sword tradition; no hidden treasure, no great clan behind them | WORKING (archive 27 §2) |
+| Sect | Heavenly Sword Villa, entered young on sword talent; a respected swordsman, trusted with serious work and with teaching basics; not an elder, never near the sacred swords | USER (O006); WORKING (archive 28 §1) |
+| Realm at death | Earth Profound 4; about thirty-five | WORKING (archive 27 §7) |
+| Friends | Xiao Lie; Xia Hongyi; Gu Yunting trained alongside him | USER; WORKING (archive 30 §1) |
+| Wife | Shen Ruyan, chosen against her family's faction | USER (O006) |
+
+## 2 · His sword
+
+- **Returning Current Profound Art (回川玄诀):** keeps Profound Energy returning steadily through the arms and sword hand. A swordsman's cultivation method, not a law that bends any attack.
+- **Returning Current Sword Intent (回川剑意):** keeps his sword line whole through every change of angle and contact. Not water power.
+- **The principle:** test the opponent, turn their blade off its strongest line, step outside it, return along the line they opened, then finish with everything gathered. Strong against heavy direct attackers; weak against several angles at once or a foe who will not commit.
+- **Five Returning Forms (五回剑式):** Opening Current (启流), Backwash (回涌), Divided River (分川), Cut the Shoal (断汊), Return to the Deep (归渊). Linked in one exchange they are **Five Returns, One Severing (五回一断)**, his strongest stroke.
+- **Sword Mind:** firm and tested, not perfected.
+- **Hengliu Sword (衡流剑):** forged for him by Qiu Shouyi after his old sword kept breaking at the end of the Severing; paid for with years of Villa service. Full record: `foundation/SWORD_PATH.md`.
+
+All WORKING (archive 28).
+
+## 3 · Character
+
+Steady, patient, dry humour; a man who reads people the way he reads blades. Loyal to friends to the point of risk. He would not hand his wife and son to anyone, and said so.
+
+## 4 · The rescue of Qingyue
+
+Passing near Floating Cloud City, he drove off road raiders attacking the Xia carriage and carried the newborn out. Hongyi's promise followed, between friends, on the condition that the children accept it (USER O007; WORKING archive 27 §8).
+
+## 5 · Death at Ashen Pine Ravine (Yuan aged four)
+
+He chose the road because it led toward Xiao Lie. Shen Taicang's force and Shen Yushen's Five-Ember Locking Formation caught them. He broke two of the five positions; Taicang's palm cracked Hengliu along the spine while Yancheng turned an attack away from Ruyan with Backwash; he died holding the breach. Full account: `foundation/FAMILY_HISTORY.md` §5.
+
+## 6 · What he left Yuan
+
+Hengliu; the sword case; written notes on the Five Returning Forms; the friendships with Xiao Lie, Xia Hongyi and Gu Yunting; the promise; the Villa's memory of his name. Not his soul, not a sealed spirit.
