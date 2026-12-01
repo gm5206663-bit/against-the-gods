@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — The mark on her neck (Sara, forty-first pass)
+
+- **The author (W-50):** Yuan kisses his wife's neck and leaves a mark; he is bold and possessive.
+- **Chapter 04 (draft):** in Five Steps he kisses her neck high above the collar, on purpose ("Tomorrow he can look at that", aimed at Yulong); at dawn she could erase it with one thread of cold, he says "Leave it", and she does. Footer B11. ~200 words added (body now ~5.6k; the trim waits on the author's verdict).
+- **Carried to Chapter 05:** the house, Yulong, Chu Yueli and Xiao Lie see it, with consequences (`Sara/drafts/CH05_CARRY.md`). OC.md never-list line extended.
+
 ## 2026-12-01 — Chapters 01–02 re-accepted; the Dragon God's Trial decided (Sara, fortieth pass)
 
 - **The author (W-49):** "Accept" (Chapters 01–02, after the W-46 rewrite). `tools/accept.py` run for both; new hashes in `chapters/ACCEPTED.json`; STATUS ledger, REVISION record and SYNC markers updated. Ch.01–02 are protected again (W-33).

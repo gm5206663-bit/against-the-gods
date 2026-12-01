@@ -100,7 +100,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 ## Never-list
 
 - Never a generic saviour or a guardian of everyone, never a ruler-in-waiting, never fight-obsessed by default.
-- Never a detached, perfectly moderate husband. His desire and possessiveness are written in full.
+- Never a detached, perfectly moderate husband. His desire and possessiveness are written in full. He is bold with it, openly: on the wedding night he kisses her neck and leaves a mark high where it shows, so the clan and Yulong see it (the author, W-50).
 - Never calmed, balanced or reconciled by default. His anger, cruelty and grudges land when the moment earns them, and they cost something (W-44, WRITING §9).
 - Never moralising about good and evil. He follows what he wants.
 - Never knows what he cannot know (see `KNOWLEDGE.md`): no Artifact of Fate, no Chain, no foreknowledge of the novel.

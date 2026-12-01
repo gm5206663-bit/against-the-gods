@@ -321,6 +321,16 @@ He stopped laughing.
 
 What happened next, no one but the two of them would ever know. He held her, and she let him. He said her name, and then, for the first time, low against her hair, he said *wife*… and felt her breath catch. She kissed him, and he kissed her back. Their breathing fell into one rhythm, and for a moment their auras touched: a wisp of cool Profound Breath slipped into him, and a wisp of warmth went back into her. It was only a faint resonance, gone in a few breaths. When they parted, both of them were breathing faster than before.
 
+He did not let her go far. He bent his head and kissed the side of her neck, high, just above the collar of her wedding robe, and he did not stop until her fingers closed hard on his sleeve.
+
+When he lifted his head, there was a small red mark on her white skin. He looked at it, and he was not sorry in the least.
+
+*Mine. Let the whole clan see it.*
+
+"Yuan." Her voice was low. "Everyone will see that."
+
+"That's the point." He brushed the mark with his thumb. "Xiao Yulong looked at you all day. Tomorrow he can look at that."
+
 "We wait," Yuan said. His voice was not quite steady, and he did not let go of her. "I'm going to complain about it every single night."
 
 "We wait." There was colour in her cheeks; he had never seen that before. "But the bottleneck you've been holding all day doesn't have to."
@@ -433,6 +443,18 @@ Yuan opened his eyes. Grey light lay on the shutters. Xia Qingyue's palms were s
 
 He felt the change at once, and the cost with it. His Profound Energy answered faster than before, and her cold no longer felt foreign in his channels. But the meridians of both his arms ached with a hundred fine frost scars, and they would need days to heal. Her palms were red as if scalded, and there was dried blood on her chin. Neither of them had wiped it away.
 
+Her collar had slipped in the night. The mark on her neck had darkened to deep red, and it sat high, where no collar of hers would hide it.
+
+She saw where he was looking and raised her hand to it. Cold gathered at her fingertips. One thread of Profound Energy, and it would be gone.
+
+"Leave it," Yuan said.
+
+She looked at him for a long moment. Then she lowered her hand, and the cold faded.
+
+"My master is still in the city," she said.
+
+"Then she can see it too."
+
 "Again tonight," he said.
 
 "Your arms are full of frost scars."
@@ -490,6 +512,7 @@ Yuan's eyes narrowed, and a red-gold light flickered in them. Then he smiled.
 - B7 O038 -> the manhua's drinking challenge meets dragon yang: a cousin's joke about keeping the bride warm earns a palm-shaped burn through his silk (Yuan's possessiveness, OC never-list; W-44); the wine burns off; the brothers both leave the table sober for different hidden reasons, and Yuan sees Che's
 - B8 B-10 -> Che's vow is said aloud beside Yuan and Yuan answers "They will"; Qingyue: "after today, I want the same thing"; the wine pour is seen and smelled; Qingyue's joke and "watch him, gently"
 - B9 D07/O018 -> carried to Chapter 05 with its scene (Yulong forced to say the bride chose; "words can be broken")
+- B11 W-50/OC never-list -> the author's beat: on the wedding night Yuan kisses her neck and leaves a mark, high, where it shows, on purpose ("Tomorrow he can look at that"); at dawn she could erase it with one thread of cold and he says "Leave it"; she does. Seen in Chapter 05 by the house, Yulong and Chu Yueli (`Sara/drafts/CH05_CARRY.md`)
 - B10 O017/MARRIAGE §2 -> True 3 → 4 at dawn in the first paired circulation, after a first clash that bloodies them both: his blood attacks, she holds the cycle, he empties his own meridians and lets her cold cut until his body learns it (archive 39 §4 reached, not given; W-44); her frost spreads into the yard and records the watcher's footprints
 ### Wires
 SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past the Second Elder's courtyard toward the Clan Head's (S-08: Yuan's suspicion of Xiao Yang now has evidence, and it points past him); Xiao Yang's blistered fingers and Yuan's promise to find out; the burned cousin and the side branches; the Second Elder's branch as open enemy; Che's vow, now shared (B-10); Yulong's orders and Che's three things (carried to Chapter 05); the month and the Villa in a month; Chu Yueli's belief that ice and fire cannot share a channel; the 54 entrances (Chapter 05, O019); the promise to wait · RESTED: Situ Xuan; Yuanba (at the far table); the Shen faction
