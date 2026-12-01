@@ -156,3 +156,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — nineteenth pass: the future stays open
 
 - **The author:** the Dragon King → Dragon Emperor path is deleted; the future is open and acquired bloodlines can fuse (O032). Removed everywhere; TALENT gains **Fuses**. LESSONS L23.
+
+### 2026-12-01 — twentieth pass: Xiao Che is free
+
+- **The author:** Xiao Che is not engaged in this AU, so he and Lingxi are closer. Revised the two Lingxi scenes of Chapter 01 (B11). LESSONS L24.

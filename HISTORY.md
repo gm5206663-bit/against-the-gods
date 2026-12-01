@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Xiao Che is engaged to no one (Sara, twentieth pass)
+
+- **The author:** Lingxi's "someday you'll have a wife" kept canon's premise. In this AU Xiao Che is not engaged, so he and Lingxi, canon's sweethearts, are closer, and the scene must come from that.
+- Chapter 01, *Prettier Than the Bride* and *Marry Me?*: her protest rests only on *aunt*; "Then you'll have to marry me!" is half in earnest and not taken back; Xiao Che's thought notes nobody is promised to him; "someday it'll be you" becomes "Father will start thinking about you next"; the new clause aims at that match. Footer B11. RELATIONSHIPS updated. LESSONS L24.
+
 ## 2026-12-01 — The fixed bloodline path deleted (Sara, nineteenth pass)
 
 - **The author:** the Dragon King → Dragon Emperor path was a mistake. The future is open: opportunities, change, fusion (his example: acquired Fire Phoenix blood fused through the Adaptation Talent into a dragon-phoenix line, or anything else). Delete it.

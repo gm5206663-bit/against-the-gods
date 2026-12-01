@@ -234,6 +234,7 @@
 | L21 | **Say it plainly, and keep categories apart.** Natural talents (veins, constitution, bloodline, comprehension) are his; the Adaptation Talent acts on them and can create new ones. Write foundations in clear full sentences with the novel's terms: no riddle-lines ("heat and recovery lean toward the dragon"), no lists of what a thing is not, no needless negations. |
 | L22 | **A separate thing gets its own file.** When I separate a concept, give it a file that owns it, as the house does for every foundation; a section inside another file keeps them tangled. |
 | L23 | **Do not fix the future.** Write where things stand and which way they lean; never a set path of stages. Opportunities, change and fusion decide what Yuan becomes (O032). (The author, 2026-12-01, W-28.) |
+| L24 | **Check every canon line against what the AU changed for each person in the scene, not only for the OC.** Lingxi's "someday you'll have a wife" rested on canon's Xiao Che being the groom; here he is engaged to no one, so their closeness, her words and her new clause change. (The author, 2026-12-01, W-29.) |
 
 ---
 

@@ -35,7 +35,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Yuan and Xiao Che:** the brother changed overnight. Yuan sees it, and Xiao Che trusted him with a warning but not its source (S-06 suspected, nothing told). Yuan answered with a promise extracted ("stay beside Hong") and a guard moved.
 - **Yuan and Lingxi:** she dressed the groom and cried over it. He shielded her from her own fear about the porridge.
-- **Xiao Che and Lingxi:** the kiss, "marry me" and the door promise, as canon. Yesterday's promise is re-aimed at the house going quiet when Yuan leaves.
+- **Xiao Che and Lingxi:** canon's sweethearts, and in this AU closer: he is engaged to no one, so only the word *aunt* stands between them. The kiss, "marry me" (said half in earnest, not taken back) and the door promise. Her new clause aims at the match Xiao Lie will seek for him next (B11).
 - **Yuan and Xiao Yang:** a name set apart, suspicion only.
 
 ## Rule

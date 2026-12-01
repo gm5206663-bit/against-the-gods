@@ -301,7 +301,9 @@ Her pout broke into a sweet smile in an instant. She giggled.
 
 Then her eyes went soft and far away, and her voice dropped.
 
-"It came so fast, this day. Little Yuan's getting married already… And someday it'll be you."
+"It came so fast, this day. Little Yuan's getting married already… Father will start thinking about you next."
+
+She said it and then looked away, as if she did not like the sound of it.
 
 *Knock, knock.*
 
@@ -333,7 +335,7 @@ After twenty-four years of "dreams" on the Azure Cloud Continent, he knew how ra
 
 *If I could marry a girl like Little Aunt, that would be perfect…*
 
-The thought popped up before he could stop it.
+The thought popped up before he could stop it. Nobody had promised him to anyone. The red outside was his brother's. The only thing standing between him and that thought was a word: *aunt*.
 
 Lingxi let out a long breath and stepped back to judge her work. Satisfied, she rose on her tiptoes and ruffled his hair the way she had all their lives. Her face was full of open fondness, and her pink lips parted slightly, like the petals of a flower.
 
@@ -349,19 +351,21 @@ Xiao Lingxi cried out and leapt backward like a startled rabbit. Her fingers fle
 
 "Same reaction as always." Xiao Che put on a heartbroken face. "When we were little, the kissing game was your favourite. These days you act like I've stabbed you every time."
 
-"Th-th-that was when we were children!" Her face was the colour of a red rose. "We're grown now! We can't fool around like that! You… someday you'll have a wife! Then you can only kiss *her*!"
+"Th-th-that was when we were children!" Her face was the colour of a red rose. "We're grown now! We can't fool around like that! If anyone saw…"
 
-"Why?"
+"Nobody saw."
 
-"Because I'm your little aunt!" She stamped her foot so hard she ran out of breath.
+"That's not the point! I'm your little aunt!" She stamped her foot so hard she ran out of breath.
 
 "Then…" Xiao Che rested his chin on his hand and smiled wickedly. This fifteen-year-old girl had not one shred of a little aunt's dignity. "What do I do if I want to kiss you?"
 
 "Then you'll have to marry me!" She turned her nose up.
 
+The words were out before she heard them. Nobody was promised to him. Nobody was waiting for him at any gate. The red flooded back into her face, all the way to her ears, and she did not take them back.
+
 "Hey! You're my aunt. How could I possibly marry you?" he said, lowering his voice and widening his eyes.
 
-"Even you know that! If you dare steal another kiss, I'll tell whoever ends up marrying you, and she can deal with you. Hmph!" She looked at him in triumph, nose in the air.
+"Even you know that!" She found her triumph again, nose in the air. "So no more stealing. Hmph!"
 
 Hong's voice came through the door again. "Young Master Che, are you ready? The procession is nearly formed."
 
@@ -375,7 +379,7 @@ Lingxi caught his hand. Her face was suddenly serious.
 
 "All right. Even when Brother brings home a wife and the whole house runs around after her, I won't forget Little Aunt. I'll spend as much time with Little Aunt as I always have, and when Little Aunt calls, I'll come running the moment I'm called… I don't think I missed a word."
 
-"Hehe, good boy." She smiled sweetly and did not let go. "But today we're adding one more. I forgot it yesterday. Whoever you marry someday, in your heart she can't weigh more than me! Say it, quick. Hurry, hurry, hurry!"
+"Hehe, good boy." She smiled sweetly and did not let go. "But today we're adding one more. I forgot it yesterday. When Father starts looking for a match for you, whoever he finds, in your heart she can't weigh more than me! Say it, quick. Hurry, hurry, hurry!"
 
 He looked into her eyes. "Kiss me and I'll say it."
 
@@ -601,6 +605,7 @@ Then he looked down at Xiao Yang, smiled, and held out a hand to help him up out
 - B8 O031 -> Yulong has been eclipsed since Yuan's True Profound at thirteen: the clan's "he will lead" survives, its praise thins; envy joins desire in his motive
 - B9 O031 -> Xiao Yang sneers at Che only out of Yuan's hearing; the mule is "help" he can deny
 - B10 AU poison -> the stables double as Xiao Yang's alibi and the mule as cover ("who poisons a man and then finds him a mule?"); the same stable witnesses Yuan means to question
+- B11 D04 -> Xiao Che is engaged to no one: Lingxi's protest at the kiss rests only on the word *aunt*; her "marry me" is no longer a joke against a wedding, and she does not take it back; her new clause aims at the match Xiao Lie will seek for him next
 ### Wires
 SPENT: — · ALIVE: the poison and who carried it (S-08; only Xiao Che knows it was poison, and not who); the mule and the stable lie (Yuan means to settle it with Xiao Yang after the wedding; the stableman will talk, and the stable is also Xiao Yang's alibi); the two grooms with the breath (road, Chapter 02); Xiao Che's changed manner (S-06; Yuan notices, does not understand); Yulong's "handle" on the household; Xiao Lie's unspoken doubt; Qingyue's "the hour can wait" · RESTED: Hengliu's growth; the Villa; the Shen faction
 ### Panels
