@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — Chapters 01–02 accepted (Sara, twenty-fourth pass)
+
+- **The author:** "I accept both chapter's." Card STATUS set to accepted; body hashes recorded in `chapters/ACCEPTED.json`. Their staging rows O027, O028, O029 become USER; OPEN-13 and OPEN-15 resolved. Chapter 03 (canon Ch.4–6) is next.
+
 ## 2026-12-01 — Situ Xuan studied and designed (Sara, twenty-third pass)
 
 - **The author:** I had left Situ Xuan's present life open. Research and understand everything, sources and my own knowledge; understanding is what lets me design naturally.

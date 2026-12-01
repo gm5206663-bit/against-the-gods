@@ -2,7 +2,7 @@
 
 **Owns: the information state of every secret at the current checkpoint, and the discovery paths that may change it.**
 
-<!-- SYNC: Chapter 02 (drafted, unaccepted, 2026-12-01; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ## Rules
 

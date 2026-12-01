@@ -2,7 +2,7 @@
 
 **Owns: the order of events, the branch boundary, and what is written versus only designed.**
 
-<!-- SYNC: Chapter 02 (drafted, unaccepted, 2026-12-01; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -40,7 +40,7 @@ Status: **designed** = ruled or approved (or WORKING, for any design newer than 
 | T12 | 16 | Yuan True 5 (week two), True 6 the last night before she leaves; Qingyue Spirit 1 before she leaves | USER (approved) | O017 | designed |
 | T13 | 16 | Third week, the afternoon Kuangyun's party leaves: Qingyue goes with Chu Yueli, before the planned month is out; Yuanba's New Moon path discussed; Yuan moves to the Villa | CANON trigger + USER (approved) | O025, C015, C016, D11 | designed (OPEN-08 resolved) |
 
-Only T8 is on the page (Chapters 01–02, drafted, unaccepted); everything else above is designed.
+Only T8 is on the page (Chapters 01–02, accepted); everything else above is designed.
 
 ## Forward arcs (planned for later arcs; not resolved in arc 1)
 

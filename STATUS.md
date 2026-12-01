@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 02 (drafted, unaccepted, 2026-12-01; split from the old Chapter 01, W-31) -->
+<!-- SYNC: Chapter 02 (accepted by the author 2026-12-01, W-33; split from the old Chapter 01, W-31) -->
 
 ---
 
@@ -15,7 +15,7 @@
 | Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
 | canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–02 drafted, unaccepted** | canon Ch.1–3, split in two (W-31); awaiting the author's word |
+| chapters/ | **Chapters 01–02 accepted** (author, 2026-12-01, W-33) | canon Ch.1–3, split in two (W-31); Chapter 03 next |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -23,8 +23,8 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | A Good Beginning | unaccepted | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, split and deepened, W-31) |
-| 02 | The Procession | unaccepted | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, split and deepened, W-31) |
+| 01 | A Good Beginning | **accepted** | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, split and deepened, W-31) |
+| 02 | The Procession | **accepted** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, split and deepened, W-31) |
 | 03 | — | not started | Ch.4–6: the road, the ceremony, the bridal chamber (read; ready) | — |
 
 ## Current state

@@ -172,3 +172,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-third pass: Situ Xuan
 
 - **The author:** understand before designing; nothing stays open for lack of study. Read Ch.1891–1892 and 1929–1931 in full; Situ Xuan lives in the restored history. Designed her and her house (O036, OPEN-16). LESSONS L27.
+
+### 2026-12-01 — twenty-fourth pass: Chapters 01–02 accepted
+
+- **The author** accepted both chapters. Recorded with `tools/accept.py`; O027–O029 USER; OPEN-13 and OPEN-15 resolved.
