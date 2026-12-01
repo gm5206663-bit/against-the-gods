@@ -4,7 +4,7 @@
 
 Holder: Jiang Yuan · Checkpoint: the wedding morning, age sixteen (Chapter 01)
 
-Basis: the author's rulings (facts.json O004, O005, O009, O013, O014, O016, O017, O019, O022–O024); the novel's realm ladder (C006). Rows marked *design* are Sara's and can be revised.
+Basis: the author's rulings (facts.json O004, O005, O009, O013, O014, O016, O017, O019, O022–O024); the novel's realm ladder (C006). Points marked *approved* are Sara's designs the author approved on 2026-12-01.
 
 How the Adaptation Talent strengthens, harmonizes and creates natural talents is in `TALENT.md` §2. This file holds the talents themselves.
 
@@ -21,7 +21,7 @@ Yuan's natural talents come from four places:
 | Profound Veins and Profound Entrances | cultivation talent |
 | Nine-Tribulation Sword Heart Body (O004) | sword talent; Metal and Space affinity; weapon resonance |
 | Scarlet Flame True Dragon bloodline (O005) | Fire affinity; dragon physique |
-| Born with him | comprehension (*design*) |
+| Born with him | comprehension (*approved*) |
 
 A fifth source opens through life: talents the Adaptation Talent **creates** from repeated experience (§3).
 
@@ -48,7 +48,7 @@ A fifth source opens through life: talents the Adaptation Talent **creates** fro
 - **Source:** Nine-Tribulation Sword Heart Body (O004).
 - **At sixteen:** Metal is active in his sword work. Space is latent.
 - **In a scene:** a blade's edge holds better in his hands. Space shows nothing yet.
-- **Grows into:** Metal Intent; Space awakening in a later tribulation (*design*: Tier 2).
+- **Grows into:** Metal Intent; Space awakening at Tier 2 (*approved*).
 
 ### 2.4 Weapon resonance
 
@@ -69,9 +69,9 @@ A fifth source opens through life: talents the Adaptation Talent **creates** fro
 - **Source:** Scarlet Flame True Dragon bloodline (O005), complete and pure, human-born.
 - **At sixteen:** a warm body; high vitality; dragon strength; quick, clean recovery from injury. Seven dragon manifestations at initial mastery (O023). The Virgin Seed, one time, after adulthood (O022).
 - **In a scene:** he outlasts men twice his size; cuts close within days; his hands are warm.
-- **Grows into:** manifestations at higher mastery; Dragon King (Tier 3) and Dragon Emperor (Tier 4), stage timing *design*.
+- **Grows into:** manifestations at higher mastery; Dragon King at Tier 3 and Dragon Emperor at Tier 4 (*approved*).
 
-### 2.7 Comprehension (*design*)
+### 2.7 Comprehension (*approved*)
 
 - **Source:** born with him.
 - **At sixteen:** high. He grasps arts and sword forms quickly and sees how a technique is built.
@@ -128,7 +128,7 @@ The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rise
 |---|---|---|---|---|
 | Cultivation | 54 entrances open; True 3 | Spirit–Sky | Emperor–Sovereign | Divine realms |
 | Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
-| Metal and Space | Metal active; Space latent | Space awakens (*design*) | Both at Intent | Both at law |
+| Metal and Space | Metal active; Space latent | Space awakens (*approved*) | Both at Intent | Both at law |
 | Weapon resonance | all weapons answer; Hengliu used | many blades | Hengliu stirs to consciousness | Hengliu rebuilt with him |
 | Fire | broad resistance; easy Fire arts | Scarlet Flame fire | Fire Intent | Fire laws |
 | Dragon physique | seven manifestations, initial | manifestations grow | Dragon King | Dragon Emperor |

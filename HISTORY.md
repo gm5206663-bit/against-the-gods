@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-01 — Plain-language sweep (Sara, eighteenth pass)
+
+- **The author:** "Okay go" to the sweep; approved comprehension as inborn, Space at Tier 2, Dragon King at Tier 3 and Dragon Emperor at Tier 4 (marked *approved* in NATURAL_TALENTS and TALENT; OC follows).
+- Rewrote riddle-lines, slogans and needless negations as plain statements in OC, TECHNIQUES, KNOWLEDGE, CAST, WORLD_STATE, TIMELINE, ARC_01, RELATIONSHIPS, FOUNDATION, ADAPTATION_MODULE (rewritten whole), ADAPTATION_LOG, README, RULES, WRITING, STORY, CANON, RESEARCH and about fifty LESSONS rows (wording only; no lesson removed). E16's talent disclaimer replaced with a plain rule.
+- Stale lines fixed on the way: README status ("no chapters written"), CANON W-04/W-05 and RESEARCH ("not yet consulted"), KNOWLEDGE checkpoint note.
+- `technique_ledger.py`: mastery vocabulary now accepts `tier N` (for the Talent) and `weapon`, replacing "not a mastery object". Run_all 0 FAIL; selftest pass.
+
 ## 2026-12-01 — NATURAL_TALENTS.md (Sara, seventeenth pass)
 
 - **The author:** natural talents need their own file. New `foundation/NATURAL_TALENTS.md`: the seven inborn talents, each with source, state at sixteen, how it shows in a scene, how it grows; the creation path and the created-talents ledger; growth by tier. `TALENT.md` §2 now points there; its old §9.3 moved there. FOUNDATION, OC, README follow. LESSONS L22.

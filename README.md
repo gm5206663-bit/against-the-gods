@@ -2,9 +2,9 @@
 
 **Owns: the map — where everything is, how to start, and which tool does what.**
 
-Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`). An earlier internal shorthand called this "ATG"; the project's name is **Against the Gods**.
+Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`).
 
-**Status snapshot, 1 December 2026:** Foundation laid; OC placed from the author's Yuan archive v1.7 (absorbed, not copied). No chapters written or accepted yet. This is a point-in-time foundation, **not** an automatic synchronization; nothing here is published or approved until the author says so. Uploading is not acceptance.
+**Status, 1 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapter 01 drafted and awaiting the author's acceptance. Only the author accepts a chapter; uploading a file does not accept it.
 
 **Steward:** Sara. All foundation, canon, tooling and chapter bookkeeping below are maintained by Sara unless a file says otherwise. The author decides story and source questions (see `OPEN.md`).
 
@@ -81,10 +81,10 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 
 ## Source and scope
 
-- **Primary canon:** the *Ni Tian Xie Shen* novel (Mars Gravity), its published maps, realm/power charts and the author's later clarifications. The manhua and donghua are used as much as possible for how scenes look; where they contradict the novel, the novel governs and the contest is recorded, never averaged (OPEN-02).
+- **Primary canon:** the *Ni Tian Xie Shen* novel (Mars Gravity), its published maps, realm/power charts and the author's later clarifications. The manhua and donghua are used as much as possible for how scenes look; where they contradict the novel, the novel governs and the difference is recorded (OPEN-02).
 - **Author OC:** Jiang Yuan, recorded in `foundation/OC.md`; his abilities are in `foundation/TECHNIQUES.md` and his secrets in `foundation/KNOWLEDGE.md`. OC material is **ours**: it is declared as authored, labelled USER (the author's word or his approval) or WORKING (Sara's newer designs), and never presented as canon.
 - **The author's archive:** Drive folder "Hmm " holds the Yuan ATG archive v1.7 plus update 38–40 (detail lives there). Precedence and absorption map: `canon/SOURCE_ARCHIVE.md`.
-- **Divergence policy:** canon is the floor, not a track. The story lives inside the canon world and changes it by being in it. Every divergence needs a causal explanation and a `C-`/`O-` row in `canon/facts.json`.
+- **Divergence policy:** the story takes place in the canon world, and Yuan's presence changes events in it. Every divergence needs a causal explanation and a `C-`/`O-` row in `canon/facts.json`.
 
 ## Latest chapter
 
@@ -98,8 +98,8 @@ Chapter 01, "A Good Beginning" (canon Ch.1–3, the wedding morning): rewritten 
 
 ## Honesty notes (carried from the house system)
 
-- A summary is not a witness. Go to the record of the work itself.
-- Independence is by publisher; two copies of one text are one witness.
-- Evidence has a scope and a provenance limit; declare provisional versus verified.
-- A green script is not a canon proof and not acceptance.
-- The tools are pointed at Sara's own work first.
+- Check facts in the source itself, never in a summary of it.
+- Two copies of one text count as one source; sources are independent only if published separately.
+- Mark every fact as provisional or verified, and say where it came from.
+- Passing tools prove the structure is sound. They do not prove canon accuracy or quality, and they do not accept a chapter.
+- The tools check Sara's own work first.

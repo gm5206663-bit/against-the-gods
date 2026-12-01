@@ -17,7 +17,7 @@
 | **D** | distributor blurb | that the work exists |
 | **A** | the author's own archive and rulings | what is **ours** (O-rows). Never canon |
 
-**A summary is not a witness.** Absence from a summary is not evidence of absence. **Independence is by publisher:** two pages copying one text are one witness.
+**Summaries are not sources.** If a summary leaves something out, that proves nothing. **Two pages copying one text count as one witness;** witnesses are independent only if published separately.
 
 ---
 
@@ -28,8 +28,8 @@
 | W-01 | the novel text | **P** | Ch.37, 38 and 214 read and verified (2026-12-01). Ch.1–36 owed before the chapters that use them (P-002) | everything on the page |
 | W-02 | official realm/power charts | E | consulted for the ladder (C006, provisional) | realm progression, power tiers |
 | W-03 | published synopsis/wiki | S | consulted for beat order (C019–C024, provisional) | beat order, appearance list |
-| W-04 | manhua adaptation | M | not yet consulted; read alongside Ch.1–6 for Chapter 01 | staging, faces, costume, rooms |
-| W-05 | donghua adaptation | M | not yet consulted; read alongside Ch.1–6 for Chapter 01 | staging, light, movement, blocking |
+| W-04 | manhua adaptation | M | ch.1–4 viewed (English scanlation), 2026-12-01; read alongside each novel span (`canon/SCENE_COVERAGE_001.md`) | staging, faces, costume, rooms |
+| W-05 | donghua adaptation | M | ep.1 viewed through official clips and stills, 2026-12-01; full episode owed (P-005) | staging, light, movement, blocking |
 | W-06 | author clarification posts | P-R | none found yet | intent, later corrections |
 | W-07 | the author's Yuan ATG archive v1.7 + updates 38–40 (`canon/SOURCE_ARCHIVE.md`) | A | read in full, mined 2026-12-01 | author rulings and approved designs; **not canon** |
 

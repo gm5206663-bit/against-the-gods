@@ -20,7 +20,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Jiang Yuan | family of | Xiao Lingxi | USER | D03 | Grew up in the same house. Her confinement is the wound he means to answer |
 | Jiang Yuan | son of a friend of | Xia Hongyi | USER | O006, O007 | Hongyi made the promise in gratitude; he is Qingyue's lived father |
 | Jiang Yuan | brother-in-law of | Xia Yuanba | CANON + INFERENCE | C015 | Support without overriding him: no conscription into the Villa |
-| Jiang Yuan | son of (dead) | Jiang Yancheng, Shen Ruyan | USER | O006 | Their deaths do not make him a revenge machine, and not every Shen is an enemy |
+| Jiang Yuan | son of (dead) | Jiang Yancheng, Shen Ruyan | USER | O006 | He carries their deaths but does not live only for revenge. Some of the Shen are enemies; others are not |
 | Jiang Yuan | junior disciple at | Heavenly Sword Villa | USER (approved) | O020 | Recognised for his sword and his father's name; the Villa does not own his bloodline or marriage |
 | Jiang Yuan | first contact | Gu Yunting | USER (approved) | O020 | Met at ~15 |
 | Shen Bloodline Steward faction | believes dead | Jiang Yuan | USER | O006, O015, S-03 | Forward arc |

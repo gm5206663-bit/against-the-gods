@@ -14,8 +14,8 @@
 | *Ni Tian Xie Shen*, Ch.1–36 | W-01 | **owed** | the wedding morning, Frozen Cloud, the Xiao Sect, the expulsion: read span by span before the chapters that use them (P-002) |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
 | Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
-| Manhua | W-04 | **not yet** | to be read with each novel span (OPEN-02) |
-| Donghua | W-05 | **not yet** | to be read with each novel span (OPEN-02) |
+| Manhua | W-04 | **ch.1–4 viewed** | read with each novel span (OPEN-02) |
+| Donghua | W-05 | **ep.1 clips viewed** | full episode owed (P-005); read with each novel span (OPEN-02) |
 | The author's Yuan archive v1.7 | W-07 | read in full | the OC and the AU (O001–O026); `canon/SOURCE_ARCHIVE.md` |
 
 ## 2 · Source limits (declare, don't hide)
@@ -45,4 +45,4 @@ Each chapter's source span is read before the chapter is drafted, never after. F
 
 ## 4 · Provenance correction discipline
 
-Earlier summary claims are not witnesses (LESSONS A-series). Independence is by publisher. Provisional means read through a secondary witness, not verified on the page. Keep the source and continuity attached to every claim. When a reading overturns a row, strike it in place with the date (`CANON.md` §7).
+Earlier claims from summaries need checking against the source (LESSONS A-series). Two copies of one text count as one source. Provisional means read through a secondary witness, not verified on the page. Keep the source and continuity attached to every claim. When a reading overturns a row, strike it in place with the date (`CANON.md` §7).

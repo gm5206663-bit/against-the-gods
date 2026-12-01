@@ -8,18 +8,18 @@
 
 ## 1 · The laws
 
-1. **Canon is the floor, not a track.** There is no parallel line to keep in step. The story lives inside canon's world and changes it by being in it.
-2. **Novel governs; manhua/anime corroborate.** Where they disagree, a ruling decides. **Never averaged** — a blend exists in neither source.
+1. **The story takes place in canon's world, and Yuan's presence changes it.** Canon events are the starting point; they are not a script the story must follow.
+2. **Novel governs; manhua/anime corroborate.** Where they disagree, a ruling decides. Two versions are never blended into a third.
 3. **Continuity:** the lower realms (Azure Cloud, Profound Sky, Illusory Demon) and the God Realm (Eastern/Western/Northern/Southern Divine Regions) and the higher Abyss/Primordial Chaos all count. Each higher-layer event needs its own verdict in `OPEN.md`.
 4. **OC is native.** Jiang Yuan has no foreknowledge or meta-knowledge of the novel (`foundation/OC.md`).
 5. **Presence has consequences.** Let OC(s) affect events and relationships naturally without demanding every scene revolve around them or discarding an otherwise useful quiet moment.
-6. **Respect the actual scope.** Acceptance describes a particular version; it is not a permanent ban on later corrections. Retain the prior version and identify new wording for review.
-7. **The gate.** Canon where canon speaks; ours where it does not — and ours says so. Every rung canon printed is played by canon's rules; every rung it did not print is declared in `STATUS`, marked as ours.
-8. **Power scales are ladders, not ceilings.** Realms (Elementary → Nascent → True → Spirit → Earth → Sky → Emperor → Tyrant → Sovereign → Divine Origin → Divine Soul → Divine Tribulation → Divine Spirit → Divine King → Divine Sovereign → Divine Master → Divine Extinction → True God → Creation God; C006) are floors. A character may be far above a realm's floor without being at its ceiling; show the consequences.
+6. **Acceptance covers one version.** A later correction is still possible. Retain the prior version and identify new wording for review.
+7. **Canon where canon speaks; ours where it does not, labelled as ours.** Every realm detail canon gives follows canon. Every detail it does not give is declared in `STATUS` as ours.
+8. **Realms measure cultivation; they do not cap strength.** Realms (Elementary → Nascent → True → Spirit → Earth → Sky → Emperor → Tyrant → Sovereign → Divine Origin → Divine Soul → Divine Tribulation → Divine Spirit → Divine King → Divine Sovereign → Divine Master → Divine Extinction → True God → Creation God; C006) give a character's cultivation. A character's real strength can exceed his realm; show the consequences.
 9. **Yun Che's gifts stay Yun Che's.** The Sky Poison Pearl, his medicine and his later inheritances are his, with canon limits (C003, C013, C027; C002 contested). Never hand them to Yuan, and never expand them without a ruling.
 10. **One owner per fact, said on the file's first line.** If a number appears, it lives in `canon/facts.json` with a witness grade.
-11. **Causes before copies.** Yuan's existence changes causes from his birth on (D01). A canon beat stays only while its cause stays; when the cause changes, the event is rebuilt, never pasted (archive rule 9).
-12. **No ceiling on Yuan** (O003). Future Yuan surpasses the Ancestral God, through fate, luck and time, and beyond time. Scenes show present ability; they never assert a permanent wall.
+11. **Causes before copies.** Yuan's existence changes causes from his birth on (D01). A canon event happens only while its cause remains. When the cause changes, the event changes with it (archive rule 9).
+12. **No ceiling on Yuan** (O003). Future Yuan surpasses the Ancestral God, through fate, luck and time, and beyond time. Scenes show his present ability; his present limits are never written as permanent.
 
 ---
 

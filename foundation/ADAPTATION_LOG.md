@@ -32,8 +32,8 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 
 ## Conventions
 
-- `storm-clock: 0` chapters since a STORM thread paid is a *smell*, not a verdict.
-- `canon-full streak: 0` is a *smell* — verify derivation; silent obedience fails RULES §3.
+- `storm-clock: 0` (chapters since a storm thread came to a head) is a prompt to check, not a verdict.
+- `canon-full streak: 0` is a prompt to check the causes. A canon event repeated without a cause fails RULES gate 3.
 - Every row cites its author ruling (OPEN-NN) or STORY law.
 - Preserve struck rows in place with the date; do not overwrite.
 

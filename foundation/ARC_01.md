@@ -28,7 +28,7 @@ Canon content is the archive's outline (W-07, file 34) plus the provisional rows
 | Ch.35–36 | Xiao Ying | the history told to the brother who stays | 09 | Xiao Lie | CANON |
 | Ch.37–38 | the 54 entrances revealed; the departure | O025: the afternoon Kuangyun's party leaves, third week; Yuan True 6, Qingyue Spirit 1 (O017); Yuan to the Villa (O020) | 10 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
 
-**Count:** about ten chapters. A span may take one chapter or three; the source decides, not the table. The order of canon beats is kept (LESSONS: dramatize source beats in order, never skip ahead).
+**Count:** about ten chapters. A span may take one chapter or three; the length of the canon span decides. The order of canon beats is kept (LESSONS: dramatize source beats in order, never skip ahead).
 
 ## 3 · What the arc must pay before it ends
 

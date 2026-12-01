@@ -93,7 +93,7 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 
 - **Divinity:** the Talent takes its divine name when Yuan becomes a god. His whole existence is then rebuilt on a divine foundation, including body, soul, blood, constitution and his bond with Hengliu.
 - **Within each tier,** the Talent matures in four stages: **Nascent → Developing → Mature → Perfected.**
-- **Pace:** the ladder is a map, not a timetable. The story sets the pace.
+- **Pace:** the ladder lists the stages; the story sets their timing.
 
 ### 4.3 Each tier in brief
 
@@ -171,7 +171,7 @@ Major improvement takes resources. After a breakthrough he is hungry. After a Sw
 | An unknown poison, a hidden art or a soul attack can reach him | He has not met it yet |
 | A seal blocks part of him | The Talent keeps working through every part that is still free |
 | Without resources, improvement slows | Change is paid for in Profound Strength, food, rest and medicine |
-| Other people keep their own wills | It improves Yuan, not other people's hearts |
+| Other people keep their own wills | It changes Yuan only |
 
 What he has gained stays. A threat he has overcome stays weaker against him.
 
@@ -205,7 +205,7 @@ The three are separate foundations. Each one strengthens the others.
 | What the Talent does for it | — | Helps his meridians bear the Sword Qi; makes each tribulation's gains permanent | Helps his body carry the blood; strengthens the manifestations |
 | What it gives the Talent | — | Each tribulation strengthens the Talent | Each bloodline stage strengthens the Talent |
 
-| Tier | Sword Heart Body | Bloodline (stage timing: *design*) | Hengliu |
+| Tier | Sword Heart Body | Bloodline (stage timing approved 2026-12-01) | Hengliu |
 |---|---|---|---|
 | 1 | Tribulations 1–3; childhood pain ended when 30 entrances were open | True Dragon | Restored; used and repaired |
 | 2 | Tribulations 4–6 | Manifestations grow | Begins to stir |

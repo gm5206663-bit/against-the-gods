@@ -20,7 +20,7 @@
 | 10 | **Style** | outside the band in `WRITING §2` — under-styled fails too |
 | 11 | **Direction** | the action or scene structure is not followable |
 | 12 | **Voice** | a character outside their voice law or into their never-list |
-| 13 | **Cold read** | the chapter was not re-read once, whole, after the tools went green (LESSONS H8, J2) — a gate and a cold read are different instruments |
+| 13 | **Cold read** | the chapter was not re-read once, whole, after the tools passed (LESSONS H8, J2); the tools and the read catch different faults |
 | 14 | **Presence** | the OC watches canon happen instead of acting in it (spectator test), or a named skill/companion/appearance line went silent past its window with no debt in `PROBLEMS.md` (LESSONS E8–E12) |
 | 15 | **Butterflies** | the OC is on the page and nothing in the world moved because of him (LESSONS D1, D2) |
 | 16 | **Authority** | an authored row has no USER / WORKING / INFERENCE / OPEN label; a WORKING design is graded verified or stated as the author's; a WORKING row is used on the page without being declared on the card's `STAGING:` line (LESSONS K1–K3) |
@@ -49,7 +49,7 @@
 8. ledger                        dated entry in foundation/SARA.md
 ```
 
-**The unit of work is the pass, not the file.** Truth runs canon → STORY/RULES/WRITING → prose, never backwards: **a chapter may not teach canon.** If prose needs a fact no row holds, go back to the fetch.
+**Work in passes: one pass updates every file a change touches.** Facts flow from canon → STORY/RULES/WRITING → prose. A chapter never becomes the source of a canon fact. If prose needs a fact no row holds, go back to the source and add the row.
 
 **Post-draft synchronization, including review drafts:** update the actual selected-branch foundation, timeline, relationships, status panel, world/knowledge/inventory, relevant source coverage and facts, open threads, history and workshop pointers in the same pass. Label unaccepted work clearly; do not replace old manuscripts or claim approval. No process auto-syncs. If a check fails, preserve the failure and its scope rather than manufacturing a green result.
 
@@ -69,24 +69,24 @@
 
 | # | Rule | Held by |
 |---|---|---|
-| L-01 | **A summary is not a witness.** Go to the record of the work itself. | `check_facts` checks registered witnesses; source review is still necessary |
-| L-02 | **Independence is by publisher.** Two copies are one witness. | CANON §2 groups |
-| L-03 | **Evidence has a scope and a provenance limit.** | card and source rows declare provisional novel text versus unverified adaptation |
-| L-04 | **A plan is not an arrival.** | CANON §7, O-03/O-04/O-09 |
-| L-05 | **Not in the record → not in the prose**, unless declared authored. | `check_cards` verifies a staging field exists, not that its content is true |
-| L-06 | **Never average.** Record the contest, rule it, keep the ruling. | CANON §5 |
-| L-07 | **A change is not made until every dependent file is changed in the same pass.** | the matrix above |
-| L-08 | **A citation to a row that does not exist is a broken promise.** | `check_citations` |
+| L-01 | **Check facts in the source, never in a summary.** | `check_facts` checks registered witnesses; source review is still necessary |
+| L-02 | **Two copies of one text are one source.** Sources count as independent only if published separately. | CANON §2 groups |
+| L-03 | **Record what each source covers and where it came from.** | card and source rows declare provisional novel text versus unverified adaptation |
+| L-04 | **A planned event is not yet written.** Mark it written only when a chapter shows it. | CANON §7, O-03/O-04/O-09 |
+| L-05 | **A fact goes into prose only from a fact row**, or declared as authored. | `check_cards` verifies a staging field exists, not that its content is true |
+| L-06 | **Never blend two conflicting sources.** Record the conflict, choose one, keep the choice. | CANON §5 |
+| L-07 | **Change every dependent file in the same pass.** | the matrix above |
+| L-08 | **Every cited row must exist.** | `check_citations` |
 | L-09 | **One owner per fact, said on the file's first line.** | `check_owners` |
-| L-10 | **Counts are printed, never written.** | `check.py` prints them; prose must not state them |
+| L-10 | **The tools print counts; prose never states them.** | `check.py` prints them; prose must not state them |
 
-**Rule about rules:** automate structural failures when possible; factual accuracy, scene clarity and source provenance still require a human/source review. A green script is not a canon proof.
+**Rule about rules:** automate structural failures when possible; factual accuracy, scene clarity and source provenance still require a human/source review. Passing tools do not prove canon accuracy.
 
 ---
 
 ## 4 · OC continuity — manual check before and after writing
 
-The author has emphasized that OC integration, not merely the OC's powers, must be handled carefully. For any scene in which an OC's ability, training, growth, recovery or elapsed time matters, compare the actual manuscripts with `STATUS §9`, `foundation/OC.md`, `foundation/ADAPTATION_MODULE.md` and the latest author directions. A summary or a green script is not a substitute for this comparison.
+The author has stressed that how the OC fits into the story needs as much care as his powers. For any scene in which an OC's ability, training, growth, recovery or elapsed time matters, compare the actual manuscripts with `STATUS §9`, `foundation/OC.md`, `foundation/ADAPTATION_MODULE.md` and the latest author directions. Summaries and passing tools cannot replace this comparison.
 
 1. **Start from what the OC has already become.** Identify earlier established abilities and their real conditions; do not reset the OC to an old state.
 2. **Count the time and causes.** What training, combat, ordinary life, rest, recovery and environmental exposure have actually occurred.
@@ -99,7 +99,7 @@ The author has emphasized that OC integration, not merely the OC's powers, must 
 
 ---
 
-## 5 · The sync ritual — part of the chapter, not an afterwards (LESSONS G2, G3, G12)
+## 5 · Updating the files — part of every chapter pass (LESSONS G2, G3, G12)
 
 When a chapter is drafted, in the same pass:
 

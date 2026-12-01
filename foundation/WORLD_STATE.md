@@ -25,7 +25,7 @@
 
 - Higher realms and the Abyss are referenced only as Yuan's eventual scope; not entered in arc 1.
 - Late-novel truths (Artifact, Chain, Yuanba's primordial energy) stay off the page in arc 1 (`KNOWLEDGE.md` S-05, S-09).
-- Yuan's power has no ceiling (O003). What a scene shows is present ability, not a limit.
+- Yuan's power has no ceiling (O003). A scene shows his present ability.
 
 ## World registry
 
@@ -40,13 +40,13 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 | E05 | Sky Poison Pearl / Yun Che's change | object | Sky Poison Pearl / Yun Che | Yun Che's own priorities | he acts on his own (retaliation, medicine) |
 | E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; Kuangyun wants Qingyue | the Ch.31-32 pressure |
 | E07 | The poison investigation | object | porridge / poison / Xiao Yang | the poisoners stay hidden | a trace surfaces (S-08) |
-| E08 | Heavenly Sword Villa | far | Heavenly Sword Villa / Gu Yunting | assess and claim the swordsman, not the man | a summons or a test |
+| E08 | Heavenly Sword Villa | far | Heavenly Sword Villa / Gu Yunting | assess his sword talent and recruit him | a summons or a test |
 | E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc) |
-| E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a sign of inner response, never a voice yet |
+| E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a faint inner response; no consciousness yet |
 
 ## Off-screen pressure (prose notes)
 
-Sara tracks obligations that propose, never mandate. An honest HOLD is an answer; accidental silence is not. Seed list (to grow as the story runs):
+These are suggestions for later chapters, not requirements. A thread may wait on purpose; mark it HOLD so it is not forgotten. Seed list (to grow as the story runs):
 
 - The Xiao Clan branch's standing before the Xiao Sect.
 - The Jiang–Xia promise under attack after the parents' deaths.

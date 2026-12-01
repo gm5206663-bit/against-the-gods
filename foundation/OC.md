@@ -40,34 +40,35 @@ PLACED: Jiang Yuan
 
 ### Appearance — designed from what made him (Sara, delegated 2026-12-01)
 
-Each feature comes from something already true of him. Nothing here is decoration without a cause. The probes in `tools/config.json` keep it alive on the page (E11), and it changes at growth stations (E12).
+Each feature comes from his parents, his foundations or his life. The probes in `tools/config.json` check that it appears on the page (E11), and it changes as he grows (E12).
 
 | Feature | At sixteen | Derived from | Label | Row |
 |---|---|---|---|---|
-| Build | Tall for sixteen and still lengthening; long-limbed, lean, shoulders already broad. Weight on the balls of the feet, with no wasted movement | Yancheng's sword line; the Sword Heart Body's Space affinity (he always knows where a room's edges are); the Talent shaping the body toward what his practice asks | USER (approved) | O026, O004, O006 |
-| Face | Exceptionally handsome: clean strong bones, a straight nose, a jaw that finished early. Dark, sword-straight brows that make his resting face look decided. His mouth tilts up on one side first | The author's word; his father's bones; his voice law (playful, bold) made visible | USER | O008, O026 |
-| Eyes | Dark, almost black at rest. In strong light or high feeling, a red-gold ember shows deep in the iris. Under a full dragon manifestation the ember floods the iris and the pupil narrows to a slit: a manifestation, never his resting state | The pure Scarlet Flame True Dragon bloodline in a human-born body | USER (approved) | O026, O005, O023 |
-| Hair | Black and long, tied high for practice. In sun or firelight a deep red shows under the black. Never red hair outright | His mother Shen Ruyan's Scarlet Flame line; he is human-born, and red hair is Jasmine's mark at this stage | USER (approved) | O026, O006 |
-| Skin and heat | Warm, lightly sun-browned from outdoor practice. His body runs hot: warm hands in winter; cold water steams faintly off him after hard training; the air near him warms when anger or desire rises. Beside Qingyue's ice-natured cultivation, both of them feel the contrast | The bloodline's Fire nature; the Fire–Ice resonance of the archive's cultivation design | USER (approved) | O026, O022 |
-| Hands | Sword calluses on the right palm and fingers, lighter on the left. Old cuts heal to fine pale lines rather than ridged scars: fast recovery, not immunity | A sword in his hand since childhood; the Talent's reach over recovery, without absolutes ("nothing is absolute") | USER (approved) | O026, O003 |
-| Presence | At rest he reads relaxed, even lazy. When he chooses, there is an edge people feel before they see it: his Sword Intent leaking into the room | The Sword Heart Body and a strong, unperfected Sword Intent | USER (approved) | O026, O024 |
+| Build | Tall for sixteen and still lengthening; long-limbed, lean, shoulders already broad. Weight on the balls of the feet, with no wasted movement | Yancheng's sword line; the Sword Heart Body's Space affinity (a sharp sense of distance and position); the Adaptation Talent strengthening his body through practice | USER (approved) | O026, O004, O006 |
+| Face | Exceptionally handsome: clean strong bones, a straight nose, a jaw that finished early. Dark, sword-straight brows that make his resting face look decided. His mouth tilts up on one side first | The author's word; his father's features; his playful, bold character | USER | O008, O026 |
+| Eyes | Dark, almost black at rest. In strong light or strong emotion, a red-gold glint shows in the iris. Under a full dragon manifestation the whole iris turns red-gold and the pupil narrows to a slit; at rest they are dark | The pure Scarlet Flame True Dragon bloodline in a human-born body | USER (approved) | O026, O005, O023 |
+| Hair | Black and long, tied high for practice. In sun or firelight it shows a deep red tint. It stays black | His mother Shen Ruyan's Scarlet Flame line; he is human-born, and red hair is Jasmine's mark at this stage | USER (approved) | O026, O006 |
+| Skin and heat | Warm, lightly sun-browned from outdoor practice. His body temperature is higher than normal: warm hands in winter; cold water steams off him after hard training; the air near him warms when he is angry or aroused. Qingyue's ice-natured Profound Strength feels cold against him, and he feels hot to her | The bloodline's Fire nature; the Fire–Ice resonance of the archive's cultivation design | USER (approved) | O026, O022 |
+| Hands | Sword calluses on the right palm and fingers, lighter on the left. Old cuts heal to fine pale lines because he recovers fast | A sword in his hand since childhood; the bloodline's vitality and the Adaptation Talent | USER (approved) | O026, O003 |
+| Presence | At rest he looks relaxed, even lazy. When he lets his Sword Intent out, people nearby feel its pressure on their skin | The Sword Heart Body and a strong, unperfected Sword Intent | USER (approved) | O026, O024 |
 | Dress | Everyday: dark, plain, practical robes with the sleeves tied for the sword, and Hengliu at his hip in a plain scabbard. Wedding morning: the groom's red | His father's sword; the day itself | USER (approved) | O026, O014 |
 
-**How it reaches the page.** He is an orphan, and he is also the city's first genius and its handsomest young man; the world treats him accordingly: admiration, envy, flattery, never scorn for his birth except from the envious (O031). People look twice. Strangers take him for older than sixteen. The household stopped noticing years ago, except when he smiles. His looks are carried by the voices around him and never by his own narration, which doesn't admire itself (the master self-file: legend builds in outside voices). Desire is written as desire (the 2026-11-12 order), and his attraction to Qingyue includes her strength and will, not only her face (O008).
+**How it reaches the page.** He is an orphan, and he is also the city's first genius and its handsomest young man; the world treats him accordingly: admiration, envy, flattery, never scorn for his birth except from the envious (O031). People look twice. Strangers take him for older than sixteen. The Xiao household is used to him. His looks are described by other characters, never in his own narration. Desire is written as desire (the 2026-11-12 order), and he is attracted to Qingyue's strength and will as well as her beauty (O008).
 
-### The three foundations — separate, influencing one another, never merged
+### The three foundations — separate, each strengthening the others
 
 1. **Adaptation Talent** (USER, O003). Innate, permanent, part of his whole existence: body, blood, veins, entrances, energy, comprehension, emotion, will, sword, bloodline, and how he meets the world. It follows his genuine desire and will, consciously, unconsciously and by instinct. It strengthens his natural talents and can create new ones from repeated experience, and it grows stronger as he grows. Its ultimate reach includes fate, luck, causality, time, space, laws and all things. Future Yuan surpasses the Ancestral God and transcends time.
-2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation when each of the nine mortal realms is first established, Elementary through Sovereign; Divine Origin is not a tenth. The miniature sword-sheath property of his 54 entrances belongs to this body, not to Heavenly God's Spiritual Veins in general.
-3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born, not a dragon. One-time Virgin Seed, intact. Future stages: Scarlet Flame Dragon King, then Emperor, which are bloodline stages, not Profound Realms.
+2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation as he enters each of the nine mortal realms, Elementary through Sovereign: nine in all. His 54 entrances are miniature sword sheaths because of this body.
+3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born. One-time Virgin Seed, intact. Bloodline stages: Scarlet Flame Dragon King at Tier 3 of the Adaptation Talent, Dragon Emperor at Tier 4 (approved 2026-12-01).
 
 His natural talents (cultivation, sword, Metal and Space, weapon resonance, Fire, dragon physique, comprehension) are in `NATURAL_TALENTS.md`. The Adaptation Talent (how it acts on them, how it grows with him, its tiers, its ledger) is in `TALENT.md`.
 
 ### The no-ceiling law (USER, O003, and the author's standing order "do not self-limit powers")
 
-- The Ancestral God is not his ceiling, and the Ancestral Will is far below it. Linear time, fate and luck are never written as permanent walls on Yuan.
-- That is the *destination*. A sixteen-year-old's scene shows what he can do and perceive *now*. Keep the two apart without using the gap to invent a cap. Nothing is absolute, and that applies both ways: no "absolute immunity" and no "this he could never reach".
-- Lint locks hold the wording (`tools/config.json` → `locks`, "ceiling" entries).
+- His growth has no ceiling. Future Yuan surpasses the Ancestral God and transcends time; the Ancestral Will is far below him. Fate, luck and time do not bind him permanently.
+- A scene at sixteen shows what he can do now. His present limits are real today and are written as present limits.
+- Nothing is absolute: no absolute immunity, and no limit he can never pass.
+- Lint locks check the wording (`tools/config.json` → `locks`, "ceiling" entries).
 
 ## Voice law
 
@@ -78,8 +79,8 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 ## Never-list
 
 - Never a generic saviour or a guardian of everyone, never a ruler-in-waiting, never fight-obsessed by default.
-- Never a detached, perfectly moderate husband. His desire and possessiveness are not sanded down.
-- Never moralising about good and evil labels. He follows what he actually wants.
+- Never a detached, perfectly moderate husband. His desire and possessiveness are written in full.
+- Never moralising about good and evil. He follows what he wants.
 - Never knows what he cannot know (see `KNOWLEDGE.md`): no Artifact of Fate, no Chain, no foreknowledge of the novel.
 - Never Dragon God blood, Sky Poison Pearl methods, or the Villa's three famous swords.
 - Never narrated in modern, technical, game or corporate words (lint locks, archive file 12 §10).

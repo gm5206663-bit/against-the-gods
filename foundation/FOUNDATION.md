@@ -39,7 +39,7 @@ canon/facts.json (C### canon · O### ours)
 
 ## Rule
 
-A change is not made until every dependent file changes in the same pass (RULES §2 and §5). When a fact row moves, these modules move with it, and `python3 tools/run_all.py` proves the joins still hold.
+Change every dependent file in the same pass (RULES §2 and §5). When a fact row moves, these modules move with it, and `python3 tools/run_all.py` proves the joins still hold.
 
 ## Reading order (before writing a chapter)
 

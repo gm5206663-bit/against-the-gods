@@ -6,11 +6,11 @@
 
 ## Rules
 
-1. **No one learns a secret without a discovery on the page.** A believable event, witness, trace, recognition or confession. Rank, intelligence or being the protagonist is not a discovery.
+1. **No one learns a secret without a discovery on the page.** A believable event, witness, trace, recognition or confession. High rank or intelligence alone reveals nothing.
 2. When a chapter makes someone learn something, its footer records it under `### Discoveries` as `- S-NN <who> -> <how>`. From that chapter on, `tools/knowledge_check.py` treats that person as knowing.
 3. The tool flags a paragraph where someone listed under *Does not know* is named next to a secret's probe words inside dialogue, unless a discovery has been recorded. It is a heuristic: a flag means "check this by reading", and a quiet run does not prove the information state is right (H1).
-4. *Suspects* is real: suspicion drives scenes. Record it, but do not let it slide into knowledge without a discovery.
-5. The Ancestral Will is not omniscient. Canon does not show it watching Yuan's life (O021).
+4. Record suspicion under *Suspects*; it drives scenes. A suspicion becomes knowledge only through a discovery.
+5. The Ancestral Will does not watch Yuan's life; canon never shows it doing so (O021).
 
 ## Ledger
 
@@ -18,7 +18,7 @@ Names are comma-separated; probes are separated by ` / ` (case-insensitive phras
 
 | ID | Secret | Label | Knows | Suspects | Does not know | Probes | Discovery path |
 |---|---|---|---|---|---|---|---|
-| S-01 | Yuan's Adaptation Talent and what it is | USER | (no one consciously, Yuan included, as a named thing) | Xiao Lie (that the boy is unusual) | Xiao Lie, Xia Qingyue, Yun Che, Chu Yueli, Gu Yunting, Xiao Lingxi | Adaptation Talent / adapting talent | Only through observed impossibilities that pile up over time; never one exposition dump (TALENT.md §8) |
+| S-01 | Yuan's Adaptation Talent and what it is | USER | no one; Yuan does not know it by name | Xiao Lie (that the boy is unusual) | Xiao Lie, Xia Qingyue, Yun Che, Chu Yueli, Gu Yunting, Xiao Lingxi | Adaptation Talent / adapting talent | Through results that build up over many chapters; never explained all at once (TALENT.md §8) |
 | S-02 | His bloodline is the *complete, pure* Scarlet Flame True Dragon line | USER | Jiang Yuan (the basic truth of the inheritance) | Xia Qingyue (from close contact and dual cultivation) | Xiao Lie, Yun Che, Chu Yueli, Gu Yunting, Xiao Lingxi, Shen Taicang | pure True Dragon / complete bloodline / Scarlet Flame True Dragon | Dragon Aura shown under pressure; a Shen elder's recognition; Yuan telling someone he trusts |
 | S-03 | Yuan survived Ashen Pine Ravine and grew up in Floating Cloud City | USER | Jiang Yuan, Xiao Lie | — | Shen Taicang, Shen Yushen, Bloodline Steward faction | survived the ravine / the Jiang boy lived / Ruyan's son is alive | A trace, a witness, bloodline recognition or a political inquiry, built over several chapters (forward arc) |
 | S-04 | Yuan opened Qingyue's 54 entrances | USER | Jiang Yuan, Xia Qingyue | Chu Yueli (that an extraordinary person did it, and who Qingyue protects) | Chu Yueli, Xia Hongyi, Yun Che, Xiao Lie, Frozen Cloud Mistress | opened her entrances / opened all fifty-four / who opened | Qingyue chooses to tell; or someone sees a later treatment; Yun Che's medical eye (separate) |
@@ -32,4 +32,4 @@ Names are comma-separated; probes are separated by ` / ` (case-insensitive phras
 
 ## Checkpoint note
 
-These rows show the *designed* end-of-month state. With no drafted chapter yet, the ledger is a plan the prose must earn. A row listed as known at the checkpoint becomes true on the page only when the scene that teaches it is written.
+These rows show the designed state at the end of the first month. A row becomes true on the page only when a chapter shows the scene in which the person learns it. Chapter 01 is drafted and records no discoveries.
