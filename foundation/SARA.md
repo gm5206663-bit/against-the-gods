@@ -116,3 +116,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Caught on my own cold read:** I nearly "corrected" Xiao Lie back to "one step from True Profound" from the English. The fact row (C031) stopped me. Lesson L15.
 - **Changed my own design:** O027 now follows his archive (Yuan at the Xia gate with the dawn gifts), not my stone on the hill. Disclosed in OPEN-13.
 - **Still open:** his acceptance of the rewrite; OPEN-13, OPEN-14, OPEN-15; the rest of his clean-up order (Sara's missing files, the survey, Drive and GitHub).
+
+### 2026-12-01 — tenth pass: lighter
+
+- **The author:** the workshop and the chat were too heavy; pictures belong on Drive. I moved the 137 study pictures to Drive (two zips, md5 checked), removed local copies of Drive material, and set the rule in LESSONS L16: keep the workspace small and the replies short.

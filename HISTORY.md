@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — The workshop made light (Sara, tenth pass)
+
+- **The author:** "you make workshop and chat too heavy"; pictures go to Drive. 137 study pictures uploaded to Drive `Sara/study_images/` as two zips (md5 verified) and removed from the workspace, with the local copies of Drive material. Workspace 62 MB → under 3 MB. New lesson L16.
+
 ## 2026-12-01 — Chapter 01 rejected and rewritten; the workshop folded into the project (Sara, ninth pass)
 
 - **The author** rejected Chapter 01: no scene titles, missing beats, many mistakes, not canon style, more explanation than scene. He also ordered: only `against-the-gods` in the workspace; a note file of his every word (`Sara/AUTHOR_WORDS.md`); the missing Sara files; extra files deleted; everything organised and pleasant to read.

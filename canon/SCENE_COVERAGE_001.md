@@ -45,7 +45,7 @@
 
 ## Adaptation inventory
 
-Every adaptation that covers this span, what was actually seen, and what it gave the chapter (LESSONS C18). Status is `viewed` or `unavailable` (with what was tried). Study copies are private (`Sara/study/manhua/`, `Sara/study/donghua/`), never committed.
+Every adaptation that covers this span, what was actually seen, and what it gave the chapter (LESSONS C18). Status is `viewed` or `unavailable` (with what was tried). The pages and stills are kept on Drive (`Sara/study_images/`), never in the workspace or the repository.
 
 | Adaptation | Span | Status | Used | Notes |
 |---|---|---|---|---|

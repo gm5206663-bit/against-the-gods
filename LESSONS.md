@@ -226,6 +226,7 @@
 | L13 | **Learn the author's practice before asking him.** When he says "check my other projects", the answer is usually already in them; ask only what they leave open. | The author, 2026-12-01 | Practice |
 | L14 | **Every scene has a title, and the scene does the work.** A chapter is a run of `## Scene Title` units in short, dialogue-led paragraphs. Canon's own beats and lines come first; an authored addition earns its place only if the scene needs it, and anything that explains instead of happening is cut. Measure the draft against the source (paragraphs, dialogue share, similes) before presenting it. | The author, 2026-12-01 ("every scene don't happen title"; "more explanation then writeing scene") | Craft |
 | L15 | **A fact fixed in `canon/facts.json` beats a fresh glance at a translation.** During the rewrite the English Ch.2 ("break into the True Profound Realm") nearly undid C031; the Chinese and the fact row say Earth. Check the row before "correcting" a number. | Sara, 2026-12-01 | Evidence |
+| L16 | **Keep the workshop and the chat light.** Pictures, zips and copies of Drive files do not live in the workspace; they stay on Drive and are fetched when needed. Replies are short, tool output is quiet, and nothing already known is re-read or re-listed. A heavy chat is compressed, and what is compressed is lost. | The author, 2026-12-01 ("you make workshop and chat too heavy") | Practice |
 
 ---
 
