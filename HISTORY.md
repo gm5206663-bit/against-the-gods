@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-01 — Canon style: Chapters 03–04 rewritten (Sara, thirty-fourth pass)
+
+- **The author** quoted the Ch.04 circulation paragraph: "Now seriously i had problems with this type of method… Use canon style… clear and clean and readable… super natural is missing… learn from canon novel manhua."
+- **Study:** novel Ch.16–19 and Ch.31, and manhua ch.11–12 (viewed). Measured canon against my chapters: similes 0–2.2 vs 3.0–4.6 per 1000 words; Profound terms 5–9 vs 1.3–2.7 in cultivation scenes; far fewer ellipses and exclamations in mine.
+- **WRITING:** §1 corrected (it taught "do not explain"); new §8 Canon style with seven rules and the measurements.
+- **Ch.03 and Ch.04 (drafts)** rewritten in canon style, with all beats kept: named energies and meridians, a plain bottleneck instead of "the door", visible phenomena (blue and crimson glow, frost, heat, red-gold eyes) and sound words. Ch.04 gains the scene "Ice and Fire" (the circulation, archive 39 §4) and keeps the breath resonance separate (39 §5).
+- **Tools:** lint_prose SIMILE (FAIL on drafts over 2.5) and SUPERNATURAL (WARN under 3.0); a selftest mutation. Ch.01–02 (accepted) now WARN on both and are offered for a canon-style revision. L35.
+
 ## 2026-12-01 — Sara checks her own chapters (thirty-third pass)
 
 - **The author:** "Hey check yourself chapter's you created."

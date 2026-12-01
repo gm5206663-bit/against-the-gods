@@ -48,6 +48,7 @@
 |---|---|---|---|---|
 | manhua | ch.5 "Married in Name" (= novel Ch.7–8) | viewed | adopted: the ice crystal that cracks in her palm, the floor mist, Hong's call to the wine, the wedlock cup the translator notes was skipped, Chu Yueli out of the mist (S1, S2) | 12 pages. "Married in name" itself is dead (O034) |
 | manhua | ch.6 (= novel Ch.8–9) | viewed | adopted: the Great Elder's "hmph" and slammed cup; the young men's wine jar and "no one leaves sober"; four hours later; the two maids at the wall; the joke (S3, S4) | 15 pages. "Flower on dung" dead (D04); the lock-out dead; the Pearl's glow deferred |
+| manhua | ch.11–12 (= novel Ch.16–19) | viewed | style only (W-43): Frozen Cloud energy drawn as a pale blue glow in her palm with frost motes ("fzzz", "woosh"), Yulong's energy as a crackling aura ("boom"), the needles' white mist; used for the visible phenomena of S1 and S5 | 31 pages, viewed as contact sheets plus four pages full size |
 | donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | no new staging for Ch.7–9 beyond what Chapters 01–03 used | Recap clips and stills (P-005) |
 
 ## Authored (ours)

@@ -6,9 +6,9 @@
 
 ## 1 · Voice principles
 
-- **Show; do not explain in blocks.** Cultivation, realms and bloodlines appear through action and consequence.
-- **Consequences over spectacle.** A breakthrough, a fight, a loss each leaves a mark on body, relationship and world.
-- **Show power through its effect.** Profound energy is felt as pressure by the people around it. The effect shows the scale (L-10: counts are printed by tools, never written in prose).
+- **Canon style first (USER, W-43).** Clear, clean, readable. Say what happens in the cultivation world plainly: name the energy, the meridian, the realm and the result, and show what can be seen. §8 sets the rules.
+- **Consequences and spectacle both.** A breakthrough, a fight or a loss is shown as it happens (light, cold, heat, sound, the onlookers' shock), and it leaves a mark on body, relationship and world.
+- **Show power through what it does and what people see.** Canon names the phenomenon and, when needed, says plainly what it means (Ch.31: "the only people that can float in the sky… must at least reach the Sky Profound Realm"). Counts in prose are printed by tools (L-10).
 - **Each viewpoint character thinks in their own way.** Each POV character thinks in their own register (§6 sets who holds the view, and when). Canon leads keep their canon temperament unless a ruled divergence changes it.
 
 ---
@@ -112,3 +112,29 @@ The author's OC(s) get a voice law in `foundation/OC.md`: a one-line "how they s
 - Grading prose ("a thoughtful answer") is not showing it. Give the answer.
 
 **Revision.** Preserve accepted bodies; label unaccepted work; present revisions for acceptance (`REVISION_*.md`). Run `python3 tools/run_all.py` before declaring a pass done, then `tools/seal.py`.
+
+---
+
+## 8 · Canon style (USER, W-43)
+
+The author: "Use canon style… write clear and clean and readable… the supernatural is missing… learn from the canon novel and manhua." Studied: novel Ch.16–19 (Qingyue cultivating; the needle treatment), Ch.31 (Chu Yueli's arrival), and manhua ch.11–12 (Qingyue against Yulong; the needles), viewed page by page.
+
+**What canon does** (measured per 1000 words on Ch.1–19 and Ch.31):
+
+| Feature | Canon | My Ch.01–04 before W-43 |
+|---|---|---|
+| Similes ("as if", "like a", "the way a…") | 0–2.2 | 3.0–4.6 |
+| Profound/meridian/dantian/aura terms | 1.6–9.5 (5–9 in cultivation scenes) | 1.3–2.7 |
+| Exclamation marks | 3–15 | 2.5–8.6 |
+| Ellipses (…) | 6–14 | 0.6–4.3 |
+
+**Rules:**
+1. **Name it.** Profound Energy, Profound Strength, meridians, dantian, Profound Entrances, the bottleneck of the Nth level, Ice-attribute, Frozen Cloud Arts, Scarlet Flame bloodline, dragon might, Sword Qi. Never write "the door", "the knives" or "two currents in one bed" for something that has a name.
+2. **Mechanics in order.** Where the energy enters (the palm, the Laogong point), where it goes (wrist, arm, meridians, dantian), what it does (frosts the meridian, burns the wine, presses the bottleneck), and the result in plain words. Canon gives numbers when it can: "faster by twenty or thirty percent" (Ch.19).
+3. **Show what can be seen and heard.** Glow and its colour (her ice is pale blue, his fire crimson, his eyes a red-gold glint), mist, frost, heat-haze, candle flames bending, and sound words in italics (*Ka-cha!*, *Boom!*, *Weng…*, *Hiss!*). These are the manhua's panels put into words.
+4. **Inner reaction stated.** "His heart jumped", "Yuan's eyes went wide", inner thoughts in italics (*The tenth level!*). The onlookers react aloud.
+5. **Plain sentences.** One fact per sentence, around 13–16 words, no decorative image chains. One conventional simile is fine; three in a paragraph is not.
+6. **Canon punctuation.** Ellipses for a trailing thought or pause, and exclamation marks where a character is truly struck.
+7. **No abstract metaphor for an emotion or a bond** ("their auras stopped being strangers, the way two people who have shared a road…"). Say what they did and what each felt.
+
+`tools/lint_prose.py` measures rules 1 and 5: SIMILE (FAIL on a draft over 2.5 per 1000, WARN on an accepted chapter) and SUPERNATURAL (WARN under 3.0 per 1000).

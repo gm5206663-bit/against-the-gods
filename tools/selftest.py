@@ -48,7 +48,7 @@ The third elder frowned and turned the matter over with the others. Lan Ye held 
 
 ---
 
-Night came down wet and grey. Lan Ye ran the Frost Step sequence nine times on the roof tiles, breath fogging, until the cold settled into his ankles like a second set of bones. Below, Yun Che sharpened a borrowed blade and called up a question about the challenger's left side.
+Night came down wet and grey. Lan Ye ran the Frost Step sequence nine times on the roof tiles, breath fogging, until the cold settled into his ankles. Below, Yun Che sharpened a borrowed blade and called up a question about the challenger's left side.
 
 "He drops the shoulder before he cuts," Lan Ye called back. "Make him cut first."
 """
@@ -231,6 +231,7 @@ MUTATIONS = [
     ("duplicate paragraph", "lint_prose", sub(CH, "\n---\n\nThe elders", "\nLan Ye crossed the courtyard before the bell, sleeves tied back, and set his palm against the cold training post. Frost Step answered him; the flagstones under his heel whitened in a thin ring.\n\n---\n\nThe elders"), "DUPLICATE", True),
     ("sentient talent", "lint_prose", sub(CH, "Night came down", "The talent whispered a warning. Night came down"), "SENTIENT", True),
     ("canon copied into narration", "lint_prose", sub(CH, "Night came down", CANON_LINE + " Night came down"), "CANON COPY", True),
+    ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
     ("confession of absence", "lint_prose", sub(CH, "Night came down", "Nobody has said his name all day. Night came down"), "CONFESSION", True),
     ("character recites the law", "lint_prose", sub(CH, "\"Dawn, then,\"", "\"By the character law, dawn,\""), "LECTURE", True),
     ("OC off the page", "presence_audit", sub(CH, "Lan Ye", "the boy", 99), "MARKERS", True),
