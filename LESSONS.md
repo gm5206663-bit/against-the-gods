@@ -228,6 +228,7 @@
 | L15 | **A fact fixed in `canon/facts.json` beats a fresh glance at a translation.** During the rewrite the English Ch.2 ("break into the True Profound Realm") nearly undid C031; the Chinese and the fact row say Earth. Check the row before "correcting" a number. | Sara, 2026-12-01 | Evidence |
 | L16 | **Keep the workshop and the chat light.** Pictures, zips and copies of Drive files do not live in the workspace; they stay on Drive and are fetched when needed. Replies are short, tool output is quiet, and nothing already known is re-read or re-listed. A heavy chat is compressed, and what is compressed is lost. | The author, 2026-12-01 ("you make workshop and chat too heavy") | Practice |
 | L17 | **Don't ask what follows naturally.** If an answer follows from what is already approved (a True Profound prodigy is known in his own city), decide it, write it and record it. Ask the author only real choices that the story and his files leave open. | The author, 2026-12-01 ("this is natural thing, you should not ask this") | Practice |
+| L18 | **Every holder's Talent is its own.** A universal source (the Master Foundation) gives the laws; each world gets its own module, built from the holder's foundations, wants and that world's laws (`foundation/TALENT.md`). Nothing travels between projects. Read the source whole before designing. |
 
 ---
 

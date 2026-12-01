@@ -14,6 +14,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `CAST.md` | the canon people of arc 1: who, wants, voice, their panels | `WRITING.md` §6; voice checks |
 | `OC.md` | Jiang Yuan: profile, appearance, voice law, state, authority labels | presence, voice, label checks |
 | `TECHNIQUES.md` | every ability, classified | `tools/technique_ledger.py` |
+| `TALENT.md` | Yuan's Adaptation Talent in this world: grain, laws, depths, state, limits, portrayal, ledger | OC, TECHNIQUES, KNOWLEDGE S-01; each chapter's talent log row |
 | `KNOWLEDGE.md` | who knows what: every secret, its holders, its discovery path | `tools/knowledge_check.py` |
 | `RELATIONSHIPS.md` | the web between people, canon and ours | gate 4 |
 | `TIMELINE.md` | the lived chronology, the branch boundary, forward arcs | `ARC_01.md`, `WORLD_STATE.md` |
@@ -27,7 +28,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 ```
 canon/facts.json (C### canon · O### ours)
       │
-      ├─ OC · TECHNIQUES · KNOWLEDGE ──── who Yuan is, what he can do, what he knows
+      ├─ OC · TALENT · TECHNIQUES · KNOWLEDGE ── who Yuan is, how he grows, what he can do, what he knows
       ├─ CAST · RELATIONSHIPS ─────────── who everyone else is, and to each other
       ├─ TIMELINE · WORLD_STATE ───────── when and where
       ├─ ADAPTATION_MODULE · _LOG ─────── what changed because he exists
@@ -41,4 +42,4 @@ A change is not made until every dependent file changes in the same pass (RULES 
 
 ## Reading order (before writing a chapter)
 
-1. `ARC_01.md`: the span and its panels → 2. `CAST.md` and `OC.md`: the people → 3. `KNOWLEDGE.md`: who may know what → 4. `TECHNIQUES.md`: what may be used → 5. `TIMELINE.md` and `WORLD_STATE.md`: where things stand → 6. `ADAPTATION_LOG.md`: the bends in play. Then `python3 tools/brief.py`.
+1. `ARC_01.md`: the span and its panels → 2. `CAST.md`, `OC.md` and `TALENT.md`: the people → 3. `KNOWLEDGE.md`: who may know what → 4. `TECHNIQUES.md`: what may be used → 5. `TIMELINE.md` and `WORLD_STATE.md`: where things stand → 6. `ADAPTATION_LOG.md`: the bends in play. Then `python3 tools/brief.py`.

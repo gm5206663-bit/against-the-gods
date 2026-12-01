@@ -61,6 +61,8 @@ Each feature comes from something already true of him. Nothing here is decoratio
 2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation when each of the nine mortal realms is first established, Elementary through Sovereign; Divine Origin is not a tenth. The miniature sword-sheath property of his 54 entrances belongs to this body, not to Heavenly God's Spiritual Veins in general.
 3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born, not a dragon. One-time Virgin Seed, intact. Future stages: Scarlet Flame Dragon King, then Emperor, which are bloodline stages, not Profound Realms.
 
+The full design of the Talent in this world (its grain, the laws it works through, the ten depths, starting state, limits, portrayal and ledger) is `TALENT.md`.
+
 ### The no-ceiling law (USER, O003, and the author's standing order "do not self-limit powers")
 
 - The Ancestral God is not his ceiling, and the Ancestral Will is far below it. Linear time, fate and luck are never written as permanent walls on Yuan.
@@ -98,7 +100,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Qingyue | Spirit Profound 1; all 54 open (his treatment); left with Chu Yueli the afternoon Kuangyun's party went (third week) | USER | O017, O019, O025 |
 | Family wound | Xiao Lie and Lingxi in fifteen-year Reflection Gorge confinement; Yuan means to answer it by a credible path | CANON beat + USER (approved motive) | C021 |
 
-These checkpoint values are the *designed* state. **No prose chapter exists yet.** When Chapter 01 is drafted, `tools/config.json` `state_lines` start from its footer, and this table follows the footer, not the other way round (two-copies law, G1).
+These checkpoint values are the *designed* state at month-end. Chapter 01 (the wedding morning) is drafted; `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
 
 ## Placed OCs
 

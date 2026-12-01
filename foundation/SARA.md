@@ -128,3 +128,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twelfth pass: sync at Chapter 10
 
 - **The author:** Drive and GitHub wait until Chapter 10, then both together (OPEN-06). Explained OPEN-13 and OPEN-15 to him in plain terms.
+
+### 2026-12-01 — thirteenth pass: the Talent, designed
+
+- **The author:** study the Adaptation Talent fully, then design one proper to this world and to Yuan. Read the whole source and the archive's talent files first; built `foundation/TALENT.md` around Yuan's five grains (sword, fire, comprehension, want, bond) and this world's own laws. Wired it in. LESSONS L18.

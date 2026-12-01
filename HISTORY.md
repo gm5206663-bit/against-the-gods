@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — The Adaptation Talent designed for this world (Sara, thirteenth pass)
+
+- **The author:** study the Adaptation Talent seriously, then design a proper one for this world and Yuan, fitting its laws and system; every holder's Talent is different.
+- Studied the source zip in full (Master Foundation v2.0, the Level 0–10 Framework, the StoryOS firewall, a portrayal guide) and the Yuan archive files 03, 19, 29 and 38.
+- New `foundation/TALENT.md`: identity and grain, this world's laws, source architecture, the ten depths on this world's ladder, the wedding-morning state, limits, secrecy, portrayal, ledger and log. Wired into OC, TECHNIQUES, KNOWLEDGE S-01, FOUNDATION and README. The stale "no prose chapter" line in OC.md is fixed. LESSONS L18.
+
 ## 2026-12-01 — Sync timing set (Sara, twelfth pass)
 
 - **The author:** Drive and GitHub wait until Chapter 10; then sync and push together (OPEN-06). He asked for OPEN-13 and OPEN-15 to be explained.
