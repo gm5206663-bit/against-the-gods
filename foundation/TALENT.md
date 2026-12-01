@@ -1,6 +1,6 @@
 # TALENT — Jiang Yuan's Adaptation Talent
 
-**Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.**
+**Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.** His natural talents themselves are in `NATURAL_TALENTS.md`.
 
 Holder: Jiang Yuan · Checkpoint: the wedding morning, age sixteen (Chapter 01)
 
@@ -22,57 +22,15 @@ It reaches every part of him: body, blood, bones, meridians, Profound Veins, Pro
 
 ## 2 · Natural talents and the Adaptation Talent
 
-Yuan has natural talents, as every cultivator does. They are separate from the Adaptation Talent. The Adaptation Talent strengthens them, makes them work together, and can create new ones.
+Yuan's natural talents are his own inborn aptitudes: cultivation, sword, Metal and Space, weapon resonance, Fire, dragon physique and comprehension. They are recorded in `NATURAL_TALENTS.md`.
 
-### 2.1 Yuan's natural talents
-
-| Natural talent | Where it comes from | At sixteen |
-|---|---|---|
-| **Cultivation talent** | Profound Veins of exceptional quality; Profound Entrances | All 54 entrances permanently open (O009). He reached True Profound at thirteen and stands at True Profound 3 |
-| **Sword talent** | Nine-Tribulation Sword Heart Body (O004) | Natural Sword Qi; strong Sword Intent; a stable but developing Sword Mind (O024) |
-| **Metal and Space affinity** | Nine-Tribulation Sword Heart Body (O004) | Metal is active in his sword work; Space is still latent |
-| **Fire affinity and dragon physique** | Scarlet Flame True Dragon bloodline (O005) | Warm body, high vitality, dragon strength; seven dragon manifestations at initial mastery (O023) |
-| **Weapon resonance** | Sword Heart Body | Every weapon resonates with him at first; only swords and bladed weapons suit his cultivation (O013) |
-| **Comprehension** | Born with it (*design*) | High: he grasps arts and sword forms quickly |
-
-### 2.2 How the Adaptation Talent acts on them
+The Adaptation Talent acts on them in three ways:
 
 | Action | Meaning | Example |
 |---|---|---|
 | **Strengthens** | Raises a natural talent above its inborn level, and keeps raising it | Sword Intent is already strong at sixteen; his entrances stayed stable as they opened |
 | **Harmonizes** | Makes his natural talents work as one | The constitution's Sword Qi and the bloodline's Fire live in one body without harming it |
-| **Creates** | Turns repeated genuine experience into a new natural talent | See 2.3 |
-
-### 2.3 How a new natural talent is created
-
-When Yuan does something again and again with genuine desire, the Adaptation Talent first improves the skill. Then the skill becomes instinct, and finally the instinct becomes a natural talent: an aptitude that is now part of him, exactly as if he had been born with it.
-
-| Stage | What it means |
-|---|---|
-| 1 · Practice | He does it for real, repeatedly, and wants it |
-| 2 · Skill | He becomes good at it faster than others would |
-| 3 · Instinct | It comes without thought |
-| 4 · Natural talent | It is now an innate aptitude: permanent, and part of his body and soul |
-| 5 · Growing talent | It grows with him from then on, like his other natural talents |
-
-**Rules:**
-
-- A created natural talent is permanent.
-- It needs real repetition and real desire. Wishing alone is not enough.
-- It affects the skill: the skill comes easier, goes deeper, and improves faster.
-- It grows with Yuan through every later tier.
-
-**Examples:**
-
-| Repeated experience | Natural talent it can become | When |
-|---|---|---|
-| Opening and purifying Qingyue's 54 entrances over many mornings (O019) | A talent for perceiving and treating Profound Veins | First month |
-| Paired circulation with Qingyue (O017, O022) | A talent for dual cultivation harmony; compatibility with ice-natured energy | First month onward |
-| Physical intimacy with Qingyue, again and again | A natural talent in intimacy | After adulthood (O022) |
-| Facing the same fighting style many times | A talent for reading that style | Whenever it happens |
-| Working with the smith on Hengliu (O014, O016) | A talent for forging | If he keeps at it |
-
-Every created natural talent is entered in the ledger (§9.3).
+| **Creates** | Turns repeated genuine experience into a new natural talent: practice → skill → instinct → natural talent → growing talent | Opening Qingyue's entrances can become a talent for treating Profound Veins (`NATURAL_TALENTS.md` §3) |
 
 ---
 
@@ -287,19 +245,13 @@ It is revealed only through results that pile up over many chapters. Each discov
 | Developing | Sword Mind; Myriad Swords Return to Origin (three Sword Souls); Sword Intent |
 | Resistances | fire (broad); his own Sword Qi (since childhood); no poison yet |
 
-### 9.3 Created natural talents
-
-| Natural talent | From | Stage (§2.3) | Chapter |
-|---|---|---|---|
-| — | — | — | none yet |
-
-### 9.4 Growth log
+### 9.3 Growth log
 
 | Date | Ch | Change | Cause | Cost | Shown in |
 |---|---|---|---|---|---|
 | (before the story) | — | → Tier 1, late Mature | birth to sixteen; tribulations 1–3 | childhood pain | Chapter 01: True Profound 3, a full realm above Yulong |
 
-**After each chapter:** add a log row for any growth. Enter any new natural talent in §9.3. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
+**After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 
 ---
 

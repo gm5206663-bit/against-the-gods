@@ -38,7 +38,7 @@ Against the Gods — Project (Current)/
 ├── .gitignore           keeps Sara/ and caches out of the public repo
 ├── REVISION_*.md        revision records
 ├── foundation/          FOUNDATION (the index), ARC_01 (the arc plan), CAST (canon people),
-│                        OC, TALENT (Yuan's Adaptation Talent), TECHNIQUES (every ability),
+│                        OC, TALENT (Adaptation Talent), NATURAL_TALENTS, TECHNIQUES,
 │                        KNOWLEDGE (who knows what),
 │                        RELATIONSHIPS, TIMELINE, WORLD_STATE, ADAPTATION_MODULE,
 │                        ADAPTATION_LOG, SARA

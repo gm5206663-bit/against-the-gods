@@ -61,7 +61,7 @@ Each feature comes from something already true of him. Nothing here is decoratio
 2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation when each of the nine mortal realms is first established, Elementary through Sovereign; Divine Origin is not a tenth. The miniature sword-sheath property of his 54 entrances belongs to this body, not to Heavenly God's Spiritual Veins in general.
 3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born, not a dragon. One-time Virgin Seed, intact. Future stages: Scarlet Flame Dragon King, then Emperor, which are bloodline stages, not Profound Realms.
 
-His natural talents (cultivation, sword, Metal and Space, Fire and dragon physique, weapon resonance, comprehension) and the full design of the Adaptation Talent (how it grows with him, its tiers, its ledger) are in `TALENT.md`.
+His natural talents (cultivation, sword, Metal and Space, weapon resonance, Fire, dragon physique, comprehension) are in `NATURAL_TALENTS.md`. The Adaptation Talent (how it acts on them, how it grows with him, its tiers, its ledger) is in `TALENT.md`.
 
 ### The no-ceiling law (USER, O003, and the author's standing order "do not self-limit powers")
 

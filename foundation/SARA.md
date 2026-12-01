@@ -144,3 +144,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — sixteenth pass: natural talents apart, plain words
 
 - **The author:** natural talents are his own; the Adaptation Talent acts on them and creates new ones. Rewrote `TALENT.md` plainly, without negation lists or riddle-lines. LESSONS L21.
+
+### 2026-12-01 — seventeenth pass: NATURAL_TALENTS.md
+
+- **The author:** natural talents need their own file. Created `NATURAL_TALENTS.md`; `TALENT.md` points to it. LESSONS L22.

@@ -1,0 +1,146 @@
+# NATURAL TALENTS — Jiang Yuan
+
+**Owns: Yuan's natural talents — what each one is, where it comes from, where it stands now, how it grows — and every natural talent the Adaptation Talent creates.**
+
+Holder: Jiang Yuan · Checkpoint: the wedding morning, age sixteen (Chapter 01)
+
+Basis: the author's rulings (facts.json O004, O005, O009, O013, O014, O016, O017, O019, O022–O024); the novel's realm ladder (C006). Rows marked *design* are Sara's and can be revised.
+
+How the Adaptation Talent strengthens, harmonizes and creates natural talents is in `TALENT.md` §2. This file holds the talents themselves.
+
+---
+
+## 1 · What a natural talent is
+
+A natural talent is an inborn aptitude. In the novel, a cultivator's talent is judged by the quality of his Profound Veins, his comprehension, his constitution and his bloodline. Two people can train the same art for the same years and end far apart because of it.
+
+Yuan's natural talents come from four places:
+
+| Source | Talents it gives |
+|---|---|
+| Profound Veins and Profound Entrances | cultivation talent |
+| Nine-Tribulation Sword Heart Body (O004) | sword talent; Metal and Space affinity; weapon resonance |
+| Scarlet Flame True Dragon bloodline (O005) | Fire affinity; dragon physique |
+| Born with him | comprehension (*design*) |
+
+A fifth source opens through life: talents the Adaptation Talent **creates** from repeated experience (§3).
+
+---
+
+## 2 · Yuan's natural talents
+
+### 2.1 Cultivation talent
+
+- **Source:** Profound Veins of exceptional quality; 54 Profound Entrances.
+- **At sixteen:** all 54 entrances permanently open (O009). He reached True Profound at thirteen. True Profound 3 on the wedding morning, a full realm above Xiao Yulong (O030). True Profound 6 by the month's end (O017).
+- **In a scene:** Profound Strength that is dense and steady for his realm; breakthroughs that come early and clean. Elders who test him see it at once.
+- **Grows into:** faster realm breakthroughs at every stage; Profound Strength that stays denser than others of the same realm.
+
+### 2.2 Sword talent
+
+- **Source:** Nine-Tribulation Sword Heart Body (O004).
+- **At sixteen:** natural Sword Qi; strong Sword Intent; a stable but developing Sword Mind (O024). Three Sword Tribulations passed. Myriad Swords Return to Origin with three Sword Souls (O010). The Returning Current art and its forms (O016).
+- **In a scene:** a sword taken up for the first time feels familiar in his hand. He sees an opening one beat sooner. Sword masters such as Gu Yunting see the talent before they see the realm.
+- **Grows into:** Sword Mind complete; Sword Intent rising toward Sword Domain and the laws of the sword; tribulations 4–9.
+
+### 2.3 Metal and Space affinity
+
+- **Source:** Nine-Tribulation Sword Heart Body (O004).
+- **At sixteen:** Metal is active in his sword work. Space is latent.
+- **In a scene:** a blade's edge holds better in his hands. Space shows nothing yet.
+- **Grows into:** Metal Intent; Space awakening in a later tribulation (*design*: Tier 2).
+
+### 2.4 Weapon resonance
+
+- **Source:** Sword Heart Body.
+- **At sixteen:** every weapon resonates with him at first touch. Only swords and bladed weapons suit his cultivation (O013). Hengliu restored, used and repaired (O014).
+- **In a scene:** he knows a weapon's balance and flaw on lifting it. Other weapons answer him, and he puts them down.
+- **Grows into:** command of many blades at once; Hengliu's immature consciousness emerging (Tier 3).
+
+### 2.5 Fire affinity
+
+- **Source:** Scarlet Flame True Dragon bloodline (O005).
+- **At sixteen:** Fire-element arts come easily. Broad resistance to fire.
+- **In a scene:** heat that would burn others only warms him. Fire arts take him days where they take others months.
+- **Grows into:** Scarlet Flame dragon fire; Fire laws.
+
+### 2.6 Dragon physique
+
+- **Source:** Scarlet Flame True Dragon bloodline (O005), complete and pure, human-born.
+- **At sixteen:** a warm body; high vitality; dragon strength; quick, clean recovery from injury. Seven dragon manifestations at initial mastery (O023). The Virgin Seed, one time, after adulthood (O022).
+- **In a scene:** he outlasts men twice his size; cuts close within days; his hands are warm.
+- **Grows into:** manifestations at higher mastery; Dragon King (Tier 3) and Dragon Emperor (Tier 4), stage timing *design*.
+
+### 2.7 Comprehension (*design*)
+
+- **Source:** born with him.
+- **At sixteen:** high. He grasps arts and sword forms quickly and sees how a technique is built.
+- **In a scene:** he watches a form once and finds its weak step. Explaining is harder for him than doing.
+- **Grows into:** grasping Intent, then laws; later, the Great Dao.
+
+---
+
+## 3 · Created natural talents
+
+### 3.1 How one is created
+
+When Yuan does something again and again with genuine desire, the Adaptation Talent first improves the skill. Then the skill becomes instinct, and the instinct becomes a natural talent, part of him exactly as if he had been born with it.
+
+| Stage | What it means |
+|---|---|
+| 1 · Practice | He does it for real, repeatedly, and wants it |
+| 2 · Skill | He becomes good at it faster than others would |
+| 3 · Instinct | It comes without thought |
+| 4 · Natural talent | An innate aptitude, permanent, part of his body and soul |
+| 5 · Growing talent | It grows with him from then on, like his inborn talents |
+
+**Rules:**
+
+- A created natural talent is permanent.
+- It needs real repetition and real desire. Wishing is not enough.
+- It changes the skill: easier, deeper, faster to improve.
+- It grows with Yuan through every later tier of the Adaptation Talent.
+- It may join an inborn talent and strengthen it (example: vein treatment joins his cultivation talent).
+
+### 3.2 Likely in arc 1
+
+| Repeated experience | Natural talent it can become | When |
+|---|---|---|
+| Opening and purifying Qingyue's 54 entrances over many mornings (O019) | perceiving and treating Profound Veins | first month |
+| Paired circulation with Qingyue (O017, O022) | harmony in dual cultivation; ease with ice-natured energy | first month onward |
+| Physical intimacy with Qingyue, again and again | a natural talent in intimacy | after adulthood (O022) |
+| Facing the same fighting style many times | reading that style | whenever it happens |
+| Working with the smith on Hengliu (O014, O016) | forging | if he keeps at it |
+
+### 3.3 Ledger
+
+| Natural talent | From | Stage (§3.1) | First seen | Latest change |
+|---|---|---|---|---|
+| — | — | — | — | none yet |
+
+---
+
+## 4 · Growth by tier
+
+The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them.
+
+| Talent | Tier 1 (now) | Tier 2 | Tier 3 | Tier 4 |
+|---|---|---|---|---|
+| Cultivation | 54 entrances open; True 3 | Spirit–Sky | Emperor–Sovereign | Divine realms |
+| Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
+| Metal and Space | Metal active; Space latent | Space awakens (*design*) | Both at Intent | Both at law |
+| Weapon resonance | all weapons answer; Hengliu used | many blades | Hengliu stirs to consciousness | Hengliu rebuilt with him |
+| Fire | broad resistance; easy Fire arts | Scarlet Flame fire | Fire Intent | Fire laws |
+| Dragon physique | seven manifestations, initial | manifestations grow | Dragon King | Dragon Emperor |
+| Comprehension | arts and forms | Intent | laws | the Great Dao |
+
+---
+
+## 5 · Writing them
+
+- Show a natural talent through what happens: the breakthrough, the opening seen, the wound closed, the elder's face.
+- Name the talent the way the novel does: "sword talent", "comprehension", "Profound Veins", "bloodline". People in the story judge talent constantly; let them.
+- Every reaction to Yuan accounts for his talent and his looks (O031).
+- A created talent appears in the prose only after the repetition is on the page.
+
+**After each chapter:** update §2 if an inborn talent changed; move any created talent through §3.3; log the growth in `TALENT.md` §9.

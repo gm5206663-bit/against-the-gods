@@ -232,6 +232,7 @@
 | L19 | **Every approved trait ripples through every reaction.** A canon line was written for canon's causes: Situ's contempt and his "too excited" fit a trash groom, not a genius groom's brother. Before keeping any canon reaction, ask who now stands in that place and what *they* would naturally say. Small ripples (a doctor's diagnosis, a servant's sneer kept out of earshot, an alibi in the stables) grow into large ones; write them in. |
 | L20 | **A foundation is a system with a centre.** Build it around its central law (for the Talent: it grows with him), then make every part answer that law: measures, sources, ladder, ruler, synergy, ledger, a tool that holds its state. A list of rules is not a design. |
 | L21 | **Say it plainly, and keep categories apart.** Natural talents (veins, constitution, bloodline, comprehension) are his; the Adaptation Talent acts on them and can create new ones. Write foundations in clear full sentences with the novel's terms: no riddle-lines ("heat and recovery lean toward the dragon"), no lists of what a thing is not, no needless negations. |
+| L22 | **A separate thing gets its own file.** When I separate a concept, give it a file that owns it, as the house does for every foundation; a section inside another file keeps them tangled. |
 
 ---
 
