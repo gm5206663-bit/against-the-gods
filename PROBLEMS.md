@@ -7,7 +7,7 @@ Format — one row per problem. `tools/presence_audit.py` reads `DEBT` rows: a n
 | ID | Kind | Opened | Item | Owed by | Status |
 |---|---|---|---|---|---|
 | P-002 | BLOCK | 2026-12-01 | Canon rows C020–C028 are still provisional (archive-reported or general knowledge, not yet read in the text). **Chapter 01 cleared 2026-12-01:** Ch.1–6 read in full; C019 verified; C029–C030 added. Ch.1–3 read in the Chinese too; Ch.4–6 in English only (read the Chinese before Chapter 02). Manhua ch.1–4 viewed; donghua ep.1 seen through official clips (P-005). Each remaining row blocks only the chapter that leans on it: C020 Ch.32, C021 Ch.30–34, C022 Ch.31/36, C027 Ch.45–46, C028 Ch.40+ | Sara | open |
-| P-003 | BLOCK | 2026-12-01 | Realm ladder (C006) differs between translations. The lower ladder (Elementary → Sovereign) is stable; the divine-tier names are unverified. OPEN-02 now rules the novel governs, so the names come from the novel's own terms when that span is read; the English rendering is Sara's craft (delegated). Due before any chapter reaches Sovereign | Sara | open |
+| P-003 | BLOCK | 2026-12-01 | Realm ladder (C006) differs between translations. The lower ladder (Elementary → Sovereign) is stable; the divine-tier names are unverified. OPEN-02 now rules the novel governs, so the names come from the novel's own terms when that span is read; the English rendering is Sara's craft (delegated). Due before any chapter reaches Sovereign | Sara | resolved 2026-12-01: C006 verified (xxsy 凡体九境 · 神玄七境; Baidu English entry); STORY.md ladder corrected |
 
 <!-- Example of a debt row the presence audit recognises:
 | P-010 | DEBT | 2026-12-05 | skill "Heavenly Poison" silent 13 ch — pay by Chapter 15 | Sara | open |

@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — The Talent rebuilt around growing together (Sara, fifteenth pass)
+
+- **The author:** the Talent needs large room for growth; it grows stronger with the user; define it very seriously, as a foundation; organised, systematic, synergic, clear and clean.
+- `foundation/TALENT.md` rebuilt in ten parts around the Law of Growing Together (G1–G7), eight measures, the growth sources, the spiral, seven tiers on the realm ladder aligned with the Sword Tribulation triads, the growth ruler, the synergy ladder, and a working cycle per chapter. `coherence_check.py` now holds the Talent's Current tier against STATUS. C006 verified with the full ladder (Divine Spirit and Divine King had been missing); P-003 resolved; STORY.md ladder corrected. LESSONS L20.
+
 ## 2026-12-01 — Chapter 01 checked for ripples (Sara, fourteenth pass)
 
 - **The author:** Yuan is an orphan but the most talented and handsome, and the world must react naturally; Situ's "too excited" does not fit a brother; many small butterfly effects are missing. Check the entire chapter.

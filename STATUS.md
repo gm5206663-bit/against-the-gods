@@ -12,7 +12,7 @@
 |---|---|---|
 | Foundation | **laid, reorganised** | 2026-12-01, Sara. Arc plan (`foundation/ARC_01.md`) and canon cast (`foundation/CAST.md`) added; CRAFT merged into WRITING §7 |
 | Lesson book | **written** | `LESSONS.md`, categories A–L |
-| Problem list | **open** | `PROBLEMS.md`: P-002, P-003 open; P-001, P-004 closed |
+| Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
 | canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
 | chapters/ | **Chapter 01 drafted, unaccepted** | canon Ch.1–3; awaiting the author's word |
@@ -42,7 +42,7 @@ Mirrors `python3 tools/state.py --current` (Chapter 01 footer).
 
 ## Open threads (pointer)
 
-`OPEN.md`: **OPEN-13** (Chapter 01's two new WORKING designs, O027 and O028; they stand unless overruled) and **OPEN-15** (adaptation staging); OPEN-14 resolved (O030). `PROBLEMS.md`: P-002 (remaining provisional rows) and P-003.
+`OPEN.md`: **OPEN-13** (Chapter 01's two new WORKING designs, O027 and O028; they stand unless overruled) and **OPEN-15** (adaptation staging); OPEN-14 resolved (O030). `PROBLEMS.md`: P-002 (remaining provisional rows); P-003 resolved (C006 verified).
 
 ## Acceptance
 

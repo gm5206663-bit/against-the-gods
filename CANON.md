@@ -44,7 +44,7 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | Novel vs manhua/donghua on any beat | W-01 vs W-04/W-05 | **Novel governs** (OPEN-02, 2026-12-01). The adaptations' staging is used wherever it doesn't contradict; each contest found is added as a row here |
 | "Qingyue leaves after the month" | W-07 vs W-01 Ch.38 | **Novel governs:** she leaves the afternoon after Kuangyun's party, within days (C016). The AU timing is the approved design O025 |
 | "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
-| Realm-ladder names past Sovereign | W-02 vs translations | C006 provisional; divine-tier names are P-003 |
+| Realm-ladder names past Sovereign | W-02 vs translations | **Settled 2026-12-01:** C006 verified (seven divine realms, then Divine Extinction, True God, Creation God, Ancestral God); P-003 resolved |
 | Time from the porridge to the waking (Ch.1) | W-01 Chinese 两刻钟 (about half an hour) vs W-01 English translation "two hours" | **The Chinese governs:** about half an hour (C019; LESSONS C16) |
 | Xiao Lie's rank | W-01 五长老 (Fifth Elder); W-04 "Fifth Elder" (agrees); W-05 official recap 三长老 (Third Elder) | **Novel governs:** Fifth Elder (C030) |
 | Yulong's name | W-01 萧玉龙; W-05 official recap 萧云龙 | **Novel governs:** 萧玉龙, Xiao Yulong |

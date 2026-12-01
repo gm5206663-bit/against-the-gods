@@ -96,6 +96,23 @@ def run():
                 ibad += 1
     if not ibad:
         rep.ok("INDEX: every foundation/ and canon/ file is named in its folder index")
+
+    # TALENT: the Talent's current tier must match Yuan's realm in STATUS (TALENT.md Part III, law G1)
+    tiers = {1: ("Elementary", "Nascent", "True"), 2: ("Spirit", "Earth", "Sky"),
+             3: ("Emperor", "Tyrant", "Sovereign"), 4: ("Divine Origin", "Divine Soul", "Divine Tribulation",
+             "Divine Spirit", "Divine King", "Divine Sovereign", "Divine Master"),
+             5: ("Divine Extinction", "True God"), 6: ("Creation God",), 7: ("Ancestral God",)}
+    talent, status = C.read("foundation/TALENT.md"), C.read("STATUS.md")
+    if talent and status:
+        mt = re.search(r"\*\*Current tier:\*\*\s*Tier (\d)", talent)
+        ms = re.search(r"Yuan realm:\s*([A-Z][A-Za-z ]+?) Profound|Yuan realm:\s*(Divine [A-Z][a-z]+|True God|Creation God|Ancestral God)", status)
+        realm = (ms.group(1) or ms.group(2)).strip() if ms else None
+        if not mt or not realm:
+            rep.bad("TALENT: cannot read the Current tier line in TALENT.md or the Yuan realm line in STATUS.md")
+        elif realm not in tiers.get(int(mt.group(1)), ()):
+            rep.bad(f"TALENT: TALENT.md says Tier {mt.group(1)}, but STATUS puts Yuan at {realm}")
+        else:
+            rep.ok(f"TALENT: Tier {mt.group(1)} matches Yuan's realm ({realm})")
     return rep
 
 

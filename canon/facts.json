@@ -93,13 +93,13 @@
   },
   {
    "id": "C006",
-   "claim": "Realm ladder (to verify; translations differ): Elementary -> Nascent -> True -> Spirit -> Earth -> Sky -> Emperor -> Tyrant -> Sovereign -> Divine Origin -> Divine Soul -> Divine Tribulation -> Divine Sovereign -> Divine Master.",
+   "claim": "Realm ladder: nine mortal realms Elementary (初玄) -> Nascent (入玄) -> True (真玄) -> Spirit (灵玄) -> Earth (地玄) -> Sky (天玄) -> Emperor (王玄) -> Tyrant (霸玄) -> Sovereign (君玄); seven divine realms Divine Origin (神元) -> Divine Soul (神魂) -> Divine Tribulation (神劫) -> Divine Spirit (神灵) -> Divine King (神王) -> Divine Sovereign (神君) -> Divine Master (神主); then the ancient true-god realms Divine Extinction (神灭) -> True God -> Creation God -> Ancestral God. Each realm has ten levels. English renderings vary.",
    "class": "E",
    "witness": "W-02",
-   "grade": "provisional",
+   "grade": "verified",
    "owner": "CANON.md",
    "status": "canon",
-   "note": "Partly confirmed 2026-12-01: Elementary, Nascent, True, Spirit and Sky Profound appear in Ch.37/38/214. Divine-tier names still unverified (P-003)."
+   "note": "Lower ladder confirmed in Ch.2, 37, 38, 214. Divine and ancient tiers checked 2026-12-01 against xxsy.net/ask/qkghvyciqkg (凡体九境 · 神玄七境) and the English Baidu entry (baike.baidu.com/en/item/Against the Gods/978735). Earlier draft missed Divine Spirit and Divine King. Resolves P-003."
   },
   {
    "id": "C007",
