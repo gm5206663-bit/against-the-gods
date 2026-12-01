@@ -39,7 +39,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 - Every gain costs Profound Strength, food, rest or pain.
 - "Nothing is absolute", and nothing is self-limited.
 
-**Never his:** the Sky Poison Pearl and Yun Che's Pearl-driven silver-needle opening (Yuan may use needles to guide his own method, D08), Dragon God blood, the Villa's three swords, and the Phoenix inheritance.
+**Never his:** the Sky Poison Pearl and Yun Che's Pearl-driven silver-needle opening (Yuan may use needles to guide his own method, D08), an inborn Dragon God bloodline, and the Villa's three swords. Dragon God and phoenix power are not "never": he gains them later at the Phoenix God and Dragon God trials and makes a Dragon-Phoenix God bloodline (W-47, O041, O042).
 
 ## 3 · Everyone else in arc 1
 

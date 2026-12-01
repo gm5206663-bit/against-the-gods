@@ -44,7 +44,7 @@ T8 and T9 are on the page (Chapters 01–02 rewritten W-46, awaiting re-acceptan
 
 ## Forward arcs (planned for later arcs; not resolved in arc 1)
 
-Villa life · Qingyue at Frozen Cloud · the long-distance marriage · the Shen faction's discovery · Hengliu's awakening · the fourth Sword Tribulation at Spirit Profound · Myriad Swords toward 54 · Yuan's own art beyond Returning Current · the Chain's real consequences · Frozen End completion and the adult union · the bloodline's growth and any fusion (O032) · Yuanba's path · the Yun family and the wider Blue Wind / Profound Sky conflicts · the Ancestral God and the Abyss.
+Villa life · Qingyue at Frozen Cloud · the long-distance marriage · the Shen faction's discovery · Hengliu's awakening · the fourth Sword Tribulation at Spirit Profound · Myriad Swords toward 54 · Yuan's own art beyond Returning Current · the Chain's real consequences · Frozen End completion and the adult union · the bloodline's growth and any fusion (O032) · **the Phoenix God trials and the Dragon God trials, and the Dragon-Phoenix God bloodline (author, W-47, O041; canon ground: the Phoenix Trial Ground in the Ten Thousand Beast Mountains, Ch.104–119, and the Dragon God's Legacy in the Wasteland of Death, Ch.174–192; `canon/study/TRIALS.md`)** · Yuanba's path · the Yun family and the wider Blue Wind / Profound Sky conflicts · the Ancestral God and the Abyss.
 
 ## Realm and cosmology floor
 

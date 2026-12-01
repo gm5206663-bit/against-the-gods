@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-01 — The Phoenix God and Dragon God trials, and the Dragon-Phoenix God bloodline (Sara, thirty-eighth pass)
+
+- **The author (W-47):** Yuan takes part in the Phoenix God trials and the Dragon God trials in the future, and makes a Dragon-Phoenix God bloodline.
+- **Recorded:** O041 (USER); canon C035 (Phoenix Trial) and C036 (Dragon God's Trial), provisional from excerpts; Sara's working direction O042 with OPEN-19; new study `canon/study/TRIALS.md`.
+- **Conflicts fixed:** the never-lists in POWER_MAP and OC.md ("Dragon God blood", "the Phoenix inheritance") now say only *inborn* Dragon God blood is never his; the TECHNIQUES Phoenix row now cites the AU ruling; DRAGONS.md §4 no longer says the never-list stands; TALENT "Fuses", NATURAL_TALENTS, CHARACTER_STATS, TIMELINE forward arcs and STORY rule 12 carry the fact.
+- **Not changed:** O005 (his inborn line stays Scarlet Flame True Dragon); no chapter text.
+
 ## 2026-12-01 — Chapters 01–02 rewritten under the three new rules (Sara, thirty-seventh pass)
 
 - **The author (W-46):** "Yes rewrite them."

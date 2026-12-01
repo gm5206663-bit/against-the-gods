@@ -42,5 +42,5 @@ Read by `tools/technique_ledger.py`. Every cell must be filled; `—` is allowed
 |---|---|---|
 | Sky Poison Pearl / silver-needle 54-opening method | Yun Che | Canon treatment (C013) and his own later opening (C027). Yuan's treatment of Qingyue is his own (O019) |
 | Limitless, Celestial Yuan and Celestial Yang swords; Dragon Fault | Heavenly Sword Villa / canon owners | Hengliu is his father's sword |
-| Dragon God blood, marrow, soul, or Virgin Seed | canon | His bloodline is the Scarlet Flame True Dragon (O005, C025) |
-| Phoenix inheritance or trial mechanics | canon | Not to be transferred without an explicit AU ruling |
+| Dragon God blood, marrow, soul, or Virgin Seed | canon | His inborn bloodline is the Scarlet Flame True Dragon (O005, C025); what he gains at the Dragon God trials is decided by the trial's rules and causes (W-47, O041, O042) |
+| Phoenix inheritance or trial mechanics | canon | AU ruling (W-47, O041): Yuan takes part in the Phoenix God trials; what he gains follows the trial's rules (C035, O042, OPEN-19) |

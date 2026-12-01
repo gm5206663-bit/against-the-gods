@@ -14,6 +14,13 @@ Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can
 
 ## Resolved
 
+### OPEN-19 · The Phoenix God and Dragon God trials and the Dragon-Phoenix God bloodline (O041, O042) — **DIRECTION DECIDED 2026-12-01 by Sara under the author's delegation (W-47, OPEN-18)**
+
+The author fixed the future (O041): Yuan takes part in both sets of trials and makes a Dragon-Phoenix God bloodline. Sara's working direction (O042, `canon/study/TRIALS.md` §5): his inborn Scarlet Flame line stays; he earns what each trial gives by its own rules; who receives what, Yuan or Yun Che, is decided by the scene's causes; the Adaptation Talent joins the three lines, at a cost. The full design is written after the full canon chapters (Ch.104–119, 174–193, 316, 450–457) are read, before the arc reaches them. Overrule any part at any time.
+
+---
+
+
 ### OPEN-18 · The author's delegation — **STANDING since 2026-12-01 (W-35)**
 
 *"One thing if something i don't anything or reply… Then you should understand yourself, and choose when needed… Like this things also, chose yourself."* And: *"ask questions when genuinely need."* Sara asks only when a question genuinely needs the author. Anything he leaves unanswered, and anything she can understand from canon, the archive and the approved designs, she decides, records with a label and builds on. Rows that cite OPEN-18 are Sara's standing decisions; the author can overrule any of them at any time.

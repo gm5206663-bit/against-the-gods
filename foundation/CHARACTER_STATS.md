@@ -54,7 +54,7 @@ Twelve years have passed since the ravine; their present realms are not set unti
 | Sword Tribulations | 3 of 9 | 3 of 9 |
 | Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit |
 | Sword Souls | 3 | 3 |
-| Bloodline | complete and pure; development open (O032) | the same |
+| Bloodline | complete and pure; development open (O032); future Dragon-Phoenix God bloodline (O041) | the same |
 | Virgin Seed | intact | intact |
 | Twin Circulation | none | practised |
 | Hengliu | restored; no consciousness | the same |

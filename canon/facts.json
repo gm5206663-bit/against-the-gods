@@ -380,6 +380,26 @@
    "owner": "characters/SITU_HOUSE.md",
    "status": "canon",
    "note": "Ch.2 Chinese (zongheng / sina); Ch.9 and Ch.22 English (wuxiaworld), read 2026-12-01."
+  },
+  {
+   "id": "C035",
+   "claim": "The Phoenix Trial (Ch.104–119): the Phoenix Trial Ground inside the Phoenix Clan's grounds in the Ten Thousand Beast Mountain Range, Blue Wind; it opens once a month and each challenger may enter once in a lifetime; its keeper is the Phoenix Spirit, an immortal soul left by the phoenix; three stages (Purgatory Flame Demon, Arrows of the Phoenix, Corruption of the Heart's Flame); Yun Che, the first challenger without phoenix blood in a thousand years, passes on the Fire Seed's immunity, receives the Phoenix inheritance and the World Ode of the Phoenix fragments, Nascent 2 → 10. A Phoenix God's spirit gives its phoenix soul and origin energy only once in its life (Ch.450). There are two phoenix spirits: the Divine Phoenix Sect's (dead when Feng Xue'er was 13; hers) and the Blue Wind one (Yun Che's) (Ch.457).",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "provisional",
+   "owner": "canon/study/TRIALS.md",
+   "status": "canon",
+   "note": "Read as English excerpts of Ch.108, 450, 457 and the fan wiki Timeline, 2026-12-01 (W-47); the full chapters are read before the arc (OPEN-19)."
+  },
+  {
+   "id": "C036",
+   "claim": "The Dragon God's Trial (Ch.174–192): the Dragon God's Legacy cave in the Wasteland of Death, the Primordial Azure Dragon's voice; three stages (the first: Stone Dragon Warriors at the challenger's own realm, in growing numbers); 129 earlier challengers died; Yun Che enters with the crippled Chu Yuechan, passes, and receives six drops of Dragon God's blood (True 4 → 7, then 10 after fusion).",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "provisional",
+   "owner": "canon/study/TRIALS.md",
+   "status": "canon",
+   "note": "Read as an English excerpt of Ch.180 and the fan wiki Timeline, 2026-12-01 (W-47); Ch.193 and 316 are in canon/study/DRAGONS.md."
   }
  ],
  "authored_facts": [
@@ -822,6 +842,28 @@
    "ruling": "Sara's decision (archive 04 §8 left the soothing provider to design; W-35 delegation, OPEN-18)",
    "witness": "W-01, W-07",
    "note": "Medicines also eased the strain in childhood (archive 04 §8); Xiao Lie paid for them, and Situ Yun supplied them."
+  },
+  {
+   "id": "O041",
+   "claim": "In the future Yuan takes part in the Phoenix God trials and the Dragon God trials, and he makes a Dragon-Phoenix God bloodline. This realises the author's O032 example; the rest of his future stays open (W-28).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "canon/study/TRIALS.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-47)",
+   "witness": "W-07",
+   "note": "Canon trials: C035, C036. Amends the never-list: Dragon God blood and phoenix power are no longer 'never' as acquisitions; his inborn line stays Scarlet Flame True Dragon (O005)."
+  },
+  {
+   "id": "O042",
+   "claim": "Working direction for O041: his inborn Scarlet Flame True Dragon line stays (O005); he earns what he takes from each trial by its own rules (one entry per challenger; one soul and origin energy per phoenix spirit; the Dragon God's reward as the trial gives it); who receives what, Yuan or Yun Che, is decided by the scene's causes, never by default; the Adaptation Talent joins the three into the Dragon-Phoenix God bloodline, and the joining costs him (WRITING §9).",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "canon/study/TRIALS.md",
+   "ruling": "Sara's decision under the author's delegation (OPEN-19, OPEN-18)",
+   "witness": "W-01, W-07",
+   "note": "Final design after the full canon chapters are read, before the arc."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

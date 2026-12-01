@@ -59,7 +59,7 @@ Each feature comes from his parents, his foundations or his life. The probes in 
 
 1. **Adaptation Talent** (USER, O003). Innate, permanent, part of his whole existence: body, blood, veins, entrances, energy, comprehension, emotion, will, sword, bloodline, and how he meets the world. It follows his genuine desire and will, consciously, unconsciously and by instinct. It strengthens his natural talents and can create new ones from repeated experience, and it grows stronger as he grows. Its ultimate reach includes fate, luck, causality, time, space, laws and all things. Future Yuan surpasses the Ancestral God and transcends time.
 2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation as he enters each of the nine mortal realms, Elementary through Sovereign: nine in all. His 54 entrances are miniature sword sheaths because of this body.
-3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born. One-time Virgin Seed, intact. Its future is open. Through the Adaptation Talent it can fuse with bloodlines he gains later; acquired Fire Phoenix blood, for example, could make a dragon-phoenix line (O032).
+3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born. One-time Virgin Seed, intact. Its future is open. Through the Adaptation Talent it can fuse with bloodlines he gains later (O032). **Fixed by the author (W-47, O041):** in the future he takes part in the Phoenix God trials and the Dragon God trials and makes a Dragon-Phoenix God bloodline (`canon/study/TRIALS.md`).
 
 His natural talents (cultivation, sword, Metal and Space, weapon resonance, Fire, dragon physique, comprehension) are in `NATURAL_TALENTS.md`. The Adaptation Talent (how it acts on them, how it grows with him, its tiers, its ledger) is in `TALENT.md`.
 
@@ -104,7 +104,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 - Never calmed, balanced or reconciled by default. His anger, cruelty and grudges land when the moment earns them, and they cost something (W-44, WRITING §9).
 - Never moralising about good and evil. He follows what he wants.
 - Never knows what he cannot know (see `KNOWLEDGE.md`): no Artifact of Fate, no Chain, no foreknowledge of the novel.
-- Never Dragon God blood, Sky Poison Pearl methods, or the Villa's three famous swords.
+- Never an inborn Dragon God bloodline (his inborn line is the Scarlet Flame True Dragon, O005); never Sky Poison Pearl methods or the Villa's three famous swords. Dragon God and phoenix power gained through the trials are the author's future (W-47, O041), on the trials' own rules (O042).
 - Never narrated in modern, technical, game or corporate words (lint locks, archive file 12 §10).
 
 ## Checkpoint state — end of the first married month (both sixteen)

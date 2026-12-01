@@ -81,7 +81,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 - **Source:** Scarlet Flame True Dragon bloodline (O005), complete and pure, human-born.
 - **At sixteen:** a warm body; high vitality; dragon strength; quick, clean recovery from injury. Seven dragon manifestations at initial mastery (O023). The Virgin Seed, one time, after adulthood (O022).
 - **In a scene:** he outlasts men twice his size; cuts close within days; his hands are warm.
-- **Grows into:** manifestations at higher mastery. Beyond that the bloodline's future is open: it can grow, change, or fuse with bloodlines he acquires, for example into a dragon-phoenix line (O032).
+- **Grows into:** manifestations at higher mastery. Beyond that the bloodline's future is open: it can grow, change, or fuse with bloodlines he acquires (O032). The author has fixed one fusion: after the Phoenix God and Dragon God trials, a **Dragon-Phoenix God bloodline** (W-47, O041).
 
 ### 2.7 Comprehension (*approved*)
 

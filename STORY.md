@@ -19,7 +19,7 @@
 9. **Yun Che's gifts stay Yun Che's.** The Sky Poison Pearl, his medicine and his later inheritances are his, with canon limits (C003, C013, C027; C002 contested). Never hand them to Yuan, and never expand them without a ruling.
 10. **One owner per fact, said on the file's first line.** If a number appears, it lives in `canon/facts.json` with a witness grade.
 11. **Causes before copies.** Yuan's existence changes causes from his birth on (D01). A canon event happens only while its cause remains. When the cause changes, the event changes with it (archive rule 9).
-12. **No ceiling on Yuan** (O003). Future Yuan surpasses the Ancestral God, through fate, luck and time, and beyond time. Scenes show his present ability; his present limits are never written as permanent.
+12. **No ceiling on Yuan** (O003). Future Yuan surpasses the Ancestral God, through fate, luck and time, and beyond time. Scenes show his present ability; his present limits are never written as permanent. One future is fixed by the author: he takes part in the Phoenix God trials and the Dragon God trials and makes a Dragon-Phoenix God bloodline (W-47, O041, `canon/study/TRIALS.md`).
 
 ---
 

@@ -36,7 +36,7 @@ Read 2026-12-01 (W-34). Sources: novel Ch.193 (the Seed, quoted), Ch.316 (marrow
 
 ## 4 · What this means for Yuan
 
-Yuan's line (O005: complete, pure Scarlet Flame True Dragon, human-born) is **not** the Dragon God's. It is a True Dragon line of the Fire element: the same family of being as the Scarlet Dragon of the Blue Wind ranges and the Chiyang family's Scorching Sunfire Dragon. The project's never-list (no Dragon God blood) stands.
+Yuan's line (O005: complete, pure Scarlet Flame True Dragon, human-born) is **not** the Dragon God's. It is a True Dragon line of the Fire element: the same family of being as the Scarlet Dragon of the Blue Wind ranges and the Chiyang family's Scorching Sunfire Dragon. His inborn line is not Dragon God blood. In the future he takes part in the Dragon God trials and makes a Dragon-Phoenix God bloodline (W-47, O041; `TRIALS.md`).
 
 | Point | Design | Label |
 |---|---|---|
@@ -47,4 +47,4 @@ Yuan's line (O005: complete, pure Scarlet Flame True Dragon, human-born) is **no
 | **The Virgin Seed** | Canon gives the Seed to six-drop Dragon God blood. A complete, pure True Dragon line carries its own once-in-a-life dragon primordial yang: O005 stands as the author's ruling; its working, by canon analogy, is the Ch.193 working (yin–yang compatibility; healing; a share of his bloodline; a breakthrough) | USER (O005) + CANON analogy (Ch.193) |
 | His yang and her Ice | Canon's dragon yang *aids* a female bloodline rather than stifling it (Ch.852). With Qingyue this is a reason the exchange (MARRIAGE §7) helps her, once the Frozen End Divine Arts are complete (Ch.382) | CANON analogy + USER (O022) |
 | Fire and Ice in one circulation | Canon says the two weaken each other and only law-defying power fuses them. So in the Twin Circulation they run side by side and are never forced into one (MARRIAGE §3, §5). Fusing them is a far-future possibility for him, never a given | CANON (Ch.1192, 1223) + USER (W-24 "do not self-limit") |
-| Fusion of bloodlines | Canon: divine bloodlines refuse each other; Yun Che is the exception. Yuan's fusion ability (O032) comes from the Adaptation Talent, which is why it is rare and remarkable when it happens | CANON (Ch.1223) + USER (O032) |
+| Fusion of bloodlines | Canon: divine bloodlines refuse each other; Yun Che is the exception. Yuan's fusion ability (O032) comes from the Adaptation Talent, which is why it is rare and remarkable when it happens. Its fixed future case: the Dragon-Phoenix God bloodline (O041) | CANON (Ch.1223) + USER (O032, O041) |
