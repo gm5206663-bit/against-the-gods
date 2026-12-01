@@ -90,6 +90,8 @@ Conditions: both adults; Qingyue has fully cultivated the Frozen End Divine Arts
 
 What that inheritance makes of his bloodline, and of hers, is open (O032).
 
+Canon's whole record of dual cultivation (every case, the vital essences, the cauldron, the moral line) and this design checked against it: `canon/study/DUAL_CULTIVATION.md`. Dragon yang aids a female bloodline instead of stifling it (Ch.852): one more reason the exchange helps her.
+
 ## 8 · Rules
 
 - Her agency first, in every scene.

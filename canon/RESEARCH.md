@@ -13,6 +13,7 @@
 | *Ni Tian Xie Shen*, Ch.214 | W-01 | read, verified | Qingyue's true cultivation at the marriage (C009) |
 | *Ni Tian Xie Shen*, Ch.1–6 | W-01 | **read** (English, Chinese Ch.2–3), 2026-12-01 | the wedding morning and the wedding (C019, C029–C031); `Sara/study/novel/READING_CH01-06.md` |
 | *Ni Tian Xie Shen*, Ch.7–38 | W-01 | **text saved** (English, `Sara/study/novel/en/`, 2026-12-01); searched for the Situ house (Ch.9, 22) and the realm lines; full study owed span by span before the chapters that use them (P-002) | C034 |
+| *Ni Tian Xie Shen*, topic chapters 193, 226, 316, 382, 557, 665, 852, 1192, 1223, 1256, 1738, 1924–1931, 2061, 2165; Baidu Baike (Xia Qingyue, Mu Xuanyin, Chu Yuechan, Feng Xue'er); fan wiki (Dragon God Legacy, Scarlet Dragon, Dragon God Realm) | W-01, W-03 | **read for topics**, 2026-12-01 (W-34) | `canon/study/DRAGONS.md`, `BODIES.md`, `DUAL_CULTIVATION.md`, `XIA_QINGYUE_LIFE.md`; O037, O038 |
 | *Ni Tian Xie Shen*, Ch.1891–1892, 1929–1931 | W-01 | **read in full** (English: novelbuddy, novgo; Chinese lines: lnmtl, hjwzw), 2026-12-01 | Situ Xuan in both timelines; the Will's account (C024, C032, C033) |
 | *Ni Tian Xie Shen*, Ch.2 (Chinese) | W-01 | read for the physician's name, 2026-12-01 | 司徒允, first physician (C034) |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |

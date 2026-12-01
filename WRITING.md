@@ -25,6 +25,8 @@
 
 A chapter outside the band fails RULES gate 10. Choose the levels by chapter type and state them on the card.
 
+**Length (USER, W-34).** A chapter is **4,000–5,000 words** of prose, the length of the accepted Chapters 01 (3,756) and 02 (4,424). The length is filled with scenes, never with summary: more beats walked, more reaction in the room, more of the people in it. `tools/lint_prose.py` warns outside 3,500–5,500 (`config.json` `style.chapter_words`).
+
 ---
 
 ## 3 · Dialogue share

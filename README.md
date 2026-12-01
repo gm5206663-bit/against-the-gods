@@ -46,7 +46,8 @@ Against the Gods — Project (Current)/
 │                        CHARACTER_STATS, SARA
 ├── characters/          one full file per person (README is the index and template)
 ├── canon/               RESEARCH, facts.json, scene coverage,
-│                        SOURCE_ARCHIVE (map of the author's Yuan archive in Drive)
+│                        SOURCE_ARCHIVE (map of the author's Yuan archive in Drive),
+│                        study/ (topic studies: dragons, bodies, dual cultivation, Qingyue)
 ├── tools/               the sixteen-layer suite + brief, accept, seal (table below)
 ├── chapters/            Chapter_NN_*.md
 └── Sara/                Sara's private workshop (excluded from public snapshot)

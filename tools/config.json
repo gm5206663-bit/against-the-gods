@@ -230,6 +230,10 @@
    "the days passed",
    "months passed",
    "time flew"
+  ],
+  "chapter_words": [
+   3500,
+   5500
   ]
  },
  "thresholds": {

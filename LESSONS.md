@@ -239,6 +239,7 @@
 | L26 | **Study every source fully before summarising, merging or deleting anything, and carry every kind of file it holds.** A source file's information goes into the project in full (research, butterfly effects, character files, family history, fate, stats, event matrices) before the source is set aside. Check the files before asking the author what they already answer. (The author, 2026-12-01, W-31.) |
 
 | L27 | **Understand, then design. Never leave a thing "open" for lack of knowledge.** When a person, place or event matters and I don't know it, I research it (every chapter that touches it, in the Chinese where the English is thin, and what I already know) until I can design it, then decide it with a label and an overrule handle. "Not established" is honest only after the study is done. Situ Xuan was left open; Ch.1892 showed she was alive the whole time. (The author, 2026-12-01, W-32.) |
+| L28 | **Know the lead and the heroine to the bottom.** The OC's blood, body and powers, and the heroine's whole life, are studied from the novel itself (every chapter that defines them, early and late) and written down as topic studies in `canon/study/`, before chapters spend them. A design that only names a thing ("pure True Dragon blood", "dual cultivation") without the canon beneath it writes shallow scenes. (The author, 2026-12-01, W-34.) |
 
 ---
 

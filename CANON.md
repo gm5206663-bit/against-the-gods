@@ -116,4 +116,8 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/RESEARCH.md` | what has been read, what is owed, and the reading plan |
 | `canon/SOURCE_ARCHIVE.md` | the map of the author's Yuan archive (W-07) and what it did and didn't establish |
 | `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage of the canon span behind Chapter 01. One `SCENE_COVERAGE_NNN.md` per chapter |
+| `canon/study/DRAGONS.md` | the dragon race, True Dragon blood, the Dragon God's legacy and the Virgin Seed; what they mean for Yuan's line (W-34) |
+| `canon/study/BODIES.md` | veins, entrances, the special constitutions and the sword path; where the Sword Heart Body sits (W-34) |
+| `canon/study/DUAL_CULTIVATION.md` | yin, yang, vital essences, cauldrons and every dual-cultivation case; the Yuan–Qingyue design checked (W-34) |
+| `canon/study/XIA_QINGYUE_LIFE.md` | Qingyue's whole canon life, who she is across it, and what it asks of her here (W-34) |
 | `canon/SCENE_COVERAGE_002.md` | the same for Chapter 02 (beats 13–24 of the old single Chapter 01, split W-31) |

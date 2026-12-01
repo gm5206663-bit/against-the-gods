@@ -50,6 +50,7 @@ Status: **carried** (shown on the page, chapter cited) · **owed** (must be show
 | B-22 | Qingyue's love for Yuan (O034) | the Chain's misfortune now has Yuan as a route (FATE §4) | Qingyue, Yuan | new | standing; never shown as a curse |
 | B-23 | Xia Yuanba's nine-tenths (Ch.1930) | unchanged cost; whether Yuan's medicine or Talent ever sees it is open | Yuanba | kept | open |
 | B-24 | Yuan's Space affinity active (O033) | his sword can carry space from the start in small ways; observers of a sword exchange may see something they cannot name | sparring partners, Gu Yunting | new | owed (first visible use) |
+| B-25 | Yuan knows Qingyue's energy turns in nine (O038, S-12) | the secret that brings Ye Xinghan to Frozen Cloud (Ch.665) now has a second guardian who knows something is there | Qingyue, Frozen Cloud, whoever spies on her | standing | standing |
 
 ## 3 · Removed for good (do not write)
 

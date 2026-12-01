@@ -10,6 +10,10 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 
 ## Rulings needed, not blocking
 
+### OPEN-17 · Dragon presence, dragon yang, and the nine-turning energy (O038) — **open since 2026-12-01; Sara's design stands until the author overrules it**
+
+From the W-34 study (`canon/study/DRAGONS.md`, `BODIES.md`, `DUAL_CULTIVATION.md`): Yuan's dragon line makes beasts wary of him (Ch.557); its yang is the heat he carries and the cost of his waiting (Ch.852); and in the three days inside Qingyue's veins he felt her energy turn in nine (Ch.2061). He does not know the name Nine Profound Exquisite Body, keeps it to himself and guards it. Overrule any point and Sara reworks the files that spend it.
+
 ### OPEN-16 · Situ Xuan and the governor's house (O036) — **open since 2026-12-01; Sara's design stands until the author overrules it**
 
 The novel shows Situ Xuan still lives in the restored history (Ch.1892) but never says how she survived without Xiao Ying, or what she is to anyone now. Sara's design, from Ch.1892, 1929–1931, 2, 9 and 22: her kinsman Situ Yun (the Ch.2 physician, made the governor's cousin) kept her alive with medicine; no engagement; same nature, lighter; she wanted Yuan and he declined her once at the Lantern Festival; her father bargains her toward Yulong. Texture only in arc 1. Full file: `characters/SITU_XUAN.md`.

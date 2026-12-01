@@ -29,6 +29,7 @@ Names are comma-separated; probes are separated by ` / ` (case-insensitive phras
 | S-09 | The Will took most of Yuanba's primordial energy | CANON | (no one) | — | Xia Yuanba, Xia Hongyi, Xia Qingyue, Jiang Yuan | primordial energy / Yuanba's energy | Late-novel reveal only |
 | S-10 | Yun Che is not Xiao Ying's son (the infant exchange) | CANON | Xiao Lie, Yun Che, Jiang Yuan, Xiao Lingxi, Xiao Yulong | — | Xiao Kuangyun | not Xiao Ying's son / infant exchange | Public at Ch.30 in canon; the fuller Yun-family story comes from Xiao Lie (C018, C022) |
 | S-11 | Yuan's future surpasses the Ancestral God (beyond time) | USER | (no one as a stated fact, Yuan included) | — | Jiang Yuan, Xia Qingyue, Yun Che | beyond time / surpass the Ancestral God | Never stated in-world in the opening arc; shown later through what he does |
+| S-12 | Qingyue's profound energy turns in nine (the Nine Profound Exquisite Body's early sign, Ch.2061) | WORKING | Jiang Yuan (the fact, not the name), Xia Qingyue (the body, by name), Chu Yueli (the body, by name) | — | Xiao Lie, Yun Che, Xia Hongyi, Xiao Lingxi, Xiao Kuangyun | turns in nine / nine-revolution / Exquisite Body | Yuan felt it during the treatment (O038). In canon the body is spied on before the Frozen Cloud disaster (Ch.665) |
 
 ## Checkpoint note
 

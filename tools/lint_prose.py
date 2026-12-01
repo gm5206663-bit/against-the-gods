@@ -24,6 +24,7 @@ WARN
   OPENINGS     a chapter opening that repeats an earlier chapter's (F8)
   SUMMARY      time-skip summary markers — walk skips as scenes (F2)
   RUN-ON       sentences over the cap
+  LENGTH       prose outside the chapter length (config style.chapter_words; 4–5k, W-34)
   THIN         prose under 900 words — read it for the summary disease (F3)
 
 Usage: python3 tools/lint_prose.py [--quiet]
@@ -126,8 +127,11 @@ def run():
         long_ = [s for s in C.sentences(p) if len(C.words(s)) > cap]
         if long_:
             rep.warn(f"{tag} RUN-ON: {len(long_)} sentence(s) over {cap} words")
+        lo, hi = style.get("chapter_words", [3500, 5500])
         if nw < 900:
-            rep.warn(f"{tag} THIN: {nw} words — check for the summary disease, length itself is free (F3)")
+            rep.warn(f"{tag} THIN: {nw} words — check for the summary disease (F3)")
+        elif not lo <= nw <= hi:
+            rep.warn(f"{tag} LENGTH: {nw} words — the chapter norm is 4–5k (WRITING §2, W-34)")
     rep.ok(f"{len(chs)} drafted chapter(s) linted; canon text on disk: {'yes' if cgrams else 'none (CANON COPY idle)'}")
     return rep
 

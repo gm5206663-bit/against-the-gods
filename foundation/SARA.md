@@ -176,3 +176,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-fourth pass: Chapters 01–02 accepted
 
 - **The author** accepted both chapters. Recorded with `tools/accept.py`; O027–O029 USER; OPEN-13 and OPEN-15 resolved.
+
+### 2026-12-01 — twenty-fifth pass: the lead and the heroine, studied
+
+- **The author:** 4–5k words a chapter; know Yuan's blood and body, dual cultivation and Qingyue fully; Qingyue is the second lead. Four studies in `canon/study/`; O037, O038, OPEN-17, S-12, B-25, L28.

@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Yuan, dual cultivation, Qingyue studied; chapters 4–5k (Sara, twenty-fifth pass)
+
+- **The author:** chapters are 4–5k words, Chapter 03 like 01–02; study Yuan (blood, body, everything) and yin–yang dual cultivation fully; Qingyue is important in the fic and in Yuan's life.
+- Four topic studies in `canon/study/` (DRAGONS, BODIES, DUAL_CULTIVATION, XIA_QINGYUE_LIFE). O037 (USER), O038 (WORKING, OPEN-17), KNOWLEDGE S-12, B-25. WRITING §2 length rule; lint_prose LENGTH warn. Pointers in XIA_QINGYUE, MARRIAGE, NATURAL_TALENTS. LESSONS L28.
+
 ## 2026-12-01 — Chapters 01–02 accepted (Sara, twenty-fourth pass)
 
 - **The author:** "I accept both chapter's." Card STATUS set to accepted; body hashes recorded in `chapters/ACCEPTED.json`. Their staging rows O027, O028, O029 become USER; OPEN-13 and OPEN-15 resolved. Chapter 03 (canon Ch.4–6) is next.

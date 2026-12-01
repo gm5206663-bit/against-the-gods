@@ -778,6 +778,28 @@
    "ruling": "Sara's design from C032-C034 (W-32: understand, then design); stands until the author overrules it (OPEN-16)",
    "witness": "W-01",
    "note": "Replaces B-12 'open'. The novel does not say how the restored history kept her alive; this row decides it."
+  },
+  {
+   "id": "O037",
+   "claim": "Xia Qingyue is an important character in this fan fiction and in Yuan's life: the second lead, with her own wants, choices, cultivation and fate running beside his; in every chapter she is in she wants something and does something.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "characters/XIA_QINGYUE.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-34: 'Qingyue is an important character in this fan fiction and in Yuan's life')",
+   "witness": "W-07",
+   "note": "Study: canon/study/XIA_QINGYUE_LIFE.md."
+  },
+  {
+   "id": "O038",
+   "claim": "Body and bloodline consequences from the W-34 study: (1) Yuan's True Dragon blood carries a dragon presence (Ch.557): profound beasts grow wary of him, lesser dragon-blooded beasts give way; people feel it only when his blood rises; a higher dragon line does not bow. (2) His blood is strongly yang (Ch.852): his heat, and the real effort his waiting for Qingyue costs him. (3) During the treatment Yuan felt that Qingyue's profound energy turns in nine as nobody else's does (the Exquisite Body's early sign, Ch.2061). He does not know its name; he keeps it secret and guards it.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "canon/study/DRAGONS.md",
+   "ruling": "Sara's design from the W-34 study (W-32: understand, then design); stands until the author overrules it (OPEN-17)",
+   "witness": "W-01",
+   "note": "Point (3) is KNOWLEDGE S-12 and B-25."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

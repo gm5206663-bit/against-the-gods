@@ -66,6 +66,8 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 
 ### 2.6 Dragon physique
 
+**Canon basis:** `canon/study/DRAGONS.md` (the dragon race, True Dragon blood, dragon presence, dragon yang, the Seed; O038).
+
 - **Source:** Scarlet Flame True Dragon bloodline (O005), complete and pure, human-born.
 - **At sixteen:** a warm body; high vitality; dragon strength; quick, clean recovery from injury. Seven dragon manifestations at initial mastery (O023). The Virgin Seed, one time, after adulthood (O022).
 - **In a scene:** he outlasts men twice his size; cuts close within days; his hands are warm.

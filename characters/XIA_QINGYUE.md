@@ -14,6 +14,9 @@
 - Nine Profound Exquisite Body; Heart of Snow Glazed Glass. Feng Qianhui later warns she must finish the Frozen End Divine Arts before giving up her vital Yin. CANON (Ch.226, Ch.382; archive 25)
 - Revealed at the end as the Artifact of Fate: made by the Ancestral Will from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy, meant to marry and protect Yun Che and to carry the misfortune that balances his fortune. The Will says it cannot control what she becomes. CANON (Ch.1930–1931)
 - Cool on the outside, soft underneath, very strong-willed: this is the temperament Lingxi asked the Will for. CANON (Ch.1930)
+- Her whole life after the wedding (Heaven Basin and the lotus; the cut hair; the Moon God throne; the blood divorce; the swapped Blue Pole Star; the fall into the Abyss; Shen Wuyi; the marriage contract she never let go of) and the six constants of who she is: `canon/study/XIA_QINGYUE_LIFE.md`. Her body and the cauldron danger: `canon/study/BODIES.md`, `DUAL_CULTIVATION.md`. CANON
+
+**Importance (USER, O037, W-34).** She is the second lead of this fan fiction and the most important person in Yuan's life. Her wants, choices, cultivation and fate run beside his for the whole story. In every chapter she is in, she wants something and does something; she is never his reward or his support.
 
 ## 2 · In this AU
 
@@ -79,5 +82,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Third week (Ch.37–38; O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); reaches Spirit 1; leaves with Chu as Yuan's wife. They agree on letters and family channels.
 
 ## 9 · Forward
+
+**The spine of the marriage (INFERENCE from canon §2 of the study).** Her instinct is canon's: love by deeds, in silence, taking the cost onto herself and letting others hate her for it. Yuan is open and will not let her carry anything alone. Every great choice she makes in the story is that conflict.
 
 Frozen Cloud Asgard and her rise; the long-distance marriage; the Frozen End Divine Arts and the later one-time exchange (O022); the Chain's misfortune reaching the people she values, which now includes Yuan (WORKING, archive 35 §7); the Artifact truth, revealed far later.
