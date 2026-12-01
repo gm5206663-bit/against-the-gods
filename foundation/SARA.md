@@ -192,3 +192,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-eighth pass: Chapter 04
 
 - **The author:** "Next." Chapter 04 drafted (canon Ch.7–9 first half, ~5k words); manhua ch.5–6 viewed; SCENE_COVERAGE_004; S-07 knower updated; sync core refreshed.
+
+### 2026-12-01 — twenty-ninth pass: powers, understood
+
+- **The author:** understand Yuan's powers, everyone's, and everything to this point. Every power record re-read against Chapters 01–04; `POWER_MAP.md` written; Ch.03–04 drafts corrected (Talent named, Hengliu ring, accidental dragon presence, Space sense, Yuan's voice); TALENT §9, NATURAL_TALENTS §3.3, TECHNIQUES, CHARACTER_STATS, KNOWLEDGE S-07 brought level; coherence LEVEL check; L31.

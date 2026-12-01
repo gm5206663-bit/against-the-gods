@@ -28,6 +28,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `FATE.md` | the Ancestral Will, the Artifact, the Chain, how Yuan changes Yun Che's fate, what the Will knows | KNOWLEDGE, XIAO_LINGXI, XIA_QINGYUE |
 | `BUTTERFLY_EFFECTS.md` | every ripple (B-##) downstream of the divergences, and whether the page carried it | each chapter footer; PROBLEMS |
 | `OPENING_MATRIX.md` | canon Ch.1–38 one row each; the wedding-morning order; knowledge across that morning | ARC_01, chapter cards |
+| `POWER_MAP.md` | one page of every power, realm, limit and secret as of the newest drafted chapter; read before drafting; points to the owning files (W-38) | TALENT, NATURAL_TALENTS, TECHNIQUES, SWORD_PATH, CHARACTER_STATS, KNOWLEDGE |
 | `CHARACTER_STATS.md` | the checkable numbers per person (realm, entrances, arts, weapon) at the wedding and at her departure | OC, CAST, `characters/` |
 | `SARA.md` | Sara's operating file and dated ledger | `tools/check_sara.py` |
 

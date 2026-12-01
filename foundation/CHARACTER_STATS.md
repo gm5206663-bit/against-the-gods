@@ -16,7 +16,7 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
 | **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
 | **Xia Yuanba** | 15 | Elementary 4; fights on par with sixth | *to read* | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
-| **Xia Hongyi** | *to read* | *to read* | | | | | | |
+| **Xia Hongyi** | *not stated through Ch.38* | *not stated through Ch.38*; a merchant, never shown fighting | | | | | | CANON Ch.4 |
 | **Situ Xuan** | 16 | Elementary 8 (O036) | the same | not measured | weak at birth; raised on medicine | | | C032, C033, O036 |
 | **Situ Nan** | about 45 | True 10 (O036) | the same | | | | | C034, O036 |
 
@@ -26,9 +26,9 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 |---|---|---|---|---|
 | Xiao Yulong | 20 | Nascent 3 | Clan Head's son; dantian stabbed Ch.34 (canon) | C029 |
 | Xiao Yang | 19 | Elementary 9 | Second Elder's youngest grandson | C029 |
-| Xiao Yunhai | *to read* | *to read* | Clan Head | |
-| Xiao Kuangyun, Xiao Ba, Xiao Jiu | *to read* | *to read* | Xiao Sect visitors | C021 |
-| Chu Yueli | *to read* | Sky 7 | Frozen Cloud Seven Fairies | C012 |
+| Xiao Yunhai | *not stated through Ch.38* | *not stated through Ch.38*; "preeminent in the Xiao Clan" in cultivation (Ch.27); below Xiao Lie, who is the city's strongest (Ch.2) | Clan Head | CANON Ch.27 |
+| Xiao Kuangyun, Xiao Ba, Xiao Jiu | *not stated through Ch.38* | Kuangyun: "only average among the Xiao Sect's young" (Ch.22), yet "higher than Yulong by many levels" (Ch.35); Xiao Moshan beside him shows no readable aura (Ch.22) | Xiao Sect visitors | C021; CANON Ch.22, 35 |
+| Chu Yueli | *not stated* | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); "ten of me together could not" (Xiao Sect guard, Ch.31) | C012; CANON Ch.31 |
 | Gu Yunting | *Sara designs* | Sky (level open) | Villa elder | O020 |
 | Qiu Shouyi | *Sara designs* | *open* | Villa forging hall | archive 28 |
 

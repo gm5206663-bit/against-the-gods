@@ -4,7 +4,7 @@
 
 Holder: Jiang Yuan · Checkpoint: the wedding morning, age sixteen (Chapter 01)
 
-**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 3
+**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 4
 
 Basis: the author's rulings (facts.json O003–O005, O009, O013, O017, O019, O022, O024); the novel's realm ladder (C006); the author's Adaptation Talent framework (Drive, SOURCE_ARCHIVE row 16), adapted to this world. Rows marked *design* are Sara's and can be revised.
 
@@ -220,7 +220,7 @@ The bloodline is True Dragon now, and its future is open (O032). Hengliu is rest
 
 Nobody knows the Adaptation Talent by name, not even Yuan. He knows that he learns fast, heals clean, and that a sword feels right in his hand.
 
-Others see results. Xiao Lie knows the boy is unusual. Gu Yunting sees a rare sword talent. Qingyue, secretly at True Profound 10, can measure his True Profound 3 with her two fingers. Later, experts of the God Realm may guess that something in him adapts, but not what it is.
+Others see results. Xiao Lie knows the boy is unusual. Gu Yunting sees a rare sword talent. Qingyue, secretly at True Profound 10, measured his True Profound 3 with her two fingers on the wedding night (Chapter 03). Later, experts of the God Realm may guess that something in him adapts, but not what it is.
 
 It is revealed only through results that pile up over many chapters. Each discovery goes in the chapter footer under `### Discoveries` (KNOWLEDGE S-01).
 
@@ -228,11 +228,11 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 ## 9 · Ledger
 
-### 9.1 Now (the wedding morning)
+### 9.1 Now (dawn after the wedding night, end of Chapter 04)
 
 | | State |
 |---|---|
-| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 3; True 6 by the month's end, O017) |
+| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 4, unsettled for some days; True 5 in week 2 and True 6 on the last night, O017) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed |
@@ -245,13 +245,14 @@ It is revealed only through results that pile up over many chapters. Each discov
 |---|---|
 | Permanent | the body of sixteen years; clean healing; 54 stable entrances; three tribulations; Returning Current art and forms; seven dragon manifestations (initial); Hengliu (use, repair) |
 | Developing | Sword Mind; Myriad Swords Return to Origin (three Sword Souls); Sword Intent |
-| Resistances | fire (broad); his own Sword Qi (since childhood); no poison yet |
+| Resistances | fire (broad); his own Sword Qi (since childhood); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
 
 ### 9.3 Growth log
 
 | Date | Ch | Change | Cause | Cost | Shown in |
 |---|---|---|---|---|---|
 | (before the story) | — | → Tier 1, late Mature | birth to sixteen; tribulations 1–3 | childhood pain | Chapter 01: True Profound 3, a full realm above Yulong |
+| wedding night, before dawn | 04 | True Profound 3 → 4 (no tier change) | the first paired circulation with Qingyue: her measured Frozen Cloud current met, refined and returned as Scarlet Flame (Twin Circulation, O017); the door he had held shut since dawn | a whole night sitting; a ravenous hunger at dawn; some days to settle the level | Chapter 04, "Frost Under the Window": the fifty-four sheaths ring; "Fourth level" |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

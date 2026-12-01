@@ -113,6 +113,16 @@ def run():
             rep.bad(f"TALENT: TALENT.md says Tier {mt.group(1)}, but STATUS puts Yuan at {realm}")
         else:
             rep.ok(f"TALENT: Tier {mt.group(1)} matches Yuan's realm ({realm})")
+        # LEVEL (W-38): the realm *and level* named on the Current tier line must equal STATUS's,
+        # so a breakthrough cannot leave TALENT.md's ledger a level behind the page
+        line = re.search(r"\*\*Current tier:\*\*[^\n]*", talent)
+        lt = re.search(r"([A-Z][a-z]+) Profound (\d+)", line.group(0)) if line else None
+        ls = re.search(r"Yuan realm:\s*([A-Z][a-z]+) Profound (\d+)", status)
+        if lt and ls and lt.groups() != ls.groups():
+            rep.bad(f"LEVEL: TALENT.md's Current tier line says {lt.group(1)} Profound {lt.group(2)}, "
+                    f"but STATUS puts Yuan at {ls.group(1)} Profound {ls.group(2)}; update TALENT.md §9")
+        elif lt and ls:
+            rep.ok(f"LEVEL: TALENT.md and STATUS agree on {ls.group(1)} Profound {ls.group(2)}")
     return rep
 
 

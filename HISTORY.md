@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-01 — Powers audited; Chapters 03 and 04 corrected (Sara, twenty-ninth pass)
+
+- **The author:** "I think you seriously need to understand Yuan power's and others All things to this point." Every power record re-read (OC, TALENT, NATURAL_TALENTS, TECHNIQUES, SWORD_PATH, CHARACTER_STATS, the studies, the character files, KNOWLEDGE) and checked line by line against Chapters 01–04. Ch.01–02 (accepted) needed no change.
+- **Chapter 04 fixes:** the Talent was named in narration (against TALENT §8/§10), now written as results; Hengliu "rang" though it has no consciousness (O014), so the ring moves to the fifty-four sheaths; the footsteps are now tracked by his Space sense; Yuan answers Xiao Li with a line; the seven levels meet delight and a challenge to spar; the hunger cost of a breakthrough is shown.
+- **Chapter 03 fixes:** the zhengtu's bow was an accident he was "shaken" by, though he has known and practised his blood since childhood, so it is now aimed, with the cost that a street felt it; Yuan answers Xiao Bo's mule barb with a joke before the heat rises.
+- **Records:** new `foundation/POWER_MAP.md`; TALENT §9 (True 4 row), NATURAL_TALENTS §3.3, TECHNIQUES SYNC, CHARACTER_STATS (canon-stated cells for Yunhai, Kuangyun, Chu Yueli, Hongyi), KNOWLEDGE S-07 (Hongyi knows the sect, not the realm). `tools/coherence_check.py` LEVEL. README status. L31.
+
 ## 2026-12-01 — Chapter 04 drafted (Sara, twenty-eighth pass)
 
 - **The author:** "Next." Chapter 04 "Frost Under the Window" drafted from canon Ch.7 to the middle of Ch.9 at ~5k words: she tells Yuan her sect, realm and rule; the wedlock cup; Chu Yueli and the month; the toasts and the drinking challenge; Che's vow and the wine poured out; "five steps"; the first paired circulation (non-explicit, O022); Yulong and Xiao Yang; Che's Pearl; True 4 at dawn and footprints in her frost.

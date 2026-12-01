@@ -36,7 +36,7 @@ Yuan laughed, and some of the day went out of him with it. He sat down on the ed
 
 "You never asked. You looked. Every time I touched you, you looked at me afterward as if I were a book written in a script you almost knew." She turned her right hand palm up between them. "So read it."
 
-A bead of light gathered in her palm, pale blue, and grew. It became a crystal of ice the size of a plum, many-faced, so clear the candle flames showed through it upside down. Frost crept out from under her feet across the red carpet in a slow white ring. The air in the room dropped until his breath smoked.
+A bead of light gathered in her palm, pale blue, and grew. It became a crystal of ice the size of a plum, many-faced, so clear the candle flames showed through it upside down. Frost crept out from under her feet across the red carpet. The air in the room dropped until his breath smoked.
 
 The crystal cracked, once, loudly. Then it broke into a dozen bright pieces, which turned to mist before they could fall.
 
@@ -44,7 +44,7 @@ Nobody in Floating Cloud City cultivated ice. Yuan had known that since he was s
 
 "Frozen Cloud Arts," she said.
 
-"Frozen Cloud…" He stopped. He had heard it once, from Grandfather, in a list said the way other men listed mountains. Heavenly Sword Villa. Frozen Cloud Asgard. The Xiao Sect. Burning Heaven Clan. They were the four great sects of the Blue Wind Empire, which even the royal house bowed to. "Frozen Cloud Asgard."
+"Frozen Cloud…" He stopped. He had heard it once, from Grandfather, in a list said the way other men listed mountains. Heavenly Sword Villa. Frozen Cloud Asgard. The Xiao Sect. Burning Heaven Clan. "Frozen Cloud Asgard."
 
 "My master is a palace elder. She found me when I was twelve. I've been her disciple since." Qingyue's voice was even, but she was watching his face very closely. "In this city, the only person who knows is my father. Now you are the second." She paused. "You should have been the first. I'm sorry for the three years."
 
@@ -78,13 +78,19 @@ He saw her decide. It was very quick, a breath at most.
 
 "The tenth level of the True Profound Realm."
 
-He did the sum. He did it again. Then he began to laugh again, helplessly, until he had to hold the table.
-
-"Seven levels," Yuan said. "Seven levels above the city's first genius. They'll have to give the title back."
+He did the sum. Seven levels. Then he began to laugh, delighted, the way he laughed when a sword master finally stopped going easy on him.
 
 "You're not angry."
 
-"Angry?" He wiped his eyes. "Qingyue. When we were nine you beat me up a tree. I've been waiting seven years to find out how."
+"Angry?" Yuan's eyes were very bright. "When we were twelve you put frost on my sword in the middle of summer and told me it was dew. I've been waiting four years to know how." He leaned forward. "Spar with me. Not tonight. Before the month is out."
+
+"You'd lose."
+
+"Today I would. Levels are a number." He grinned. "You've never seen all of what I've got, either."
+
+"No," Qingyue said. "But I've seen enough to know the number isn't the whole of it." She studied him. "Seven levels, and you look like a man who's been handed a mountain to climb as a wedding gift."
+
+"I have been."
 
 The corner of her mouth moved again. Then her face went grave.
 
@@ -120,9 +126,9 @@ The frost on the carpet had not melted. Qingyue looked at it, and then she looke
 
 "Master."
 
-Mist moved in the room. It came in under the shutters as if the night outside had breathed, and gathered, and grew thick, and out of it, without any sound at all, stepped a woman in white.
+Mist moved in the room, gathered, and grew thick, and out of it, without a sound, stepped a woman in white.
 
-Chu Yueli wore no ornaments. Her robe was plain, her sleeves were long, and the candlelight did not seem to warm her. She looked at the frost on the floor first, then at her disciple.
+Chu Yueli wore no ornaments. She looked at the frost on the floor first, then at her disciple.
 
 "The rites are done," she said. "You have what you wanted. Do you still want your month?"
 
@@ -150,7 +156,7 @@ Chu Yueli shook her head without any hesitation at all.
 
 "There are no absolutes in this world. But at least to me, it does not seem possible. Fire melts ice, and ice smothers fire. Put the two in one channel and one of them dies." She looked at her disciple for a long moment. "You have a stubborn heart. It is admirable. But I cannot help you with this."
 
-She turned to the window. For a moment the candlelight fell full on her face. It was a face of snow and pale jade, too perfect to look at for long. Then the shutters opened without being touched, and the mist went out, and she went with it.
+She turned to the window. For a moment the candlelight fell full on her face, snow and pale jade, too perfect to look at for long. Then the shutters opened untouched, and the mist went out, and she went with it.
 
 Qingyue stood alone in the red room.
 
@@ -162,7 +168,7 @@ She closed her hand and went to sit on the bed to wait for her husband.
 
 ## No One Leaves Sober
 
-The banquet had spread from the great hall into every court around it. Lanterns hung in rows from the eaves.
+The banquet had spread from the great hall into every court around it.
 
 Yuan went round the tables with Hong at his elbow carrying the jug.
 
@@ -182,7 +188,9 @@ Yuan had taken two steps toward the next table when the First Elder's voice came
 
 "The old Fifth spends twelve years raising a hawk, and another man's sect will fly it. Bah."
 
-Yuan kept walking. The wine jug in Hong's hands was suddenly warm, and Hong glanced down at it in surprise.
+Yuan turned back and bowed to him, smiling. "Then the clan should have raised more hawks of its own, First Elder. It had sixteen years."
+
+Somebody at the next table choked on his wine. By then Yuan was already at the next table, and the wine jug in Hong's hands had grown warm, and Hong glanced down at it in surprise.
 
 "Second Elder, please drink."
 
@@ -192,11 +200,15 @@ Xiao Bo did not look up from his plate. "Yang'er. Drink it for me."
 
 Xiao Yang rose and reached for the cup. Yuan held it out to him and did not let go at once.
 
-It was a small thing to everyone watching. A cup for an elder, drunk by the elder's grandson, was not contempt any more; it was a public slap, and half the table knew it and hid their smiles. But Yuan was not looking at the table. He was looking at Xiao Yang's hand on the cup, and Xiao Yang was looking anywhere but at his face.
+Everyone watching saw only the insult. A cup for an elder, drunk by the elder's grandson, was not contempt any more; it was a public slap, and half the table knew it and hid their smiles. But Yuan was not looking at the table. He was looking at Xiao Yang's hand on the cup, and Xiao Yang was looking anywhere but at his face.
 
 The wine in the cup had begun to steam.
 
-Xiao Yang flinched. He snatched the cup away and drank it in one gulp, scalding his mouth, and sat down hard. For one moment his eyes went past Yuan's shoulder, to the far table where Che sat between Lingxi and Yuanba, and then dropped to his own plate and stayed there.
+Xiao Yang flinched. He snatched the cup away and drank it in one gulp, scalding his mouth.
+
+"Careful, Brother Yang," Yuan said kindly. "It's hot."
+
+Xiao Yang sat down hard. For one moment his eyes went past Yuan's shoulder, to the far table where Che sat between Lingxi and Yuanba, and then dropped to his own plate and stayed there.
 
 Yuan nodded pleasantly to the Second Elder and moved on.
 
@@ -218,9 +230,9 @@ The wine went down like fire and became fire. His blood took it, the way a forge
 
 He drank the second bowl, and the fifth, and the twelfth.
 
-Four hours later the wine jar was empty, and so was a second one, and the five young men of the middle branches were sleeping peacefully among the table legs with their arms around each other. The biggest one was snoring. Yuan stood among them, steaming very slightly in the cool night air, and set the last bowl down.
+Four hours later the wine jar was empty, and so was a second one, and the five young men of the middle branches were sleeping peacefully among the table legs with their arms around each other. Yuan stood among them, steaming very slightly in the cool night air, and set the last bowl down.
 
-At the far table, Che's cousins were in much the same state. Che himself sat upright among them with his cheeks flushed and his eyes perfectly clear. He had matched them cup for cup; Yuan had watched him do it. Che saw him looking, and for a heartbeat his clear eyes met Yuan's across the courtyard. Then Grandfather turned his head their way, and Che swayed most convincingly on his stool and caught himself on Lingxi's shoulder, and Lingxi scolded him all the way to the door.
+At the far table, Che's cousins were in much the same state. Che himself sat upright among them with his cheeks flushed and his eyes perfectly clear. Che saw him looking, and for a heartbeat his clear eyes met Yuan's across the courtyard. Then Grandfather turned his head their way, and Che swayed most convincingly on his stool and caught himself on Lingxi's shoulder, and Lingxi scolded him all the way to the door.
 
 He could count the hands that had meant their congratulations, the way he had learned to as a boy, and tonight he ran out of fingers twice. He could also count the others, the polite faces that smiled with only half the mouth. There were more of those than he would have liked.
 
@@ -228,7 +240,7 @@ He could count the hands that had meant their congratulations, the way he had le
 
 Yuan watched him go up the steps toward his own rooms.
 
-Before Yuan ever came to the house, the whole city had feared Xiao Lie's temper. Men twice Yuan's age still told stories of it. The Fifth Elder had been a candle anyone could light, and anyone who angered him paid ten times over. Then his son died, and his grandson was born with broken veins, and the old man had taught himself to smile and swallow and endure, so that when he was gone nobody would remember a grudge and come to collect it from Che. Yuan had watched the change happen year by year. He had never once heard Grandfather complain of it.
+Before Yuan ever came to the house, the whole city had feared Xiao Lie's temper. The Fifth Elder had been a candle anyone could light, and anyone who angered him paid ten times over. Then his son died, and his grandson was born with broken veins, and the old man had taught himself to smile and swallow and endure, so that when he was gone nobody would remember a grudge and come to collect it from Che. Yuan had grown up inside that patience, and had watched what it cost him every year since.
 
 The old man's back was very straight going up the steps. It was also, Yuan thought, a little smaller than it used to be.
 
@@ -312,7 +324,7 @@ They began with nothing. Each of them settled their own circulation and let the 
 
 She raised her palms. He laid his against them.
 
-Her cold came into him. It was not the greeting at the sedan, nor the quiet lamp of her two fingers. This was a current, steady and controlled, a measured portion of the Frozen Cloud Arts, and it went down through his wrists and into his channels and waited. His Adaptation was not a thing he called on; it was simply how his body met anything new. He felt the current, felt its nature, felt where it wanted to go and how it differed from his own. He took it into his own circulation and refined it, through his own veins, until it was his.
+Her cold came into him. It was not the greeting at the sedan, nor the quiet lamp of her two fingers. This was a current, steady and controlled, a measured portion of the Frozen Cloud Arts, and it went down through his wrists and into his channels and waited. He did nothing to it on purpose. His body met it the way it had met every new thing since he was small, from the first sword in his hand to the first cold of her fingers. He felt the current, felt its nature, felt where it wanted to go and how it differed from his own. He took it into his own circulation and refined it, through his own veins, until it was his.
 
 Then he gave back.
 
@@ -326,17 +338,17 @@ The door inside him moved.
 
 They settled. Then again.
 
-Some time after midnight, she lifted her head.
+Some time after midnight, they both lifted their heads at once.
 
-"Someone's here."
+"Someone's here," she said.
 
-He heard it a moment after her: footsteps in the courtyard, very soft, very careful. They came in at the gate. They crossed the yard toward his window, and stopped.
+"At the gate," said Yuan. He did not need to hear it. His sense of distance had always told him where people stood, the way his hand knew where the edge of a blade was. One person. Light, trying to be lighter. A thin, late-Elementary aura held down as far as it would go. The person came in at the gate, crossed the yard toward his window in nine careful steps, and stopped six paces from the wall.
 
 Every muscle in his body wanted to get up.
 
 "If you break the circle now," Qingyue said, without moving her palms, "you'll pay for it for a month."
 
-The footsteps stood in the yard for a long time. They went a little way along the wall toward Che's door and stopped again, uncertain. Then they went back the way they had come, and the gate creaked, and they were gone.
+The footsteps stood in the yard for a long time. They went a little way along the wall toward Che's door and stopped again, uncertain. Yuan followed every step without opening his eyes. Then they went back the way they had come, and the gate creaked, and they were gone.
 
 "Let them look," Yuan said, through his teeth.
 
@@ -378,7 +390,7 @@ On the other side of the courtyard, in a room smaller than his brother's, Xiao C
 
 A faint green light glowed in the centre of his palm.
 
-The Sky Poison Pearl. In the Azure Cloud Continent it had let one man shake the whole world and bring the whole world down on his head. He had spent it to the last on his killing field, drawing on it far past its limit. Spent was one thing; spent could recover. He had overdrawn it, and that had broken the source. What he held now could detoxify, refine and fuse. It could store. Tonight it had stored a great deal of wine. It could do almost nothing else.
+The Sky Poison Pearl. He had spent it to the last on his killing field, drawing on it far past its limit. Spent was one thing; spent could recover. He had overdrawn it, and that had broken the source. What he held now could detoxify, refine and fuse. It could store. Tonight it had stored a great deal of wine. It could do almost nothing else.
 
 His Profound Vein was another matter. He had examined it himself the first hour after waking, with every skill the Medical Saint had taught him. It had not been born damaged, as the whole clan believed. It had been broken from outside, when he was a newborn, and left to grow crooked until it set. No ordinary method could repair a vein like that. To destroy it and grow a new one, he would need at least three things: a Seven Profound Gem Grass, a Purple Veined Heaven Crystal, and the core of an Earth Profound beast.
 
@@ -398,7 +410,7 @@ The door opened a little before dawn.
 
 It did not open all at once. It gave the way ice gives on a river in spring, with a long groan deep inside, and then everything that had pressed against it all day went through at once. His channels filled and widened and filled again. The heat in his blood rose to meet it, and her cold ran beside the heat, and neither of them flinched. For one long moment the dark room was as warm as noon.
 
-On the wall above the table, Hengliu rang softly in its sheath, one clear note.
+Inside him, fifty-four sheaths rang together, one clear note that only he could hear. On the wall above the table, Hengliu hung silent in its scabbard.
 
 The fourth level of the True Profound Realm.
 
@@ -416,6 +428,12 @@ He looked down at their hands. "Did she say anything else?"
 
 "Then she was right about that part," said Yuan.
 
+His stomach growled, very loudly, in the silent room. A breakthrough always took that from him, and the new level would need days to settle.
+
+Qingyue looked at his stomach. "Should I ask the kitchens for a whole pig?"
+
+"Two."
+
 He got up, stiff from a night sitting cross-legged, and went to the window to let in the morning. The shutters were crusted with frost on the inside. He pushed them open.
 
 The courtyard was white. Frost lay over every flagstone, thin and perfect, from the steps to the gate, and the morning's first light was turning it to silver.
@@ -429,10 +447,10 @@ They led away toward the Second Elder's courtyard.
 ## Footer
 ### State
 - Yuan realm: True Profound 4 (dawn after the wedding, the first paired circulation, O017)
-- Entrances open: 54 (held; not on the page)
+- Entrances open: 54 (shown: the fifty-four sheaths ring at the breakthrough)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held)
-- Hengliu: restored high-grade Spirit Profound Artifact (on the chamber wall; rang at the breakthrough)
+- Hengliu: restored high-grade Spirit Profound Artifact (on the chamber wall; silent, no consciousness yet, O014)
 - Virgin Seed: intact (the wait promised on the page, O022)
 - Qingyue realm: True Profound 10, hidden from the city (told to Yuan on the page; S-07 now known to him)
 - Location: Yuan's room in Xiao Lie's courtyard, dawn of the first day
@@ -443,7 +461,7 @@ They led away toward the Second Elder's courtyard.
 - B3 S-07/O040 -> her true realm is told to Yuan on the wedding night; the ice of his Third Tribulation is named
 - B4 O029 -> the manhua's wedlock cup, which canon's groom never drank, is drunk; the manhua's ice crystal and floor mist stage her reveal
 - B5 D09 -> Chu Yueli's "no absolutes… it does not seem possible" is aimed at ice and fire cultivating together, and Qingyue keeps from her master what she felt at the sedan; the circulation proves it before dawn
-- B6 B-04/B-16 -> the toasts: Xiao Li's "another man's sect will fly it"; Xiao Bo's "drink it for me" lands, and Xiao Yang flinches at a steaming cup and looks at Che
+- B6 B-04/B-16 -> the toasts: Xiao Li's "another man's sect will fly it"; Yuan answers Xiao Li with a bow and a line; Xiao Bo's "drink it for me" lands, Xiao Yang flinches at a steaming cup ("careful, it's hot") and looks at Che
 - B7 O038 -> the manhua's drinking challenge meets dragon yang: the wine burns off; the brothers both leave the table sober for different hidden reasons, and Yuan sees Che's
 - B8 B-10 -> Che's vow is said aloud beside Yuan; the wine pour is seen and smelled; Qingyue's joke and "watch him, gently"
 - B9 D07/O018 -> Yulong is forced to say the bride chose; his pressure turns on the promise itself ("words can be broken"); Xiao Yang is set to watch every night

@@ -41,3 +41,8 @@ A merchant's courtesy over a father's worry. Polite to everyone, careful with th
 ## 6 · Forward
 
 The Artifact truth, if it ever reaches him, does not change that he raised her (archive 35 §5).
+
+## Knows (W-38 audit)
+
+- That Qingyue is a Frozen Cloud disciple: yes, the only one in the city before Yuan (Chapter 04, her words). Her true realm: no (`foundation/KNOWLEDGE.md` S-07).
+- His realm is not stated in canon through Ch.38; he is a merchant and never fights (`foundation/CHARACTER_STATS.md`).

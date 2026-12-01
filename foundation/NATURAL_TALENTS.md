@@ -128,7 +128,7 @@ When Yuan does something again and again with genuine desire, the Adaptation Tal
 
 | Natural talent | From | Stage (§3.1) | First seen | Latest change |
 |---|---|---|---|---|
-| — | — | — | — | none yet |
+| Harmony in paired circulation (ice beside fire) | created by the Adaptation Talent from contact with Qingyue's cold: seven, thirteen, the wedding sedan, the first paired circulation (WORKING, OPEN-18) | 1 · Practice | Chapter 03 (the sedan: heat and cold lie side by side without fighting) | Chapter 04: a whole night of paired circulation; her current refined into his own and returned; True 3 → 4 |
 
 ---
 
