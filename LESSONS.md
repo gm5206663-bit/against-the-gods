@@ -172,7 +172,7 @@
 |---|---|---|---|
 | I1 | **Never put credentials** in story, repo, URLs or logs. | 00-LESSONS | Practice |
 | I2 | **Visibility changes are deliberate publishing decisions.** | 00-LESSONS | `OPEN-06` |
-| I3 | **Drive and GitHub are point-in-time snapshots, not auto-sync.** Verify the actual backup outcome; report it honestly. | 00-LESSONS; THE TWIN | `Sara/WORKSHOP_SYNC.md` |
+| I3 | **Drive and GitHub are point-in-time snapshots, not auto-sync.** Verify the actual backup outcome; report it honestly. | 00-LESSONS; THE TWIN | `Sara/README.md` (where the project lives) |
 | I4 | **"No credential" is not "no access"** — test the door before reporting it locked; read the whole index before claiming to have checked "the account". | Self-file 2026-10-29 | Practice |
 | I5 | **The workspace is the source of truth;** session memory lies by omission, files don't. | SL3 handoff §7 | Practice |
 | I6 | **Archives: verify integrity before trusting; never edit one in place.** | Profile II.10 | Practice |
