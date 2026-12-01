@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-01 — Sara checks her own chapters (thirty-third pass)
+
+- **The author:** "Hey check yourself chapter's you created."
+- Read Chapters 01–04 in full, against each other, canon Ch.1–9 and the archive.
+- **Accepted chapters:** four line corrections, recorded in `REVISION_2026-12-01_CH01-02_CONTINUITY.md` (the shared courtyard, Lingxi's "tomorrow" → "tonight", one unclear sentence).
+- **Ch.03 (draft):** Yuanba's weight changed to the canon 175 kg. "Waited sixteen years" corrected: Yuanba is fifteen. Yuan's two references to Elementary 10 changed to "what the city believed she was" (at thirteen she claimed less). The mule joke now matches what happened: Xiao Yang found the mule himself.
+- **Ch.04 (draft):** "Today I would [lose]" changed to "Maybe. Levels are a number." (archive 38 §9). "Grandpa Hong" changed to "Uncle Hong". The footprints: the frost ends at the gate, and a wet print runs on past the Second Elder's courtyard toward the Clan Head's.
+- Confirmed against canon: Ch.2 (Xiao Lie, white hair, Lingxi's birth), Ch.4 (Qingyue's sixteenth birthday), Ch.5 (Dongling, Xiao Li, Xiao Bo), Ch.6 (Chengzhi at seventeen), Ch.9 (the overdrawn Pearl, a vein damaged at birth, the three items). L34.
+
 ## 2026-12-01 — Everything re-checked against the author's archive (Sara, thirty-second pass)
 
 - **The author:** "Sara please understand everything completely properly every single thing properly… check and understand every single thing."

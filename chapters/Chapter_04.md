@@ -86,7 +86,7 @@ He did the sum. Seven levels. Then he began to laugh, delighted, the way he laug
 
 "You'd lose."
 
-"Today I would. Levels are a number." He grinned. "You've never seen all of what I've got, either."
+"Maybe. Levels are a number." He grinned. "You've never seen all of what I've got, either."
 
 "No," Qingyue said. "But I've seen enough to know the number isn't the whole of it." She studied him. "Seven levels, and you look like a man who's been handed a mountain to climb as a wedding gift."
 
@@ -110,7 +110,7 @@ There was a soft knock at the door.
 
 "Young master." Hong's old, gentle voice. "The guests are waiting for the groom's toast."
 
-"A moment, Grandpa Hong."
+"A moment, Uncle Hong."
 
 Qingyue had already turned to the table. Two small cups stood there beside the wine jug, tied together at the base with a red thread, waiting for something the day had not yet had time for. She filled them both and gave him one.
 
@@ -442,7 +442,7 @@ The frost was hers.
 
 The footprints were not. One line of them came in at the gate and crossed the yard to stand under his window, a long time, deep enough to melt through to the stone. Then they went along the wall toward Che's door, and turned, and went back out.
 
-They led away toward the Second Elder's courtyard.
+Beyond the gate the frost ended, and the prints went on. One wet boot had left its shape on the dry stone, darker every second step, down the path that ran past the Second Elder's courtyard and on toward the Clan Head's.
 
 ## Footer
 ### State
@@ -467,7 +467,7 @@ They led away toward the Second Elder's courtyard.
 - B9 D07/O018 -> Yulong is forced to say the bride chose; his pressure turns on the promise itself ("words can be broken"); Xiao Yang is set to watch every night
 - B10 O017/MARRIAGE §2 -> True 3 → 4 at dawn in the first paired circulation; her frost spreads into the yard and records the watcher's footprints
 ### Wires
-SPENT: the night's door (True 4) · ALIVE: the footprints toward the Second Elder's courtyard (S-08: Yuan's suspicion of Xiao Yang now has evidence); the steaming cup; Xiao Yang watching every night; Che's vow and the wine (B-10); Che's three things; the month and the Villa in a month; Chu Yueli's belief that ice and fire cannot share a channel; the 54 entrances (Chapter 05, O019); the promise to wait · RESTED: Situ Xuan; Yuanba (at the far table); the Shen faction
+SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past the Second Elder's courtyard toward the Clan Head's (S-08: Yuan's suspicion of Xiao Yang now has evidence, and it points past him); the steaming cup; Xiao Yang watching every night; Che's vow and the wine (B-10); Che's three things; the month and the Villa in a month; Chu Yueli's belief that ice and fire cannot share a channel; the 54 entrances (Chapter 05, O019); the promise to wait · RESTED: Situ Xuan; Yuanba (at the far table); the Shen faction
 ### Panels
 - S1 · focal: Jiang Yuan · source: Ch.7; manhua ch.5 (the ice crystal, the floor mist, the wedlock cup, W-04); AU O040, O034, O022
 - S2 · focal: Xia Qingyue · source: Ch.7–8; manhua ch.5 (the mist at the window, W-04); AU O037

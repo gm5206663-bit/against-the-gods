@@ -28,7 +28,7 @@ Xiao Lingxi had planted herself in front of him with her lips pushed out.
 
 Xiao Lingxi was the daughter of Xiao Lie's middle years. She was his aunt in name, but she had turned fifteen only this year and was a year younger than Xiao Che. Already her beauty was the kind people turned to look at. Her profound strength stood at the early sixth level of the Elementary Profound Realm. It was nothing next to Xia Qingyue, but it was more than respectable, and the clan treasured her for it.
 
-"Sat up half the night!" she said. "And I worried myself sick for nothing. I heard you two through the wall, laughing until the third watch. What was so funny? Xia Qingyue, I bet. Every boy in this city goes stupid at her name, and tomorrow she'll be living in our house. I suppose you'll stand there gawking at your sister-in-law like all the rest of them. She's Floating Cloud City's number one beauty, huh!"
+"Sat up half the night!" she said. "And I worried myself sick for nothing. I heard you two through the wall, laughing until the third watch. What was so funny? Xia Qingyue, I bet. Every boy in this city goes stupid at her name, and tonight she'll be living in our house. I suppose you'll stand there gawking at your sister-in-law like all the rest of them. She's Floating Cloud City's number one beauty, huh!"
 
 Xiao Che waved both hands at once. "How could that be? Xia Qingyue's pretty enough, but I think Little Aunt is prettier. If I gawked every time I saw a beautiful girl, I'd have gawked my eyes out by now, because Little Aunt is with me every single day."
 
@@ -242,7 +242,7 @@ Xiao Yulong was the only son of the Clan Head, Xiao Yunhai. At twenty he had alr
 
 The one behind him was the Second Elder's youngest grandson, Xiao Yang. He was nineteen, at the ninth level of the Elementary Profound Realm, and had followed Yulong since they were boys. He had a smile for Yulong and none for anyone else. When Che spoke to him, he looked over his head.
 
-Few people ever came to Che's little courtyard. Grandfather came, and Little Aunt, and Yuan, and the one friend Che had. Yulong never had.
+Few people ever came to Che's door. Grandfather did, and Little Aunt, and Yuan from across the courtyard, and the one friend Che had. Yulong never had.
 
 "Brother Yulong. Brother Xiao Yang." Yuan smiled down at them from the white horse. "You came all the way across the compound to see me off? I'm moved."
 

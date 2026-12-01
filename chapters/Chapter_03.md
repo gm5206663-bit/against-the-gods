@@ -104,7 +104,7 @@ The road took nearly an hour and a half. The Xia gate had just come into sight w
 
 A figure came down the Xia steps at a run, and the flagstones shook under it. It was two metres tall if it was an inch, and built like a bull.
 
-Xia Yuanba had turned fifteen this year. Until he was eight he had been a skinny, dark little boy whom other children pushed into ditches. Then, as if he had eaten something wrong, he had begun to grow and had never stopped. Now he weighed over a hundred and seventy kilograms, none of it fat; his muscles had a dark, metallic sheen, like bronze left in the sun. His profound strength stood only at the fourth level of the Elementary Profound Realm, but he could knock down a man at the sixth with his bare hands.
+Xia Yuanba had turned fifteen this year. Until he was eight he had been a skinny, dark little boy whom other children pushed into ditches. Then, as if he had eaten something wrong, he had begun to grow and had never stopped. Now he weighed over a hundred and seventy-five kilograms, none of it fat; his muscles had a dark, metallic sheen, like bronze left in the sun. His profound strength stood only at the fourth level of the Elementary Profound Realm, but he could knock down a man at the sixth with his bare hands.
 
 He did not slow down. He threw both arms round the white horse's neck and Yuan's leg together, and heaved.
 
@@ -112,7 +112,7 @@ The horse's forehooves left the carpet. Then its hind hooves. For one long, asto
 
 "Yuanba." Yuan gripped the pommel. "Put the horse down."
 
-"Brother-in-law! Today you're *really* my brother-in-law!" Yuanba set the horse down with a thump and beamed up at him. He had called Yuan that since he could talk; the word had simply waited sixteen years to become true.
+"Brother-in-law! Today you're *really* my brother-in-law!" Yuanba set the horse down with a thump and beamed up at him. He had called Yuan that since he could talk; the word had simply waited his whole life to become true.
 
 Then his eyes went past the white horse, and his whole face changed.
 
@@ -182,7 +182,7 @@ It ran from her palm up through his wrist, sudden and piercing, and it was the m
 
 He had been seven the first time. His own Sword Qi had been cutting him from the inside in those years, little knives in every channel, worst at night. One evening the Xia girl had come with her father on a visit, found him curled on his bed, sat down on the edge of it without asking anyone and taken both his hands. Hers had been cold. They were always cold. The knives had gone quiet while she held on.
 
-After that she came whenever her father visited, and sat on the edge of his bed, and said nothing about it, until the open entrances began to carry the Sword Qi themselves and the knives stopped. Then came thirteen. On the night of his Third Tribulation the knives had come back worse than ever, and her hands had held his again, and the cold that came out of them that night had gone deep into his meridians like winter water into cracked stone. It had been far too strong for any girl at the tenth level of Elementary. He had never asked. She had never explained. That had been their arrangement for three years.
+After that she came whenever her father visited, and sat on the edge of his bed, and said nothing about it, until the open entrances began to carry the Sword Qi themselves and the knives stopped. Then came thirteen. On the night of his Third Tribulation the knives had come back worse than ever, and her hands had held his again, and the cold that came out of them that night had gone deep into his meridians like winter water into cracked stone. It had been far too strong for anything the city believed she was. He had never asked. She had never explained. That had been their arrangement for three years.
 
 Today it was stronger again. It ran past his wrist to his elbow, and his fingers wanted to stiffen.
 
@@ -248,7 +248,7 @@ The master of ceremonies was the logistics steward, Xiao De. At his cry the rite
 
 Yuan stopped listening.
 
-His palm still remembered the cold. It had been stronger today than on the night of his Third Tribulation, and that night it had already been far beyond anything the tenth level of Elementary could produce. He had kept his side of their arrangement for three years. He found, standing in front of the whole clan with a red sash on his wrist, that he no longer wanted to.
+His palm still remembered the cold. It had been stronger today than on the night of his Third Tribulation, and that night it had already been far beyond anything the girl the city knew could produce. He had kept his side of their arrangement for three years. He found, standing in front of the whole clan with a red sash on his wrist, that he no longer wanted to.
 
 And under that, his own cultivation was still pushing at the door of the fourth level. It had been pushing since dawn. He held it shut and kept his face calm. Not here. Not in front of all of them.
 
@@ -278,7 +278,7 @@ Second Elder Xiao Bo laughed. He was Xiao Yang's grandfather, and his smile was 
 
 A few people laughed.
 
-Yuan turned his head and smiled at the Second Elder. "Then the clan should be grateful to the mule, Second Elder. Your grandson tells me she was the only beast in the stables without the runs this morning."
+Yuan turned his head and smiled at the Second Elder. "Then the clan should be grateful to the mule, Second Elder. Your grandson found her himself, when every horse in the stables came down with the runs this morning. Every horse but mine."
 
 This time more people laughed, and not at Xiao Che. Half the hall had heard the stable story by noon. Xiao Bo's smile stayed exactly where it was, which was worse than if it had gone. Behind Yulong, Xiao Yang went very still.
 

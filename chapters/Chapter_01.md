@@ -110,7 +110,7 @@ Then he took stock of the body, and the smile thinned.
 
 On the Azure Cloud Continent, Yun Che had shaken the world on his own before the end. This body was the weakest thing he had ever lived in. Xiao Che had begun training at seven and a half and touched the first level of the Elementary Profound Realm at eight. There he had stayed for eight years while the whole clan laughed. When Grandfather finally brought Doctor Situ to look at him, the verdict was damaged profound veins, broken from birth and almost impossible to mend. However hard he trained, he would stand on that first step for the rest of his life.
 
-If not for Xiao Lie, the strongest man in the Xiao Clan and perhaps in all of Floating Cloud City, and a brother nobody in the clan cared to cross, nobody would have looked at him twice.
+If not for Xiao Lie, the strongest man in the Xiao Clan and perhaps in all of Floating Cloud City, and for a brother nobody in the clan cared to cross, nobody would have looked at him twice.
 
 *A nobody. So who spends a fortune's worth of Murdering Heart Powder on a nobody?*
 
@@ -206,7 +206,7 @@ He drove his heels in harder.
 
 ## Doctor Situ
 
-Yuan reached the gate of Che's little courtyard at the same moment Grandfather did.
+Yuan reached the gate of their courtyard at the same moment Grandfather did.
 
 Xiao Lie came up the path at a stride that was nearly a run. Uncle Hong was at his shoulder, and behind them came Doctor Situ with his medicine chest, puffing and dignified, the first physician of Floating Cloud City dragged out of bed before dawn by the strongest man in it.
 
