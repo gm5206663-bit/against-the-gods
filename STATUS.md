@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 00 (foundation + tool suite, reorganised 2026-12-01) -->
+<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) -->
 
 ---
 
@@ -13,9 +13,9 @@
 | Foundation | **laid, reorganised** | 2026-12-01, Sara. Arc plan (`foundation/ARC_01.md`) and canon cast (`foundation/CAST.md`) added; CRAFT merged into WRITING §7 |
 | Lesson book | **written** | `LESSONS.md`, categories A–L |
 | Problem list | **open** | `PROBLEMS.md`: P-002, P-003 open; P-001, P-004 closed |
-| canon/facts.json | **partly verified** | W-01…W-07; C008–C018 verified against Ch.37, 38 and 214; C019–C028 provisional (P-002); C001 and C004 withdrawn; O001–O026 authored, all author-approved |
+| canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **skeleton only** | Chapter 01 |
+| chapters/ | **Chapter 01 drafted, unaccepted** | canon Ch.1–3; awaiting the author's word |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -23,15 +23,26 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | (untitled) | skeleton | Ch.1 onward: the wedding morning | — |
+| 01 | A Good Beginning | unaccepted | Ch.1–3: the wedding morning to the procession's leaving | 2026-12-01 (Sara, first pass) |
+| 02 | — | not started | Ch.4–6: the road, the ceremony, the bridal chamber (read; needs OPEN-14) | — |
 
 ## Current state
 
-Mirrors `python3 tools/state.py --current`. Empty until the first drafted chapter.
+Mirrors `python3 tools/state.py --current` (Chapter 01 footer).
+
+- Yuan realm: True Profound 3 (not shown on the page; held)
+- Entrances open: 54 (held; not on the page)
+- Sword Tribulations: 3 (held)
+- Sword Souls: 3 (held)
+- Hengliu: restored high-grade Spirit Profound Artifact (on the page at the stone)
+- Virgin Seed: intact (held)
+- Qingyue realm: True Profound 10, hidden (held; not on the page — she enters in Chapter 02)
+- Location: the Jiang stone on the hill → the Xiao compound → the red carpet to the Xia gate
+- Wounds: none
 
 ## Open threads (pointer)
 
-`OPEN.md` has no open question: the author has answered every one so far. `PROBLEMS.md` holds the owed work, first of all P-002 (read Ch.1–6 with the manhua and donghua, then draft Chapter 01).
+`OPEN.md`: **OPEN-13** (Chapter 01's two new WORKING designs, O027 and O028; they stand unless overruled) and **OPEN-14** (does the city know Yuan's realm? Blocks Chapter 02's crowd and hall). `PROBLEMS.md`: P-002 (remaining provisional rows) and P-003.
 
 ## Acceptance
 

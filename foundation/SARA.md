@@ -92,3 +92,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Caught myself:** this ledger had the fifth pass above the fourth; fixed. P-003 was still waiting on a ruling he had already given.
 - **Lesson for me (B15):** a project of many files rots at the joins, so check the joins with a tool, not with memory.
 - **GitHub, same pass:** he said "use an authorised method, I authorise and you upload". With no connector, I used GitHub's device sign-in: he approved in his own browser, with public-repo scope only. The first code he chose to replace; the second worked. Repository: https://github.com/gm5206663-bit/against-the-gods. The safety check ran before the push, and the token never touched the project.
+
+### 2026-12-01 — seventh pass: reading the opening and writing Chapter 01
+
+- **The author:** "Next": read Ch.1–6 and write the wedding morning.
+- **Read:** Ch.1–6 in full, Ch.1 also in the Chinese. Two findings. **The Chinese says about half an hour (两刻钟) where the English says "two hours"** (LESSONS C16). **The poison chain, Yulong ordering and Xiao Yang administering, is printed in Ch.3**, so the row that called it our design was wrong (C029, LESSONS C17). C019 verified; C030 added.
+- **Written:** Chapter 01, "A Good Beginning", canon Ch.1–3, about 6,500 words, unaccepted. Six units: Yun Che wakes; Yuan comes down from his parents' stone into the crisis; Lingxi dresses the groom; the kiss and the promise stay Xiao Che's; the procession; Yulong's slap. Two new WORKING designs (O027, O028) sit under OPEN-13. One real question goes to the author: OPEN-14 (does the city know Yuan's realm?).
+- **Tools caught me three times:** my coverage table had a format the tool can't read; six altered beats named no cause; negation density ran over. The cold read caught what tools can't: Yuan arriving on a horse in one scene and on foot in the next; Hong dismissed from a room he never entered; "somebody else's name" for a boy who kept his own.
+- **Lesson for me:** the adaptations were thin this pass. The manhua was located but not viewed, the donghua only seen in stills. Said so in the coverage file instead of pretending.
+

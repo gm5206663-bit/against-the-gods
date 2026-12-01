@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-01 — Ch.1–6 read; Chapter 01 drafted (Sara, seventh pass)
+
+- **Read:** canon Ch.1–6 in full (English translation; Ch.1 checked in the Chinese, Ch.2 names only). C019 verified. New C029 (the poison chain is canon, Ch.3) and C030 (the household at the wedding morning). O018 corrected: the chain is canon, and only the AU aim is ours. KNOWLEDGE S-08 and RELATIONSHIPS relabelled to match. CANON §3 records the timing contest (Chinese half an hour vs English "two hours"; the Chinese governs). Adaptations: donghua synopsis and a still (Lingxi's dress); the manhua was located but not viewed (gap declared).
+- **Written:** `chapters/Chapter_01.md`, "A Good Beginning", canon Ch.1–3, unaccepted. `canon/SCENE_COVERAGE_001.md`: 24 beats in canon order, none deferred, with Ch.4–6 previewed for Chapter 02.
+- **New designs (WORKING, OPEN-13):** O027 (the Jiang stone at dawn) and O028 (Yun Che's warning, Lingxi's corridor list, Hong at Xiao Che's stirrup). **New question:** OPEN-14 (does the city know Yuan's realm? Blocks Chapter 02's crowd and hall).
+- **Synced:** STATUS (state mirrors the footer), STORY, WORLD_STATE, TIMELINE (T8 drafted), RELATIONSHIPS, ADAPTATION_LOG (D04–D07 paid in Chapter 01; holds E04, E06), KNOWLEDGE, TECHNIQUES marker, ARC_01 (Ch.1–3 and Ch.4–6 rows rewritten from the reading), CAST (Yulong, Xiao Yang, Lingxi, Xiao Lie from the text), PROBLEMS (P-002 narrowed), LESSONS C16 and C17.
+- **Checks:** run_all 0 FAIL, 2 WARN (world pressure from Frozen Cloud and the Xiao Sect, held on purpose). Selftest 56 mutations, 0 problems. Cold read done: four fixes.
+
 ## 2026-12-01 — His answers recorded; the project organised as one system; sixteen layers (Sara, sixth pass)
 
 - **The author answered:** delete the 12 extra link files; okay to Sara's designs; the novel governs but use all adaptations as much as possible; the GitHub copy is public; organise everything "systematic, synergic" before Chapter 01.

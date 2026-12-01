@@ -45,6 +45,7 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | "Qingyue leaves after the month" | W-07 vs W-01 Ch.38 | **Novel governs:** she leaves the afternoon after Kuangyun's party, within days (C016). The AU timing is the approved design O025 |
 | "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
 | Realm-ladder names past Sovereign | W-02 vs translations | C006 provisional; divine-tier names are P-003 |
+| Time from the porridge to the waking (Ch.1) | W-01 Chinese 两刻钟 (about half an hour) vs W-01 English translation "two hours" | **The Chinese governs:** about half an hour (C019; LESSONS C16) |
 
 **Calendar:** relative time only (OPEN-03). **OC integration:** placed (OPEN-01, OPEN-04); see `foundation/OC.md`.
 

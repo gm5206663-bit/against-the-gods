@@ -2,7 +2,7 @@
 
 **Owns:** the laws of the world, the clock, who is where now, how the cast sounds, and every number.
 
-<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -50,13 +50,13 @@ The story's ground is the **Profound Sky Continent**: Floating Cloud City in the
 | Higher realm | God Realm (神界) — four Divine Regions + center | later arcs; Star Gods, Monarchs, the Evil God's legacy |
 | Apex | Primordial Chaos / the Abyss | the highest cosmology; treat as ours-until-sourced |
 
-The current working checkpoint is **the eve of the wedding**: the foundation is designed and no chapter is drafted. Use `foundation/TIMELINE.md` for the live chronology.
+The current working checkpoint is **the wedding morning, the procession just out of the Xiao gate** (Chapter 01, drafted, unaccepted). Use `foundation/TIMELINE.md` for the live chronology.
 
 ---
 
 ## 4 · Where the story stands
 
-**Working position:** foundation designed (author archive v1.7 absorbed, 2026-12-01). **No chapter drafted.** Arc 1 = wedding morning → Qingyue's departure and Yuan's move to Heavenly Sword Villa (canon Ch.1–38, rebuilt). The first page is the wedding morning (OPEN-10, author). Point of view: canon style, Yuan home viewpoint with sourced panels (`WRITING.md` §6).
+**Working position:** Chapter 01 drafted 2026-12-01 (canon Ch.1–3), unaccepted. Xiao Che has collapsed and woken as Yun Che. He has warned Yuan, who suspects Xiao Yang without proof and put Hong at his brother's stirrup. Yulong has turned from murder to patience. The procession is on the road to the Xia gate. Arc 1 = wedding morning → Qingyue's departure and Yuan's move to Heavenly Sword Villa (canon Ch.1–38, rebuilt). The first page is the wedding morning (OPEN-10, author). Point of view: canon style, Yuan home viewpoint with sourced panels (`WRITING.md` §6).
 
 | Thread | Designed end of arc 1 (not yet written) |
 |---|---|

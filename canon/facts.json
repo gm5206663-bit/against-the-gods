@@ -225,11 +225,11 @@
    "id": "C019",
    "claim": "Wedding morning (canon): Xiao Che's breakfast porridge is poisoned with Murdering Heart Powder; the Sky Poison Pearl crossed with Yun Che and makes him immune.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Cited by the archive (files 31/36) to Ch.1; not re-read by Sara. Verify before Chapter 01 is drafted."
+   "note": "Text-checked 2026-12-01: Ch.1 read in full (English) and checked in the Chinese original. Lingxi woke him, dressed him and fed him porridge she made herself; the taste on his lips is Murdering Heart Powder (soul grass + purple-striae cherry-apple; colourless and tasteless in water; kills in ten-odd seconds; leaves no trace); a green round mark on his left palm is the Pearl; whispering its name takes his mind into a boundless green inner world. TIMING: the Chinese reads 两刻钟 (about half an hour) where the English translation says 'two hours'; the original governs (OPEN-02). Ch.1's surface narration says the original Xiao Che died; the restored-opening reading (D06, C024) stands."
   },
   {
    "id": "C020",
@@ -320,6 +320,26 @@
    "witness": "W-01",
    "owner": "CANON.md",
    "note": "Archive cites Ch.40, 50, 51, 53; not re-read by Sara."
+  },
+  {
+   "id": "C029",
+   "claim": "The wedding-morning poison chain is canon: Xiao Yulong (20, Nascent 3, son of Clan Head Xiao Yunhai) paid for the Murdering Heart Powder and Xiao Yang (19, Elementary 9, the Second Elder's youngest grandson) put it in. Afterwards Yulong slaps Yang; Yang's report said the target collapsed. Yulong refuses to stir up the Yuwen or city-lord boys on the road (Xiao Lie's Spirit 10, Xia Hongyi's consent, Xiao Hong's escort) and accepts Yang's argument that a living target can still be useful.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Text-checked Ch.3 (2026-12-01). The AU keeps the chain and changes the target's meaning and the motive's aim (O011, O018, D05)."
+  },
+  {
+   "id": "C030",
+   "claim": "Household and clan at the wedding morning: Xiao Lie is 55, at the peak of Spirit Profound 10 for five years, white-haired since his son Xiao Ying was assassinated a month after Xiao Che's birth (killer never found; Xiao Lie's wife died of grief a month after Lingxi's birth). Xiao Lingxi is 15, one year younger than Xiao Che, Elementary 6. Housekeeper Xiao Hong (萧鸿, 'Uncle Hong'). Doctor Situ (司徒允) is the city's first physician. The Xiao Clan has five elders; Xiao Lie, the Fifth, is the strongest. Xiao Che has his own residence with a small courtyard.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Text-checked Ch.2-3 (2026-12-01); names checked in the Chinese text of Ch.2. Canon ties Xiao Ying's weakened last fight to his rescue of the Xia daughter; that cause is dead in this AU (D07), so the assassination is told without it."
   }
  ],
  "authored_facts": [
@@ -519,7 +539,7 @@
    "owner": "foundation/ADAPTATION_LOG.md",
    "ruling": "author-delegated working design (archive file 31, 36); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": ""
+   "note": "2026-12-01: the chain itself (Yulong orders, Xiao Yang administers) is CANON, Ch.3 (C029). What stays ours is the AU target's meaning (Xiao Che as Yuan's brother, O011), Lingxi's innocence of the bowl's path, and the corridor handoff staging (archive file 36)."
   },
   {
    "id": "O019",
@@ -608,6 +628,28 @@
    "ruling": "author-delegated 2026-12-01: Sara designs the appearance from bloodline, body, talent and parents; derivations in foundation/OC.md; revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
    "note": "Red hair outright is avoided: he is human-born, and red hair marks Jasmine at this stage."
+  },
+  {
+   "id": "O027",
+   "claim": "Before dawn on the wedding day Yuan goes alone to the Jiang stone on the hill outside the compound, a stone Xiao Lie set there twelve years ago with only the character 江 cut into it and no grave a stranger could find, as he does every year on his parents' death-day. He is away when the porridge is served and comes back at first light to find Xiao Che collapsed.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "Sara 2026-12-01, under the author's delegation of opening staging; puts Yuan away from the bowl without inventing a duty (archive file 36 §5.1 leaves his whereabouts open); a nameless stone keeps D12's concealment · OPEN-13 (the author can overrule)",
+   "witness": "W-07",
+   "note": "Revisable. Where the parents' remains lie is not decided."
+  },
+  {
+   "id": "O028",
+   "claim": "Wedding-morning response: Yun Che gives Yuan a narrow warning (eat and drink only what he watched being made) without revealing the Pearl; Lingxi innocently lists who passed through the corridor with the bowl (the cook Auntie Wu, two Xia runners, Uncle Hong, Xiao Yang with Yulong's congratulations); Yuan sets Xiao Yang's name apart as a suspicion with no proof, and sends Hong to ride at Xiao Che's stirrup; Yulong notices and changes from murder to patience.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/KNOWLEDGE.md",
+   "ruling": "Sara 2026-12-01; builds out archive file 36 §5.6 ('a narrow warning, if the scene calls for it') and §7 (Xiao Yang's access can expose him); suspicion only, no discovery of S-08 · OPEN-13 (the author can overrule)",
+   "witness": "W-07",
+   "note": "Revisable. Auntie Wu is a background name, not a cast member."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."
