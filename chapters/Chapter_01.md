@@ -1,7 +1,7 @@
 # Chapter 01 — A Good Beginning
 
 ```card
-STATUS: accepted
+STATUS: draft
 CANON BASE: Ch.1 "Yun Che, Xiao Che" (云澈、萧澈) · Ch.2 "Losing Control" (情不自禁), first half — waking, poison and Pearl; Doctor Situ; Xiao Lie's white hair; horse or carriage
 EVIDENCE: I
 WITNESS: W-01 (Ch.1–2 read in the English translation and the Chinese original), W-04 (manhua ch.1–2 and ch.4, viewed panel by panel), W-05 (donghua ep.1, iQIYI's official clips and stills), W-07 (author archive: the opening-day continuity, files 31 and 36)
@@ -10,8 +10,10 @@ OC PRESENT: yes — the groom; at the Xia gate with the dawn gifts when the news
 ```
 
 <!--
-Draft for the author's acceptance. Split from the earlier single Chapter 01 on
-2026-12-01 (W-31); Yuan's scenes deepened. Coverage: canon/SCENE_COVERAGE_001.md.
+Accepted 2026-12-01 (W-33), then rewritten at the author's word (W-46) in canon
+style, with real costs and Yuan's personality restored (WRITING §8–10). Record:
+REVISION_2026-12-01_CH01-02_W46.md. Awaiting re-acceptance. Coverage:
+canon/SCENE_COVERAGE_001.md.
 -->
 
 ## Murdering Heart Powder
@@ -62,7 +64,7 @@ And on top of it, all at once, lay twenty-four years of the Azure Cloud Continen
 
 Yun Che… no. The present Xiao Che sat without moving for a long time, until his breathing slowed and his thoughts fell into line.
 
-It was still early. The window was a grey square, and the sky had not yet made up its mind to be morning. About half an hour ago, Little Aunt had shaken him awake and put a bowl of porridge in his hands. She had stood over the rice herself before the cooks were up, because today was a big day and she wanted him fed before the noise began. He had eaten it. Then his strength had run out of his limbs like water from a cracked jar, and after that there was nothing.
+It was still early. The window was a grey square, and the sky had not yet made up its mind to be morning. About half an hour ago, Little Aunt had shaken him awake and put a bowl of porridge in his hands. She had stood over the rice herself before the cooks were up, because today was a big day and she wanted him fed before the noise began. He had eaten it. Then all the strength had drained out of his limbs at once, and after that there was nothing.
 
 Nothing except a voice, very close, saying *Father's gone for Doctor Situ, hold on, Little Che, hold on*, over and over.
 
@@ -84,7 +86,7 @@ It sounded like something a storyteller would make up for coins. It was also the
 
 Something prickled in his left palm.
 
-He turned the hand over. In the middle of it sat a small round mark, clear and green, like a drop of jade.
+He turned the hand over. In the middle of it sat a small round mark, clear and green, the colour of fine jade.
 
 The shape. The colour. The size.
 
@@ -108,6 +110,8 @@ Xiao Che looked at the faint green mark and slowly smiled.
 
 Then he took stock of the body, and the smile thinned.
 
+He closed his eyes and sent his awareness down into his dantian. A thin thread of Profound Energy lay there, weak enough to laugh at. He followed it out into his profound veins, and almost at once it stopped. The veins were narrow and twisted and broken in places, and only a trickle of energy could squeeze through. The first level of the Elementary Profound Realm. Not one step more.
+
 On the Azure Cloud Continent, Yun Che had shaken the world on his own before the end. This body was the weakest thing he had ever lived in. Xiao Che had begun training at seven and a half and touched the first level of the Elementary Profound Realm at eight. There he had stayed for eight years while the whole clan laughed. When Grandfather finally brought Doctor Situ to look at him, the verdict was damaged profound veins, broken from birth and almost impossible to mend. However hard he trained, he would stand on that first step for the rest of his life.
 
 If not for Xiao Lie, the strongest man in the Xiao Clan and perhaps in all of Floating Cloud City, and for a brother nobody in the clan cared to cross, nobody would have looked at him twice.
@@ -129,6 +133,8 @@ Who knew how many young masters were grinding their teeth this morning?
 *And on my brother's wedding morning, somebody kills me.* Xiao Che frowned at the green mark. *A death in the house on the wedding day. The red comes down, the white goes up, and the wedding waits a hundred days. Was that it? Or does someone just hate this house that much?*
 
 He did not know. He would find out.
+
+*Whoever you are,* he thought, and his eyes turned cold, *you killed Xiao Che. Xiao Che is me now. I'll pay it back to you a hundredfold.*
 
 "Women really are the root of all trouble," he muttered, swinging his legs off the bed. Then he thought of what his memory offered him of the bride, a girl crossing a street with snow-cold eyes while the whole street fell quiet behind her, and he snorted. "And it isn't even my wedding."
 
@@ -156,7 +162,7 @@ A door opened somewhere beyond the inner screen. Light footsteps crossed the inn
 
 "You're early."
 
-The voice was cool and level. The gatekeeper flinched as though he had been caught at something.
+The voice was cool and level. The gatekeeper flinched guiltily.
 
 Yuan's grin widened. "You're awake."
 
@@ -172,9 +178,9 @@ He lifted the chest down himself and carried it to the edge of the court, as nea
 
 "Go home and be dressed, Jiang Yuan. If you stand there any longer, the whole street will know the groom came to the bride's gate before dawn like a thief."
 
-"Let them know."
+"Let them know." He grinned at the lattice. "It's my wedding day. I'll stand where I like."
 
-The sleeve stayed where it was. So did she. They stood with the screen between them, and neither of them said anything, and the gatekeeper studied the lantern in his hands as if he had never seen one before.
+The sleeve stayed where it was. So did she. They stood with the screen between them, and neither of them said anything, and the gatekeeper stared very hard at the lantern in his hands.
 
 Hooves came pounding down the street behind him.
 
@@ -184,7 +190,7 @@ A Xiao servant hauled his horse up so hard that it skidded on the flagstones. Hi
 
 Yuan did not hear the rest.
 
-The warmth in his chest went out. For one breath the street was very quiet. Then the air around him tightened, and the lanterns along the Xia wall swung on their hooks though there was no wind. The gatekeeper took a step back without knowing why.
+The warmth in his chest went out. For one breath the street was very quiet. Then the Profound Energy in his body surged up on its own, and Sword Intent spilled out of him, sharp and cold. The air around him tightened. The lanterns along the Xia wall swung on their hooks though there was no wind, and the gatekeeper took a step back without knowing why.
 
 Yuan was already in the saddle.
 
@@ -208,7 +214,7 @@ He drove his heels in harder.
 
 Yuan reached the gate of their courtyard at the same moment Grandfather did.
 
-Xiao Lie came up the path at a stride that was nearly a run. Uncle Hong was at his shoulder, and behind them came Doctor Situ with his medicine chest, puffing and dignified, the first physician of Floating Cloud City dragged out of bed before dawn by the strongest man in it.
+Xiao Lie came up the path at a stride that was nearly a run. He had not fully drawn in his Spirit Profound aura, and the leaves of the courtyard tree trembled as he passed beneath it. Uncle Hong was at his shoulder, and behind them came Doctor Situ with his medicine chest, puffing and dignified, the first physician of Floating Cloud City dragged out of bed before dawn by the strongest man in it.
 
 Grandfather saw Yuan and said only, "Come."
 
@@ -220,7 +226,7 @@ Che was sitting on the edge of the bed in his inner robe, colour in his face, hi
 
 "Oh, Che'er. You've woken up at last." Some of the stiffness ran out of Xiao Lie's shoulders. "You look well. Good. Even so, let Doctor Situ see you. Today of all days, there can't be the smallest mistake. Doctor, please."
 
-Situ set his chest on the table, sat down across from Che, and laid two fingers on his wrist.
+Situ set his chest on the table, sat down across from Che, and laid two fingers on his wrist. A thin thread of Profound Energy went from his fingertips into Che's profound veins and moved slowly through them.
 
 The room waited. Lingxi's lips were pressed white. "Doctor Situ, how is he? Is it serious?"
 
@@ -229,6 +235,8 @@ Xiao Lie said nothing. His face had set hard. Yuan saw it, and saw that Grandfat
 Slowly, Situ's face eased into a smile.
 
 "Elder Xiao, there's no need to worry. Your grandson's pulse is steady and strong. No illness, not even a chill." He stroked his beard. "A young man sits up half the night on the eve of his brother's wedding, gets up again before dawn and eats in a hurry in a cold room. The breath turns over and closes for a moment. It frightens everyone, and it passes. A day's rest and he'll be himself."
+
+*A cold room?* Yuan thought. *Che has slept in that room for sixteen years.*
 
 His eyes went to Yuan in the doorway, mud-splashed riding coat and all, and his whole face brightened.
 
@@ -254,7 +262,7 @@ Yuan knew that frown. When Che fell, Grandfather had felt him go cold with his o
 
 Che's voice was easy. Then he looked up at Xiao Lie's head, and his mouth tightened. His eyes went red at the rims.
 
-Yuan stared. In twelve years he had never seen Che look at Grandfather like that, as if he were seeing him after a long time away.
+Yuan stared. In twelve years he had never seen Che look at Grandfather like that. It was the look of someone coming home after a very long time away.
 
 Xiao Lie had entered the tenth level of the Spirit Profound Realm five years ago. Now he stood at its peak, one step from the Earth Profound Realm, and every hair on his head was white. The whole city knew why. Sixteen years ago his only son, Xiao Ying, the greatest genius Floating Cloud City had ever seen, was cut down by assassins a month after Che was born. Che's mother could not bear it and followed her husband soon after. Grandfather's hair turned white in a single night. Lingxi came into the world nine months later, and her mother, broken by the loss of her only son, died a month after that. The killer had never been found.
 
@@ -262,7 +270,7 @@ The city knew that story. Yuan knew the rest of it: a lamp burning in Grandfathe
 
 Che blinked hard and smiled. "I mean it. I'm fine."
 
-Xiao Lie studied him a moment longer, then let it go, the way an old man puts down a thing he intends to pick up again later.
+Xiao Lie studied him a moment longer, then let it go. Yuan could see he would pick it up again later.
 
 "Good," he said quietly. He turned to Yuan. "I sent word to the Xias that we'd be late."
 
@@ -290,9 +298,9 @@ At the door he stopped with one hand on the frame. Without turning round, he sai
 
 Then he went out.
 
-Yuan lingered. He wanted to cross the room and grab his brother by both shoulders and shake him, to make sure he was really solid. He settled for looking.
+Yuan crossed the room, took his brother by both shoulders and shook him once, hard, to make sure he was really solid.
 
-Che looked back and grinned. "Go on, Brother. You smell like a horse, and Little Aunt will kill you if you're late."
+"Ow," said Che. Then he looked up and grinned. "Go on, Brother. You smell like a horse, and Little Aunt will kill you if you're late."
 
 "I will," Lingxi said.
 
@@ -306,13 +314,17 @@ Lingxi followed him out under the eaves and pulled the door shut behind her. In 
 
 "I'm serious!" Her eyes were filling. "I made it. I stood over it myself. He ate it, and then he just… If something was wrong with the rice, or the water, or I…"
 
-"Lingxi." He bent until his face was level with hers, the way he had when she was six and crying over a dead cricket. "Situ says a cold room and a late night. Grandfather says he's well. And Che is in there telling me I smell like a horse. If your porridge could knock a man flat, Grandfather would have had you cooking for his enemies years ago."
+"Lingxi." He bent until his face was level with hers, as he had when she was six and crying over a dead cricket. "Situ says a cold room and a late night. Grandfather says he's well. And Che is in there telling me I smell of horse. If your porridge could knock a man flat, Grandfather would have had you cooking for his enemies years ago."
 
-She made a sound halfway between a sob and a laugh and hit his arm.
+She made a sound halfway between a sob and a laugh and hit his arm. It was a real blow, with the Profound Strength of the sixth level of the Elementary Profound Realm behind it, and it stung.
 
 "There," he said. "Now go back in and make sure he doesn't put his sash on inside out."
 
-She went. He stood a moment longer under the eaves, looking at the shut door. Then he went to be made into a groom.
+She went. At the door she stopped and looked back toward the kitchens, and her face was pinched again. He had not talked her out of it. He had only talked her quiet.
+
+Yuan stood a moment longer under the eaves. Situ was the first physician in the city, and Situ said a cold room. Grandfather had held Che in his own hands while he went cold. Yuan knew which of the two he believed.
+
+Then he went to be made into a groom.
 
 ## Footer
 ### State
@@ -331,11 +343,14 @@ She went. He stood a moment longer under the eaves, looking at the shut door. Th
 - B3 O027/O034 -> Yuan is at the Xia gate with the dawn gifts, away from the bowl; Qingyue comes down to the screen for him, says she chose him at twelve and again last spring, and will not go back in; she hears the news with him and sends him home ("the hour can wait"); Xiao Lie had already sent word of the delay
 - B4 D07 dead -> Xiao Ying's death is told without the Xia rescue; the promise belongs to Jiang Yancheng
 - B5 O031 -> the orphan is the city's first genius and its handsomest young man; the teahouses call the match beauty and genius; Qingyue's public Elementary 10 makes them a pair, not a jewel and her trash
-- B6 O035/O018 -> Lingxi blames her porridge; Yuan, who does not suspect poison, talks her out of it as family; her guilt is planted, not settled
+- B6 O035/O018 -> Lingxi blames her porridge; Yuan, who does not suspect poison, talks her out of it as family; her guilt is planted, not settled: he talks her quiet, not out of it, and she looks back at the kitchens (W-44)
+- B7 W-45 -> Yuan does not believe Situ: "a cold room? Che has slept in that room for sixteen years"; he believes Grandfather's hands; Xiao Che's own vow of a hundredfold return is on the page
 ### Wires
-SPENT: — · ALIVE: the poison and who carried it (S-08; only Xiao Che knows it was poison, and not who); Xiao Che's changed manner (S-06; Yuan notices, does not understand); Xiao Lie's unspoken doubt; Lingxi's guilt over the porridge; Qingyue's "the hour can wait" · RESTED: Hengliu's growth; the Villa; the Shen faction
+SPENT: — · ALIVE: the poison and who carried it (S-08; only Xiao Che knows it was poison, and not who); Xiao Che's changed manner (S-06; Yuan notices, does not understand); Xiao Lie's unspoken doubt, and now Yuan's (he does not believe Situ); Lingxi's guilt over the porridge; Qingyue's "the hour can wait" · RESTED: Hengliu's growth; the Villa; the Shen faction
 ### Panels
 - S1 · focal: Xiao Che · source: Ch.1; donghua ep.1 (Lingxi's look and her words over him, W-05)
 - S2 · focal: Jiang Yuan · source: AU O027, O034 (the dawn gifts and the screen; archive file 36 §5 places him with the wedding arrangements, W-07)
 - S3 · focal: Jiang Yuan · source: Ch.2 (altered by D04, D05); manhua ch.4 (Xiao Lie's "I always believed", W-04); AU O035 (Lingxi under the eaves)
-SPECTATOR TEST: PASS — Yuan rides to his bride's gate before dawn because he wants to, is called home by her, faces Situ's flattery, carries her word to Grandfather, and takes Lingxi's guilt off her before it can set
+SPECTATOR TEST: PASS — Yuan rides to his bride's gate before dawn because he wants to, loses control of his Sword Intent at the news, doubts Situ's verdict, shakes his brother to be sure he is solid, carries her word to Grandfather, and talks Lingxi quiet without curing her guilt
+COST TEST: PASS — Xiao Che is dead and his killer unknown; Lingxi still blames her porridge; Grandfather and Yuan both carry a doubt the doctor dismissed; the wedding is late
+PERSONALITY TEST: PASS — bold and free-spirited (takes the dawn gifts himself against custom; "It's my wedding day. I'll stand where I like"); wanting (grins at her window; "Let them know"); intelligent ("A cold room? Che has slept in that room for sixteen years"); protective with a cruel edge (the split lip and three apologies); playful (the mirror "so she can check she still wants me"; "I'll thank them both tonight")

@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-01 — Chapters 01–02 rewritten under the three new rules (Sara, thirty-seventh pass)
+
+- **The author (W-46):** "Yes rewrite them."
+- **Read in full:** Ch.01 and Ch.02, against Ch.03–04 and WRITING §8–10.
+- **Ch.01:** canon style (similes under 2.5, Profound terms over 3 per 1000; Xiao Che inspects his dantian and veins; Sword Intent at the news; Xiao Lie's aura; Situ's Profound probe); Xiao Che's hundredfold vow; Yuan's "I'll stand where I like", his doubt of Situ, the shake by the shoulders; Lingxi talked quiet, not cured.
+- **Ch.02:** canon style (similes 3.6 → under 2.5; Profound terms 1.6 → over 3); the mule becomes Yuan's public challenge to Xiao Yang (horses inspected tonight, thanks in person), pressed down for the hour, not for Che; the street's jeer answered with Sword Intent; "Today and every day after" to Yulong; Xiao Yang: "I made sure of that much".
+- **Status:** both back to draft, awaiting re-acceptance; the accepted text stays in git (3e64aef) and its hashes in ACCEPTED.json. Record: `REVISION_2026-12-01_CH01-02_W46.md`. SYNC markers, STATUS and TIMELINE updated.
+- **Gates:** 0 FAIL; the only WARN is the old Ch.02 SHARE note.
+
 ## 2026-12-01 — Yuan's personality and philosophy restored in Chapters 03–04 (Sara, thirty-sixth pass)
 
 - **The author:** "Yuan personality completely almost eraced, go check his personality and philosophis."
