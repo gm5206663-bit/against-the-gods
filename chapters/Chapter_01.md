@@ -1,7 +1,7 @@
 # Chapter 01 — A Good Beginning
 
 ```card
-STATUS: draft
+STATUS: accepted
 CANON BASE: Ch.1 "Yun Che, Xiao Che" (云澈、萧澈) · Ch.2 "Losing Control" (情不自禁), first half — waking, poison and Pearl; Doctor Situ; Xiao Lie's white hair; horse or carriage
 EVIDENCE: I
 WITNESS: W-01 (Ch.1–2 read in the English translation and the Chinese original), W-04 (manhua ch.1–2 and ch.4, viewed panel by panel), W-05 (donghua ep.1, iQIYI's official clips and stills), W-07 (author archive: the opening-day continuity, files 31 and 36)

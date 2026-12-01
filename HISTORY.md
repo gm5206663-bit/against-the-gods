@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Chapters 01–02 re-accepted; the Dragon God's Trial decided (Sara, fortieth pass)
+
+- **The author (W-49):** "Accept" (Chapters 01–02, after the W-46 rewrite). `tools/accept.py` run for both; new hashes in `chapters/ACCEPTED.json`; STATUS ledger, REVISION record and SYNC markers updated. Ch.01–02 are protected again (W-33).
+- **The Dragon God's Trial:** the author asked the question back without choosing, so Sara decided under OPEN-18: Yuan's own entry, not paired with Yun Che. Canon's pair slot is Chu Yuechan's and her recovery depends on it. A solo pass gives three drops; a doubled trial with a partner of his own is open to the arc. Recorded in O042 and `canon/study/TRIALS.md` §5.
+
 ## 2026-12-01 — The trials' once-in-life rule read properly (Sara, thirty-ninth pass)
 
 - **The author (W-48):** "once in life" means each person can enter only once, not that only one person can get it. Check properly.

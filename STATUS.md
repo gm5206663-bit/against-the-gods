@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46 and awaiting re-acceptance) -->
+<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) -->
 
 ---
 
@@ -15,7 +15,7 @@
 | Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
 | canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–04 drafts** | 01–02 were accepted (W-33) and rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`), awaiting re-acceptance; 03–04 drafted (canon Ch.4–9), awaiting the author |
+| chapters/ | **Chapters 01–02 accepted; 03–04 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); 03–04 drafted (canon Ch.4–9), awaiting the author |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -23,8 +23,8 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | A Good Beginning | **draft** (revision of the accepted text) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.0k words) |
-| 02 | The Procession | **draft** (revision of the accepted text) | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.7k words) |
+| 01 | A Good Beginning | **accepted** (re-accepted W-49) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.0k words) |
+| 02 | The Procession | **accepted** (re-accepted W-49) | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.7k words) |
 | 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-43 canon style, W-44 costs; ~5.3k words) |
 | 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-01 (Sara, W-43, W-44 costs; ~5k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
 

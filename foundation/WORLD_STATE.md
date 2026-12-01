@@ -2,7 +2,7 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46 and awaiting re-acceptance) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 

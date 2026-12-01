@@ -1,7 +1,7 @@
 # Chapter 02 — The Procession
 
 ```card
-STATUS: draft
+STATUS: accepted
 CANON BASE: Ch.2 "Losing Control" (情不自禁), second half · Ch.3 "Marry Me?" (你娶我？) — Lingxi's pout, dressing, kiss and promise; the procession forms; Yulong and Xiao Yang see it off; the slap
 EVIDENCE: I
 WITNESS: W-01 (Ch.2–3 read in the English translation and the Chinese original), W-04 (manhua ch.1–3, viewed panel by panel), W-05 (donghua ep.1, iQIYI's official clips and stills), W-07 (author archive: the opening-day continuity, files 31 and 36)
