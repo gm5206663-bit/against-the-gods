@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -28,8 +28,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Xiao Che / Yun Che | brother-in-law of | Xia Qingyue | USER | D04 | **Never "Yun Che's wife" in this AU** |
 | Xiao Che / Yun Che | grandson of / nephew of | Xiao Lie / Xiao Lingxi | CANON | C017 | Not Xiao Ying's son (S-10) |
 | Frozen Cloud | rival of (suppressed by, several hundred years) | Heavenly Sword Villa | CANON | C014 | Live pressure on the marriage (D10) |
-| Xiao Yulong | instigator against | Xiao Che (to strike Yuan) | USER (approved) | O018, S-08 | Investigation thread |
+| Xiao Yulong | instigator against | Xiao Che (to strike Yuan) | CANON + USER (approved) | C029, O011, O018, S-08 | The chain is canon (Ch.3), and the aim at Yuan is ours. After Chapter 01 he waits: 'a living one is a handle' |
 | Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (provisional) | C021 | Ch.31 pressure re-aimed (D07, D13) |
+
+## What Chapter 01 moved (2026-12-01)
+
+- **Yuan and Xiao Che:** the brother changed overnight. Yuan sees it, and Xiao Che trusted him with a warning but not its source (S-06 suspected, nothing told). Yuan answered with a promise extracted ("stay beside Hong") and a guard moved.
+- **Yuan and Lingxi:** she dressed the groom and cried over it. He shielded her from her own fear about the porridge.
+- **Xiao Che and Lingxi:** the kiss, "marry me" and the door promise, as canon. Yesterday's promise is re-aimed at the house going quiet when Yuan leaves.
+- **Yuan and Xiao Yang:** a name set apart, suspicion only.
 
 ## Rule
 

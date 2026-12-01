@@ -4,6 +4,37 @@
 
 ---
 
+## 2026-12-01 — Corrected unaccepted snapshot authorized for public GitHub
+
+- The author selected “Summary only” for coverage publication and “Publish corrected GitHub snapshot.” Device sign-in verified the repository owner account.
+- This snapshot includes the Drive Chapter 01 draft and its related continuity records, the two reviewed chapter/footer corrections, current hub/research/status records and stronger coverage/source-copy warnings.
+- Only the concise coverage summary is included; the detailed editorial notebook and private workshop/study assets are excluded. Drive is not changed by this publication.
+- Validation: 16 layers, 0 failures and 4 disclosed warnings; 65 mutation tests plus 4 warning probes, 0 problems. All manifest entries are verified before upload.
+- Chapter 01 remains unaccepted; O027–O029 remain WORKING. OPEN-14, P-005, Chinese Ch.4–6 reading and private source/copy review remain owed. No new source verification or story ruling is claimed.
+
+## 2026-12-01 — Local correction proposal after integrated review (not published)
+
+- Prepared a local-only candidate: README, research and status aligned with the recorded unaccepted draft; no new external reading or author ruling claimed.
+- Proposed a concise public-facing coverage index; original detailed editorial notes preserved separately outside this public tree. This is not permission to publish either version.
+- Corrected the mule reference and arrival summary only; no new scene or story decision.
+- Coverage validation now rejects invalid source status, blank adaptation evidence and unregistered/closed partial-viewing debts. Partial viewing and unavailable source-copy checking report warnings rather than disappearing behind PASS.
+- No remote files, acceptance receipts or WORKING authorities changed. External-source review, privacy approval and OPEN-14 remain owed.
+
+## 2026-12-01 — The adaptations used in full; Chapter 01 revised (Sara, eighth pass)
+
+- **The author:** "I clearly said to use novel manuha donghua and others everything possible." It was Sara's mistake; the order already stood (OPEN-02).
+- **Viewed:** manhua ch.1–4 panel by panel (W-04); donghua ep.1 through iQIYI's official recap clips and stills (W-05); Chinese Ch.2–3 in full (W-01).
+- **Chapter 01 revised (still unaccepted):** adaptation staging adopted under O029 (WORKING, OPEN-15); the realm error fixed (Xiao Lie is one opening short of *Earth* Profound, C031); the slap, the Yuwen/City Lord groups and Yulong's closing line follow the Chinese. Seven new contests in CANON §3.
+- **Tools:** coverage_check gains the adaptation inventory gate (C18); selftest 59 mutations. **New debt:** P-005 (full donghua episode unwatched). P-002 narrowed.
+
+## 2026-12-01 — Ch.1–6 read; Chapter 01 drafted (Sara, seventh pass)
+
+- **Read:** canon Ch.1–6 in full (English translation; Ch.1 checked in the Chinese, Ch.2 names only). C019 verified. New C029 (the poison chain is canon, Ch.3) and C030 (the household at the wedding morning). O018 corrected: the chain is canon, and only the AU aim is ours. KNOWLEDGE S-08 and RELATIONSHIPS relabelled to match. CANON §3 records the timing contest (Chinese half an hour vs English "two hours"; the Chinese governs). Adaptations: donghua synopsis and a still (Lingxi's dress); the manhua was located but not viewed (gap declared).
+- **Written:** `chapters/Chapter_01.md`, "A Good Beginning", canon Ch.1–3, unaccepted. `canon/SCENE_COVERAGE_001.md`: 24 beats in canon order, none deferred, with Ch.4–6 previewed for Chapter 02.
+- **New designs (WORKING, OPEN-13):** O027 (the Jiang stone at dawn) and O028 (Yun Che's warning, Lingxi's corridor list, Hong at Xiao Che's stirrup). **New question:** OPEN-14 (does the city know Yuan's realm? Blocks Chapter 02's crowd and hall).
+- **Synced:** STATUS (state mirrors the footer), STORY, WORLD_STATE, TIMELINE (T8 drafted), RELATIONSHIPS, ADAPTATION_LOG (D04–D07 paid in Chapter 01; holds E04, E06), KNOWLEDGE, TECHNIQUES marker, ARC_01 (Ch.1–3 and Ch.4–6 rows rewritten from the reading), CAST (Yulong, Xiao Yang, Lingxi, Xiao Lie from the text), PROBLEMS (P-002 narrowed), LESSONS C16 and C17.
+- **Checks:** run_all 0 FAIL, 2 WARN (world pressure from Frozen Cloud and the Xiao Sect, held on purpose). Selftest 56 mutations, 0 problems. Cold read done: four fixes.
+
 ## 2026-12-01 — His answers recorded; the project organised as one system; sixteen layers (Sara, sixth pass)
 
 - **The author answered:** delete the 12 extra link files; okay to Sara's designs; the novel governs but use all adaptations as much as possible; the GitHub copy is public; organise everything "systematic, synergic" before Chapter 01.

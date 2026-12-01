@@ -4,7 +4,7 @@
 
 Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`). An earlier internal shorthand called this "ATG"; the project's name is **Against the Gods**.
 
-**Status snapshot, 1 December 2026:** Foundation laid; OC placed from the author's Yuan archive v1.7 (absorbed, not copied). No chapters written or accepted yet. This is a point-in-time foundation, **not** an automatic synchronization; nothing here is published or approved until the author says so. Uploading is not acceptance.
+**Status snapshot, 1 December 2026:** Foundation laid; OC placed from the author's Yuan archive v1.7 (absorbed, not copied). Chapter 01, “A Good Beginning” (canon Ch.1–3), is drafted and **unaccepted**. This public snapshot includes the unaccepted Chapter 01 draft and the reviewed consistency/tooling corrections, published with the author’s authorization on 1 December 2026. The mirror is **not** an automatic synchronization. Uploading is not acceptance. OPEN-13/15 designs remain WORKING; OPEN-14 blocks Chapter 02’s crowd and hall. Full donghua viewing and Chinese Ch.4–6 reading remain owed before Chapter 02. The author approved publishing the concise coverage summary only; detailed editorial notes remain outside the public repository. This approval is not chapter acceptance or verification of source fidelity.
 
 **Steward:** Sara. All foundation, canon, tooling and chapter bookkeeping below are maintained by Sara unless a file says otherwise. The author decides story and source questions (see `OPEN.md`).
 

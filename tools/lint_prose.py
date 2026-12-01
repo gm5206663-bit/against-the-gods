@@ -71,6 +71,8 @@ def run():
     cgrams = canon_grams()
     openings = {}
     chs = C.chapters(include_skeletons=False)
+    if chs and not cgrams:
+        rep.warn("CANON COPY unavailable: no usable source corpus; private source/copy review still owed")
     for ch in chs:
         tag = f"Chapter {ch.num:02d}"
         p = ch.prose

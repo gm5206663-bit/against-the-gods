@@ -2,7 +2,7 @@
 
 **Owns: the information state of every secret at the current checkpoint, and the discovery paths that may change it.**
 
-<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ## Rules
 
@@ -25,7 +25,7 @@ Names are comma-separated; probes are separated by ` / ` (case-insensitive phras
 | S-05 | Qingyue is the Artifact of Fate; the Chain of Fate | CANON + USER (approved) | (no one in the opening arc) | — | Jiang Yuan, Xia Qingyue, Yun Che, Xia Hongyi, Xiao Lie, Chu Yueli, Xia Yuanba | Artifact of Fate / Chain of Fate / Ancestral Will | Late-novel reveal structure only (C023, C024); never in the opening arc |
 | S-06 | Yun Che's Azure Cloud life and the Sky Poison Pearl | CANON | Yun Che | Jiang Yuan (that his brother changed after the collapse) | Jiang Yuan, Xiao Lie, Xiao Lingxi, Xia Qingyue | Azure Cloud / Sky Poison Pearl / previous life | Yun Che's own choice to confide; never deduced from nothing |
 | S-07 | Qingyue's true cultivation (True Profound 10 at the wedding) | CANON | Xia Qingyue, Chu Yueli | Jiang Yuan (that she is far above what she shows) | Xiao Lie, Xiao Lingxi, Xia Hongyi, Yun Che | tenth level of True Profound / her true cultivation | She reveals it (canon reveals it at Ch.214 to Yun Che); in this AU she may tell Yuan earlier, with a scene |
-| S-08 | Xiao Yulong ordered the poison and Xiao Yang put it in the porridge | USER (approved) | Xiao Yulong, Xiao Yang | Yun Che (from the poison's identity), Jiang Yuan | Xiao Lingxi, Xiao Lie, Xiao Yunhai | Xiao Yang poisoned / Yulong ordered the poison | The family's private investigation (archive file 36 §7). A real plot thread, not a footnote |
+| S-08 | Xiao Yulong ordered the poison and Xiao Yang put it in the porridge | CANON (chain, C029) + USER (approved: the AU aim) | Xiao Yulong, Xiao Yang | Yun Che (from the poison's identity), Jiang Yuan (since Chapter 01: Xiao Yang's name on Lingxi's corridor list and his stare at Xiao Che; no proof, O028) | Xiao Lingxi, Xiao Lie, Xiao Yunhai | Xiao Yang poisoned / Yulong ordered the poison | The family's private investigation (archive file 36 §7). A real plot thread, not a footnote |
 | S-09 | The Will took most of Yuanba's primordial energy | CANON | (no one) | — | Xia Yuanba, Xia Hongyi, Xia Qingyue, Jiang Yuan | primordial energy / Yuanba's energy | Late-novel reveal only |
 | S-10 | Yun Che is not Xiao Ying's son (the infant exchange) | CANON | Xiao Lie, Yun Che, Jiang Yuan, Xiao Lingxi, Xiao Yulong | — | Xiao Kuangyun | not Xiao Ying's son / infant exchange | Public at Ch.30 in canon; the fuller Yun-family story comes from Xiao Lie (C018, C022) |
 | S-11 | Yuan's future surpasses the Ancestral God (beyond time) | USER | (no one as a stated fact, Yuan included) | — | Jiang Yuan, Xia Qingyue, Yun Che | beyond time / surpass the Ancestral God | Never stated in-world in the opening arc; shown later through what he does |

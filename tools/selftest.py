@@ -98,7 +98,7 @@ FILES = {
     "foundation/ADAPTATION_LOG.md": "# A\n" + OWN + SYNC + "\n## Ledger\n\n| ID | Type | Status | Thread | Opened | Cause | Ruling | Last paid |\n|---|---|---|---|---|---|---|---|\n| D01 | bend | ACTIVE | duel timing | Chapter 01 | Lan Ye warns the elders | OPEN-04 | Chapter 01 |\n",
     "foundation/OC.md": "# OC\n" + OWN + "PLACED: Lan Ye\n",
     "foundation/SARA.md": "# SARA\n" + OWN + "## Ledger\n\n### 2026-12-01\n\n- fixture entry.\n",
-    "canon/SCENE_COVERAGE_001.md": "# Coverage\n" + OWN + "## Source inventory\n\n| Beat | Type | Source | Status | Notes |\n|---|---|---|---|---|\n| Courtyard gathering | retained | C001 | read | — |\n| Duel timing | altered | C001 | read | O001, D01 |\n",
+    "canon/SCENE_COVERAGE_001.md": "# Coverage\n" + OWN + "## Source inventory\n\n| Beat | Type | Source | Status | Notes |\n|---|---|---|---|---|\n| Courtyard gathering | retained | C001 | read | — |\n| Duel timing | altered | C001 | read | O001, D01 |\n\n## Adaptation inventory\n\n| Adaptation | Span | Status | Used | Notes |\n|---|---|---|---|---|\n| manhua | ch.1 | viewed | adopted: the courtyard | fixture panels examined |\n| donghua | ep.1 | viewed | adopted: the dawn light | fixture episode examined |\n",
     "canon/text/source_001.txt": CANON_LINE + "\n",
     "chapters/Chapter_01.md": CARD + PROSE + FOOTER,
     "foundation/KNOWLEDGE.md": "# K\n" + OWN + "## Ledger\n\n| ID | Secret | Label | Knows | Suspects | Does not know | Probes | Discovery path |\n|---|---|---|---|---|---|---|---|\n| S-01 | Lan Ye carries a hidden frost vein | USER | Lan Ye | — | Yun Che | frost vein | Lan Ye shows it in the dawn duel |\n",
@@ -207,6 +207,8 @@ WATCHER_PROSE = "\n".join(["Lan Ye watched the elders.", "Lan Ye listened to the
 # Report-only layers never FAIL by design, so they are proven by a WARN instead (H2 applies to them too).
 # (name, layer, mutation, expected substring in a WARN)
 WARN_PROBES = [
+    ("source-copy corpus absent", "lint_prose", write("canon/text/source_001.txt", ""), "CANON COPY unavailable"),
+    ("partial viewing stays visible", "coverage_check", chain(sub("canon/SCENE_COVERAGE_001.md", "| donghua | ep.1 | viewed |", "| donghua | ep.1 | partial |"), sub("canon/SCENE_COVERAGE_001.md", "fixture episode examined", "clips only; P-005"), write("PROBLEMS.md", "# P\n**Owns: fixture.**\n| P-005 | DEBT | 2026-12-01 | full episode owed | Sara | open |\n")), "outstanding source coverage"),
     ("spectator chapter is reported", "voice_check", sub(CH, "Night came down", WATCHER_PROSE + "\nNight came down"), "watcher verbs outnumber"),
     ("OC loses the home viewpoint", "pov_check",
      chain(sub(CH, "- S1 · focal: Lan Ye · source: Ch.1", "- S1 · focal: Yun Che · source: Ch.1"),
@@ -250,6 +252,15 @@ MUTATIONS = [
     ("malformed world row", "world_tick", sub("foundation/WORLD_STATE.md", "| near |", "| weird |"), "malformed", True),
     ("coverage still pending", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| C001 | read | — |", "| C001 | pending read | — |"), "pending read", True),
     ("altered beat unpaid", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "O001, D01", "because"), "unpaid", True),
+    ("ghost witness in a list", "check", jset("canon/facts.json", lambda d: d["facts"][0].update(witness="W-01, W-09")), "W-09", True),
+    ("adaptation located but not viewed", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| manhua | ch.1 | viewed |", "| manhua | ch.1 | located |"), "unread source", True),
+    ("no donghua row", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| donghua | ep.1 | viewed | adopted: the dawn light | fixture episode examined |\n", ""), "no donghua row", True),
+    ("no adaptation inventory", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "## Adaptation inventory", "## Other notes"), "Adaptation inventory", True),
+    ("invalid source status", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| C001 | read | — |", "| C001 | invented-status | — |"), "invalid source status", True),
+    ("empty adaptation use", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "adopted: the courtyard", ""), "adaptation evidence missing", True),
+    ("empty adaptation notes", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "fixture panels examined", "—"), "adaptation evidence missing", True),
+    ("partial adaptation lacks debt", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| donghua | ep.1 | viewed |", "| donghua | ep.1 | partial |"), "adaptation debt missing", True),
+    ("adaptation cites nonexistent debt", "coverage_check", chain(sub("canon/SCENE_COVERAGE_001.md", "| donghua | ep.1 | viewed |", "| donghua | ep.1 | partial |"), sub("canon/SCENE_COVERAGE_001.md", "fixture episode examined", "clips only; P-999")), "not open in PROBLEMS", True),
     ("wrong name", "check_sara", sub("HISTORY.md", "- Chapter 01 drafted.", "- Chapter 01 drafted by Sarah."), "name is Sara", True),
     ("machine voice in Sara file", "check_sara", sub("foundation/SARA.md", "fixture entry.", "As an AI I logged this."), "answers as Sara", True),
     ("session without ledger entry", "check_sara", sub("HISTORY.md", "## 2026-12-01", "## 2026-12-02 — later\n\n## 2026-12-01"), "no ledger entry", True),

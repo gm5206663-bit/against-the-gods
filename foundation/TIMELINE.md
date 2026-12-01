@@ -2,7 +2,7 @@
 
 **Owns: the order of events, the branch boundary, and what is written versus only designed.**
 
-<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -33,7 +33,7 @@ Status: **designed** = ruled or approved (or WORKING, for any design newer than 
 | T5 | ~14 | Xiao Lie takes Yuan to the smith; Hengliu restored | USER (approved) | O016, O020 | designed |
 | T6 | ~15 | Gu Yunting first meets Yuan | USER (approved) | O020 | designed |
 | T7 | by 16 | All 54 of Yuan's entrances permanently open | USER | O009 | designed |
-| **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER | O011, O018, D04–D06 | designed — **Chapter 01: the first page (OPEN-10, author 2026-12-01)** |
+| **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER + CANON | O011, O018, C019, C029, D04–D06, O027, O028 | **drafted: Chapter 01** (Ch.1–3; unaccepted). The ceremony itself is Chapter 02 (Ch.4–6) |
 | T9 | 16 | Wedding night: affectionate, non-explicit; first paired circulation; True 3 → 4 | USER | O017, O022 | designed |
 | T10 | 16 | First several mornings: Yuan opens and purifies Qingyue's 54 entrances | USER | O019, D08 | designed |
 | T11 | 16 | Xiao Sect visit; Ch.30 parentage reveal and expulsion; Ch.31 marriage pressure; Ch.32 accusation and Reflection Gorge; Yun Che's own retaliation; the Xiao Ying history | CANON order + USER (approved rebuild) | C021, D13 | designed |

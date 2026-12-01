@@ -2,18 +2,19 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (foundation — the eve of the wedding, before Chapter 01)
+## Current checkpoint (end of Chapter 01 — the procession just out of the Xiao gate)
 
 | Entity | Location | State | Source |
 |---|---|---|---|
-| Jiang Yuan | Floating Cloud City, Xiao Lie's household | groom; True 3 (approved design); all 54 open; Hengliu restored | O001, O009, O017 |
+| Jiang Yuan | on the red carpet toward the Xia gate, riding at the head of the procession | groom; True 3 (approved design; not stated in public, OPEN-14); all 54 open; Hengliu restored. Suspects Xiao Yang, without proof; warned by his brother | O001, O009, O017, O027, O028 |
 | Xia Qingyue | Floating Cloud City, Xia household | bride; True 10 (hidden); 21 natural entrances | C009, C010 |
-| Xiao Che | Floating Cloud City, Xiao Lie's household | the porridge is coming; the Azure Cloud life and the Pearl are about to arrive | C019, D05, D06 |
-| Xiao Lie, Xiao Lingxi | Xiao household | free; wedding preparations | C008 |
+| Xiao Che / Yun Che | riding behind the groom with Hong at his stirrup | woke with the Azure Cloud life and the Pearl; knows it was Murdering Heart Powder; has warned Yuan without revealing the Pearl | C019, D05, D06, O028 |
+| Xiao Lie, Xiao Lingxi | Xiao household | free. Xiao Lie doubts Situ's 'nerves' and says nothing; Lingxi half-fears her porridge made Xiao Che ill | C008, C030 |
+| Xiao Yulong, Xiao Yang | Xiao compound | the poisoning failed; they won't move on the road; Yulong reads Hong's place and switches to patience ('a living one is a handle') | C029, O018, O028 |
 | Xiao Clan (Floating Cloud branch) | Floating Cloud City | the Xiao Sect's visit is ahead | C021 |
 | Chu Yueli | off-stage (comes for Qingyue) | Sky Profound 7 | C012 |
 | Heavenly Sword Villa | off-stage | knows Yancheng's son; formal standing after the marriage | O020 |
