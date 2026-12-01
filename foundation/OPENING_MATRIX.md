@@ -58,7 +58,7 @@ Rule: an *outline* row is rewritten from the text before its chapter is drafted 
 | Person | After step 4 | After step 8 | After step 12 |
 |---|---|---|---|
 | Yun Che | (absent) | it was poison; not who | the same; suspects only that his death would stop the wedding |
-| Yuan | nothing | a collapse; Situ's doubt | the mule was a lie; means to question the stable |
+| Yuan | nothing | a collapse; Situ finds no cause ("a cold room and a late night") | the mule was a lie; means to question the stable |
 | Qingyue | nothing | Che collapsed | the same |
 | Xiao Lie | a faint | a strange recovery | the same |
 | Lingxi | nothing | he fainted after her porridge | guilt she cannot name |

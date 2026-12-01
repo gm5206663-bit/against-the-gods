@@ -14,7 +14,7 @@
 
 | Change | Cause | Label |
 |---|---|---|
-| Yancheng saved Qingyue from road raiders who attacked his carriage near the city | Yancheng was passing; the raiders wanted valuables and knew nothing of the child | USER (O007); WORKING (archive 27 §8) |
+| Yancheng saved Qingyue from road raiders who attacked his carriage near the city | Yancheng was passing; the raiders wanted valuables and knew nothing of the child | USER (O007); USER (raiders as written in the accepted Chapter 02, W-33; archive 27 §8) |
 | He and Yancheng were already friends before the rescue | the promise is between friends, made privately and sincerely | USER (O006, O007) |
 | The promise had a condition: *if the children grow up and accept it* | he would not own his daughter's future | WORKING (archive 21 §2, 27 §8) |
 | After Yancheng's death he kept caring for his friend's son | duty and affection | WORKING (archive 09 §8) |

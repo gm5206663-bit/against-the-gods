@@ -78,7 +78,7 @@ The Adaptation Talent grows stronger as Yuan grows. When his realm rises, when h
 - **Seven divine realms:** Divine Origin · Divine Soul · Divine Tribulation · Divine Spirit · Divine King · Divine Sovereign · Divine Master
 - **Ancient realms:** Divine Extinction · True God · Creation God · Ancestral God
 
-### 4.2 The seven tiers of the Adaptation Talent (*design*)
+### 4.2 The seven tiers of the Adaptation Talent (*Sara's decision; stands under W-35, OPEN-18*)
 
 The first three tiers each hold three of the nine Sword Tribulations, so the Talent and the Sword Heart Body rise in step.
 

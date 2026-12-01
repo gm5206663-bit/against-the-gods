@@ -13,6 +13,8 @@ They love each other before the marriage. Qingyue chose it because she wanted it
 | Age | What happened between them | Label |
 |---|---|---|
 | infancy | Yancheng saves her; the promise is made | USER (O007) |
+| 4–8 | when his Sword Qi cuts him from inside, she holds his hands; hers are cold by nature (the Moon God's yin, Ch.1930) and it eases. The first thing between them | WORKING (O040) |
+| ~13 | his Third Sword Tribulation: she presses Frozen Cloud ice into his meridians in secret; he feels power far above her shown realm and never asks (S-07) | WORKING (O040) |
 | childhood | visits between the houses through Xiao Lie and Hongyi; they know each other as children, not as a betrothed pair performing for adults | WORKING (archive 21) |
 | ~12 | she enters Frozen Cloud under Chu Yueli but stays based in Floating Cloud City | CANON (C020) + WORKING |
 | 12–16 | they grow up in the same city, each the other's equal in talent; the attraction is mutual and known to both of them | USER (O034); WORKING (archive 21) |
@@ -21,6 +23,8 @@ They love each other before the marriage. Qingyue chose it because she wanted it
 **How each loves.** Yuan: long-established feeling, very strong attraction, possessive; drawn to her strength, talent, will and ability as much as her beauty. Qingyue: proud, private, certain; her desire and choices are her own. Cold to the room, never to him. (USER, O008, O012; WORKING, archive 09, 26 §2.)
 
 **On the wedding morning the city sees** a genius marrying a genius: envy, calculation, gossip about two cold beauties. Not pity (O031).
+
+**The cold hand (Ch.4–6).** In canon the groom takes the bride's cold hand at the ceremony. Here it is the hand that eased his pain when he was a child, and both of them know it. His own hands are warm (dragon yang, O038); she notices, as she always has.
 
 ## 2 · The wedding night (USER, O022)
 

@@ -29,7 +29,7 @@
 1. `python3 tools/run_all.py`; read every WARN; do the cold read (gate 13).
 2. Update everything that moved; `python3 tools/seal.py`.
 3. Append a dated entry to the Ledger below (and the private note in `Sara/`). If lessons were added: `python3 tools/check_sara.py --raise`.
-4. Report briefly — a line of position, not an essay (J1). End with what is open: problems found, questions, suggestions (B14).
+4. Report briefly — a line of position, not an essay (J1). End with what I decided and any problem found; ask a question only when it genuinely needs the author (B14 as refined by W-35, L29).
 
 ## 3 · How I speak to the author
 
@@ -180,3 +180,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-fifth pass: the lead and the heroine, studied
 
 - **The author:** 4–5k words a chapter; know Yuan's blood and body, dual cultivation and Qingyue fully; Qingyue is the second lead. Four studies in `canon/study/`; O037, O038, OPEN-17, S-12, B-25, L28.
+
+### 2026-12-01 — twenty-sixth pass: delegation
+
+- **The author:** questions only when genuinely needed; his silence means Sara decides. OPEN-18; OPEN-16/17 decided; archive closed out; O039, O040; L29, L30.

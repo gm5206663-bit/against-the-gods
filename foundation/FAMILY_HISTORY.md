@@ -21,9 +21,11 @@ Shen Zhaoyuan guarded a wounded Scarlet Flame True Dragon and was given a Blood 
 
 ## 3 · The rescue and the promise (Yuan and Qingyue in their first months)
 
-Yancheng, passing near Floating Cloud City, drove off road raiders attacking the Xia carriage and carried newborn Qingyue out. The raiders wanted valuables and knew nothing of the child. Xia Hongyi, already his friend, promised privately: if the children grow up and accept it, Qingyue may marry Yancheng's son. Ruyan accepted it as trust, not as command. (USER, O007; WORKING, archive 27 §8.)
+Yancheng, passing near Floating Cloud City, drove off road raiders attacking the Xia carriage and carried newborn Qingyue out. The raiders wanted valuables and knew nothing of the child. Xia Hongyi, already his friend, promised privately: if the children grow up and accept it, Qingyue may marry Yancheng's son. Ruyan accepted it as trust, not as command. (USER, O007; USER (raiders as written in the accepted Chapter 02, W-33; archive 27 §8).)
 
 In the Will's restored history this rescue is one real event, not an illusion and not the Will's choice of husband (`foundation/FATE.md` §3).
+
+**Who Xiao Ying saved.** In the erased first timeline Xiao Ying spent his strength on the newborn Situ Xuan (Ch.1892); in canon's restored history, on the newborn Qingyue. In this AU Yancheng saves Qingyue, so Xiao Ying spends himself on neither. Situ Xuan lives through a year of Situ Yun's medicine instead (O036, `characters/SITU_XUAN.md` §2).
 
 ## 4 · Why the faction hunted them
 

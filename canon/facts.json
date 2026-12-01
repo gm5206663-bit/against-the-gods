@@ -775,7 +775,7 @@
    "grade": "provisional",
    "status": "ours",
    "owner": "characters/SITU_XUAN.md",
-   "ruling": "Sara's design from C032-C034 (W-32: understand, then design); stands until the author overrules it (OPEN-16)",
+   "ruling": "Sara's decision from C032-C034 (W-32: understand, then design); stands under the author's delegation (W-35, OPEN-18); was OPEN-16",
    "witness": "W-01",
    "note": "Replaces B-12 'open'. The novel does not say how the restored history kept her alive; this row decides it."
   },
@@ -797,9 +797,31 @@
    "grade": "provisional",
    "status": "ours",
    "owner": "canon/study/DRAGONS.md",
-   "ruling": "Sara's design from the W-34 study (W-32: understand, then design); stands until the author overrules it (OPEN-17)",
+   "ruling": "Sara's decision from the W-34 study (W-32: understand, then design); stands under the author's delegation (W-35, OPEN-18); was OPEN-17",
    "witness": "W-01",
    "note": "Point (3) is KNOWLEDGE S-12 and B-25."
+  },
+  {
+   "id": "O039",
+   "claim": "The Innate Sword Heart of the Nine-Tribulation Sword Heart Body gives Yuan three immunities: to suppression by an enemy's Sword Intent, to fear auras, and to heart demons. They protect the Sword Heart, not his feelings: he still fears, grieves, envies and loves. The body also lets him make his Profound Energy a blade (barehanded cutting Sword Qi; a condensed profound blade when no sword is at hand) and see a sword technique's flaw after witnessing it once (perception; comprehension, execution and mastery stay separate stages).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/NATURAL_TALENTS.md",
+   "ruling": "author: USER-CONFIRMED (archive v1.7 file 04 §3 'the user's specified immunities', §5 'supplied expressions', §6)",
+   "witness": "W-07",
+   "note": "Carried over in W-35; W-34 missed it. 'Nothing is absolute' (standing order) governs how the immunities are written: they hold as the rule; a power that breaks laws themselves is the only exception."
+  },
+  {
+   "id": "O040",
+   "claim": "Qingyue's hands are cold by nature (the Moon God's yin in her blood, Ch.1930). In childhood, when Yuan's Sword Qi cut his meridians (fewer than thirty entrances open, archive 04 §8), holding her cold hands eased it; it is the first thing between them. At his Third Sword Tribulation (~13) she, already a Frozen Cloud disciple, pressed Frozen Cloud ice energy into his meridians in secret; he felt power far above her shown realm, which is where his suspicion of her true cultivation (S-07) began. On the wedding day the canon 'cold hand' (Ch.4-6) is that hand.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/MARRIAGE.md",
+   "ruling": "Sara's decision (archive 04 §8 left the soothing provider to design; W-35 delegation, OPEN-18)",
+   "witness": "W-01, W-07",
+   "note": "Medicines also eased the strain in childhood (archive 04 §8); Xiao Lie paid for them, and Situ Yun supplied them."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

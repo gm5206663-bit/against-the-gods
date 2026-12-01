@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — Delegation; every waiting item decided (Sara, twenty-sixth pass)
+
+- **The author:** ask only when genuinely needed; what he leaves unanswered, Sara understands and decides. OPEN-18 records the delegation; OPEN-16 and OPEN-17 decided; TALENT §4.2 stands; the raiders framing stands as written in the accepted Chapter 02.
+- Situ follow-ups closed: SITU_HOUSE §2 matches Chapter 01; ARC_01 and OPENING_MATRIX updated; FAMILY_HISTORY §3 says whom Xiao Ying saved in each history.
+- Archive: v1.4–1.6 diffed against v1.7 (nothing lost); the six unread "Hmm " files classified (not ATG; craft diagnosis learned into WRITING §7). v1.7 file 04 read in full: O039 (Sword Heart immunities, Body as the Blade, Sword Comprehension), which W-34 missed (L30). O040 the cold hand. LESSONS L29, L30.
+
 ## 2026-12-01 — Yuan, dual cultivation, Qingyue studied; chapters 4–5k (Sara, twenty-fifth pass)
 
 - **The author:** chapters are 4–5k words, Chapter 03 like 01–02; study Yuan (blood, body, everything) and yin–yang dual cultivation fully; Qingyue is important in the fic and in Yuan's life.

@@ -102,4 +102,13 @@ The author's OC(s) get a voice law in `foundation/OC.md`: a one-line "how they s
 
 **Using the adaptations (OPEN-02).** The novel decides what happens; the manhua and donghua show how it looks. Take faces, clothes, rooms, light and blocking from them wherever they agree with the novel, and note each in the coverage file.
 
+**Failures I watch for (learned from the author's reassessment of another project, W-35; my words).**
+- A scene is not a receipt for an old correction. If a beat exists only to show a complaint was fixed, it is dead.
+- People in a room read the same moment differently, and the next action comes from that difference.
+- Emotion outlives the sensible decision. Relief, fear and wanting stay in the body after the problem is settled.
+- Voices differ in how people think, not in how polished their replies are. Not every exchange ends on a neat line.
+- Yuan's attention has a direction in every scene: what he wants to know, what he does before he is told, what delights or angers him.
+- A repeated image must change meaning or raise the stakes; otherwise cut it.
+- Grading prose ("a thoughtful answer") is not showing it. Give the answer.
+
 **Revision.** Preserve accepted bodies; label unaccepted work; present revisions for acceptance (`REVISION_*.md`). Run `python3 tools/run_all.py` before declaring a pass done, then `tools/seal.py`.

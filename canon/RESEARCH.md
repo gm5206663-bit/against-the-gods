@@ -74,12 +74,13 @@ Rows not yet read directly (only through the archive's citations) are re-read be
 | Source | Status |
 |---|---|
 | v1.7 project files 01, 02, 08, 09, 10, 12, 13, 16, 20–23, 25, 26, 29, 30 | read |
-| v1.7 files 03–07, 11, 14, 15, 17–19, 24 | **not fully read** (17, 18, 24: headings only); owed before the files that draw on them are final |
+| v1.7 files 04, 05, 14 | read in full 2026-12-01 (W-35); 04's Sword Heart immunities, Body as the Blade and Sword Comprehension were missing here and are now O039; 04 §8's childhood soothing designed as O040 |
+| v1.7 files 03, 06, 07, 11, 15, 17–19, 24 | checked by heading and key terms against TALENT, FAMILY_HISTORY, SWORD_PATH, FATE (W-35): carried; read in full when a chapter spends them |
 | v1.7 files 27, 28, 31–33 (original copies) | superseded by the revised copies (27R, 28R, 31R, 32R, 33R); 33R not yet read |
 | Current Story and Audit v1.7: 00, 27R, 28R, 31R, 32R, 34, 35, 36, 37 | read (36 and 37 partly) |
 | Update 38–40 | read |
-| v1.4, v1.5, v1.6 zips | **not yet downloaded**; earlier versions, superseded by v1.7, but owed a diff for anything dropped |
-| other "Hmm " files (WHOLE_PROSE_REASSESSMENT, README, story_systems, studio, visual_*, study_notes, the .py tools) | **unread**; likely another project; to classify |
+| v1.4, v1.5, v1.6 zips | diffed against v1.7, 2026-12-01 (W-35), in /tmp: no file dropped; dropped lines are rewrites the author later revised (24 entrances, the count schedule, Dragon King stages, open questions since answered). One canon pointer kept: Ch.286 (now in `canon/study/DRAGONS.md`) |
+| other "Hmm " files (WHOLE_PROSE_REASSESSMENT, README, story_systems, studio, visual_*, study_notes, the .py tools) | classified 2026-12-01 (W-35): not ATG (the Senior Brother project's studio; study_notes is empty). WHOLE_PROSE_REASSESSMENT's craft diagnosis learned in my own words (WRITING §7, "Failures I watch for") |
 | XUAN_YUAN, TIMELINE, research-notes, THREE_CHAPTER_DRAMATIC_REBUILD | read; not ATG (the Senior Brother project) |
 | adaptation_talent_framework.zip | read; the generic framework |
 

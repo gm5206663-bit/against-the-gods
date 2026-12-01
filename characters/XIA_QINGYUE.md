@@ -22,7 +22,7 @@
 
 | Change | Cause | Label |
 |---|---|---|
-| Jiang Yancheng, not Xiao Ying, saved her from road raiders as a newborn | Yancheng was near the city when the Xia carriage was attacked | USER (O007); WORKING (archive 27 §8) |
+| Jiang Yancheng, not Xiao Ying, saved her from road raiders as a newborn | Yancheng was near the city when the Xia carriage was attacked | USER (O007); USER (raiders as written in the accepted Chapter 02, W-33; archive 27 §8) |
 | Xia Hongyi promised her to Yancheng's son, *if the children grow up and accept it* | gratitude between friends | USER (O007) |
 | She grew up knowing Yuan: visits, family meals, the same small city | the two fathers were friends; after Yancheng's death Hongyi kept caring for his friend's son | WORKING (archive 21 §3–5) |
 | **She loves Yuan before the wedding, and she married him because she wanted to** | twelve years of shared life and her own choice | **USER (O034, W-31)** |
