@@ -10,7 +10,7 @@
 
 | Entity | Location | State | Source |
 |---|---|---|---|
-| Jiang Yuan | on the red carpet toward the Xia gate, riding at the head of the procession | groom; True 3 (approved design; not stated in public, OPEN-14); all 54 open; Hengliu restored. Suspects Xiao Yang, without proof; warned by his brother | O001, O009, O017, O027, O028 |
+| Jiang Yuan | on the red carpet toward the Xia gate, riding at the head of the procession | groom; True 3, known to the whole city (O030); all 54 open; Hengliu restored. Blames Xiao Yang for the mule; does not know about the poison | O001, O009, O017, O027, O028, O030 |
 | Xia Qingyue | Floating Cloud City, Xia household | bride; True 10 (hidden); 21 natural entrances | C009, C010 |
 | Xiao Che / Yun Che | riding behind the groom with Hong at his stirrup | woke with the Azure Cloud life and the Pearl; knows it was Murdering Heart Powder; has warned Yuan without revealing the Pearl | C019, D05, D06, O028 |
 | Xiao Lie, Xiao Lingxi | Xiao household | free. Xiao Lie doubts Situ's 'nerves' and says nothing; Lingxi half-fears her porridge made Xiao Che ill | C008, C030 |

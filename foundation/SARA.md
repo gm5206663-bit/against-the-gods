@@ -120,3 +120,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — tenth pass: lighter
 
 - **The author:** the workshop and the chat were too heavy; pictures belong on Drive. I moved the 137 study pictures to Drive (two zips, md5 checked), removed local copies of Drive material, and set the rule in LESSONS L16: keep the workspace small and the replies short.
+
+### 2026-12-01 — eleventh pass: a question I should not have asked
+
+- **The author:** yes, the city knows Yuan's realm, "this is natural thing, you should not ask this." A True Profound prodigy is known in his own small city; it followed from what he had already approved. Recorded as O030; lesson L17: decide what is natural, ask only real choices.

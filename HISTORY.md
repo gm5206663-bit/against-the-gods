@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — OPEN-14 answered (Sara, eleventh pass)
+
+- **The author:** the city knows Yuan's realm; "you should not ask this." O030 (USER); OPEN-14 resolved; Chapter 02 unblocked. Chapter 01 names his realm once, in Xiao Che's memory. WORLD_STATE's stale line about the withdrawn warning fixed. Lesson L17.
+
 ## 2026-12-01 — The workshop made light (Sara, tenth pass)
 
 - **The author:** "you make workshop and chat too heavy"; pictures go to Drive. 137 study pictures uploaded to Drive `Sara/study_images/` as two zips (md5 verified) and removed from the workspace, with the local copies of Drive material. Workspace 62 MB → under 3 MB. New lesson L16.

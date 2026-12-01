@@ -24,13 +24,13 @@
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
 | 01 | A Good Beginning | unaccepted | Ch.1–3: the wedding morning to the procession's leaving | 2026-12-01 (Sara, first pass) |
-| 02 | — | not started | Ch.4–6: the road, the ceremony, the bridal chamber (read; needs OPEN-14) | — |
+| 02 | — | not started | Ch.4–6: the road, the ceremony, the bridal chamber (read; ready) | — |
 
 ## Current state
 
 Mirrors `python3 tools/state.py --current` (Chapter 01 footer).
 
-- Yuan realm: True Profound 3 (held; not on the page)
+- Yuan realm: True Profound 3 (public knowledge, O030; named in Xiao Che's memory)
 - Entrances open: 54 (held; not on the page)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held)
@@ -42,7 +42,7 @@ Mirrors `python3 tools/state.py --current` (Chapter 01 footer).
 
 ## Open threads (pointer)
 
-`OPEN.md`: **OPEN-13** (Chapter 01's two new WORKING designs, O027 and O028; they stand unless overruled) and **OPEN-14** (does the city know Yuan's realm? Blocks Chapter 02's crowd and hall). `PROBLEMS.md`: P-002 (remaining provisional rows) and P-003.
+`OPEN.md`: **OPEN-13** (Chapter 01's two new WORKING designs, O027 and O028; they stand unless overruled) and **OPEN-15** (adaptation staging); OPEN-14 resolved (O030). `PROBLEMS.md`: P-002 (remaining provisional rows) and P-003.
 
 ## Acceptance
 

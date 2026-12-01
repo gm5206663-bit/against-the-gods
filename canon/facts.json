@@ -671,6 +671,17 @@
    "ruling": "Sara 2026-12-01 under the author's order to use the novel, manhua, donghua and every other source as much as possible (OPEN-02); OPEN-15 (the author can drop any item)",
    "witness": "W-04, W-05",
    "note": "Not adopted because the novel contradicts it: the manhua's Yulong-handed 'soup' (the novel: Lingxi's own porridge, C029); the manhua's kidnap proposal (the novel: the Yuwen ambush, rejected); the donghua's 三长老 for Xiao Lie (the novel: 五长老). Both adaptations agree with the novel that the poison comes from Yulong."
+  },
+  {
+   "id": "O030",
+   "claim": "Floating Cloud City knows Yuan's realm: True Profound at sixteen, a full realm above Xiao Yulong (Nascent 3) and the strongest of his generation in the city. The wedding's mockery and the Elders' barbs aim at his orphan birth and outsider standing, not at weakness.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author 2026-12-01 (W-20): \"Yes, this is natural thing, you should not ask this\" — resolves OPEN-14",
+   "witness": "W-07",
+   "note": "Lesson L17: a natural consequence of an approved design is decided, not asked."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

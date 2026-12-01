@@ -119,7 +119,7 @@ The banner over his head answered before he had finished asking.
 
 The red was not for him. The whole house was red today because his brother was getting married.
 
-Jiang Yuan, whom Grandfather had brought home at four years old with his dead father's broken sword in his arms. Yuan had kept the Jiang name and grown up across the courtyard from Xiao Che as a second grandson of the house. Today he was marrying Xia Qingyue.
+Jiang Yuan, whom Grandfather had brought home at four years old with his dead father's broken sword in his arms. Yuan had kept the Jiang name and grown up across the courtyard from Xiao Che as a second grandson of the house. At sixteen he had already reached the third level of the True Profound Realm, a full realm above Xiao Yulong, the clan's pride, and nobody of his generation in Floating Cloud City could stand against him. Today he was marrying Xia Qingyue.
 
 Xia Qingyue was sixteen too. The city said she had already reached the tenth level of the Elementary Profound Realm, one step from the Nascent Profound Realm, the only one in a hundred years to do it at her age. Some said that one day she would be the first of the Xia Clan ever to step into the Earth Profound Realm, or even the Sky Profound Realm that nobody in Floating Cloud City had dared to dream of.
 
@@ -565,7 +565,7 @@ Then he looked down at Xiao Yang, smiled, and held out a hand to help him up out
 
 ## Footer
 ### State
-- Yuan realm: True Profound 3 (held; not on the page)
+- Yuan realm: True Profound 3 (public knowledge, O030; named in Xiao Che's memory)
 - Entrances open: 54 (held; not on the page)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held)
