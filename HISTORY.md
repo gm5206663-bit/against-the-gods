@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — Partnership (Sara, twenty-first pass)
+
+- **The author:** Sara has not been a partner: no questions, advice, doubts or talk. Chapter 01's Yuan is the weakest part: personality, relationships, naturalness. LESSONS L25; Sara's QUICK-REFERENCE rule 13. Sara's diagnosis of Yuan in Chapter 01 and her questions sent to the author before the rewrite.
+
 ## 2026-12-01 — Xiao Che is engaged to no one (Sara, twentieth pass)
 
 - **The author:** Lingxi's "someday you'll have a wife" kept canon's premise. In this AU Xiao Che is not engaged, so he and Lingxi, canon's sweethearts, are closer, and the scene must come from that.
