@@ -14,7 +14,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `CAST.md` | the canon people of arc 1: who, wants, voice, their panels | `WRITING.md` §6; voice checks |
 | `OC.md` | Jiang Yuan: profile, appearance, voice law, state, authority labels | presence, voice, label checks |
 | `TECHNIQUES.md` | every ability, classified | `tools/technique_ledger.py` |
-| `TALENT.md` | Yuan's Adaptation Talent in this world: grain, laws, depths, state, limits, portrayal, ledger | OC, TECHNIQUES, KNOWLEDGE S-01; each chapter's talent log row |
+| `TALENT.md` | Yuan's natural talents and his Adaptation Talent: how it acts on them, how it grows with him, tiers, ledger | OC, TECHNIQUES, KNOWLEDGE S-01; each chapter's talent log row |
 | `KNOWLEDGE.md` | who knows what: every secret, its holders, its discovery path | `tools/knowledge_check.py` |
 | `RELATIONSHIPS.md` | the web between people, canon and ours | gate 4 |
 | `TIMELINE.md` | the lived chronology, the branch boundary, forward arcs | `ARC_01.md`, `WORLD_STATE.md` |

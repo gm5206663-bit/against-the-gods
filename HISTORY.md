@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Natural talents separated; plain writing (Sara, sixteenth pass)
+
+- **The author:** I had mixed natural talents into the Adaptation Talent. He has natural talents; the Adaptation Talent affects them, affects skills, and can create new natural talents from repetition. No "it is not a system/voice" lists. Riddle-like lines must go: clear, clean, canon style.
+- `TALENT.md` rewritten in plain language: natural talents table; strengthen, harmonize, create; the five stages from practice to a natural talent; growth with him; seven tiers; a created-talents ledger. Negation lists and "grain" removed. OC, TECHNIQUES, FOUNDATION follow. LESSONS L21.
+
 ## 2026-12-01 — The Talent rebuilt around growing together (Sara, fifteenth pass)
 
 - **The author:** the Talent needs large room for growth; it grows stronger with the user; define it very seriously, as a foundation; organised, systematic, synergic, clear and clean.

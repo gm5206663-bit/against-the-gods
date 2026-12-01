@@ -57,11 +57,11 @@ Each feature comes from something already true of him. Nothing here is decoratio
 
 ### The three foundations — separate, influencing one another, never merged
 
-1. **Adaptation Talent** (USER, O003). Innate, permanent, part of his whole existence: body, blood, veins, entrances, energy, comprehension, emotion, will, sword, bloodline, and how he meets the world. It moves with his genuine desire, whether he knows it or not. It is **not** a voice, a system, a helper, a switch, a copy skill or a survival reflex, and the prose never lets it speak or decide (lint `SENTIENT`). Its ultimate reach includes fate, luck, causality, time, space, laws and all things. Future Yuan surpasses the Ancestral God and transcends time.
+1. **Adaptation Talent** (USER, O003). Innate, permanent, part of his whole existence: body, blood, veins, entrances, energy, comprehension, emotion, will, sword, bloodline, and how he meets the world. It follows his genuine desire and will, consciously, unconsciously and by instinct. It strengthens his natural talents and can create new ones from repeated experience, and it grows stronger as he grows. Its ultimate reach includes fate, luck, causality, time, space, laws and all things. Future Yuan surpasses the Ancestral God and transcends time.
 2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation when each of the nine mortal realms is first established, Elementary through Sovereign; Divine Origin is not a tenth. The miniature sword-sheath property of his 54 entrances belongs to this body, not to Heavenly God's Spiritual Veins in general.
 3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born, not a dragon. One-time Virgin Seed, intact. Future stages: Scarlet Flame Dragon King, then Emperor, which are bloodline stages, not Profound Realms.
 
-The full design of the Talent in this world (its grain, the laws it works through, the ten depths, starting state, limits, portrayal and ledger) is `TALENT.md`.
+His natural talents (cultivation, sword, Metal and Space, Fire and dragon physique, weapon resonance, comprehension) and the full design of the Adaptation Talent (how it grows with him, its tiers, its ledger) are in `TALENT.md`.
 
 ### The no-ceiling law (USER, O003, and the author's standing order "do not self-limit powers")
 
@@ -81,7 +81,6 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 - Never a detached, perfectly moderate husband. His desire and possessiveness are not sanded down.
 - Never moralising about good and evil labels. He follows what he actually wants.
 - Never knows what he cannot know (see `KNOWLEDGE.md`): no Artifact of Fate, no Chain, no foreknowledge of the novel.
-- Never lets the Talent "tell" him things; it is not a separate mind.
 - Never Dragon God blood, Sky Poison Pearl methods, or the Villa's three famous swords.
 - Never narrated in modern, technical, game or corporate words (lint locks, archive file 12 §10).
 

@@ -140,3 +140,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — fifteenth pass: the Talent grows with him
 
 - **The author:** the Talent must grow with the user, defined seriously as a foundation. Rebuilt `TALENT.md` around the Law of Growing Together; the tiers ride the realm ladder and the tribulation triads; a coherence check holds its tier. C006 verified, P-003 closed. LESSONS L20.
+
+### 2026-12-01 — sixteenth pass: natural talents apart, plain words
+
+- **The author:** natural talents are his own; the Adaptation Talent acts on them and creates new ones. Rewrote `TALENT.md` plainly, without negation lists or riddle-lines. LESSONS L21.
