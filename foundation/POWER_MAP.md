@@ -28,11 +28,11 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 | Created natural talent | harmony in paired circulation, stage 1 · Practice (WORKING, OPEN-18) | Ch.03 sedan; Ch.04 night | `NATURAL_TALENTS.md` §3.3 |
 | **Hengliu** | high-grade Spirit Profound Artifact, restored; **no consciousness** until it begins to stir at Tier 2 (O014) | hangs on the chamber wall, **silent** (Ch.03–04) | `SWORD_PATH.md` |
 
-**Battle power now** (`CHARACTER_STATS.md` §5):
-- About True 10 unarmed, holding back.
-- With Hengliu and the Five Forms, he beats any ordinary True-realm cultivator.
-- With everything at once, he can win a costly fight against early Spirit (1–2), and he survives Spirit 3–4.
-- Spirit 10 and anyone at Earth or above are hopeless.
+**Battle power now** (`CHARACTER_STATS.md` §5, corrected W-40):
+- He wins against anyone in the True realm, armed or unarmed.
+- He wins against Spirit 1–3 with full strength. Spirit 4–6 he wins if the fight runs long or the opponent is a swordsman; otherwise it is even.
+- He survives Spirit 7–9. Xiao Lie wins. Earth can kill him with the first strike.
+- He is strongest at the end of a fight, because of the Adaptation Talent. Against swordsmen he is effectively a realm higher (Absolute Sword Comprehension, Innate Sword Heart).
 
 **Limits now:**
 - Xiao Lie (Spirit 10 peak) and anyone of Earth realm or above outclass him outright. A far stronger cultivator can kill him with the first strike.

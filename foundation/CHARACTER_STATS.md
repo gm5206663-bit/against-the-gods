@@ -64,27 +64,41 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 Label: WORKING (OPEN-18; Sara decides, the author may overrule). Realm and combat strength are separate (TECHNIQUES rule 4).
 
-**Canon yardsticks:**
-- Ling Yuefeng says that for an ordinary genius, "under the Earth Profound Realm, three levels is essentially the maximum limit one could go" (canon Ch.207).
-- Yun Che, with every advantage canon gives him, blocked three strikes from Spirit 3 while at True 3 (Ch.207). He beat True 9 at True 2 (Ch.153) and beat Spirit opponents at the Blue Wind tournament as a True 10 (Ch.211).
-- Yuanba's body lets him fight two levels up at Elementary 4 (Ch.4).
+**Correction (W-40).** The first version of this section (W-39) built upward from his realm and measured him against Yun Che's toolkit. It left out his own foundations: the Adaptation Talent, Absolute Sword Comprehension, the Innate Sword Heart and Body as the Blade. It also called him "a little below Yun Che", which breaks W-23 (the most talented) and "do not self-limit powers". This version starts from what he is.
 
-**Yuan's levers:**
-- 54 open entrances, the same count as the Evil God veins.
-- Sword Intent at sixteen, which is rare below Spirit, and a distinct Sword Mind.
-- Five Returning Forms and Five Returns, One Severing.
-- 3 Sword Souls.
-- Pure Scarlet Flame True Dragon blood with seven manifestations.
-- Hengliu, a high-grade Spirit artifact.
+### 5.1 What fights for him
 
-**Not his:** Yun Che's Golden Crow fire, the Pearl, the Overlord sword, and the Dragon God bone. So his reach sits a little below Yun Che's at the same level.
-
-| Condition | At True 4 (now) | At True 6 (when she leaves) |
+| Foundation | In a fight | Owner |
 |---|---|---|
-| Unarmed, holding back | about True 10 | about Spirit 1 |
-| Hengliu and the Five Forms | beats any True-realm cultivator of ordinary talent, Situ Nan (True 10) included | the same, with margin |
-| Everything: Sword Souls, Severing and dragon manifestation | **early Spirit (1–2): a costly win**. Spirit 3–4: he survives and escapes, but cannot win | Spirit 3–4 winnable at cost; Spirit 5–6 survivable |
-| Hopeless | Spirit 10 (Xiao Lie) and anyone at Earth or above: the first strike can kill him | the same |
-| Against Qingyue (True 10, then Spirit 1) | she wins; he makes it close if she lets him read her | close either way; the open question for their spar |
+| **Adaptation Talent** | His first answer is already good. Then every exchange teaches him: the same palm twice finds him half a step aside; a style he has faced grows weaker against him the longer it runs; pressure from a realm above crushes, he endures it, and it grows lighter within the fight. **He is strongest at the end of a fight, never the start.** | `TALENT.md` §4.4, §5.1 |
+| **Absolute Sword Comprehension** | He sees a sword technique's flaw after one sight. Against any swordsman he is effectively a realm higher. | `NATURAL_TALENTS.md` (O039) |
+| **Innate Sword Heart** | An enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Most cross-realm fights are won by that suppression; it does not work on him. | `NATURAL_TALENTS.md` (O039) |
+| **Body as the Blade** | His Profound Energy cuts. Unarmed is not weak: a bare hand carries a Sword Qi edge. | `NATURAL_TALENTS.md` (O039) |
+| 54 open entrances (sword sheaths) | Profound Strength far beyond his level, in depth and in recovery; the same count as canon's Evil God veins | `OC.md`, `BODIES` |
+| Sword Intent at sixteen and Sword Mind | pressure on the skin of everyone near; Intent is rare below Spirit | `SWORD_PATH.md` |
+| Returning Current and Five Returns, One Severing | strongest against heavy, committed attackers, which describes most stronger cultivators who think him small | `SWORD_PATH.md` |
+| 3 Sword Souls (Myriad Swords Return to Origin) | his own technique, initial stage | `SWORD_PATH.md` |
+| Pure Scarlet Flame True Dragon blood | seven manifestations; dragon presence (beasts, weaker wills); fire immunity; heat | `DRAGONS`, `TECHNIQUES.md` |
+| Hengliu | high-grade Spirit artifact, made for his father's art | `SWORD_PATH.md` |
 
-**Costs:** a full fight drains his Profound Strength for days. A dragon manifestation is visible and draws eyes, which matters for S-02. The Severing needs room to read one opponent.
+### 5.2 Where that puts him at True 4 (now)
+
+| Opponent | Result |
+|---|---|
+| Anyone in the True realm, Situ Nan (True 10) included | he wins, with or without a sword |
+| Spirit 1–3 | he wins with his full strength |
+| Spirit 4–6 | he wins if the fight runs long or the opponent is a swordsman or a committed attacker; otherwise it is even. Against a sword cultivator, Spirit 6 is winnable |
+| Spirit 7–9 | he survives, holds and gets away; a win would need a long fight and a cost |
+| Xiao Lie (Spirit 10 peak) | Xiao Lie wins |
+| Earth and above | the first strike can kill him before the Talent has time (`TALENT.md` §5.4) |
+| Qingyue (True 10, Nine Profound Exquisite Body, Frozen Cloud) | genuinely open. In Ch.04 he says "today I would [lose]" because he has never seen her full strength and will not use killing force on her |
+
+**Canon yardstick:** Yun Che, with the Evil God veins, Dragon God bone and Overlord sword, fought about Spirit 2–5 at True 4 (Ch.153, 207; fandom cultivation table). Canon's normal genius limit is three levels below Earth (Ling Yuefeng, Ch.207). Yuan's ceiling now sits at the top of Yun Che's range, by a different road.
+
+**At True 6 (when she leaves):** Spirit 6–7 is winnable; Spirit 10 is survivable; Earth is still hopeless.
+
+**Costs:**
+- A full fight drains his Profound Strength for days.
+- Adaptation needs exchanges; one overwhelming blow gives it none.
+- A dragon manifestation is visible (S-02).
+- The Severing needs room to read one opponent.

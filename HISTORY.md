@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — Yuan's battle power corrected (Sara, thirty-first pass)
+
+- **The author:** "are you serious even close to serious". No, it was not. The W-39 estimate left out the Adaptation Talent, Absolute Sword Comprehension, the Innate Sword Heart and Body as the Blade, and it ranked him below Yun Che. It is rebuilt from his foundations in `CHARACTER_STATS.md` §5: at True 4 he wins up to Spirit 3, wins Spirit 4–6 conditionally, and survives Spirit 7–9; Xiao Lie and Earth stay above him. L32.
+
 ## 2026-12-01 — Yuan's battle power set (Sara, thirtieth pass)
 
 - **The author:** "What level of is his battle power overall". No file held it. `foundation/CHARACTER_STATS.md` §5, WORKING (OPEN-18), measured against canon yardsticks (Ch.4, 153, 207, 211). At True 4: about True 10 unarmed; with everything, a costly win against early Spirit; Spirit 10 and Earth are hopeless. Indexed in POWER_MAP.
