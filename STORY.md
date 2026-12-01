@@ -2,7 +2,7 @@
 
 **Owns:** the laws of the world, the clock, who is where now, how the cast sounds, and every number.
 
-<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -59,6 +59,8 @@ The current working checkpoint is **the wedding morning, the procession just out
 **Working position:** Chapters 01–02 (canon Ch.1–3) accepted by the author (W-33); Chapter 03 (canon Ch.4–6) drafted 2026-12-01 (W-36). Xiao Che has woken as Yun Che; only he knows it was poison, and Yuan, Xia Hongyi and Qingyue have each seen that he changed. Yuan has received his bride, made the three bows and held his anger at the Elders' barbs because her cold through the sash asked him to. In the bridal chamber she has read him and laid two fingers over his heart; the fourth level of True Profound, held shut since dawn, has begun to open. Yulong waits.
 
 Chapter 04 (canon Ch.7–9, drafted W-37): she has told Yuan she is a Frozen Cloud disciple at the tenth level of True Profound, and the rule they will keep (they wait); they drank the wedlock cup; Chu Yueli confirmed the month and said ice and fire cannot share a channel; Yuan outlasted the clan's drinkers and saw Che pour wine from his hand; the first paired circulation took Yuan to True 4 at dawn. Footprints in her frost lead to the Second Elder's courtyard. Arc 1 = wedding morning → Qingyue's departure and Yuan's move to Heavenly Sword Villa (canon Ch.1–38, rebuilt). The first page is the wedding morning (OPEN-10, author). Point of view: canon style, Yuan home viewpoint with sourced panels (`WRITING.md` §6).
+
+Chapter 05 (canon Ch.9–13, drafted W-51): that night Yulong ordered a nightly watch; Che's Pearl found two Star Concealing Grass and a poisoned red-haired girl who vanished into it; Che told Lingxi "if you weren't my little aunt" on the hill. At dawn Yuan followed the frost prints, found poisoned ground, covered Che and Lingxi with his robe, kept his stable promise (croton, Xiao Yang's boot, an alibi suspected), and let the house, Chu Yueli and Yulong see the mark. The Xiao Sect's letter has arrived.
 
 | Thread | Designed end of arc 1 (not yet written) |
 |---|---|

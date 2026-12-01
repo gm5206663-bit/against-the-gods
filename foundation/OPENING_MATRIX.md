@@ -20,11 +20,11 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 6 | Peerless Beauty | the city stares; bridal chamber; her reading of him | genius marries genius; her reading is of a man she already knows | re-caused | 03 | read |
 | 7 | Frozen Cloud Asgard | her sect identity | she stays a disciple; abstinence, not a ban on marriage | kept | 04 | outline |
 | 8 | The Wedding Night | the newlyweds' night | Yuan and Qingyue; non-explicit; first paired circulation; True 4 (MARRIAGE §2) | re-caused | 04 | outline |
-| 9–13 | early days; Jasmine; the Pearl | Yun Che's household and his secret | Yun Che's own; he is Yuan's brother, she his sister-in-law | kept | 04–05 | outline |
+| 9–13 | the night after the wedding: the Pearl, the Star Concealing Grass, Jasmine, Lingxi on the hill | Yun Che's household and his secret | Yun Che's own; Yuan finds the hill at dawn and covers them with his robe; Qingyue's blanket is dead | kept | 05 | read |
 | 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy | kept | 06 | outline |
 | 15 | Xiao Yulong's Probing | Yulong probes | his probing grows from the failed poison, not a lost bride | re-caused | 06 | outline |
 | 16 | Young Master Xiao, Looking for Death | Kuangyun's conduct | threat kept; Yuan not omnipresent | kept | 06 | outline |
-| 17–21 | medicine; acupuncture; entrances | Yun Che treats Qingyue | **Yuan** treats her over the first mornings; Yun Che's medicine shown elsewhere | re-caused | 04–05 | outline |
+| 17–21 | medicine; acupuncture; entrances | Yun Che treats Qingyue | **Yuan** treats her over the first mornings; Yun Che's medicine shown elsewhere | re-caused | 06 | outline |
 | 22–29 | the Sect party; pressure on the clan | the clan bends to its guests | rebuilt around the brothers; Yuan's Villa standing junior | kept | 07 | outline |
 | 30 | (title to read) | Yulong exposes Che's parentage; Yunhai expels him | kept; Yuan's birth was never hidden; Lingxi's turn (XIAO_LINGXI §3) | kept + new | 08 | outline |
 | 31 | Frozen Cloud's Seven Fairies | the marriage argument; Kuangyun's grab for the document; Chu Yueli | the Xiao Ying argument is dead; Yulong attacks the Jiang promise; Qingyue claims it herself | re-caused | 09 | outline |

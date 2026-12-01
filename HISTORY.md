@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-01 — Chapter 05 drafted: Still Tonight (Sara, forty-second pass)
+
+- **The author (W-51):** "Next chapter".
+- **Read in full first:** canon Ch.9 (second half) to Ch.13 (W-01); manhua ch.7, 8 and 9 viewed panel by panel as contact sheets (W-04).
+- **Chapter 05 (~4.9k words, draft):** the two carried scenes (Yulong's order; the Pearl), the Pearl's six glows and north; the Star Concealing Grass and the red-haired girl in Xiao Che's panel, canon order; Lingxi on the hill, "if you weren't my little aunt" with no engagement in the way (W-29); Yuan's dawn: the prints stop at Hong, the empty room, the poisoned ring, his robe over Che and Lingxi (canon's blanket); the stable promise kept "still tonight": croton, the old groom, Xiao Yang's boot, the Sword Intent threat, the alibi reasoned and not provable; breakfast: the mark seen by the maids, Xiao Lie, Lingxi ("a mosquito"), Chu Yueli (voice transmission, the frozen cup, "She's mine first") and Yulong carrying the Xiao Sect's letter.
+- **My mistake found:** presence_audit failed because the Adaptation Talent had gone unseen on the page for five chapters. Chapter 05 shows it by its effect (his soles adapt to the frost; Qingyue: "your meridians are adapting to my Profound Energy"). Chapters 03–04 get the same treatment when they are trimmed.
+- **Synced:** `canon/SCENE_COVERAGE_005.md` (beats 66–89); STATUS ledger and current state; SYNC markers; WORLD_STATE, RELATIONSHIPS, ADAPTATION_LOG, STORY, TIMELINE, KNOWLEDGE S-08, OPENING_MATRIX, CANON index; CH05_CARRY marked used.
+- **Moved to Chapter 06:** the 54 entrances over the first mornings (O019), with canon Ch.14–16.
+
 ## 2026-12-01 — The mark on her neck (Sara, forty-first pass)
 
 - **The author (W-50):** Yuan kisses his wife's neck and leaves a mark; he is bold and possessive.

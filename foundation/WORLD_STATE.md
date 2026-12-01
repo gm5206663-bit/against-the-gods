@@ -2,21 +2,21 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 04 — dawn of the first day)
+## Current checkpoint (end of Chapter 05 — breakfast on the first morning)
 
 | Entity | Location | State | Source |
 |---|---|---|---|
-| Jiang Yuan | Xiao Lie's courtyard, his own room | married; True 4 at dawn (first paired circulation, O017); all 54 open; knows her sect and realm (S-07); promised to wait (O022). Has seen Che pour wine from his hand and heard his vow; has the footprints toward the Second Elder's courtyard and the steaming cup (S-08 suspicion of Xiao Yang, no proof of poison) | O001, O009, O017, O027, O028, O030 |
-| Xia Qingyue | Xiao Lie's courtyard, Yuan's room | married by choice; True 10 (hidden from the city; Yuan knows); the month confirmed by Chu Yueli; has kept from her master that ice and fire coexist in Yuan | C009, C010 |
-| Xiao Che / Yun Che | Xiao Lie's courtyard, his own room | sober after twenty cups (the Pearl's storage); poured the wine out in the yard; vowed the Elders will be sorry; his vein broken at birth by another; needs three treasures he cannot find here; felt ice and fire through the wall | C019, D05, D06, O028 |
-| Xiao Lie, Xiao Lingxi | Xiao compound, the banquet | free. Xiao Lie took the Elders' barbs and the Third Elder's exit at his own table, white-knuckled and smiling | C008, C030 |
-| Xiao Yulong, Xiao Yang | Xiao compound, Yulong's rooms | Yang scouted Yuan's courtyard at night and left footprints in the frost; Yulong admits the bride chose, aims at the promise itself, and orders nightly watching | C029, O018, O028 |
-| Xiao Clan (Floating Cloud branch) | Floating Cloud City | the Xiao Sect's visit is ahead | C021 |
-| Chu Yueli | near Floating Cloud City (will not go far) | Sky Profound 7; visited her disciple on the wedding night; confirmed the month; believes ice and fire cannot share a channel; felt Yuan's heat from the hall roof | C012 |
+| Jiang Yuan | Xiao Lie's courtyard, breakfast | married; True 4 (stabilising); all 54 open; knows her sect and realm (S-07); promised to wait (O022). Left the mark on her neck and let the house see it. Followed the frost prints to Che's door; found the black ring of poisoned ground at the mountain foot and memorised it; covered Che and Lingxi with his robe and keeps their secret. Kept the stable promise at dawn: croton in the feed, Xiao Yang's boot matches the prints, and he suspects the stable was an alibi for the kitchens (S-08, no proof). Answered Chu Yueli ("She's mine first") and Yulong ("Look all you like") | O017, O018, O022, S-08 |
+| Xia Qingyue | Xiao Lie's courtyard, breakfast | married by choice; True 10 (hidden from the city; Yuan knows); kept the mark when she could have erased it; reached the alibi with Yuan ("and not in the kitchens"); her master is displeased with Yuan | C009, C010 |
+| Xiao Che / Yun Che | Xiao Lie's courtyard, breakfast | sober; vein broken at birth by another; needs three treasures he cannot find here. Has two Star Concealing Grass in the Pearl and an unconscious red-haired girl inside it who knew the Pearl's name; bitten and drained. Told Lingxi "if you weren't my little aunt"; they slept on the hill; knows Yuan covered them; swore to her the porridge was not her doing | C019, D05, S-06 |
+| Xiao Lie, Xiao Lingxi | Xiao Lie's courtyard, then the meeting hall (Xiao Lie) | Lingxi's porridge guilt eased, not lifted; her confession on the hill; she saw the mark. Xiao Lie summoned to the hall by the Xiao Sect's letter | C008, C030 |
+| Xiao Yulong, Xiao Yang | Xiao compound | Yang's croton found, his boot matched, his foot threatened with Sword Intent; open hatred, and he is right there is no proof. Yulong carried the summons himself and saw the mark | C029, O018, O028 |
+| Xiao Clan (Floating Cloud branch) | Floating Cloud City | the Xiao Sect's letter has arrived; the Elders are in the hall (Chapter 06) | C021 |
+| Chu Yueli | near Floating Cloud City (will not go far) | Sky Profound 7; saw the mark; warned Yuan by voice transmission that it makes her disciple's road harder, and froze his tea; Yuan answered her aloud | C012 |
 | Heavenly Sword Villa | off-stage | knows Yancheng's son; formal standing after the marriage | O020 |
 | Shen Bloodline Steward faction | off-stage | believes Yuan dead | O015, S-03 |
 | The Ancestral Will | off-stage, beyond the story's reach | its work (Layer B) is done; it is not watching | O021 |

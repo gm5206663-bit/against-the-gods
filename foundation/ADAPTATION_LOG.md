@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -50,6 +50,14 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Adaptation material:** manhua ch.3–4 and donghua ep.1 (recap; P-005) per `canon/SCENE_COVERAGE_003.md`; the zhengtu and Yuanba's lift adopted under O029.
 - **HOLD E04, Frozen Cloud (Chu Yueli):** named in Qingyue's panel (the month); on stage at Ch.31.
 - **HOLD E06, Xiao Sect (Kuangyun):** still not due in Ch.4–6; first pressure in Chapter 04 onward (Ch.14).
+
+## Holds and payments — Chapter 05 (draft, 2026-12-01)
+
+- **Paid:** Chapter 02's stable promise (horses inspected at dawn, Xiao Yang thanked in person); D04 (canon's bridal blanket becomes Yuan's robe; Qingyue's twinge on the hill is dead); W-29 (the confession without an engagement).
+- **Kept as canon:** Jasmine's arrival in the Pearl and the Star Concealing Grass (Yun Che's own, S-06), in canon order.
+- **Adaptation material:** manhua ch.7–9 viewed panel by panel (`canon/SCENE_COVERAGE_005.md`).
+- **HOLD E06, Xiao Sect (Kuangyun):** the letter arrives at the end of Chapter 05; the hall and Ch.14–16 open Chapter 06.
+- **Moved to Chapter 06:** the 54 entrances over the first mornings (O019, D08).
 
 ## Holds and payments — Chapter 04 (draft, 2026-12-01)
 

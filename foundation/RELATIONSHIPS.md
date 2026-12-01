@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 04 (drafted 2026-12-01, W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -56,6 +56,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** he admits she chose; he will attack the promise itself.
+
+## What Chapter 05 moved (draft, 2026-12-01)
+
+- **Xiao Che and Lingxi:** "if you weren't my little aunt" is said, and she stops his mouth; only the word *aunt* is left between them (W-29). They wake under Yuan's robe.
+- **Yuan and Xiao Che:** each knows where the other spent the night and says nothing. Yuan keeps the hill to himself (XIAO_LINGXI §3).
+- **Yuan and Xiao Yang:** the croton, the boot, the threat to his foot. Open hatred on both sides; no proof.
+- **Yuan and Chu Yueli:** her first open displeasure with him, over the mark; "She's mine first."
+- **Yuan and Xiao Yulong:** Yulong saw the mark at the gate; "Look all you like."
+- **Che and the red-haired girl:** she is inside his Pearl, unconscious; no one else knows (S-06).
 
 ## Rule
 
