@@ -25,8 +25,8 @@
 |---|---|---|---|---|
 | 01 | A Good Beginning | **accepted** | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, split and deepened, W-31) |
 | 02 | The Procession | **accepted** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, split and deepened, W-31) |
-| 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-36; ~5k words) |
-| 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-01 (Sara, W-37; ~5k words) |
+| 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-43 canon style, W-44 costs; ~5.3k words) |
+| 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-01 (Sara, W-43, W-44 costs; ~5k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
 
 ## Current state
 
@@ -40,7 +40,7 @@ Mirrors `python3 tools/state.py --current` (Chapter 04 footer).
 - Virgin Seed: intact (the wait promised on the page, O022)
 - Qingyue realm: True Profound 10, hidden from the city (told to Yuan on the page; S-07 now known to him)
 - Location: Yuan's room in Xiao Lie's courtyard, dawn of the first day
-- Wounds: none
+- Wounds: Yuan: frost scars in the meridians of both arms from the first clash (days to heal), nosebleed · Qingyue: palms scalded, blood at the mouth
 
 ## Open threads (pointer)
 

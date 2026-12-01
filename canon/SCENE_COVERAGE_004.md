@@ -36,9 +36,9 @@
 | 60. "I hate men who relieve themselves anywhere" / "I was only joking too" | retained | Ch.8–9 | read | Yuan defends his brother's pour (S4) |
 | 61. "When do you leave?" / "In a month" / "thank you" | altered | Ch.8–9 | read | Told in S1: her month and his month for the Villa (O025, O012) |
 | 62. The candles put out | retained | Ch.8 | read | Before the paired circulation (O017, MARRIAGE §2) |
-| 63. "Somebody's here": footsteps stop in the yard and leave | retained | Ch.9 | read | Mid-circulation; he stays; her frost records the prints (S7) |
-| 64. Yang's report to Yulong: "not locked out"; "she pitied him"; "no one can meddle" | altered | Ch.9 | read | Yulong makes him say she chose; "words can be broken" (O018) |
-| 65. Che's Pearl, overdrawn; the vein broken at birth; three things | retained | Ch.9 | read | His own diagnosis (S6); he feels ice and fire through the wall |
+| 63. "Somebody's here": footsteps stop in the yard and leave | retained | Ch.9 | read | Mid-circulation; he stays; her frost records the prints (S5, S6) |
+| 64. Yang's report to Yulong: "not locked out"; "she pitied him"; "no one can meddle" | altered | Ch.9 | read | Deferred to Chapter 05 (`Sara/drafts/CH05_CARRY.md`, written): Yulong makes him say she chose; "words can be broken" (O018) |
+| 65. Che's Pearl, overdrawn; the vein broken at birth; three things | retained | Ch.9 | read | Deferred to Chapter 05 (`Sara/drafts/CH05_CARRY.md`, written): his own diagnosis; he feels ice and fire collide, then circulate, through the wall |
 
 **Deferred:** "Wife, are you asleep?" and the three treasures asked of Qingyue (Ch.9–10, Chapter 05); the manhua's Pearl glowing "six times" (ch.6 last page, Chapter 05).
 

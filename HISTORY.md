@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-01 — No forced peace: Chapters 03–04 given their costs (Sara, thirty-fifth pass)
+
+- **The author:** "One thing serious mistake you trying or forceing actually things to peaceful or healthy or balance… one of biggest serious problem."
+- **Ch.03 (draft):** at the sedan his bloodline attacks her cold, hers strikes back (*Chi——!*, steam) and he forces his blood down without letting go; the zhengtu's street feels his might and he does not apologise; in the hall he answers Xiao Bo a second time in front of everyone, the cup cracks, her cold backs him instead of stopping him, and the Second Elder's branch becomes an open enemy.
+- **Ch.04 (draft):** "Ice and Fire" is a clash that bloodies both (frost scars, scalded palms); Xiao Yang's fingers blister on the boiling cup; a cousin's joke about the bride earns a palm burn; Che's vow is shared, not feared; Qingyue wants the same. Length kept to 4–5k by moving "Not Locked Out" and "The Pearl" (written) to `Sara/drafts/CH05_CARRY.md` to open Chapter 05.
+- **Rules and tools:** WRITING §9 (seven rules); OC never-list line; lint_prose COST (FAIL on a draft footer without a COST TEST) and HARMONY (WARN); a selftest mutation. STATUS wounds updated. L36.
+
 ## 2026-12-01 — Canon style: Chapters 03–04 rewritten (Sara, thirty-fourth pass)
 
 - **The author** quoted the Ch.04 circulation paragraph: "Now seriously i had problems with this type of method… Use canon style… clear and clean and readable… super natural is missing… learn from canon novel manhua."

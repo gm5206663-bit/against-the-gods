@@ -32,6 +32,13 @@ Profound terms 1.6–9.5 per 1000 words)
                style.simile_per_1000 — FAIL on a draft, WARN on an accepted chapter
   SUPERNATURAL Profound/meridian/dantian/aura terms per 1000 words under
                style.profound_per_1000_floor — WARN (the cultivation world is missing)
+NO FORCED PEACE (W-44; WRITING §9)
+  COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
+               accepted chapter): say what the chapter's conflicts cost and what
+               stays unresolved
+  HARMONY      peace/calm/balance/harmony/settled/steady/gentle/reconcile words
+               per 1000 words over style.harmony_per_1000 (default 3.0) — WARN:
+               read each one; is a conflict being smoothed over?
 
 Usage: python3 tools/lint_prose.py [--quiet]
 """
@@ -45,6 +52,7 @@ import _common as C  # noqa: E402
 NEG = re.compile(r"\b(not|never|no one|nobody|nothing|doesn't|don't|didn't|isn't|wasn't|won't|can't|couldn't|wouldn't|does not|did not)\b", re.I)
 SIMILE = re.compile(r"\b(the way (?:a|an|the|two|some|he|she|they|it)\b|as if|as though|like an? \w+|like two|like the)\b", re.I)
 PROFOUND = re.compile(r"(?i)profound|meridian|dantian|aura")
+HARMONY = re.compile(r"(?i)\b(peace\w*|calm\w*|balanc\w*|harmon\w*|steady|steadied|settled|reconcil\w*|soothed|gentl\w*)\b")
 SPEECH_VERBS = r"(said|says|spoke|speaks|warned|whispered|told|urged|murmured|asked|replied|announced|decided|chose|demanded)"
 ATTRIB = re.compile(r"\b(?:he|she|they|[A-Z][a-z]+)\s+(says?|said|asks?|asked|murmurs?|murmured)\s+([a-z]+\s+){0,3}(to|into|at)\s+the\s+[a-z]+", re.I)
 
@@ -142,6 +150,12 @@ def run():
         prof = len(PROFOUND.findall(p)) * 1000 / nw
         if prof < style.get("profound_per_1000_floor", 3.0):
             rep.warn(f"{tag} SUPERNATURAL: {prof:.1f} Profound terms per 1000 words (canon runs 1.6–9.5) — show the cultivation world (W-43, WRITING §8)")
+        if "COST TEST:" not in ch.footer:
+            msg = f"{tag} COST: the footer has no 'COST TEST:' line — what did the conflicts cost, what stays open? (W-44, WRITING §9)"
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        har = len(HARMONY.findall(p)) * 1000 / nw
+        if har > style.get("harmony_per_1000", 3.0):
+            rep.warn(f"{tag} HARMONY: {har:.1f} peace/calm/balance words per 1000 — is a conflict being smoothed over? (W-44, WRITING §9)")
         lo, hi = style.get("chapter_words", [3500, 5500])
         if nw < 900:
             rep.warn(f"{tag} THIN: {nw} words — check for the summary disease (F3)")

@@ -67,6 +67,7 @@ FOOTER = """
 ### Wires
 SPENT: the token · ALIVE: the challenger's shoulder · RESTED: none
 SPECTATOR TEST: PASS
+COST TEST: PASS — the elders resent the change; the challenger is unbeaten
 """
 
 CARD = """# Chapter 01 — Fixture
@@ -232,6 +233,7 @@ MUTATIONS = [
     ("sentient talent", "lint_prose", sub(CH, "Night came down", "The talent whispered a warning. Night came down"), "SENTIENT", True),
     ("canon copied into narration", "lint_prose", sub(CH, "Night came down", CANON_LINE + " Night came down"), "CANON COPY", True),
     ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
+    ("draft footer without a cost test (W-44)", "lint_prose", sub(CH, "COST TEST: PASS", "COSTS: none"), "COST", True),
     ("confession of absence", "lint_prose", sub(CH, "Night came down", "Nobody has said his name all day. Night came down"), "CONFESSION", True),
     ("character recites the law", "lint_prose", sub(CH, "\"Dawn, then,\"", "\"By the character law, dawn,\""), "LECTURE", True),
     ("OC off the page", "presence_audit", sub(CH, "Lan Ye", "the boy", 99), "MARKERS", True),

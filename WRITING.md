@@ -138,3 +138,20 @@ The author: "Use canon style… write clear and clean and readable… the supern
 7. **No abstract metaphor for an emotion or a bond** ("their auras stopped being strangers, the way two people who have shared a road…"). Say what they did and what each felt.
 
 `tools/lint_prose.py` measures rules 1 and 5: SIMILE (FAIL on a draft over 2.5 per 1000, WARN on an accepted chapter) and SUPERNATURAL (WARN under 3.0 per 1000).
+
+## 9 · No forced peace (USER, W-44)
+
+The author: "One thing serious mistake you trying or forceing actually things to peaceful or healthy or balance… one of biggest serious problem." He is right. My default was to smooth every conflict: ice and fire agreeing at once with no cost, Yuan's anger brought down by someone else, insults answered with only a quip, Che's darkness erased, everyone tidily content by the end of a scene.
+
+**Rules:**
+1. **Clashes clash.** Opposed forces (ice and fire, bloodline and foreign energy, two wills) fight first. They can work together only after a cost is paid on the page: pain, wounds, blood, exhaustion, damage.
+2. **Anger lands when it is earned.** Yuan is "kind, cruel, selfish… when the moment earns it" (OC.md). Nobody calms him down for the sake of a scene. If he holds back, he chooses to, for his own reason, and the reader sees what it costs him.
+3. **Insults have consequences.** A joke can be his first answer, never automatically his only one. Grudges are made and they stay: the Second Elder's branch, Xiao Yang, the burned cousin.
+4. **Dark characters stay dark.** Che's hatred and vow, Yulong's possessiveness, Xiao Yang's malice: these are not softened, explained away or forgiven by default.
+5. **Nothing heals off the page.** Wounds, scars and debts carry over in the State until a scene removes them.
+6. **No tidy endings.** A scene can end with something unresolved, someone hurt, or someone angry. A chapter ends with at least one live cost.
+7. **Balance is a result, not a default.** Harmony, peace, health and balance are allowed only when the causes earn them, and they are never free.
+
+**Footer:** every draft carries `COST TEST:` after the SPECTATOR TEST: what this chapter's conflicts cost, and what stays open. `tools/lint_prose.py` FAILs a draft without it (WARN on an accepted chapter) and WARNs when peace/calm/balance words go over 3.0 per 1000.
+
+**Not changed by this rule:** the archive's separation of the four marriage matters (file 39) and MARRIAGE's "Harmonise breath" step. Those describe a method; this rule is about what that method costs on the page.
