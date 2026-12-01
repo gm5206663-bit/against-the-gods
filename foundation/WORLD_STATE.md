@@ -2,11 +2,11 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 02 (drafted, unaccepted, 2026-12-01; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 01 — the procession just out of the Xiao gate)
+## Current checkpoint (end of Chapter 02 — the procession just out of the Xiao gate)
 
 | Entity | Location | State | Source |
 |---|---|---|---|

@@ -160,3 +160,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twentieth pass: Xiao Che is free
 
 - **The author:** Xiao Che is not engaged in this AU, so he and Lingxi are closer. Revised the two Lingxi scenes of Chapter 01 (B11). LESSONS L24.
+
+### 2026-12-01 — twenty-first pass: partner
+
+- **The author:** be a partner, with questions, advice and doubts; Chapter 01's Yuan is the weakest part. LESSONS L25.
+
+### 2026-12-01 — twenty-second pass: every file type, Chapter 01 split
+
+- **The author:** study everything first and carry every file type. Built `characters/` and seven foundation files from the archive; O033–O035; corrected the Ch.38 identity, the departure week and the needles; split Chapter 01 in two and gave Yuan three new beats. LESSONS L26.

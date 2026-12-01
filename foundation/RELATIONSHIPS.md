@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 02 (drafted, unaccepted, 2026-12-01; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -14,10 +14,10 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 | A | relation | B | Label | Rows | Notes for the page |
 |---|---|---|---|---|---|
-| Jiang Yuan | husband of (by her choice) | Xia Qingyue | USER | O007, O008, O012 | Serious, mutually committed, physically affectionate, not tentative (update 40). Long distance from her departure. His possessiveness and her pride are both real |
+| Jiang Yuan | husband of (by her choice) | Xia Qingyue | USER | O007, O008, O012, O034 | **In love before the wedding, both of them**; she married because she wanted to, not from obedience, gratitude or as a shield (O034). Serious, mutually committed, physically affectionate, not tentative (update 40). Long distance from her departure. His possessiveness and her pride are both real. Full record: `MARRIAGE.md` |
 | Jiang Yuan | adopted grandson of | Xiao Lie | USER | O001 | Keeps the Jiang name and no Xiao-blood claim; Xiao Lie raised him as his own |
 | Jiang Yuan | brother (household, affection) of | Xiao Che / Yun Che | USER | O011, D03 | Yun Che came back changed after the collapse (S-06). Their paths separate by expulsion and choice, not by a broken brotherhood |
-| Jiang Yuan | family of | Xiao Lingxi | USER | D03 | Grew up in the same house. Her confinement is the wound he means to answer |
+| Jiang Yuan | family of | Xiao Lingxi | USER | D03, O035 | Grew up in the same house; she is family. What the bond becomes is open and never forced; her love for Xiao Che stays central (O035). Her confinement is the wound he means to answer. Full record: `characters/XIAO_LINGXI.md` |
 | Jiang Yuan | son of a friend of | Xia Hongyi | USER | O006, O007 | Hongyi made the promise in gratitude; he is Qingyue's lived father |
 | Jiang Yuan | brother-in-law of | Xia Yuanba | CANON + INFERENCE | C015 | Support without overriding him: no conscription into the Villa |
 | Jiang Yuan | son of (dead) | Jiang Yancheng, Shen Ruyan | USER | O006 | He carries their deaths but does not live only for revenge. Some of the Shen are enemies; others are not |
@@ -26,15 +26,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Shen Bloodline Steward faction | believes dead | Jiang Yuan | USER | O006, O015, S-03 | Forward arc |
 | Xia Qingyue | disciple of | Chu Yueli (Frozen Cloud) | CANON | C005, C012 | Chu protects her own disciple, does not become Yuan's patron, and is limited in the Xiao matter |
 | Xiao Che / Yun Che | brother-in-law of | Xia Qingyue | USER | D04 | **Never "Yun Che's wife" in this AU** |
-| Xiao Che / Yun Che | grandson of / nephew of | Xiao Lie / Xiao Lingxi | CANON | C017 | Not Xiao Ying's son (S-10) |
+| Xiao Che / Yun Che | grandson of / nephew of (until Ch.30) | Xiao Lie / Xiao Lingxi | CANON | C017 | Not Xiao Ying's son (S-10). After Ch.30 the word *aunt* is gone (`characters/XIAO_LINGXI.md` §3) |
 | Frozen Cloud | rival of (suppressed by, several hundred years) | Heavenly Sword Villa | CANON | C014 | Live pressure on the marriage (D10) |
 | Xiao Yulong | instigator against | Xiao Che (to strike Yuan) | CANON + USER (approved) | C029, O011, O018, S-08 | The chain is canon (Ch.3), and the aim at Yuan is ours. After Chapter 01 he waits: 'a living one is a handle' |
 | Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (provisional) | C021 | Ch.31 pressure re-aimed (D07, D13) |
 
-## What Chapter 01 moved (2026-12-01)
+## What Chapters 01–02 moved (2026-12-01)
 
-- **Yuan and Xiao Che:** the brother changed overnight. Yuan sees it, and Xiao Che trusted him with a warning but not its source (S-06 suspected, nothing told). Yuan answered with a promise extracted ("stay beside Hong") and a guard moved.
-- **Yuan and Lingxi:** she dressed the groom and cried over it. He shielded her from her own fear about the porridge.
+- **Yuan and Xiao Che:** the brother changed overnight. Yuan sees it and does not understand it (S-06). Che has told him nothing of the poison; Yuan moved Hong to his stirrup out of care, not suspicion.
+- **Yuan and Lingxi:** she blamed her porridge under the eaves, and he talked her out of it as family (Chapter 01). She gasped at what he did to the groom's robe (Chapter 02).
 - **Xiao Che and Lingxi:** canon's sweethearts, and in this AU closer: he is engaged to no one, so only the word *aunt* stands between them. The kiss, "marry me" (said half in earnest, not taken back) and the door promise. Her new clause aims at the match Xiao Lie will seek for him next (B11).
 - **Yuan and Xiao Yang:** a name set apart, suspicion only.
 

@@ -2,7 +2,7 @@
 
 **Owns: the classification of every ability, art, skill, constitution manifestation, bloodline manifestation and weapon: its type, origin, grade status, mastery, current execution, requirements and growth path.**
 
-<!-- SYNC: Chapter 01 (drafted, unaccepted, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 02 (drafted, unaccepted, 2026-12-01; split from the old Chapter 01, W-31) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ## Rules (learned from the archive's update 38, re-stated as Sara's)
 

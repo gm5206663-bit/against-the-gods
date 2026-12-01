@@ -34,7 +34,7 @@ PLACED: Jiang Yuan
 | Father | Jiang Yancheng: Earth Profound sword cultivator of Heavenly Sword Villa; friend of Xiao Lie and Xia Hongyi | USER | O006 |
 | Mother | Shen Ruyan: Fire cultivator, carrier of the Scarlet Flame line; refused the faction's claim on her and her child | USER | O006 |
 | Parents' death | Together, when Yuan is about four (author range 3–5); detail is in the working design (O015) | USER | O006 |
-| Wife | Xia Qingyue: promised through Yancheng's rescue of her as a newborn, and she chose the marriage herself | USER | O007, O008 |
+| Wife | Xia Qingyue: promised through Yancheng's rescue of her as a newborn. They loved each other before the wedding, and she chose the marriage because she wanted it (`MARRIAGE.md`) | USER | O007, O008, O034 |
 | Sect | Heavenly Sword Villa, joined after the marriage; she stays Frozen Cloud | USER | O012 |
 | Appearance | Exceptionally handsome; the designed specifics are in the Appearance section below | USER | O008, O026 |
 

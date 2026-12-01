@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-01 — Every file type restored; Chapter 01 split (Sara, twenty-second pass)
+
+- **The author:** study everything first; carry every source file's information before setting it aside; every file type must exist (research, butterfly effects, characters and others). Yuan and Qingyue love each other before the marriage, and she chose it because she wanted it. Yuan–Lingxi is in his files. Space is like the Fire affinity. Split Chapter 01. Lingxi's Ch.30 turn is Sara's to write.
+- New rows O033 (Space active, like Fire), O034 (love before the wedding), O035 (Lingxi is family; the bond is open). NATURAL_TALENTS updated.
+- New `characters/` folder: README (index, template, labels) and fourteen person files (Qingyue, Xiao Che, Lingxi, Xiao Lie, Hongyi, Yuanba, Yancheng, Ruyan, Chu Yueli, Yulong and Yang, Kuangyun, the Shen family, the Villa, the minor cast).
+- New foundation files: MARRIAGE, FAMILY_HISTORY, SWORD_PATH, FATE, BUTTERFLY_EFFECTS (B-01–B-24), OPENING_MATRIX (canon Ch.1–38, the wedding-morning order), CHARACTER_STATS. RESEARCH expanded (canon findings by topic, study status, conflicts inside the archive).
+- Corrections found on the way: Qingyue protects Yuan's identity at Ch.38 (archive 31R, 34), not names him; her departure is week 3 (O025), not month end, in every new file; silver needles may guide the treatment (archive 25 §9), so D08 and K4 were wrong; CAST cited C017 for Xiao Che's veins (now CANON Ch.1).
+- Chapter 01 split: Chapter 01 *A Good Beginning* (Powder, Gifts, Situ) and Chapter 02 *The Procession* (Prettier, Marry Me?, Mule, Felicitations, Pathetic). Yuan added: Qingyue comes down to the screen at the Xia gate; Lingxi blames her porridge and Yuan talks her out of it; Xiao Lie speaks of Yancheng at the mirror. SCENE_COVERAGE_002, STATUS, ARC_01 (eleven chapters), TIMELINE, footers and SYNC markers follow.
+- `coherence_check.py`: characters/ is a living folder with its own INDEX. LESSONS L26.
+
 ## 2026-12-01 — Partnership (Sara, twenty-first pass)
 
 - **The author:** Sara has not been a partner: no questions, advice, doubts or talk. Chapter 01's Yuan is the weakest part: personality, relationships, naturalness. LESSONS L25; Sara's QUICK-REFERENCE rule 13. Sara's diagnosis of Yuan in Chapter 01 and her questions sent to the author before the rewrite.

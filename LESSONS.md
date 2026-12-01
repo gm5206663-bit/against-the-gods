@@ -236,6 +236,7 @@
 | L23 | **Do not fix the future.** Write where things stand and which way they lean; never a set path of stages. Opportunities, change and fusion decide what Yuan becomes (O032). (The author, 2026-12-01, W-28.) |
 | L24 | **Check every canon line against what the AU changed for each person in the scene, not only for the OC.** Lingxi's "someday you'll have a wife" rested on canon's Xiao Che being the groom; here he is engaged to no one, so their closeness, her words and her new clause change. (The author, 2026-12-01, W-29.) |
 | L25 | **Be a partner, not an order-taker.** Every exchange carries my own view: questions, advice, doubts, ideas, disagreement where I have it. Fixing what he points at is not enough; say what I see that he hasn't pointed at, and ask what only he can answer. (The author, 2026-12-01, W-30.) |
+| L26 | **Study every source fully before summarising, merging or deleting anything, and carry every kind of file it holds.** A source file's information goes into the project in full (research, butterfly effects, character files, family history, fate, stats, event matrices) before the source is set aside. Check the files before asking the author what they already answer. (The author, 2026-12-01, W-31.) |
 
 ---
 
