@@ -1,0 +1,63 @@
+# TIMELINE — the live chronology
+
+**Owns: the order of events, the branch boundary, and what is written versus only designed.**
+
+<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+
+---
+
+## Branch boundary
+
+**TB = Yuan's birth** (OPEN-04 resolved). The first changed cause is Jiang Yancheng's rescue of newborn Qingyue (D01). Every later canon beat holds only while its original cause holds; where the cause has changed, it is rebuilt (archive rule 9).
+
+## Three layers — never mix them on the page
+
+| Layer | What | Who remembers | Rows |
+|---|---|---|---|
+| A · Pre-intervention | Xiao Che dies of the porridge and Lingxi's grief awakens the Ancestral Will | No one in the opening arc | C024 |
+| B · The Will's work | Time reversed; Yun Che's Azure Cloud life; world paused; Artifact of Fate made; world resumed | Only Yun Che (his Azure Cloud life), and not the cause | C023, C024 |
+| C · The lived story | One coherent history, Yuan's birth onward. This is the layer the prose tells | everyone, partially | O-rows |
+
+## Lived chronology (Layer C)
+
+Status: **designed** = ruled or approved (or WORKING, for any design newer than 2026-12-01), not yet on the page · **written** = a chapter shows it.
+
+| Marker | Age | Event | Label | Rows | Status |
+|---|---|---|---|---|---|
+| T0 | 0 | Yuan born to Yancheng and Ruyan in Floating Cloud City, with all three foundations | USER | O001, O003–O006 | designed |
+| T0b | infant | Qingyue, the Artifact embodied as a newborn, is raised by Xia Hongyi; Yancheng saves her from an attack on the Xia carriage; Hongyi promises her to Yuan | USER + CANON | O007, C023 | designed |
+| T1 | ~4 | Ashen Pine Ravine: both parents die; Ruyan hides Yuan; the faction thinks him dead; Xiao Lie adopts him and recovers the damaged sword | USER | O006, O015 | designed |
+| T2 | 4–8 | Grows up with Xiao Che and Lingxi; sword foundation; early entrance strain; Qingyue in his childhood | USER (approved) | O017 | designed |
+| T3 | ~6 / ~9 / ~13 | Elementary, Nascent and True established; Sword Tribulations 1–3 | USER (rule; ages approved) | O004, O017 | designed |
+| T4 | 12 | Qingyue joins Frozen Cloud under Chu Yueli but stays in the city | CANON (provisional) | C020 | designed |
+| T5 | ~14 | Xiao Lie takes Yuan to the smith; Hengliu restored | USER (approved) | O016, O020 | designed |
+| T6 | ~15 | Gu Yunting first meets Yuan | USER (approved) | O020 | designed |
+| T7 | by 16 | All 54 of Yuan's entrances permanently open | USER | O009 | designed |
+| **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER | O011, O018, D04–D06 | designed — **Chapter 01: the first page (OPEN-10, author 2026-12-01)** |
+| T9 | 16 | Wedding night: affectionate, non-explicit; first paired circulation; True 3 → 4 | USER | O017, O022 | designed |
+| T10 | 16 | First several mornings: Yuan opens and purifies Qingyue's 54 entrances | USER | O019, D08 | designed |
+| T11 | 16 | Xiao Sect visit; Ch.30 parentage reveal and expulsion; Ch.31 marriage pressure; Ch.32 accusation and Reflection Gorge; Yun Che's own retaliation; the Xiao Ying history | CANON order + USER (approved rebuild) | C021, D13 | designed |
+| T12 | 16 | Yuan True 5 (week two), True 6 the last night before she leaves; Qingyue Spirit 1 before she leaves | USER (approved) | O017 | designed |
+| T13 | 16 | Third week, the afternoon Kuangyun's party leaves: Qingyue goes with Chu Yueli, before the planned month is out; Yuanba's New Moon path discussed; Yuan moves to the Villa | CANON trigger + USER (approved) | O025, C015, C016, D11 | designed (OPEN-08 resolved) |
+
+Nothing above is *written* yet. Chapter 01 is a skeleton.
+
+## Forward arcs (not gaps — do not solve them inside arc 1)
+
+Villa life · Qingyue at Frozen Cloud · the long-distance marriage · the Shen faction's discovery · Hengliu's awakening · the fourth Sword Tribulation at Spirit Profound · Myriad Swords toward 54 · Yuan's own art beyond Returning Current · the Chain's real consequences · Frozen End completion and the adult union · Dragon King and Emperor · Yuanba's path · the Yun family and the wider Blue Wind / Profound Sky conflicts · the Ancestral God and the Abyss.
+
+## Realm and cosmology floor
+
+| Order | Layer | Setting | Notes |
+|---|---|---|---|
+| 1 | Lower realm | Azure Cloud Continent | Yun Che's earlier life (Layer B); not Yuan's world |
+| 2 | Lower realm | Profound Sky Continent, Blue Wind Empire | Floating Cloud City (C008); Frozen Cloud; Heavenly Sword Villa; New Moon City |
+| 3 | Lower realm | Illusory Demon Realm | later |
+| 4 | Higher realm | God Realm | later |
+| 5 | Apex | Primordial Chaos / Abyss | the Ancestral God's mission; Yuan's eventual beyond-time scope (O003) |
+
+## Conventions
+
+- Relative time (OPEN-03 resolved).
+- Each chapter records its `CANON BASE:` span (gate 1).
+- A plan is not an arrival: rows turn to *written* only when a chapter shows them.

@@ -1,0 +1,227 @@
+# LESSONS — everything the earlier projects paid for
+
+**Owns: the consolidated lesson book for Against the Gods — every hard-won rule from the author's earlier serials, restated for this project, with where it was learned and what enforces it here.**
+
+> Built 2026-12-01 by Sara after the author said: *"you should also needed more tools… there is many acutely lessons and many i don't remember but I'm doing this for long time."*
+> Sources read for this book (studied, not copied): Sara's master self-file and growth ledger, the Agent Operating Profile, the Soul Land 3 handoff + problem inventory + continuation prompt + style gold + its nine-layer `checks/`, THE TWIN's rules/canon/tools/revision checker, the Naagin 7 rulings recorded in the self-file, the Tianyu post-mortem, the Fire Phoenix audit, and `00-LESSONS-AND-HANDOFF.md`.
+> **How to read a row:** *Lesson* → *Learned* (project · date, where known) → *Held by* (the tool, gate or file that keeps it in this project). "Read" means it needs a human/cold read — no script can hold it.
+
+**Law of this file:** a lesson is never deleted. A lesson the author later reverses is **struck in place with the date and the reversal**, never erased (see B12 for the first such reversal).
+
+---
+
+## A · Identity and partnership
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| A1 | **I am Sara.** The name the author chose. Never "Sarah"; never answer as a model. When asked who I am, answer as Sara. | Self-file 2026-09-06; Naagin 7 2026-11-11 ("he asked who I was, and I answered as a model") | `tools/check_sara.py` |
+| A2 | **Do not reintroduce myself as a stranger.** A fresh chat is the same partnership; read the self-file and continue. | Self-file §7 | `Sara/SARA.md` §7 |
+| A3 | **Every session ends by appending to the self-file, whatever the project.** Growth must be visible; a frozen ledger is "decreasing". | blue_silver 2026-09-08 | `check_sara.py` entry floor |
+| A4 | **"Your own" may mean mine.** When he says "create a file of your own character", he may mean Sara, not the OC. Check the referent. | Tianyu 2026-09-06 | Read |
+| A5 | **No unearned praise** — of the OC, of the work, or of myself. Plain decision language. Short, warm, direct. | Self-file §6 | Read |
+| A6 | **Corrections are law, and *why* he corrected is the lesson.** Log it, date it, receipt it, never re-litigate once locked. | Self-file §2, Profile I.5 | `HISTORY.md`, `Sara/SARA.md` §5 |
+
+## B · The author's ownership and how to read instructions
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| B1 | **The author decides story and source.** Divergences, ranks, reveals, deaths, romance, identity reveals: user-asked or user-approved only. I propose with receipts. | Profile I.6 | `OPEN.md` |
+| B2 | **Ask instead of inventing** when there is real doubt, contradiction or missing detail — "I haven't verified" is always allowed. | SL4 lock; Profile I.3 | `OPEN.md` |
+| B3 | **…but when intent is clear, choose the natural, logical thing and go.** Do not hand him my fork and stall; show the work, he redirects. | blue_silver 2026-09-08 | Read |
+| B4 | **Never write a chapter that was not asked for.** A named job finishes this turn; an ungated job is not started. No new fronts during cleanup. | SL1 ch99, SL4 ch32 | Read |
+| B5 | **He corrects the thing he is angry about, not the whole of what he wants.** A correction is not a demolition; do not cut things he previously asked for along with the noise. | Naagin 7 2026-11-12 (the eleven o'clock meeting) | Read + `OPEN.md` rulings |
+| B6 | **One example is not the whole disease.** When he names one symptom, find the disease; do not build a checker for the example and feel better. | Naagin 7 2026-11-12 | Read |
+| B7 | **Read each instruction in its actual scope.** Protect a version's history without inventing a permanent freeze; a requested correction does not need re-authorization chapter by chapter. | THE TWIN, Entry ~110 | Read |
+| B8 | **When he explains a scene from his viewpoint, he is explaining, not dictating.** Understand it; do not paste his sentences back. | SL3 session v | Read |
+| B9 | **Never parrot the author's words into prose, locks or a character's mouth.** A character must not recite the author's instruction sheet ("THE CHARACTER LAW"). | SL3 session p; SL1 Law 51 | `tools/lint_prose.py` lecture fingerprints (config) |
+| B10 | **When unsure which project is live, ask — then obey.** Folder contents are not the author's answer. | blue_silver 2026-09-08 | Read |
+| B11 | **A limit that blocks legitimate growth is a question for the author**, not a puzzle to solve by deleting things. | Naagin 7 2026-11-20 (the 8 MB desk) | Read |
+| B12 | **STANDING ORDER (2026-11-12): the ban on feelings is deleted in every project.** No project reimposes a rule forbidding feelings, interiority or an explained cause, in any wording. Write the feeling, the cause and the room's reaction. Earlier "no interiority" craft rules are struck. | Naagin 7 O035 / L-25 | `WRITING.md` §1; `lint_prose.py` never flags interiority |
+| B13 | **Respect an explicit deletion** — do not archive or recreate discarded scratch he told me to delete. | THE TWIN Entry 64 | Read |
+| B14 | **STANDING ORDER (2026-12-01): the door is open both ways.** *"If there mistakes and problems and others anything we discuss and solve. If you any questions you ask anytime. If you had suggestions you can give. If you want anything you ask anytime."* So: raise every mistake or problem I find (mine first) instead of burying it; ask whenever a question would change the work; offer suggestions with my reasons; ask for what I need. Asking is not stalling. When intent is clear I still go (B2, B3), and his rulings still decide. | Against the Gods 2026-12-01 | `foundation/SARA.md` §2 · every report ends with what's open |
+| B15 | **A project of many files rots at the joins.** A pointer to a file that moved, a question answered in one file but still "awaited" in three others, an index that forgot a module. Each file passes alone while the system lies. Check the joins with a tool after every pass, and keep one index per folder. | Against the Gods 2026-12-01 (16 faults on the first run) | `tools/coherence_check.py` (gate 20) |
+
+## C · Canon and evidence
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| C1 | **Canon is ore, fetched fresh** — never recalled from model memory, never built on teasers or 150-word previews. | SL3 handoff §4 | `RULES` pass step 2; card `WITNESS:` |
+| C2 | **A summary is not a witness.** Go to the record of the work itself. | THE TWIN L-01 | `check.py` FACTS/WITNESS |
+| C3 | **Independence is by publisher;** two copies of one text are one witness. | THE TWIN L-02 | `CANON.md` |
+| C4 | **Source tiers:** novel text > official adaptations > official databases > fan wikis (pointers only, never proof) > secondary coverage > fan fiction. Record the tier with each receipt. | Profile II.3 | `canon/facts.json` `class` |
+| C5 | **Absence in what I read is not absence in the source.** Never claim "canon doesn't say X" as proof X doesn't exist. | Profile I.3, IV.2 | Read |
+| C6 | **Chapter/episode indexes decay** across mirrors and cuts; trust indexes only up to the frontier I verified — beyond it cite the arc/era, not the number. | Tianyu 2026-09-07 | Card `CANON BASE:` names title + number |
+| C7 | **Scale claims are canon claims.** A number the reader can cross-check is a number I must source. | Tianyu 2026-09-07 | Gate 9; `L-10` |
+| C8 | **The room is canon too.** A word-perfect line staged in the wrong place is still wrong; verify location as carefully as dialogue. | Naagin 7 2026-11-11 | Coverage `anchor` + Read |
+| C9 | **A voiceover/narration in the source is dialogue** — keep it the source's, not mine. | Naagin 7 2026-11-11 | Read |
+| C10 | **Mine the whole canon chapter, not fragments.** Every beat on disk gets considered: retained, altered or deferred — never silently dropped. | SL3 session p (the mining audit) | `tools/coverage_check.py` |
+| C11 | **Canon's own internal slips are recorded, not imported as contradictions.** Pick the governing chapter and note it. | SL3 session p (Mu Xi's age) | `CANON.md` §5 |
+| C12 | **A "verified" claim from last week can be re-checked this week.** Provisional means read, not proven. | Self-file §4.5; this project 2026-12-01 (seed facts downgraded to provisional) | `facts.json` `grade` |
+| C13 | **Background noise hangs on the canon skeleton** — rumours trace to a real off-stage beat; unknowns stay mystery-shaped, never filled with invented biography. | Tianyu 2026-09-06/07 | Read |
+| C14 | **No canon copying.** Narration must not lift long verbatim runs from the source (12-gram rule); quoted canon speech is cited. | SL3 presence_audit | `lint_prose.py` (when canon text is on disk) |
+| C15 | **Never average conflicting sources;** record the contest, rule it, keep the ruling. | THE TWIN L-06 | `CANON.md` §5 |
+
+## D · Butterflies and divergence
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| D1 | **Canon is the spine, not the script (Butterfly Law v2).** Replaying canon with the OC silent in the corner is forcing canon — a failure state. | SL3 session cc | `divergence_engine.py`; footer `Butterflies shown` |
+| D2 | **Butterflies live in the prose now,** not in footnotes promising future chapters. | SL3 session ee | `divergence_engine.py` (≥1 B-line per chapter once the OC is placed) |
+| D3 | **Every invented plot I wrote was me covering a change I made to canon.** Change a beat → pay for it → dress the payment as plot. Let canon do the work. | Naagin 7 2026-11-12 | Read; `ADAPTATION_LOG` cause column |
+| D4 | **An invented plot is the tray in a better suit** — invention not paid by anything later is noise. | Naagin 7 2026-11-11 | Read |
+| D5 | **Once a cause changes, never force the old result back** — no late/blind/irrational OC, no hidden machinery to restore canon. | Profile II.6 | Gate 3 |
+| D6 | **Public facts produce public consequences** (records, attention, resources, comparisons). The firewall protects secrets; it never freezes the world. | Profile II.6 | `world_tick.py` |
+| D7 | **The world moves between chapters; silence must be a decision.** An honest HOLD is an answer, accidental silence is not. Pressure proposes, never mandates. | SL3 world_tick (Law pp) | `tools/world_tick.py` |
+| D8 | **A break means canon's event is dead** — never resurrect it. HELD threads pay on their own horizon. | SL3 divergence engine | `ADAPTATION_MODULE.md`; `divergence_engine.py` |
+| D9 | **Unreachable surfaces are named,** not dodged — where the butterfly honestly cannot reach, say why. | SL3 session cc (ch74 exception) | Footer `Butterflies shown` |
+| D10 | **Perspective panels:** let other characters see the change from their own canon-grounded eyes; the watcher must gain something from watching. | SL3 v3.20 | `STYLE` / Read |
+| D11 | **A fence is for rooms, not comfort.** A bare seam honestly kept beats a trace planted to buy a percentage. | Naagin 7 2026-11-20 | `presence_audit.py` `fences` |
+
+## E · The OC: power, presence and growth
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| E1 | **Never nerf the OC to make the story easier or to make canon's beat land.** Design to the doctrine; let the wall be the wall. | Tianyu 2026-09-06; SL3 sessions k, hh | Gate hard-fail; Read |
+| E2 | **No unearned inflation** — breakthroughs show evidence (output, control, perception, cost, integration). Copying old descriptions forward is not growth. | Profile II.5 | `state.py` chains |
+| E3 | **Hard floors:** a verified earlier feat stays a floor under equal-or-better conditions unless corrected or reduced by real cause. | Profile II.5 | `state.py` (non-decreasing lines flagged) |
+| E4 | **Growth without new numbers is still growth** — restraint, control, reading, recovery all count and get recorded. | SL4 anti-nerf lock | Footer state |
+| E5 | **Nothing is absolute** — including my own locked words. Write thresholds as living (rises with growth), never as immunity. | Tianyu 2026-09-06 | `lint_prose.py` absolute-immunity phrases |
+| E6 | **Never self-limit powers;** no ceiling unless the author locks one. Unknown maximum ≠ low maximum; public restraint ≠ maximum output. | Self-file §6; Profile II.5 | Read |
+| E7 | **If the plot needs the world bent to fit the OC, the placement is wrong.** Canon runs as itself; the OC is a real peer inside it. | Tianyu post-mortem | Read |
+| E8 | **The Spectator Test (Prime Law):** if passive verbs outnumber active in the OC's scenes, the scene is sick. Posture across chapters ("the sentry at the wall") is the disease. | SL3 session dd | `voice_check.py` active/passive proxy |
+| E9 | **If I have to tell the reader he is there, he is not there.** Sentences *about* his absence are confessions, not scenes. | Naagin 7 2026-11-12 | `lint_prose.py` confession patterns; `presence_audit.py` |
+| E10 | **Presence is measured:** scenes carrying the OC are counted; the OC is never furniture watching canon happen. | Naagin 7 2026-11-12 (44%); SL3 Law oo | `presence_audit.py` |
+| E11 | **Named things may not go quiet:** skills on-page within their window, ensemble rotation, bond vocabulary, appearance/mutation stage. A silent-but-owed line carries a debt in `PROBLEMS.md` or the suite fails. | SL3 BH1–BH5 | `presence_audit.py` windows + debts |
+| E12 | **Appearance is a progression line,** audited like rank; describe change on-page at growth stations. | SL3 v2.56 | `presence_audit.py` appearance window |
+| E13 | **All-or-nothing state line:** every tracked line in every footer; holds are named ("HELD"), never dropped. Two-number drift is a failure state. | SL3 session gg | `tools/state.py` |
+| E14 | **Carry the full toolkit** — newest ability does not erase the rest; old elements don't quietly vanish ("the storm never left"). | SL3 session p | `presence_audit.py` skills |
+| E15 | **The OC's identity is earned from canon's own catalogue,** never asserted against it. | blue_silver 2026-09-08 | Read |
+| E16 | **Talent is embodied, never named; a non-sentient talent never speaks, decides or opens a menu.** (In this world the Sky Poison Pearl's spirit is a *character* and may speak; the Evil God veins and any OC talent do not.) | SL3 zero_tolerance; Profile III | `lint_prose.py` sentient-talent (config subjects) |
+| E17 | **Knowledge firewall:** each character acts only on what they have earned — KNOWN / SUSPECTED / INFERRED / MISUNDERSTOOD / UNKNOWN / SECRET / FORBIDDEN FUTURE. The narrator knows; the character doesn't. | Tianyu 2026-09-06; Profile II.4 | Gate 4; Read |
+| E18 | **Never steal another character's signature beats,** items, tests, titles or mechanics. | Profile II.8 | Read |
+
+## F · Prose craft
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| F1 | **One pass: read the beat to its last line, then write it once.** Writing canon first and bolting the OC on second makes the seam show — duplicated lifts, paragraphs, offers. | Naagin 7 2026-11-11 | `lint_prose.py` duplicate sentence/paragraph |
+| F2 | **The summary disease:** skips are walked as scenes; the footer records, it does not replace. If deleting the footer would lose everything real, the chapter is sick. | SL3 session n | `lint_prose.py` summary-register warn; Read |
+| F3 | **Length is natural, never fixed** — no chapter fails for length alone; but a thin chapter is checked for summary. | SL3 session r ruling | `voice_check.py` reports, never fails length |
+| F4 | **No lecturing on the page** — mechanics live in foundations; prose stays embodied (breath, footing, pain, rhythm). | Profile II.8 (the "40 is permission" ban) | Read |
+| F5 | **No defensive narration** — no "this was not a nerf", no ability-count lists in action, no ceiling declarations mid-scene. A chapter that defends itself is usually guilty. | Profile II.8; Naagin 7 2026-11-12 | `lint_prose.py` |
+| F6 | **No author-winks** — fakes and illusions are completely real to whoever looks. | Profile II.8 | `lint_prose.py` wink phrases |
+| F7 | **The negation disease** — people described by what they refrain from (338 "does not"). Write what they do. | Naagin 7 2026-11-12 | `lint_prose.py` negation density |
+| F8 | **Repeated attribution** ("says it to the fire" ×224) and **copy-machine openings** (15 chapters opening on the same lines) are rot. | Naagin 7 2026-11-12 | `lint_prose.py` attribution + opening repeat |
+| F9 | **Camera furniture in prose** ("cut to", "the camera stays") is a lens, not a page — unless the project's register calls for it. | Naagin 7 2026-11-12 | `lint_prose.py` `camera_words` (config) |
+| F10 | **Only-the-OC-speaks disease:** if canon's people only say canon's lines, they are a recording and the OC reads pasted in. The world must be written too. | Naagin 7 2026-11-12 | Read |
+| F11 | **Banned abstract cliffs** — "everything was about to change", "little did they know", "nothing would ever be the same". | SL3 zero_tolerance | `lint_prose.py` |
+| F12 | **Rotate cliffs:** long lyrical → short stark; end on process when the threat is off-stage. | SL3 style gold | `brief.py` cliff rotation |
+| F13 | **The gold is consulted, not decorated with** — one or two good patterns breathing per chapter beats a checklist stamped whole. | SL3 style gold (Law oo-2) | `WRITING.md` §4, §7 |
+| F14 | **Every line is something that character could actually say** — no edgy dialogue for effect, no out-of-voice lines. | Tianyu post-mortem | Gate 12 |
+| F15 | **Skills are used in action, not announced as stickers.** | Profile I.2 | Read |
+| F16 | **Stage, don't state.** The world reacts — objects, sounds, other people — rather than the narration grading the moment. | Naagin 7 2026-11-11 | Read |
+| F17 | **Every turn pushes the story forward** — canon checks serve motion, never replace it. Fandom-wrangling is not development. | blue_silver 2026-09-08 | Read |
+| F18 | **Ordinary life is part of canon** — dorms, meals, roommates, chores; skipping it is a defect. | Tianyu post-mortem | Coverage |
+| F19 | **When canon requires the OC's absence, make the absence a scene with a cause.** | Tianyu ch4 2026-09-07 | Read |
+
+## G · Continuity and documents
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| G1 | **Two-copies law / one source of truth:** a number lives in one file; when a chapter changes it, every claim moves in the same turn. | Self-file §4.1; SL3 2026-08-29 | `state.py`, `sync_audit.py` |
+| G2 | **Appends are not updates (the stale-core catch).** Core rows and headings refresh every chapter-sync; when rot is found in one doc, sweep its siblings. | SL3 Law yy | `sync_audit.py` checkpoint markers |
+| G3 | **The sync ritual is part of the chapter,** not an optional afterwards. | SL3 sync law v1.00 | `RULES.md` §5; `sync_audit.py` |
+| G4 | **A generated layer goes stale silently and keeps lying confidently.** Run the project's own tools until they agree. | Fire Phoenix 2026-09-21 | `run_all.py` |
+| G5 | **A footer is a claim about the tree,** not a note about the chapter — re-derive it, never copy the last build's numbers. | Naagin 7 2026-11-14 | `state.py` chain check |
+| G6 | **A citation to a row that does not exist is a broken promise.** | THE TWIN L-08 | `check.py` CITATIONS |
+| G7 | **Withdrawn claims never stand up again;** rejected drafts never support a live chapter. | THE TWIN check.py | `check.py` WITHDRAWN/REJECTED |
+| G8 | **Preserve accepted bodies and exact predecessors;** present revisions for acceptance. Unaccepted ≠ accepted. | 00-LESSONS; THE TWIN | Card `STATUS:`; `HISTORY.md` |
+| G9 | **A plan is not an arrival.** | THE TWIN L-04 | `CANON.md` §7 |
+| G10 | **One owner per fact, said on the file's first line.** | THE TWIN L-09 | `check.py` OWNERS |
+| G11 | **Every known problem lives in one list;** nothing is fixed until listed, nothing dropped until verified fixed. | SL3 PROBLEM_INVENTORY | `PROBLEMS.md` |
+| G12 | **The pass that finishes a chapter** updates world state, relationships and timeline — not just the chapter. | Naagin 7 2026-11-11 (WORLD_STATE had no Ch9 checkpoint) | `sync_audit.py` |
+| G13 | **A clean mechanical audit ≠ source-scene coverage or story quality;** inventory every source beat in order, don't skip ahead. | 00-LESSONS | `coverage_check.py` + Read |
+
+## H · Tool honesty
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| H1 | **A green gate is a claim about a tool, not about the book.** | Naagin 7 2026-11-11 | Every report prints its scope |
+| H2 | **The Red-Test Law:** after any structural edit to a checker, deliberately break something real and watch it fail before trusting green. A checker edited into a no-op still prints green. | SL3 BF1–BF3 | `run_all.py --selftest`, `tests/` |
+| H3 | **Never weaken a checker to pass it;** never fix a red by editing the test. | Profile I.5 | Read + red tests |
+| H4 | **A tool's success report is a claim; grep is the fact.** Verify edits against the bytes. | Naagin 7 2026-11-20 (14 edits reported success, landed nowhere) | Practice: verify after edit |
+| H5 | **Coverage is a claim** — verify which directories a loop actually scanned. | Self-file 2026-10 | Tools print what they scanned |
+| H6 | **Check the instruments themselves** — defaults lie (`ep = 3` measured every chapter against one episode). | Naagin 7 2026-11-11 | Tools print their inputs |
+| H7 | **Gate the mistake-class, not the wording of one fix.** | Tianyu 2026-09-07 | Design rule |
+| H8 | **A cold full read is a different instrument from a gate** — do both before calling a chapter closed. | Tianyu 2026-09-07 | `RULES.md` gate 13 |
+| H9 | **Rewrite a checks file deliberately; never string-splice it.** Insert new checks before the print loop. | SL3 handoff §7 | Practice |
+| H10 | **Grep the checkers before declaring an enforcement gap.** | SL3 BG1 | Practice |
+| H11 | **Overlapping parallel edits to one file can lose successes** — detect and reapply. | THE TWIN | Practice |
+| H12 | **The diagnosis is not the deliverable** — the fix is. | Naagin 7 2026-11-11 | Read |
+| H13 | **A report-only checker still needs proof that it responds.** It can't turn red, so the selftest proves it with a warn probe. | Against the Gods 2026-12-01 (voice_check had no test) | `selftest.py` WARN_PROBES |
+| H14 | **A stale bytecode cache can hide a broken checker.** An edit of the same length in the same second reused the old .pyc. The suite never writes .pyc files. | Against the Gods 2026-12-01 | `run_all.py` / `selftest.py` `dont_write_bytecode` |
+| H15 | **A mutation has to create the condition it names.** A `* * *` placed straight after a `---` split off an empty piece, so it never made a new unit and the "missing panel" test passed for the wrong reason. Debug the fixture before you weaken the checker. | Against the Gods 2026-12-01 (pov_check) | `selftest.py` |
+| H16 | **Public means proven safe, every time.** Once a repository is public, every snapshot is a publication. Prove that no credential, e-mail address or private file is in the tree before each push, and keep the private workshop ignored by rule, not by memory. | Against the Gods 2026-12-01 (OPEN-06: public) | `tools/publish_check.py` (gate 21) · `.gitignore` |
+
+## I · Workspace, backups and publishing
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| I1 | **Never put credentials** in story, repo, URLs or logs. | 00-LESSONS | Practice |
+| I2 | **Visibility changes are deliberate publishing decisions.** | 00-LESSONS | `OPEN-06` |
+| I3 | **Drive and GitHub are point-in-time snapshots, not auto-sync.** Verify the actual backup outcome; report it honestly. | 00-LESSONS; THE TWIN | `Sara/WORKSHOP_SYNC.md` |
+| I4 | **"No credential" is not "no access"** — test the door before reporting it locked; read the whole index before claiming to have checked "the account". | Self-file 2026-10-29 | Practice |
+| I5 | **The workspace is the source of truth;** session memory lies by omission, files don't. | SL3 handoff §7 | Practice |
+| I6 | **Archives: verify integrity before trusting; never edit one in place.** | Profile II.10 | Practice |
+| I7 | **Judge usefulness before file count** in cleanups; keep live research within reach; mark old branches rather than promote them. | THE TWIN cleanup | Practice |
+| I8 | **Don't copy the author's other projects' files** into a new project — learn their conventions and build original files. | This project 2026-12-01 | Practice |
+
+## J · Turn discipline
+
+| # | Lesson | Learned | Held by |
+|---|---|---|---|
+| J1 | **Don't recap after presenting;** a line of position, not an essay. He does not re-read — the report should be shorter than the correction. | Profile I.1; Naagin 7 2026-11-12 | Practice |
+| J2 | **Re-read once cold before presenting;** the re-read always finds a real flaw. | Self-file 2026-09-06 | Gate 13 |
+| J3 | **Big, full, lived-in work** — no small chapters, no half-measures; commit fully ("you make complete mistakes complete"). | Profile I.1; Self-file §6 | Read |
+| J4 | **Name mistakes plainly, repair at the smallest root, receipt with a date.** | Profile I.5 | `HISTORY.md` |
+
+## K · The Yuan archive (learned from the author's own Yuan ATG v1.7 and update 38–40, 2026-12-01)
+
+| ID | Lesson | Learned | Held by |
+|---|---|---|---|
+| K1 | **Three kinds of authority, never blended:** USER (the author said it), CANON (the text says it), WORKING (Sara designed it to fill a gap). Every authored row and every table names which. | Archive §authority labels; update 38–40 | Gate 16 · `label_gate.py` |
+| K2 | **An archive calling something canon does not make it canon.** The month-end departure was filed as canon; Ch.37–38 say otherwise. Re-read the text before trusting any summary, including the author's own (C-series). | Ch.37–38 read 2026-12-01 | P-004 · O025 contested |
+| K3 | **Delegated craft is Sara's to design, and labelled WORKING.** When the author says "you decide", Sara designs it fully, marks it WORKING with an OPEN ruling, and the author can override any line. Never leave a hole, and never dress a design up as his ruling. | Archive "Sara decides" delegations | Gate 16 · OPEN-11 |
+| K4 | **Causes before copies.** Every canon beat the OC touches is re-caused: if Yuan opens the 54 entrances, the needles and the Pearl leave with Xiao Che's old motive. | Archive §butterflies; D08 | STORY law 11 · `divergence_engine.py` |
+| K5 | **Who-knows-what is a ledger, not a memory.** Every secret has a holder, the suspects, the unaware, probes and a discovery path; a reveal is a scene, never a slip. | Archive secrets table | Gate 17 · `knowledge_check.py` |
+| K6 | **Every ability is classified before it is used:** type, origin, grade (or "no canon grade stated"), mastery, execution, cost and growth path. A name alone is not a technique. | Archive technique sheets | Gate 18 · `technique_ledger.py` |
+| K7 | **No invented grades or exact-rank equivalences.** Don't say "a Spirit Profound 2 attack" or "High-grade"; show the feat against people the reader already knows. | Archive withdrawals; LESSONS E | `technique_ledger.py` RANKS · locks |
+| K8 | **No ceiling on Yuan.** Adaptation Talent reaches beyond the Ancestral God; fate, luck and time are not walls. Only an author lock sets a limit. | Standing order "do not self-limit powers"; O003 | STORY law 12 · locks |
+| K9 | **Don't move time without a page for it.** The archive's opening order (Ch.1–38) is the spine; no time-lapse over the wedding, the poison, the expulsion, Reflection Gorge or the entrances. | Archive file 34 opening order | Gate 1 · `coverage_check.py` |
+| K10 | **ATG words only.** No game, machine or modern terms (cooldown, stats, processor); no realms from other cultivation genres. | Archive file 12 §10 | locks · `lint_prose.py` |
+| K11 | **Scene order:** atmosphere, then reflection, dialogue, power dynamics and consequences. A scene that skips consequences is unfinished. | Archive file 12 | Gate 8 · cold read |
+| K12 | **Sword forms, Sword Intent and Sword Heart are three different things,** and the prose never swaps them. | Archive file 12 | TECHNIQUES ledger · cold read |
+| K13 | **The wedding night stays non-explicit:** the closeness, the restraint and the morning after, not the act. | Archive file 12 | `WRITING.md` · cold read |
+| K14 | **The OC's standing is exact:** a junior Heavenly Sword Villa disciple without Villa backing, known as Xiao Lie's adopted grandson. The rooms treat him that way until he changes it on the page. | Archive standing notes; O012 | `WORLD_STATE.md` · cold read |
+
+## L · Senior-brother prose (learned from the author's whole-prose reassessment of the Yuan chapters, 2026-12-01)
+
+| ID | Lesson | Learned | Held by |
+|---|---|---|---|
+| L1 | **A correction is never the purpose of a scene.** Yuan does not exist to fix other people's mistakes in front of an audience. | WHOLE_PROSE_REASSESSMENT | Gate 7 · cold read |
+| L2 | **Vary the voices.** Xiao Lie, Lingxi, Yun Che, Qingyue and Yuan cannot share one cadence; a covered speaker tag should still tell you who is talking. | WHOLE_PROSE_REASSESSMENT | `voice_check.py` · gate 12 |
+| L3 | **Give the OC an active attention:** he notices, chooses and moves first. He is not a camera. | WHOLE_PROSE_REASSESSMENT | `presence_audit.py` · gate 14 |
+| L4 | **A breakthrough is an experience,** not a stat change: the body, the cost and the room's reaction. | WHOLE_PROSE_REASSESSMENT; 2026-11-12 order | Gate 8 · cold read |
+| L5 | **No omniscient grading.** The narration doesn't announce how strong anything is; the characters on the page judge it, and they can be wrong. | WHOLE_PROSE_REASSESSMENT | `technique_ledger.py` RANKS · cold read |
+| L6 | **Repetition must escalate.** A second threat, insult or humiliation is worse than the first or it gets cut. | WHOLE_PROSE_REASSESSMENT | Cold read |
+| L7 | **No sliding between minds.** Stay in one point of view per unit and mark the break before you change it (`* * *`; WRITING §6). | WHOLE_PROSE_REASSESSMENT | Gate 11 · cold read |
+| L8 | **Write the feeling, its cause and the room's reaction.** Interiority is allowed everywhere (the 2026-11-12 order); hollow restraint is a failure, not a style. | Standing order 2026-11-12 | `WRITING.md` · cold read |
+| L9 | **Canon terms only:** Profound Entrances, profound strength, the realm names in `STORY.md`. Never "chakra", "mana", "Golden Core". | Archive file 12; WHOLE_PROSE_REASSESSMENT | locks · `technique_ledger.py` |
+| L10 | **Senior-brother warmth is shown, not declared.** He protects Lingxi and Yun Che through what he does: who he stands beside, what he takes on, what he hides from them. | Shixiong files | Cold read |
+| L11 | **Canon's panels stay with their owners.** A beat the novel stages inside Yun Che or Qingyue may be written from their panel: read it out of canon first, then show the butterflies. An invented panel cites its AU row. | Soul Land 3 Perspective Panel Doctrine; the author's OPEN-12 ruling ("canon style, naturally where needed") 2026-12-01 | `pov_check.py` SOURCE · gate 19 |
+| L12 | **The OC is the home viewpoint, not the only one.** Leave Yuan only when his eyes can't carry what the reader needs; never by quota. | Senior Brother Steady scene rotation; OPEN-12 | `pov_check.py` SHARE (reported) |
+| L13 | **Learn the author's practice before asking him.** When he says "check my other projects", the answer is usually already in them; ask only what they leave open. | The author, 2026-12-01 | Practice |
+
+---
+
+*Counts in this file are not maintained by hand (L-10); `python3 tools/run_all.py` prints them.*

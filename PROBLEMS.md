@@ -1,0 +1,19 @@
+# PROBLEMS — the single list of everything known to be wrong or owed
+
+**Owns: every open problem and every owed debt in the project. Nothing is fixed until it is listed here; nothing leaves this list until it is verified fixed (LESSONS G11).**
+
+Format — one row per problem. `tools/presence_audit.py` reads `DEBT` rows: a named line that has gone silent past its window passes only if an open DEBT row names it.
+
+| ID | Kind | Opened | Item | Owed by | Status |
+|---|---|---|---|---|---|
+| P-002 | BLOCK | 2026-12-01 | Canon rows C019–C028 are still provisional (archive-reported or general knowledge, not yet read in the text). C008–C018 were verified against Ch.37, 38 and 214 on 2026-12-01; C001 and C004 withdrawn. The remaining rows are read before the chapter that leans on them, starting with **Ch.1–6 before Chapter 01**, read with the manhua and donghua for the same span (OPEN-02; `canon/RESEARCH.md` §3) | Sara | open |
+| P-003 | BLOCK | 2026-12-01 | Realm ladder (C006) differs between translations. The lower ladder (Elementary → Sovereign) is stable; the divine-tier names are unverified. OPEN-02 now rules the novel governs, so the names come from the novel's own terms when that span is read; the English rendering is Sara's craft (delegated). Due before any chapter reaches Sovereign | Sara | open |
+
+<!-- Example of a debt row the presence audit recognises:
+| P-010 | DEBT | 2026-12-05 | skill "Heavenly Poison" silent 13 ch — pay by Chapter 15 | Sara | open |
+-->
+
+## Closed
+
+| P-001 | BLOCK | 2026-12-01 | OC brief not supplied (OPEN-01) | author | **closed 2026-12-01**: the Yuan archive v1.7 was supplied in Drive "Hmm "; absorbed into `foundation/OC.md`, TECHNIQUES, KNOWLEDGE and O001–O025; `tools/config.json` `oc` filled |
+| P-004 | BLOCK | 2026-12-01 | Qingyue's departure timing: the archive's month-end versus canon's early departure (C016) | author → delegated to Sara | **closed 2026-12-01**: author: "sara you naturally decide". Canon trigger kept (the afternoon Kuangyun's party leaves), third week, cause changed by D08 (O025 provisional, D11 ACTIVE, OPEN-08 resolved) |

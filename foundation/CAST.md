@@ -1,0 +1,40 @@
+# CAST — the canon people of arc 1
+
+**Owns: the canon cast as Sara writes them.** Who each person is at the wedding morning, what they want, how they sound, and which beats belong to their panel (`WRITING.md` §6). Facts cite their rows; anything not yet read is marked *to read*, never guessed. Yuan is in `OC.md`, the web between people is in `RELATIONSHIPS.md`, and who knows what is in `KNOWLEDGE.md`.
+
+<!-- Voice and want notes are Sara's reading of the character (WORKING) until the span is read; then they are corrected in place. -->
+
+---
+
+## 1 · At the wedding morning
+
+| Person | Who they are now | Wants | Voice (on the page) | Their panel holds | Rows | Label |
+|---|---|---|---|---|---|---|
+| Xiao Che → Yun Che | Yuan's brother in Xiao Lie's house; disabled profound veins (C017). The porridge collapses him; he wakes with the Azure Cloud life and the Sky Poison Pearl (C019, D06) | before: to get through the day without being pitied. After: everything he lost, on his own terms | before: quiet, wry, used to swallowing it. After: the same mouth with a different man behind it; sharp, amused, dangerous when crossed | the porridge, the collapse, the waking, his retaliation, his medicine | C017, C019, C024, D04–D06 | CANON + WORKING |
+| Xia Qingyue | the bride, sixteen; Frozen Cloud disciple since twelve (C020); True 10 hidden, presents far lower (C009); 21 natural entrances (C010) | her own cultivation and pride; a marriage on her terms (E02) | few words, exact ones; cold to the room, never to him once she's chosen (O008, O012) | what she hides (S-07); the bride's chamber; her choice | C005, C009, C010, C020, O007, O008 | CANON + USER |
+| Xiao Lie | Yuan's adoptive grandfather, Xiao Che's grandfather (C008, O001) | to see both boys standing; to keep his house's face | plain, warm, tired; an old man who says less than he knows | the parentage reveal; the tablet; the Xiao Ying history | C008, C017, C018, O001 | CANON + USER |
+| Xiao Lingxi | Xiao Lie's daughter; aunt in name, family in fact (D03) | her family safe; she breaks first when it isn't | bright, quick, fierce in their defence | her grief at the collapse; her confinement (C021) | C008, C021, C024 | CANON |
+| Xia Hongyi | Qingyue's father; made the promise in gratitude to Jiang Yancheng (O007) | his daughter's happiness; the debt honoured | a merchant's courtesy over a father's worry | the bride's house; the promise | C022, O006, O007 | CANON + USER |
+| Xia Yuanba | Qingyue's younger brother; 9 natural entrances, veins twice normal thickness (C015) | to be strong enough to matter | young, earnest, loud | his New Moon path | C015 | CANON |
+| Chu Yueli | Qingyue's master; Frozen Cloud Seven Fairies, Sky Profound 7 (C012) | Qingyue whole, and the Villa's suppression broken (C014) | cold, measuring, few words, protective only of her own | the discovery of the 54; the departure | C005, C012–C016 | CANON |
+| Xiao Yulong | the clan's young instigator (O018) | to strike at Yuan through Xiao Che (S-08) | *to read* (Ch.33–34) | his scheme, when it surfaces | O018 | USER |
+| Xiao Yang | carries out the poisoning (S-08) | *to read* | *to read* | the porridge, from the other side | O018 | USER |
+| Xiao Kuangyun | of the Xiao Sect; predatory interest in Qingyue (C021) | *to read* (Ch.14–31) | *to read* | the Ch.31 pressure | C021, D07, D13 | CANON |
+| Xiao Yunhai | of the Xiao Clan elders (E01) | the branch's face before the Xiao Sect | *to read* | clan rulings | E01 | CANON |
+| Gu Yunting | Heavenly Sword Villa; met Yuan at about fifteen (O020) | the swordsman, not the man (E08) | *Sara designs at first appearance* | the Villa's offer | O020 | USER |
+
+## 2 · Off the page in arc 1
+
+| Person | Why they matter | Rows | Label |
+|---|---|---|---|
+| Xiao Ying | the dead son; the favour to the Yun family; the infant carried away (C018). Not Xiao Che's father (S-10) | C018, C022 | CANON |
+| Jiang Yancheng, Shen Ruyan | Yuan's parents, dead at Ashen Pine Ravine (O006, O015) | O006, O015 | USER |
+| The Shen Bloodline Steward faction | believe Yuan died (D12) | O015 | USER |
+| The Ancestral Will | its work is done; it is not watching (O021) | O021, C024 | USER |
+
+## 3 · Rules for writing them
+
+1. **A canon person acts on their own reasons**, not on cue for Yuan (gate 4; LESSONS on agency).
+2. **Their beats stay on their panel** (`WRITING.md` §6): the porridge belongs to Xiao Che, the waking to Yun Che, the discovery of the 54 to Chu Yueli.
+3. **Correct in place after reading.** When a span is read, every *to read* it answers is filled in, and every voice note it contradicts is struck with the date.
+4. **The manhua and donghua give faces and clothes** (OPEN-02). A look taken from them is noted in the chapter's coverage file with W-04 or W-05.

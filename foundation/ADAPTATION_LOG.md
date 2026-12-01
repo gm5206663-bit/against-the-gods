@@ -1,0 +1,38 @@
+# ADAPTATION_LOG — divergence ledger
+
+**Owns: the dated record of every divergence paid or held.**
+
+<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+
+Format and rules: see `ADAPTATION_MODULE.md`.
+
+---
+
+## Ledger
+
+Read by `tools/divergence_engine.py`. Type ∈ break · bend · current · storm · object · held. Status ∈ ACTIVE · HELD · PAID · DEAD. Every row needs a cause and a ruling (OPEN-NN / STORY / author). For a **break**, add `probe: <canon phrase>` in the Thread cell and the engine fails any later chapter that resurrects it.
+
+| ID | Type | Status | Thread | Opened | Cause | Ruling | Last paid |
+|---|---|---|---|---|---|---|---|
+| D01 | bend | ACTIVE | Qingyue's newborn rescuer is Jiang Yancheng, not Xiao Ying | Chapter 00 (pre-story) | Yuan's family exists and Yancheng is at the attack on the Xia carriage (O006, O007) | author O007 · OPEN-04 | foundation |
+| D02 | bend | ACTIVE | The marriage promise is to Yancheng's son, Yuan | Chapter 00 (pre-story) | Xia Hongyi's gratitude follows D01 | author O007 | foundation |
+| D03 | current | ACTIVE | Yuan grows up in Xiao Lie's household as Xiao Che's brother and Lingxi's family | Chapter 00 (age 4) | Parents' deaths and Yancheng's prior arrangement with Xiao Lie (O006) | author O001, O006 | foundation |
+| D04 | bend | ACTIVE | Yuan is the groom; Xiao Che is Qingyue's brother-in-law | Chapter 00 (wedding) | Follows from D02: the promise binds Qingyue to Yancheng's son, so Yuan stands as groom | author O011 | foundation |
+| D05 | bend | ACTIVE | The poison targets Xiao Che *because he is Yuan's brother* (chain: Xiao Yulong orders, Xiao Yang administers) | Chapter 00 (wedding morning) | D04 moves the old motive away; approved chain O018 | author O011 · OPEN-11 (chain, approved 2026-12-01) | foundation |
+| D06 | bend | ACTIVE | Restored opening: the present poisoning causes a collapse, not a second death; the fatal death belongs to the pre-intervention history | Chapter 00 (wedding morning) | The archive's reading of Ch.1 and Ch.1930 (C019, C024); the Pearl protects him | OPEN-11 (archive files 35-36) | foundation |
+| D07 | break | DEAD | Ch.31 annulment argument built on Xiao Ying's rescue · probe: Xiao Ying rescued; Xiao Ying saved Qingyue; Xiao Ying's rescue of | Chapter 00 | D01 removes its premise; Yulong's pressure is re-aimed at the Jiang–Xia promise itself | author O007 · OPEN-11 (archive file 34) | foundation |
+| D08 | bend | ACTIVE | Yuan, not Xiao Che, opens and purifies Qingyue's 54 entrances, by his own means (no needles, no Pearl) | Chapter 00 (first mornings) | D04 puts Yuan beside her; O019 | author O019 | foundation |
+| D09 | bend | ACTIVE | Qingyue reaches Spirit Profound 1 before she leaves; Yuan True 3 → 6 through paired circulation | Chapter 00 (first weeks) | D08 plus the paired cultivation method (O017, O022) | OPEN-11 (O017 schedule) | foundation |
+| D10 | current | ACTIVE | A Heavenly Sword Villa disciple is married to Frozen Cloud's new prodigy while the sects' rivalry stands (C014) | Chapter 00 (after the wedding) | O012 plus D04 | author O012 | foundation |
+| D11 | bend | ACTIVE | Qingyue leaves the afternoon Kuangyun's party goes (canon trigger), in the third week; the cause changes: Chu Yueli finds all 54 open and takes her at once | Chapter 00 (third week) | D08: Yuan's treatment in the first mornings | OPEN-08 (Sara, delegated, 2026-12-01) · O025 | foundation |
+| D12 | current | ACTIVE | The Shen Bloodline Steward faction believes Yuan died; their discovery is a forward arc | Chapter 00 (age 4) | Scarlet Dragon Veil concealment at Ashen Pine Ravine (O015) | author O006 · OPEN-11 (O015) | foundation |
+| D13 | bend | ACTIVE | Ch.30-32 crisis rebuilt: Yuan stands with Xiao Lie and Xiao Che at the parentage reveal; Xiao Che asks him to guard Xiao Lie and Lingxi; Lingxi's confinement remains | Chapter 00 (first month) | D03 and D04 change who stands in the room (archive file 34) | OPEN-11 (archive file 34) | foundation |
+
+Every row is **designed, not yet dramatised**: "Last paid: foundation" means the cause is ruled but no chapter has shown it yet. The first chapter that shows a row updates its *Last paid* cell and cites it in the footer (`B1 cause (D##) -> effect`).
+
+## Conventions
+
+- `storm-clock: 0` chapters since a STORM thread paid is a *smell*, not a verdict.
+- `canon-full streak: 0` is a *smell* — verify derivation; silent obedience fails RULES §3.
+- Every row cites its author ruling (OPEN-NN) or STORY law.
+- Preserve struck rows in place with the date; do not overwrite.

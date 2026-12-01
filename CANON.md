@@ -1,0 +1,111 @@
+# CANON — how we know it
+
+**Owns: the evidence.** The rows themselves live in `canon/facts.json`, one row per fact, each naming its witnesses and its grade. This file owns what a witness is, which ones we have, what is contested, what is ours, what has been withdrawn, and the index of the `canon/` folder.
+
+---
+
+## 1 · Witness classes
+
+| Class | What it is | Can prove |
+|---|---|---|
+| **P** | the novel text itself, on the page | events, order, who knows what, and wording, when actually read |
+| **P-R** | production record: author note, realm chart, publication order | how the work was made; not dialogue |
+| **M** | manhua / donghua adaptation | what a scene looks like: faces, costume, rooms, light, blocking, fight shape. Used freely where it doesn't contradict P (OPEN-02) |
+| **T** | a translation of a passage | the shape of a line; not the original words |
+| **S** | plot record / synopsis / wiki summary | beat order and who is present. **Never** dialogue, never motive |
+| **E** | encyclopaedic record: realm charts, power tables | realms, readings |
+| **D** | distributor blurb | that the work exists |
+| **A** | the author's own archive and rulings | what is **ours** (O-rows). Never canon |
+
+**A summary is not a witness.** Absence from a summary is not evidence of absence. **Independence is by publisher:** two pages copying one text are one witness.
+
+---
+
+## 2 · The witnesses (registry)
+
+| ID | Source | Class | Consulted so far | Good for |
+|---|---|---|---|---|
+| W-01 | the novel text | **P** | Ch.37, 38 and 214 read and verified (2026-12-01). Ch.1–36 owed before the chapters that use them (P-002) | everything on the page |
+| W-02 | official realm/power charts | E | consulted for the ladder (C006, provisional) | realm progression, power tiers |
+| W-03 | published synopsis/wiki | S | consulted for beat order (C019–C024, provisional) | beat order, appearance list |
+| W-04 | manhua adaptation | M | not yet consulted; read alongside Ch.1–6 for Chapter 01 | staging, faces, costume, rooms |
+| W-05 | donghua adaptation | M | not yet consulted; read alongside Ch.1–6 for Chapter 01 | staging, light, movement, blocking |
+| W-06 | author clarification posts | P-R | none found yet | intent, later corrections |
+| W-07 | the author's Yuan ATG archive v1.7 + updates 38–40 (`canon/SOURCE_ARCHIVE.md`) | A | read in full, mined 2026-12-01 | author rulings and approved designs; **not canon** |
+
+Do not claim a witness you have not actually consulted. When a source is read, its row here is updated in the same pass.
+
+---
+
+## 3 · What is contested
+
+| Contest | Witnesses | Ruling |
+|---|---|---|
+| Novel vs manhua/donghua on any beat | W-01 vs W-04/W-05 | **Novel governs** (OPEN-02, 2026-12-01). The adaptations' staging is used wherever it doesn't contradict; each contest found is added as a row here |
+| "Qingyue leaves after the month" | W-07 vs W-01 Ch.38 | **Novel governs:** she leaves the afternoon after Kuangyun's party, within days (C016). The AU timing is the approved design O025 |
+| "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
+| Realm-ladder names past Sovereign | W-02 vs translations | C006 provisional; divine-tier names are P-003 |
+
+**Calendar:** relative time only (OPEN-03). **OC integration:** placed (OPEN-01, OPEN-04); see `foundation/OC.md`.
+
+---
+
+## 4 · The facts ledger (pointer)
+
+`canon/facts.json` is the single source of truth for every canon and authored fact. Each row:
+
+```json
+{
+  "id": "C008",
+  "claim": "The Xiao Clan of Xiao Lie, Xiao Lingxi and Xiao Che is in Floating Cloud City, Blue Wind Empire.",
+  "class": "P",
+  "witness": "W-01",
+  "grade": "verified",
+  "owner": "CANON.md",
+  "status": "canon"
+}
+```
+
+Authored rows use `O###` ids, `status: "ours"`, an `authority` (USER, WORKING or INFERENCE) and the ruling that placed them (`OPEN-NN` or USER-CONFIRMED). Grades: **verified** (read on the page, or the author's word), **provisional** (from a secondary witness, or awaiting a re-read), **contested**, **withdrawn**.
+
+---
+
+## 5 · Never average
+
+When two sources disagree, record the contest (§3), rule it, keep the ruling. Do not blend. The standing ruling (OPEN-02): *the novel decides what happens; the manhua and donghua show how it looks wherever they agree with it.*
+
+---
+
+## 6 · What a chapter may spend
+
+A chapter may only spend a fact that has a row. If prose needs a fact no row holds, go back to the source and add the row first. Adaptation staging used on the page (a costume, a room, a gesture) is noted in the chapter's `canon/SCENE_COVERAGE_NNN.md` with its witness (W-04/W-05). `tools/check.py` enforces the citations.
+
+---
+
+## 7 · Corrections
+
+When a fact is corrected, strike it **in place, with the date**, in every file that stated it. Do not silently overwrite. The correction itself does not imply acceptance or a remote update.
+
+---
+
+## 8 · Withdrawn and contested claims
+
+| Row | Claim | Date | Why |
+|---|---|---|---|
+| C001 | Yun Che born in Azure Cloud City, Xiao Clan | 2026-12-01 | wrong city: the Xiao Clan is in Floating Cloud City (C008); Azure Cloud is the continent of his earlier life |
+| C004 | Qingyue tied to Yun Che by a political marriage | 2026-12-01 | wrong frame: the betrothal follows a rescue (C022); in this AU the rescuer is Jiang Yancheng (O007) |
+| C002 | Evil God veins as an "inherited gift" | 2026-12-01 | **contested**, not withdrawn: unverified wording; re-read before use |
+
+Withdrawn rows stay in `canon/facts.json` with their note. They are never deleted, and `tools/lint_prose.py` blocks their claims on the page.
+
+---
+
+## 9 · The canon/ folder
+
+| File | Owns |
+|---|---|
+| `canon/facts.json` | every fact row, canon (C###) and authored (O###), plus the witness list |
+| `canon/RESEARCH.md` | what has been read, what is owed, and the reading plan |
+| `canon/SOURCE_ARCHIVE.md` | the map of the author's Yuan archive (W-07) and what it did and didn't establish |
+| `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage of the canon span behind Chapter 01. One `SCENE_COVERAGE_NNN.md` per chapter |
+| `canon/CANON_AUDIT_2026-12-01.md` | the dated founding canon audit (a record; superseded by this file and RESEARCH for the current state) |

@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""tools/coherence_check.py — Layer 15: COHERENCE (the files work as one system).
+
+The author's order (2026-12-01): organise every file systematically and in synergy.
+A project of many documents rots at the joins: a pointer to a file that moved, a
+question answered in OPEN.md but still "awaited" elsewhere, a folder whose index
+forgot a file. This layer checks the joins.
+
+Checks (living docs only: root, foundation/, canon/, chapters/ — not HISTORY.md,
+LESSONS.md, OPEN.md itself, dated audits (*_YYYY-MM-DD.md), archive/ or Sara/:
+those are records of a moment and are never rewritten)
+  PATHS    every backticked project path (`foundation/OC.md`, `tools/x.py`,
+           `STORY.md` …) exists. Placeholders (<…>, NN, *) and Sara/ paths
+           (private, absent from a public clone) are skipped
+  STALE    a line that names a RESOLVED OPEN-NN must not call it awaiting,
+           pending, blocking, unplaced or "until … resolves" (G1, G3)
+  INDEX    every file in foundation/ is named in foundation/FOUNDATION.md, and
+           every file in canon/ is named in CANON.md (one index per folder)
+
+Usage: python3 tools/coherence_check.py [--quiet]
+"""
+import re
+import sys
+
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+import _common as C  # noqa: E402
+
+RECORDS = {"HISTORY.md", "LESSONS.md", "OPEN.md"}
+LIVING = ["", "foundation", "canon", "chapters"]
+DATED = re.compile(r"\d{4}-\d{2}-\d{2}")
+PATH = re.compile(r"`([A-Za-z0-9_./-]+\.(?:md|py|json|sha256))`")
+STALE_WORDS = re.compile(
+    r"\b(awaiting|pending|blocked|blocks (?:the|all|any|Chapter|chapter)|blocking (?:the|all|any|Chapter|chapter)|unplaced|unseated|"
+    r"not yet (?:ruled|resolved|decided)|until OPEN-\d\d|when OPEN-\d\d resolves|set when)\b", re.I)
+
+
+def living_docs(root):
+    for d in LIVING:
+        base = root / d if d else root
+        if not base.is_dir():
+            continue
+        for p in sorted(base.glob("*.md")):
+            if not d and p.name in RECORDS:
+                continue
+            if DATED.search(p.name):  # a dated audit is a point-in-time record, never rewritten
+                continue
+            yield p
+
+
+def resolved_opens():
+    t = C.read("OPEN.md")
+    return set(re.findall(r"(?m)^### (OPEN-\d\d) · .*?\*\*RESOLVED", t))
+
+
+def exists(root, rel):
+    if (root / rel).exists():
+        return True
+    if "/" not in rel:  # a bare file name may live in any folder
+        return any(root.rglob(rel))
+    return False
+
+
+def run():
+    rep = C.Report("Layer 15: coherence_check.py (the files work as one system)")
+    root = C.root()
+    resolved = resolved_opens()
+    pbad = sbad = 0
+    for p in living_docs(root):
+        rel_doc = str(p.relative_to(root))
+        text = re.sub(r"<!--.*?-->", "", p.read_text(encoding="utf-8"), flags=re.S)
+        for m in PATH.finditer(text):
+            ref = m.group(1)
+            if re.search(r"NN|\*|<|>", ref) or ref.startswith("Sara/"):
+                continue
+            if not exists(root, ref):
+                rep.bad(f"PATHS: {rel_doc} points to `{ref}`, which does not exist")
+                pbad += 1
+        for line in text.splitlines():
+            ids = set(re.findall(r"OPEN-\d\d", line)) & resolved
+            if ids and STALE_WORDS.search(line):
+                rep.bad(f"STALE: {rel_doc} still treats {', '.join(sorted(ids))} as open: '{line.strip()[:90]}'")
+                sbad += 1
+    if not pbad:
+        rep.ok("PATHS: every project path named in a living doc exists")
+    if not sbad:
+        rep.ok(f"STALE: no living doc treats a resolved question as open ({len(resolved)} resolved)")
+
+    ibad = 0
+    for folder, index in (("foundation", "foundation/FOUNDATION.md"), ("canon", "CANON.md")):
+        idx = C.read(index)
+        if not idx or not (root / folder).is_dir():
+            continue
+        for p in sorted((root / folder).iterdir()):
+            if p.is_file() and str(p.relative_to(root)) != index and p.name not in idx:
+                rep.bad(f"INDEX: {index} does not name {folder}/{p.name}")
+                ibad += 1
+    if not ibad:
+        rep.ok("INDEX: every foundation/ and canon/ file is named in its folder index")
+    return rep
+
+
+def main():
+    rep = run()
+    sys.exit(rep.print(quiet="--quiet" in sys.argv))
+
+
+if __name__ == "__main__":
+    main()

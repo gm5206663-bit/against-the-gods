@@ -1,0 +1,46 @@
+# TECHNIQUES — every art, skill, manifestation and artifact Yuan carries
+
+**Owns: the classification of every ability, art, skill, constitution manifestation, bloodline manifestation and weapon: its type, origin, grade status, mastery, current execution, requirements and growth path.**
+
+<!-- SYNC: Chapter 00 (foundation, 2026-12-01) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+
+## Rules (learned from the archive's update 38, re-stated as Sara's)
+
+1. **Nothing goes on the page as just a name.** Every technique, skill or artifact named in prose has a row here first. `tools/technique_ledger.py` fails any `tools/config.json` skill without one.
+2. **Grade only where a grade exists.** If canon gives none, the cell says `no canon grade stated`. A deliberate AU grade says `AU-defined:` plus its O-row. There is no universal Low/Mid/High/Overlord ladder.
+3. **Mastery is not grade.** Mastery words (unpractised · comprehended · initial · minor · great · complete) describe Yuan's hold on the art, not the art's rank.
+4. **Realm is not combat strength** (Blue Wind Profound Palace makes this point in canon). A striking feat never quietly promotes his realm, and a comparison to "Spirit Profound level N" is a scene-based effect note, never a stat.
+5. **Exact attack ranks claimed earlier are withdrawn** (e.g. "a Spirit Profound 1–2 attack"). That precision had no scene behind it. The ledger fails that wording here and in prose.
+6. **Artifact grade belongs to the sword, not the swordsman.**
+7. Assess a fight on separate lines: realm · raw body · reinforced body · defence · fire · Dragon Aura · sword mastery · artifact · the Talent's share in *this* encounter · the opponent's real state. Never one invented "combat level"; never immunity, immortality or automatic victory; never an artificial nerf.
+
+## Ledger
+
+Read by `tools/technique_ledger.py`. Every cell must be filled; `—` is allowed only in **Row**, for CANON items whose fact row has not been written yet.
+
+| Technique | Type | Origin | Label | Grade | Mastery | Current execution | Requirements & cost | Growth path | Row |
+|---|---|---|---|---|---|---|---|---|---|
+| Adaptation Talent | innate personal core (not an art, skill or artifact) | from birth; inseparable from his existence | USER | no canon grade stated (outside every Profound ladder; uncapped) | not a mastery object: shown through what he perceives, adapts and achieves | runs through body, veins, comprehension and sword; mostly unnoticed by him at sixteen | none as a cost; it follows genuine desire and will | toward laws, fate, luck, causality, time, space, all things; beyond the Ancestral God | O003 |
+| Nine-Tribulation Sword Heart Body | supreme innate constitution (Sword · Metal · Space) | from birth | USER | no canon grade stated (AU constitution) | third Sword Tribulation passed | shapes all sword cultivation; 54 entrances act as stable miniature sheaths | a tribulation on first establishing each mortal realm | 4th tribulation on first establishing Spirit Profound; 9th at Sovereign | O004 |
+| Myriad Swords Return to Origin | personal sword technique arising from the constitution | constitution-derived, self-developed | USER | no canon grade stated | initial: first incomplete manifestation | three Sword Souls released from the sheath-mouths | temporary release of the sheath-mouths; Sword Intent; heavy Profound Energy | toward 54 Sword Souls locking separate targets or merging into one strike; finally cutting spatial barriers | O010, O024 |
+| Returning Current Profound Art | cultivation method (Profound Art) | inherited from Jiang Yancheng | USER (approved) | no canon grade stated | minor: long-practised, not exhausted | his base circulation method at True Profound 6 | daily circulation; compatible with Sword Heart Body | Yuan's own art grows beyond it (forward arc) | O016 |
+| Five Returning Forms | sword art (five forms: Five Returns, One Severing) | inherited from Jiang Yancheng | USER (approved) | no canon grade stated | minor to great depending on the form; set in the scene that first uses it | forms executed with Hengliu; Returning Current Sword Intent | Sword Intent; Profound Energy; a bladed weapon (O013) | merges into his personal sword path | O016 |
+| Scarlet Flame True Dragon Profound Art | cultivation method for the bloodline (Fire) | AU method for the Shen line | USER (approved) | no canon grade stated | unpractised: stage to be set from its first practice on the page | none recorded yet; the bloodline existing does not complete the art | Fire-attribute circulation in harmony with human veins | controlled bloodline expression toward Dragon King | O023 |
+| Dragon Claw | bloodline / physical manifestation | bloodline-derived (Flame Dragon feats) | USER (approved) | no canon grade stated | initial | dragon strength through hand and claws at close range | bloodline expression; Profound Energy | measured by feats on the page, never by a rank label | O023 |
+| Dragon Flame Breath | bloodline fire manifestation | bloodline-derived (Flame Dragon's pillar of flame) | USER (approved) | no canon grade stated | initial | a breath of dragon flame | Fire energy; bodily strain | measured by feats | O023 |
+| Five Dragon-Shaped Flames | bloodline multi-target fire manifestation | bloodline-derived (Flame Dragon releasing five flames) | USER (approved) | no canon grade stated | initial | up to five dragon-shaped flames; each recorded separately | high Fire energy; control | measured by feats | O023 |
+| Dragon Flame Eruption | bloodline defensive / counter release | bloodline-derived | USER (approved) | no canon grade stated | initial | heat and flame burst from the body | Fire energy | measured by feats | O023 |
+| Dragon Roar | True Dragon Aura and roar | bloodline-derived | USER (approved) | no canon grade stated | initial | pressure on weaker profound beasts and wills; never mind control | Dragon Aura | measured by feats | O023 |
+| Dragon-Scale Defence | bloodline-strengthened bodily defence | bloodline-derived | USER (approved) | no canon grade stated | initial | hardened body against blows and heat | bloodline expression | measured by feats; not an artifact grade, not a realm | O023 |
+| Scarlet Flame Sword | dragon flame joined with sword and Sword Intent | bloodline + sword integration | USER (approved) | no canon grade stated | initial | Hengliu carrying dragon flame | Fire energy; Sword Intent; Hengliu | rises with both sword mastery and the bloodline | O023 |
+| Hengliu Sword (衡流剑) | Profound Artifact (personal sword) | Jiang Yancheng's, by a renowned Villa smith | USER (sword; name approved) | high-grade Spirit Profound Artifact (restored) | not a mastery object; the sword's grade is its own | muted silver-grey blade; full original performance; no spiritual consciousness yet | a bladed-weapon cultivator; repair and refinement | gradual inner awakening toward immature consciousness; no sealed dragon soul or divine legacy | O014, O016 |
+| Adapted Yin-Yang Harmonizing Circulation | paired cultivation method (non-sexual) | AU method for Yuan and Qingyue; not canon's Yin Yang Combination Art | USER (approved) | no canon grade stated | initial to minor (first month) | deliberate paired circulation gave the True 3→4 step on the wedding night | both partners present; Fire–Ice resonance | long-distance limits; deepens with both their realms | O022, O017 |
+
+## Not Yuan's (do not hand them to him)
+
+| Item | Whose | Why it stays out |
+|---|---|---|
+| Sky Poison Pearl / silver-needle 54-opening method | Yun Che | Canon treatment (C013) and his own later opening (C027). Yuan's treatment of Qingyue is his own (O019) |
+| Limitless, Celestial Yuan and Celestial Yang swords; Dragon Fault | Heavenly Sword Villa / canon owners | Hengliu is his father's sword |
+| Dragon God blood, marrow, soul, or Virgin Seed | canon | His bloodline is the Scarlet Flame True Dragon (O005, C025) |
+| Phoenix inheritance or trial mechanics | canon | Not to be transferred without an explicit AU ruling |

@@ -1,0 +1,70 @@
+# OPEN — what only the author can decide
+
+**Owns: unresolved story and source questions.** Ordered by what they block. Unaccepted status is a version fact, not a reason to stop delegated corrections or ask the author to reread each change. Resolve detectable errors autonomously within the current scope; ask only for genuinely necessary decisions. **Craft details the author has delegated are Sara's to design, not questions to send back** (archive rule; LESSONS K3).
+
+---
+
+## Blocking Chapter 01
+
+Nothing. The first page and the point of view are ruled (below, Resolved).
+
+## Rulings needed, not blocking
+
+None open. New questions are added here as OPEN-13 onward, dated, the moment they arise (LESSONS B14: ask any time).
+
+---
+
+## Resolved
+
+### OPEN-02 · Source hierarchy: novel, manhua, donghua — **RESOLVED 2026-12-01 (author)**
+
+The author: the novel governs, and all the adaptations are to be used "as much as possible", manhua and donghua alike. So:
+
+- **The novel (W-01, class P)** decides events, order, who knows what, and wording.
+- **The manhua and donghua (W-04, W-05, class M)** are mined in full for what they show: faces, costume, rooms, light, blocking, a gesture, the shape of a fight. Wherever they don't contradict the novel, a scene may use them freely, cited `M`.
+- **Where they contradict the novel,** the novel governs. The contest is written down in `CANON.md` §3 and never averaged (§5).
+- Adaptation-only additions (a scene the novel doesn't have) may be used as staging colour if they don't change a novel fact. They are logged in the chapter's coverage file.
+
+### OPEN-06 · GitHub mirror and visibility — **RESOLVED 2026-12-01 (author: public)**
+
+The mirror will be a **public** repository. Sara/ (the private workshop) is excluded by `.gitignore`, and `tools/publish_check.py` proves on every run that no credential, e-mail address or private file is in the public tree. There is no GitHub connector in this workspace, so the push needs the author's route (an empty repository and a way to authenticate that he controls). Credentials never go in a file, a URL, a log or the repository config. Each push is a deliberate snapshot, not auto-sync.
+
+### OPEN-11 · Status of the working designs — **RESOLVED 2026-12-01 (author: "okay")**
+
+The author approved every design Sara and the archive made: the departure (O025), the name 江远 (O002), the appearance (O026), and the rest (O015–O018, O020, O021, O023, O024, and the abilities in `foundation/TECHNIQUES.md`). They are now labelled **USER (approved)**. Designs made after this date start as WORKING again until he approves them. He can still change any of it with one line ("nothing is absolute").
+
+### OPEN-01 · The author's OC brief — **RESOLVED 2026-12-01**
+
+Jiang Yuan, from the author's Yuan ATG archive v1.7 (`foundation/OC.md`, O001–O026, `canon/SOURCE_ARCHIVE.md`).
+
+### OPEN-03 · Calendar — **RESOLVED (default stands)**
+
+Relative time: ages, "the wedding morning", "week two", "the third week". No named calendar.
+
+### OPEN-04 · First divergence point — **RESOLVED 2026-12-01**
+
+Yuan's birth, and Jiang Yancheng's rescue of newborn Qingyue in place of Xiao Ying (D01, O007). Everything downstream is rebuilt from changed causes, not copied.
+
+### OPEN-05 · Power ceiling — **RESOLVED 2026-12-01: there is none**
+
+Author ruling (O003): future Yuan surpasses the Ancestral God, including fate, luck, time and all things, and transcends time. Early scenes show present ability without inventing caps (OC "no-ceiling law").
+
+### OPEN-07 · First-arc scope — **RESOLVED 2026-12-01 (designed)**
+
+The archive designs canon Ch.1–38 rebuilt, to Qingyue's departure (third week, OPEN-08). Arc 1 = wedding morning → Qingyue's departure and Yuan's move to the Villa. Forward arcs are in `STORY.md`.
+
+### OPEN-10 · Where the story's first page is — **RESOLVED 2026-12-01 (author)**
+
+The wedding morning. Childhood arrives through memory and consequence, not a prologue (TIMELINE T8; `chapters/Chapter_01.md`).
+
+### OPEN-12 · Point of view — **RESOLVED 2026-12-01 (author: "canon style, naturally where needed")**
+
+The author asked Sara to learn it from his other projects first. Sara studied the senior-brother chapters, the Soul Land 3 Perspective Panel Doctrine and the master self-file. The doctrine is in `WRITING.md` §6, enforced by gate 19 and `tools/pov_check.py`: Yuan is the home viewpoint; a canon beat that belongs to someone else is staged from that person's panel, read out of canon with the butterflies applied; one mind per unit, with focal breaks marked; no quotas.
+
+### OPEN-08 · Qingyue's departure — **RESOLVED 2026-12-01 (delegated: "sara you naturally decide")**
+
+Sara's design (O025, D11), approved by the author (OPEN-11). Canon's trigger stands: she leaves the afternoon Kuangyun's party goes, in the third week, before the planned month is out (C016). Canon's early departure stays; only the cause changes. Yuan opened all 54 entrances in the first mornings, so Chu Yueli takes her at once. The cultivation checkpoint moves from month-end to the departure (O017). P-004 is closed.
+
+### OPEN-09 · Written character for Yuan's name — **RESOLVED 2026-12-01 (delegated: "It's on you")**
+
+江远. 远 means far, reaching beyond: a boy with no ceiling (O003). Prose uses "Jiang Yuan" (O002).

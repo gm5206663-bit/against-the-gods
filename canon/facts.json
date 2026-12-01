@@ -1,0 +1,614 @@
+{
+ "project": "Against the Gods",
+ "source_primary": "Ni Tian Xie Shen (逆天邪神), Mars Gravity",
+ "sealed": "2026-12-01",
+ "owner_policy": "One owner per fact, stated on the file's first line (RULES L-09).",
+ "witnesses": {
+  "W-01": {
+   "source": "the novel text",
+   "class": "P",
+   "good_for": "everything on the page"
+  },
+  "W-02": {
+   "source": "official realm/power charts",
+   "class": "E",
+   "good_for": "realm progression, power tiers"
+  },
+  "W-03": {
+   "source": "published novel synopsis / wiki",
+   "class": "S",
+   "good_for": "beat order, appearance list"
+  },
+  "W-04": {
+   "source": "manhua adaptation",
+   "class": "M",
+   "good_for": "adaptation staging only"
+  },
+  "W-05": {
+   "source": "donghua adaptation",
+   "class": "M",
+   "good_for": "adaptation staging only"
+  },
+  "W-06": {
+   "source": "author clarification posts",
+   "class": "P-R",
+   "good_for": "intent, later corrections"
+  },
+  "W-07": {
+   "class": "A",
+   "source": "the author's Yuan ATG archive v1.7 + update 38-40 (Drive folder 'Hmm', see canon/SOURCE_ARCHIVE.md)",
+   "good_for": "author rulings (USER-CONFIRMED) and author-delegated working designs; NOT canon"
+  }
+ },
+ "facts": [
+  {
+   "id": "C001",
+   "claim": "Yun Che is born in Azure Cloud City, Xiao Clan.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "withdrawn",
+   "owner": "CANON.md",
+   "status": "withdrawn",
+   "note": "WITHDRAWN 2026-12-01: wrong city. The Xiao Clan is in Floating Cloud City (Blue Wind Empire); Azure Cloud is the continent of Yun Che's earlier life. Superseded by C008. Kept in place, not deleted."
+  },
+  {
+   "id": "C002",
+   "claim": "The Evil God Profound Veins are Yun Che's inherited gift.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "contested",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "CONTESTED 2026-12-01: 'inherited gift' is unverified wording from memory. What is verified at the opening is C017 (Xiao Che's veins are disabled). Re-check when the arc reaches the Evil God inheritance; do not cite before then."
+  },
+  {
+   "id": "C003",
+   "claim": "The Sky Poison Pearl grants poison immunity and pill-refining ability.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "provisional",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Poison immunity at the opening is cited by the archive to Ch.1 (see C019); pill-refining scope not yet text-checked."
+  },
+  {
+   "id": "C004",
+   "claim": "Xia Qingyue is tied to Yun Che by a political marriage.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "withdrawn",
+   "owner": "CANON.md",
+   "status": "withdrawn",
+   "note": "WITHDRAWN 2026-12-01: 'political marriage' is the wrong frame. Canon betrothal follows Xiao Ying's rescue of newborn Qingyue (C022); in this AU the rescuer is Jiang Yancheng (O007)."
+  },
+  {
+   "id": "C005",
+   "claim": "Xia Qingyue is Chu Yueli's disciple in the Frozen Cloud Immortal Palace (Frozen Cloud Asgard).",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Text-checked 2026-12-01: Ch.37 (she addresses Chu Yueli as Master; departure) and Ch.38."
+  },
+  {
+   "id": "C006",
+   "claim": "Realm ladder (to verify; translations differ): Elementary -> Nascent -> True -> Spirit -> Earth -> Sky -> Emperor -> Tyrant -> Sovereign -> Divine Origin -> Divine Soul -> Divine Tribulation -> Divine Sovereign -> Divine Master.",
+   "class": "E",
+   "witness": "W-02",
+   "grade": "provisional",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Partly confirmed 2026-12-01: Elementary, Nascent, True, Spirit and Sky Profound appear in Ch.37/38/214. Divine-tier names still unverified (P-003)."
+  },
+  {
+   "id": "C007",
+   "claim": "Higher realms (God Realm, Abyss) exist above the lower realms.",
+   "class": "E",
+   "witness": "W-02",
+   "grade": "provisional",
+   "owner": "CANON.md",
+   "status": "canon",
+   "note": "Seeded from general knowledge of the novel; not yet checked against the text. Verify in first research pass."
+  },
+  {
+   "id": "C008",
+   "claim": "The Xiao Clan of Xiao Lie, Xiao Lingxi and Xiao Che is in Floating Cloud City, Blue Wind Empire.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.37 ('no place for you in Floating Cloud City') and Ch.38."
+  },
+  {
+   "id": "C009",
+   "claim": "At sixteen, when she married, Qingyue's true cultivation was True Profound Realm level 10, one step from Spirit Profound; she presented far lower (Yun Che had judged Elementary 10) so she could stay in Floating Cloud City.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.214 (2026-12-01)."
+  },
+  {
+   "id": "C010",
+   "claim": "A person has 54 Profound Entrances; ordinary people are born with about ten open, the highly talented about fifteen; Qingyue was born with 21 (one in a million). All 54 permanently open = Heavenly God's Spiritual Veins: never before seen in Blue Wind history, about double the Mistress's cultivation speed, five times an ordinary person's, no bottlenecks.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.37 (Chu Yueli's speech)."
+  },
+  {
+   "id": "C011",
+   "claim": "Opening entrances is extremely hard: the Frozen Cloud Mistress spent a century opening seven to reach thirty; fewer than five people in the Blue Wind Empire have thirty; the Xiao Sect's Profound Opening Powder opens three or four only temporarily.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.37. Use as the yardstick for how shocking Yuan's and Qingyue's all-54 is."
+  },
+  {
+   "id": "C012",
+   "claim": "Chu Yueli is one of the Frozen Cloud Seven Fairies, at the seventh level of Sky Profound Realm.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.38."
+  },
+  {
+   "id": "C013",
+   "claim": "Canon treatment: on several mornings Xiao Che treated Qingyue with 54 silver needles under the cover of 'dispersing the cold' and 'clearing the meridians', exhausting himself each time; after the third he told her never to reveal it. She keeps the secret and Chu Yueli advises her to protect it.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.38. In this AU the practitioner and method change (O019); the secrecy logic survives."
+  },
+  {
+   "id": "C014",
+   "claim": "By Chu Yueli's account, Frozen Cloud has lived under Heavenly Sword Villa's suppression for several hundred years; she hopes Qingyue will end it at the next Blue Wind Ranking Tournament.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.38. Live pressure: Yuan (Villa) is married to Frozen Cloud's new prodigy."
+  },
+  {
+   "id": "C015",
+   "claim": "Xia Yuanba was born with nine open entrances and profound veins twice the normal thickness; Chu Yueli calls his talent mediocre but the veins unprecedented. Qingyue expects him to go alone to New Moon City and enter New Moon Profound Palace.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.38."
+  },
+  {
+   "id": "C016",
+   "claim": "Departure: Chu Yueli flies Qingyue northwest (Profound Floating Technique) on the afternoon after Xiao Kuangyun's party leaves. Chu judges that the change happened 'in the short span of a few days'. Xiao Che had earlier spoken of her leaving 'after the month is over' (the planned stay).",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.37-38. The text does NOT establish that she actually left at month-end. See O025 / OPEN-08 / P-004."
+  },
+  {
+   "id": "C017",
+   "claim": "Expulsion aftermath: Xiao Lie gives Xiao Che a wooden tablet for Sikong Han in New Moon City. Xiao Che kneels at Xiao Ying's grave, vows to find the Yun family's carried-away infant, renames himself Yun Che and leaves, promising to return within three years. Xiao Yulong is found crippled and the clan suspects an insider; Xiao Kuangyun takes Xiao Chengzhi instead. Xiao Lie and Lingxi remain in a 'dark place without daylight'. Xiao Che's veins are called disabled.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.37."
+  },
+  {
+   "id": "C018",
+   "claim": "Ch.37 confirms Xiao Ying did 'a huge favour' for the Yun family and that Yun Che's parents carried away Xiao Ying's infant son.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Text-checked Ch.37. Fuller account (Ch.35-36) is still provisional (C022)."
+  },
+  {
+   "id": "C019",
+   "claim": "Wedding morning (canon): Xiao Che's breakfast porridge is poisoned with Murdering Heart Powder; the Sky Poison Pearl crossed with Yun Che and makes him immune.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Cited by the archive (files 31/36) to Ch.1; not re-read by Sara. Verify before Chapter 01 is drafted."
+  },
+  {
+   "id": "C020",
+   "claim": "Qingyue joined Frozen Cloud at twelve and stayed in Floating Cloud City until sixteen for the marriage; Frozen Cloud Arts require self-restraint, but the sect does not forbid marriage.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.32; not re-read by Sara."
+  },
+  {
+   "id": "C021",
+   "claim": "Crisis order: Ch.30 parentage revealed and Xiao Che expelled; Ch.31 marriage confrontation and Chu Yueli intervenes; Ch.32 Profound Opening Powder accusation, fifteen years in Reflection Gorge, Xiao Lie goes with Lingxi; Ch.33-34 Yun Che's Star Concealing Pill and Yulong's dantian.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.30-34. Ch.37 independently confirms Yulong was crippled (C017)."
+  },
+  {
+   "id": "C022",
+   "claim": "Canon: Xiao Ying rescued newborn Qingyue and the betrothal followed; his separate infant exchange involves Yun Qinghong and Mu Yurou.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.31 and Ch.36; partly confirmed by C018."
+  },
+  {
+   "id": "C023",
+   "claim": "Artifact of Fate: made from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy; meant to replace Situ Xuan as Yun Che's wife and protector; the Will cannot control what she becomes.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.1930-1931; not re-read by Sara."
+  },
+  {
+   "id": "C024",
+   "claim": "Pre-intervention: Xiao Che dies of the poisoned porridge; Xiao Lingxi's grief awakens the Ancestral Will, which reverses time, sends Yun Che through the Azure Cloud life, pauses the world, makes the Artifact, then resumes.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.1930. A late-novel reveal: never on the page in the opening arc."
+  },
+  {
+   "id": "C025",
+   "claim": "The Dragon God Virgin Seed is one-time and works through union with a woman's vital Yin; distinct from anything Yuan carries.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.193."
+  },
+  {
+   "id": "C026",
+   "claim": "Qingyue should complete the Frozen End Divine Arts before consummation; losing vital Yin early can impede her Ice cultivation.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.382."
+  },
+  {
+   "id": "C027",
+   "claim": "Yun Che later opens all 54 of his own entrances with the Sky Poison Pearl and says he could do it without it, given Purifying Medicine.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.45-46."
+  },
+  {
+   "id": "C028",
+   "claim": "The Flame Dragon of the Scarlet Dragon Mountain Range is a genuine True Dragon (not a Flood Dragon), distinct from the Primordial Azure Dragon / Dragon God.",
+   "class": "P",
+   "grade": "provisional",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "CANON.md",
+   "note": "Archive cites Ch.40, 50, 51, 53; not re-read by Sara."
+  }
+ ],
+ "authored_facts": [
+  {
+   "id": "O001",
+   "claim": "Yuan: male, human-born in Floating Cloud City, the same generation as Yun Che, sixteen at the opening marriage; adopted and raised by Xiao Lie.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O002",
+   "claim": "Surname Jiang (江); written name 江远 (Jiang Yuan; 远 = far, reaching beyond). Prose uses 'Jiang Yuan'.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author-delegated working design (archive file 01, 37); character 远 chosen by Sara under the author's delegation 2026-12-01 ('It's on you') — OPEN-09 resolved; revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O003",
+   "claim": "Adaptation Talent: innate, permanent, part of his whole existence, acting through his genuine desire and will (consciously, unconsciously or by instinct). It is not a system, helper, copy skill or survival-only reflex. Its ultimate reach includes fate, luck, causality, time and all things; future Yuan surpasses the Ancestral God and transcends time. No ceiling.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 03, 19)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O004",
+   "claim": "Nine-Tribulation Sword Heart Body (九劫剑心体): innate supreme constitution (Sword, Metal, Space). One Sword Tribulation when each of the nine mortal realms is first established (Elementary to Sovereign). His 54 entrances act as miniature sword-sheaths, an AU property of this body.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 04, 38)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O005",
+   "claim": "Complete, pure Scarlet Flame True Dragon bloodline through the Shen maternal line, with the one-time Scarlet Flame True Dragon Virgin Seed; future stages Scarlet Flame Dragon King, then Emperor. Not Dragon God, Phoenix or Heretic God's fire. Never 'a diluted trace'.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 05, 37)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O006",
+   "claim": "Parents Jiang Yancheng (Earth Profound sword cultivator of Heavenly Sword Villa) and Shen Ruyan (Fire cultivator, Scarlet Flame line) die together when Yuan is about four (author range 3-5). Xiao Lie finds and adopts him. The maternal faction believes he died with them.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 06); parent names are accepted working names",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O007",
+   "claim": "Jiang Yancheng, not Xiao Ying, rescues newborn Qingyue; Xia Hongyi promises her to Yancheng's son.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ADAPTATION_LOG.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 21)",
+   "witness": "W-07",
+   "note": "Divergence D01."
+  },
+  {
+   "id": "O008",
+   "claim": "Yuan loves Qingyue genuinely through all their shared years, not from a sudden awakening. He is extremely handsome, very strongly attracted to her and possessive, and drawn to strong women; her strength, will and ability matter as much as her beauty. Qingyue chooses the marriage herself.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 09, 21); Qingyue's inner chronology is hers to develop",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O009",
+   "claim": "All 54 of Yuan's Profound Entrances are permanently open by the age-sixteen wedding period. No invented age-by-count schedule.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 10)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O010",
+   "claim": "Myriad Swords Return to Origin: temporarily releases all 54 sheath-mouths; up to 54 Sword Souls each lock a target or merge into one strike; its ultimate form cuts spatial barriers.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TECHNIQUES.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 04, 10)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O011",
+   "claim": "In the AU, Xiao Che is poisoned because he is Yuan's brother. Yuan is the groom, not Xiao Che.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ADAPTATION_LOG.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 10, 23)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O012",
+   "claim": "After the marriage, Qingyue stays a Frozen Cloud disciple and Yuan joins Heavenly Sword Villa; neither sect absorbs the other spouse.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O013",
+   "claim": "Every weapon first resonates with Yuan, but his lasting affinity is swords and bladed weapons; blunt weapons do not suit his cultivation.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TECHNIQUES.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 07)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O014",
+   "claim": "His father's sword was forged by a renowned Villa smith as a high-grade Spirit Profound Artifact, damaged in the parents' last battle, and grows over the years toward an eventual immature spiritual consciousness (none yet at sixteen).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TECHNIQUES.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 07, 28)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O015",
+   "claim": "Shen family: ancestor Shen Zhaoyuan; the Bloodline Steward faction (Shen Taicang, Shen Yushen's Five-Ember Locking Formation); death at Ashen Pine Ravine, where Ruyan hides Yuan under Scarlet Dragon Veil.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author-delegated working design (archive file 27); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O016",
+   "claim": "Yancheng's Returning Current Profound Art, Returning Current Sword Intent, Five Returning Forms; the sword's name Hengliu (衡流剑), muted silver-grey; smith Qiu Shouyi.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TECHNIQUES.md",
+   "ruling": "author-delegated working design (archive file 28); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O017",
+   "claim": "Realm schedule: Elementary at about 6, Nascent at about 9, True at about 13; True 3 on the wedding day, True 4 after the first paired circulation that night, True 5 in week two, True 6 on the last night before Qingyue leaves (third week). Qingyue reaches Spirit 1 before she leaves.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author-delegated working design (archive file 26, 29, 39); checkpoint moved from month-end to the departure by OPEN-08 (Sara, delegated, 2026-12-01); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O018",
+   "claim": "Poison chain: Xiao Yulong orders it and Xiao Yang administers it; Lingxi made the porridge innocently. In the restored opening it causes a collapse, not a death (the Pearl protects him).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ADAPTATION_LOG.md",
+   "ruling": "author-delegated working design (archive file 31, 36); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O019",
+   "claim": "Yuan, not Yun Che, opens and purifies Qingyue's 54 entrances over the first mornings, through his own integrated existence and Adaptation Talent; never the Sky Poison Pearl method.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ADAPTATION_LOG.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 10, 25, 26)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O020",
+   "claim": "Heavenly Sword Villa admission through Gu Yunting (first meets Yuan at about fifteen); Yuan becomes a formal junior sword disciple after the marriage and moves there after month one. At fourteen Xiao Lie, not Gu, goes with him to the smith.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author-delegated working design (archive file 30, 37); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O021",
+   "claim": "Ancestral Will in the AU: Qingyue is still the Artifact of Fate; her marriage to Yuan diverges from the Will's intended Yun Che match; her own will is preserved. The Will is not shown observing Yuan or knowing his nature.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author-delegated working design (archive file 32, 35, 37); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O022",
+   "claim": "Intimacy line: the wedding night is affectionate and non-explicit (both are sixteen). Kisses give at most minor resonance; deliberate non-sexual paired circulation is the cultivation method. The one-time Seed / vital-Yin exchange waits for adulthood after Frozen End; the Seed is intact at month-end. The wait is about cultivation timing, not lack of desire.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 25, 39)",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O023",
+   "claim": "Seven named dragon manifestations (Dragon Claw, Dragon Flame Breath, Five Dragon-Shaped Flames, Dragon Flame Eruption, Dragon Roar, Dragon-Scale Defence, Scarlet Flame Sword), all at initial mastery with no canon grade; earlier exact attack ranks are withdrawn.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TECHNIQUES.md",
+   "ruling": "author-delegated working design (archive file 38); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O024",
+   "claim": "At sixteen: strong (not perfected) Sword Intent, a stable but still-developing Sword Mind, and a first incomplete Myriad Swords manifestation of three Sword Souls; third tribulation passed.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TECHNIQUES.md",
+   "ruling": "author-delegated working design (archive file 29, 38); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": ""
+  },
+  {
+   "id": "O025",
+   "claim": "Qingyue leaves with Chu Yueli on the afternoon Xiao Kuangyun's party leaves Floating Cloud City (the canon trigger, C016), in the third week after the wedding, before the planned month is out. AU cause staged on the page: Yuan opened all 54 of her entrances in the first mornings (O019, D08), so Chu Yueli finds a disciple whose foundation is beyond anything Frozen Cloud has seen and will not leave her outside the sect another day.",
+   "authority": "USER",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/TIMELINE.md",
+   "ruling": "author-delegated: 'sara you naturally decide' (2026-12-01); Sara's design — OPEN-08 resolved, P-004 closed; revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": "Keeps canon's trigger and canon's early departure (C016); the archive's month-end is withdrawn as a calendar. Day count is relative: re-check against any day references when Ch.14-36 are read. Approved 2026-12-01; grade stays provisional only because the canon day count (Ch.14–36) is still to be re-read (P-002)."
+  },
+  {
+   "id": "O026",
+   "claim": "Yuan's appearance at sixteen (Sara's design under delegation): tall and still lengthening, lean and long-limbed with broad shoulders; dark sword-straight brows; dark eyes that show a red-gold ember in strong light or high feeling (a slit pupil only under dragon manifestation); long black hair with a deep red under the black in sun or firelight; warm, lightly sun-browned skin and a body that runs hot; sword calluses on the right hand; fine pale lines, not ridged scars, from old cuts. Exceptionally handsome (O008).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author-delegated 2026-12-01: Sara designs the appearance from bloodline, body, talent and parents; derivations in foundation/OC.md; revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
+   "witness": "W-07",
+   "note": "Red hair outright is avoided: he is human-born, and red hair marks Jasmine at this stage."
+  }
+ ],
+ "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."
+}

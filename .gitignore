@@ -1,0 +1,11 @@
+# Sara's private workshop never goes public (OPEN-06)
+Sara/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local scratch
+.work/
+*.tmp
+.DS_Store

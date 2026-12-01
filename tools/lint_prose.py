@@ -1,0 +1,140 @@
+#!/usr/bin/env python3
+"""tools/lint_prose.py — Layer 4: PROSE LINT (zero-tolerance + rot detectors).
+
+Scans PROSE only (the footer and card are excluded). FAILs are grep-able,
+no judgment; WARNs are smells to read, not verdicts.
+
+FAIL
+  LOCKS        config "locks" regexes — banned cliffs, defensive narration,
+               absolute immunity, author-winks (F5, F6, F11, E5)
+  CONFESSION   sentences ABOUT the OC's absence (E9)
+  SENTIENT     a non-sentient force (config "sentient_subjects_forbidden")
+               speaking or deciding (E16)
+  LECTURE      a character reciting the author's instruction sheet
+               (config "lecture_fingerprints") (B9)
+  WITHDRAWN    the claim text of a withdrawn/rejected fact row in prose (G7)
+  DUPLICATE    the same long sentence or paragraph twice in one chapter —
+               the seam of a two-pass build (F1)
+  CANON COPY   12 consecutive words shared with canon text on disk in
+               canon/text/*.txt, outside quotation marks (C14)
+WARN
+  CAMERA       screen furniture in novel prose (F9)
+  NEGATION     'not/never/doesn't…' density per 1000 words (F7)
+  ATTRIBUTION  one attribution phrase repeated past the limit (F8)
+  OPENINGS     a chapter opening that repeats an earlier chapter's (F8)
+  SUMMARY      time-skip summary markers — walk skips as scenes (F2)
+  RUN-ON       sentences over the cap
+  THIN         prose under 900 words — read it for the summary disease (F3)
+
+Usage: python3 tools/lint_prose.py [--quiet]
+"""
+import collections
+import re
+import sys
+
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+import _common as C  # noqa: E402
+
+NEG = re.compile(r"\b(not|never|no one|nobody|nothing|doesn't|don't|didn't|isn't|wasn't|won't|can't|couldn't|wouldn't|does not|did not)\b", re.I)
+SPEECH_VERBS = r"(said|says|spoke|speaks|warned|whispered|told|urged|murmured|asked|replied|announced|decided|chose|demanded)"
+ATTRIB = re.compile(r"\b(?:he|she|they|[A-Z][a-z]+)\s+(says?|said|asks?|asked|murmurs?|murmured)\s+([a-z]+\s+){0,3}(to|into|at)\s+the\s+[a-z]+", re.I)
+
+
+def unquoted(text):
+    return re.sub(r"[\"“][^\"”]*[\"”]", " ", text)
+
+
+def ngrams(ws, n=12):
+    return {" ".join(ws[i:i + n]) for i in range(len(ws) - n + 1)}
+
+
+def canon_grams():
+    d = C.root() / "canon" / "text"
+    grams = set()
+    if d.is_dir():
+        for p in d.glob("*.txt"):
+            grams |= ngrams([w.lower() for w in C.words(p.read_text(encoding="utf-8"))])
+    return grams
+
+
+def run():
+    rep = C.Report("Layer 4: lint_prose.py (prose lint)")
+    cfg = C.config()
+    style = cfg.get("style", {})
+    locks = cfg.get("locks", [])
+    conf = [re.compile(p, re.I) for p in cfg.get("confession_patterns", [])]
+    lect = cfg.get("lecture_fingerprints", [])
+    subjects = cfg.get("sentient_subjects_forbidden", [])
+    sentient = re.compile(r"\b(?:the\s+)?(" + "|".join(re.escape(s) for s in subjects) + r")\s+" + SPEECH_VERBS, re.I) if subjects else None
+    withdrawn = [r.get("claim", "") for r in C.fact_rows().values()
+                 if r.get("grade") in {"withdrawn", "rejected"} and len(r.get("claim", "")) > 15]
+    cgrams = canon_grams()
+    openings = {}
+    chs = C.chapters(include_skeletons=False)
+    for ch in chs:
+        tag = f"Chapter {ch.num:02d}"
+        p = ch.prose
+        low = p.lower()
+        for lk in locks:
+            for m in re.finditer(lk["pattern"], p, re.I):
+                rep.bad(f"{tag} LOCK: '{m.group(0)}' — {lk.get('reason', '')}")
+        for c in conf:
+            for m in c.finditer(p):
+                rep.bad(f"{tag} CONFESSION: '{m.group(0)}' — if I have to tell the reader he is there, he is not there (E9)")
+        if sentient:
+            for m in sentient.finditer(p):
+                rep.bad(f"{tag} SENTIENT: '{m.group(0)}' — a non-sentient force never speaks or decides (E16)")
+        for f in lect:
+            if f.lower() in low:
+                rep.bad(f"{tag} LECTURE: a character recites the instruction sheet: '{f}' (B9)")
+        for w in withdrawn:
+            if w.lower() in low:
+                rep.bad(f"{tag} WITHDRAWN: prose restates withdrawn claim '{w[:60]}' (G7)")
+        sents = [s.strip() for s in C.sentences(p) if len(C.words(s)) >= 9]
+        for s, k in collections.Counter(sents).items():
+            if k > 1:
+                rep.bad(f"{tag} DUPLICATE sentence x{k}: '{s[:70]}' (F1)")
+        paras = [x.strip() for x in re.split(r"\n\s*\n", p) if len(C.words(x)) >= 25]
+        for x, k in collections.Counter(paras).items():
+            if k > 1:
+                rep.bad(f"{tag} DUPLICATE paragraph x{k}: '{x[:60]}' (F1)")
+        if cgrams:
+            ws = [w.lower() for w in C.words(unquoted(p))]
+            hits = ngrams(ws) & cgrams
+            if hits:
+                rep.bad(f"{tag} CANON COPY: {len(hits)} 12-word runs shared with canon text outside quotes, e.g. '{sorted(hits)[0]}' (C14)")
+        # WARN layer
+        for cw in style.get("camera_words", []):
+            if cw.lower() in low:
+                rep.warn(f"{tag} CAMERA: '{cw}' in prose (F9)")
+        nw = max(1, len(C.words(p)))
+        neg = len(NEG.findall(p)) * 1000 / nw
+        if neg > style.get("negation_per_1000_warn", 14):
+            rep.warn(f"{tag} NEGATION: {neg:.1f} per 1000 words — write what they do (F7)")
+        att = collections.Counter(m.group(0).lower() for m in ATTRIB.finditer(p))
+        for a, k in att.items():
+            if k >= style.get("attribution_repeat_warn", 8):
+                rep.warn(f"{tag} ATTRIBUTION: '{a}' x{k} (F8)")
+        op = " ".join(C.words(p)[:30]).lower()
+        if op and op in openings:
+            rep.warn(f"{tag} OPENINGS: opens like Chapter {openings[op]:02d} (F8)")
+        openings.setdefault(op, ch.num)
+        for sm in style.get("summary_markers", []):
+            if sm.lower() in low:
+                rep.warn(f"{tag} SUMMARY: '{sm}' — walk the skip as a scene (F2)")
+        cap = style.get("sentence_cap", 70)
+        long_ = [s for s in C.sentences(p) if len(C.words(s)) > cap]
+        if long_:
+            rep.warn(f"{tag} RUN-ON: {len(long_)} sentence(s) over {cap} words")
+        if nw < 900:
+            rep.warn(f"{tag} THIN: {nw} words — check for the summary disease, length itself is free (F3)")
+    rep.ok(f"{len(chs)} drafted chapter(s) linted; canon text on disk: {'yes' if cgrams else 'none (CANON COPY idle)'}")
+    return rep
+
+
+def main():
+    sys.exit(run().print(quiet="--quiet" in sys.argv))
+
+
+if __name__ == "__main__":
+    main()

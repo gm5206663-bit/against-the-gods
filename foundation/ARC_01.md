@@ -1,0 +1,44 @@
+# ARC 01 — the wedding morning to Qingyue's departure
+
+**Owns: the arc plan.** Which canon span feeds which of our chapters, what the AU bends in each, and whose panel each canon beat belongs to. The facts live in `canon/facts.json`, the dates in `TIMELINE.md`, and the bends in `ADAPTATION_LOG.md`. This file only arranges them.
+
+<!-- Plan, not prose. A span's row is rewritten after that span is read (canon/RESEARCH.md §3). The chapter split is WORKING: Sara's plan, the author can reshape it. -->
+
+---
+
+## 1 · Shape
+
+Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli and Yuan goes to Heavenly Sword Villa (O025, C016). About three weeks of story time pass.
+
+**The spine:** a boy everyone thinks they've measured gets married, watches his brother come back from the dead as someone else, and finishes the month stronger than anyone guessed, with a wife who chose him and is about to leave.
+
+## 2 · The spans
+
+Canon content is the archive's outline (W-07, file 34) plus the provisional rows. Each row is re-written beat by beat once its span is read.
+
+| Span | Canon (outline) | The AU bends | Our chapters | Panels (whose beats) | Label |
+|---|---|---|---|---|---|
+| Ch.1–6 | the poisoned porridge, the collapse, the wedding | D04–D06: the poison is aimed at Xiao Che *because* he is Yuan's brother; he collapses, he doesn't die; Yun Che wakes with the Pearl | 01 (the morning), 02 (the wedding and the night) | Yuan home; the porridge and the waking are Xiao Che's / Yun Che's; the bride's chamber can be Qingyue's | CANON + WORKING |
+| Ch.7–13 | Frozen Cloud: what Qingyue is, and what she's hiding | D08–D09: Yuan opens all 54 entrances; paired circulation; True 3 → 4 on the wedding night (T9) | 03–04 | Yuan home; Qingyue's panel where the secret is hers (S-07) | CANON + WORKING |
+| Ch.14–24 | the Xiao Sect arrives | D13 begins; Kuangyun's interest aimed at Qingyue (C021) | 05–06 | Yuan home; Yun Che's panel for his own retaliation | CANON + WORKING |
+| Ch.25–30 | the parentage reveal and the expulsion | D13: Yuan stands with Xiao Lie and Xiao Che; Xiao Che asks him to guard Xiao Lie and Lingxi | 07 | Yuan home; Xiao Lie's panel at the reveal | CANON + WORKING |
+| Ch.31–32 | the marriage confrontation; Chu Yueli intervenes; the accusation and Reflection Gorge | D07 dead (no Xiao Ying rescue argument); the attack is on a fathers' promise (E03) | 08 | Yuan home; Chu Yueli's panel when she weighs him | CANON + WORKING |
+| Ch.33–34 | Xiao Yulong | O018: Yulong's chain behind the poison surfaces (S-08) | 09 | Yuan home; Yun Che's panel for his answer | CANON + WORKING |
+| Ch.35–36 | Xiao Ying | the history told to the brother who stays | 09 | Xiao Lie | CANON |
+| Ch.37–38 | the 54 entrances revealed; the departure | O025: the afternoon Kuangyun's party leaves, third week; Yuan True 6, Qingyue Spirit 1 (O017); Yuan to the Villa (O020) | 10 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
+
+**Count:** about ten chapters. A span may take one chapter or three; the source decides, not the table. The order of canon beats is kept (LESSONS: dramatize source beats in order, never skip ahead).
+
+## 3 · What the arc must pay before it ends
+
+| Debt | Where it's paid | Label |
+|---|---|---|
+| The poisoners stay hidden until a trace surfaces (E07, S-08) | spans Ch.14–34 | WORKING |
+| Lingxi's confinement is answered by a credible path, not a promise (O-motive) | named by span Ch.31–32; paid in a forward arc | USER |
+| Qingyue's departure costs something on the page, for both of them | Ch.37–38 | USER |
+| Yun Che's road to New Moon City opens (C017) | Ch.37 | CANON |
+| The Shen faction still believes Yuan dead at the end (D12) | the whole arc: no discovery | USER |
+
+## 4 · Rule
+
+Before a chapter is drafted, its span's row here is rewritten from the reading: beats in canon order, the bend each takes, and each beat's panel. Then the chapter card copies its span and panels from this row.

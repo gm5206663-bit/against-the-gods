@@ -1,0 +1,57 @@
+# HISTORY — decision log
+
+**Owns: the dated record of what changed and why.**
+
+---
+
+## 2026-12-01 — His answers recorded; the project organised as one system; sixteen layers (Sara, sixth pass)
+
+- **The author answered:** delete the 12 extra link files; okay to Sara's designs; the novel governs but use all adaptations as much as possible; the GitHub copy is public; organise everything "systematic, synergic" before Chapter 01.
+- **Drive:** the 12 remaining "https://chatgpt.txt" files in My Drive's root are trashed (recoverable). All 17 are now gone.
+- **Rulings:** OPEN-02 (the novel governs; manhua and donghua mined for staging wherever they agree), OPEN-06 (public; Sara/ excluded) and OPEN-11 (designs approved) are resolved. Eleven O-rows moved WORKING → USER, and table cells to USER (approved). O025 stays provisional only for the canon day count.
+- **Organisation:** CRAFT.md merged into WRITING §7 and removed (its POV default contradicted §6). CANON.md rebuilt (witness status, contest table, withdrawn rows, canon/ index). RESEARCH.md rebuilt (read/owed, reading plan with adaptations). FOUNDATION.md re-indexed with a map of how the modules feed each other. New `foundation/ARC_01.md` (arc plan) and `foundation/CAST.md` (canon cast). The dated audits are marked superseded. STATUS, README, STORY, PROBLEMS (P-002, P-003) and SOURCE_ARCHIVE brought current.
+- **Tools:** `coherence_check.py` (layer 15, gate 20) and `publish_check.py` (layer 16, gate 21); `.gitignore`. label_gate also reads CAST and ARC_01. Selftest: 56 mutations + 2 warn probes across 16 layers. LESSONS B15 and H16.
+- **Fixed in my own files:** 16 coherence faults on the first run; the SARA ledger order (fifth pass sat above fourth).
+- No chapter written or accepted. Next: read Ch.1–6 with the manhua and donghua (P-002), then Chapter 01.
+
+## 2026-12-01 — Rulings applied; point of view learned; fourteenth layer (Sara, fifth pass)
+
+- **The author ruled:** the first page is the wedding morning (OPEN-10). Point of view is "canon style, naturally where needed", learned from his other projects (OPEN-12). The departure, the name and Yuan's appearance were delegated to Sara.
+- **Point of view:** studied *Senior Brother Steady* (chapters, the Chapter 01 rebuild, the reviews), the master self-file (Soul Land 3 Perspective Panel Doctrine, POV-leak lessons) and the whole-prose reassessment. Written as `WRITING.md` §6: Yuan home viewpoint; canon's panels stay with their owners, adapted with butterflies; invented panels labelled; one mind per unit; `* * *` marks a focal break; no quotas. Gate 19 and **layer 14, `tools/pov_check.py`** (footer `### Panels`), with 5 mutations and 1 warn probe. LESSONS L11–L13 and H15.
+- **Departure (Sara, delegated):** canon's trigger stands. Qingyue leaves the afternoon Kuangyun's party goes, in the third week, before the planned month is out. Cause changed by D08 (Chu Yueli finds all 54 open). O025 provisional; D11 ACTIVE; O017's checkpoint moves to the departure; P-004 closed.
+- **Name (Sara, delegated):** 江远, where 远 means far, reaching beyond (O002).
+- **Appearance (Sara, delegated):** designed feature by feature from bloodline, body, talent and parents (`foundation/OC.md` Appearance; O026); probes in `tools/config.json`.
+- **Housekeeping:** the 5 "https://chatgpt.txt" link files in the project's Drive root were trashed (recoverable), with the author's permission. The 4 extracted zips were removed from the workspace. 12 more files with the same name sit in My Drive's root; they were not touched, and a question is sent to the author.
+- No chapter written or accepted. Next: read Ch.1–6 (P-002), then Chapter 01.
+
+## 2026-12-01 — Open door; selftest covers all 13 layers (Sara, fourth pass)
+
+- Author standing order recorded as LESSONS B14: mistakes and problems are brought to him and solved together; questions, suggestions and requests are welcome at any time.
+- `selftest.py` gained WARN_PROBES, so voice_check (report-only) is now proven to respond. Selftest: 45 mutations + 1 warn probe across 13 layers. `run_all.py` and `selftest.py` no longer write .pyc files (a stale cache had masked a restore). LESSONS H13, H14.
+
+## 2026-12-01 — The Yuan archive applied (Sara, third pass)
+
+- The author uploaded his Yuan ATG archive v1.7 and update 38–40 to Drive folder "Hmm ". Read all 36 files (studied, not copied; map in `canon/SOURCE_ARCHIVE.md`). Checked the load-bearing claims against the novel itself: Ch.37, 38 and 214.
+- **Found:** the archive's "month-end departure is canon" is not supported. In Ch.37–38 Qingyue leaves the afternoon after Kuangyun goes, and "after the month" was only Xiao Che's plan. Kept as AU option O025 (contested); D11 HELD; P-004; ruling wanted on OPEN-08. Also corrected the seed rows: "Azure Cloud City" withdrawn (it is Floating Cloud City; C001); C004 withdrawn.
+- OC placed: Jiang Yuan (`foundation/OC.md`). New `foundation/TECHNIQUES.md` (every ability classified) and `foundation/KNOWLEDGE.md` (who knows what, S-01…S-11). facts.json rebuilt: C008–C018 verified, O001–O025 authored with USER/WORKING authority. ADAPTATION_LOG D01–D13; TIMELINE (TB = Yuan's birth) and RELATIONSHIPS rewritten; WORLD_STATE checkpoint moved to the eve of the wedding (registry E01–E10). OPEN rewritten (01, 03, 04, 05 and 07 resolved; 08–12 opened).
+- Tools: added `label_gate.py` (layer 11), `knowledge_check.py` (12) and `technique_ledger.py` (13); selftest grew to 45 mutations; `tools/config.json` filled (OC, state lines, ensemble, skills, locks). RULES gates 16–18. LESSONS K and L (24 rows; floor 143); check_sara now counts every lesson letter.
+- No chapter written or accepted. Waiting on OPEN-10 (first page) and OPEN-12 (POV).
+
+## 2026-12-01 — Lessons and tool suite (Sara, second pass)
+
+- The author asked for more tools and for the lessons from his long history to be built in. Studied (not copied) the Soul Land 3 handoff and checks, THE TWIN, Naagin 7 rulings, the Tianyu post-mortem, Fire Phoenix, and Sara's own self-file and operating profile.
+- Added `LESSONS.md` (lesson book A–J with origin and enforcement per row) and `PROBLEMS.md` (single problem/debt list).
+- Rewrote `tools/check.py` and `tools/index_chapters.py`; added `_common.py`, `config.json`, `state.py`, `sync_audit.py`, `lint_prose.py`, `voice_check.py`, `presence_audit.py`, `divergence_engine.py`, `world_tick.py`, `coverage_check.py`, `check_sara.py`, `brief.py`, `accept.py`, `run_all.py`, `selftest.py` (35 mutations), `floors.json`. Removed `test_check.py` (superseded by `selftest.py`).
+- RULES: gates 13 (cold read), 14 (presence), 15 (butterflies); §5 sync ritual; §6 chapter format; §7 layer map. Chapter 01 skeleton moved to the card format. WORLD_STATE gained a world registry; ADAPTATION_LOG a ledger table; OC.md a PLACED line; sync docs gained checkpoint markers; foundation/SARA.md rewritten with session ritual and a dated ledger.
+- The new suite failed the existing foundation first (missing owner lines, map gaps, no card, no markers, no ledgers) — fixed in the same pass. No chapter written or accepted.
+
+## 2026-12-01 — Foundation laid (Sara)
+
+- Created the project folder "Against the Gods — Project (Current)" in Drive.
+- Wrote the root hub set: README, OPEN, STORY, RULES, WRITING, CRAFT, CANON, STATUS, HISTORY, MANIFEST.sha256, AUDIT_2026-12-01.md.
+- Wrote `foundation/`: FOUNDATION, TIMELINE, WORLD_STATE, RELATIONSHIPS, ADAPTATION_MODULE, ADAPTATION_LOG, OC, SARA.
+- Wrote `canon/`: RESEARCH, facts.json, CANON_AUDIT_2026-12-01.md, SCENE_COVERAGE_001.md (template).
+- Wrote `tools/`: check.py, seal.py, index_chapters.py, test_check.py.
+- Wrote `chapters/Chapter_01.md` skeleton.
+- Decisions inherited from the house system (THE TWIN / engine): canon-is-floor, witness grading, the 12-gate, the pass workflow, L-01…L-10, never-average, counts-printed-not-written. Adapted to *Ni Tian Xie Shen*.
+- **Awaiting author:** OC brief (OPEN-01), source hierarchy ruling (OPEN-02), calendar (OPEN-03), first divergence point (OPEN-04), OC ceiling (OPEN-05), GitHub/visibility (OPEN-06), first-arc scope (OPEN-07).
