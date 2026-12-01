@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-01 — Yuan's personality and philosophy restored in Chapters 03–04 (Sara, thirty-sixth pass)
+
+- **The author:** "Yuan personality completely almost eraced, go check his personality and philosophis."
+- **Checked:** archive files 01 §10, 09 (whole), 12 §6, 21, cs/37 §3, downloaded fresh from "Hmm " to /tmp; accepted Ch.01 (the Xia gate) as the voice baseline; Ch.03–04 read in full.
+- **Found:** OC.md had the voice law but not his philosophy. Ch.03–04 made him a listener and an order-taker, with stock threats.
+- **Ch.03:** waves at the sour voice; calls out Young Master Yuwen on the bank; teases Yuanba; wants to know what Qingyue really is; answers Situ Xuan; in the bridal chamber he reads her strength and says "Get used to it" instead of being explained to. A duplicate Qingyue paragraph about Che was removed.
+- **Ch.04:** he guesses Frozen Cloud Asgard and her high True Profound realm; "numbers change; mine changes tonight"; his threats to Xiao Yang and the cousin are in his own cheerful voice; the circulation is his idea ("impossible only means nobody has done it yet"); he decides, rather than obeys, during the clash and at the intruder; "Again tonight… they'll learn faster"; "Thank you, wife".
+- **Rules and tools:** OC.md Philosophy section and personality table; WRITING §10; lint PERSONALITY (FAIL on a draft footer without a PERSONALITY TEST); a selftest mutation (63). L37.
+
 ## 2026-12-01 — No forced peace: Chapters 03–04 given their costs (Sara, thirty-fifth pass)
 
 - **The author:** "One thing serious mistake you trying or forceing actually things to peaceful or healthy or balance… one of biggest serious problem."

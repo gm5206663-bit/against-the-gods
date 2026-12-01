@@ -70,6 +70,27 @@ His natural talents (cultivation, sword, Metal and Space, weapon resonance, Fire
 - Nothing is absolute: no absolute immunity, and no limit he can never pass.
 - Lint locks check the wording (`tools/config.json` → `locks`, "ceiling" entries).
 
+## Philosophy (USER: archive files 01 §10, 09 §1, 12 §6, 37 §3; W-45)
+
+These are his beliefs. They decide what he does when a scene gives him a choice, and every chapter shows at least one of them working.
+
+1. **Stronger than yesterday.** He wants to grow stronger every day and surpass his previous self. No state is final or perfect, and the moment he reaches a level he is already looking at the next one.
+2. **"Impossible" is someone else's opinion.** He does not accept that something cannot be done just because others, books or masters declare it. He does not limit himself because a thing looks impossible.
+3. **Desire, not labels.** He follows what he genuinely wants, not the labels of good and evil. He does things because he wants them, not because they are righteous, and he does not explain himself in moral terms.
+4. **He never drops a desire.** He may change the method; he never gives up the want.
+5. **The whole range of feeling.** He can be kind, cruel, selfish, compassionate, affectionate, proud, jealous, possessive, envious, angry, resentful, insecure or protective when his character and the moment support it. The archive's warning: do not sanitise him into gentle benevolence, and do not reduce him to a ruthless power-seeker.
+
+**Personality on the page** (what "erased" looked like in Ch.03–04 before W-45, and what replaces it):
+
+| Trait | Erased (my error) | On the page |
+|---|---|---|
+| Playful | He only listens, or only threatens | He teases, grins, waves at the man who insulted him, jokes in the middle of danger, and is playful with Qingyue |
+| Strong-willed | Qingyue gives the orders and he obeys | He decides; when he holds back, it is his choice, stated in his own thought |
+| Intelligent | Others explain things to him | He works things out first: her sect, her realm, the mule, the footsteps |
+| Bold | He keeps his face pleasant and his eyes on the road | He calls out the rival who swore to stop the wedding; he says what he wants out loud |
+| Free-spirited | Custom and opinion steer him | He ignores both when he wants to, and enjoys it |
+| Cruelty | A generic avenger's threat ("I'll find you") | His own voice: smiling, cheerful, clever, and still frightening |
+
 ## Voice law
 
 **Playful, bold, quick, free-spirited, and fixed on what he wants.** He talks like someone who has already decided and is enjoying the conversation anyway. He teases, presses and answers directly. He wants to be stronger than yesterday's self and treats "impossible" as someone else's opinion. Under the play he has real heat: possessive about Qingyue, plainly in love with her, openly drawn to her strength. With Xiao Lie and Lingxi he is warm and unceremonious. With elders who sneer he gets cheeky first and cold second.

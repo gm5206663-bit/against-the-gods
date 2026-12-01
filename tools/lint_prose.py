@@ -36,6 +36,9 @@ NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
                stays unresolved
+  PERSONALITY  a draft footer without a 'PERSONALITY TEST:' line — FAIL (WARN on
+               an accepted chapter): where do his traits and philosophy show?
+               (W-45; WRITING §10; foundation/OC.md Philosophy)
   HARMONY      peace/calm/balance/harmony/settled/steady/gentle/reconcile words
                per 1000 words over style.harmony_per_1000 (default 3.0) — WARN:
                read each one; is a conflict being smoothed over?
@@ -152,6 +155,9 @@ def run():
             rep.warn(f"{tag} SUPERNATURAL: {prof:.1f} Profound terms per 1000 words (canon runs 1.6–9.5) — show the cultivation world (W-43, WRITING §8)")
         if "COST TEST:" not in ch.footer:
             msg = f"{tag} COST: the footer has no 'COST TEST:' line — what did the conflicts cost, what stays open? (W-44, WRITING §9)"
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        if "PERSONALITY TEST:" not in ch.footer:
+            msg = f"{tag} PERSONALITY: the footer has no 'PERSONALITY TEST:' line — where do his traits and philosophy show? (W-45, WRITING §10)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):

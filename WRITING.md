@@ -155,3 +155,18 @@ The author: "One thing serious mistake you trying or forceing actually things to
 **Footer:** every draft carries `COST TEST:` after the SPECTATOR TEST: what this chapter's conflicts cost, and what stays open. `tools/lint_prose.py` FAILs a draft without it (WARN on an accepted chapter) and WARNs when peace/calm/balance words go over 3.0 per 1000.
 
 **Not changed by this rule:** the archive's separation of the four marriage matters (file 39) and MARRIAGE's "Harmonise breath" step. Those describe a method; this rule is about what that method costs on the page.
+
+## 10 · His personality survives every pass (USER, W-45)
+
+The author: "Yuan personality completely almost eraced, go check his personality and philosophis." Two fixes in a row did it. The canon-style pass (W-43) cut his inner voice along with the similes. The no-forced-peace pass (W-44) gave him a generic avenger's threats. Through both, Qingyue ran every scene while he listened and obeyed.
+
+**Rules:**
+1. **Read `foundation/OC.md` (Philosophy, Voice law, the personality table) before every draft and every revision.** A rule from another pass never overrides who he is.
+2. **He drives his scenes.** In a scene with him in it, he makes at least one choice that changes what happens, and the choice is his, not an order he follows.
+3. **His inner voice is on the page,** in italics, in his own words: cheeky, wanting, calculating. Not only observations of other people.
+4. **At least one philosophy line works in every chapter** through action or speech (stronger than yesterday; "impossible" is an opinion; desire, not labels; he never drops a desire).
+5. **Anger and cruelty use his voice:** a grin, a joke with an edge, a clever trap. A plain threat is a last resort.
+6. **Other characters do not explain him to himself.** Cut any speech where someone lists what he did and felt.
+
+**Footer:** every draft carries `PERSONALITY TEST:` after the COST TEST, naming where his traits and his philosophy show. `tools/lint_prose.py` FAILs a draft without it (WARN on an accepted chapter).
+
