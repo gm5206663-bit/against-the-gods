@@ -4,6 +4,10 @@
 
 ---
 
+## 2026-12-01 — Sync timing set (Sara, twelfth pass)
+
+- **The author:** Drive and GitHub wait until Chapter 10; then sync and push together (OPEN-06). He asked for OPEN-13 and OPEN-15 to be explained.
+
 ## 2026-12-01 — OPEN-14 answered (Sara, eleventh pass)
 
 - **The author:** the city knows Yuan's realm; "you should not ask this." O030 (USER); OPEN-14 resolved; Chapter 02 unblocked. Chapter 01 names his realm once, in Xiao Che's memory. WORLD_STATE's stale line about the withdrawn warning fixed. Lesson L17.

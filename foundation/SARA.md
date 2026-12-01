@@ -124,3 +124,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — eleventh pass: a question I should not have asked
 
 - **The author:** yes, the city knows Yuan's realm, "this is natural thing, you should not ask this." A True Profound prodigy is known in his own small city; it followed from what he had already approved. Recorded as O030; lesson L17: decide what is natural, ask only real choices.
+
+### 2026-12-01 — twelfth pass: sync at Chapter 10
+
+- **The author:** Drive and GitHub wait until Chapter 10, then both together (OPEN-06). Explained OPEN-13 and OPEN-15 to him in plain terms.
