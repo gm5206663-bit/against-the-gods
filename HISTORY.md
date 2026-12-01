@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-01 — Everything re-checked against the author's archive (Sara, thirty-second pass)
+
+- **The author:** "Sara please understand everything completely properly every single thing properly… check and understand every single thing."
+- Re-read the author's own archive (v1.7 project pack, the v1.7 current-story pack, files 38–40; kept in /tmp only) against the project.
+- **The big miss:** archive 38 §9's combat assessment protocol, 29 §9's ban on realm-gap verdicts, and 40's withdrawal of exact Spirit/Earth equivalences. My W-39/W-40 tables broke all three. `CHARACTER_STATS.md` §5 is rebuilt on the ten axes with a demonstrated-results ledger. POWER_MAP follows it. TALENT §4.4/§5.4/§9.1 lose their realm-verdict wording. `coherence_check.py` VERDICT added.
+- **Chapters (drafts):**
+  - Ch.03: Yuan learned of his blood from his mother, not from Xiao Lie, who does not know the bloodline (archive 33 §3, S-02).
+  - Ch.04: the Frozen Cloud rule now matches canon Ch.7 and Ch.32 (never forbidden; she is the first allowed in several hundred years). Chu Yueli is "one of the Frozen Cloud Seven Fairies" (Ch.31), not a "palace elder".
+- Confirmed as matching the archive: three foundations, the tribulation schedule, the thirty-channel threshold, 54 sheaths, three Sword Souls, Hengliu without consciousness, the paired circulation and the four separate matters, the True 3→4→5→6 schedule, the knowledge ledger, Yuanba's road. POWER_MAP's never-list wording on needles is fixed (D08 allows needles in Yuan's own method). L32 rewritten; L33.
+
 ## 2026-12-01 — Yuan's battle power corrected (Sara, thirty-first pass)
 
 - **The author:** "are you serious even close to serious". No, it was not. The W-39 estimate left out the Adaptation Talent, Absolute Sword Comprehension, the Innate Sword Heart and Body as the Blade, and it ranked him below Yun Che. It is rebuilt from his foundations in `CHARACTER_STATS.md` §5: at True 4 he wins up to Spirit 3, wins Spirit 4–6 conditionally, and survives Spirit 7–9; Xiao Lie and Earth stay above him. L32.

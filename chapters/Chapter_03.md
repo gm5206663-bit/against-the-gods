@@ -82,7 +82,7 @@ The crowd shrieked and broke. Hong had his saber half out.
 
 Yuan put the white horse across the beast's path.
 
-Hengliu was on the wall at home, where he had promised the steward it would stay. He did not reach for a weapon. He knew what lived in his blood. His mother had told him before he was old enough to understand, and Grandfather had told him again when he was. In the hills behind the city he had practised letting it out, a little at a time, where nobody but the beasts could feel it. He looked at the zhengtu, gathered the old heat into one narrow line, and let it rise.
+Hengliu was on the wall at home, where he had promised the steward it would stay. He did not reach for a weapon. He knew what lived in his blood. His mother had told him, in the years before the ravine, and he had spent the years since finding out what it meant. In the hills behind the city he had practised letting it out, a little at a time, where nobody but the beasts could feel it. He looked at the zhengtu, gathered the old heat into one narrow line, and let it rise.
 
 The beast came within ten paces and stopped as if it had run into a wall.
 

@@ -60,45 +60,43 @@ Twelve years have passed since the ravine; their present realms are not set unti
 | Hengliu | restored; no consciousness | the same |
 | Talent tier | 1 | 1 |
 
-## 5 · Yuan's battle power (separate from his realm)
+## 5 · Yuan's battle power (assessed by the author's protocol)
 
-Label: WORKING (OPEN-18; Sara decides, the author may overrule). Realm and combat strength are separate (TECHNIQUES rule 4).
+**Source and rule:** the author's archive, file 38 §9 (the combat assessment protocol) and file 29 §9, with file 40 item 3.
+- Give separate conclusions on ten axes.
+- **Do not compress them into one invented "combat level".**
+- Do not use realm difference as an automatic victory or defeat verdict.
+- Do not claim immunity or automatic victory, and do not nerf the foundations.
+- The scene's demonstrated causes decide the outcome.
 
-**Correction (W-40).** The first version of this section (W-39) built upward from his realm and measured him against Yun Che's toolkit. It left out his own foundations: the Adaptation Talent, Absolute Sword Comprehension, the Innate Sword Heart and Body as the Blade. It also called him "a little below Yun Che", which breaks W-23 (the most talented) and "do not self-limit powers". This version starts from what he is.
+File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equivalences as unsupported precision. Sara's W-39 and W-40 tables repeated that error. They are withdrawn here (L32).
 
-### 5.1 What fights for him
+### 5.1 The ten conclusions (now: True 4, dawn after the wedding night)
 
-| Foundation | In a fight | Owner |
-|---|---|---|
-| **Adaptation Talent** | His first answer is already good. Then every exchange teaches him: the same palm twice finds him half a step aside; a style he has faced grows weaker against him the longer it runs; pressure from a realm above crushes, he endures it, and it grows lighter within the fight. **He is strongest at the end of a fight, never the start.** | `TALENT.md` §4.4, §5.1 |
-| **Absolute Sword Comprehension** | He sees a sword technique's flaw after one sight. Against any swordsman he is effectively a realm higher. | `NATURAL_TALENTS.md` (O039) |
-| **Innate Sword Heart** | An enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Most cross-realm fights are won by that suppression; it does not work on him. | `NATURAL_TALENTS.md` (O039) |
-| **Body as the Blade** | His Profound Energy cuts. Unarmed is not weak: a bare hand carries a Sword Qi edge. | `NATURAL_TALENTS.md` (O039) |
-| 54 open entrances (sword sheaths) | Profound Strength far beyond his level, in depth and in recovery; the same count as canon's Evil God veins | `OC.md`, `BODIES` |
-| Sword Intent at sixteen and Sword Mind | pressure on the skin of everyone near; Intent is rare below Spirit | `SWORD_PATH.md` |
-| Returning Current and Five Returns, One Severing | strongest against heavy, committed attackers, which describes most stronger cultivators who think him small | `SWORD_PATH.md` |
-| 3 Sword Souls (Myriad Swords Return to Origin) | his own technique, initial stage | `SWORD_PATH.md` |
-| Pure Scarlet Flame True Dragon blood | seven manifestations; dragon presence (beasts, weaker wills); fire immunity; heat | `DRAGONS`, `TECHNIQUES.md` |
-| Hengliu | high-grade Spirit artifact, made for his father's art | `SWORD_PATH.md` |
+| # | Axis | Conclusion | Shown so far |
+|---|---|---|---|
+| 1 | Profound Realm | **True Profound 4**, not yet settled; True 5 in week 2, True 6 at month-end (O017). A strong feat never promotes his realm | Ch.04 breakthrough |
+| 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by three Sword Tribulations and carried by complete True Dragon blood. Not yet tested on the page | — |
+| 3 | Body with blood and Profound Energy | 54 permanently open entrances give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
+| 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (initial), and quick, clean recovery. Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |
+| 5 | Fire power and resistance | broad fire resistance; yang heat that can burn off wine and heat a cup; seven dragon manifestations at initial mastery. Their strength is measured by the scene, never by a rank label (archive 38 §6) | Ch.02–04 heat; Ch.04 wine, cup |
+| 6 | Dragon Aura and suppression | presses weaker beasts and weaker wills, and he can aim it, though a crowded street still feels the edge. Never mind control | Ch.03 zhengtu |
+| 7 | Sword | Returning Current art; Five Returning Forms; Five Returns, One Severing against an opponent who gives line and commitment; strong Sword Intent and a stable, developing Sword Mind; three Sword Souls (initial Myriad Swords). Absolute Sword Comprehension: he sees a witnessed sword technique's flaw at once, though executing and mastering it are separate steps. Innate Sword Heart: an enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Body as the Blade: his Profound Energy cuts, even bare-handed | Ch.03 lantern cut in four (told) |
+| 8 | Hengliu | high-grade Spirit Profound Artifact, restored, made for his father's art, without consciousness. The grade is the sword's, not his skill's | on the wall (Ch.03–04) |
+| 9 | Adaptation Talent in the encounter | the same attack twice finds him already moving; a style he has met loses ground the longer it runs; pressure he endures grows lighter within the fight. One overwhelming blow gives it nothing to work on | Ch.04, her current made his own |
+| 10 | The opponent | realm, art, artifact, experience, ground, numbers, intent to kill or not. **Decided per scene** | — |
 
-### 5.2 Where that puts him at True 4 (now)
+### 5.2 Writing a fight
 
-| Opponent | Result |
-|---|---|
-| Anyone in the True realm, Situ Nan (True 10) included | he wins, with or without a sword |
-| Spirit 1–3 | he wins with his full strength |
-| Spirit 4–6 | he wins if the fight runs long or the opponent is a swordsman or a committed attacker; otherwise it is even. Against a sword cultivator, Spirit 6 is winnable |
-| Spirit 7–9 | he survives, holds and gets away; a win would need a long fight and a cost |
-| Xiao Lie (Spirit 10 peak) | Xiao Lie wins |
-| Earth and above | the first strike can kill him before the Talent has time (`TALENT.md` §5.4) |
-| Qingyue (True 10, Nine Profound Exquisite Body, Frozen Cloud) | genuinely open. In Ch.04 he says "today I would [lose]" because he has never seen her full strength and will not use killing force on her |
+- The only general statement the protocol allows is file 29 §9's: **he is markedly more dangerous than an ordinary practitioner whose only advantage is the same realm.**
+- No rule says a Spirit or Earth opponent must defeat him, and no rule says he must defeat them.
+- A fight is written from the actual people, techniques, intent and circumstances, and from how his whole existence responds.
+- After a fight, record what was **demonstrated** (axis, opponent, result, cost) in this section. Comparisons may then be made from those demonstrations, always as a combat-effect comparison and never as his rank.
 
-**Canon yardstick:** Yun Che, with the Evil God veins, Dragon God bone and Overlord sword, fought about Spirit 2–5 at True 4 (Ch.153, 207; fandom cultivation table). Canon's normal genius limit is three levels below Earth (Ling Yuefeng, Ch.207). Yuan's ceiling now sits at the top of Yun Che's range, by a different road.
+### 5.3 Demonstrated results ledger
 
-**At True 6 (when she leaves):** Spirit 6–7 is winnable; Spirit 10 is survivable; Earth is still hopeless.
-
-**Costs:**
-- A full fight drains his Profound Strength for days.
-- Adaptation needs exchanges; one overwhelming blow gives it none.
-- A dragon manifestation is visible (S-02).
-- The Severing needs room to read one opponent.
+| Chapter | Opponent or test | What was shown | Cost |
+|---|---|---|---|
+| (before the story) | a lantern at the canal, told by the crowd (Ch.03) | cut into four before it touched the water | — |
+| 03 | a maddened zhengtu | aimed dragon presence; the beast stops, bows and backs away; the street feels the edge of it | none |
+| 04 | wine, a cup | dragon yang burns two jars of wine to nothing; a cup steams in Xiao Yang's hand | none |

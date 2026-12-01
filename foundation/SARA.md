@@ -196,3 +196,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — twenty-ninth pass: powers, understood
 
 - **The author:** understand Yuan's powers, everyone's, and everything to this point. Every power record re-read against Chapters 01–04; `POWER_MAP.md` written; Ch.03–04 drafts corrected (Talent named, Hengliu ring, accidental dragon presence, Space sense, Yuan's voice); TALENT §9, NATURAL_TALENTS §3.3, TECHNIQUES, CHARACTER_STATS, KNOWLEDGE S-07 brought level; coherence LEVEL check; L31.
+
+### 2026-12-01 — thirtieth to thirty-second passes: battle power, and the archive again
+
+- **The author** asked for Yuan's battle power, doubted the answer, then asked Sara to understand every single thing. The archive held his protocol (38 §9, 29 §9, 40). `CHARACTER_STATS.md` §5 rebuilt on it; VERDICT gate; Ch.03–04 canon and knowledge fixes; L32–L33.

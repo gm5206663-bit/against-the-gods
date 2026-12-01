@@ -140,7 +140,7 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 | A clean cut | healed by morning | healed in hours | closed in moments | barely matters |
 | A sword form seen once | copied by evening, unsteady in a real fight | copied within the hour, steady in practice | copied as it ends; its intent understood | its principle understood; he makes his own version |
 | A poison he has survived | warning and slow tolerance | quick tolerance | it can no longer harm him at that strength | resistance carries to poisons of the same nature |
-| Pressure from one realm higher | crushing; he endures it and learns | heavy, then bearable in the same fight | an obstacle | a contest of laws |
+| Pressure from one realm higher | heavy; he endures it and learns from it inside the same fight | bearable within the fight | an obstacle | a contest of laws |
 | Settling after a breakthrough | days | a day | hours | as he rises |
 
 ---
@@ -168,7 +168,7 @@ Major improvement takes resources. After a breakthrough he is hungry. After a Sw
 
 | Limit | Why |
 |---|---|
-| A cultivator far above him can kill him with the first strike | There is no time to adapt |
+| A single overwhelming blow gives the Talent no exchange to learn from | Adaptation works through what he meets; one blow he cannot meet ends the meeting. Whether a given opponent can land it is decided by the scene (who, what art, what ground), never by the realm gap alone (archive 29 §9, 38 §9) |
 | An unknown poison, a hidden art or a soul attack can reach him | He has not met it yet |
 | A seal blocks part of him | The Talent keeps working through every part that is still free |
 | Without resources, improvement slows | Change is paid for in Profound Strength, food, rest and medicine |
@@ -236,7 +236,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed |
-| Firmness | Low against far stronger cultivators |
+| Firmness | untested against far stronger cultivators; to be shown in scenes, not assumed |
 | Next stage | Spirit Profound and the fourth Sword Tribulation → Tier 2 |
 
 ### 9.2 Gains

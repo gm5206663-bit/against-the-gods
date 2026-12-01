@@ -123,6 +123,21 @@ def run():
                     f"but STATUS puts Yuan at {ls.group(1)} Profound {ls.group(2)}; update TALENT.md §9")
         elif lt and ls:
             rep.ok(f"LEVEL: TALENT.md and STATUS agree on {ls.group(1)} Profound {ls.group(2)}")
+
+    # VERDICT (W-41; the author's archive 38 §9, 29 §9, 40 item 3): Yuan's power is never compressed
+    # into a realm-equivalent "combat level" or a realm-gap verdict in a living design file
+    _r = r"(?:Spirit|Earth|Sky|Emperor)(?: Profound)? \(?\d"
+    _v = r"\b(?:wins?|win against|beats?|loses?|survives?|outclass\w*|fights? (?:like|at)|equal to|on par with)\b"
+    verdict = re.compile(rf"(?i){_v}[^.\n]{{0,40}}{_r}|{_r}[^.\n]{{0,40}}{_v}")
+    vbad = 0
+    for rel in ("foundation/CHARACTER_STATS.md", "foundation/POWER_MAP.md", "foundation/TALENT.md",
+                "foundation/OC.md", "foundation/NATURAL_TALENTS.md", "foundation/TECHNIQUES.md", "foundation/SWORD_PATH.md"):
+        for n, line in enumerate((C.read(rel) or "").splitlines(), 1):
+            if verdict.search(line) and "Yuanba" not in line and "Yun Che" not in line:
+                rep.bad(f"VERDICT: {rel}:{n} gives a realm-equivalent combat verdict; use the ten-axis protocol (CHARACTER_STATS §5): '{line.strip()[:80]}'")
+                vbad += 1
+    if not vbad:
+        rep.ok("VERDICT: no living design file compresses Yuan's power into a realm-equivalent verdict")
     return rep
 
 

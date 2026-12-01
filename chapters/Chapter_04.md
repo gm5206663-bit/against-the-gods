@@ -46,7 +46,7 @@ Nobody in Floating Cloud City cultivated ice. Yuan had known that since he was s
 
 "Frozen Cloud…" He stopped. He had heard it once, from Grandfather, in a list said the way other men listed mountains. Heavenly Sword Villa. Frozen Cloud Asgard. The Xiao Sect. Burning Heaven Clan. "Frozen Cloud Asgard."
 
-"My master is a palace elder. She found me when I was twelve. I've been her disciple since." Qingyue's voice was even, but she was watching his face very closely. "In this city, the only person who knows is my father. Now you are the second." She paused. "You should have been the first. I'm sorry for the three years."
+"My master is one of the Frozen Cloud Seven Fairies. She found me when I was twelve. I've been her disciple since." Qingyue's voice was even, but she was watching his face very closely. "In this city, the only person who knows is my father. Now you are the second." She paused. "You should have been the first. I'm sorry for the three years."
 
 He looked at her for a long moment.
 
@@ -94,7 +94,7 @@ He did the sum. Seven levels. Then he began to laugh, delighted, the way he laug
 
 The corner of her mouth moved again. Then her face went grave.
 
-"There's a rule. You need to hear it from me." She folded her hands. "Frozen Cloud takes only women. Its first teaching is that the heart must be like a frozen cloud. Its disciples stay untouched while they cultivate; the arts need it. No disciple has married in several hundred years. The Palace Mistress let me, because she would rather bend a rule than lose me. The condition is that I stay as I am until my arts are complete. That will be years, and I'll be grown." Her eyes held his. "When that day comes, there are things I can give you, and things you can give me, that can only be given once. Not before."
+"There's a rule. You need to hear it from me." She folded her hands. "Frozen Cloud takes only women. Its first teaching is that the heart must be like a frozen cloud. Its disciples stay untouched while they cultivate; the arts need it. The sect has never forbidden marriage. Even so, I am the first disciple in several hundred years the Palace Mistress has allowed to marry, because she would rather allow it than lose me. The condition is that I stay as I am until my arts are complete. That will be years, and I'll be grown." Her eyes held his. "When that day comes, there are things I can give you, and things you can give me, that can only be given once. Not before."
 
 He answered at once.
 
