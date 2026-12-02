@@ -31,7 +31,7 @@ Status: **designed** = ruled or approved (or WORKING, for any design newer than 
 | T3 | ~6 / ~9 / ~13 | Elementary, Nascent and True established; Sword Tribulations 1–3 | USER (rule; ages approved) | O004, O017 | designed |
 | T4 | 12 | Qingyue joins Frozen Cloud under Chu Yueli but stays in the city | CANON (provisional) | C020 | designed |
 | T5 | ~14 | Xiao Lie takes Yuan to the smith; Hengliu restored | USER (approved) | O016, O020 | designed |
-| T6 | ~15 | Gu Yunting first meets Yuan | USER (approved) | O020 | designed |
+| T6 | ~15 | Gu Yunting first meets Yuan; Ling Yuefeng comes and takes him as his own disciple | USER | O020, O053 | designed |
 | T7 | by 16 | All 54 of Yuan's entrances permanently open | USER | O009 | designed |
 | **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER + CANON | O011, O018, C019, C029, D04–D06, O027, O028 | **written: Chapters 01–02** (Ch.1–3, split W-31; accepted W-33); **drafted: Chapter 03** (Ch.4–6: road, ceremony, bridal chamber; W-36) |
 | T9 | 16 | Wedding night: affectionate, non-explicit; first paired circulation; True 3 → 4 | USER | O017, O022 | **drafted: Chapters 03–04** (begins under her two fingers; True 4 at dawn, Chapter 04) |

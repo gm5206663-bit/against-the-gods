@@ -35,8 +35,21 @@ Read by `tools/technique_ledger.py`. Every cell must be filled; `—` is allowed
 | Scarlet Flame Sword | dragon flame joined with sword and Sword Intent | bloodline + sword integration | USER (approved) | no canon grade stated | initial | Hengliu carrying dragon flame | Fire energy; Sword Intent; Hengliu | rises with both sword mastery and the bloodline | O023 |
 | Space affinity | natural talent (constitution-born) | Nine-Tribulation Sword Heart Body | USER | no canon grade stated | minor (inborn, active; grows with use) | knows where everyone around him stands and how far, to the pace; cuts land at the distance meant | none at sixteen; grows with use | Space Intent, then its law; far end is Myriad Swords' spatial cut | O004, O010; NATURAL_TALENTS.md §2.3 |
 | Comprehension | natural talent (inborn) | born with him | USER (approved) | no canon grade stated | great (inborn, high) | watches a form once and finds its weak step; explaining is harder than doing | attention | grasping Intent, then laws, then the Great Dao | NATURAL_TALENTS.md §2.7 |
-| Hengliu Sword (衡流剑) | Profound Artifact (personal sword) | Jiang Yancheng's, by a renowned Villa smith | USER (sword; name approved) | high-grade Spirit Profound Artifact (restored) | weapon: his skill is recorded in the sword arts | muted silver-grey blade; full original performance; no spiritual consciousness yet | a bladed-weapon cultivator; repair and refinement | gradual inner awakening toward immature consciousness; no sealed dragon soul or divine legacy | O014, O016 |
-| Adapted Yin-Yang Harmonizing Circulation | paired cultivation method (non-sexual) | AU method for Yuan and Qingyue; not canon's Yin Yang Combination Art | USER (approved) | no canon grade stated | initial to minor (first month) | deliberate paired circulation gave the True 3→4 step on the wedding night | both partners present; Fire–Ice resonance | long-distance limits; deepens with both their realms | O022, O017 |
+| Hengliu Sword (衡流剑) | Profound Artifact (personal sword) | Jiang Yancheng's, by a renowned Villa smith | USER (sword; name approved) | high-grade Spirit Profound Artifact (restored) | weapon: his skill is recorded in the sword arts | muted silver-grey blade; full original performance; part of him, joined to his body and sword path; carries tribulation thunder; breaking it costs him heavily (O052); no spiritual consciousness yet | a bladed-weapon cultivator; repair and refinement | gradual inner awakening toward immature consciousness; the thunder deepens with each Sword Tribulation; no sealed dragon soul or divine legacy | O014, O016, O052 |
+| Adapted Yin-Yang Harmonizing Circulation | paired cultivation method (non-sexual) | AU method for Yuan and Qingyue; not canon's Yin Yang Combination Art | USER (approved) | no canon grade stated | initial to minor (first month) | deliberate paired circulation gave the True 3→4 step on the wedding night | both partners present; Fire–Ice resonance | long-distance limits; deepens with both their realms and never stands still: the Talent keeps it growing, with no fixed ceiling (O051) | O022, O017, O051 |
+
+## Ahead: the Villa's arts (canon; not yet learned)
+
+He is Ling Yuefeng's personal disciple (O053) and will learn these after the formal ceremony. Canon detail and anchors: `canon/study/HEAVENLY_SWORD_VILLA.md` §3 (C039). Each gets a full ledger row above, with mastery `unpractised`, before it is named in his hands on the page (rule 1).
+
+| Art | Canon | For Yuan |
+|---|---|---|
+| Heaven's Might Sword Art (天威剑诀) | the Villa's core art, from the Mighty Heavenly Sword Region (Ch.602) | his master's art; with absolute comprehension he sees its principle on sight and still pays in practice for execution |
+| Heaven's Might Absolute Sword (seven forms) | Sun Pierce strongest, Moon Break fastest, Universe, Final Form Radiant Sky (Ch.230, 232, 237) | learned as the Master's disciple |
+| Heaven's Might Sword Formation: Heavenly Star Frenzy | hundreds of sword auras at once (Ch.229, 238) | Myriad Swords already releases Sword Souls from his sheaths; how the two meet is open |
+| Extreme Lightning | the instantaneous thunder finisher (Ch.229, 237) | Hengliu carries tribulation thunder (O052): a natural fit, no fixed outcome |
+| Sword Spirit Doppelganger | perfect comprehension of sword intent at a realm's pinnacle (Ch.238) | Ling Yun's mark; open |
+| Yuan Yang Combination | the Celestial Yuan and Yang swords together (Ch.229–230) | not his: those swords stay with their owners |
 
 ## Not Yuan's (do not hand them to him)
 

@@ -21,6 +21,7 @@
 | Xiao Yang | 19, Elementary 9, the Second Elder's youngest grandson; Yulong's shadow; put the powder in (C029) | Yulong's favour | deferential to Yulong, contemptuous of Xiao Che; quick with schemes when frightened (read Ch.3) | the porridge, from the other side | C029, O018 | CANON + USER |
 | Xiao Kuangyun | of the Xiao Sect; predatory interest in Qingyue (C021) | *to read* (Ch.14–31) | *to read* | the Ch.31 pressure | C021, D07, D13 | CANON |
 | Xiao Yunhai | of the Xiao Clan elders (E01) | the branch's face before the Xiao Sect | *to read* | clan rulings | E01 | CANON |
+| Ling Yuefeng | Villa Master, Emperor Profound; Yuan's master (O053) | his disciple's growth; Chu Yuechan in his past; a wife who hates Frozen Cloud | *Sara designs at first appearance, from Ch.202* | the Villa | O053 | USER |
 | Gu Yunting | Heavenly Sword Villa; met Yuan at about fifteen (O020) | his sword talent, and recruiting him (E08) | *Sara designs at first appearance* | the Villa's offer | O020 | USER |
 
 ## 2 · Off the page in arc 1

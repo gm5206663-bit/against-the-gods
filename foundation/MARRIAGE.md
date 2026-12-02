@@ -72,7 +72,7 @@ The Veins are not a realm. Days 5–7 she feels the new speed and smoothness; sh
 | wedding | True 3 | True 10 (presents Elementary 10) |
 | wedding night | **True 4** | settling |
 | days 2–4 | gives the treatment | 54 open |
-| days 5–7 | stabilises True 4; sword practice with Gu Yunting | learning the new circulation |
+| days 5–7 | stabilises True 4; sword practice with Gu Yunting, on the Master's behalf | learning the new circulation |
 | week 2 | **True 5** through his own cultivation, the 54, the blood, the sword body, the paired sessions and first Villa instruction together | stabilising |
 | week 3 | Fire and Ice side by side in his circulation; Intent learns to carry both without fusing | her own training; **Spirit 1** before she leaves |
 | last night before she leaves (week 3) | **True 6** | |
@@ -101,4 +101,5 @@ Canon's whole record of dual cultivation (every case, the vital essences, the ca
 - Her agency first, in every scene.
 - No sexual content at sixteen; intensity of feeling is allowed. The full line, by age, is `ROMANCE.md` §2.
 - Track realm, entrances, Intent, Sword Mind, bloodline development, paired-circulation proficiency and Hengliu separately.
+- **What they do together grows, and never stands still** (the author, W-68 and W-69, O051). His foundations take more from each circulation than an ordinary partner's would; with the Adaptation Talent working in it, the circulation, the breath resonance and what grows from them keep developing. No fixed list of what they become: each scene that uses them shows them a step further than the last. Under eighteen this is circulation only (ROMANCE §2).
 - The Seed is intact when she leaves.

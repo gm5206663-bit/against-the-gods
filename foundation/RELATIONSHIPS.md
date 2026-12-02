@@ -23,6 +23,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Jiang Yuan | son of (dead) | Jiang Yancheng, Shen Ruyan | USER | O006 | He carries their deaths but does not live only for revenge. Some of the Shen are enemies; others are not |
 | Jiang Yuan | junior disciple at | Heavenly Sword Villa | USER (approved) | O020 | Recognised for his sword and his father's name; the Villa does not own his bloodline or marriage |
 | Jiang Yuan | first contact | Gu Yunting | USER (approved) | O020 | Met at ~15 |
+| Jiang Yuan | personal disciple of | Ling Yuefeng | USER | O053 | the Master took him personally at ~15 |
 | Shen Bloodline Steward faction | believes dead | Jiang Yuan | USER | O006, O015, S-03 | Forward arc |
 | Xia Qingyue | disciple of | Chu Yueli (Frozen Cloud) | CANON | C005, C012 | Chu protects her own disciple, does not become Yuan's patron, and is limited in the Xiao matter |
 | Xiao Che / Yun Che | brother-in-law of | Xia Qingyue | USER | D04 | **Never "Yun Che's wife" in this AU** |

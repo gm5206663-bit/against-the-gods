@@ -44,7 +44,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 - **Body as the Blade (USER, O039):** his Profound Energy cuts. A bare hand can carry a Sword Qi edge; with no sword at hand he condenses a temporary profound blade. Its sharpness is his realm, his Intent and his open entrances, nothing more.
 - **Absolute Sword Comprehension (USER, O039):** he sees a sword technique's flaw after witnessing it once. Four stages stay separate: *perception* (the flaw), *comprehension* (the principle and Intent), *execution* (the energy, body and inheritance to do it), *mastery* (practice). The body makes the first two fast; the last two still cost time.
 - **The childhood cost (archive 04 §8; O040):** until thirty entrances were open (about eight), his own Sword Qi cut his meridians, worst at each tribulation. Medicines eased it (Xiao Lie paid; Situ Yun supplied). So did Qingyue's cold hands. At the Third Tribulation (~13) she pressed Frozen Cloud ice into his meridians in secret.
-- **In a scene:** a sword taken up for the first time feels familiar in his hand. He sees an opening one beat sooner. Sword masters such as Gu Yunting see the talent before they see the realm.
+- **In a scene:** a sword taken up for the first time feels familiar in his hand. He sees an opening one beat sooner. Sword masters such as Gu Yunting and Ling Yuefeng see the talent before they see the realm.
 - **Grows into:** Sword Mind complete; Sword Intent rising toward Sword Domain and the laws of the sword; tribulations 4–9.
 
 ### 2.2a Innate Sword Heart (USER, O039)

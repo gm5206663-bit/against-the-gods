@@ -32,7 +32,8 @@
 - **Chu Yueli**: Frozen Cloud, Sky Profound 7 (C012).
 - **Jiang Yancheng**, **Shen Ruyan**: Yuan's dead parents (accepted working names).
 - **Xiao Yulong**, **Xiao Kuangyun**, **Xiao Yunhai**: the clan and sect pressure.
-- **Gu Yunting** (approved design, O020): Heavenly Sword Villa contact.
+- **Ling Yuefeng** (canon; the author, O053): Villa Master, Yuan's master, who took him personally.
+- **Gu Yunting** (approved design, O020): the Villa elder who found and tested him.
 - **Chu Yuechan**, **Jasmine**: canon figures for later arcs.
 
 OC names must not collide with canon names without a noted reason. Who says what, and when, is tracked per scene in `chapters/`.

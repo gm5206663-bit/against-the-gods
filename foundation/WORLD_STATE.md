@@ -40,7 +40,7 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 | E05 | Sky Poison Pearl / Yun Che's change | object | Sky Poison Pearl / Yun Che | Yun Che's own priorities | he acts on his own (retaliation, medicine) |
 | E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; Kuangyun wants Qingyue | the Ch.31-32 pressure |
 | E07 | The poison investigation | object | porridge / poison / Xiao Yang | the poisoners stay hidden | a trace surfaces (S-08) |
-| E08 | Heavenly Sword Villa | far | Heavenly Sword Villa / Gu Yunting | assess his sword talent and recruit him | a summons or a test |
+| E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting | bring the Master's disciple in after the marriage | the formal ceremony |
 | E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc) |
 | E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a faint inner response; no consciousness yet |
 

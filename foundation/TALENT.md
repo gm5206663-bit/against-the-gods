@@ -206,7 +206,7 @@ The three are separate foundations. Each one strengthens the others.
 | What the Talent does for it | — | Helps his meridians bear the Sword Qi; makes each tribulation's gains permanent | Helps his body carry the blood; strengthens the manifestations |
 | What it gives the Talent | — | Each tribulation strengthens the Talent | Each step of the bloodline's growth strengthens the Talent |
 
-**The best it can be for him (the author, W-68, O046).** The Talent does not only help him carry the body and the blood: it has shaped each foundation, and his veins, entrances and natural talents, into the best version possible *for him*, fitted to one another. So his 54 are stronger than another man's 54 (O047), and the whole stack makes him almost invincible at his own realm (O048). The full list is `CHARACTER_STATS.md` §6. In paired circulation it adapts to her current, which is part of why he takes more from it (O051).
+**The best it can be for him (the author, W-68, O046).** The Talent does not only help him carry the body and the blood: it has shaped each foundation, and his veins, entrances and natural talents, into the best version possible *for him*, fitted to one another. So his 54 are stronger than another man's 54 (O047), and the whole stack makes him almost invincible at his own realm (O048). The full list is `CHARACTER_STATS.md` §6. In paired circulation it adapts to her current, which is part of why he takes more from it (O051). And because the Talent keeps adapting, nothing it touches stands still (the author, W-69): the foundations, Hengliu's thunder (O052), the paired circulation and what grows from it all keep developing.
 
 | Tier | Sword Heart Body (O004) |
 |---|---|
@@ -222,7 +222,7 @@ The bloodline is True Dragon now. One future is fixed by the author: the Dragon-
 
 Nobody knows the Adaptation Talent by name, not even Yuan. He knows that he learns fast, heals clean, and that a sword feels right in his hand.
 
-Others see results. Xiao Lie knows the boy is unusual. Gu Yunting sees a rare sword talent. Qingyue, secretly at True Profound 10, measured his True Profound 3 with her two fingers on the wedding night (Chapter 03). Later, experts of the God Realm may guess that something in him adapts, but not what it is.
+Others see results. Xiao Lie knows the boy is unusual. Gu Yunting sees a rare sword talent; Ling Yuefeng saw enough to take him as his own disciple. Qingyue, secretly at True Profound 10, measured his True Profound 3 with her two fingers on the wedding night (Chapter 03). Later, experts of the God Realm may guess that something in him adapts, but not what it is.
 
 It is revealed only through results that pile up over many chapters. Each discovery goes in the chapter footer under `### Discoveries` (KNOWLEDGE S-01).
 

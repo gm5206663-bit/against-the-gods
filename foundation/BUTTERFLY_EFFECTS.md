@@ -51,6 +51,7 @@ Status: **carried** (shown on the page, chapter cited) · **owed** (must be show
 | B-23 | Xia Yuanba's nine-tenths (Ch.1930) | unchanged cost; whether Yuan's medicine or Talent ever sees it is open | Yuanba | kept | open |
 | B-24 | Yuan's Space affinity active (O033) | his sword can carry space from the start in small ways; observers of a sword exchange may see something they cannot name | sparring partners, Gu Yunting | new | owed (first visible use) |
 | B-25 | Yuan knows Qingyue's energy turns in nine (O038, S-12) | the secret that brings Ye Xinghan to Frozen Cloud (Ch.665) now has a second guardian who knows something is there | Qingyue, Frozen Cloud, whoever spies on her | standing | standing |
+| B-26 | Yuan is Ling Yuefeng's personal disciple (O053) and Qingyue's husband | the Villa Master's own disciple is married to Frozen Cloud: Ling Yuefeng's old heart for Chu Yuechan, Xuanyuan Yufeng's hatred of Frozen Cloud (Ch.235, 603) and Ling Yun's pride all meet one person. At the Ch.602–603 crisis the Master's disciple is Frozen Cloud's son-in-law, so canon's refusal is no longer simple | Ling Yuefeng, Xuanyuan Yufeng, Ling Yun, Ling Jie, Chu Yueli | new | standing |
 
 ## 3 · Removed for good (do not write)
 

@@ -238,6 +238,14 @@
   {
    "pattern": "(in|into|inside) her cave",
    "reason": "foundation/ROMANCE.md §2 — no sexual acts on the page, euphemism included (W-53–W-62)"
+  },
+  {
+   "pattern": "markedly more dangerous",
+   "reason": "undersells Yuan: at the same realm he is almost invincible (W-68, O048, CHARACTER_STATS §6, LESSONS L44)"
+  },
+  {
+   "pattern": "Gu Yunting[^.]{0,40}\\b(his|Yuan's) master|master,? Gu Yunting",
+   "reason": "Yuan's master is Ling Yuefeng (W-69, O053, LESSONS L45)"
   }
  ],
  "confession_patterns": [
@@ -313,7 +321,7 @@
   ],
   [
    "LESSONS.md",
-   "the newest lessons (L37–L44) are the mistakes most likely to repeat"
+   "the newest lessons (L37–L45) are the mistakes most likely to repeat"
   ]
  ],
  "state_probes": {

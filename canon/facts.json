@@ -420,6 +420,16 @@
    "owner": "canon/study/POWER_SYSTEM.md",
    "status": "canon",
    "note": "Ch.230, read in full at inkeast 2026-12-02 (W-68). Basis for O048 and O049."
+  },
+  {
+   "id": "C039",
+   "claim": "Heavenly Sword Villa: founded with the Blue Wind Empire (Ch.160); its founder came from the Mighty Heavenly Sword Region, and its core Heaven's Might Sword Art came from there (Ch.200, 602). Villa Master Ling Yuefeng reached Emperor Profound at 47 and is 51 at the tournament; sons Ling Yun (20) and Ling Jie (16) (Ch.200). Heaven's Might Absolute Sword has seven forms: Sun Pierce strongest, Moon Break fastest, Universe, Final Form Radiant Sky (Ch.230, 232, 237); Heavenly Star Frenzy (Ch.229); Extreme Lightning, a thunder sword (Ch.229, 237); Sword Spirit Doppelganger needs perfect comprehension of sword intent at a realm's pinnacle (Ch.238). Places: Sword Management Terrace (subdue a sword to take it, Ch.203), Sword Discourse Arena, the Ancestral Hall and Frozen Cloud's Jewel of Icy Song (Ch.602).",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/study/HEAVENLY_SWORD_VILLA.md",
+   "status": "canon",
+   "note": "Read in full at inkeast 2026-12-02 (W-69); Ling Wugou's hosting (Ch.204) not yet read."
   }
  ],
  "authored_facts": [
@@ -641,7 +651,7 @@
    "owner": "foundation/OC.md",
    "ruling": "author-delegated working design (archive file 30, 37); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": ""
+   "note": "Superseded in part by O053 (W-69): Yuan is Ling Yuefeng's personal disciple; the timing (formal entry after the marriage, moves after month one) stands."
   },
   {
    "id": "O021",
@@ -960,18 +970,18 @@
    "owner": "foundation/SWORD_PATH.md",
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
-   "note": "Connection is not consciousness: O014 stands (no consciousness yet; gradual awakening later)."
+   "note": "Connection is not consciousness: O014 stands (no consciousness yet; gradual awakening later). Deepened by O052 (W-69): it is part of him, not only attuned."
   },
   {
    "id": "O050",
-   "claim": "Yuan's techniques are of high quality (the Returning Current art and Five Forms, Myriad Swords, the dragon manifestations) and his master is strong (Gu Yunting, Sky Profound sword elder of the Villa; Xiao Lie laid the base).",
+   "claim": "Yuan's techniques are of high quality (the Returning Current art and Five Forms, Myriad Swords, the dragon manifestations, and now the Heaven's Might Sword Art) and his master is strong: Ling Yuefeng, Villa Master, Emperor Profound (O053). Xiao Lie laid the base; Gu Yunting found and tested him.",
    "authority": "USER",
    "grade": "verified",
    "status": "ours",
    "owner": "foundation/CHARACTER_STATS.md",
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
-   "note": "§6 row 6; grades stay 'no canon grade stated' (TECHNIQUES rule 2); quality shows in what they do."
+   "note": "§6 row 6; grades stay 'no canon grade stated' (TECHNIQUES rule 2); quality shows in what they do. Corrected 2026-12-02 (W-69): Sara had named Gu Yunting as the master without asking; the author named Ling Yuefeng."
   },
   {
    "id": "O051",
@@ -982,7 +992,29 @@
    "owner": "canon/study/DUAL_CULTIVATION.md",
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
-   "note": "Under eighteen: energy circulation only (ROMANCE §2); union waits for adulthood and stays off the page."
+   "note": "Under eighteen: energy circulation only (ROMANCE §2); union waits for adulthood and stays off the page. The author (W-69): no fixed list of developments; with the Adaptation Talent these things grow and do not stand still."
+  },
+  {
+   "id": "O052",
+   "claim": "Hengliu is part of Yuan, joined to his Sword Heart Body and his sword path; it is far deeper than a blood bond. If it breaks, he pays a very heavy price. It carries thunder power, and tribulation: the thunder of his Sword Tribulations.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/SWORD_PATH.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-69); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Deepens O049. Not consciousness: O014 stands. Sara's working detail (SWORD_PATH §2a, OPEN-18): at each Sword Tribulation the sword rang and took the thunder with him; Qiu Shouyi found thunder settled in the inner pattern when he restored it."
+  },
+  {
+   "id": "O053",
+   "claim": "Yuan's master is Ling Yuefeng, Villa Master of Heavenly Sword Villa, who accepted him personally, recognising his sword talent, his body and his sword.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "characters/VILLA.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-69); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Supersedes O020's 'formal junior sword disciple' and VILLA's 'not an heir of Ling Yuefeng'. Gu Yunting still finds and tests him (O020) and teaches on the Master's behalf. Knowledge: S-13."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

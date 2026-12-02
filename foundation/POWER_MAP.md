@@ -26,7 +26,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 | Sword | Returning Current art (minor); Five Returning Forms; Sword Intent since ~11; Sword Mind since ~15; Myriad Swords Return to Origin (initial, 3 Sword Souls, O010) | the lantern cut into four at the canal (Ch.03, told by the crowd) | `SWORD_PATH.md` |
 | **Twin Circulation** (Adapted Yin-Yang Harmonizing Circulation) | first practised on the wedding night; non-sexual; ice and fire run side by side and are never fused; his foundations take more from it than an ordinary partner's would, and it has only begun to develop (O051) | Ch.04, "Five Steps" and "Frost Under the Window" | `TECHNIQUES.md`, `DUAL_CULTIVATION` |
 | Created natural talent | harmony in paired circulation, stage 1 · Practice (WORKING, OPEN-18) | Ch.03 sedan; Ch.04 night | `NATURAL_TALENTS.md` §3.3 |
-| **Hengliu** | high-grade Spirit Profound Artifact, restored; directly connected to him: more power through it, above its grade in his hands (O049); **no consciousness** until it begins to stir at Tier 2 (O014) | hangs on the chamber wall, **silent** (Ch.03–04) | `SWORD_PATH.md` |
+| **Hengliu** | high-grade Spirit Profound Artifact, restored; **part of him**, joined to his body and sword path; more power through it, above its grade in his hands (O049); carries tribulation thunder; if it breaks he pays heavily (O052); **no consciousness** until it begins to stir at Tier 2 (O014) | hangs on the chamber wall, **silent** (Ch.03–04) | `SWORD_PATH.md` |
 
 **Battle power** (`CHARACTER_STATS.md` §5, the author's protocol from archive 38 §9):
 - His power is ten separate conclusions, **never one "combat level"**, and the realm gap is never an automatic verdict.

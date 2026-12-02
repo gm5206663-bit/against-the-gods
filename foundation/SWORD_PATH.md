@@ -2,7 +2,7 @@
 
 **Owns: Yancheng's sword method as Yuan inherited it, the Hengliu Sword's whole history, Yuan's sword milestones from age three to Qingyue's departure, and how the inheritance separates from Yuan's own art.**
 
-Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa and Gu Yunting in `characters/VILLA.md`; the techniques' classification rows in `TECHNIQUES.md`; the inborn sword talent in `NATURAL_TALENTS.md` §2.2. Source: archive v1.7, files 07, 28 (revised), 29 and 30.
+Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa, his master Ling Yuefeng and Gu Yunting in `characters/VILLA.md` (canon study: `canon/study/HEAVENLY_SWORD_VILLA.md`); the techniques' classification rows in `TECHNIQUES.md`; the inborn sword talent in `NATURAL_TALENTS.md` §2.2. Source: archive v1.7, files 07, 28 (revised), 29 and 30.
 
 ---
 
@@ -49,10 +49,24 @@ Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa and Gu Yunt
 | Yuan 4–7 | wrapped and stored; Yuan learns its weight under supervision; edge cared for, crack untouched |
 | Yuan 8 | a local smith stabilises the chip and secures the guard; preservation only |
 | Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays near the spine |
-| Yuan 16 | restored to full original performance; closely attuned to Yuan and **directly connected to him**: he releases more power through it than through any other sword, and in his hands it performs above its grade (USER, O049); no consciousness yet |
+| Yuan 16 | restored to full original performance; closely attuned to Yuan and **directly connected to him**: he releases more power through it than through any other sword, and in his hands it performs above its grade (USER, O049); **part of him**, carrying tribulation thunder (USER, O052, §2a); no consciousness yet |
 | Forward | a gradual inner awakening toward an immature consciousness (USER, O014) |
 
 Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 54 sheaths inside Yuan; any consciousness the sword grows later.
+
+### 2a · Hengliu is part of him (USER, the author W-69, O052)
+
+The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, joined to his Sword Heart Body and his sword path.
+
+| Point | Rule |
+|---|---|
+| Part of him | it answers his body and his path as his own arm does; it is not a tool he picks up. Without consciousness (O014): what joins them is the body and the path, not a mind in the blade |
+| **If it breaks** | **Yuan pays a very heavy price**: the break goes into his Sword Heart Body and his sword path. Never written as a lost weapon he replaces. A scene that puts Hengliu in danger puts Yuan in danger |
+| **Thunder** | Hengliu carries thunder power, and tribulation: the tribulation thunder of his Sword Tribulations. Each tribulation of the Nine-Tribulation body came down on him, and the sword that is part of him took its share and kept it. Six tribulations are still ahead; each one deepens it (WORKING detail, OPEN-18) |
+| On the page | thunder shows in what the sword does: a crack of sound on the stroke, light along the dark spine line, numbness in what it cuts. Results first, never a lecture (WRITING §10) |
+| A resonance is allowed | Hengliu may ring or shiver with his breakthrough or his tribulation: that is the body and path it is joined to, not consciousness. (The W-38 correction moved Ch.04's ring to the sheaths; under O052 a ring from the sword itself is also allowed, and Ch.04 does not need changing.) |
+| The Villa's thunder | the Villa's own instantaneous finisher, Extreme Lightning, is a thunder sword (Ch.229, 237; `canon/study/HEAVENLY_SWORD_VILLA.md` §3). His sword and his master's art suit each other; what grows from that is open |
+| Grade | still high-grade Spirit on paper (TECHNIQUES rule 6); what it does in his hands is above that (O049) |
 
 ## 3 · Yuan's milestones (WORKING, archive 29; USER where cited)
 
@@ -68,7 +82,7 @@ Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 5
 | 13 | | True 1; **third Tribulation**, worst of his childhood |
 | childhood | the thirty-entrance threshold: open sheaths start carrying the Sword Qi; the constant self-cutting ends | |
 | 14 | all five forms linked in practice; Hengliu restored | entrances keep opening |
-| ~15 | Sword Mind becomes distinct; Gu Yunting's test | |
+| ~15 | Sword Mind becomes distinct; Gu Yunting's test; Ling Yuefeng comes to see him and takes him as his own disciple | O053 |
 | by 16 | the Severing with real Intent against a foe who commits; three Sword Souls | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
 
 The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.

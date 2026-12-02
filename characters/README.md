@@ -22,7 +22,7 @@ Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `fo
 | `XIAO_YULONG.md` | Xiao Yulong and Xiao Yang | the poisoner and his hand |
 | `XIAO_KUANGYUN.md` | Xiao Kuangyun, Xiao Ba, Xiao Jiu | the Xiao Sect's young master and his attendants |
 | `SHEN_FAMILY.md` | the Shen family | Ruyan's family; the Bloodline Steward faction that killed Yuan's parents |
-| `VILLA.md` | Gu Yunting, Qiu Shouyi, the Villa | Yuan's sect: his first mentor and the smith who forged Hengliu |
+| `VILLA.md` | Ling Yuefeng, Gu Yunting, Qiu Shouyi, the Villa | Yuan's sect: his master, the elder who found him, and the smith who forged Hengliu |
 | `SITU_XUAN.md` | Situ Xuan | the governor's daughter; the bride the Artifact replaced; wanted Yuan |
 | `SITU_HOUSE.md` | Situ Nan, Situ Yun, the manor | the governor's house; the physician of Chapter 01 |
 | `MINOR_CAST.md` | everyone else on stage in arc 1 | Xiao Yunhai, the elders, Xiao Ying, Jasmine and others |

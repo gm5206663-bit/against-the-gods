@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — His master is Ling Yuefeng; Hengliu is part of him; the Villa read (Sara, fifty-third pass)
+
+- **The author (W-69):** Hengliu is far deeper than a blood bond: it is part of Yuan, joined to his sword body and sword path; if it breaks he pays a very heavy price; it carries thunder and tribulation. **Yuan's master is Ling Yuefeng**, who took him personally after recognising his sword talent, body and sword. With the Adaptation Talent, things grow and do not stand still. Research the Mighty Heavenly Sword Arts and the Villa's arts and places.
+- **Read in canon (full chapters, inkeast):** Ch.160, 200–203, 206, 211, 223, 227–238, 241–243, 249, 602–603. Written as `canon/study/HEAVENLY_SWORD_VILLA.md` and C039: the founder from the Mighty Heavenly Sword Region; the core Heaven's Might Sword Art from there (Ch.602); Heaven's Might Absolute Sword, seven forms (Sun Pierce strongest, Moon Break fastest, Universe, Radiant Sky); Heavenly Star Frenzy; Extreme Lightning, a thunder sword; Sword Spirit Doppelganger; the Sword Management Terrace, Sword Discourse Arena and Ancestral Hall with Frozen Cloud's Jewel of Icy Song. The fandom page for the Mighty Heavenly Sword Arts is a one-line stub; the novel says only that the Villa's art came from the Region.
+- **My mistake:** in W-68 I wrote Gu Yunting into O050 as "his master", inside a USER-CONFIRMED row, without asking. Gu was the archive's recruiter, never the author's master. Corrected everywhere (O050, CHARACTER_STATS §6 row 6 and §1, OC, VILLA, CAST, STORY, TIMELINE, RELATIONSHIPS, WORLD_STATE E08, MARRIAGE, NATURAL_TALENTS, TALENT, SWORD_PATH). Gu Yunting stays as the elder who found and tested him and teaches on the Master's behalf.
+- **Now:** O052 (Hengliu part of him; thunder; a break costs him heavily; O014 stands), O053 (Ling Yuefeng); O020, O049, O051 noted. SWORD_PATH §2a; VILLA §2a; KNOWLEDGE S-13 (who knows he is the Master's disciple); BUTTERFLY B-26; D10; TECHNIQUES "Ahead: the Villa's arts"; growth that never stands still in TALENT §7, MARRIAGE §8, DUAL_CULTIVATION §4. A VILLA line that called Radiant Sky Ling Jie's own was wrong: it is the Villa's art.
+- **Chapters 03–05:** no master named; nothing to change. Ch.04's breakthrough ring, moved to the sheaths in W-38, may now also come from Hengliu (resonance, not consciousness); no change needed.
+- **Lesson:** L45.
+
 ## 2026-12-02 — Why Yuan stands above his realm (Sara, fifty-second pass)
 
 - **The author (W-68):** the Adaptation Talent makes his foundation the best possible for him; a sword cultivator is naturally stronger (check canon); his 54 are stronger than a normal 54 (Talent, bloodline, sword body; check canon); a body like the Sword Heart Body is almost invincible at the same realm; Hengliu is directly connected to him, so he releases more power and it is stronger than its level; his techniques and his master are very good; dual cultivation gives his foundation more, and it, the resonance and the rest are only starting to develop, with far more potential; the Talent is in it.

@@ -119,9 +119,9 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Sword Tribulations | 3 passed (Elementary, Nascent, True) | USER (rule; timing approved) | O004, O024 |
 | Sword Intent / Mind | Intent strong, not perfected; Mind stable, developing | USER (approved) | O024 |
 | Myriad Swords | first incomplete manifestation — 3 Sword Souls | USER (approved) | O024 |
-| Hengliu Sword | restored high-grade Spirit Profound Artifact; no consciousness yet | USER (name approved) | O014, O016 |
+| Hengliu Sword | restored high-grade Spirit Profound Artifact; part of him, joined to his body and sword path; carries tribulation thunder; a break costs him heavily; no consciousness yet | USER | O014, O016, O052 |
 | Virgin Seed | intact | USER | O022 |
-| Standing | formal junior sword disciple, Heavenly Sword Villa; moves after Qingyue leaves | USER (approved) | O020 |
+| Standing | **Ling Yuefeng's personal disciple**, Heavenly Sword Villa (the Villa Master took him himself); formal entry after the marriage; moves after Qingyue leaves | USER | O020, O053 |
 | Qingyue | Spirit Profound 1; all 54 open (his treatment); left with Chu Yueli the afternoon Kuangyun's party went (third week) | USER | O017, O019, O025 |
 | Family wound | Xiao Lie and Lingxi in fifteen-year Reflection Gorge confinement; Yuan means to answer it by a credible path | CANON beat + USER (approved motive) | C021 |
 
