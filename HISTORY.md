@@ -445,3 +445,7 @@ W-80 Qing Lian (O059, address lock). W-81 his private habits (O060). W-82 the en
 ## 66th pass · W-85 "things naturally going" (2026-12-02)
 
 Bride's tea (Ch05), Dongling restored (Ch05, Ch07), the bride's third-day return with Hongyi and Yuanba (Ch07), Yuanba's canon whereabouts corrected, donghua ep.4 subtitles re-downloaded (private), ensemble_brief "Who would naturally be there", L54, `Sara/drafts/AUDIT_W85.md`.
+
+## 67th pass · W-86–W-89 the full audit (2026-12-02)
+
+Every file read in full, tracked in `Sara/drafts/AUDIT_TRACKER.md`: chapters (W-86–W-87), characters (W-88), foundation (W-89). Night-4 timing for the last eighteen entrances; POWER_MAP brought to Chapter 07; KNOWLEDGE S-10 corrected; TECHNIQUES constitution rows; TALENT under W-75; Discoveries footers in Ch04 and Ch07.

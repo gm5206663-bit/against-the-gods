@@ -83,9 +83,9 @@ The novel does not say how the restored history kept her alive without Xiao Ying
 
 | Chapter span | What she does | Label |
 |---|---|---|
-| Ch.4–6 (our Ch.03) | among the governor's party at the Xiao hall. She watches Yuan lift the veil. One line to the girl beside her about the mule rider at the door, loud enough for the row in front | WORKING (O036) |
+| Ch.4–6 (our Ch.03) | beside Situ Nan in the Xiao hall, looking at the bride with a fixed smile; to the girl beside her, too loudly: "The match of the century… In Floating Cloud City." Yuan, passing: "In any city, Miss Situ. Thank you for coming to see it." The smile cracks (Chapter 03) | WORKING (O036) |
 | Ch.14–24 (our 06–07) | not named on the page in Chapter 07, where the Governor brings gifts to the gate; if shown later, she stood at her father's shoulder when Situ Nan greeted Xiao Kuangyun (Ch.22). Her eye moves from Floating Cloud to the Xiao Sect; Kuangyun's eye is already on Qingyue | WORKING (O036) |
-| Ch.25–32 (our 08–09) | among the city's nobles at the assembly. She is pleased when Qingyue is pressed in Ch.31 and silent when Chu Yueli comes down from the sky | WORKING (O036) |
+| Ch.25–32 (our 08–09) | among the city's nobles at the assembly. Ch.31's pressing of Qingyue is not replayed (W-84, D14), so she has nothing to enjoy there; she watches Kuangyun and is silent when Chu Yueli comes down from the sky | WORKING (O036) |
 
 She is texture in arc 1, never a plot engine. She causes nothing the canon chain needs; she shows how the city's top families measure Yuan, Qingyue and Xiao Che.
 

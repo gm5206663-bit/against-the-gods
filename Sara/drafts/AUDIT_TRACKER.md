@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-foundation/ in the listed order (chapters done W-86–W-88; characters done W-88). Known foundation item already seen: POWER_MAP §4 S-04 row is stale ("has not happened yet").
+canon/ in the listed order (chapters done W-86–W-88; characters done W-88; foundation done W-89).
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -62,13 +62,13 @@ chapters → characters → foundation → canon → root files → Sara → too
 | foundation/OPENING_MATRIX.md | 1265 | **done** (W-89): rows 7–8, 14–24 brought to the read text; rows 22–29 split; rows 31, 33–34 under W-84/D14–D15 |
 | foundation/POWER_MAP.md | 1907 | **done** (W-89): three chapters stale (checkpoint end of Ch04): brought to end of Ch07 in every row; Moshan and Xiao Bo rows; S-04 and S-10 |
 | foundation/RELATIONSHIPS.md | 1931 | **done** (W-89): 'junior disciple' superseded by O053; Kuangyun rows under W-84; enemy and sworn rows; misfiled Ch04 bullet moved to Ch05 |
-| foundation/ROMANCE.md | 1062 | pending |
-| foundation/SARA.md | 4036 | pending |
-| foundation/SWORD_PATH.md | 1575 | pending |
-| foundation/TALENT.md | 3176 | pending |
-| foundation/TECHNIQUES.md | 1986 | pending |
-| foundation/TIMELINE.md | 1195 | pending |
-| foundation/WORLD_STATE.md | 1582 | pending |
+| foundation/ROMANCE.md | 1062 | **done** (W-89): consistent with O043, O044, O059, O060; no change |
+| foundation/SARA.md | 4036 | **done** (W-89): 'Ten layers' → sixteen; ledger stopped at the 60th pass: 61st–67th entry added |
+| foundation/SWORD_PATH.md | 1575 | **done** (W-89): Hengliu's thunder in Chapter 06 added to its history; the wedding-days milestone row (Body as the Blade, Sword Souls, True 4/5) |
+| foundation/TALENT.md | 3176 | **done** (W-89): checkpoint 'wedding morning' → end of day 3; §9.1 heading; 'pressure from one realm higher: heavy' split under W-75/O039 (aura does not take hold; strength in exchange is real); Firmness; growth row nights 2–3 |
+| foundation/TECHNIQUES.md | 1986 | **done** (W-89): SYNC stuck at Chapter 04; Returning Current 'at True Profound 6' → 4; 'first month' → four days; three O039 constitution traits used on the page had no rows (Body as the Blade, Innate Sword Heart, Absolute Sword Comprehension) |
+| foundation/TIMELINE.md | 1195 | **done** (W-89): T10 status written (Chapters 06–07); T11 under W-84/D14; T12 night 4; footer sentence now includes Chapter 07 |
+| foundation/WORLD_STATE.md | 1582 | **done** (W-89): registry E03, E06, E07, E08 brought to Chapter 07 (promise held under D14; Kuangyun forbidden Qingyue, aimed at Lingxi; poison trace surfaced; Ling Wugou) |
 | canon/RESEARCH.md | 1659 | pending |
 | canon/SCENE_COVERAGE_001.md | 1492 | pending |
 | canon/SCENE_COVERAGE_002.md | 1263 | pending |
@@ -140,3 +140,9 @@ chapters → characters → foundation → canon → root files → Sara → too
 Fixed: CHU_YUELI (stale "month's proximity"; added her on-page record Ch04/05/07); JIANG_YANCHENG (broken label bracket); MINOR_CAST (Xiao Yunhai and Xiao Bo brought up to Chapters 06–07; Third Elder row label; new rows: Fourth Elder, Uncle Hong, Xiao Gu, head stableman, Dongling now); README ("end of the first month" → day 5; section rule honest for short files); SITU_HOUSE / SITU_XUAN (Chapter 07 gift line as written; the Yulong match dies with his hand); VILLA (Gu Yunting placed at the Villa, not in the city, Sara's choice; "Gu Yunting's report" → word of the hall, route owed to Ch08; "first-month" heading); XIAO_CHE (Ch.30 promise squared with Yuan leaving day 5; Yuanba in the hall); XIAO_KUANGYUN (two rows contradicting W-84 replaced; Moshan on the page; Ch.31 not replayed as canon); XIAO_LIE (arc by day; grave knowledge); XIAO_LINGXI (Chapters 05/07; Yulong aims Kuangyun at her); XIAO_YULONG (Ch.31 marriage attack withdrawn under W-84; "not his real child" added to what he knows); XIA_HONGYI (Ch.31 row; the bride's return); XIA_QINGYUE (three Ch.31 lines contradicting W-84; arc by day); XIA_YUANBA (hall, bride's return, Ch08 debt).
 
 New Ch08 debts: Gu Yunting's word through Ling Wugou; Chu Yueli's cause for coming down on day 4 without the Ch.31 marriage beat; the Situ match quietly dead.
+
+## W-89 · foundation/ (23 files read in full)
+
+Biggest finds: POWER_MAP three chapters stale; KNOWLEDGE SYNC stuck at Chapter 02 and S-10 giving the grave to Che, Yuan and Lingxi; the last eighteen entrances recorded as day 4 when Chapter 07 says Yuan means to finish them "tomorrow night" (now night 4 everywhere: MARRIAGE, facts O055, TIMELINE, OC, XIA_QINGYUE, CHARACTER_STATS, POWER_MAP); TECHNIQUES missing three constitution traits used on the page; TALENT §4.4 still said a higher realm's pressure is "heavy" (W-75); week/month residue in OC, NATURAL_TALENTS, FATE, ARC_01, TECHNIQUES. Ch04 and Ch07 footers gained `### Discoveries`.
+
+Also closed: CAST (Yulong crippled, Gu Yunting away, Ling Wugou row, Lingxi's night); JIANG_YANCHENG (Seventh Uncle Liu); MINOR_CAST (Yuwen Ba, Auntie Wu, Young Master Yuwen on the bank); SITU_XUAN §7 (Ch03 line as written; Ch.31 not replayed); characters/README (Yulong).

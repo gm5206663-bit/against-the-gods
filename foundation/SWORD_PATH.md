@@ -50,6 +50,7 @@ Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa, his master
 | Yuan 8 | a local smith stabilises the chip and secures the guard; preservation only |
 | Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays near the spine |
 | Yuan 16 | restored to full original performance; closely attuned to Yuan and **directly connected to him**: he releases more power through it than through any other sword, and in his hands it performs above its grade (USER, O049); **part of him**, carrying tribulation thunder (USER, O052, §2a); no consciousness yet |
+| Yuan 16, day 2 | on the chamber wall while Xiao Bo presses Yuan in the hall, it shivers with thunder along its spine; Qingyue feels it and knows (Chapter 06, O052). The body-and-path resonance of §2a, not a mind |
 | Forward | a gradual inner awakening toward an immature consciousness (USER, O014) |
 
 Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 54 sheaths inside Yuan; any consciousness the sword grows later.
@@ -84,6 +85,7 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 | 14 | all five forms linked in practice; Hengliu restored | entrances keep opening |
 | ~15 | Sword Mind becomes distinct; Gu Yunting's test; Ling Yuefeng comes to see him and takes him as his own disciple | O053 |
 | by 16 | the Severing with real Intent against a foe who commits; three Sword Souls | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
+| 16, the wedding and after | Body as the Blade at the gate: two fingers, one sweep, Yulong's wrist (Chapter 07); the three Sword Souls before the Elder council (Chapter 06) | True 4 on the wedding night (Chapter 04); True 5 due on night 4 (O055) |
 
 The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.
 

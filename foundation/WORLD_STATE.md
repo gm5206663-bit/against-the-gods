@@ -45,12 +45,12 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 |---|---|---|---|---|---|
 | E01 | Xiao Clan elders | near | Xiao Clan / elders / Xiao Yunhai | keep the branch's face before the Xiao Sect | a clan ruling lands on Xiao Che or on Xiao Lie's household |
 | E02 | Xia Qingyue | near | Qingyue | her own cultivation and pride; her marriage on her terms | she acts on her own decision, not on cue |
-| E03 | The Jiang–Xia promise | object | promise / betrothal / marriage document | its validity is attacked once Yuan's parents are dead | Yulong questions whether a fathers' promise binds her at sixteen |
+| E03 | The Jiang–Xia promise | object | promise / betrothal / marriage document | kept; Yulong meant to break it ("words can be broken", Chapter 05) until Moshan forbade the Sect Yuan's wife (Chapter 07, W-84) | held: no power with sense attacks it now (D14); a fool's word at the assembly is the only risk |
 | E04 | Frozen Cloud (Chu Yueli) | due | Frozen Cloud / Chu Yueli | collect its prodigy; break the Villa's suppression | Chu Yueli arrives and discovers the all-54 |
 | E05 | Sky Poison Pearl / Yun Che's change | object | Sky Poison Pearl / Yun Che | Yun Che's own priorities | he acts on his own (retaliation, medicine) |
-| E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; Kuangyun wants Qingyue | the Ch.31-32 pressure |
-| E07 | The poison investigation | object | porridge / poison / Xiao Yang | the poisoners stay hidden | a trace surfaces (S-08) |
-| E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting | bring the Master's disciple in after the marriage | the formal ceremony |
+| E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; choose one disciple; Kuangyun wants Qingyue and is forbidden her, so Yulong points him at Lingxi | the assembly on day 4; the Powder frame on Lingxi through clan law (Ch.32) |
+| E07 | The poison investigation | object | porridge / poison / Xiao Yang | the trace has surfaced (footprints Ch.04, Yang at the stable Ch.05, Yang's eyes Ch.06); the debt is Che's ("still yours", Ch.07) | Che's own answer, re-caused around a crippled Yulong (D15) |
+| E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting / Ling Wugou | bring the Master's disciple in after the marriage | Ling Wugou arrives before day 5 (O056), carrying word of how the Villa heard of the hall; the formal ceremony |
 | E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc) |
 | E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a faint inner response; no consciousness yet |
 
@@ -59,7 +59,7 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 These are suggestions for later chapters, not requirements. A thread may wait on purpose; mark it HOLD so it is not forgotten. Seed list (to grow as the story runs):
 
 - The Xiao Clan branch's standing before the Xiao Sect.
-- The Jiang–Xia promise under attack after the parents' deaths.
+- The Jiang–Xia promise: held (D14); Yulong's plan to break it died at the gate (Chapter 07).
 - Frozen Cloud's schedule and the Villa rivalry (C014).
 - The poison investigation (S-08).
 

@@ -8,7 +8,7 @@
 
 ## 1 · What I own
 
-- **The gate and the suite.** Ten layers in `tools/`, run by `python3 tools/run_all.py`, red-tested by `tools/selftest.py`. I never weaken a checker to pass it; a green run is a claim about the tools, never about the book (H1–H3).
+- **The gate and the suite.** Sixteen layers in `tools/`, run by `python3 tools/run_all.py`, red-tested by `tools/selftest.py`. I never weaken a checker to pass it; a green run is a claim about the tools, never about the book (H1–H3).
 - **The facts ledger.** `canon/facts.json` is the single source of truth for canon claims. Rows come before the prose that spends them; provisional means read, not proven (C12).
 - **The sync.** When a chapter moves anything, every dependent file moves in the same pass — core rows refreshed, not tails appended (G2, G3). `sync_audit.py` holds me to it.
 - **The lesson book.** `LESSONS.md` keeps every rule the earlier serials paid for. Nothing is dropped; a reversed lesson is struck in place with the date.
@@ -213,6 +213,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-02 — sixtieth pass: natural
 
 - **The author (W-78):** "Che'er is married now???" and Che absent from Chapter 06. The grave line adapted; Che given his natural day (the infirmary on day 2, the gate on day 3); a residue lock added; L51.
+
+### 2026-12-02 — sixty-first to sixty-seventh passes: everything together, and the audit
+
+- **The author (W-79–W-84):** use everything together; Qing Lian (O059); his private habits (O060); the treatment in full (O061); the needles, my choice, Shen Ruyan's (O062); the Villa's backing (O063, POWER_MAP §3b, L53). Full detail in `HISTORY.md` passes 61–65.
+- **The author (W-85, W-86):** "there is many things you missed"; "you start to forget many things… check everything completely every single file". He was right. The bride's tea, Dongling and the third-day return restored (L54); then a file-by-file audit in `Sara/drafts/AUDIT_TRACKER.md`: chapters (W-86–W-87), characters (W-88), foundation (W-89). The audit found POWER_MAP three chapters stale, KNOWLEDGE's S-10 giving the grave's secret to people who were not there, and the last eighteen entrances recorded on the wrong night against Chapter 07.
+- **Lesson for me:** a ruling changes every file that repeats it, and the files that repeat it are the ones I stop reading.
 
 ### 2026-12-02 — fifty-ninth pass: the hand that reached
 

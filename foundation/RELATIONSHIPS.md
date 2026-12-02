@@ -56,7 +56,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 04 moved (draft, 2026-12-01)
 
 - **Yuan and Qingyue:** no secret of hers stands between them now (sect, realm, the rule); the wedlock cup; "then we wait"; the first paired circulation. She keeps one thing from her master for him.
-- **Qingyue and Chu Yueli:** the month is hers; the master's "not possible" is the first thing the disciple means to disprove.
+- **Qingyue and Chu Yueli:** the month is hers (Chu Yueli's word in Chapter 04; the stay is cut to four days, O055); the master's "not possible" is the first thing the disciple means to disprove.
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).

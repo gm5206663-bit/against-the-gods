@@ -19,7 +19,7 @@ Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `fo
 | `JIANG_YANCHENG.md` | Jiang Yancheng | Yuan's father; Villa swordsman; Hengliu's first owner |
 | `SHEN_RUYAN.md` | Shen Ruyan | Yuan's mother; Fire cultivator of the Shen dragon line |
 | `CHU_YUELI.md` | Chu Yueli | Qingyue's master; ends the Ch.31–32 crisis |
-| `XIAO_YULONG.md` | Xiao Yulong and Xiao Yang | the poisoner and his hand |
+| `XIAO_YULONG.md` | Xiao Yulong and Xiao Yang | the poisoner and his hand; Yulong crippled at the gate on day 3 (Chapter 07, D15), Yang's foot broken (Chapter 05) |
 | `XIAO_KUANGYUN.md` | Xiao Kuangyun, Xiao Ba, Xiao Jiu | the Xiao Sect's young master and his attendants |
 | `SHEN_FAMILY.md` | the Shen family | Ruyan's family; the Bloodline Steward faction that killed Yuan's parents |
 | `VILLA.md` | Ling Yuefeng, Gu Yunting, Qiu Shouyi, the Villa | Yuan's sect: his master, the elder who found him, and the smith who forged Hengliu |

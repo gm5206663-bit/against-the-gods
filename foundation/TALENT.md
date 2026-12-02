@@ -2,7 +2,7 @@
 
 **Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.** His natural talents themselves are in `NATURAL_TALENTS.md`.
 
-Holder: Jiang Yuan · Checkpoint: the wedding morning, age sixteen (Chapter 01)
+Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07)
 
 **Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 4
 
@@ -108,7 +108,7 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
   - Profound Strength becomes denser and purer.
   - Sword Mind completes, and first contact with sword, metal and space profundities.
   - Resistance spreads from single poisons to whole kinds of poison.
-  - Pressure from one realm higher becomes bearable sooner.
+  - A higher realm's strength in a real exchange is learned from faster.
   - Hengliu begins to stir.
 - **Tier 3 · Peak.**
   - Minor wounds close in moments.
@@ -140,7 +140,8 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 | A clean cut | healed by morning | healed in hours | closed in moments | barely matters |
 | A sword form seen once | copied by evening, unsteady in a real fight | copied within the hour, steady in practice | copied as it ends; its intent understood | its principle understood; he makes his own version |
 | A poison he has survived | warning and slow tolerance | quick tolerance | it can no longer harm him at that strength | resistance carries to poisons of the same nature |
-| Pressure from one realm higher | heavy; he endures it and learns from it inside the same fight | bearable within the fight | an obstacle | a contest of laws |
+| A higher realm's aura | does not take hold: the Innate Sword Heart and his body stand under it (O039; Chapter 06, a Spirit 1 Elder's full aura did not move him). The gap is real in an exchange of strength, not as a weight that buckles him (W-75) | the same, further up the ladder | the same | a contest of laws |
+| A higher realm's strength in an exchange | felt in every blow; he learns from it inside the same fight | learned within a few exchanges | an obstacle | a contest of laws |
 | Settling after a breakthrough | days | a day | hours | as he rises |
 
 ---
@@ -230,7 +231,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 ## 9 · Ledger
 
-### 9.1 Now (dawn after the wedding night, end of Chapter 04)
+### 9.1 Now (end of day 3, end of Chapter 07)
 
 | | State |
 |---|---|
@@ -238,7 +239,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed |
-| Firmness | untested against far stronger cultivators; to be shown in scenes, not assumed |
+| Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); untested against far stronger cultivators in a real exchange; to be shown in scenes, not assumed |
 | Next stage | Spirit Profound and the fourth Sword Tribulation → Tier 2 |
 
 ### 9.2 Gains
@@ -255,6 +256,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 |---|---|---|---|---|---|
 | (before the story) | — | → Tier 1, late Mature | birth to sixteen; tribulations 1–3 | childhood pain | Chapter 01: True Profound 3, a full realm above Yulong |
 | wedding night, before dawn | 04 | True Profound 3 → 4 (no tier change) | the first paired circulation with Qingyue: her measured Frozen Cloud current met, refined and returned as Scarlet Flame (Twin Circulation, O017); the door he had held shut since dawn | a whole night sitting; a ravenous hunger at dawn; some days to settle the level | Chapter 04, "Frost Under the Window": the fifty-four sheaths ring; "Fourth level" |
+| nights 2–3 | 06–07 | no realm change; the Scarlet Flame thread takes on her cold and runs beside her current "without asking the way"; needles set at depth without searching (created talent begun: vein treatment, NATURAL_TALENTS §3.3) | opening her entrances (O019, O061) | sweat, a tired spirit, the dragon blood straining after the thread; his own fourth level left unsettled | Chapter 06 "The Thirty-Three"; Chapter 07 "Like His Name" |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

@@ -12,7 +12,7 @@
 | Family | the Jiang family: modest, respected Blue Wind cultivators with a sword tradition; no hidden treasure, no great clan behind them | WORKING (archive 27 §2) |
 | Sect | Heavenly Sword Villa, entered young on sword talent; a respected swordsman, trusted with serious work and with teaching basics; not an elder, never near the sacred swords | USER (O006); WORKING (archive 28 §1) |
 | Realm at death | Earth Profound 4; about thirty-five | WORKING (archive 27 §7) |
-| Friends | Xiao Lie; Xia Hongyi; Gu Yunting trained alongside him | USER; WORKING (archive 30 §1) |
+| Friends | Xiao Lie; Xia Hongyi; Gu Yunting trained alongside him; Seventh Uncle Liu, his hunting friend, who never let him carry the heavier pack (toasted first at the wedding, Chapter 04) | USER; WORKING (archive 30 §1) |
 | Wife | Shen Ruyan, chosen against her family's faction | USER (O006) |
 
 ## 2 · His sword
