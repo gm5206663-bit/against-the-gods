@@ -1112,6 +1112,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-81: 'Yuan did like to smell his Qingyue on neck when they are in room alone and also like to sleep hugging her'); see Sara/AUTHOR_WORDS.md",
    "witness": "W-01",
    "note": "Private only: never in front of others. Applied: Chapter 04 wedding night, Chapter 06 night 2 ('You're doing it again' / 'You smell like snow'), Chapter 07 night 2 sleep and night 3."
+  },
+  {
+   "id": "O061",
+   "claim": "Yuan's opening of Qingyue's sealed entrances is his own method, built on his own 54 (opened under the Sword Heart Body), his Space affinity, Comprehension, Adaptation Talent and an adapted Scarlet Flame thread, with silver needles as roads for the thread; her own current makes each opening. Fourteen entrances a night at most before her channels must settle. Full method: foundation/MARRIAGE.md §4.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/MARRIAGE.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-82: the needles are 'okay but you should give that method everything properly'); the detailed mechanics are Sara's working design and the author can overrule",
+   "witness": "W-01",
+   "note": "Shown in Chapter 06 (map, the sheath memory, the needle as a road, the first) and Chapter 07 night 3 (the steps, the settling, why fourteen). Where the needles came from is open."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

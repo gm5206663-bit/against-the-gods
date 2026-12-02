@@ -28,9 +28,9 @@ Xiao Yunhai sprang out of bed, threw on his outer robe and seized the trembling 
 
 Xiao Yunhai's hands shook as he broke the seal.
 
-Though the Xiao Sect's name differed from the Xiao Clan's by a single word, that single word was the difference between the clouds and the mud. The Xiao Clan barely led one small city, while the Xiao Sect stood among the four great sects of the Blue Wind Empire, and even its sweeping servants would not trouble themselves to bow to a Clan Master of Floating Cloud City.
+Though the Xiao Sect's name differed from the Xiao Clan's by a single word, that single word was the difference between the clouds and the mud. The Xiao Sect stood among the four great sects of the Blue Wind Empire, and its sweeping servants would not bow to a Clan Master of Floating Cloud City.
 
-Yet one hundred and sixty years ago, the founder of this clan, Xiao Bieli, an Elder's bastard of poor talent, had been sent out of the Xiao Sect to this backwater to be forgotten, and his hope of being called home had passed down to every Clan Master after him… a dream not one of them had ever come close to touching.
+Yet one hundred and sixty years ago, the founder of this clan, Xiao Bieli, an Elder's bastard of poor talent, had been sent here to be forgotten, and his hope of being called home had passed down to every Clan Master after him… a dream not one of them had ever come close to touching.
 
 Now, the Xiao Sect had written first.
 
@@ -112,7 +112,7 @@ Xiao Lie stared at the back of his grandson's head… then at the boy's steady s
 
 Xiao Bo's face went dark red.
 
-Every Elder in the hall could see it. A Spirit Profound Elder had brought his aura down on a boy of sixteen, and the boy was standing in it with his hands in his sleeves as if he were waiting for the rain to stop. The Second Elder ground his teeth, and his beard trembled, and he poured out everything he had at once. The veins rose on his forehead. The heavy chair behind him slid back a full foot across the floor, and the Third Elder, who sat nearest to him, turned white and leaned away.
+Every Elder in the hall could see it. A Spirit Profound Elder had brought his aura down on a boy of sixteen, and the boy was standing in it with his hands in his sleeves as if he were waiting for the rain to stop. The Second Elder ground his teeth and poured out everything he had at once. The heavy chair behind him slid back a full foot across the floor, and the Third Elder, who sat nearest to him, turned white and leaned away.
 
 Yuan smiled slightly.
 
@@ -192,7 +192,7 @@ She opened her eyes. A thread of white light ran down the dark line along the sw
 
 Qingyue's heart tightened.
 
-She knew what that sword was to him: a part of him that he set down when he slept, carrying the thunder of every tribulation he had survived. If it was shaking like this, then somewhere in the Xiao Clan, at this very moment, his Sword Intent had risen to its full height, and someone had made her husband angry enough to draw it.
+She knew what that sword was to him: a part of him that he set down when he slept, carrying the thunder of every tribulation he had survived. If it was shaking like this, then somewhere in the clan his Sword Intent had risen to its full height, and someone had made him angry enough to draw it.
 
 She had taken a single step toward the gate when it opened.
 
@@ -234,7 +234,7 @@ She drew a long breath and let it out, and only then did she notice that her han
 
 Xiao Lie caught up with his grandson halfway across the outer court, and for a while the two of them walked side by side without saying anything.
 
-All around them, the Xiao Clan had changed overnight. The training yards that were usually half empty at this hour were full, and young men who never rose before noon were stripped to the waist and striking at posts, shouting so that the whole court could hear. In the corridor a disciple was practising a bow to the empty air: "Honoured envoy, you are like a star in the dark…"
+All around them, the Xiao Clan had changed overnight. The training yards were full, and young men who never rose before noon were striking at posts and shouting. In the corridor a disciple was practising a bow to the empty air: "Honoured envoy, you are like a star in the dark…"
 
 "Look at them," Xiao Lie said, and laughed, and the laugh was a little too loud. "Every one of them thinks he's about to climb into the sky."
 
@@ -244,7 +244,7 @@ All around them, the Xiao Clan had changed overnight. The training yards that we
 
 He did not finish.
 
-Yuan heard it in his voice all the same. There was not one person in the Xiao Clan who did not want to go to the Xiao Sect. Only Xiao Lie did not even dare to hope, because the grandson who carried the Xiao name had been stuck at the first level of the Elementary Profound Realm since he was seven and a half years old, and every Elder in that hall had just been reminded of it to his face.
+Yuan heard it in his voice all the same. Everyone in the clan wanted to go to the Xiao Sect. Only Xiao Lie dared not hope, because the grandson who carried the Xiao name had been stuck at the first level of the Elementary Profound Realm since he was seven and a half years old, and every Elder in that hall had just been reminded of it to his face.
 
 Yuan thought of last night: the black ring of poisoned earth on the mountain, half cleaned away, and Che's blistered fingertips at breakfast, and the look in his brother's eyes. *That was not the face of a boy who has stopped.*
 
@@ -318,7 +318,7 @@ He gathered his herbs into a cloth, tucked the mortar under his arm, and paused 
 
 Outside, the smile went out of his face all at once.
 
-He walked slowly back toward the Fifth Elder's courtyard with the bundle in his blistered hand, thinking of a bowl of porridge, and of Little Aunt's face when she understood that the bowl she had made had been the one to carry it. He thought of his brother, too, in the stable yard at dawn, saying for the whole yard to hear that the porridge would cost a great deal more, and that the one who collected that debt would not be him.
+He walked slowly back toward the Fifth Elder's courtyard with the bundle in his blistered hand, thinking of a bowl of porridge, and of Little Aunt's face when she understood that the bowl she had made had been the one to carry it. He thought of his brother in the stable yard at dawn, saying the porridge would cost a great deal more, and that he would not be the one to collect.
 
 *Right, Brother. It was my bowl.*
 
@@ -370,9 +370,9 @@ She looked at him for a long moment. Then she sat down in front of him, crossed 
 
 He closed his eyes and sent a single thread of perception into her, as fine as a hair and with no force behind it at all, and her body opened before him like a map drawn in frost.
 
-Twenty-one entrances shone in her, cool and bright, scattered through her body like stars over a winter field, and around them the great channels of her meridians ran clear and cold with the Frozen Cloud Arts. Between them lay the other thirty-three, dark and sealed, the ice of her own art gathered thick around each one. He went slowly from one to the next, learning the shape and depth and cold of each and every place where a careless current would do harm, until he could have drawn the whole of her by heart.
+Twenty-one entrances shone in her, cool and bright, scattered through her body like stars over a winter field, and around them the great channels of her meridians ran clear and cold with the Frozen Cloud Arts. Between them lay the other thirty-three, dark and sealed, the ice of her own art gathered thick around each one. He went slowly from one to the next. The same sense that told him where every man in a hall was standing told him exactly where each sealed point lay in her, and how deep, and how thick the ice was around it, until he could have drawn the whole of her by heart.
 
-It took a long time. The lamp burned low, and outside the window the frost crept again over the flagstones of the courtyard.
+It took a long time. The lamp burned low.
 
 "Thirty-three," he said at last, and his voice was very quiet. "All of them are there, and none of them are broken. They've only been waiting."
 
@@ -380,7 +380,9 @@ It took a long time. The lamp burned low, and outside the window the frost crept
 
 "For someone who knew how to ask them."
 
-He took the first silver needle from the cloth beside him and set it, light as a breath, at the inside of her left wrist, over the channel that led to the nearest of the dark points. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it learn her, the way his own body had learned her cold through the whole of the wedding night, and the thread cooled, and changed, and flowed along her channel beside the Frozen Cloud current instead of against it… until it reached the first sealed entrance, and touched it, and stayed there.
+He knew because he had been that body. All fifty-four of his own entrances had opened under the Sword Heart Body, one tribulation at a time, and each had felt like a sheath waiting for its sword. Hers were shut the same way, from the inside, and a shut thing that is asked opens more willingly than one that is struck.
+
+He took the first silver needle from the cloth beside him and set it, light as a breath, at the inside of her left wrist, over the channel that led to the nearest of the dark points. A thread as fine as the one he meant to use would spread through another person's body like ink in water; the needle gave it one straight road and a point to hold to. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it learn her, the way his own body had learned her cold through the whole of the wedding night, and the thread cooled, and changed, and flowed along her channel beside the Frozen Cloud current instead of against it… until it reached the first sealed entrance, and touched it, and stayed there.
 
 Qingyue drew in a breath.
 

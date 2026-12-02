@@ -63,6 +63,31 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 | 3 | he opens the 33 gradually, adapting his circulation to her Ice channels instead of forcing Dragon Fire through them; her foundation receives |
 | 4 | the last openings; he purifies the 21 already open; **Heavenly God's Spiritual Veins**, permanent |
 
+### The method in full (O061, W-82)
+
+**What it is.** Yuan's own way of opening the 33 sealed entrances. Not medicine, not the Sky Poison Pearl, not paired cultivation. He gives her current a way in; her body does the opening.
+
+**What it rests on (everything together):**
+- **His own 54 (Sword Heart Body):** each of his entrances opened from the inside, one tribulation at a time, like a sheath waiting for its sword. He knows how a shut entrance is built and that it opens to being asked, not struck ("For someone who knew how to ask them", Chapter 06).
+- **Space affinity (O033):** places each sealed point exactly, its depth and the thickness of the ice around it; he maps all 54 on night 2 and sets each needle without searching.
+- **Comprehension:** reads her Frozen Cloud channels and the map in one night.
+- **Adaptation Talent:** his body learned her cold through the wedding night; the Scarlet Flame thread takes on her cold quality so it runs *beside* her current, not against it.
+- **Scarlet Flame bloodline:** the thread's source; its heat must be held down the whole time.
+- **Silver needles:** a thread that fine spreads through another body like ink in water; a needle over the nearest channel gives it one straight road and a point to hold. Moved from entrance to entrance. Where the set came from is not yet shown (open for the author).
+
+**The steps, per entrance:**
+1. Needle over the channel nearest the sealed point.
+2. One adapted thread along the channel, beside her current.
+3. The thread touches the seal and waits until the ice "remembers it can move".
+4. Her own Frozen Cloud current pushes the last of the seal aside and floods in; the cold breath of a closed place leaves her.
+5. She runs her art once through the new path so it stays open; he holds still.
+
+**Pace and limits.** Night 2: the map and the first (Chapter 06). Night 3: fourteen more, fifteen in all; after the fourteenth her whole current shifts to carry the new paths, and a fifteenth would tear the channels it must pass (Chapter 07). Night 4: the last eighteen, then the purifying of the 21 born open, giving the Heavenly God's Spiritual Veins (above). Only her body for now: he has learned no other.
+
+**Cost.** Yuan: deep concentration, sweat, a tired spirit, the dragon blood straining to follow the thread. Qingyue: sharp moments as each seal gives ("Go on"); her channels need the night between sessions.
+
+**Effect.** At the hour of the tiger the Frozen Cloud cold finds the dark places flooded with her own current and turns back; from day 3 her hands wake warm. Secrecy as canon C013: she keeps it; Chu Yueli's "who did this" has a new answer (B-13).
+
 The Veins are not a realm. From day 4 she feels the new speed and smoothness; she still has to cultivate the breakthrough herself, and it comes after she leaves (O055). Neither one-time essence is touched.
 
 ## 5 · The four days before she leaves (USER, O055)
