@@ -84,7 +84,7 @@ Jiang Yuan, from the author's Yuan ATG archive v1.7 (`foundation/OC.md`, O001–
 
 ### OPEN-03 · Calendar — **RESOLVED (default stands)**
 
-Relative time: ages, "the wedding morning", "week two", "the third week". No named calendar.
+Relative time: ages, "the wedding morning", "day 2", "day 5". No named calendar.
 
 ### OPEN-04 · First divergence point — **RESOLVED 2026-12-01**
 
@@ -96,7 +96,7 @@ Author ruling (O003): future Yuan surpasses the Ancestral God, including fate, l
 
 ### OPEN-07 · First-arc scope — **RESOLVED 2026-12-01 (designed)**
 
-The archive designs canon Ch.1–38 rebuilt, to Qingyue's departure (third week, OPEN-08). Arc 1 = wedding morning → Qingyue's departure and Yuan's move to the Villa. Forward arcs are in `STORY.md`.
+The archive designs canon Ch.1–38 rebuilt, to Qingyue's departure (day 5, four days after the wedding; O055, W-72). Arc 1 = wedding morning → Qingyue's departure and Yuan's move to the Villa. Forward arcs are in `STORY.md`.
 
 ### OPEN-10 · Where the story's first page is — **RESOLVED 2026-12-01 (author)**
 
@@ -108,7 +108,7 @@ The author asked Sara to learn it from his other projects first. Sara studied th
 
 ### OPEN-08 · Qingyue's departure — **RESOLVED 2026-12-01 (delegated: "sara you naturally decide")**
 
-Sara's design (O025, D11), approved by the author (OPEN-11). Canon's trigger stands: she leaves the afternoon Kuangyun's party goes, in the third week, before the planned month is out (C016). Canon's early departure stays; only the cause changes. Yuan opened all 54 entrances in the first mornings, so Chu Yueli takes her at once. The cultivation checkpoint moves from month-end to the departure (O017). P-004 is closed.
+Sara's design (O025, D11), approved by the author (OPEN-11). Canon's trigger stands: she leaves the afternoon Kuangyun's party goes, before the planned month is out (C016). **Timing set by the author 2026-12-02 (W-72): she stays four days** — day 5, the afternoon after the gathering (O055, C040). Canon's early departure stays; only the cause changes. Yuan opened all 54 entrances in the first mornings, so Chu Yueli takes her at once. The cultivation checkpoint moves from month-end to the departure (O017). P-004 is closed.
 
 ### OPEN-09 · Written character for Yuan's name — **RESOLVED 2026-12-01 (delegated: "It's on you")**
 

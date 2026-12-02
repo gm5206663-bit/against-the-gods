@@ -67,8 +67,8 @@ Chapter 06 (canon Ch.14–16, drafted W-71): the letter (Xiao Zheng's dying wish
 
 | Thread | Designed end of arc 1 (not yet written) |
 |---|---|
-| Jiang Yuan | True 6 · all 54 · 3 Sword Souls · Hengliu restored · junior Villa disciple |
-| Xia Qingyue | Spirit 1 · all 54 (his treatment) · leaves with Chu Yueli the afternoon Kuangyun's party goes, third week (O025) |
+| Jiang Yuan | True 5 at her departure, True 6 later · all 54 · 3 Sword Souls · Hengliu restored · junior Villa disciple |
+| Xia Qingyue | Spirit 1 · all 54 (his treatment) · leaves with Chu Yueli the afternoon Kuangyun's party goes, day 5, four days after the wedding (O055) |
 | Yun Che | alive with the Pearl and the Azure Cloud memories; expelled; on his own road |
 | Xiao Lie, Lingxi | fifteen years in Reflection Gorge |
 | World | the Villa–Frozen Cloud rivalry runs through a marriage (D10) |

@@ -63,25 +63,27 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 | 3 | he opens the 33 gradually, adapting his circulation to her Ice channels instead of forcing Dragon Fire through them; her foundation receives |
 | 4 | the last openings; he purifies the 21 already open; **Heavenly God's Spiritual Veins**, permanent |
 
-The Veins are not a realm. Days 5–7 she feels the new speed and smoothness; she still has to cultivate the breakthrough herself. Neither one-time essence is touched.
+The Veins are not a realm. From day 4 she feels the new speed and smoothness; she still has to cultivate the breakthrough herself, and it comes after she leaves (O055). Neither one-time essence is touched.
 
-## 5 · The weeks before she leaves
+## 5 · The four days before she leaves (USER, O055)
+
+She stays with him four days (the author, W-72). Day 1 is the wedding; she leaves on the afternoon of day 5, when Kuangyun's party goes (canon's trigger, C016), about four days after the wedding. Canon's own count is close (C040).
 
 | When | Yuan | Qingyue |
 |---|---|---|
-| wedding | True 3 | True 10 (presents Elementary 10) |
-| wedding night | **True 4** | settling |
-| days 2–4 | gives the treatment | 54 open |
-| days 5–7 | stabilises True 4; sword practice with Gu Yunting, on the Master's behalf | learning the new circulation |
-| week 2 | **True 5** through his own cultivation, the 54, the blood, the sword body, the paired sessions and first Villa instruction together | stabilising |
-| week 3 | Fire and Ice side by side in his circulation; Intent learns to carry both without fusing | her own training; **Spirit 1** before she leaves |
-| last night before she leaves (week 3) | **True 6** | |
+| day 1 · wedding | True 3 | True 10 (presents Elementary 10) |
+| night 1 | **True 4** (first paired circulation) | settling |
+| day 2 · the letter (Chapter 06) | True 4 shaken under the Second Elder's aura | the 33 mapped; the first touched at night |
+| day 3 · the Xiao Sect arrives | True 4 resettling; his body has learned the Spirit Profound weight | the 33 opened, a few at a time |
+| day 4 · the gathering (canon Ch.25–36) | stands with Xiao Lie and Xiao Che | last openings before dawn: **all 54**, Heavenly God's Spiritual Veins |
+| night 4 · the last night | **True 5** through the 54, the blood, the sword body and the paired session | learning the new circulation |
+| day 5 · afternoon | the parting | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |
 
-(USER, O017, O025. The archive's "end of the month" is superseded by O025: she leaves in the third week, the afternoon Kuangyun's party goes.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
+Afterwards: Yuan settles True 5 with Gu Yunting's instruction on the Master's behalf; True 6 comes in his first weeks under the Villa (date open). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
 
 ## 6 · The long-distance marriage
 
-- She leaves with Chu Yueli in the third week, the afternoon Kuangyun's party leaves, because Chu Yueli has found all 54 open and will not leave her outside the sect another day (USER, O025). He moves to the Villa after she leaves (O020).
+- She leaves with Chu Yueli on the afternoon of day 5, when Kuangyun's party leaves, four days after the wedding (USER, O055); Chu Yueli has found all 54 open and will not leave her outside the sect another day (O025). He moves to the Villa after she leaves (O020).
 - Two cultivation lives, two sects, one method. Letters and visits keep the bond and the paired sessions; distance is a strain shown on the page, not erased (WORKING, archive 26 §8, 39).
 - Frozen Cloud does not become Yuan's; the Villa does not become hers. Each sect reads the other's spouse with its own politics (C014).
 

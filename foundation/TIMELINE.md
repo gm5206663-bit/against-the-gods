@@ -35,10 +35,10 @@ Status: **designed** = ruled or approved (or WORKING, for any design newer than 
 | T7 | by 16 | All 54 of Yuan's entrances permanently open | USER | O009 | designed |
 | **T8** | **16** | **Wedding morning: poisoned porridge; Xiao Che collapses; Yun Che wakes with the Pearl; Yuan is the groom** | USER + CANON | O011, O018, C019, C029, D04–D06, O027, O028 | **written: Chapters 01–02** (Ch.1–3, split W-31; accepted W-33); **drafted: Chapter 03** (Ch.4–6: road, ceremony, bridal chamber; W-36) |
 | T9 | 16 | Wedding night: affectionate, non-explicit; first paired circulation; True 3 → 4 | USER | O017, O022 | **drafted: Chapters 03–04** (begins under her two fingers; True 4 at dawn, Chapter 04) |
-| T10 | 16 | First several mornings: Yuan opens and purifies Qingyue's 54 entrances | USER | O019, D08 | designed |
+| T10 | 16 | Days 2–4: Yuan opens and purifies Qingyue's 54 entrances (mapped and first touched on night 2, Chapter 06) | USER | O019, D08 | designed |
 | T11 | 16 | Xiao Sect visit; Ch.30 parentage reveal and expulsion; Ch.31 marriage pressure; Ch.32 accusation and Reflection Gorge; Yun Che's own retaliation; the Xiao Ying history | CANON order + USER (approved rebuild) | C021, D13 | designed |
-| T12 | 16 | Yuan True 5 (week two), True 6 the last night before she leaves; Qingyue Spirit 1 before she leaves | USER (approved) | O017 | designed |
-| T13 | 16 | Third week, the afternoon Kuangyun's party leaves: Qingyue goes with Chu Yueli, before the planned month is out; Yuanba's New Moon path discussed; Yuan moves to the Villa | CANON trigger + USER (approved) | O025, C015, C016, D11 | designed (OPEN-08 resolved) |
+| T12 | 16 | Yuan True 5 on night 4, the last night before she leaves; True 6 later under the Villa; Qingyue all 54 on day 4, Spirit 1 after she leaves | USER + Sara (delegated) | O017, O055 | designed |
+| T13 | 16 | Day 5, the afternoon Kuangyun's party leaves: Qingyue goes with Chu Yueli, four days after the wedding (the author, W-72), long before the planned month is out; Yuanba's New Moon path discussed; Yuan moves to the Villa at the month | CANON trigger + USER | O055, O025, C015, C016, C040, D11 | designed (OPEN-08 resolved) |
 
 T8 and T9 are on the page (Chapters 01–02 rewritten W-46, re-accepted W-49; Chapters 03–04 drafted), the night and first morning after the wedding are drafted in Chapter 05 (canon Ch.9–13), and the second day (the Xiao Sect letter, the hall, the first of her thirty-three entrances) in Chapter 06 (canon Ch.14–16); everything else above is designed.
 

@@ -9,7 +9,7 @@
 - The Xiao Sect's letter arrives (Ch.14); its party comes to the Floating Cloud branch to inspect it and assert authority, tied to Xiao Zheng's legacy. CANON (Ch.14, Ch.22; archive 22)
 - Kuangyun, the visiting young master, is predatory: wants Qingyue (Ch.31) and Lingxi (Ch.32). CANON (C021)
 - Orders Xiao Ba to seize or destroy the marriage document; Chu Yueli stops him (Ch.31). Orders Xiao Ba and Xiao Jiu to take Lingxi for "stealing" the Profound Opening Powder (Ch.32). CANON
-- Leaves after the confinement; in the AU calendar Qingyue leaves the same afternoon (O025). CANON + USER
+- Leaves after the confinement; in the AU calendar Qingyue leaves the same afternoon, day 5 (O055). CANON + USER
 
 Realm, age and exact rank: *to read* (Ch.14–31) before the chapters that use him.
 

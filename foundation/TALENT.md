@@ -234,7 +234,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 | | State |
 |---|---|
-| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 4, unsettled for some days; True 5 in week 2 and True 6 on the last night, O017) |
+| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 4, shaken on day 2; True 5 on night 4, the last night before she leaves; True 6 later, O017, O055) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed |

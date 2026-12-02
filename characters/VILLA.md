@@ -47,7 +47,7 @@ The forging hall's senior smith, known for balanced personal swords, not the sac
 - **Ling Yuefeng's personal disciple** (USER, W-69, O053), accepted by the Master himself at about fifteen; formally entered after the marriage (O020's timing). This replaces "formal junior sword disciple" and "not an heir of Ling Yuefeng".
 - Not tied to any of the three sacred swords; not an elder by inheritance.
 - **Who knows (S-13):** Yuan, Xiao Lie, Gu Yunting, the Master; Qingyue. The clan knows only that the Villa will take him in a month (Chapter 03; Chu Yueli, Chapter 04); the Master announces his disciple at the ceremony.
-- Lives in Floating Cloud City until Qingyue leaves in the third week (O025), finishes his family duties, then moves (USER, O020).
+- Lives in Floating Cloud City until Qingyue leaves on day 5 (O055), finishes his family duties, then moves (USER, O020).
 
 ## 5 · What the Villa knows
 
@@ -57,8 +57,8 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 
 | Period | Work |
 |---|---|
-| Days 1–4 | admission recognised; Yuan puts family and Qingyue's treatment first |
-| Days 5–7 | Gu corrects his transitions between forms; Yuan settles True 4 |
-| Week 2 | unfamiliar sequences to watch: understood at once, executed only after practice; True 5 |
-| Week 3 | holding Intent against a foe who will not commit; True 6 the night before Qingyue leaves |
-| After she leaves | Myriad Swords examined as his own art, not entered in the Villa's manuals; prepares to move |
+| Days 1–5 | admission recognised; Yuan puts family, the Xiao Sect crisis and Qingyue's treatment first; True 5 on night 4 |
+| Week 2 | Gu corrects his transitions between forms; Yuan settles True 5 |
+| Week 3 | unfamiliar sequences to watch: understood at once, executed only after practice |
+| Week 4 | holding Intent against a foe who will not commit; True 6 (date open, O055) |
+| At the month | Myriad Swords examined as his own art, not entered in the Villa's manuals; moves to the Villa |

@@ -1,6 +1,6 @@
 # CHARACTER_STATS — measurable state of every arc-1 person
 
-**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning and when Qingyue leaves (week 3).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
+**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning and when Qingyue leaves (day 5, O055).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
 
 Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span not yet read; it is never guessed.
 
@@ -10,8 +10,8 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
 |---|---|---|---|---|---|---|---|---|
-| **Jiang Yuan** | 16 | True 3 | True 6 | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
-| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | Spirit 1 | 21 natural → 54 open (day 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
+| **Jiang Yuan** | 16 | True 3 | True 5 (night 4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
+| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 soon after) | 21 natural → 54 open (day 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
 | **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | his own path (canon) | *to read* | crippled veins; Sky Poison Pearl after waking | Azure Cloud medicine and poison knowledge | none | CANON Ch.1 |
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
 | **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
@@ -51,7 +51,7 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 | Track | At the wedding | When she leaves |
 |---|---|---|
-| Profound realm | True 3 | True 6 |
+| Profound realm | True 3 | True 5 |
 | Entrances | 54 | 54 |
 | Sword Tribulations | 3 of 9 | 3 of 9 |
 | Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit |
@@ -77,7 +77,7 @@ File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equiv
 
 | # | Axis | Conclusion | Shown so far |
 |---|---|---|---|
-| 1 | Profound Realm | **True Profound 4**, not yet settled; True 5 in week 2, True 6 at month-end (O017). A strong feat never promotes his realm | Ch.04 breakthrough |
+| 1 | Profound Realm | **True Profound 4**, not yet settled; shaken on day 2 (Chapter 06); True 5 on night 4; True 6 later, under the Villa (O017, O055). A strong feat never promotes his realm | Ch.04 breakthrough |
 | 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by three Sword Tribulations and carried by complete True Dragon blood. Not yet tested on the page | — |
 | 3 | Body with blood and Profound Energy | 54 permanently open entrances, and stronger than another man's 54 (sheaths, True Dragon blood, the Talent; O047), give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
 | 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (initial), and quick, clean recovery. Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |

@@ -24,7 +24,7 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy | kept | 06 | outline |
 | 15 | Xiao Yulong's Probing | Yulong probes | his probing grows from the failed poison, not a lost bride | re-caused | 06 | outline |
 | 16 | Young Master Xiao, Looking for Death | Kuangyun's conduct | threat kept; Yuan not omnipresent | kept | 06 | outline |
-| 17–21 | medicine; acupuncture; entrances | Yun Che treats Qingyue | **Yuan** treats her over the first mornings; Yun Che's medicine shown elsewhere | re-caused | 06 | outline |
+| 17–21 | medicine; acupuncture; entrances | Yun Che treats Qingyue | **Yuan** treats her on days 2–4 (O019, O055); Yun Che's medicine shown elsewhere | re-caused | 06 | outline |
 | 22–29 | the Sect party; pressure on the clan | the clan bends to its guests | rebuilt around the brothers; Yuan's Villa standing junior | kept | 07 | outline |
 | 30 | (title to read) | Yulong exposes Che's parentage; Yunhai expels him | kept; Yuan's birth was never hidden; Lingxi's turn (XIAO_LINGXI §3) | kept + new | 08 | outline |
 | 31 | Frozen Cloud's Seven Fairies | the marriage argument; Kuangyun's grab for the document; Chu Yueli | the Xiao Ying argument is dead; Yulong attacks the Jiang promise; Qingyue claims it herself | re-caused | 09 | outline |
@@ -32,7 +32,7 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 33–34 | Star Concealed; Yulong's dantian | Yun Che's pill and his stab | his, for family, not for a lost bride; Yuan seeks evidence | re-caused | 10 | outline |
 | 35–36 | Birth Secret; My Name's Yun Che | Xiao Ying and the infant exchange | unchanged; separate from Yuan's history | kept | 10 | outline |
 | 37 | Heavenly God's Spiritual Veins | 21 natural; all 54 open | Yuan opened them | re-caused | 11 | outline |
-| 38 | Peerless Sage | Chu Yueli asks who did it; Yuanba's 9; the departure | Qingyue protects Yuan's identity; leaves in week 3 (O025) | re-caused | 11 | outline |
+| 38 | Peerless Sage | Chu Yueli asks who did it; Yuanba's 9; the departure | Qingyue protects Yuan's identity; leaves on day 5, four days after the wedding (O055) | re-caused | 11 | outline |
 
 Rule: an *outline* row is rewritten from the text before its chapter is drafted (LESSONS: dramatise source beats in order).
 

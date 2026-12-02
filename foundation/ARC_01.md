@@ -8,7 +8,7 @@
 
 ## 1 · Shape
 
-Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli and Yuan goes to Heavenly Sword Villa (O025, C016). About three weeks of story time pass.
+Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli (day 5, four days after the wedding, O055), with Yuan's move to Heavenly Sword Villa ahead at the month (O020). About five days of story time pass on the page: day 1 the wedding, day 2 the letter, day 3 the Xiao Sect arrives, day 4 the gathering, the expulsion and Chu Yueli, day 5 the departures (C040).
 
 **The spine:** a boy everyone thinks they've measured gets married, watches his brother come back from the dead as someone else, and finishes the month stronger than anyone guessed, with a wife who chose him and is about to leave.
 
@@ -26,7 +26,7 @@ Canon content is the archive's outline (W-07, file 34) plus the provisional rows
 | Ch.31–32 | the marriage confrontation; Chu Yueli intervenes; the accusation and Reflection Gorge | D07 dead (no Xiao Ying rescue argument); the attack is on a fathers' promise (E03) | 09 | Yuan home; Chu Yueli's panel when she weighs him | CANON + WORKING |
 | Ch.33–34 | Xiao Yulong | O018: Yulong's chain behind the poison surfaces (S-08) | 10 | Yuan home; Yun Che's panel for his answer | CANON + WORKING |
 | Ch.35–36 | Xiao Ying | the history told to the brother who stays | 10 | Xiao Lie | CANON |
-| Ch.37–38 | the 54 entrances revealed; the departure | O025: the afternoon Kuangyun's party leaves, third week; Yuan True 6, Qingyue Spirit 1 (O017); Yuan to the Villa (O020) | 11 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
+| Ch.37–38 | the 54 entrances revealed; the departure | O055/O025: the afternoon Kuangyun's party leaves, day 5; Yuan True 5 the night before, Qingyue all 54 (Spirit 1 after); Yuan to the Villa at the month (O020) | 11 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
 
 **Count:** about eleven chapters (Chapter 01 was split in two, W-31; `OPENING_MATRIX.md` holds the per-chapter rows). A span may take one chapter or three; the length of the canon span decides. The order of canon beats is kept (LESSONS: dramatize source beats in order, never skip ahead).
 

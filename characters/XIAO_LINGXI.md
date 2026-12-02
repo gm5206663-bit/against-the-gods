@@ -46,7 +46,7 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 
 ## 6 · Knows / does not know
 
-| | Wedding morning | When Qingyue leaves (week 3) |
+| | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
 | Knows | she made the porridge; Che collapsed | Che is not Xiao Ying's son; she was framed; fifteen years |
 | Does not know | Xiao Yang tampered with it; the reversed death; the Will inside her | Yun Che stabbed Yulong; the Will |

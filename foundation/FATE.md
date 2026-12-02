@@ -69,7 +69,7 @@ When a Chain event reaches him, write the real cause, what he wants, how his who
 
 Knows: its intervention, the Artifact, the intended link, the balance. Cannot control the Artifact's future. **Not established, so not written:** that it watches events, watches Yuan, understands the Talent, or revises its plan. Whether it ever notices the divergence stays open until a scene earns it.
 
-## 8 · When Qingyue leaves (third week, O025)
+## 8 · When Qingyue leaves (day 5, O055)
 
 | Who | Knows |
 |---|---|

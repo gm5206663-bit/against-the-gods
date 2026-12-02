@@ -430,6 +430,16 @@
    "owner": "canon/study/HEAVENLY_SWORD_VILLA.md",
    "status": "canon",
    "note": "Read in full at inkeast 2026-12-02 (W-69); Ling Wugou's hosting (Ch.204) not yet read."
+  },
+  {
+   "id": "C040",
+   "claim": "Canon's day count from the wedding to Qingyue's departure: Ch.16 \"the second day of getting married\" (the letter and Yulong's approach); Ch.20 \"the Xiao Sect's emissaries will arrive tomorrow\"; Ch.23 \"she only married into our Xiao Clan three days ago\" (the Sect's arrival); Ch.31 \"Xiao Che just got married four days ago\" (the gathering, the accusation, Chu Yueli); Ch.33 \"tomorrow's departure\"; Ch.37 the Sect leaves in the afternoon and Qingyue leaves with Chu Yueli; Ch.38 \"in the short span of a few days\".",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "foundation/TIMELINE.md",
+   "status": "canon",
+   "note": "Read in the English translation 2026-12-02 (W-72). Canon's stay is about four to five days; the author's four days (O055) compresses the Sect's arrival by one day."
   }
  ],
  "authored_facts": [
@@ -618,7 +628,7 @@
    "owner": "foundation/OC.md",
    "ruling": "author-delegated working design (archive file 26, 29, 39); checkpoint moved from month-end to the departure by OPEN-08 (Sara, delegated, 2026-12-01); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": ""
+   "note": "Superseded in part by O055 (2026-12-02, W-72): she stays four days, so True 5 comes on night 4 (the last night), True 6 later under the Villa, and Qingyue reaches Spirit 1 after she leaves."
   },
   {
    "id": "O018",
@@ -706,7 +716,7 @@
    "owner": "foundation/TIMELINE.md",
    "ruling": "author-delegated: 'sara you naturally decide' (2026-12-01); Sara's design — OPEN-08 resolved, P-004 closed; revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": "Keeps canon's trigger and canon's early departure (C016); the archive's month-end is withdrawn as a calendar. Day count is relative: re-check against any day references when Ch.14-36 are read. Approved 2026-12-01; grade stays provisional only because the canon day count (Ch.14–36) is still to be re-read (P-002)."
+   "note": "Keeps canon's trigger and canon's early departure (C016); the archive's month-end is withdrawn as a calendar. Day count is relative: re-check against any day references when Ch.14-36 are read. Approved 2026-12-01; grade stays provisional only because the canon day count (Ch.14–36) is still to be re-read (P-002). Superseded in part by O055 (2026-12-02, W-72): the trigger stands, the calendar is day 5, four days after the wedding, not the third week."
   },
   {
    "id": "O026",
@@ -1026,6 +1036,17 @@
    "ruling": "Sara design 2026-12-02 (W-71), OPEN-18; canon does not state the Elders' realms through Ch.38",
    "witness": "W-01",
    "note": "Revisable if a later canon chapter states the Second Elder's realm. Used in Chapter 06 (the hall): seven levels and a realm boundary above Yuan's True Profound 4."
+  },
+  {
+   "id": "O055",
+   "claim": "Xia Qingyue stays with Yuan four days after the wedding. Day 1 is the wedding; day 2 the Xiao Sect letter; day 3 the Sect party arrives; day 4 the gathering (canon Ch.25–36) and the last of the 54 entrances before dawn; on night 4 Yuan reaches True 5; on the afternoon of day 5, when Kuangyun's party leaves (C016), she goes with Chu Yueli. Spirit 1 comes after she leaves; Yuan's True 6 later, under the Villa.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/MARRIAGE.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-72: 'Xia Qingyue stayed with yuan for 4 days'); the day-by-day placement and the realm consequences are Sara's under OPEN-18, revisable; see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Supersedes the 'third week' of O025 and the week-2/week-3 realm checkpoints of O017. Canon's own count is close (C040)."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

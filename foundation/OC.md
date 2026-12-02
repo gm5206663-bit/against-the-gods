@@ -122,10 +122,10 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Hengliu Sword | restored high-grade Spirit Profound Artifact; part of him, joined to his body and sword path; carries tribulation thunder; a break costs him heavily; no consciousness yet | USER | O014, O016, O052 |
 | Virgin Seed | intact | USER | O022 |
 | Standing | **Ling Yuefeng's personal disciple**, Heavenly Sword Villa (the Villa Master took him himself); formal entry after the marriage; moves after Qingyue leaves | USER | O020, O053 |
-| Qingyue | Spirit Profound 1; all 54 open (his treatment); left with Chu Yueli the afternoon Kuangyun's party went (third week) | USER | O017, O019, O025 |
+| Qingyue | all 54 open (his treatment) on day 4; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |
 | Family wound | Xiao Lie and Lingxi in fifteen-year Reflection Gorge confinement; Yuan means to answer it by a credible path | CANON beat + USER (approved motive) | C021 |
 
-These checkpoint values are the *designed* state at month-end. Chapter 01 (the wedding morning) is drafted; `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
+These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapter 01 (the wedding morning) is drafted; `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
 
 ## Placed OCs
 

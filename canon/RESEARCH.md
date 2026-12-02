@@ -90,7 +90,7 @@ Rows not yet read directly (only through the archive's citations) are re-read be
 | Conflict | Files | Governs |
 |---|---|---|
 | Ch.38: Qingyue *identifies* Yuan as practitioner / *protects his identity* | 22 / 31R, 34 | 31R and 34 (22 names 31 as controlling) |
-| Departure at month end / in week 3 | 22, 26, 31R / O025 | O025 (author-approved) |
+| Departure at month end / in week 3 / after four days | 22, 26, 31R / O025 / W-72 | O055 (the author: four days) |
 | Fixed Dragon King and Dragon Emperor stages | 05, 25, 26, 38 | W-28: none (O032) |
 | Lingxi's "marry me" as play / as unretracted | 22 / W-29 | W-29 |
 | Hengliu written 横流 / 衡流 | 28 / 38 | 衡流 (the project's form) |

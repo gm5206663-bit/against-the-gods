@@ -34,7 +34,7 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 
 ## 5 · Knows / does not know
 
-| | Wedding morning | When Qingyue leaves (week 3) |
+| | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
 | Knows | Xiao Che collapsed after breakfast; Doctor Situ came; Che's true birth; Yuan's parents' last hours and place | the clan's sentence; Yuan's promise |
 | Does not know | the poisoner; the Pearl; the Will; the full Shen faction | who stabbed Yulong; the Will |

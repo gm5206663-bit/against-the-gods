@@ -65,7 +65,7 @@ The novel does not say how the restored history kept her alive without Xiao Ying
 | | Knows | Does not know |
 |---|---|---|
 | Wedding morning | Yuan is True 3 (the city knows, OPEN-14); Qingyue is Elementary 10; Xiao Che collapsed at breakfast (the city hears by noon); her father's talks with the Clan Head | Qingyue's true realm and sect; the poison; the Will; her first life |
-| Third week | the Xiao Sect's visit; Kuangyun's interest in Qingyue; the Ch.30 expulsion; Qingyue's Frozen Cloud identity once it is public (Ch.31) | that Yuan opened Qingyue's entrances; what Chu Yueli reports |
+| Days 3–5 | the Xiao Sect's visit; Kuangyun's interest in Qingyue; the Ch.30 expulsion; Qingyue's Frozen Cloud identity once it is public (Ch.31) | that Yuan opened Qingyue's entrances; what Chu Yueli reports |
 
 ## 6 · Bonds
 

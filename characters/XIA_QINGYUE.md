@@ -55,7 +55,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 
 ## 6 · Knows / does not know
 
-| | Wedding morning | When Qingyue leaves (week 3) |
+| | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
 | Knows | Yuan loves her; she chose him; her true realm; her sect's rule; Xiao Che collapsed | Yuan opened her 54; the Xiao Clan crisis; Xiao Lie and Lingxi are confined; she leaves as his wife |
 | Does not know | the poisoner; Yun Che's return; she is the Artifact; the Chain | the same; Yun Che's attack on Yulong |
@@ -79,7 +79,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Wedding night (Ch.8):** non-explicit closeness; first paired circulation; Yuan True 3 → 4. Her vital Yin stays intact (O022).
 - **Days 2–4:** consents to the treatment; Yuan opens her 33 closed entrances; all 54 open by day 4. Heavenly God's Spiritual Veins.
 - **Ch.30–32:** speaks for the marriage herself; asks Chu Yueli to protect Lingxi.
-- **Third week (Ch.37–38; O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); reaches Spirit 1; leaves with Chu as Yuan's wife. They agree on letters and family channels.
+- **Day 5 (Ch.37–38; O055, O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); leaves with Chu as Yuan's wife, all 54 open, Spirit 1 soon after. They agree on letters and family channels.
 
 ## 9 · Forward
 

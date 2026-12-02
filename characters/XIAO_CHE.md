@@ -40,7 +40,7 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 
 ## 5 · Knows / does not know
 
-| | Wedding morning | When Qingyue leaves (week 3) |
+| | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
 | Knows | both lives; the powder; the Pearl; Yuan is his brother; Qingyue is his sister-in-law | Yulong framed Lingxi; his own expulsion; his true birth (Ch.36) |
 | Does not know | who ordered it; the Will | the Will; that Yuan suspects him of the Yulong wound |

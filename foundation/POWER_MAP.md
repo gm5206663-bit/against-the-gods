@@ -18,7 +18,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 | Track | Now | What the page has shown | Owner |
 |---|---|---|---|
-| Realm | **True Profound 4**, reached before dawn. It needs some days to settle. True 5 comes in week 2 and True 6 on the last night (O017) | the door held shut since dawn (Ch.03); the breakthrough in paired circulation; hunger at dawn (Ch.04) | `STATUS.md`, `TALENT.md` §9 |
+| Realm | **True Profound 4**, reached before dawn. Shaken on day 2 (Chapter 06); True 5 on the last night before she leaves (night 4); True 6 later, under the Villa (O017, O055) | the door held shut since dawn (Ch.03); the breakthrough in paired circulation; hunger at dawn (Ch.04) | `STATUS.md`, `TALENT.md` §9 |
 | **Adaptation Talent** (O003) | Tier 1 Mortal Foundation, late Mature | **never named, even in narration** (TALENT §8, §10). Written only as results: he took her current in and made it his own (Ch.04) | `TALENT.md` |
 | **Nine-Tribulation Sword Heart Body** (O004) | 3 of 9 Tribulations; 54 entrances, each a sword sheath; Sword, Metal and Space active (O033); Innate Sword Heart (O039) | knives in his channels at seven, which quieted under her hands; the Third Tribulation at thirteen (Ch.03); the fifty-four sheaths ring at True 4 (Ch.04) | `OC.md`, `SWORD_PATH.md`, `BODIES` |
 | **Space sense** | the inborn sense of distance and position (O033) | follows Xiao Yang's hidden late-Elementary aura step by step without hearing it (Ch.04) | `NATURAL_TALENTS.md` |
@@ -45,7 +45,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 | Person | Realm now | Body, arts and gear | Shown on the page | Owner |
 |---|---|---|---|---|
-| **Xia Qingyue** | True 10, hidden; presents as Elementary 10. Spirit 1 when she leaves (O017) | Ice; Frozen Cloud Arts; 21 natural entrances, 54 from day 4 (O019); Nine Profound Exquisite Body, whose energy turns in nine (S-12); Heart of Snow Glazed Glass ("never wrong about a person") | her cold eased his Sword Qi at seven; she pressed Frozen Cloud ice into him at thirteen; she reads his realm with two fingers (Ch.03); ice crystal and frost; Twin Circulation; candles put out with one wave (Ch.04) | `characters/XIA_QINGYUE.md`, `XIA_QINGYUE_LIFE` |
+| **Xia Qingyue** | True 10, hidden; presents as Elementary 10. Spirit 1 soon after she leaves (O055) | Ice; Frozen Cloud Arts; 21 natural entrances, 54 from day 4 (O019); Nine Profound Exquisite Body, whose energy turns in nine (S-12); Heart of Snow Glazed Glass ("never wrong about a person") | her cold eased his Sword Qi at seven; she pressed Frozen Cloud ice into him at thirteen; she reads his realm with two fingers (Ch.03); ice crystal and frost; Twin Circulation; candles put out with one wave (Ch.04) | `characters/XIA_QINGYUE.md`, `XIA_QINGYUE_LIFE` |
 | **Xiao Che** | Elementary 1; vein broken from outside at birth | the Pearl, which is broken but can detoxify, refine, fuse and store; Azure Cloud medicine; he needs Seven Profound Gem Grass, a Purple Veined Heaven Crystal and an Earth beast core | reads a groom's liver (Ch.03); twenty cups, then the wine poured out of his hand (Ch.04) | `characters/XIAO_CHE.md` |
 | **Xiao Lie** | Spirit 10 peak, for five years; the city's strongest | not stated | white knuckles; smiles and endures (Ch.03–04) | `characters/XIAO_LIE.md` |
 | **Xiao Lingxi** | early Elementary 6 | not stated | — | `characters/XIAO_LINGXI.md` |

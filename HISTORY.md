@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — She stays four days (Sara, fifty-sixth pass)
+
+- **The author (W-72):** "Xia Qingyue stayed with yuan for 4 days."
+- **Checked in canon first (C040):** Ch.16 "the second day of getting married"; Ch.23 "married three days ago" (the Sect arrives); Ch.31 "married four days ago" (the gathering); Ch.37 the Sect and Qingyue leave the same afternoon. Canon's own stay is four to five days, so the author's ruling sits close to the novel, and my "third week" (O025) was the outlier.
+- **Placed (O055, USER; the day-by-day is mine under OPEN-18):** day 1 the wedding; day 2 the letter (Chapter 06); day 3 the Sect arrives; day 4 the gathering, with all 54 open before dawn; night 4 Yuan reaches True 5; day 5 afternoon she leaves with Chu Yueli as Kuangyun's party goes. Spirit 1 comes after she leaves; Yuan's True 6 later, under the Villa.
+- **Updated:** MARRIAGE §4–§6, POWER_MAP, ARC_01, FATE §8, TIMELINE T10–T13, OPENING_MATRIX, CHARACTER_STATS §1 and §4, OC, TALENT, ADAPTATION_LOG D11, OPEN, STORY, RESEARCH; VILLA, SITU_XUAN, XIA_QINGYUE, CHU_YUELI, XIAO_KUANGYUN and the four household cards; O017 and O025 notes; the Chapter 05 wire. Chapters 01–06 needed no prose change (Ch.06's treatment already runs "not tonight, or tomorrow").
+- **My mistake:** O025's own note said to re-check the day count when Ch.14–36 were read. They were read (W-01, files on disk), and I never ran that check; the canon count had been sitting there since.
+- **Lesson:** L48.
+
 ## 2026-12-02 — Chapter 06 drafted: the hall and the first of the thirty-three (Sara, fifty-fifth pass)
 
 - **The author (W-71):** "Next chapter."
