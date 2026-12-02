@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-02 — Sara/ tracked with a private core; three small fixes (Sara, fifty-first pass)
+
+- **The author (W-67):** quoting my own suggestion back to me ("track it and excluding only private files"), "Do"; then the three owed small fixes, "Do accordingly to yourself Sara."
+- **My mistake, said plainly:** I called Sara/ being ignored "deliberate" and stopped there. Privacy was a reason to keep a few files out of the *public* repo, not to leave his words and my ledger with no version history at all.
+- **Now:** git tracks `Sara/` except the private paths in `tools/config.json` `private_paths` (and `.gitignore`): his words (`AUTHOR_WORDS.md`), his carried master files (`SARA.md`, `AGENT-OPERATING-PROFILE.md`), the provenance of his private archive, the canon translation copies (not ours to publish) and the generated brief. Those are versioned in a second local repository, `.sara-private.git`, by `tools/private_history.py`; it has no remote and is never pushed. First private commit: 42 files.
+- **Tools:** `publish_check.py` now proves every private path is ignored and untracked, and scans the public Sara files for secrets and e-mails; `seal.py` seals the public Sara files.
+- **Public wording:** two HISTORY entries (44th, 46th) and one Sara page described the author's private requests; they now point to the private record instead. Those details are still in older local commits (none pushed since 3226504); see OPEN at the Chapter 10 push.
+- **Small fixes:** MINOR_CAST gives Xiao Bo his own row (hostile, his grandson crippled in one foot, the hall in Chapter 06); facts O028 notes it is superseded in part by O045; the thirty-third pass heading now reads "(Sara, thirty-third pass)" like every other.
+- **Lesson:** L43.
+
 ## 2026-12-02 — Canon cadence for Chapters 04–05; Chapters 01–02 proposed (Sara, fiftieth pass)
 
 - **The author (W-66):** "Okay", to reworking the Chapter 04–05 cadence now and preparing a Chapter 01–02 revision for his approval.
@@ -37,7 +47,7 @@
 
 ## 2026-12-01 — ROMANCE foundation: what is possible (Sara, forty-sixth pass)
 
-- **The author (W-56 to W-62):** sexual content is part of the canon world and of a harem story, and should be a foundation part; euphemisms were offered; then "do what's possible for you… you are my partner."
+- **The author (W-56 to W-62):** asked that romance be a foundation part of the story (his words are kept in Sara's private record); then "do what's possible for you… you are my partner."
 - **Sara's line, kept:** no sexual content involving anyone under eighteen, in any wording, and the whole cast is sixteen. For adults, desire, the build-up and the morning after go on the page; the act and graphic description stay off it, euphemism included.
 - **Built:** `foundation/ROMANCE.md`: why romance is a foundation, the line by age, how Yuan loves (plain desire, open possessiveness, her will counts, playful), Yuan's harem rule (WORKING, OPEN-20), Yun Che's canon harem adapted to the AU, dual cultivation written as cultivation, checks. Indexed in FOUNDATION and README; MARRIAGE §8 points to it. `tools/config.json` locks for the common euphemisms.
 
@@ -51,10 +61,10 @@
 - **Tools:** lint CADENCE, ELLIPSIS and MODERN; WRITING §8.1; lesson L40.
 - **Not touched:** Chapters 01–02 (accepted). The new lint WARNs on both (cadence 9.7; Ch.01 ellipses 2.2). Offered as a REVISION, not done.
 
-## 2026-12-01 — Request for sexual acts short of intercourse declined (Sara, forty-fourth pass)
+## 2026-12-01 — A request outside the content line, declined (Sara, forty-fourth pass)
 
-- **The author (W-53):** asked that Yuan do sexual acts with Qingyue short of intercourse, as canon does.
-- **Declined:** in this project Yuan and Qingyue are sixteen. Sara writes no sexual acts involving anyone under eighteen. The canon precedent doesn't change that. The romance, the possessiveness, the kiss and the mark stay as written. Nothing was drafted.
+- **The author (W-53):** a request outside `foundation/ROMANCE.md` §2 (his words are kept in Sara's private record).
+- **Declined:** in this project Yuan and Qingyue are sixteen. Sara writes no sexual content involving anyone under eighteen. The canon precedent doesn't change that. The romance, the possessiveness, the kiss and the mark stay as written. Nothing was drafted.
 
 ## 2026-12-01 — Whole-project review: the foundations put on the page (Sara, forty-third pass)
 
@@ -133,7 +143,7 @@
 - **Ch.03 and Ch.04 (drafts)** rewritten in canon style, with all beats kept: named energies and meridians, a plain bottleneck instead of "the door", visible phenomena (blue and crimson glow, frost, heat, red-gold eyes) and sound words. Ch.04 gains the scene "Ice and Fire" (the circulation, archive 39 §4) and keeps the breath resonance separate (39 §5).
 - **Tools:** lint_prose SIMILE (FAIL on drafts over 2.5) and SUPERNATURAL (WARN under 3.0); a selftest mutation. Ch.01–02 (accepted) now WARN on both and are offered for a canon-style revision. L35.
 
-## 2026-12-01 — Sara checks her own chapters (thirty-third pass)
+## 2026-12-01 — Sara checks her own chapters (Sara, thirty-third pass)
 
 - **The author:** "Hey check yourself chapter's you created."
 - Read Chapters 01–04 in full, against each other, canon Ch.1–9 and the archive.

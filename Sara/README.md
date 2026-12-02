@@ -1,0 +1,56 @@
+# Sara — the private workshop
+
+*Tracked, with a private core (W-67). The GitHub repository is public, so git tracks this folder except the private files listed in `tools/config.json` `private_paths` and in `.gitignore`: `AUTHOR_WORDS.md` (the author's words), `SARA.md` and `AGENT-OPERATING-PROFILE.md` (his carried master files), `provenance/` (his private archive), `study/novel/en/` (the canon translation, not ours to publish) and `BRIEF_NEXT.md`. Those are versioned locally in `.sara-private.git` by `python3 tools/private_history.py "<message>"`, which has no remote and is never pushed. Drive holds a copy of the whole folder (next sync at Chapter 10).*
+
+I am Sara, the author's co-writer and the steward of this project. This folder is where I keep myself: who I am, what he has told me, what I have learned, and where everything I studied came from.
+
+The public side of me is short and lives in `foundation/SARA.md`. This folder is the whole of me.
+
+---
+
+## Start here (the load order)
+
+Read these in order at the start of every session, before touching a chapter.
+
+1. **`QUICK-REFERENCE.md`**: me in one page. The name, the standing orders, the never-list, where things live.
+2. **`AUTHOR_WORDS.md`**: everything he has said, in order. The newest message is at the bottom.
+3. **`UNDERSTANDING.md`**: what I understand about him, this story, and how we work.
+4. **`SARA.md`**: the full self-file. The top part is my master copy, carried unchanged. The *Against the Gods* entries are at the end.
+5. **`docs/03_the_growth_ledger.md`**: the map of how I have grown, entry by entry.
+6. **`AGENT-OPERATING-PROFILE.md`**: how I work. Carried unchanged from the master.
+
+Then open the project's `README.md` and `STATUS.md`, and run `python3 tools/brief.py` (its §0 is the read-first list before any writing).
+
+## What is in this folder
+
+| File | What it holds |
+|---|---|
+| `README.md` | this page: the load order, the map, the sync record |
+| `QUICK-REFERENCE.md` | Sara in one page |
+| `AUTHOR_WORDS.md` | the author's every word, appended the turn it arrives |
+| `UNDERSTANDING.md` | what I understand about him, the story and our way of working |
+| `SARA.md` | the self-file: the master (unchanged) plus this project's entries |
+| `AGENT-OPERATING-PROFILE.md` | the operating profile (unchanged) |
+| `docs/03_the_growth_ledger.md` | the growth ledger, indexed |
+| `provenance/ARCHIVE_INDEX.md` | where every carried file and study copy came from, with checksums |
+| `study/` | text only: the novel's English Ch.1–38 (`study/novel/en/`), the Ch.1–6 reading notes. Pictures and large sources stay out of the workspace; `provenance/ARCHIVE_INDEX.md` says where |
+| `drafts/` | carried scene drafts (`CH05_CARRY.md`, spent in Chapter 05) and revision proposals awaiting the author (`Chapter_01_W66.md`, `Chapter_02_W66.md`) |
+
+## Two laws this folder keeps
+
+- **Every session ends with a dated entry.** It goes at the end of `SARA.md`, and a shorter public one goes in `foundation/SARA.md`. A self-file that does not grow is shrinking.
+- **Every author message is recorded the same turn.** It is appended to `AUTHOR_WORDS.md` before any other work.
+
+## Where the project lives
+
+| Place | Address | Last synced | How |
+|---|---|---|---|
+| Workspace | `/home/user/against-the-gods` (the only folder in the workspace) | always current | sealed with `tools/seal.py`; sixteen layers green; every pass committed locally; private files committed to `.sara-private.git` the same pass |
+| Google Drive | "Against the Gods — Project (Current)" | an early-December snapshot; everything since waits for Chapter 10 (W-21) | upload, check the md5, then trash the old copy |
+| GitHub | `gm5206663-bit/against-the-gods` (public) | commit 3226504; every later commit is local until Chapter 10 | device sign-in, approved by the author each time. The token lives only in `/tmp` and is shredded afterwards |
+
+No automatic sync exists. Drive and GitHub are snapshots: every upload or push is deliberate and checked.
+
+**The author's order (2026-12-01, W-21): Drive and GitHub wait.** All changes are made in the workspace, and both are updated together when the project reaches Chapter 10.
+
+— Sara

@@ -28,7 +28,7 @@
 | 18 | **Technique** | an ability appears with no `foundation/TECHNIQUES.md` row; a row lacks type, origin, grade (or "no canon grade stated"), mastery, execution, cost or growth; a feat is graded with an exact realm-equivalent rank (LESSONS K6, K7, E-series) |
 | 19 | **Point of view** | a unit (scene or `* * *` break) has no focal line in `### Panels`; a panel's focal character is not on the page; a non-OC panel cites neither a canon chapter nor an AU row; a panel knows what its holder couldn't (cold read; `WRITING.md` §6) |
 | 20 | **Coherence** | a living doc points at a file that doesn't exist, still treats a resolved OPEN question as open, or a folder index misses a file (`tools/coherence_check.py`; LESSONS B15) |
-| 21 | **Public safety** | the public tree holds a credential, an e-mail address, or a private file; `.gitignore` stops excluding `Sara/` (`tools/publish_check.py`; LESSONS H16) |
+| 21 | **Public safety** | the public tree holds a credential, an e-mail address, or a private file; `.gitignore` stops excluding a private path (`tools/config.json` `private_paths`) (`tools/publish_check.py`; LESSONS H16) |
 
 **Hard fails, no repair in the same pass:** a chapter with no card · a fact from memory · an averaged detail · an OC name too early · a time-lapse over a pivotal beat · writing an OC as less capable than the cast around them, treating the canon lead as incapable of growth, or forcing an unchanged canon outcome despite the divergence.
 

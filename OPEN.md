@@ -72,7 +72,7 @@ The author: the novel governs, and all the adaptations are to be used "as much a
 
 **Timing (author, 2026-12-01):** Drive and GitHub wait. Work stays in the workspace, and both are synced and pushed together when the project reaches Chapter 10.
 
-The mirror will be a **public** repository. Sara/ (the private workshop) is excluded by `.gitignore`, and `tools/publish_check.py` proves on every run that no credential, e-mail address or private file is in the public tree. There is no GitHub connector in this workspace, so the author authorised GitHub's device sign-in in his own browser (public-repo scope only), and Sara created and pushed https://github.com/gm5206663-bit/against-the-gods on 2026-12-01. The token lived only in temporary memory outside the project: never in a file, a URL, a log or the repository config. Each push is a deliberate snapshot, not auto-sync.
+The mirror will be a **public** repository. Sara/ is tracked except its private files (W-67: the author's words, his carried master files, the private archive provenance, the canon study texts), which `.gitignore` excludes and `tools/private_history.py` versions locally, and `tools/publish_check.py` proves on every run that no credential, e-mail address or private file is in the public tree. There is no GitHub connector in this workspace, so the author authorised GitHub's device sign-in in his own browser (public-repo scope only), and Sara created and pushed https://github.com/gm5206663-bit/against-the-gods on 2026-12-01. The token lived only in temporary memory outside the project: never in a file, a URL, a log or the repository config. Each push is a deliberate snapshot, not auto-sync.
 
 ### OPEN-11 · Status of the working designs — **RESOLVED 2026-12-01 (author: "okay")**
 

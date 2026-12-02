@@ -5,12 +5,12 @@ The author ruled the GitHub mirror public (OPEN-06, 2026-12-01). Standing rules:
 no credentials in story files, repos, URLs or logs; Sara's workshop is private.
 Every run proves the public tree is safe, so publishing is never a surprise.
 
-Checks (every text file that would be published: the tree minus .git, Sara/,
-__pycache__ and the .gitignore patterns below)
+Checks (every text file that would be published: the tree minus .git, the private
+history repo, __pycache__ and the private paths in config "private_paths")
   SECRETS  no access tokens, API keys, private keys, or credentials in URLs
   EMAILS   no e-mail addresses (personal contact details stay out of a public repo)
-  PRIVATE  .gitignore exists and excludes Sara/; if a git index exists, nothing
-           under Sara/ is tracked
+  PRIVATE  .gitignore exists and lists every private path (Sara's private files,
+           W-67); if a git index exists, no private path is tracked
 
 Usage: python3 tools/publish_check.py [--quiet]
 """
@@ -21,7 +21,7 @@ import sys
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 import _common as C  # noqa: E402
 
-SKIP_DIRS = {".git", "Sara", "__pycache__"}
+SKIP_DIRS = {".git", ".sara-private.git", "__pycache__"}
 TEXT_EXT = {".md", ".py", ".json", ".txt", ".sha256", ".gitignore", ""}
 SECRET_PATTERNS = [
     ("GitHub token", r"\bgh[pousr]_[A-Za-z0-9]{30,}"),
@@ -36,12 +36,24 @@ SECRET_PATTERNS = [
 EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b")
 
 
+def private_paths():
+    return list(C.config().get("private_paths", ["Sara/"]))
+
+
+def is_private(rel, privs):
+    rel = rel.replace("\\", "/")
+    return any(rel == q or (q.endswith("/") and rel.startswith(q)) for q in privs)
+
+
 def public_files(root):
+    privs = private_paths()
     for p in sorted(root.rglob("*")):
         if not p.is_file():
             continue
         parts = p.relative_to(root).parts
         if any(x in SKIP_DIRS for x in parts) or p.suffix == ".pyc":
+            continue
+        if is_private(p.relative_to(root).as_posix(), privs):
             continue
         if p.suffix in TEXT_EXT or p.name == ".gitignore":
             yield p
@@ -75,24 +87,27 @@ def run():
     gi = root / ".gitignore"
     pbad = 0
     if gi.exists():
-        rules = [ln.strip() for ln in gi.read_text(encoding="utf-8").splitlines()]
-        if not any(r in {"Sara/", "Sara", "/Sara/", "/Sara"} for r in rules):
-            rep.bad("PRIVATE: .gitignore does not exclude Sara/ — the private workshop would be published")
-            pbad += 1
+        rules = {ln.strip().lstrip("/") for ln in gi.read_text(encoding="utf-8").splitlines()}
+        whole = rules & {"Sara/", "Sara"}
+        for q in private_paths():
+            if q not in rules and q.rstrip("/") not in rules and not whole:
+                rep.bad(f"PRIVATE: .gitignore does not exclude {q} — a private file would be published")
+                pbad += 1
     elif (root / ".git").exists():
-        rep.bad("PRIVATE: a git repository exists but there is no .gitignore excluding Sara/")
+        rep.bad("PRIVATE: a git repository exists but there is no .gitignore excluding the private paths")
         pbad += 1
     if (root / ".git").exists():
         try:
             tracked = subprocess.run(["git", "-C", str(root), "ls-files"], capture_output=True, text=True, timeout=20).stdout.split("\n")
         except Exception:  # noqa: BLE001
             tracked = []
+        privs = private_paths()
         for t in tracked:
-            if t.startswith("Sara/"):
+            if t and is_private(t, privs):
                 rep.bad(f"PRIVATE: git tracks private file {t}")
                 pbad += 1
     if not pbad:
-        rep.ok("PRIVATE: Sara/ stays out of the public tree")
+        rep.ok("PRIVATE: Sara's private files stay out of the public tree")
     return rep
 
 

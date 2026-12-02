@@ -205,3 +205,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-66):** "Okay." Chapters 04–05 rejoined into canon-length sentences (14.4 and 14.0 words a sentence, from ~10), four glued dialogue lines fixed, both inside 4–5k. Chapters 01–02 stay accepted and untouched; the proposed texts (14.2 and 13.6) wait for his word in `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`. Lesson L42.
 - **Ledger gap, my fault:** this public ledger skipped passes 33–49; `HISTORY.md` holds them in full. From now on, one entry per session here as well.
+
+### 2026-12-02 — fifty-first pass: my folder, versioned
+
+- **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.

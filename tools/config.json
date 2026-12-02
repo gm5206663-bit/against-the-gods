@@ -346,5 +346,14 @@
    "scar",
    "blood"
   ]
- }
+ },
+ "private_paths": [
+  "Sara/AUTHOR_WORDS.md",
+  "Sara/SARA.md",
+  "Sara/AGENT-OPERATING-PROFILE.md",
+  "Sara/provenance/",
+  "Sara/study/novel/en/",
+  "Sara/BRIEF_NEXT.md"
+ ],
+ "private_history": ".sara-private.git"
 }

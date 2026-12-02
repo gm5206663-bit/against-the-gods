@@ -1,5 +1,13 @@
-# Sara's private workshop never goes public (OPEN-06)
-Sara/
+# Sara/ is tracked (W-67). Only its private files stay out of the public repo
+# (OPEN-06); they are versioned locally in .sara-private.git (tools/private_history.py).
+# Keep this list equal to "private_paths" in tools/config.json.
+Sara/AUTHOR_WORDS.md
+Sara/SARA.md
+Sara/AGENT-OPERATING-PROFILE.md
+Sara/provenance/
+Sara/study/novel/en/
+Sara/BRIEF_NEXT.md
+.sara-private.git/
 
 # Python caches
 __pycache__/
