@@ -225,7 +225,7 @@ Four people came walking up the road. In front was a young man of about twenty, 
 
 Yulong saw his father's face change. Xiao Yunhai could read Xiao Kuangyun's cultivation easily enough. From the old man, he could sense nothing at all… and a man at the Spirit Profound Realm sensed nothing only when the other was so far above him that the gap had no bottom.
 
-At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day after the wedding, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood what that meant. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to be thrown about and to ask after Xiao Che between falls. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
+At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day of the marriage, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood what that meant. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to be thrown about and to ask after Xiao Che between falls. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
 
 Then one of the eagles set a wooden box in Xiao Yunhai's trembling hands.
 
@@ -263,7 +263,7 @@ Kuangyun stood with his mouth open.
 
 "Who," he said at last, and his voice shook, "was that?"
 
-*There it is.* Yulong's heart twisted, and then, slowly, went still. "Xia Qingyue. The richest merchant's daughter, and the most beautiful woman in Floating Cloud City. She married three days ago… to Jiang Yuan." He watched the name land, and saw Kuangyun remember the Villa, and the hunger stay anyway.
+*There it is.* Yulong's heart twisted, and then, slowly, went still. "Xia Qingyue. The richest merchant's daughter, and the most beautiful woman in Floating Cloud City. She married the day before yesterday… to Jiang Yuan." He watched the name land, and saw Kuangyun remember the Villa, and the hunger stay anyway.
 
 "Married." Kuangyun's sallow face flushed dark. "A fairy like that, married to a clan's stray… That's absurd!" He took a step toward the Fifth Elder's gate.
 
@@ -386,7 +386,7 @@ Then Xiao Moshan turned his head and looked down at him, without any expression,
 - B5 C021 -> Moshan's canon warning against snatching wives now carries a second clause: "you have just seen what that costs in this city"
 - B6 D01/D08 -> the grave beat stays with Che's secret and with Xiao Lie; Yulong overhears it on day 2 under Xiao Lie's aura (Spirit 10 on Nascent 3, the honest case), a swollen face and two missing teeth on him
 - B7 D04/O034 -> canon's "Come sleep on the bed" is dead: husband and wife share the bed from the wedding night; canon's 3am treatments are Yuan's entrance work (fourteen tonight)
-- B8 C016/S-07 -> Yuan sends Qingyue to her master's icicle transmitter, knowing Chu Yueli is near from the frozen cup (Chapter 05)
+- B8 C016/S-07 -> Qingyue sends word to her master by the icicle transmitter before Yuan can ask; he knows Chu Yueli is near from the frozen cup (Chapter 05)
 - B9 AU -> Xiao Moshan watches the Fifth Elder's courtyard from the Clan Master's roof at three in the morning; Xiao Lie cannot feel him
 - B10 W-78/S-08 -> Xiao Che, who learned in the infirmary (Chapter 06) that Yulong paid for the powder, follows Yuan to the gate, judges the burst channels with a physician's eye ("no medicine on this continent, or on the one I came from"), and hears from Yuan that the porridge debt is still his; canon's Ch.33–34 retaliation keeps its owner and loses its target's dantian as the only prize (B-28)
 - B11 D01/O001 -> at the grave Xiao Lie speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and of a Che who now weighs people; canon's "Che'er is married now" is dead (Yuan is the groom, O011, D04; W-78)

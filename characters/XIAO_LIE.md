@@ -37,7 +37,7 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 | | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
 | Knows | Xiao Che collapsed after breakfast; Doctor Situ came; Che's true birth; Yuan's parents' last hours and place | the clan's sentence; Yuan's promise |
-| Does not know | the poisoner; the Pearl; the Will; the full Shen faction | who stabbed Yulong; the Will |
+| Does not know | the poisoner; the Pearl; the Will; the full Shen faction | that Yulong overheard him at the grave (he searched the boy's face and let it go, Chapter 07); the Pearl; the Will |
 
 ## 6 · Bonds
 
@@ -51,4 +51,8 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 
 ## 7 · Arc 1
 
-Sends for Doctor Situ (Ch.1–2). Holds Yuan back from turning Ch.32 into a fight that would worsen the sentence. Chooses the Gorge. Leaves his house in Yuan's keeping.
+- **Day 1 (Chapters 01–04):** sends for Doctor Situ; the wedding; "take an early rest".
+- **Day 2 (Chapters 05–07):** receives the bride's tea after he comes out of his room ("Good"); dares Xiao Bo over the foot and watches the Sword Souls in the hall (Chapter 06); at Xiao Ying's grave in the afternoon says "not your real child" aloud, and Yulong overhears; his aura on Yulong is the honest Spirit 10 on Nascent 3 (Chapter 07).
+- **Day 3 (Chapter 07):** at the gate his aura stops Xiao Yunhai's palm at Yuan's back; "Your father would have taken the head." The Powder in the Clan Master's hands; that night he stops Lingxi going to steal it, and sees Xiao Moshan on the roof.
+- **Day 4 (Chapter 08):** cannot swear on Xiao Ying's honour (Ch.30); holds Yuan back from turning Ch.32 into a fight that would worsen the clan's sentence (W-84); chooses the Gorge.
+- **Day 5:** Yuan leaves for the Villa with the promise to bring him and Lingxi out of the Gorge; the courtyard stays with Uncle Hong.

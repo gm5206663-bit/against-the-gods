@@ -75,7 +75,7 @@ The novel does not say how the restored history kept her alive without Xiao Ying
 | Xia Qingyue | resentment on her side, nothing on Qingyue's | INFERENCE |
 | Xiao Che | never spoken to; contempt at a distance. His memory of her is a blur | CANON (Ch.1892) + INFERENCE |
 | Xiao Lingxi | dislike both ways. Lingxi finds her aloof and cruel to Little Che by look alone | CANON (Ch.1892) |
-| Xiao Yulong | her father's proposed match; neither wants the other; neither refuses | WORKING (O036) |
+| Xiao Yulong | her father's proposed match; neither wanted the other; since Yuan took his hand and cultivation (Chapter 07) the match is dead in all but word, and she is relieved | WORKING (O036) + INFERENCE |
 | Situ Nan | his only daughter and his best coin; she knows both | WORKING (O036) |
 | Situ Yun | the kinsman who kept her alive; she treats him as a servant of the house | WORKING (O036) |
 
@@ -84,7 +84,7 @@ The novel does not say how the restored history kept her alive without Xiao Ying
 | Chapter span | What she does | Label |
 |---|---|---|
 | Ch.4–6 (our Ch.03) | among the governor's party at the Xiao hall. She watches Yuan lift the veil. One line to the girl beside her about the mule rider at the door, loud enough for the row in front | WORKING (O036) |
-| Ch.14–24 (our 06–07) | stands at her father's shoulder when Situ Nan greets Xiao Kuangyun (Ch.22). Her eye moves from Floating Cloud to the Xiao Sect; Kuangyun's eye is already on Qingyue | WORKING (O036) |
+| Ch.14–24 (our 06–07) | not named on the page in Chapter 07, where the Governor brings gifts to the gate; if shown later, she stood at her father's shoulder when Situ Nan greeted Xiao Kuangyun (Ch.22). Her eye moves from Floating Cloud to the Xiao Sect; Kuangyun's eye is already on Qingyue | WORKING (O036) |
 | Ch.25–32 (our 08–09) | among the city's nobles at the assembly. She is pleased when Qingyue is pressed in Ch.31 and silent when Chu Yueli comes down from the sky | WORKING (O036) |
 
 She is texture in arc 1, never a plot engine. She causes nothing the canon chain needs; she shows how the city's top families measure Yuan, Qingyue and Xiao Che.

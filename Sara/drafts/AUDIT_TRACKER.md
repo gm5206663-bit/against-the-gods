@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-characters/ in the listed order (chapters 01–07 done, W-86–W-87).
+foundation/ in the listed order (chapters done W-86–W-88; characters done W-88). Known foundation item already seen: POWER_MAP §4 S-04 row is stale ("has not happened yet").
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -28,24 +28,24 @@ chapters → characters → foundation → canon → root files → Sara → too
 | chapters/Chapter_04.md | 6349 | **done** (W-86): read in full; one missed Qing Lian address fixed (the wine jar); Space sense, the mark, the neck habit, the bottleneck all consistent |
 | chapters/Chapter_05.md | 6590 | **done** (W-87): the bride's tea (added W-85) happened before Xiao Lie came out of his room, so it was moved after his entrance; the zhengtu was "two days ago", corrected to yesterday; Yuan "knew" Chu Yueli's voice from a visit he was not present for, corrected to recognising whose it must be |
 | chapters/Chapter_06.md | 7252 | **done** (W-87): "an Elementary disciple of Frozen Cloud Asgard" in Qingyue's thought would hint the city knows her sect; corrected to "a girl at the tenth level of the Elementary Profound Realm"; rest consistent (W-84 backing, Che's day, the method, O060) |
-| chapters/Chapter_07.md | 7428 | **done** (W-87): two attribution errors from the W-78 insertions fixed: "He looked down at the end of his own arm" read as Che (now Yulong), and "He reached for her," he said read as Che (now Yuan); rest consistent (W-84, W-85, O059–O062) |
-| characters/CHU_YUELI.md | 416 | pending |
-| characters/JIANG_YANCHENG.md | 550 | pending |
-| characters/MINOR_CAST.md | 745 | pending |
-| characters/README.md | 638 | pending |
-| characters/SHEN_FAMILY.md | 528 | pending |
-| characters/SHEN_RUYAN.md | 456 | pending |
-| characters/SITU_HOUSE.md | 692 | pending |
-| characters/SITU_XUAN.md | 1834 | pending |
-| characters/VILLA.md | 1270 | pending |
-| characters/XIAO_CHE.md | 984 | pending |
-| characters/XIAO_KUANGYUN.md | 368 | pending |
-| characters/XIAO_LIE.md | 654 | pending |
-| characters/XIAO_LINGXI.md | 835 | pending |
-| characters/XIAO_YULONG.md | 551 | pending |
-| characters/XIA_HONGYI.md | 428 | pending |
-| characters/XIA_QINGYUE.md | 1554 | pending |
-| characters/XIA_YUANBA.md | 315 | pending |
+| chapters/Chapter_07.md | 7428 | **done** (W-87): two attribution errors from the W-78 insertions fixed: "He looked down at the end of his own arm" read as Che (now Yulong), and "He reached for her," he said read as Che (now Yuan); rest consistent (W-84, W-85, O059–O062). **W-88:** the "Five in the Afternoon" scene had been cut off in my W-87 read; read in full now: two day-count fixes ("the third day after the wedding" → "the third day of the marriage"; "married three days ago" → "the day before yesterday"); footer B8 corrected (Qingyue sends word herself) |
+| characters/CHU_YUELI.md | 416 | **done** (W-88) |
+| characters/JIANG_YANCHENG.md | 550 | **done** (W-88) |
+| characters/MINOR_CAST.md | 745 | **done** (W-88) |
+| characters/README.md | 638 | **done** (W-88) |
+| characters/SHEN_FAMILY.md | 528 | **done** (W-88) |
+| characters/SHEN_RUYAN.md | 456 | **done** (W-88) |
+| characters/SITU_HOUSE.md | 692 | **done** (W-88) |
+| characters/SITU_XUAN.md | 1834 | **done** (W-88) |
+| characters/VILLA.md | 1270 | **done** (W-88) |
+| characters/XIAO_CHE.md | 984 | **done** (W-88) |
+| characters/XIAO_KUANGYUN.md | 368 | **done** (W-88) |
+| characters/XIAO_LIE.md | 654 | **done** (W-88) |
+| characters/XIAO_LINGXI.md | 835 | **done** (W-88) |
+| characters/XIAO_YULONG.md | 551 | **done** (W-88) |
+| characters/XIA_HONGYI.md | 428 | **done** (W-88) |
+| characters/XIA_QINGYUE.md | 1554 | **done** (W-88) |
+| characters/XIA_YUANBA.md | 315 | **done** (W-88) |
 | foundation/ADAPTATION_LOG.md | 1756 | pending |
 | foundation/ADAPTATION_MODULE.md | 311 | pending |
 | foundation/ARC_01.md | 990 | pending |
@@ -134,3 +134,9 @@ chapters → characters → foundation → canon → root files → Sara → too
 | tools/technique_ledger.py | 576 | pending |
 | tools/voice_check.py | 301 | pending |
 | tools/world_tick.py | 409 | pending |
+
+## W-88 · characters/ (17 files read in full)
+
+Fixed: CHU_YUELI (stale "month's proximity"; added her on-page record Ch04/05/07); JIANG_YANCHENG (broken label bracket); MINOR_CAST (Xiao Yunhai and Xiao Bo brought up to Chapters 06–07; Third Elder row label; new rows: Fourth Elder, Uncle Hong, Xiao Gu, head stableman, Dongling now); README ("end of the first month" → day 5; section rule honest for short files); SITU_HOUSE / SITU_XUAN (Chapter 07 gift line as written; the Yulong match dies with his hand); VILLA (Gu Yunting placed at the Villa, not in the city, Sara's choice; "Gu Yunting's report" → word of the hall, route owed to Ch08; "first-month" heading); XIAO_CHE (Ch.30 promise squared with Yuan leaving day 5; Yuanba in the hall); XIAO_KUANGYUN (two rows contradicting W-84 replaced; Moshan on the page; Ch.31 not replayed as canon); XIAO_LIE (arc by day; grave knowledge); XIAO_LINGXI (Chapters 05/07; Yulong aims Kuangyun at her); XIAO_YULONG (Ch.31 marriage attack withdrawn under W-84; "not his real child" added to what he knows); XIA_HONGYI (Ch.31 row; the bride's return); XIA_QINGYUE (three Ch.31 lines contradicting W-84; arc by day); XIA_YUANBA (hall, bride's return, Ch08 debt).
+
+New Ch08 debts: Gu Yunting's word through Ling Wugou; Chu Yueli's cause for coming down on day 4 without the Ch.31 marriage beat; the Situ match quietly dead.

@@ -22,7 +22,7 @@
 | What he saw | a swordsman who understands the line, not a child copying moves; Sword Intent already formed; unusual circulation through all 54 entrances he cannot explain |
 | The test | handling Hengliu; the five forms in sequence; real Sword Intent; recognising when his own method fails. Gu attacked from shifting angles and never committed; Yuan dropped his planned finish and changed his footwork. That was the pass |
 | Recommendation | reported to the Villa Master, who came to see for himself (§2a); formal acceptance after Yuan turns sixteen and marries, honouring the families' promise and Yancheng's wish that Yuan choose his own path |
-| Now | teaches Yuan on the Master's behalf in Floating Cloud City until Yuan moves (§6) |
+| Now | teaches Yuan on the Master's behalf on his visits to Floating Cloud City; at the wedding he is back at the Villa (WORLD_STATE E08, far), so he is not in the hall (Sara's choice, W-35; revisable). When Ling Wugou arrives (Chapter 08) he can carry Gu Yunting's word |
 | As mentor | forms versus Intent; holding Sword Mind under pressure; understanding without assuming mastery; the Terrace as a place to watch and practise, not to take swords |
 | Voice | Sara designs at first appearance on the page |
 
@@ -46,7 +46,7 @@ The forging hall's senior smith, known for balanced personal swords, not the sac
 - Invitation before the wedding, accepted after talking with Xiao Lie and Qingyue (WORKING, archive 30 §4).
 - **Ling Yuefeng's personal disciple** (USER, W-69, O053), accepted by the Master himself at about fifteen; formally entered after the marriage (O020's timing). This replaces "formal junior sword disciple" and "not an heir of Ling Yuefeng".
 - Not tied to any of the three sacred swords; not an elder by inheritance.
-- **Who knows (S-13):** Yuan, Xiao Lie, Gu Yunting, the Master; Qingyue. The clan knows only that the Villa will take him in a month (Chapter 03; Chu Yueli, Chapter 04). The Master sends Ling Wugou early, on Gu Yunting's report of the hall (Chapter 06), and Yuan leaves on day 5 (O056); the Master announces his disciple at the ceremony in the Villa.
+- **Who knows (S-13):** Yuan, Xiao Lie, Gu Yunting, the Master; Qingyue. The clan knows only that the Villa will take him in a month (Chapter 03; Chu Yueli, Chapter 04). The Master sends Ling Wugou early, on word of the hall (Chapter 06; how the word reaches the Villa is owed to Chapter 08), and Yuan leaves on day 5 (O056); the Master announces his disciple at the ceremony in the Villa.
 - Lives in Floating Cloud City until Qingyue leaves on day 5 (O055), finishes his family duties, then moves (USER, O020).
 
 ## 5 · What the Villa knows
@@ -56,10 +56,10 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 ## 5b · Ling Wugou (凌无垢), the elder who takes him (CANON person; AU role O056)
 
 - **Canon (Ch.204):** a Heavenly Sword Villa elder called "Scarless Sword"; rumoured at the eighth level of the Sky Profound Realm; "looks like any normal elder"; has hosted the Blue Wind Ranking Tournament for several years and is "fair and just. He does not joke around and even within the Heavenly Sword Villa, he is a well respected figure" (Qin Wushang). On the arena in Ch.237.
-- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng after Gu Yunting reports the hall (the Sword Souls before the Elders, Chapter 06), to bring the Master's disciple home in the Villa's name. Arrives before day 5. Flies north with Chu Yueli's party until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
+- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sword Souls before the Elders, Chapter 06; the route of the word is owed to Chapter 08), to bring the Master's disciple home in the Villa's name. Arrives before day 5. Flies north with Chu Yueli's party until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
 - **Voice:** few words, no jokes, exact; a Sky Profound elder beside a Sky Profound Frozen Cloud Fairy, with the two sects' rivalry between them and courtesy on top.
 
-## 6 · First-month instruction (WORKING, archive 30 §9)
+## 6 · First instruction (WORKING, archive 30 §9; calendar per O055, O056)
 
 | Period | Work |
 |---|---|

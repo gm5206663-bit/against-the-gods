@@ -19,8 +19,18 @@
 | She knows Qingyue waited for and chose Yuan | four years of the disciple's own words and conduct | WORKING (archive 34 §6) |
 | She intervenes for her disciple and her sect's dignity, not for Yuan | her loyalties are hers | WORKING (archive 34 §6) |
 | On day 5 she sees the 54 and reports the result to Frozen Cloud's leadership; Qingyue protects the practitioner's identity and will not name him, name Yun Che, or invent a senior | Qingyue's loyalty to Yuan | WORKING (archive 31 §7, 34 §9) |
-| She may suspect her disciple's husband, a new Villa disciple, since he is the obvious answer; suspicion is not knowledge | the month's proximity | INFERENCE |
+| She may suspect her disciple's husband, a new Villa disciple, since he is the obvious answer; suspicion is not knowledge | the four days' proximity (O055) | INFERENCE |
 | Yuan being a Villa disciple sharpens her view of him | the Villa suppresses her sect | INFERENCE from C014 |
+
+## 2a · On the page
+
+| Chapter | What she does |
+|---|---|
+| 04 | wedding night: at the bridal-chamber window; asks whether Qingyue still wants her month; watched the hall from the roof; says ice and fire cannot share one cycle. Qingyue does not tell her about the 54 |
+| 05 | day 2 morning: sends her voice into Yuan's ear alone ("Restraint, Jiang Yuan") over the mark; freezes his tea in his hand. He has never heard her voice and knows whose it must be |
+| 07 | day 3: Qingyue sends word of Kuangyun by the icicle transmitter before dinner; she will be close on day 4 |
+
+The month she granted (Chapter 03) is the plan; the departure on day 5 cuts it short (O055).
 
 ## 3 · Voice
 
@@ -31,7 +41,7 @@ Cold, measuring, few words. Protective only of her own. Does not explain herself
 | With | Bond |
 |---|---|
 | Xia Qingyue | master; protective |
-| Jiang Yuan | her disciple's husband; a Villa disciple; possibly the one who opened her disciple's 54. Wary interest |
+| Jiang Yuan | her disciple's husband; a Villa disciple; possibly the one who opened her disciple's 54. Wary interest; has not forgiven him the mark (Chapter 05, Chapter 07) |
 | Xiao Kuangyun | contempt |
 
 ## 5 · Forward

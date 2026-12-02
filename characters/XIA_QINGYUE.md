@@ -39,7 +39,7 @@
 Yuan loved her through all their years; that is his side (O008). Her side is just as real and is her own:
 
 - **Why she wants him.** He is the one person in the city who never treated her as a prize or a jewel to stand beside. He matches her: talent for talent, will for will. He says what he wants straight out, and she has never had to guess with him. He looks at her strength first. She likes that he is not afraid of her.
-- **How it shows.** Not in words in public. She shows it by decisions: she stayed in Floating Cloud City four years when Frozen Cloud wanted her; she put her hand in his when the whole city was watching; she speaks for the marriage herself when Yulong attacks it (Ch.31). In private she is direct, teasing back, and possessive in her own quiet way.
+- **How it shows.** Not in words in public. She shows it by decisions: she stayed in Floating Cloud City four years when Frozen Cloud wanted her; she put her hand in his when the whole city was watching; when Yulong reached for her on day 2 she threw him over the wall herself and left her frost palm on him (Chapter 06). In private she is direct, teasing back, and possessive in her own quiet way.
 - **What she will not do.** She will not give up her path to prove her love, and she will not let anyone, Yuan included, decide her road for her.
 - **Her reasons are not:** obedience to her father, gratitude for Yancheng, or a shield against Yulong and Kuangyun.
 
@@ -75,14 +75,15 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 | Xiao Che / Yun Che | sister-in-law | new bond; built from family position and her own judgment, not the canon marriage |
 | Xiao Lingxi | family by marriage | she asks Chu to stop Lingxi being taken to the Xiao Sect (Ch.32) |
 | Xiao Lie | grandfather by marriage | respect |
-| Xiao Yulong, Xiao Kuangyun | contempt | they want her as a prize; she refuses them in her own voice (Ch.31) |
+| Xiao Yulong, Xiao Kuangyun | contempt | they want her as a prize. Yulong she answered with a palm and a wall (Chapter 06); Kuangyun got one cold glance across the yard (Chapter 07), and Moshan holds him off (W-84) |
 
 ## 8 · Arc 1
 
 - **Wedding day (Ch.1–6):** dressed with the phoenix coronet; three bows; the city watching. Learns of Xiao Che's collapse through the wedding arrangements; concern for Yuan's family. Marries Yuan by choice.
 - **Wedding night (Ch.8):** non-explicit closeness; first paired circulation; Yuan True 3 → 4. Her vital Yin stays intact (O022).
-- **Days 2–4:** consents to the treatment; Yuan opens her 33 closed entrances; all 54 open by day 4. Heavenly God's Spiritual Veins.
-- **Ch.30–32:** speaks for the marriage herself; asks Chu Yueli to protect Lingxi.
+- **Day 2 (Chapters 05–06):** the bride's tea to Xiao Lie; Chu Yueli's voice and the frozen cup; throws Yulong over the wall; consents to the treatment; the first entrance opens that night (O061).
+- **Day 3 (Chapter 07):** chicken soup at dawn; does not tell Yuan about Yulong, because she knew what he would do, and promises "the same day" next time; the bride's return to the Xia house; sees Kuangyun and sends word to her master; fourteen entrances open.
+- **Day 4 (Chapter 08):** the last eighteen open; all 54. Heavenly God's Spiritual Veins. At the assembly she asks Chu Yueli to protect Lingxi (Ch.32). Ch.31's marriage confrontation is not replayed as canon (W-84).
 - **Day 5 (Ch.37–38; O055, O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); leaves with Chu as Yuan's wife, all 54 open, Spirit 1 soon after. They agree on letters and family channels.
 
 ## 9 · Forward

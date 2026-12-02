@@ -20,6 +20,9 @@
 | His friendship with Xiao Che stays | it never depended on the marriage | CANON kept |
 | His bond with Yuan is open: older brother, rival, teacher, friend or a mix | grows from what they do together | WORKING (archive 09 §10, 20 §5) |
 | Yuan does not conscript him into the Villa or take his New Moon path | his road is his | USER (RELATIONSHIPS) |
+| In the wedding hall he sits beside Xiao Che (Chapter 03) | the bride's brother and Che's only friend | WORKING (W-86, L54) |
+| Day 3, the bride's return: drags Yuan to the Xia practice yard to be thrown about, and asks after Che between falls (Chapter 07) | custom and his own heart | WORKING (W-85, L54) |
+| Day 4–5: Chu Yueli reads his veins; Qingyue's farewell to him (owed to Chapter 08) | canon Ch.38 (C015) | CANON + O055 |
 
 ## 3 · Wants and fears
 

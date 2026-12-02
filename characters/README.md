@@ -29,13 +29,13 @@ Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `fo
 
 ## How each file is built
 
-Every file uses the same sections, so a scene can be checked quickly:
+Every full character file uses these sections, in this order, so a scene can be checked quickly. Shorter files (the dead parents, the families, the minor cast, the Sect's party) keep only the sections that apply to them:
 
 1. **In the novel**: who the person is in *Against the Gods*, with chapter anchors.
 2. **In this AU**: what changes, the cause of each change, and what does not change.
 3. **Wants and fears** at the current checkpoint.
 4. **Voice**: how they speak and move on the page.
-5. **Knows / does not know** on the wedding morning and at the end of the first month.
+5. **Knows / does not know** on the wedding morning and on day 5, when Qingyue leaves (O055).
 6. **Bonds**: with Yuan first, then the others.
 7. **Arc 1**: what they do, chapter span by chapter span.
 8. **Forward**: what is set up for later arcs.

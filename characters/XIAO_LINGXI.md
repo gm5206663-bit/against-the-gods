@@ -21,7 +21,9 @@
 | "Marry me" is said half in earnest and not taken back | the same cause | USER (W-29); Chapter 02 |
 | Her bond with Yuan is family and **open** | they grew up together; nothing is forbidden or forced | USER (O035) |
 | She dressed the groom (Yuan) and cried over it | he is her family too | Chapter 02 |
-| She fears the porridge did it; Yuan shields her from her own fear | Xiao Che collapsed after eating it | Chapter 01 |
+| She fears the porridge did it; Yuan shields her from her own fear | Xiao Che collapsed after eating it | Chapter 01; she says it aloud to Che the night of day 1 (Chapter 05) |
+| She tells Yuan that Yulong reached for Qingyue's wrist, assuming Qingyue had told him, and he goes to the gate (Chapter 07); that night she sets out in black to steal the Powder for Che, and Xiao Lie stops her: "I made Little Yuan cut off a man's hand." | Che's veins; her honesty | Chapter 07 |
+| **Yulong points Kuangyun at her:** nobody's wife, no Villa behind her (Chapter 07) | pressure flows to those without backing (W-84, POWER_MAP §3b) | WORKING (O063) |
 
 **What does not change:** her innocence about the powder, her love for Xiao Che as the centre of her life, the frame-up, the sentence, her metaphysical layer.
 
@@ -59,7 +61,8 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 | Jiang Yuan | family since she was small; open (O035); he means to free her from the Gorge |
 | Xiao Lie | adopted father; goes into the Gorge with her |
 | Xia Qingyue | family by marriage; Qingyue asks Chu Yueli to keep her from the Xiao Sect |
-| Xiao Kuangyun | predator; wants her taken to the Xiao Sect (Ch.32) |
+| Xiao Kuangyun | predator; Yulong set him on her (Chapter 07); wants her taken to the Xiao Sect (Ch.32) |
+| Xiao Yulong | the porridge chain she does not know of; the man who now aims the Sect's young master at her |
 
 ## 8 · Layers that must stay separate
 

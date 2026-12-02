@@ -38,6 +38,7 @@ The novel does not say how Situ Yun is related to the governor.
 | Span | What the house does |
 |---|---|
 | Ch.1–2 (our 01) | Situ Yun is fetched by Xiao Lie before dawn (written) |
-| Ch.4–6 (our 03) | Situ Nan, Situ Xuan and the cousins among the guests at the Xiao hall |
-| Ch.22 (our 06–07) | Situ Nan greets Kuangyun with gifts, as in canon |
+| Ch.4–6 (our 03) | Situ Nan, Situ Xuan and the cousins among the guests at the Xiao hall (written) |
+| Ch.25–32 (our 08), the match | Yulong has lost his right hand and all his cultivation (Chapter 07). A governor who bows to whoever is strongest lets the talks with Xiao Yunhai die quietly; nobody says so aloud (INFERENCE, Sara) |
+| Ch.22 (our 07) | written: the Governor among the heads of the great families pressing gifts on Kuangyun at the gate; the eagles take each without a word (Chapter 07) |
 | Ch.25–32 (our 08–09) | the governor's party among the city's nobles at the assembly; they side with whoever holds power, as every noble there does |

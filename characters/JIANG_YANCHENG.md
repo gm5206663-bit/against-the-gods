@@ -32,7 +32,7 @@ Steady, patient, dry humour; a man who reads people the way he reads blades. Loy
 
 ## 4 · The rescue of Qingyue
 
-Passing near Floating Cloud City, he drove off road raiders attacking the Xia carriage and carried the newborn out. Hongyi's promise followed, between friends, on the condition that the children accept it (USER O007; USER (raiders as written in the accepted Chapter 02, W-33; archive 27 §8).
+Passing near Floating Cloud City, he drove off road raiders attacking the Xia carriage and carried the newborn out. Hongyi's promise followed, between friends, on the condition that the children accept it (USER O007; USER: raiders as written in the accepted Chapter 02, W-33; archive 27 §8).
 
 ## 5 · Death at Ashen Pine Ravine (Yuan aged four)
 

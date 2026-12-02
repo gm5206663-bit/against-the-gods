@@ -18,7 +18,8 @@
 | He and Yancheng were already friends before the rescue | the promise is between friends, made privately and sincerely | USER (O006, O007) |
 | The promise had a condition: *if the children grow up and accept it* | he would not own his daughter's future | WORKING (archive 21 §2, 27 §8) |
 | After Yancheng's death he kept caring for his friend's son | duty and affection | WORKING (archive 09 §8) |
-| In Ch.31 he confirms the promise was to Yancheng's son, then lets Qingyue's own choice decide | the promise is not ownership | WORKING (archive 34 §5) |
+| If the promise is ever questioned, he confirms it was to Yancheng's son and lets Qingyue's own choice decide. Ch.31's confrontation is not replayed as canon (W-84: the Sect will not touch Yuan's wife), so this may never be asked | the promise is not ownership | WORKING (archive 34 §5) + USER (W-84) |
+| Day 3, the bride's return (Chapter 07): receives his daughter and her husband at his own gate all afternoon, and sends the Xiao Sect nothing while the city's great families crowd the gate with gifts; everyone counting understands it | a father's custom first; he does not bow to a Sect that despises his son-in-law's house | WORKING (W-85, L54) |
 
 ## 3 · Wants and fears
 

@@ -16,20 +16,20 @@
 |---|---|---|
 | He poisons Xiao Che **to wound Yuan** | Yuan married the woman Yulong wanted, has his own sword and a Villa invitation; Yulong will not face him openly while Yuan is ready and surrounded | USER (O011, O018); WORKING (archive 23 §2) |
 | After the poison fails he waits: a living brother is a handle on Yuan | the Chapter 01 change of plan | Chapter 01 |
-| In Ch.31 he cannot use Xiao Ying's rescue; he attacks the old Jiang–Xia promise instead: a promise made over infants, a dead father, an adopted son, a sect path that "forbids" marriage | the canon argument no longer works | WORKING (archive 34 §5) |
-| His aim in Ch.31 is to make Qingyue renounce the document so Kuangyun can press his suit | he serves Kuangyun to rise | WORKING (archive 34 §5) |
+| ~~In Ch.31 he attacks the Jiang–Xia promise so Kuangyun can press his suit~~ **Withdrawn (W-84).** At the gate he watched Moshan forbid Kuangyun Yuan's wife and understood that the Sect will never touch Yuan or anything carrying his name (Chapter 07). He does not argue the marriage; he turns Kuangyun on Lingxi, who has no backing | the Villa behind Yuan (W-84, O063, POWER_MAP §3b) | USER (W-84) |
+| His weapons on day 4 are the ones without the Villa in them: Xiao Che's birth (overheard at Xiao Ying's grave, Chapter 07) and the Powder frame on Lingxi, both through clan law | pressure flows to the unbacked (POWER_MAP §3b) | CANON (Ch.30, Ch.32) + USER (W-84) |
 | **Crippled on day 3 (Chapter 07):** Yuan takes off his right hand at the clan gate and bursts the arm's meridians, so his Nascent cultivation scatters. He meets the Sect with an empty sleeve, binds himself to Kuangyun, and kowtows with one hand. Everything after (Ch.30 reveal, Ch.31 argument, Ch.32–33 frame) is a cripple's scheme; canon's Ch.34 dantian stab has lost its target (B-28) | he reached for Qingyue's wrist (canon Ch.16); Yuan learns it on day 3 | USER (O058, W-77) |
 
 ## 3 · What they know
 
 | | Knows | Does not know |
 |---|---|---|
-| Yulong | he ordered it; the intended result; that Yang broke under Yuan's aura and Yuan knows | why it failed; the Pearl; the Will |
-| Xiao Yang | his own act and who ordered it | why Che lived |
+| Yulong | he ordered it; the intended result; that Yang broke under Yuan's aura and Yuan knows; **"not his real child"**, overheard from Xiao Lie at Xiao Ying's grave on day 2 (Chapter 07); Lingxi is unbacked; his own cultivation is gone (Xiao Gu, Chapter 07) | why it failed; that Che read the truth in Yang's eyes at the infirmary (Chapter 06); the Pearl; the Will |
+| Xiao Yang | his own act and who ordered it; his left foot will never heal straight (Chapter 05) | why Che lived; that his eyes gave Yulong away to Che (Chapter 06) |
 
 ## 4 · The case against them
 
-In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius; Yulong is the Clan Head's son and the likely Xiao Sect pick. The porridge debt is Che's by Yuan's choice; Yun Che's own revenge (canon Ch.33–34) stays open.
+In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius with the Villa behind him; Yulong was the Clan Head's son and the likely Xiao Sect pick, and since day 3 he is a cripple whom the Sect's young master keeps as a guide. The porridge debt is Che's by Yuan's choice; Yun Che's own revenge (canon Ch.33–34) stays open.
 
 ## 5 · Voice
 
