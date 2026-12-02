@@ -206,6 +206,8 @@ The three are separate foundations. Each one strengthens the others.
 | What the Talent does for it | — | Helps his meridians bear the Sword Qi; makes each tribulation's gains permanent | Helps his body carry the blood; strengthens the manifestations |
 | What it gives the Talent | — | Each tribulation strengthens the Talent | Each step of the bloodline's growth strengthens the Talent |
 
+**The best it can be for him (the author, W-68, O046).** The Talent does not only help him carry the body and the blood: it has shaped each foundation, and his veins, entrances and natural talents, into the best version possible *for him*, fitted to one another. So his 54 are stronger than another man's 54 (O047), and the whole stack makes him almost invincible at his own realm (O048). The full list is `CHARACTER_STATS.md` §6. In paired circulation it adapts to her current, which is part of why he takes more from it (O051).
+
 | Tier | Sword Heart Body (O004) |
 |---|---|
 | 1 | Tribulations 1–3; childhood pain ended when 30 entrances were open |

@@ -11,7 +11,7 @@
 3. **Mastery and grade are separate.** Mastery words (unpractised · comprehended · initial · minor · great · complete) describe how well Yuan has learned the art. Grade is the art's rank.
 4. **Realm and combat strength are separate** (as the Blue Wind Profound Palace shows in canon). A strong feat leaves his realm where it is. A comparison such as "as strong as Spirit Profound N" describes one scene's effect.
 5. **No exact attack ranks** such as "a Spirit Profound 1–2 attack". The ledger fails that wording here and in prose.
-6. **Artifact grade belongs to the sword, not the swordsman.**
+6. **Artifact grade belongs to the sword, not the swordsman.** What a bonded sword *does* in its owner's hands can exceed its grade: Hengliu in Yuan's hands (O049).
 7. Assess a fight on separate lines: realm · raw body · reinforced body · defence · fire · Dragon Aura · sword mastery · artifact · the Talent's share in *this* encounter · the opponent's real state. No single invented "combat level"; no immunity, immortality or automatic victory; no artificial weakening.
 
 ## Ledger

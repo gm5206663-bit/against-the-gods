@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — Why Yuan stands above his realm (Sara, fifty-second pass)
+
+- **The author (W-68):** the Adaptation Talent makes his foundation the best possible for him; a sword cultivator is naturally stronger (check canon); his 54 are stronger than a normal 54 (Talent, bloodline, sword body; check canon); a body like the Sword Heart Body is almost invincible at the same realm; Hengliu is directly connected to him, so he releases more power and it is stronger than its level; his techniques and his master are very good; dual cultivation gives his foundation more, and it, the resonance and the rest are only starting to develop, with far more potential; the Talent is in it.
+- **Checked in canon:** Ch.192 (dragon blood expands the veins' inner world several times and makes meridians, veins, bones and skin "tyrannical"), Ch.230 (Villa sword intent at Spirit 6 "should have been from an expert above the Spirit Profound Realm"; swords "meant for the same master"). C037, C038.
+- **My mistake:** the files carried every one of these causes separately but summed them with the archive's mildest phrase, "markedly more dangerous than an ordinary practitioner of the same realm", which undersold him. That is the self-limiting the standing order forbids.
+- **Now:** `foundation/CHARACTER_STATS.md` §6 (seven causes, how to write them); O046–O051; the one general statement is now "at the same realm he is almost invincible". Updated in the same pass: OC, TALENT §7, NATURAL_TALENTS §2.1/§2.4, SWORD_PATH (Hengliu), TECHNIQUES rule 6, POWER_MAP, POWER_SYSTEM §7, BODIES §4, DUAL_CULTIVATION §4; brief §0 now sends every draft to CHARACTER_STATS §6 first.
+- **Chapters 03–05 checked:** no same-realm fight yet; nothing contradicts. Chapter 06 is the first place it must show.
+- **Lesson:** L44.
+
 ## 2026-12-02 — Sara/ tracked with a private core; three small fixes (Sara, fifty-first pass)
 
 - **The author (W-67):** quoting my own suggestion back to me ("track it and excluding only private files"), "Do"; then the three owed small fixes, "Do accordingly to yourself Sara."

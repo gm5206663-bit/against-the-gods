@@ -400,6 +400,26 @@
    "owner": "canon/study/TRIALS.md",
    "status": "canon",
    "note": "Full chapters 180, 181, 191, 192 read (inkeast translation), 2026-12-01 (W-48); Ch.182–190 and 316 to read before the arc."
+  },
+  {
+   "id": "C037",
+   "claim": "Bloodline strengthens the profound veins and body: after fusing six drops of Dragon God blood, the world within Yun Che's profound veins expanded several times and his meridians, profound veins, bones and skin became far more 'tyrannical', a change from the bloodline, not from his body art; his body 'long surpassed the realms of a mere human'.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/study/POWER_SYSTEM.md",
+   "status": "canon",
+   "note": "Ch.192, read in full at inkeast 2026-12-02 (W-68). Basis for O047."
+  },
+  {
+   "id": "C038",
+   "claim": "Sword cultivators fight above their realm: for Heavenly Sword Villa swords are 'a way of life'; Ling Jie at Spirit 6 shows sword intent 'that should have been from an expert above the Spirit Profound Realm', beside which other sword forms are 'dim as fireflies'. The Celestial Yuan and Yang swords were 'meant for the same master'.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/study/POWER_SYSTEM.md",
+   "status": "canon",
+   "note": "Ch.230, read in full at inkeast 2026-12-02 (W-68). Basis for O048 and O049."
   }
  ],
  "authored_facts": [
@@ -897,6 +917,72 @@
    "ruling": "author: USER-CONFIRMED 2026-12-01 (the 'no proof' scene is 'complete nonsense… Yuan spiritual pressure was enough'; see Sara/AUTHOR_WORDS.md); canon basis Ch.20, 26, 29, 31–32 and manhua ch.17",
    "witness": "W-01",
    "note": "Supersedes the archive's court-style investigation (files 23 §5, 36 §7) for S-08. The porridge debt stays Che's by Yuan's choice."
+  },
+  {
+   "id": "O046",
+   "claim": "The Adaptation Talent makes each of Yuan's foundations the best it can possibly be for him (Sword Heart Body, True Dragon bloodline, veins and entrances, natural talents), adapted to fit him and each other so that they reinforce one another.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/CHARACTER_STATS.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "§6 row 1. Shown as results; the Talent is never named (TALENT §8)."
+  },
+  {
+   "id": "O047",
+   "claim": "Yuan's 54 open entrances are stronger than an ordinary 54 (Heavenly God's Spiritual Veins): the Adaptation Talent, the True Dragon bloodline (canon: dragon blood expands and toughens the veins, C037) and the Sword Heart Body (sheaths) all strengthen them.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/CHARACTER_STATS.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "§6 row 2; canon basis C037 (Ch.192)."
+  },
+  {
+   "id": "O048",
+   "claim": "A sword cultivator is naturally stronger than an ordinary cultivator of the same realm (C038), and Yuan's Nine-Tribulation Sword Heart Body makes him almost invincible at the same realm. 'Almost' is the standing order that nothing is absolute.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/CHARACTER_STATS.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Replaces archive 29 §9's 'markedly more dangerous' as the one general statement (CHARACTER_STATS §5.2). Above his realm the scene decides; never an automatic loss."
+  },
+  {
+   "id": "O049",
+   "claim": "Hengliu is directly connected to Yuan: through it he releases more power than through any other sword, and in his hands it performs above its grade (high-grade Spirit Profound Artifact on paper).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/SWORD_PATH.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Connection is not consciousness: O014 stands (no consciousness yet; gradual awakening later)."
+  },
+  {
+   "id": "O050",
+   "claim": "Yuan's techniques are of high quality (the Returning Current art and Five Forms, Myriad Swords, the dragon manifestations) and his master is strong (Gu Yunting, Sky Profound sword elder of the Villa; Xiao Lie laid the base).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/CHARACTER_STATS.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "§6 row 6; grades stay 'no canon grade stated' (TECHNIQUES rule 2); quality shows in what they do."
+  },
+  {
+   "id": "O051",
+   "claim": "Dual cultivation gives Yuan's foundations more than an ordinary practitioner would receive; paired circulation, resonance and what grows from them begin to develop now and have far more potential; the Adaptation Talent works in it.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "canon/study/DUAL_CULTIVATION.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-68, his reading of the novel); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Under eighteen: energy circulation only (ROMANCE §2); union waits for adulthood and stays off the page."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

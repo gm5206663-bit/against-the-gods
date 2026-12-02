@@ -49,7 +49,7 @@ Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa and Gu Yunt
 | Yuan 4–7 | wrapped and stored; Yuan learns its weight under supervision; edge cared for, crack untouched |
 | Yuan 8 | a local smith stabilises the chip and secures the guard; preservation only |
 | Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays near the spine |
-| Yuan 16 | restored to full original performance; closely attuned to Yuan; no consciousness yet |
+| Yuan 16 | restored to full original performance; closely attuned to Yuan and **directly connected to him**: he releases more power through it than through any other sword, and in his hands it performs above its grade (USER, O049); no consciousness yet |
 | Forward | a gradual inner awakening toward an immature consciousness (USER, O014) |
 
 Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 54 sheaths inside Yuan; any consciousness the sword grows later.

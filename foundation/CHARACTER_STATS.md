@@ -77,18 +77,18 @@ File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equiv
 |---|---|---|---|
 | 1 | Profound Realm | **True Profound 4**, not yet settled; True 5 in week 2, True 6 at month-end (O017). A strong feat never promotes his realm | Ch.04 breakthrough |
 | 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by three Sword Tribulations and carried by complete True Dragon blood. Not yet tested on the page | — |
-| 3 | Body with blood and Profound Energy | 54 permanently open entrances give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
+| 3 | Body with blood and Profound Energy | 54 permanently open entrances, and stronger than another man's 54 (sheaths, True Dragon blood, the Talent; O047), give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
 | 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (initial), and quick, clean recovery. Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |
 | 5 | Fire power and resistance | broad fire resistance; yang heat that can burn off wine and heat a cup; seven dragon manifestations at initial mastery. Their strength is measured by the scene, never by a rank label (archive 38 §6) | Ch.02–04 heat; Ch.04 wine, cup |
 | 6 | Dragon Aura and suppression | presses weaker beasts and weaker wills, and he can aim it, though a crowded street still feels the edge. Never mind control | Ch.03 zhengtu |
 | 7 | Sword | Returning Current art; Five Returning Forms; Five Returns, One Severing against an opponent who gives line and commitment; strong Sword Intent and a stable, developing Sword Mind; three Sword Souls (initial Myriad Swords). Absolute Sword Comprehension: he sees a witnessed sword technique's flaw at once, though executing and mastering it are separate steps. Innate Sword Heart: an enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Body as the Blade: his Profound Energy cuts, even bare-handed | Ch.03 lantern cut in four (told) |
-| 8 | Hengliu | high-grade Spirit Profound Artifact, restored, made for his father's art, without consciousness. The grade is the sword's, not his skill's | on the wall (Ch.03–04) |
+| 8 | Hengliu | high-grade Spirit Profound Artifact, restored, made for his father's art, without consciousness. Attuned to him, it releases more of his power than any other sword and performs above its grade in his hands (O049) | on the wall (Ch.03–04) |
 | 9 | Adaptation Talent in the encounter | the same attack twice finds him already moving; a style he has met loses ground the longer it runs; pressure he endures grows lighter within the fight. One overwhelming blow gives it nothing to work on | Ch.04, her current made his own |
 | 10 | The opponent | realm, art, artifact, experience, ground, numbers, intent to kill or not. **Decided per scene** | — |
 
 ### 5.2 Writing a fight
 
-- The only general statement the protocol allows is file 29 §9's: **he is markedly more dangerous than an ordinary practitioner whose only advantage is the same realm.**
+- The one general statement allowed (the author, W-68, replacing file 29 §9's milder wording): **at the same realm he is almost invincible** (§6).
 - No rule says a Spirit or Earth opponent must defeat him, and no rule says he must defeat them.
 - A fight is written from the actual people, techniques, intent and circumstances, and from how his whole existence responds.
 - After a fight, record what was **demonstrated** (axis, opponent, result, cost) in this section. Comparisons may then be made from those demonstrations, always as a combat-effect comparison and never as his rank.
@@ -100,3 +100,23 @@ File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equiv
 | (before the story) | a lantern at the canal, told by the crowd (Ch.03) | cut into four before it touched the water | — |
 | 03 | a maddened zhengtu | aimed dragon presence; the beast stops, bows and backs away; the street feels the edge of it | none |
 | 04 | wine, a cup | dragon yang burns two jars of wine to nothing; a cup steams in Xiao Yang's hand | none |
+
+## 6 · Why he stands above his realm (USER, the author W-68; O046–O051)
+
+The author's reading of the novel, and his ruling: Yuan's foundation is the best it can possibly be for him, and at the same realm he is **almost invincible**. "Almost" is the standing order "nothing is absolute", not a hedge. This replaces archive 29 §9's milder general statement ("markedly more dangerous") as the one general statement §5.2 allows. The rest of the protocol stays: separate axes, and above his realm the scene's causes decide, never an automatic loss.
+
+| # | Cause | What it means at sixteen | Canon basis | Row |
+|---|---|---|---|---|
+| 1 | **The Adaptation Talent shapes every foundation to its best for him** | his Sword Heart Body, True Dragon blood, veins, entrances and natural talents are not simply what he was born with: each has been adapted, year by year, to fit him and the others, so they reinforce instead of competing (the Sword Qi rests in the sheaths; the dragon heat tempers the channels the Sword Qi cut) | — (USER) | O046 |
+| 2 | **His 54 are stronger than another man's 54** | all 54 open is the Heavenly God's Spiritual Veins; his are also sword sheaths (the body), tempered by complete True Dragon blood, and adapted by the Talent: more capacity, faster flow, denser Profound Strength, quicker recovery and stronger arts than any other 54-open cultivator of his realm | Ch.37–38; Ch.192 (dragon blood expands and toughens the veins) | O047 |
+| 3 | **A sword cultivator, and the purest kind** | a sword cultivator already fights above his realm (Ch.230); Yuan was born with the Sword Heart, so his Intent came early and cannot be pressed down by another's | Ch.230; Ch.1214 | O048 |
+| 4 | **The Nine-Tribulation Sword Heart Body** | a supreme constitution tempered by three tribulations: almost invincible against anyone of the same realm | — (USER, O004) | O048 |
+| 5 | **Hengliu is part of him** | attuned to his body and sheaths since fourteen, made for his father's art which is now his: through it he releases more power than through any other sword, and in his hands it performs above its grade. Its grade on paper stays high-grade Spirit; it still has no consciousness (O014) | Ch.230 (swords meant for one master) | O049 |
+| 6 | **Excellent arts, a real master** | the Returning Current art and the Five Forms were built by a Villa-class swordsman for exactly this kind of body; Myriad Swords is born of his own constitution; seven dragon manifestations; Gu Yunting, a Sky Profound sword elder, teaches him, and Xiao Lie laid the base | — (USER, O016, O020) | O050 |
+| 7 | **Paired cultivation gives him more, and is only beginning** | his foundations take more from every circulation with Qingyue than an ordinary partner's would (the Talent adapts to her current, the dragon yang meets her ice, the sheaths hold what is gained); the circulation, the breath resonance and what grows from them start developing now and have far more potential than they show at sixteen. Under eighteen this is energy circulation only (ROMANCE §2) | Ch.256–275 (power passes between their bodies) | O051 |
+
+**Writing it:**
+- Against the same realm, he wins, and usually plainly; the scene shows *which* cause decided it. A same-realm opponent who troubles him needs a named reason on the page (a hidden art, numbers, poison, ground), never just "he was strong too".
+- Against higher realms, nothing is automatic either way: show the causes above working against the gap.
+- Rooms react to it (W-23): elders recompute, rivals go quiet, sword masters look at the Intent before the realm.
+- The Talent is still never named (TALENT §8); it shows as results.

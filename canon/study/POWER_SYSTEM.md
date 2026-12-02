@@ -54,3 +54,15 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about 
 3. **No forced restraint.** When Yuan holds back, there has to be a real constraint (Qingyue's meridians in the circulation; a stronger enemy; a genuine choice in his own thought). "There's no proof, so I'll wait" is not one in this world.
 4. **The clan weighs strength and backing.** Elders take the side of whoever is stronger or better connected, and fawn on him.
 5. **Damage is real.** Retaliation costs the target something lasting, and the consequences (a hostile branch, fear in the clan, a stronger enemy noticing) are shown, not smoothed over.
+
+## 7 · What lifts a cultivator above his realm (CANON, read 2026-12-02 for W-68)
+
+| Fact | Anchor |
+|---|---|
+| **Bloodline strengthens the veins.** After fusing six drops of Dragon God blood, "the world within his profound veins had been expanded by several times… the level of tyranny of his meridians, profound veins, bones, and skin, had long surpassed before, and these changes did not come from the Great Way of the Buddha. They evidently came from the Dragon God's bloodline!" Dragon power "could be described with one word, 'tyrannical'"; his body "had long surpassed the realms of a mere human" | Ch.192 |
+| **All 54 open is a power in itself:** the Heavenly God's Spiritual Veins speed cultivation and raise the effect of profound arts (the wiki's summary; Ch.37–38 name the veins) | Ch.37–38; wiki (W-03) |
+| **Sword cultivators fight above their realm.** "For Heavenly Sword Villa, swords were not merely weapons, but a way of life." Ling Jie at Spirit 6 shows "boundless sword intent that should have been from an expert above the Spirit Profound Realm"; beside it "other sword forms were as dim as fireflies"; the watchers: "If I were in his place, I probably could not even last for two exchanges" | Ch.230 |
+| **A sword meant for its master gives more.** The Celestial Yuan and Yang swords "were from the very beginning both meant for the same master" and are wielded as a pair; Jun Xilei forces the Nameless Sword with her own blood essence | Ch.230; Ch.1214 |
+| **Realm is not combat strength.** Yun Che lives through a Villa genius several levels above him (Ch.230–231); the Blue Wind tournament is built on it | Ch.218–232 |
+
+**For Yuan (the author, W-68; O046–O051):** every one of these causes runs in him at once, and his Adaptation Talent has brought each to the best it can be *for him*. The design and its consequences are in `foundation/CHARACTER_STATS.md` §6.

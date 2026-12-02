@@ -62,6 +62,8 @@ Each feature comes from his parents, his foundations or his life. The probes in 
 2. **Nine-Tribulation Sword Heart Body** (USER, O004). A supreme innate constitution with Sword, Metal and Space affinities. One Sword Tribulation as he enters each of the nine mortal realms, Elementary through Sovereign: nine in all. His 54 entrances are miniature sword sheaths because of this body.
 3. **Complete, pure Scarlet Flame True Dragon bloodline** (USER, O005). Same species as the Flame Dragon of the Scarlet Dragon Mountain Range (C028). He is human-born. One-time Virgin Seed, intact. Its future is open. Through the Adaptation Talent it can fuse with bloodlines he gains later (O032). **Fixed by the author (W-47, O041):** in the future he takes part in the Phoenix God trials and the Dragon God trials and makes a Dragon-Phoenix God bloodline (`canon/study/TRIALS.md`).
 
+**Together (the author, W-68):** the Talent has made each foundation the best it can be for him (O046); his 54 are stronger than another man's 54 (O047); a sword cultivator with this body is almost invincible at the same realm (O048); Hengliu is part of him (O049); his arts and his master are excellent (O050); paired cultivation gives him more and is only beginning (O051). The whole stack: `CHARACTER_STATS.md` §6.
+
 His natural talents (cultivation, sword, Metal and Space, weapon resonance, Fire, dragon physique, comprehension) are in `NATURAL_TALENTS.md`. The Adaptation Talent (how it acts on them, how it grows with him, its tiers, its ledger) is in `TALENT.md`.
 
 ### The no-ceiling law (USER, O003, and the author's standing order "do not self-limit powers")

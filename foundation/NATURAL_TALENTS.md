@@ -34,6 +34,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 - **Source:** Profound Veins of exceptional quality; 54 Profound Entrances.
 - **At sixteen:** all 54 entrances permanently open (O009). He reached True Profound at thirteen. True Profound 3 on the wedding morning, a full realm above Xiao Yulong (O030). True Profound 6 by the month's end (O017).
 - **In a scene:** Profound Strength that is dense and steady for his realm; breakthroughs that come early and clean. Elders who test him see it at once.
+- **Stronger than another's 54 (USER, O047):** the sheaths, the True Dragon blood (canon C037: dragon blood expands and toughens the veins) and the Talent make his 54 carry more, flow faster and recover quicker than any other 54-open cultivator of his realm.
 - **Grows into:** faster realm breakthroughs at every stage; Profound Strength that stays denser than others of the same realm.
 
 ### 2.2 Sword talent
@@ -64,7 +65,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 
 - **Source:** Sword Heart Body.
 - **At sixteen:** every weapon resonates with him at first touch. Only swords and bladed weapons suit his cultivation (O013). Hengliu restored, used and repaired (O014).
-- **In a scene:** he knows a weapon's balance and flaw on lifting it. Other weapons answer him, and he puts them down.
+- **In a scene:** he knows a weapon's balance and flaw on lifting it. Other weapons answer him, and he puts them down. Hengliu answers most: through it he releases more power than through any other sword, and it cuts above its grade (USER, O049).
 - **Grows into:** command of many blades at once. Hengliu awakens gradually toward an immature consciousness (O014).
 
 ### 2.5 Fire affinity

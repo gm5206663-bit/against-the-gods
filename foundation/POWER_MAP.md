@@ -24,13 +24,13 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 | **Space sense** | the inborn sense of distance and position (O033) | follows Xiao Yang's hidden late-Elementary aura step by step without hearing it (Ch.04) | `NATURAL_TALENTS.md` |
 | **Scarlet Flame True Dragon blood** (O005) | complete and pure; seven manifestations at initial mastery (O023); yang heat; Seed intact (O022) | heat rising off him when angered (Ch.02–03); dragon presence **aimed on purpose**, practised in the hills, which bows a zhengtu while a crowded street feels the edge of it (Ch.03); wine burned off (Ch.04); a cup set steaming (Ch.04) | `DRAGONS`, `TECHNIQUES.md` |
 | Sword | Returning Current art (minor); Five Returning Forms; Sword Intent since ~11; Sword Mind since ~15; Myriad Swords Return to Origin (initial, 3 Sword Souls, O010) | the lantern cut into four at the canal (Ch.03, told by the crowd) | `SWORD_PATH.md` |
-| **Twin Circulation** (Adapted Yin-Yang Harmonizing Circulation) | first practised on the wedding night; non-sexual; ice and fire run side by side and are never fused | Ch.04, "Five Steps" and "Frost Under the Window" | `TECHNIQUES.md`, `DUAL_CULTIVATION` |
+| **Twin Circulation** (Adapted Yin-Yang Harmonizing Circulation) | first practised on the wedding night; non-sexual; ice and fire run side by side and are never fused; his foundations take more from it than an ordinary partner's would, and it has only begun to develop (O051) | Ch.04, "Five Steps" and "Frost Under the Window" | `TECHNIQUES.md`, `DUAL_CULTIVATION` |
 | Created natural talent | harmony in paired circulation, stage 1 · Practice (WORKING, OPEN-18) | Ch.03 sedan; Ch.04 night | `NATURAL_TALENTS.md` §3.3 |
-| **Hengliu** | high-grade Spirit Profound Artifact, restored; **no consciousness** until it begins to stir at Tier 2 (O014) | hangs on the chamber wall, **silent** (Ch.03–04) | `SWORD_PATH.md` |
+| **Hengliu** | high-grade Spirit Profound Artifact, restored; directly connected to him: more power through it, above its grade in his hands (O049); **no consciousness** until it begins to stir at Tier 2 (O014) | hangs on the chamber wall, **silent** (Ch.03–04) | `SWORD_PATH.md` |
 
 **Battle power** (`CHARACTER_STATS.md` §5, the author's protocol from archive 38 §9):
 - His power is ten separate conclusions, **never one "combat level"**, and the realm gap is never an automatic verdict.
-- The one general statement allowed: he is markedly more dangerous than an ordinary practitioner of the same realm.
+- The one general statement allowed (the author, W-68, O048): **at the same realm he is almost invincible.** Why: CHARACTER_STATS §6 (the Talent-shaped foundation, 54 stronger than another's 54, sword cultivator, the Sword Heart Body, Hengliu, his arts and master, paired cultivation).
 - Every fight is decided by the scene's demonstrated causes and then logged in §5.3.
 
 **Real vulnerabilities, not ceilings:**
