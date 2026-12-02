@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-Chapters 05, 06, 07 (read in full, word by word, even though W-79–W-85 touched them), then characters/ in the listed order.
+characters/ in the listed order (chapters 01–07 done, W-86–W-87).
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -21,14 +21,14 @@ chapters → characters → foundation → canon → root files → Sara → too
 ## Files (words · status)
 | File | Words | Status |
 |---|---|---|
-| chapters/ACCEPTED.json | 34 | pending |
+| chapters/ACCEPTED.json | 34 | **done** (W-87) |
 | chapters/Chapter_01.md | 4960 | **done** (W-86): "the only grandson of the Fifth Elder" corrected to "the grandson… who carried the Xiao name" (Yuan is the second grandson of the house; my choice per W-35); rest consistent |
 | chapters/Chapter_02.md | 5850 | **done** (W-86): consistent (Yulong targets Che, not the Villa's boy; the Villa named; Che promised to no one) |
 | chapters/Chapter_03.md | 6165 | **done** (W-86): two missed Qing Lian addresses fixed (the bridal chamber; his thought after the sedan); Xia Yuanba placed in the wedding hall beside Che (the bride's brother and Che's only friend would be there) |
 | chapters/Chapter_04.md | 6349 | **done** (W-86): read in full; one missed Qing Lian address fixed (the wine jar); Space sense, the mark, the neck habit, the bottleneck all consistent |
 | chapters/Chapter_05.md | 6590 | **done** (W-87): the bride's tea (added W-85) happened before Xiao Lie came out of his room, so it was moved after his entrance; the zhengtu was "two days ago", corrected to yesterday; Yuan "knew" Chu Yueli's voice from a visit he was not present for, corrected to recognising whose it must be |
 | chapters/Chapter_06.md | 7252 | **done** (W-87): "an Elementary disciple of Frozen Cloud Asgard" in Qingyue's thought would hint the city knows her sect; corrected to "a girl at the tenth level of the Elementary Profound Realm"; rest consistent (W-84 backing, Che's day, the method, O060) |
-| chapters/Chapter_07.md | 7428 | pending |
+| chapters/Chapter_07.md | 7428 | **done** (W-87): two attribution errors from the W-78 insertions fixed: "He looked down at the end of his own arm" read as Che (now Yulong), and "He reached for her," he said read as Che (now Yuan); rest consistent (W-84, W-85, O059–O062) |
 | characters/CHU_YUELI.md | 416 | pending |
 | characters/JIANG_YANCHENG.md | 550 | pending |
 | characters/MINOR_CAST.md | 745 | pending |

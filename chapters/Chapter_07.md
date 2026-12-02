@@ -149,7 +149,7 @@ Yuan raised two fingers together, and swept them down once.
 
 There was no sound worth the name… only a thin line of light that ran from his fingertips through the air and arrived exactly where it was meant to, through Yulong's wrist and not a hair into the sleeve beyond, and out the other side, and then Yulong's right hand dropped onto the flagstones of the gate and lay there, palm up, with the fingers still curled.
 
-For a moment nobody understood what they were looking at, Yulong least of all. At the back of the rows, Xiao Che had arrived in time to see the hand fall, and his eyes went at once to the clean line across the wrist, as a physician's would. He looked down at the end of his own arm, and his mouth opened, and the scream that came out of him rose until it cracked.
+For a moment nobody understood what they were looking at, Yulong least of all. At the back of the rows, Xiao Che had arrived in time to see the hand fall, and his eyes went at once to the clean line across the wrist, as a physician's would. Yulong looked down at the end of his own arm, and his mouth opened, and the scream that came out of him rose until it cracked.
 
 Yuan stepped in, took the arm at the elbow before Yulong could pull it back, and laid two fingers against the inside of it.
 
@@ -159,7 +159,7 @@ Yuan let go of the arm.
 
 *Gone,* Xiao Che thought, very calm, watching the pale rush thin into the morning air. *Those channels aren't damaged. They're gone. There's no medicine on this continent, or on the one I came from, that grows them back.*
 
-"He reached for her," he said into the silence, and his voice carried to the last row of the court. "If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached… and the strength he gathered in it, so that he'll never gather it against anyone's wife again."
+"He reached for her," Yuan said into the silence, and his voice carried to the last row of the court. "If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached… and the strength he gathered in it, so that he'll never gather it against anyone's wife again."
 
 *"YULONG!"*
 
