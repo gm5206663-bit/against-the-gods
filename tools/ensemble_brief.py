@@ -60,6 +60,12 @@ def main():
     out += ["## The two questions (L51)", "",
             "1. For every canon line a character speaks or thinks: is it still true in THIS story? (O011, D01, D04, the cards)",
             "2. For every canon beat removed: where is that person now, what do they want today, and should the page show it?", ""]
+    out += ["## Who would naturally be there (L54)", "",
+            "- Household and attendants: Xia Dongling (Qingyue's maid since childhood, lives in the courtyard), Uncle Hong (Xiao Lie's steward), the maids and kitchens.",
+            "- Family outside the clan: Xia Hongyi (always cared for Xiao Che, canon), Xia Yuanba (Che's only friend; at home until Qingyue leaves, canon Ch.38).",
+            "- Backers and their eyes: Heavenly Sword Villa (Gu Yunting, Ling Wugou), Frozen Cloud (Chu Yueli). Who stands behind whom: POWER_MAP §3b.",
+            "- Customs of the day: wedding day 1; bride's tea to the elders on the morning of day 2; the bride's return to her family on day 3; meals, mourning, festivals, seasons.",
+            "- For each: where are they today, what do they want, would they hear the news, and would they come? Put them on the page or note why not.", ""]
     out += ["## Cast: wants, voice, knowledge", ""]
     for who, path, secs in CAST:
         try:

@@ -63,7 +63,7 @@ He began, very slowly, to smile.
 
 The cold came at the hour of the tiger, as it did every morning, rising out of her meridians toward her hands and feet… and found them already warm.
 
-Qingyue lay awake for a while afterward and flexed her fingers in the dark, one after another, and felt every one of them answer her. Yuan slept with both arms wrapped around her and his face against the back of her neck, the way he had slept every night since the wedding, as if someone might come in the dark to take her, and the heat of his blood came off him the way it came off a hearthstone in winter. One entrance had been touched last night, one out of thirty-three, and already the cold had less to hold.
+Qingyue lay awake afterward and flexed her fingers in the dark, and felt every one answer her. Yuan slept with both arms wrapped around her and his face against the back of her neck, the way he had slept every night since the wedding, as if someone might come in the dark to take her, and the heat of his blood came off him the way it came off a hearthstone in winter. One entrance had been touched last night, one out of thirty-three, and already the cold had less to hold.
 
 She looked at him for a long time. Then she got up quietly and went out to the kitchen.
 
@@ -225,7 +225,7 @@ Four people came walking up the road. In front was a young man of about twenty, 
 
 Yulong saw his father's face change. Xiao Yunhai could read Xiao Kuangyun's cultivation easily enough. From the old man, he could sense nothing at all… and a man at the Spirit Profound Realm sensed nothing only when the other was so far above him that the gap had no bottom.
 
-At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. Xia Hongyi had come in by the side gate at noon, gone straight to the Fifth Elder's courtyard, and was still there over his third pot of tea with his son-in-law… and everyone counting the gifts understood what that meant. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
+At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day after the wedding, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood what that meant. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to be thrown about and to ask after Xiao Che between falls. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
 
 Then one of the eagles set a wooden box in Xiao Yunhai's trembling hands.
 
@@ -243,7 +243,7 @@ It was the first thing he had said since his own name, and Yunhai stopped breath
 
 "The whole street was telling it at your gate," the old man went on. "A boy of sixteen who put three Sword Souls before your council, whom Heavenly Sword Villa is taking. The Xiao Sect does not sit in judgment over the Villa's disciple for a branch clan's quarrel. It will not hear this again."
 
-Kuangyun's eyes opened a little at the Villa's name, then closed again. "You heard him."
+Kuangyun's eyes opened at the Villa's name, then closed. "You heard him."
 
 Xiao Yunhai bowed until his face was hidden, and his hands shook around the Sect's gift.
 
@@ -251,7 +251,7 @@ Xiao Yunhai bowed until his face was hidden, and his hands shook around the Sect
 
 "A man cut it off this morning, Young Master Xiao." Yulong bowed. "Because I reached for his wife."
 
-Behind Kuangyun, the old man in black turned his head and looked at Yulong for the first time, without any expression, for one long breath. Then he looked away.
+Behind Kuangyun, the old man in black turned his head and looked at Yulong, without expression, for one long breath. Then he looked away.
 
 Kuangyun laughed. "Then you reached badly. Walk with us… you know this place. Show me what's worth seeing in it."
 
@@ -259,7 +259,7 @@ So Yulong walked with them, and he was leading them toward the gate and the Heav
 
 Across the yard, in a water-blue dress with a silver phoenix at the hem, Xia Qingyue was walking toward the Fifth Elder's courtyard. She felt the stare, turned her head, gave Kuangyun one cold glance, and went in through the gate without breaking her step.
 
-Kuangyun stood with his mouth open long after she had gone.
+Kuangyun stood with his mouth open.
 
 "Who," he said at last, and his voice shook, "was that?"
 
@@ -347,7 +347,7 @@ A small figure in black slipped out into the courtyard, with a black cloth tied 
 
 "You're going to steal the Profound Opening Powder." He sighed. "You're my daughter. You had that look in your eyes all through dinner, so I came to stand at your gate."
 
-She lifted her chin, and her eyes were fierce. "Little Che needs it more than anyone in this clan. They'll pour it into some cousin who's already at the Nascent Realm, and Little Che will stay at the first level until he's old… and everyone will keep laughing at him, and he'll keep pretending not to hear, and come and comfort *me…*" Her voice shook, but it did not break. "He told me tonight that the Powder can't help him, that veins like his need things nobody in this empire has ever seen… but he always says things like that, so I won't cry. If it would mend his veins, I'd be a thief a hundred times. I'd take the punishment a hundred times."
+She lifted her chin, and her eyes were fierce. "Little Che needs it more than anyone in this clan. They'll pour it into some cousin at the Nascent Realm, and everyone will keep laughing at him, and he'll keep pretending not to hear, and come and comfort *me…*" Her voice shook, but it did not break. "He told me tonight that the Powder can't help him, that veins like his need things nobody in this empire has ever seen… but he always says things like that, so I won't cry. If it would mend his veins, I'd be a thief a hundred times."
 
 Xiao Lie's face twisted. "Xi'er, the Clan Master keeps that box on his own body, and tonight he's sitting up beside his son's bed with his eyes open and murder in them. If you're caught, it's the Xiao Sect's justice, and nobody in this city can save you from that. And if something happens to you… who will look after Che'er then?"
 
@@ -391,7 +391,7 @@ Then Xiao Moshan turned his head and looked down at him, without any expression,
 - B10 W-78/S-08 -> Xiao Che, who learned in the infirmary (Chapter 06) that Yulong paid for the powder, follows Yuan to the gate, judges the burst channels with a physician's eye ("no medicine on this continent, or on the one I came from"), and hears from Yuan that the porridge debt is still his; canon's Ch.33–34 retaliation keeps its owner and loses its target's dantian as the only prize (B-28)
 - B11 D01/O001 -> at the grave Xiao Lie speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and of a Che who now weighs people; canon's "Che'er is married now" is dead (Yuan is the groom, O011, D04; W-78)
 ### Wires
-SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; Xiao Che's porridge debt, his to collect ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sword Souls known to the council; Xia Hongyi seen choosing his son-in-law over the Sect's gift line (the Xia house now openly on the Fifth Elder's side); Yuan's Space sense, which found the Clan Master's palm behind him
+SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; Xiao Che's porridge debt, his to collect ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sword Souls known to the council; the bride's return: Xia Hongyi received his daughter and son-in-law and sent the Sect no gift (the Xia house openly on the Fifth Elder's side); Yuanba asking after Che; Yuan's Space sense, which found the Clan Master's palm behind him
 ### Panels
 - S1 · focal: Xiao Lie · source: Ch.20 (the grave of Xiao Ying, "not your real child" — canon's "Che'er is married" replaced by the AU's collapse, Chapter 01, W-78; the snapped twig, Yulong's lie under the peak Spirit Profound aura, "interesting"); Ch.17 (Yulong's ruined face, carried as the swelling and the gap); AU (Yancheng's boy in the hall)
 - S2 · focal: Jiang Yuan · source: Ch.21–22 (Lingxi's sourness over the chicken soup, the water-blue dress, the sapphire pin, the warning about the Sect); Ch.18–21 (the hour-of-the-tiger cold, carried as its retreat); AU O058, W-77

@@ -56,7 +56,7 @@
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|
-| Jiang Yuan | breakfast, the gate, home by noon with Xia Hongyi, the night's entrances; wants the price paid and his wife safe from Kuangyun | S2, S3, S5 |
+| Jiang Yuan | breakfast, the gate; the bride's third-day return to the Xia house in the afternoon (Yuanba keeps him in the practice yard); back after the Sect arrives; the night's entrances; wants the price paid and his wife safe from Kuangyun | S2, S3, S4 (reported), S5 |
 | Xia Qingyue | up before dawn for the soup; lets him go; seen by Kuangyun at five; signals her master *before* Yuan asks (her own decision, her fear of being taken as a prize); promises "the same day" | S2, S4, S5 |
 | Xiao Che | breakfast; already knows Yulong paid (Chapter 06); follows Yuan, says one thing to Qingyue on the way (B-11), reads the burst channels as a physician, hears the porridge is still his; tells Lingxi the Powder cannot help him | S2, S3, S6 (reported) |
 | Xiao Lingxi | brings breakfast, tells what she saw from the lane, scolds Yuan about his soup (her card's voice); at three, the theft, fierce rather than tearful (card §5); her guilt for telling | S2, S6 |
@@ -67,8 +67,8 @@
 | Xiao Yunhai | at the gate from ten; his son; the Powder kept on his body; sits by Yulong at night | S3, S4, S6 (reported) |
 | Xiao Gu | seals Yulong's stump (he bared the frost palm yesterday) | S4 (one line) |
 | Kuangyun, Moshan, Xiao Ba, Xiao Jiu | arrive at five; the Powder; Moshan refuses Yunhai's request to judge the Villa's disciple and forbids Kuangyun Yuan's wife (W-84, O063); Moshan on the roof | S4, S6 |
-| Xia Hongyi | hears of the gate; comes by the side gate at noon and sits with his son-in-law instead of bringing the Sect a gift (his card: careful with the powerful, unguarded with his children); the city reads it | S4 (one line) |
-| Xia Yuanba | at the Xia house | offstage (canon has him away from the clan until Ch.37) |
+| Xia Hongyi | receives his daughter and son-in-law for the bride's third-day return (a custom; W-85) and sends no gift to the Sect; the city reads it (his card: careful with the powerful, unguarded with his children; canon: he always cared for Xiao Che) | S4 (reported) |
+| Xia Yuanba | at the Xia house for his sister's return (canon Ch.38: at home; Chu Yueli checks his veins on day 4); drags Yuan into the practice yard and asks after Xiao Che, his only friend, who collapsed on the wedding morning | S4 (reported) |
 | Chu Yueli | near the city; receives the transmitter's signal | S5 (the signal) |
 | Uncle Hong | the Fifth Elder's courtyard; reports the soup | S2 (reported) |
 | Jasmine | unconscious in the Pearl (S-06) | offstage, Che's |

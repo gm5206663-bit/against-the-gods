@@ -312,11 +312,15 @@ Breakfast in Xiao Lie's courtyard was laid under the plum tree, and by the time 
 
 They knew something else too.
 
-Xia Qingyue sat at the table in a plain white robe, her hair pinned up, her face as cool and still as ever. The collar was high, but the mark was higher still, just under her jaw on the left side, deep red on white skin, and every maid who brought a dish to the table looked at it twice and then looked anywhere else, fast, while two of them whispered at the kitchen door, one red to the ears.
+Xia Qingyue sat at the table in a plain white robe, her hair pinned up, her face as cool and still as ever. The collar was high, but the mark was higher still, just under her jaw on the left side, deep red on white skin, and every maid who brought a dish to the table looked at it twice and then looked anywhere else, fast. Xia Dongling, who had served her mistress since they were both small and had dressed her that morning, stood behind her chair and went red to the ears whenever her eyes fell on that collar.
 
 By noon, Yuan judged, the whole clan would know that the Fifth Elder's grandson had not spent his wedding night in a cold room.
 
-He sat down beside his wife, and the delight on his face was not hidden in the least.
+He had barely reached the table when Xiao Lie cleared his throat, and Dongling set two cushions before the old man's chair. Qingyue knelt on one without a word, and Yuan, grinning, on the other, and she poured the bride's tea and lifted it to him in both hands. "Grandfather."
+
+Xiao Lie drank it to the bottom, and then had to look up at the plum branches for a while. "Good," he said roughly. "Good. Now eat, both of you."
+
+Yuan sat down beside his wife, and the delight on his face was not hidden in the least.
 
 "Two pigs," he said.
 

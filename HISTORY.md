@@ -441,3 +441,7 @@ Audit of Chapter 07 against every card, wire, butterfly and foundation at once (
 ## 62nd–65th passes · W-80–W-84 (2026-12-02)
 
 W-80 Qing Lian (O059, address lock). W-81 his private habits (O060). W-82 the entrance-opening method given in full (O061; MARRIAGE §4, TECHNIQUES). W-83 the needles were Shen Ruyan's (O062). W-84 the Villa's backing (O063): canon ranks Heavenly Sword Villa first of the Four Great Sects, the Xiao Sect third; Moshan refuses to judge the Villa's disciple and forbids Kuangyun his wife; Yulong's one method goes to Lingxi; POWER_MAP §3b; L53.
+
+## 66th pass · W-85 "things naturally going" (2026-12-02)
+
+Bride's tea (Ch05), Dongling restored (Ch05, Ch07), the bride's third-day return with Hongyi and Yuanba (Ch07), Yuanba's canon whereabouts corrected, donghua ep.4 subtitles re-downloaded (private), ensemble_brief "Who would naturally be there", L54, `Sara/drafts/AUDIT_W85.md`.
