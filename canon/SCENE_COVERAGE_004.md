@@ -2,7 +2,7 @@
 
 **Owns: the source-ordered inventory for one chapter's canon span.**
 
-> Filled 2026-12-01 (W-37) from Ch.7–9 in the English translation (W-01), read in full for this chapter, with manhua ch.5 "Married in Name" (12 pages) and ch.6 (15 pages), viewed panel by panel (W-04). The beat notes are Sara's own words. Beat numbers continue from `canon/SCENE_COVERAGE_003.md`.
+> Filled 2026-12-01 (W-37) from Ch.7–9 in the English translation (W-01), read in full for this chapter, with manhua ch.5 "Married in Name" (12 pages) and ch.6 (15 pages), viewed panel by panel (W-04), and donghua ep.1–2 (W-05; watched in full 2026-12-02). The beat notes are Sara's own words. Beat numbers continue from `canon/SCENE_COVERAGE_003.md`.
 
 ---
 
@@ -34,7 +34,7 @@
 | 58. Wine poured from the Pearl in the yard corner; rubbed on the face | altered | Ch.8 | read | Seen from the gallery with the manhua's two maids (O029); Yuan smells wine |
 | 59. The feigned drunk; thrown out; locked door; "five steps"; he sleeps in the corner | altered | Ch.8 | read | Dead with the cripple-groom (D04): "not more than five steps away from me" |
 | 60. "I hate men who relieve themselves anywhere" / "I was only joking too" | retained | Ch.8–9 | read | Yuan defends his brother's pour (S4) |
-| 61. "When do you leave?" / "In a month" / "thank you" | altered | Ch.8–9 | read | Told in S1: her month and his month for the Villa (O025, O012) |
+| 61. "When do you leave?" / "In a month" / "thank you" | altered | Ch.8–9 | read | Told in S1: her month and his month for the Villa (O025, O012). The month is what they plan on the wedding night; events cut it to four days (O055, C040) |
 | 62. The candles put out | retained | Ch.8 | read | Before the paired circulation (O017, MARRIAGE §2) |
 | 63. "Somebody's here": footsteps stop in the yard and leave | retained | Ch.9 | read | Mid-circulation; he stays; her frost records the prints (S5, S6) |
 | 64. Yang's report to Yulong: "not locked out"; "she pitied him"; "no one can meddle" | altered | Ch.9 | read | Deferred to Chapter 05 (`Sara/drafts/CH05_CARRY.md`, written): Yulong makes him say she chose; "words can be broken" (O018) |
@@ -63,4 +63,4 @@
 ## Verification
 
 - `tools/run_all.py`: see the pass record in HISTORY.
-- Human/source review: required before acceptance (the author).
+- Human/source review: draft; not yet accepted by the author.

@@ -41,6 +41,10 @@
 | 88. Qingyue finds them; her twinge; she brings the bridal blanket | altered | Ch.13 | read | Dead with D04: Yuan finds them following the prints and covers them with his own red wedding robe (S5; W-50 morning) |
 | 89. Dawn: drool on his chest; the blanket recognised; "this scenario… was truly thrilling" | altered | Ch.13 | read | Moved to breakfast: Che returns the robe, "Your robe, Brother" / "You're welcome" (S7; D04) |
 
+**Carried in from Chapter 04's span:** beat 64 (Yang's report: Yulong makes him say she chose; "words can be broken", O018) and beat 65 (Che's own diagnosis: the vein broken at birth, three things; he feels ice and fire through the wall) open this chapter (S1, S2).
+
+**Customs (L54, W-85):** the bride's tea on the first morning: Qingyue kneels and serves Xiao Lie after he enters, Dongling setting the cushions (S7; donghua ep.2 15:45, Xiao Lie's gratitude at the morning tea).
+
 **Not canon (ours):** Hong at Che's door (O028); the black ring found by Yuan; the stable at dawn, the croton and the boot, Yuan's aura driving Xiao Yang to his knees and the broken foot (Chapter 02 promise; O018, S-08; canon/study/POWER_SYSTEM.md); the mark seen at breakfast (W-50, O037); Chu Yueli's voice transmission; Yulong carries the summons himself (canon Ch.9's "I will personally check"; C016 the letter).
 
 ## Adaptation inventory
@@ -63,4 +67,4 @@
 ## Verification
 
 - `tools/run_all.py`: see the pass record in HISTORY.
-- Human/source review: required before acceptance (the author).
+- Human/source review: draft; not yet accepted by the author.

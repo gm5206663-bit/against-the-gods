@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-canon/ in the listed order (chapters done W-86–W-88; characters done W-88; foundation done W-89).
+root files in the listed order, from HISTORY.md (chapters W-86–W-88; characters W-88; foundation W-89; canon W-90).
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -69,25 +69,25 @@ chapters → characters → foundation → canon → root files → Sara → too
 | foundation/TECHNIQUES.md | 1986 | **done** (W-89): SYNC stuck at Chapter 04; Returning Current 'at True Profound 6' → 4; 'first month' → four days; three O039 constitution traits used on the page had no rows (Body as the Blade, Innate Sword Heart, Absolute Sword Comprehension) |
 | foundation/TIMELINE.md | 1195 | **done** (W-89): T10 status written (Chapters 06–07); T11 under W-84/D14; T12 night 4; footer sentence now includes Chapter 07 |
 | foundation/WORLD_STATE.md | 1582 | **done** (W-89): registry E03, E06, E07, E08 brought to Chapter 07 (promise held under D14; Kuangyun forbidden Qingyue, aimed at Lingxi; poison trace surfaced; Ling Wugou) |
-| canon/RESEARCH.md | 1659 | pending |
-| canon/SCENE_COVERAGE_001.md | 1492 | pending |
-| canon/SCENE_COVERAGE_002.md | 1263 | pending |
-| canon/SCENE_COVERAGE_003.md | 1160 | pending |
-| canon/SCENE_COVERAGE_004.md | 1300 | pending |
-| canon/SCENE_COVERAGE_005.md | 1439 | pending |
-| canon/SCENE_COVERAGE_006.md | 1305 | pending |
-| canon/SCENE_COVERAGE_007.md | 2280 | pending |
-| canon/SOURCE_ARCHIVE.md | 904 | pending |
-| canon/facts.json | 10499 | pending |
-| canon/study/BODIES.md | 1018 | pending |
-| canon/study/DONGHUA_S1_EP01-03.md | 1540 | pending |
-| canon/study/DRAGONS.md | 1313 | pending |
-| canon/study/DUAL_CULTIVATION.md | 1039 | pending |
-| canon/study/HEAVENLY_SWORD_VILLA.md | 1278 | pending |
-| canon/study/POWER_SYSTEM.md | 1510 | pending |
-| canon/study/TRIALS.md | 1395 | pending |
-| canon/study/XIA_QINGYUE_LIFE.md | 1211 | pending |
-| CANON.md | 1656 | pending |
+| canon/RESEARCH.md | 1659 | **done** (W-90): §1 stale (Ch.7–24 shown as unread, manhua ch.1–9, donghua 'clips only'); Villa and tournament chapters added; reading plan now Ch.25–36 with manhua ch.15–20 and donghua ep.4 |
+| canon/SCENE_COVERAGE_001.md | 1492 | **done** (W-90): O027 still WORKING; Ch.4–6 Chinese gap moved to P-002; zhengtu is Chapter 03's; acceptance line |
+| canon/SCENE_COVERAGE_002.md | 1263 | **done** (W-90): O028/O029 labels; Auntie Wu now in MINOR_CAST; zhengtu Chapter 03; acceptance line |
+| canon/SCENE_COVERAGE_003.md | 1160 | **done** (W-90): 'the Yuwen boys stay home' (he is on the bank); Yuanba beside Che in the hall (W-86); P-005 paid; draft status |
+| canon/SCENE_COVERAGE_004.md | 1300 | **done** (W-90): the month noted as the plan cut to four days (O055); donghua ep.1–2 in the header; draft status |
+| canon/SCENE_COVERAGE_005.md | 1439 | **done** (W-90): the bride's tea (W-85) and the carried beats 64–65 were missing; draft status |
+| canon/SCENE_COVERAGE_006.md | 1305 | **done** (W-90): S6→S7 for 'I fell over a wall'; the night now O061/O062 and the reach kept; span note said Ch.17 brings the Sect; Verification section added |
+| canon/SCENE_COVERAGE_007.md | 2280 | **done** (W-90): beat 139 still had the withheld methods and the old Moshan line (now W-84's "Never this man's" and the one method at Lingxi); beat 121 now O061; Moshan's refusal in Not-canon; Dongling added to Where everyone is; Verification added. Chapter 07 footer B5 corrected to the prose |
+| canon/SOURCE_ARCHIVE.md | 904 | **done** (W-90): third-week ruling marked superseded by O055; D01–D15; provisional range |
+| canon/facts.json | 10499 | **done** (W-90): C001–C041 read in full, O-row claims and the stale rows' rulings/notes read: W-04/W-05 witnesses updated; C020 verified from Ch.32; C021 order checked on disk; C039/C040 notes; O020/O022 notes; O062 witness W-06. Found from C017/Ch.25/Ch.29: Xiao Chengzhi (B-29), Third Elder Xiao Ze, Fourth Elder Xiao Cheng the chief of law enforcement |
+| canon/study/BODIES.md | 1018 | **done** (W-90): consistent |
+| canon/study/DONGHUA_S1_EP01-03.md | 1540 | **done** (W-90): consistent; ep.3 12:00–21:00 test hall logged as a Ch08 debt |
+| canon/study/DRAGONS.md | 1313 | **done** (W-90): consistent |
+| canon/study/DUAL_CULTIVATION.md | 1039 | **done** (W-90): consistent |
+| canon/study/HEAVENLY_SWORD_VILLA.md | 1278 | **done** (W-90): Ling Tianni the Sword Saint (W-84); Gu Yunting away |
+| canon/study/POWER_SYSTEM.md | 1510 | **done** (W-90): 'two realms above every young man' wrong (Yulong was Nascent); 'in a month'; donghua header; S-08 line; rule 4 backing (W-84) |
+| canon/study/TRIALS.md | 1395 | **done** (W-90): consistent |
+| canon/study/XIA_QINGYUE_LIFE.md | 1211 | **done** (W-90): arc-1 row had Ch.31 as canon (W-84); the treatment wording; her silent cost shown in Ch06–07 |
+| CANON.md | 1656 | **done** (W-90): W-01/W-04/W-05/W-06 rows stale; departure contest now O055; zhengtu adopted in Ch03; two donghua variants (age eighteen, '18 years'); folder index missing two study files |
 | HISTORY.md | 10867 | pending |
 | LESSONS.md | 9515 | pending |
 | OPEN.md | 1787 | pending |
@@ -146,3 +146,9 @@ New Ch08 debts: Gu Yunting's word through Ling Wugou; Chu Yueli's cause for comi
 Biggest finds: POWER_MAP three chapters stale; KNOWLEDGE SYNC stuck at Chapter 02 and S-10 giving the grave to Che, Yuan and Lingxi; the last eighteen entrances recorded as day 4 when Chapter 07 says Yuan means to finish them "tomorrow night" (now night 4 everywhere: MARRIAGE, facts O055, TIMELINE, OC, XIA_QINGYUE, CHARACTER_STATS, POWER_MAP); TECHNIQUES missing three constitution traits used on the page; TALENT §4.4 still said a higher realm's pressure is "heavy" (W-75); week/month residue in OC, NATURAL_TALENTS, FATE, ARC_01, TECHNIQUES. Ch04 and Ch07 footers gained `### Discoveries`.
 
 Also closed: CAST (Yulong crippled, Gu Yunting away, Ling Wugou row, Lingxi's night); JIANG_YANCHENG (Seventh Uncle Liu); MINOR_CAST (Yuwen Ba, Auntie Wu, Young Master Yuwen on the bank); SITU_XUAN §7 (Ch03 line as written; Ch.31 not replayed); characters/README (Yulong).
+
+## W-90 · canon/ (19 files) and CANON.md
+
+Biggest finds: RESEARCH, CANON.md and the facts witnesses still described the reading as it stood on day one (novel Ch.1–36 "owed", manhua ch.1–4, donghua "clips"). SCENE_COVERAGE_007 and the Chapter 07 footer still had Moshan's pre-W-84 line and "methods" in the plural. SCENE_COVERAGE_005 was missing the bride's tea. POWER_SYSTEM said Yuan was two realms above every young man.
+
+New, from reading the canon rows against the text: with Yulong crippled before the assembly, Kuangyun's canon pick Xiao Chengzhi (C017) becomes the natural choice at the assembly (B-29). The Third Elder is Xiao Ze (Ch.25). The Fourth Elder, Xiao Cheng, is the clan's chief of law enforcement (Ch.29–32), the man through whom the clan-law pressure of W-84 lands.

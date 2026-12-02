@@ -20,7 +20,7 @@ Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 2
 | Person | Canon | At Yuan's wedding |
 |---|---|---|
 | **Ling Yuefeng** (凌月枫), Villa Master | Emperor Profound at forty-seven, the youngest in Blue Wind for three hundred years; fifty-one at the tournament; looks thirty; refined, scholarly, gentle, "without the dignified air of a sword master" (Ch.200, 202). Loved Chu Yuechan from twenty, went to Frozen Cloud seventy times in ten years, was refused, then married (Ch.200); still not free of her at fifty-one (Ch.202, 235). Later lets his wife decide and refuses Frozen Cloud help (Ch.603) | about forty-nine, Emperor Profound; **Yuan's master (the author, W-69, O053)** |
-| Ling Tianni | past Villa Master, Ling Yuefeng's father, in seclusion (Ch.602) | alive, secluded |
+| Ling Tianni | past Villa Master, Ling Yuefeng's father, in seclusion (Ch.602); the Sword Saint, held the strongest man in Blue Wind (glossaries; POWER_MAP §3b) | alive, secluded; the weight behind the Villa's name (W-84, O063) |
 | Xuanyuan Yufeng | Villa Mistress, late Sky Profound, jealous of Frozen Cloud women; calls them "sluts and witches" (Ch.235, 603) | Ling Yuefeng's wife |
 | Ling Yun | eldest son, Young Villa Master, twenty at the tournament; Spirit 9 at seventeen; "no one is stronger" among young men; Celestial Yuan Sword; Sword Spirit Doppelganger (Ch.200, 206, 237–238) | about eighteen |
 | Ling Jie | youngest son, sixteen at the tournament; Spirit 6; Celestial Yang Sword; Moon Break (Ch.200, 229–232) | about fourteen |
@@ -52,7 +52,7 @@ Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 2
 
 | Point | Design |
 |---|---|
-| **His master** | Ling Yuefeng accepted him personally, having seen for himself the sword talent, the Sword Heart Body and Hengliu (O053). Gu Yunting found him and tested him (O020) and teaches him on the Master's behalf until he moves |
+| **His master** | Ling Yuefeng accepted him personally, having seen for himself the sword talent, the Sword Heart Body and Hengliu (O053). Gu Yunting found him and tested him (O020) and teaches him on the Master's behalf until he moves; during the wedding days Gu is away at the Villa and his word comes with Ling Wugou (Sara's choice, revisable) |
 | **What he will learn** | the Heaven's Might Sword Art, then the Absolute Sword forms and the Sword Formation, as the Master's own disciple. With absolute sword comprehension (O039) he sees each form's principle on first sight and still pays in practice for execution and mastery (NATURAL_TALENTS §2.2). What the Talent and his own path do with them grows; it is not fixed |
 | **Thunder** | Hengliu carries tribulation thunder (O052). The Villa's own finishing strike is a thunder sword (Extreme Lightning): his sword and the Villa's art suit each other. No fixed outcome |
 | **The Sword Spirit Doppelganger** | needs perfect comprehension of sword intent at a realm's pinnacle; Ling Yun's mark. Whether Yuan's path reaches it, or something of its kind, is open |

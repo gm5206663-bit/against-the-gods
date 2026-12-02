@@ -10,7 +10,7 @@ The author built this AU in an earlier workspace and saved it to Drive on 2026-1
 |---|---|---|---|
 | Yuan_ATG_Project_v1.7.zip | 1d6_sp3m2THdlv2sqHEmbFh4QO3qyhyDt | Full archive, files 00–34 | Primary reference |
 | Yuan_ATG_Current_Story_and_Audit_v1.7.zip | 1WgaLE_k-_ZSS9masaDiyAfBCX5Z5KNnt | Correction pack: 35–37 plus revised 27, 28, 31, 32, 33 | **Outranks** same-numbered files in the full archive |
-| Yuan_ATG_Update_38-40.zip | 1U4qqHg_zQvzUED_wbAfoua7DChslscXG (duplicate 1jDqIyx79u8UgkAY_34OBEewpFEKCloV6) | 38 techniques protocol · 39 marriage / first month · 40 changelog | **Newest**; outranks earlier technique and marriage notes |
+| Yuan_ATG_Update_38-40.zip | 1U4qqHg_zQvzUED_wbAfoua7DChslscXG (duplicate 1jDqIyx79u8UgkAY_34OBEewpFEKCloV6) | 38 techniques protocol · 39 marriage / first month (the month now four days, O055) · 40 changelog | **Newest**; outranks earlier technique and marriage notes |
 | 38 / 39 / 40 loose .md | 1YWK5gAfMeNineitPniHRceBqeBslJTaM · 1sXWGnNV_4RSH5DuP1lObZ2adunq9MPkq · 1kruiGZC1h3x2cXAIuPt2VfKWBygXqyfM | Same as the update zip | — |
 | Project v1.6 / v1.5 / v1.4 zips | 1NkBoz0rxN7zlFW5EYBf-wkRenPV0vbXk · 1jVdZiFAWMAOTlgWlcIJEoeBcG-l2rQsd · 15KYvvDBBgKNQrxgpTQzy2CUnLs7k-x08 | Older versions | History only |
 | adaptation_talent_framework.zip | 1TiluJ8JZ-QV7qToxnsF7Z45OpLgIn46O | The author's cross-project Adaptation Talent foundation and firewall (copies from SL3, Marvel and universal-storyline projects) | Background for O003; skimmed, not re-specified here |
@@ -38,7 +38,7 @@ Rule 2 sits above the archive on purpose. The archive labels some points "canon"
 | Childhood, realm schedule | 08, 29 | O017; `foundation/TIMELINE.md` |
 | Relationships, agency, Qingyue | 09, 20, 21, 39 | O008, O022; `RELATIONSHIPS.md`; OC voice law |
 | Canon boundaries, source register | 02, 13, 14, 17 | `canon/facts.json` C019–C028 (provisional) + Sara's checks C008–C018 |
-| Opening, poison, Chapters 1–38 matrix | 22, 23, 31 (revised), 34, 36 | O011, O018, O019; `foundation/ADAPTATION_LOG.md` D01–D12; `TIMELINE.md` |
+| Opening, poison, Chapters 1–38 matrix | 22, 23, 31 (revised), 34, 36 | O011, O018, O019; `foundation/ADAPTATION_LOG.md` D01–D15 (D13–D15 Sara's, after the archive); `foundation/OPENING_MATRIX.md`; `TIMELINE.md` |
 | Ancestral Will, Artifact, Chain | 17, 18, 24, 32 (revised), 35 | O021; C023–C024; `KNOWLEDGE.md` S-05, S-09 |
 | Butterfly effects | 16 | `ADAPTATION_LOG.md`; `WORLD_STATE.md` registry |
 | Who knows what; current state | 33 (revised), 37 | `foundation/KNOWLEDGE.md`; OC checkpoint table; `tools/knowledge_check.py` |
@@ -53,7 +53,7 @@ Rule 2 sits above the archive on purpose. The archive labels some points "canon"
 | 21 natural entrances; all 54 = Heavenly God's Spiritual Veins (Ch.37) | Ch.37 | **Confirmed**, plus the yardsticks of C010–C011 |
 | Treatment over several mornings (Ch.38) | Ch.38 | **Confirmed**; 54 silver needles, secrecy after the third (C013) |
 | Yuanba: nine entrances, veins twice as thick, New Moon path (Ch.38) | Ch.38 | **Confirmed** (C015) |
-| "Qingyue leaves after the month" (files 31, 33, 37, 40; Ch.38) | Ch.37–38 | **Not supported as canon.** "After the month is over" is Xiao Che's earlier line about the *planned* stay. The narration has Chu Yueli judge the change happened "in the short span of a few days", and the departure comes the afternoon after Kuangyun leaves (C016). The archive's "six-day fan timeline is wrong" correction rests on this misreading. **Resolved 2026-12-01 (delegated to Sara):** the canon trigger and the early departure stand, in the third week (O025, D11), approved by the author (OPEN-11); the month-end calendar is withdrawn |
+| "Qingyue leaves after the month" (files 31, 33, 37, 40; Ch.38) | Ch.37–38 | **Not supported as canon.** "After the month is over" is Xiao Che's earlier line about the *planned* stay. The narration has Chu Yueli judge the change happened "in the short span of a few days", and the departure comes the afternoon after Kuangyun leaves (C016). The archive's "six-day fan timeline is wrong" correction rests on this misreading. **Resolved 2026-12-01 (delegated to Sara):** the canon trigger and the early departure stand, in the third week (O025, D11), approved by the author (OPEN-11); the month-end calendar is withdrawn. **Superseded 2026-12-02 (the author, W-72):** Qingyue stays four days and leaves on day 5 (O055; canon's own count read as C040: about four to five days) |
 | Internal label slip | update file 38 | Its title line says "34 —" while the filename says 38 (cosmetic; the content is the newest technique protocol) |
 
-Everything else the archive cites stays **provisional** (C019–C028) until Sara reads it. The first drafting pass must read Ch.1 in full before Chapter 01 is written (gate 2).
+Everything else the archive cites stays **provisional** until Sara reads it (C019 and C029–C041 are now verified from the text; C020–C028 remain provisional). Each span is read in full before the chapter that uses it (gate 2).

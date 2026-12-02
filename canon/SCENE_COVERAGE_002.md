@@ -43,17 +43,17 @@ Every adaptation that covers this span, what was actually seen, and what it gave
 | manhua | ch.2 (= novel Ch.2–3) | viewed | adopted: the mule, the foul-breathed grooms, "all the horses have the runs", Lingxi's "better if you don't go" and tears, "if only you weren't my aunt", servants stepping around him (S1, S3) | 18 pages. Townsfolk gossip that Xiao Ying died for the Xia is dead under D07, so not used |
 | manhua | ch.3 (= novel Ch.3–4) | viewed | adopted: "why is he still alive?" (S5); "the prettiest girl" with the mule (S3); the jeering street at the gate (S4); variant refused: the kidnap proposal | 19 pages. The balcony is a manhua location; the novel's courtyard is kept. Road, Yuanba and Xia Hongyi beats go to Chapter 03 |
 | manhua | ch.4 (= novel Ch.4–6) | viewed | adopted: Xiao Lie's "I have faith you'll be extraordinary" (Ch.01 S3, as "I always believed") | 13 pages. The rest is Chapter 03: the Xia maids' "our lady is too pitiful", the cold touch, "number one jewel with number one trash", Xiao Lie's "Enough! Did you forget who I am?", the chamber |
-| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: Lingxi's "Father's gone for Doctor Situ, hold on" (Ch.01 S1); the groom's robe and crown (S3); the steward's "all is ready" and the procession (S3); Yulong's dress and straight face (S4); Xiao Lie feeding him at table (S1); Lingxi's dress (Ch.01 S1, earlier) | Seen first through iQIYI's official recap (16 clips, 4 stills). **Full episode watched 2026-12-02** (iq.com official, frame sheets and burned-in subtitles start to finish; `canon/study/DONGHUA_S1_EP01-03.md`): every adoption above confirmed on screen; the name is 萧玉龙 in the full episode (the 萧云龙 variant was a recap caption). Variant refused: 三长老 (CANON §3). For Chapter 02: the 狰涂兽 on the road and Yuanba carrying man and horse |
+| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: Lingxi's "Father's gone for Doctor Situ, hold on" (Ch.01 S1); the groom's robe and crown (S3); the steward's "all is ready" and the procession (S3); Yulong's dress and straight face (S4); Xiao Lie feeding him at table (S1); Lingxi's dress (Ch.01 S1, earlier) | Seen first through iQIYI's official recap (16 clips, 4 stills). **Full episode watched 2026-12-02** (iq.com official, frame sheets and burned-in subtitles start to finish; `canon/study/DONGHUA_S1_EP01-03.md`): every adoption above confirmed on screen; the name is 萧玉龙 in the full episode (the 萧云龙 variant was a recap caption). Variant refused: 三长老 (CANON §3). For Chapter 03: the 狰涂兽 on the road and Yuanba carrying man and horse |
 
 ## Authored (ours)
 
-- Hong moved to Xiao Che's stirrup out of care: **O028** (WORKING).
+- Hong moved to Xiao Che's stirrup out of care: **O028** (USER, approved).
 - Xiao Lie at the mirror: Yancheng, the red, "she chose the stubborn one": **O007, O034** (USER); Hengliu left on the wall (**O014**).
 - The poison's AU target and motive: **O011, O018** (USER). The chain itself is canon (**C029**).
-- Background name "Auntie Wu" (a kitchen woman): covered by O028; not a cast member.
-- Adaptation staging adopted into the AU: **O029** (WORKING, OPEN-15).
+- Background name "Old Auntie Wu" (from the kitchens): covered by O028; listed in `characters/MINOR_CAST.md` (W-89).
+- Adaptation staging adopted into the AU: **O029** (USER, approved; OPEN-15 resolved).
 
 ## Verification
 
 - `tools/run_all.py`: see the pass record in HISTORY.
-- Human/source review: required before acceptance (the author).
+- Human/source review: accepted by the author (W-33; rewritten W-46, re-accepted W-49 and W-70). Chapter 01's recorded sha is stale after the W-86 fix and waits for his re-acceptance.

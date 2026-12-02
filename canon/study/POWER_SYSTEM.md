@@ -2,7 +2,7 @@
 
 **Owns: what the novel and manhua show about how strength acts on the weaker side: aura and pressure on the body, realm gaps, backing and status, power over truth, and how the weak behave in front of the strong. The realm ladder itself is C006; who holds which realm is `foundation/POWER_MAP.md`.**
 
-Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 "Mystic Connecting Powder" and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** not yet seen for these scenes. Full episodes are video on unofficial hosts that I can't play (searched 2026-12-01); the reachable route is iQIYI's official clips, as for episode 1 (P-005). Owed for the Xiao Sect episodes.
+Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 "Mystic Connecting Powder" and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** ep.1–3 watched in full (2026-12-02, P-005 paid); ep.4, the Xiao Sect episode, read through its English subtitle track with frames (2026-12-02): Moshan's restraint, Kuangyun's anger and the Powder frame are to be re-checked against §1–§3 before Chapter 08.
 
 ---
 
@@ -28,7 +28,7 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about 
 
 **Rule:** in this world proof is not a court requirement. Strength and backing decide what is true and who is punished. Clans side with whoever is stronger or better backed, and the elders fawn on that person (Xiao Yunhai on one knee before Kuangyun, Ch.26–27).
 
-**This AU:** Yuan is the city's first genius, two realms above every young man in the clan, Xiao Lie's grandson in all but blood, and in a month a disciple of Heavenly Sword Villa, one of the Four Great Sects. A lackey of the Second Elder's branch telling him "you have no proof, see whose side the clan takes" is nonsense. The clan takes Yuan's side, or keeps quiet. That line was mine (Chapter 05 draft), and it was wrong.
+**This AU:** Yuan is the city's first genius, at least a full realm above every young man in the clan (Yulong was Nascent 3, O030), Xiao Lie's grandson in all but blood, and the Villa Master's own disciple (O053), bound for Heavenly Sword Villa, the strongest of the Four Great Sects, within days (O056, O063). A lackey of the Second Elder's branch telling him "you have no proof, see whose side the clan takes" is nonsense. The clan takes Yuan's side, or keeps quiet. That line was mine (Chapter 05 draft), and it was wrong.
 
 ## 3 · How the weak behave before the strong (CANON)
 
@@ -44,7 +44,7 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about 
 
 ## 5 · Canon facts this study leans on
 
-- Ch.3: **Xiao Yulong bought the Murdering Heart Powder**, and **Xiao Yang threw it into Xiao Che's porridge** ("I clearly threw in the Murdering Heart Powder… the message I received confirmed that he did collapse"). In this AU nobody on the page knows this yet (KNOWLEDGE S-08).
+- Ch.3: **Xiao Yulong bought the Murdering Heart Powder**, and **Xiao Yang threw it into Xiao Che's porridge** ("I clearly threw in the Murdering Heart Powder… the message I received confirmed that he did collapse"). In this AU (KNOWLEDGE S-08): Yuan broke Xiao Yang at the stable and heard him name Yulong for the window (Chapter 05); Xiao Che read Yulong in Yang's eyes at the infirmary (Chapter 06); Yuan tells Che the porridge is still his (Chapter 07).
 - Ch.14: the Xiao Sect against the Xiao Clan is "the difference between the clouds and mud."
 
 ## 6 · Rules for every chapter (from §1–§4)
@@ -52,7 +52,7 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about 
 1. **Show the gap in the body.** When a stronger character's aura rises, the weaker one turns pale, sweats, can't breathe, sinks or kneels. Name the realm gap when it matters. **"Stronger" means stronger in fact, not in realm numbers (§7).** For Yuan, decide it from `foundation/CHARACTER_STATS.md` §6 first: an early Spirit Profound aura does not move him at True 4 (O057), fear auras never take hold of him (the Innate Sword Heart, O039), and the room bends while he stands (NATURAL_TALENTS §2.2a). Chapter 06 broke this once, and the author corrected it (W-75); the hall is rewritten.
 2. **Power answers, not proof.** Never let a much weaker character win an exchange with "you can't prove it." He can think it; he can't say it to a stronger man's face and walk away.
 3. **No forced restraint.** When Yuan holds back, there has to be a real constraint (Qingyue's meridians in the circulation; a stronger enemy; a genuine choice in his own thought). "There's no proof, so I'll wait" is not one in this world.
-4. **The clan weighs strength and backing.** Elders take the side of whoever is stronger or better connected, and fawn on him.
+4. **The clan weighs strength and backing.** Elders take the side of whoever is stronger or better connected, and fawn on him. Backing runs upward too: the Xiao Sect (third of the Four Great Sects) will not judge or touch Heavenly Sword Villa's disciple or his wife, because the Villa is the first (W-84, O063, `foundation/POWER_MAP.md` §3b). Weigh who stands behind a person before any power acts against them (L53).
 5. **Damage is real.** Retaliation costs the target something lasting, and the consequences (a hostile branch, fear in the clan, a stronger enemy noticing) are shown, not smoothed over.
 
 ## 7 · What lifts a cultivator above his realm (CANON, read 2026-12-02 for W-68)

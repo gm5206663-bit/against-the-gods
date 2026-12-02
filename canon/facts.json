@@ -20,12 +20,12 @@
    "good_for": "beat order, appearance list"
   },
   "W-04": {
-   "source": "manhua adaptation (Tencent original; English scanlation read at mangafreak, ch.1-4 viewed panel by panel 2026-12-01)",
+   "source": "manhua adaptation (Tencent original; English scanlation read at mangafreak; ch.1-14 viewed panel by panel, ch.16-17 for the power study, 2026-12-01 to 12-02)",
    "class": "M",
    "good_for": "adaptation staging only"
   },
   "W-05": {
-   "source": "donghua adaptation (iQIYI 2023, 3D; ep.1 seen through iQIYI's official recap clips and stills 2026-12-01; the full episode not yet watched)",
+   "source": "donghua adaptation (iQIYI 2023, 3D; ep.1-3 watched in full 2026-12-02 from iq.com; ep.4 English subtitle track read in full and frames viewed, official iQIYI YouTube, 2026-12-02)",
    "class": "M",
    "good_for": "adaptation staging only"
   },
@@ -235,11 +235,11 @@
    "id": "C020",
    "claim": "Qingyue joined Frozen Cloud at twelve and stayed in Floating Cloud City until sixteen for the marriage; Frozen Cloud Arts require self-restraint, but the sect does not forbid marriage.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.32; not re-read by Sara."
+   "note": "Text-checked 2026-12-02 (W-90) in Ch.32 on disk: Chu Yueli: 'my palace's Frozen Clouds Arts indeed requires self restraint and abstinence, it never forbade disciples to marry. Qingyue joined my Immortal Palace at the age of twelve' and stayed for the marriage at sixteen. (Earlier note: archive cites Ch.32.)"
   },
   {
    "id": "C021",
@@ -249,7 +249,7 @@
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.30-34. Ch.37 independently confirms Yulong was crippled (C017)."
+   "note": "Archive cites Ch.30-34. Ch.37 independently confirms Yulong was crippled (C017). 2026-12-02 (W-90): the order checked on disk by each chapter's opening and key terms: Ch.30 opens on Yulong's words and Xiao Lie's shock (the parentage), Ch.31 on Yulong stopping Che from leaving, Ch.32 on Chu Yueli, Reflection Gorge and fifteen years, Ch.33 on Che in an abandoned house with Star Concealing Grass, Ch.34 on Yulong's lower abdomen. Full reading owed before Chapter 08. AU: Ch.31 not replayed as canon (D14); Yulong crippled before Ch.34 (D15)."
   },
   {
    "id": "C022",
@@ -429,7 +429,7 @@
    "grade": "verified",
    "owner": "canon/study/HEAVENLY_SWORD_VILLA.md",
    "status": "canon",
-   "note": "Read in full at inkeast 2026-12-02 (W-69); Ling Wugou's hosting (Ch.204) not yet read."
+   "note": "Read in full at inkeast 2026-12-02 (W-69); Ling Wugou's hosting (Ch.204) read afterwards: C041."
   },
   {
    "id": "C040",
@@ -439,7 +439,7 @@
    "grade": "verified",
    "owner": "foundation/TIMELINE.md",
    "status": "canon",
-   "note": "Read in the English translation 2026-12-02 (W-72). Canon's stay is about four to five days; the author's four days (O055) compresses the Sect's arrival by one day."
+   "note": "Read in the English translation 2026-12-02 (W-72). Canon's stay is about four to five days; the author's four days (O055) set the Sect's arrival on day 3 and the gathering on day 4; she leaves on day 5."
   },
   {
    "id": "C041",
@@ -671,7 +671,7 @@
    "owner": "foundation/OC.md",
    "ruling": "author-delegated working design (archive file 30, 37); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": "Superseded in part by O053 (W-69): Yuan is Ling Yuefeng's personal disciple; the timing (formal entry after the marriage, moves after month one) stands. Timing superseded by O056 (W-73): he leaves on day 5 with Qingyue, escorted by Ling Wugou."
+   "note": "Superseded in part by O053 (W-69): Yuan is Ling Yuefeng's personal disciple, not a junior disciple admitted through Gu Yunting (Gu found and tested him). Timing superseded by O056 (W-73): formal entry after the marriage; he leaves on day 5 with Qingyue, escorted by Ling Wugou, not after month one."
   },
   {
    "id": "O021",
@@ -693,7 +693,7 @@
    "owner": "foundation/OC.md",
    "ruling": "author: USER-CONFIRMED (Yuan archive v1.7, file 01, 25, 39)",
    "witness": "W-07",
-   "note": ""
+   "note": "'Month-end' now reads as her departure on day 5 (O055, W-72): the Seed is intact when she leaves."
   },
   {
    "id": "O023",
@@ -1132,7 +1132,7 @@
    "status": "ours",
    "owner": "characters/SHEN_RUYAN.md",
    "ruling": "author: USER-CONFIRMED by delegation 2026-12-02 (W-83: 'Choose yourself'); Sara's choice, the author can overrule",
-   "witness": "W-01",
+   "witness": "W-06",
    "note": "Shown in Chapter 06 at the first needle. Explains why he thinks of a needle as a road for a thread."
   },
   {

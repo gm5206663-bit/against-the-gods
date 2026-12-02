@@ -6,21 +6,23 @@
 
 ## 1 · What has actually been examined
 
-| Material | Witness | Extent (as of 2026-12-01) | What it established |
+| Material | Witness | Extent (as of 2026-12-02, W-90) | What it established |
 |---|---|---|---|
 | *Ni Tian Xie Shen*, Ch.37 | W-01 | read, verified | the 54 entrances and natural counts (C010, C011); the tablet and Yun Che's vow (C017, C018) |
 | *Ni Tian Xie Shen*, Ch.38 | W-01 | read, verified | Chu Yueli at Sky 7 (C012); the needles (C013); the Villa's suppression (C014); Yuanba (C015); the departure (C016) |
 | *Ni Tian Xie Shen*, Ch.214 | W-01 | read, verified | Qingyue's true cultivation at the marriage (C009) |
 | *Ni Tian Xie Shen*, Ch.1–6 | W-01 | **read** (English, Chinese Ch.2–3), 2026-12-01 | the wedding morning and the wedding (C019, C029–C031); `Sara/study/novel/READING_CH01-06.md` |
-| *Ni Tian Xie Shen*, Ch.7–38 | W-01 | **text saved** (English, `Sara/study/novel/en/`, 2026-12-01); searched for the Situ house (Ch.9, 22) and the realm lines; full study owed span by span before the chapters that use them (P-002) | C034 |
+| *Ni Tian Xie Shen*, Ch.7–24 | W-01 | **read in full**, span by span, before Chapters 04–07 (2026-12-01 to 12-02) | C009–C016 re-read; C021, C029, C040; `canon/SCENE_COVERAGE_004–007.md` |
+| *Ni Tian Xie Shen*, Ch.25–38 | W-01 | **text saved** (English, `Sara/study/novel/en/`); Ch.26, 29, 31–35 read for the power study; Ch.37–38 read and verified; Ch.25–36 to be read in full again before Chapter 08 (P-002) | C017, C018, C034, C040 |
+| *Ni Tian Xie Shen*, Heavenly Sword Villa and tournament chapters: 164, 202–205, 207, 215, 218, 229–232, 237–238, 241, 278, 293–294, 602 | W-01 | **read** (inkeast and others), 2026-12-02 (W-69, W-73, W-76, W-84) | `canon/study/HEAVENLY_SWORD_VILLA.md`; C039, C041; Ling Wugou (Ch.204); the Four Great Sects ranking (POWER_MAP §3b) |
 | *Ni Tian Xie Shen*, topic chapters 193, 226, 316, 382, 557, 665, 852, 1192, 1223, 1256, 1738, 1924–1931, 2061, 2165; Baidu Baike (Xia Qingyue, Mu Xuanyin, Chu Yuechan, Feng Xue'er); fan wiki (Dragon God Legacy, Scarlet Dragon, Dragon God Realm) | W-01, W-03 | **read for topics**, 2026-12-01 (W-34) | `canon/study/DRAGONS.md`, `BODIES.md`, `DUAL_CULTIVATION.md`, `XIA_QINGYUE_LIFE.md`; O037, O038 |
 | *Ni Tian Xie Shen*, Ch.1891–1892, 1929–1931 | W-01 | **read in full** (English: novelbuddy, novgo; Chinese lines: lnmtl, hjwzw), 2026-12-01 | Situ Xuan in both timelines; the Will's account (C024, C032, C033) |
 | *Ni Tian Xie Shen*, Ch.2 (Chinese) | W-01 | read for the physician's name, 2026-12-01 | 司徒允, first physician (C034) |
 | *Ni Tian Xie Shen*, Ch.3, 14, 20, 26, 29, 31–35 | W-01 | **read for the power study** (English, on disk), 2026-12-01 (W-64) | aura on the body, power over proof, how canon retaliates: `canon/study/POWER_SYSTEM.md`, O045 |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
 | Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
-| Manhua | W-04 | **ch.1–9 viewed panel by panel; ch.11–12 mapped; ch.16–17 viewed for the power study (W-64)**; ch.10 owed before Chapter 06 | read with each novel span (OPEN-02); map (manhua → novel): ch.5 = Ch.7–8 · ch.6 = Ch.8–9 · ch.7 = Ch.10–11 · ch.8 = Ch.12–13 · ch.9 = Ch.13 end–14 · ch.11 = Ch.16–17 · ch.12 = Ch.18–19 · ch.16 ≈ Ch.24 ("Mystic Connecting Powder" = the Profound Opening Powder) · ch.17 ≈ Ch.25–28 (the theft, "room 66") |
-| Donghua | W-05 | **ep.1 clips viewed** (iQIYI official recap clips) | full episodes owed (P-005); the Xiao Sect episodes owed for the power study (`canon/study/POWER_SYSTEM.md`); read with each novel span (OPEN-02) |
+| Manhua | W-04 | **ch.1–14 viewed panel by panel** (ch.10 before Chapter 06; ch.11–14 for Chapter 07, W-74); ch.16–17 viewed for the power study (W-64); **ch.15–20 owed page by page before Chapter 08** (novel Ch.24–36) | read with each novel span (OPEN-02); map (manhua → novel): ch.5 = Ch.7–8 · ch.6 = Ch.8–9 · ch.7 = Ch.10–11 · ch.8 = Ch.12–13 · ch.9 = Ch.13 end–14 · ch.11 = Ch.16–17 · ch.12 = Ch.18–19 · ch.16 ≈ Ch.24 ("Mystic Connecting Powder" = the Profound Opening Powder) · ch.17 ≈ Ch.25–28 (the theft, "room 66") |
+| Donghua | W-05 | **ep.1–3 watched in full** (2026-12-02, W-70; P-005 paid; `canon/study/DONGHUA_S1_EP01-03.md`); **ep.4 subtitles saved privately** (W-85; `Sara/study/donghua/ep04_subs.txt`) and used for Chapter 07's grave and gate | ep.4 (novel Ch.24–36) beats owed to Chapter 08: Moshan's restraint, the scent trap, Xiao Lie's alibi, Yulong at the grave; read with each novel span (OPEN-02) |
 | The author's Yuan archive v1.7 | W-07 | **partly studied** (see §6) | the OC and the AU (O001–O035); `canon/SOURCE_ARCHIVE.md` |
 
 ## 2 · Source limits (declare, don't hide)
@@ -44,9 +46,10 @@ Each chapter's source span is read before the chapter is drafted, never after. F
 
 | Next | Span | For |
 |---|---|---|
-| 1 | Ch.1–6 (the poison and the wedding) | Chapter 01, the wedding morning |
-| 2 | Ch.7–13 (Frozen Cloud) | the chapters after the wedding |
-| 3 | Ch.14–36 | the rest of arc 1; re-check the day count behind O025 |
+| done | Ch.1–24 (the poison, the wedding, the first three days) | Chapters 01–07 |
+| done | the day count behind O025 | C040, O055 (four days) |
+| 1 | Ch.25–36 with manhua ch.15–20 and donghua ep.4 (the assembly, the Powder, the parentage reveal, the Gorge) | Chapter 08 onward |
+| 2 | Ch.37–38 again with the manhua and donghua for them | the departure (day 5) |
 
 ## 4 · Provenance correction discipline
 

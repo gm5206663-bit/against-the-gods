@@ -26,7 +26,7 @@
 | 118. The meridians spasm and close under the cold; her profound energy flows freely after | altered | Ch.18–19 | read | Carried as the cold "finding the paths flooded with her own clear current" (S5; D08, O019) |
 | 119. The pill that speeds cultivation; "you wouldn't agree" | removed | Ch.19 | read | Che's Azure Cloud medicine; not Yuan's method |
 | 120. Che's master, the medical saint | removed | Ch.19 | read | Che's own history; offstage |
-| 121. Her back; the 54 needles; Che drained to collapse | altered | Ch.19–20 | read | Yuan opens her sealed entrances by perception and flame (O019); fourteen tonight, sweat on his jaw (S5) |
+| 121. Her back; the 54 needles; Che drained to collapse | altered | Ch.19–20 | read | Yuan's needles as roads, one adapted thread of Scarlet Flame touching each seal and waiting, her own current making the opening (O019, O061, O062); fourteen tonight (fifteen of 33), sweat on his jaw (S5) |
 | 122. "Now do you believe me?"; "three reasons"; seven treatments at three in the morning | removed | Ch.20 | read | She loves him and chose him (O034); there is nothing to prove. The schedule is O055 (all 54 by night 4) |
 | 123. The clan trains under the Sect's shadow; Che the most leisurely man in the clan | retained | Ch.20 | read | S1 opening line ("while the whole clan shouted in its training yards") |
 | 124. Xiao Lie at Xiao Ying's grave: the dream of the Xiao Sect "sixteen years too late"; "not your real child", the son they died for | retained | Ch.20 | read | S1; Xiao Lie also speaks of Yancheng's boy in the hall (AU) |
@@ -44,13 +44,13 @@
 | 136. "The trash our Sect expelled"; "assemble everyone tomorrow morning" | retained | Ch.22–23 | read | S4 |
 | 137. Xiao Ba's Profound Opening Powder; "restores damaged profound veins"; Xiao Lie's flinch | retained | Ch.23 | read | S4 |
 | 138. Yulong offered as guide; the Heavenly Fragrant House | altered | Ch.23 | read | Yulong insists on standing at the gate with his sling; Kuangyun asks about the hand ("a man cut it off because I reached for his wife"; O058, B-28) |
-| 139. Kuangyun sees Qingyue; "married to trash"; Moshan forbids snatching wives; the whispered methods; Lingxi named; "stay at my side"; the kowtow | altered | Ch.23 | read | S4 (D04, O058): Yuan is "an outsider the Fifth Elder took in"; Moshan adds "you have just seen what that costs in this city"; the methods stay unheard (canon withholds them); the kowtow is one-handed |
+| 139. Kuangyun sees Qingyue; "married to trash"; Moshan forbids snatching wives; the whispered methods; Lingxi named; "stay at my side"; the kowtow | altered | Ch.23 | read | S4 (D04, O058, D14): Yuan is "an outsider the Fifth Elder took in"; Moshan: "Never this man's. The Sect Master will not quarrel with Heavenly Sword Villa" and, at the sling, "you have just seen what it costs" (W-84, O063); Yulong whispers only one method, aimed at Lingxi ("no Villa stands behind her"), its content withheld as in canon; the kowtow is one-handed |
 | 140. Xiao Lie's disappointment in Kuangyun; Lingxi told of the Powder; "we must get it" | altered | Ch.24 | read | Folded into S4 (Xiao Lie's flinch) and S6 (Lingxi's plea): the evening is spent on the gate's aftermath (O058) and for length (W-34) |
 | 141. "He is like his name"; the four sons; "did he see you?"; "your master is nearby?"; the icicle transmitter | retained | Ch.24 | read | S5; Yuan knows Chu Yueli is near from the frozen cup (Chapter 05) |
 | 142. "Come sleep on the bed"; "no forbidden things" | removed | Ch.24 | read | Dead with D04/O034; replaced by "tell me the same day" and the fourteen entrances |
 | 143. Three in the morning: Lingxi in black; Xiao Lie at her gate; "who will take care of Che'er?"; the black clothes taken | retained | Ch.24 | read | S6, with Lingxi's guilt (AU) |
 
-**Not canon (ours):** Xiao Che follows Yuan to the gate and is told the porridge is still his; Xiao Lie at the grave speaks of the wedding-morning collapse instead of canon's "Che'er is married" (W-78); Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge"; "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
+**Not canon (ours):** Xiao Che follows Yuan to the gate and is told the porridge is still his; Xiao Lie at the grave speaks of the wedding-morning collapse instead of canon's "Che'er is married" (W-78); Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge", and at five Moshan's refusal to judge the Villa's disciple (W-84, O063, D14); "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
 
 ## Where everyone is (day 3; from `tools/ensemble_brief.py`, L51)
 
@@ -71,6 +71,7 @@
 | Xia Yuanba | at the Xia house for his sister's return (canon Ch.38: at home; Chu Yueli checks his veins on day 4); drags Yuan into the practice yard and asks after Xiao Che, his only friend, who collapsed on the wedding morning | S4 (reported) |
 | Chu Yueli | near the city; receives the transmitter's signal | S5 (the signal) |
 | Uncle Hong | the Fifth Elder's courtyard; reports the soup | S2 (reported) |
+| Xia Dongling | with her mistress to the Xia house for the return; weeps at the gate as if Qingyue had been gone a year (W-85) | S4 (reported) |
 | Jasmine | unconscious in the Pearl (S-06) | offstage, Che's |
 
 ## Adaptation inventory
@@ -85,3 +86,9 @@
 - The reach kept and told, the cut, the cultivation scattered: **O058** (USER, W-77); butterfly **B-28**.
 - The aura cases: **O057**, POWER_SYSTEM §6–7 (Xiao Lie's Spirit 10 over Yulong and over the Clan Master; nobody below him presses Yuan).
 - Fourteen entrances on night 3: **O019**, **O055** (USER).
+- The Villa's backing: **O063** (USER, W-84), **D14**; Yulong crippled: **D15**.
+
+## Verification
+
+- `tools/run_all.py`: see the pass record in HISTORY.
+- Human/source review: draft; not yet accepted by the author.

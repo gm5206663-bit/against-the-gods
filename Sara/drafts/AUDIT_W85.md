@@ -19,6 +19,9 @@ Method: every author entry W-23…W-85 re-read as one directive list; each chapt
 - Donghua ep.4: Moshan restrains Kuangyun again ("think of the Sect's reputation"); the herbal-scent trap; Xiao Lie's all-night alibi; the grave words thrown by Yulong. In this AU Lingxi did go out at three and Xiao Lie stopped her (Chapter 07), so his alibi is true in a new way.
 - Manhua chapters for novel Ch.25–36: view page by page before drafting.
 - Dongling and Uncle Hong on the morning of the assembly.
+- Donghua ep.3 12:00–21:00 (W-90): the elders' test hall, young disciples called up one by one before Kuangyun; the donghua's staging of the selection, to be weighed with novel Ch.25–29 and ep.4.
+- B-29 (W-90): Yulong cannot be the Sect's choice; Xiao Chengzhi (the Third Elder Xiao Ze's grandson; canon Ch.37's pick) is the natural one. Chengzhi's sneer at Che on the walk to the assembly (Ch.25).
+- Chu Yueli on day 4 without Ch.31: canon Ch.32 shows her arguing the Powder itself ("a gift you already gave the Xiao Clan yesterday"), so Qingyue asking her to protect Lingxi is cause enough.
 
 ## Not yet done (honest)
 - Chapters 01–04 were checked by search against the list, not re-read word by word in this pass.

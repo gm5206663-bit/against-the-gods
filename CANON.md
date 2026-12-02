@@ -25,12 +25,12 @@
 
 | ID | Source | Class | Consulted so far | Good for |
 |---|---|---|---|---|
-| W-01 | the novel text | **P** | Ch.37, 38 and 214 read and verified (2026-12-01). Ch.1–36 owed before the chapters that use them (P-002) | everything on the page |
+| W-01 | the novel text | **P** | Ch.1–24 read in full span by span for Chapters 01–07 (2026-12-01 to 12-02); Ch.37, 38, 214 verified; topic chapters and the Villa and tournament chapters (`canon/RESEARCH.md` §1). **Ch.25–36 to be read in full before Chapter 08** (P-002) | everything on the page |
 | W-02 | official realm/power charts | E | consulted for the ladder (C006, provisional) | realm progression, power tiers |
 | W-03 | published synopsis/wiki | S | consulted for beat order (C019–C024, provisional) | beat order, appearance list |
-| W-04 | manhua adaptation | M | ch.1–4 viewed (English scanlation), 2026-12-01; read alongside each novel span (`canon/SCENE_COVERAGE_001.md`) | staging, faces, costume, rooms |
-| W-05 | donghua adaptation | M | ep.1 first through official clips and stills (2026-12-01); **ep.1–3 watched in full 2026-12-02** (iq.com official; `canon/study/DONGHUA_S1_EP01-03.md`) | staging, light, movement, blocking, looks, lines |
-| W-06 | author clarification posts | P-R | none found yet | intent, later corrections |
+| W-04 | manhua adaptation | M | ch.1–14 viewed page by page (English scanlation), 2026-12-01 to 12-02; ch.16–17 for the power study; read alongside each novel span (`canon/SCENE_COVERAGE_001–007.md`); ch.15–20 owed before Chapter 08 | staging, faces, costume, rooms |
+| W-05 | donghua adaptation | M | ep.1 first through official clips and stills (2026-12-01); **ep.1–3 watched in full 2026-12-02** (iq.com official; `canon/study/DONGHUA_S1_EP01-03.md`); ep.4 English subtitle track read in full with frames (official iQIYI YouTube, 2026-12-02; private copy) | staging, light, movement, blocking, looks, lines |
+| W-06 | author clarification posts | P-R | no published author posts found; also used for the project author's own words in this project (`Sara/AUTHOR_WORDS.md`, private), e.g. O055, O062 | intent, later corrections |
 | W-07 | the author's Yuan ATG archive v1.7 + updates 38–40 (`canon/SOURCE_ARCHIVE.md`) | A | read in full, mined 2026-12-01 | author rulings and approved designs; **not canon** |
 
 Do not claim a witness you have not actually consulted. When a source is read, its row here is updated in the same pass.
@@ -42,7 +42,7 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | Contest | Witnesses | Ruling |
 |---|---|---|
 | Novel vs manhua/donghua on any beat | W-01 vs W-04/W-05 | **Novel governs** (OPEN-02, 2026-12-01). The adaptations' staging is used wherever it doesn't contradict; each contest found is added as a row here |
-| "Qingyue leaves after the month" | W-07 vs W-01 Ch.38 | **Novel governs:** she leaves the afternoon after Kuangyun's party, within days (C016). The AU timing is the approved design O025 |
+| "Qingyue leaves after the month" | W-07 vs W-01 Ch.38 | **Novel governs:** she leaves the afternoon after Kuangyun's party, within days (C016, C040). The AU timing is the author's four days (O055, superseding O025's third week) |
 | "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
 | Realm-ladder names past Sovereign | W-02 vs translations | **Settled 2026-12-01:** C006 verified (seven divine realms, then Divine Extinction, True God, Creation God, Ancestral God); P-003 resolved |
 | Time from the porridge to the waking (Ch.1) | W-01 Chinese 两刻钟 (about half an hour) vs W-01 English translation "two hours" | **The Chinese governs:** about half an hour (C019; LESSONS C16) |
@@ -54,7 +54,9 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | The plan after the failed poisoning | W-01 Yang proposes stirring the Yuwen and City Lord youths; Yulong refuses; W-04 Yang proposes kidnapping the bride; Yulong refuses | **Novel governs** (C031) |
 | Xiao Che's mount | W-01 horse (Xiao Che is the groom); W-04 a mule from Xiao Yang, "the horses have diarrhea" | Not a contest in the AU: the novel's horse is the groom's, now Yuan's. The mule fills the gap (O029, OPEN-15) |
 | Realm and term names | W-01 玄 Profound, 天毒珠 Sky Poison Pearl, 医圣 Medicine Saint; W-04 scanlation "Mystic", "Heavenly Poison Bead", "Healing Saint" | **The novel's terms in the established translation** (Profound, Sky Poison Pearl, Medicine Saint). Ladder order from the Chinese (C031) |
-| A beast on the road (Ch.4) | W-05 a 狰涂兽 blocks the procession; Yuanba subdues it; W-01 none | Not in the novel; **for Chapter 02 to weigh** (ARC_01). Not contradicting, so usable as staging if it serves |
+| Qingyue's age | W-01 sixteen at the wedding (C031: she turns sixteen on the day); W-05 "夏小姐年方十八" (ep.3 08:00) | **Novel governs:** sixteen |
+| Years since Che came into the house / the betrothal | W-01 sixteen (Ch.30: "lied to our entire clan for sixteen years"); W-05 "18 years" (ep.1 16:40 "十八年前就定下娃娃亲"; ep.4) | **Novel governs:** sixteen |
+| A beast on the road (Ch.4) | W-05 a 狰涂兽 blocks the procession; Yuanba subdues it; W-01 none | Not in the novel; not contradicting, so **adopted as staging in Chapter 03**, re-caused through the dragon line (O029, O038) |
 
 **Calendar:** relative time only (OPEN-03). **OC integration:** placed (OPEN-01, OPEN-04); see `foundation/OC.md`.
 
@@ -124,6 +126,8 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/study/BODIES.md` | veins, entrances, the special constitutions and the sword path; where the Sword Heart Body sits (W-34) |
 | `canon/study/DUAL_CULTIVATION.md` | yin, yang, vital essences, cauldrons and every dual-cultivation case; the Yuan–Qingyue design checked (W-34) |
 | `canon/study/XIA_QINGYUE_LIFE.md` | Qingyue's whole canon life, who she is across it, and what it asks of her here (W-34) |
+| `canon/study/HEAVENLY_SWORD_VILLA.md` | the Villa's origin, people, core art, techniques and places; what they mean for Yuan as Ling Yuefeng's disciple (W-69) |
+| `canon/study/DONGHUA_S1_EP01-03.md` | the donghua's episodes 1–3, watched in full: beats, lines, looks and variants with timestamps (W-70) |
 | `canon/SCENE_COVERAGE_002.md` | the same for Chapter 02 (beats 13–24 of the old single Chapter 01, split W-31) |
 | `canon/SCENE_COVERAGE_003.md` | the same for Chapter 03 (beats 25–42, canon Ch.4–6) |
 | `canon/SCENE_COVERAGE_004.md` | the same for Chapter 04 (beats 43–65, canon Ch.7 – Ch.9 first half) |
