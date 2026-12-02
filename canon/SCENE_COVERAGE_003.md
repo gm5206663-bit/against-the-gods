@@ -43,7 +43,7 @@
 |---|---|---|---|---|
 | manhua | ch.3 (= novel Ch.3–4) | viewed | adopted: the jeering street now aimed at the mule (S1); Yuanba's charge down the steps (S2) | 19 pages; the balcony location is not used |
 | manhua | ch.4 (= novel Ch.4–6) | viewed | adopted: the Xia maids at the rail, re-aimed from pity to pride (S3); the chamber's red (S6) | 13 pages. "Number one jewel with number one trash" is dead (D04). Xiao Lie's "Enough! Did you forget who I am?" is rested: here Qingyue's cold stills the hall first, and Xiao Lie keeps the line for a day that needs it |
-| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: the zhengtu beast blocking the road, re-caused through the dragon line (S1, O038); Yuanba lifting horse and rider (S2) | Viewed through iQIYI's official recap clips and stills, as for Chapter 02; the full episode is still owed (P-005). Variants refused: 三长老, 萧云龙 (`CANON.md` §3) |
+| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: the zhengtu beast blocking the road, re-caused through the dragon line (S1, O038); Yuanba lifting horse and rider (S2) | Viewed through iQIYI's official recap first; **Full episode watched 2026-12-02** (iq.com official, frame sheets and burned-in subtitles start to finish; `canon/study/DONGHUA_S1_EP01-03.md`): every adoption above confirmed on screen; the name is 萧玉龙 in the full episode (the 萧云龙 variant was a recap caption). Ep.2 02:30 confirms Yuanba's greeting. Variant refused: 三长老 (`CANON.md` §3) |
 
 ## Authored (ours)
 

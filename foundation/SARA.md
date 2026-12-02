@@ -210,6 +210,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — fifty-fourth pass: watched
+
+- **The author (W-70)** accepted the Chapter 01–02 cadence revision; both re-accepted. Donghua episodes 1–3 watched in full (`canon/study/DONGHUA_S1_EP01-03.md`); P-005 paid; the Yulong-name variant withdrawn.
+
 ### 2026-12-02 — fifty-third pass: his master
 
 - **The author (W-69)** named Yuan's master, Ling Yuefeng, and made Hengliu part of him, with tribulation thunder and a heavy price if it breaks. The Villa read in full chapters and written as `canon/study/HEAVENLY_SWORD_VILLA.md`, C039, O052, O053. My Gu Yunting assumption corrected everywhere. Lesson L45.

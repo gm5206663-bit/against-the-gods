@@ -29,7 +29,7 @@
 | W-02 | official realm/power charts | E | consulted for the ladder (C006, provisional) | realm progression, power tiers |
 | W-03 | published synopsis/wiki | S | consulted for beat order (C019–C024, provisional) | beat order, appearance list |
 | W-04 | manhua adaptation | M | ch.1–4 viewed (English scanlation), 2026-12-01; read alongside each novel span (`canon/SCENE_COVERAGE_001.md`) | staging, faces, costume, rooms |
-| W-05 | donghua adaptation | M | ep.1 viewed through official clips and stills, 2026-12-01; full episode owed (P-005) | staging, light, movement, blocking |
+| W-05 | donghua adaptation | M | ep.1 first through official clips and stills (2026-12-01); **ep.1–3 watched in full 2026-12-02** (iq.com official; `canon/study/DONGHUA_S1_EP01-03.md`) | staging, light, movement, blocking, looks, lines |
 | W-06 | author clarification posts | P-R | none found yet | intent, later corrections |
 | W-07 | the author's Yuan ATG archive v1.7 + updates 38–40 (`canon/SOURCE_ARCHIVE.md`) | A | read in full, mined 2026-12-01 | author rulings and approved designs; **not canon** |
 
@@ -46,8 +46,10 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
 | Realm-ladder names past Sovereign | W-02 vs translations | **Settled 2026-12-01:** C006 verified (seven divine realms, then Divine Extinction, True God, Creation God, Ancestral God); P-003 resolved |
 | Time from the porridge to the waking (Ch.1) | W-01 Chinese 两刻钟 (about half an hour) vs W-01 English translation "two hours" | **The Chinese governs:** about half an hour (C019; LESSONS C16) |
-| Xiao Lie's rank | W-01 五长老 (Fifth Elder); W-04 "Fifth Elder" (agrees); W-05 official recap 三长老 (Third Elder) | **Novel governs:** Fifth Elder (C030) |
-| Yulong's name | W-01 萧玉龙; W-05 official recap 萧云龙 | **Novel governs:** 萧玉龙, Xiao Yulong |
+| Xiao Lie's rank | W-01 五长老 (Fifth Elder); W-04 "Fifth Elder" (agrees); W-05 三长老 (Third Elder), and the Clan Head calls him 三弟 (ep.1, ep.3, full episodes) | **Novel governs:** Fifth Elder (C030) |
+| Yulong's name | W-01 萧玉龙; W-05 recap caption 萧云龙, but the full episode says 玉龙 (ep.1 15:00) | **No contest:** 萧玉龙, Xiao Yulong (corrected 2026-12-02) |
+| The clan's name | W-01 萧家 (Xiao Clan); W-05 萧门 | **Novel governs:** the Xiao Clan |
+| Who leaves the wedding feast early | W-01 the Third Elder, for Xiao Chengzhi (Elementary 7); W-05 Xiao Yang's grandfather, for Xiao Yang (Elementary 9) | **Novel governs** |
 | How the poison reaches the boy | W-01 Lingxi's own porridge, dosed by Xiao Yang (C029); W-04 Yulong hands Lingxi a "soup" | **Novel governs.** The manhua variant is recorded, not used (O029 note) |
 | The plan after the failed poisoning | W-01 Yang proposes stirring the Yuwen and City Lord youths; Yulong refuses; W-04 Yang proposes kidnapping the bride; Yulong refuses | **Novel governs** (C031) |
 | Xiao Che's mount | W-01 horse (Xiao Che is the groom); W-04 a mule from Xiao Yang, "the horses have diarrhea" | Not a contest in the AU: the novel's horse is the groom's, now Yuan's. The mule fills the gap (O029, OPEN-15) |

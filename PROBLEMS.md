@@ -12,7 +12,7 @@ Format — one row per problem. `tools/presence_audit.py` reads `DEBT` rows: a n
 <!-- Example of a debt row the presence audit recognises:
 | P-010 | DEBT | 2026-12-05 | skill "Heavenly Poison" silent 13 ch — pay by Chapter 15 | Sara | open |
 -->
-| P-005 | DEBT | 2026-12-01 | Donghua ep.1 has been seen only through iQIYI's official recap clips and stills (16 clips, 4 stills). The full episode has not been watched: the sandbox has no video player, yt-dlp or ffmpeg, and the stream is DRM-locked. Pay by watching ep.1–2 (or getting frame grabs) before Chapter 02, whose road and wedding they cover | Sara | open |
+| P-005 | DEBT | 2026-12-01 | Donghua ep.1 has been seen only through iQIYI's official recap clips and stills (16 clips, 4 stills). The full episode has not been watched: the sandbox has no video player, yt-dlp or ffmpeg, and the stream is DRM-locked. Pay by watching ep.1–2 (or getting frame grabs) before Chapter 02, whose road and wedding they cover | Sara | **paid 2026-12-02**: ep.1–3 watched in full from iq.com with yt-dlp, PhantomJS and ffmpeg in /tmp, read as frame sheets and burned-in subtitles (`canon/study/DONGHUA_S1_EP01-03.md`). YouTube refused (bot check). Later episodes the same way, before each chapter they cover |
 
 ## Closed
 

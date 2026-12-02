@@ -43,7 +43,7 @@ Every adaptation that covers this span, what was actually seen, and what it gave
 | manhua | ch.2 (= novel Ch.2–3) | viewed | adopted: the mule, the foul-breathed grooms, "all the horses have the runs", Lingxi's "better if you don't go" and tears, "if only you weren't my aunt", servants stepping around him (Ch.02 S1, Ch.02 S3) | 18 pages. Townsfolk gossip that Xiao Ying died for the Xia is dead under D07, so not used |
 | manhua | ch.3 (= novel Ch.3–4) | viewed | adopted: "why is he still alive?" (Ch.02 S5); "the prettiest girl" with the mule (Ch.02 S3); the jeering street at the gate (Ch.02 S4); variant refused: the kidnap proposal | 19 pages. The balcony is a manhua location; the novel's courtyard is kept. Road, Yuanba and Xia Hongyi beats go to Chapter 02 |
 | manhua | ch.4 (= novel Ch.4–6) | viewed | adopted: Xiao Lie's "I have faith you'll be extraordinary" (S3, as "I always believed") | 13 pages. The rest is Chapter 02: the Xia maids' "our lady is too pitiful", the cold touch, "number one jewel with number one trash", Xiao Lie's "Enough! Did you forget who I am?", the chamber |
-| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: Lingxi's "Father's gone for Doctor Situ, hold on" (S1); the groom's robe and crown (Ch.02 S3); the steward's "all is ready" and the procession (Ch.02 S3); Yulong's dress and straight face (Ch.02 S4); Xiao Lie feeding him at table (Ch.02 S1); Lingxi's dress (S1, earlier) | Seen through iQIYI's official recap: 16 clips, 4 stills, the poster (Sina, 2023-09-23). The full episode is not yet watched: no player in the sandbox (P-005). Variant refused: 三长老, 萧云龙 (CANON §3). For Chapter 02: the 狰涂兽 on the road and Yuanba carrying man and horse |
+| donghua | ep.1 (= novel Ch.1–7, compressed) | viewed | adopted: Lingxi's "Father's gone for Doctor Situ, hold on" (S1); the groom's robe and crown (Ch.02 S3); the steward's "all is ready" and the procession (Ch.02 S3); Yulong's dress and straight face (Ch.02 S4); Xiao Lie feeding him at table (Ch.02 S1); Lingxi's dress (S1, earlier) | Seen first through iQIYI's official recap (16 clips, 4 stills). **Full episode watched 2026-12-02** (iq.com official, frame sheets and burned-in subtitles start to finish; `canon/study/DONGHUA_S1_EP01-03.md`): every adoption above confirmed on screen; the name is 萧玉龙 in the full episode (the 萧云龙 variant was a recap caption). Variant refused: 三长老 (CANON §3). For Chapter 02: the 狰涂兽 on the road and Yuanba carrying man and horse |
 
 ## Authored (ours)
 
@@ -55,7 +55,7 @@ Every adaptation that covers this span, what was actually seen, and what it gave
 ## Provenance gaps
 
 - **Manhua (W-04):** closed. Ch.1–4 viewed in an English scanlation; the Tencent original's own pages are still unseen (translation wording, not staging, may differ).
-- **Donghua (W-05):** narrowed. Ep.1 seen through the official clips and stills only; the full episode is not watched (P-005).
+- **Donghua (W-05):** ep.1 first seen through the official clips and stills; the full episode watched 2026-12-02 (P-005 paid).
 - **Chinese original:** closed for Ch.1–3, all read in full. Ch.4–6 still English only; read the Chinese before Chapter 02.
 - The location of the Jiang parents' remains is not decided (O027 note).
 

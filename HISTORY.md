@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — Chapters 01–02 cadence accepted; the donghua watched (Sara, fifty-fourth pass)
+
+- **The author (W-70):** "Okay" to the Chapter 01–02 rhythm revision, and "Try" to the unwatched donghua.
+- **Chapters 01–02:** the W-66 drafts copied over both chapters and re-accepted with `tools/accept.py` (cadence 9.7 → 14.2 and 13.6; the CADENCE and ELLIPSIS warnings are gone). Drafts removed; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md` marked accepted.
+- **The donghua, at last:** YouTube refused the sandbox (bot check), but iQIYI's own site worked with yt-dlp, PhantomJS and ffmpeg in /tmp. Episodes 1–3 watched in full, as frame sheets and burned-in subtitles: `canon/study/DONGHUA_S1_EP01-03.md`. P-005 paid. Everything Chapters 01–05 had taken from the recap clips is confirmed on screen (Doctor Situ, the porridge, Uncle Hong, the powder on his palm, the zhengtu, Yuwen's man, Yuanba's greeting, Chu Yueli's month).
+- **Corrections:** the 萧云龙 "variant" was only a recap caption; the full episode says 玉龙 (CANON §3 fixed). New variants recorded: 萧门 for the clan, Xiao Lie as 三弟, Xiao Yang's grandfather leaving the feast.
+- **For Chapter 06:** ep.3 stages canon Ch.14–15: the Clan Head strikes the 惊天钟, the Xiao Sect letter (one disciple, back on the register), the Second Elder's barbs at Xiao Lie ("wasted treasures on your useless grandson"), "don't rely on no one here beating you", and Yulong's approach to Qingyue.
+- **My mistake:** for many passes P-005 said the donghua was blocked by "no player, no yt-dlp, no ffmpeg, DRM", and I never tried installing them. They installed in a minute. The block was my assumption.
+
 ## 2026-12-02 — His master is Ling Yuefeng; Hengliu is part of him; the Villa read (Sara, fifty-third pass)
 
 - **The author (W-69):** Hengliu is far deeper than a blood bond: it is part of Yuan, joined to his sword body and sword path; if it breaks he pays a very heavy price; it carries thunder and tribulation. **Yuan's master is Ling Yuefeng**, who took him personally after recognising his sword talent, body and sword. With the Adaptation Talent, things grow and do not stand still. Research the Mighty Heavenly Sword Arts and the Villa's arts and places.

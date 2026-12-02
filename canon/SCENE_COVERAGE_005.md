@@ -50,7 +50,7 @@
 | manhua | ch.7 "A Red Haired Girl" (= novel Ch.10–11) | viewed | adopted: mist and fireflies at the foot of the mountain; the hidden grass glowing in his palm; the poison's "tzzz", green smoke and his blistered hand; her grip with sparks; the bite; her vanishing and the glow in his palm (S3) | 14 pages; Che in his red wedding clothes |
 | manhua | ch.8 "If Only You Aren't My Aunty" (= novel Ch.11–13) | viewed | adopted: her green dress; the big tree on the hill; the meteor; the two snowmen; "so what? I want to marry you"; "knowing that you love me is enough"; the red cover from the bridal room at dawn (S4, S5) | 17 pages; Qingyue watching from behind the tree is dead (D04) |
 | manhua | ch.9 "News From the Xiao Sect" (= novel Ch.14) | viewed | adopted: Xiao Lie's morning visit, "now I can rest assured, seeing you two happy together"; Qingyue's frost when touched; the Elders summoned to the hall (S7) | 15 pages; the hand-holding joke is Che's in canon and dead here (D04); the Clan Head's letter itself opens Chapter 06 |
-| donghua | ep.1 (= novel Ch.1–7, compressed) | unavailable | no staging for Ch.9–13 | Only recap clips found (P-005) |
+| donghua | ep.2 (= novel Ch.4–13, compressed and reordered) | viewed | confirmed: Xiao Lie's gratitude at the morning tea (ep.2 15:45); the canon symptom times and Frozen Cloud cost that Yuan's own treatment answers (ep.2 18:10–21:30, O019). Jasmine (ep.2 11:40) stays Yun Che's | Full episode watched 2026-12-02 (`canon/study/DONGHUA_S1_EP01-03.md`) |
 
 ## Authored (ours)
 

@@ -2,7 +2,7 @@
 
 **Owns: the proposal to rejoin the clipped narration of the accepted `chapters/Chapter_01.md` and `chapters/Chapter_02.md` into canon-length sentences.**
 
-**Status:** proposed, awaiting author. The accepted chapters are **not** changed; their hashes in `chapters/ACCEPTED.json` stand. The proposed full texts are in Sara's private drafts (`Sara/drafts/Chapter_01_W66.md`, `Sara/drafts/Chapter_02_W66.md`, tracked since W-67).
+**Status:** **accepted 2026-12-02 (W-70, the author: "Okay")**; the drafts were copied over both chapters and re-accepted with `tools/accept.py` (new hashes in `chapters/ACCEPTED.json`); the drafts were then removed. Before that it was a proposal, with the full texts kept as Sara's drafts (Sara/drafts, Chapter_01_W66 and Chapter_02_W66, W-67) while the old accepted text stood.
 **Author's words (W-66):** offered "rework Ch.04/05 cadence now, and prepare a Ch.01–02 revision for approval", he answered: "Okay".
 **On his word:** the two drafts are copied over the chapters and re-accepted with `tools/accept.py`. Until then nothing moves.
 

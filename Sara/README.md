@@ -34,7 +34,7 @@ Then open the project's `README.md` and `STATUS.md`, and run `python3 tools/brie
 | `docs/03_the_growth_ledger.md` | the growth ledger, indexed |
 | `provenance/ARCHIVE_INDEX.md` | where every carried file and study copy came from, with checksums |
 | `study/` | text only: the novel's English Ch.1–38 (`study/novel/en/`), the Ch.1–6 reading notes. Pictures and large sources stay out of the workspace; `provenance/ARCHIVE_INDEX.md` says where |
-| `drafts/` | carried scene drafts (`CH05_CARRY.md`, spent in Chapter 05) and revision proposals awaiting the author (`Chapter_01_W66.md`, `Chapter_02_W66.md`) |
+| `drafts/` | carried scene drafts (`CH05_CARRY.md`, spent in Chapter 05) and revision proposals while they await the author (the W-66 Chapter 01–02 drafts were accepted and removed 2026-12-02) |
 
 ## Two laws this folder keeps
 
