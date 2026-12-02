@@ -437,3 +437,7 @@
 ## 61st pass · W-79 · "use everything together, completely" (2026-12-02)
 
 Audit of Chapter 07 against every card, wire, butterfly and foundation at once (L52). Placed Xia Hongyi (absent since the wedding); Qingyue signals Chu Yueli on her own decision; Lingxi's voice restored to her card (fierce, not tearful; the scolding at breakfast); Che's one line to Qingyue (B-11); Xiao Gu at the stump; Yuan's Space affinity on the page (O033). New `tools/ensemble_brief.py`; SCENE_COVERAGE_007 "Where everyone is"; Kuangyun's card voice filled; B-20 re-caused; RELATIONSHIPS, WORLD_STATE, TIMELINE, ADAPTATION_LOG, STATUS synced.
+
+## 62nd–65th passes · W-80–W-84 (2026-12-02)
+
+W-80 Qing Lian (O059, address lock). W-81 his private habits (O060). W-82 the entrance-opening method given in full (O061; MARRIAGE §4, TECHNIQUES). W-83 the needles were Shen Ruyan's (O062). W-84 the Villa's backing (O063): canon ranks Heavenly Sword Villa first of the Four Great Sects, the Xiao Sect third; Moshan refuses to judge the Villa's disciple and forbids Kuangyun his wife; Yulong's one method goes to Lingxi; POWER_MAP §3b; L53.

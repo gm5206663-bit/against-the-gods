@@ -61,11 +61,12 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 07 moved (draft, 2026-12-02)
 
 - **Yuan and Xiao Yulong:** blood enemies. Yuan took his right hand and his cultivation at the gate for reaching for Qingyue (O058); Yulong has nothing left but Kuangyun and revenge.
-- **Yuan and Xiao Yunhai:** a father's hatred; the Clan Master's palm stopped by Xiao Lie; he wants the Xiao Sect to judge Yuan.
+- **Yuan and Xiao Yunhai:** a father's hatred; the Clan Master's palm stopped by Xiao Lie; he asked the Xiao Sect to judge Yuan and Moshan refused; his hatred has only the clan's own law left.
 - **Yuan and Xiao Lie:** "This way, you only had to choose whether to stand behind me"; the old man stood over the Clan Master for him: "Your father would have taken the head."
 - **Yuan and Qingyue:** she kept the reach from him to spare him the cost; he asks her to tell him the same day, and she promises.
 - **Yuan and Lingxi:** she told him, assuming he knew; she carries the guilt, and Xiao Lie lifts it ("what he did with it was his own").
-- **Yulong and Kuangyun:** sworn to his side, one-handed kowtow; two methods whispered.
+- **Yulong and Kuangyun:** sworn to his side, one-handed kowtow; one method whispered, for Lingxi.
+- **The Xiao Sect and Yuan (W-84, O063):** hands off. Moshan: "The Xiao Sect does not sit in judgment over the Villa's disciple." Not over his wife either ("Never this man's").
 - **Xiao Moshan and Yuan:** unknown to Yuan; Moshan has watched his window (Xiao Lie saw).
 - **Yuan and Xiao Che (W-78/W-79):** Che knew Yulong paid before Yuan did (Chapter 06 infirmary) and kept it; at the gate he reads the burst channels as a physician and is told the porridge is still his ("Brother, you've left me the hardest part"). On the way he tells Qingyue "He's worse than you" (B-11: sister-in-law, sharp tongue, no rivalry).
 - **Yuan and Xia Hongyi (W-79):** the father-in-law comes by the side gate at noon on day 3 and sits with Yuan instead of bringing the Sect a gift; the city reads the Xia house as standing with the Fifth Elder.

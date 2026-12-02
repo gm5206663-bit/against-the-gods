@@ -66,7 +66,7 @@
 | Xiao Bo | at the gate with the throat bandage; speaks to the First Elder after | S3 |
 | Xiao Yunhai | at the gate from ten; his son; the Powder kept on his body; sits by Yulong at night | S3, S4, S6 (reported) |
 | Xiao Gu | seals Yulong's stump (he bared the frost palm yesterday) | S4 (one line) |
-| Kuangyun, Moshan, Xiao Ba, Xiao Jiu | arrive at five; the Powder; Qingyue; Moshan's warning; Moshan on the roof | S4, S6 |
+| Kuangyun, Moshan, Xiao Ba, Xiao Jiu | arrive at five; the Powder; Moshan refuses Yunhai's request to judge the Villa's disciple and forbids Kuangyun Yuan's wife (W-84, O063); Moshan on the roof | S4, S6 |
 | Xia Hongyi | hears of the gate; comes by the side gate at noon and sits with his son-in-law instead of bringing the Sect a gift (his card: careful with the powerful, unguarded with his children); the city reads it | S4 (one line) |
 | Xia Yuanba | at the Xia house | offstage (canon has him away from the clan until Ch.37) |
 | Chu Yueli | near the city; receives the transmitter's signal | S5 (the signal) |

@@ -61,6 +61,20 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 - Qingyue True 10 against Yuan True 3 was **seven levels** at the reveal; it is **six** after dawn.
 - Xiao Lie, at Spirit 10, stands one realm and six levels above Yuan's True 4.
 
+## 3b · Backing: who stands behind whom (W-84, O063)
+
+Realm is not the only weight. Before any person or power acts against someone, ask who stands behind the target, by canon's own order.
+
+| Power | Canon standing in Blue Wind | Behind Yuan? |
+|---|---|---|
+| Heavenly Sword Villa | strongest of the Four Great Sects (initial ranking); Sword Saint Ling Tianni the strongest man in the empire; Emperor Profound practitioners | **yes**: Villa Master Ling Yuefeng's personal disciple (O053); the city knows the Villa is taking him |
+| Frozen Cloud Asgard | second | behind Qingyue (Chu Yueli) |
+| Xiao Sect | third (Xiao Juetian) | no; it will not cross the Villa for a branch clan (Moshan, Chapter 07) |
+| Burning Heaven Clan | fourth | — |
+| Xiao Clan, Floating Cloud City | a branch the Sect threw away 160 years ago | — |
+
+**Consequence:** the Xiao Sect and the clan's sensible elders do not target Yuan or his wife. Pressure flows to those he loves who have no such backing (Lingxi, Xiao Lie, Che), and through the clan's own law, where the Villa has no say. Only fools ignore this (Kuangyun is restrained by Moshan), and a fool's temptation is a risk, not a plan.
+
 ## 4 · Who knows what (the full ledger is `KNOWLEDGE.md`)
 
 | Secret | Who knows it now |

@@ -1134,6 +1134,17 @@
    "ruling": "author: USER-CONFIRMED by delegation 2026-12-02 (W-83: 'Choose yourself'); Sara's choice, the author can overrule",
    "witness": "W-01",
    "note": "Shown in Chapter 06 at the first needle. Explains why he thinks of a needle as a road for a thread."
+  },
+  {
+   "id": "O063",
+   "claim": "The Xiao Sect, and anyone else who weighs consequences, does not try to target Yuan, because Heavenly Sword Villa stands behind him: in canon the Villa is the strongest of the Blue Wind Empire's Four Great Sects (Sword Saint Ling Tianni the strongest man in the empire) and the Xiao Sect ranks third, below Frozen Cloud Asgard; the city knows the Villa is taking him (Chapter 03) and the council saw his Sword Souls (Chapter 06). Moshan refuses Yunhai's request to judge him and forbids Kuangyun his wife. Pressure that cannot reach Yuan goes to the people he loves whom no Villa covers (Lingxi, Xiao Lie, Che), through the clan's own law.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/POWER_MAP.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-84: 'xiao sect or anything actually don't try Target yuan you know sword sect, you can check canon information difference between xiao sect and sword sect'); canon ranking per the novel's glossary (Heavenly Sword Villa strongest, Frozen Cloud Asgard second, Xiao Sect third)",
+   "witness": "W-01",
+   "note": "Applied in Chapter 07 (the Sect's arrival; Yulong's one method; 'Like His Name'). Chapter 08's plan changes: no Sect judgement of Yuan. A fool (Kuangyun) may still be tempted, which is why Qingyue calls her master; the elders around him will not."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."
