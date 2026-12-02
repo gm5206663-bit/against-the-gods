@@ -1090,6 +1090,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-77: 'yuan cut Yu long's if he know he try to touch his wife without second thought'; question panel: 'The hand, plus his cultivation', 'he does it in Ch.07'); see Sara/AUTHOR_WORDS.md",
    "witness": "W-01",
    "note": "Chapter 06 night 2: Qingyue says only that he talked too much; Chapter 07: Lingxi, who saw it from the lane, tells it at breakfast; the cut is at the clan gate before the Clan Master and Elders. Butterfly B-28 (Yulong crippled from day 3)."
+  },
+  {
+   "id": "O059",
+   "claim": "Yuan calls his wife Qing Lian (青莲, cyan-blue lotus) when he speaks to her. It replaces 'wife' as his form of address; with others he says 'my wife' or 'Qingyue'. The narration keeps 'Qingyue'.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/OC.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-80: 'Yuan acutely call his wife Qīng Lián / Cyan-Blue Lotus'); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-01",
+   "note": "Applied in Chapters 01, 04, 06 and 07 (ten addresses). Chapter 04's 'for the first time… he said *wife*' kept: it is the word, not the address."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

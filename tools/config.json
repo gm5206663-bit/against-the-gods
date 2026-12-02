@@ -250,6 +250,10 @@
   {
    "pattern": "\\b(?:Xiao )?Che(?:'er)?(?:'s)? (?:is |was |got |has been )?(?:married|wife|bride|groom|wedding night)|\\bmarried (?:to )?(?:Xiao )?Che\\b|\\bQingyue my wife\\b|\\bCome sleep on the bed\\b",
    "reason": "AU residue: a canon fact that died with the AU (Yuan is the groom, O011, D04). Say who Che is in THIS story (W-78, L51)"
+  },
+  {
+   "pattern": "\"(?:[^\"]*, )?[Ww]ife[,.!?…](?:\"|[^\"]*\")",
+   "reason": "Yuan calls her Qing Lian to her face, not 'wife' (W-80, O059)"
   }
  ],
  "confession_patterns": [

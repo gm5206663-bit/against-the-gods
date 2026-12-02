@@ -53,6 +53,8 @@ Yuan loved her through all their years; that is his side (O008). Her side is jus
 
 Few words, exact ones. Statements, rarely questions. Cold to the city, dry with Yuan: she teases flatly and lets him catch it. She does not explain herself. Under strain her voice gets quieter, not louder. Body: still, upright, eyes that measure. With Yuan alone: closer, warmer, sometimes the first to reach.
 
+**Yuan's name for her:** Qing Lian (青莲, cyan-blue lotus), his address to her face (W-80, O059). Only he uses it.
+
 ## 6 · Knows / does not know
 
 | | Wedding morning | When Qingyue leaves (day 5) |

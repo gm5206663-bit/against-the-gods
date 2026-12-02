@@ -168,7 +168,9 @@ Yuan's grin widened. "You're awake."
 
 He lifted the chest down himself and carried it to the edge of the court, as near as custom let a groom come on the morning, and set it by the screen, though through the lattice he could see only lamplight and the edge of a white sleeve.
 
-"Qingyue."
+"Qing Lian."
+
+*Cyan-blue lotus.* The city called her Xia Qingyue; that was the name Yuan called her by.
 
 "Go home and be dressed, Jiang Yuan, because if you stand there any longer, the whole street will know the groom came to the bride's gate before dawn like a thief."
 

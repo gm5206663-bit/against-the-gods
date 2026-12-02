@@ -105,7 +105,7 @@ She looked at his face, and the colour of her own changed.
 
 "Yuan…"
 
-"Keep the soup warm, wife." He touched her cheek once as he passed. "I'll be back before it cools."
+"Keep the soup warm, Qing Lian." He touched her cheek once as he passed. "I'll be back before it cools."
 
 She stood in the corridor with the pot in her hands and watched him go. She did not call him back.
 
@@ -299,7 +299,7 @@ Yuan looked at the icicle, then at her, and slowly smiled. He had been about to 
 
 "On the day the Xiao Sect arrived. With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, and under it something cracked. "I threw him over a wall. I had already answered him."
 
-"You answered him for yourself, wife." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. A man reaches for my wife, he gives me the hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and his voice came down. "And the next time someone reaches for you, tell me the same day."
+"You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. A man reaches for my wife, he gives me the hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and his voice came down. "And the next time someone reaches for you, tell me the same day."
 
 She was silent for a long time.
 
@@ -384,5 +384,5 @@ SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Yunhai's demand 
 - S5 · focal: Jiang Yuan · source: Ch.24 ("he is like his name", the four sons, "did he see you", "your master is near", the icicle transmitter); AU O019, O055 (fourteen entrances)
 - S6 · focal: Xiao Lie · source: Ch.24 (Lingxi in black at three in the morning, Xiao Lie at her gate, "who will take care of Che'er", the black clothes taken); AU (Lingxi's guilt; Moshan on the roof)
 SPECTATOR TEST: PASS — a girl at breakfast says one sentence and Yuan sets down his spoon without a sound; he passes his wife in a blue dress with "keep the soup warm"; at the gate, before the whole clan waiting for the Xiao Sect, two fingers and a line of light take off the Clan Master's son's hand and a thread of Sword Intent scatters fourteen years of cultivation into the morning air; the Clan Master's palm stops a foot from his head under Xiao Lie's aura and he never turns around; the crippled heir kowtows to Kuangyun with one hand; Xiao Che reads the burst channels with a physician's eye and is told the porridge is still his; a man nobody can feel watches Yuan's window from the roof
-PERSONALITY TEST: PASS — playful ("Keep the soup warm, wife… I'll be back before it cools"; "Brother Yulong", pleasantly); possessive and cruel when what is his is touched, without a second thought ("If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached"; "He has one hand left for bowing"); intelligent (does it at the gate so the clan and the Sect see the price; "This way, you only had to choose whether to stand behind me"; reads Chu Yueli's nearness and Kuangyun's danger); bold ("Good. Let them."); tender ("tell me the same day"; the kiss on the wrist)
+PERSONALITY TEST: PASS — playful ("Keep the soup warm, Qing Lian… I'll be back before it cools"; "Brother Yulong", pleasantly); possessive and cruel when what is his is touched, without a second thought ("If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached"; "He has one hand left for bowing"); intelligent (does it at the gate so the clan and the Sect see the price; "This way, you only had to choose whether to stand behind me"; reads Chu Yueli's nearness and Kuangyun's danger); bold ("Good. Let them."); tender ("tell me the same day"; the kiss on the wrist)
 COST TEST: PASS — the price falls outward: Xiao Lie has to raise his aura over the Clan Master before the whole clan, and Yunhai's hatred is now a father's, with the Xiao Sect asked to judge Yuan tomorrow; Yulong, crippled, has nothing left to lose and binds himself to Kuangyun with two methods aimed at Qingyue and Lingxi; Moshan has marked Yuan's window; Lingxi carries the guilt of having told; Qingyue's silence is broken in front of everyone, and she has to promise him the same day; Yuan spends a second night of his breakthrough on her entrances and leaves his own fourth level unsettled

@@ -317,7 +317,7 @@ White steam burst from between their palms as frost and fire tore into each othe
 
 Xia Qingyue's body jerked violently, her face went white, and a thin line of blood ran from the corner of her mouth.
 
-"Qingyue!"
+"Qing Lian!"
 
 He tried to pull his hands back, but her palms followed his and pressed hard against them.
 
@@ -433,7 +433,7 @@ Beyond the gate the frost ended, but the prints went on, for one soaked boot had
 
 Yuan's eyes narrowed, and a red-gold light flickered in their depths, and then, slowly, he smiled.
 
-"Thank you, wife," he said to the frost.
+"Thank you, Qing Lian," he said to the frost.
 
 ## Footer
 ### State

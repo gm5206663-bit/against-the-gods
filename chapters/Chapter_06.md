@@ -332,15 +332,15 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "There's nothing," Qingyue said after a while, and there was something in her voice that was almost displeasure. "Not a single tear. The whole courtyard heard that the Second Elder had pressed you with his aura… I thought you'd been hurt."
 
-"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Wife, you wound me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was asking."
+"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you wound me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was asking."
 
 "And now they've all seen your Sword Souls."
 
-"And now they know that nobody in this clan below Grandfather can make me kneel, and that the Villa is behind me." He opened one eye. "I heard you threw the Clan Master's son over a wall, wife."
+"And now they know that nobody in this clan below Grandfather can make me kneel, and that the Villa is behind me." He opened one eye. "I heard you threw the Clan Master's son over a wall, Qing Lian."
 
 "He came looking for you." Her face did not change. "He talked too much, so I asked him to leave."
 
-"Two teeth for talking too much?" Yuan laughed. "Wife, remind me never to talk too much."
+"Two teeth for talking too much?" Yuan laughed. "Qing Lian, remind me never to talk too much."
 
 "If I'd asked him any harder, the whole city would know my realm by morning."
 
@@ -420,5 +420,5 @@ SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council s
 - S7 · focal: Xiao Che · source: Ch.17 (the infirmary, Xiao Gu's "who would be so bold", Yulong's lie, Che there, "what, what… what happened?"); AU S-08 (the porridge chain, Yang's "kitchens", Chapter 05), W-78 (Che where he naturally is)
 - S8 · focal: Jiang Yuan · source: AU O019, MARRIAGE §4 (day 2); donghua ep.2 18:10–21:30 for the canon hour-of-the-tiger cold (W-05)
 SPECTATOR TEST: PASS — Yuan walks uninvited into the Elders' hall, tells the council why he broke a clan son's foot, stands in a Spirit Profound Elder's full aura without bending while the Elders go pale, walks three unhurried steps through it and puts three swords of light at the Elder's throat, brow and heart; the Clan Master rules for him; Qingyue throws the Clan Master's son over a wall; in the infirmary Xiao Che presses two fingers to Xiao Yang's broken shin and reads his poisoner in the boy's eyes as Yulong walks in; that night Yuan maps his wife's thirty-three closed entrances and begins opening the first
-PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Wife, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson")
+PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Qing Lian, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson")
 COST TEST: PASS — the price falls outward and on his secrets: the whole council has seen the three Sword Souls, so his strength and the Villa behind him are now known, feared and on their way to the city and the Xiao Sect's ears; Xiao Bo is cut and shamed before every Elder, and his branch's hatred doubles; Xiao Lie's armrest breaks; Yulong loses two teeth and gains a deeper grudge; Qingyue nearly shows her realm and her hand shakes afterward; Yuan spends the night of his breakthrough on her thirty-three instead of settling his own fourth level
