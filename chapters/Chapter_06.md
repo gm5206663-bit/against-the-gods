@@ -50,7 +50,7 @@ Nobody had invited him, and the First Elder's eyes narrowed at once, but Xiao Li
 
 Xiao Yunhai held the letter in both hands and read it aloud.
 
-The Xiao Sect's Enforcement Hall Elder, Xiao Zheng, had died not long ago. He was Xiao Bieli's father, and in the last year of his life he had thought no more of fame and power, only of the son he had cast out. His dying wish was that the Sect find Xiao Bieli's descendants, choose the most talented among their young, and take that one back to the Xiao Sect to be cultivated. The party would come within days, and it would be led by the youngest son of the Sect Master, Xiao Juetian, himself.
+The Xiao Sect's Enforcement Hall Elder, Xiao Zheng, had died not long ago. He was Xiao Bieli's father, and his dying wish was that the Sect find Xiao Bieli's descendants and take their most talented youth back to be cultivated. The party would come within days, led by Xiao Juetian's youngest son.
 
 "And the one they choose," Xiao Yunhai finished, his voice shaking, "will put our branch back on the Xiao Sect's register… after one hundred and sixty years!"
 
