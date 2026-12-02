@@ -208,7 +208,7 @@ Her voice was cool and clear, and Yulong came back to himself. He bowed to her, 
 
 She had been about to answer him politely. He was the Clan Master's son, after all, and he had bowed. Then she saw his eyes.
 
-There was desire in them, open and greedy, and something under the desire that was uglier still, which looked at her the way a man looks at a jade ornament on another man's shelf. She knew desire. Last night she had seen it in her husband's eyes, as hot as the fire in his blood, and she had welcomed every bit of it, because it had come asking and waited for her answer… and it had belonged to her as much as to him. What was in Xiao Yulong's eyes had never thought to ask anyone anything.
+There was desire in them, open and greedy, and something under the desire that was uglier still, which looked at her the way a man looks at a jade ornament on another man's shelf. Last night she had seen desire in her husband's eyes, hot as his blood, and welcomed it, because it had come asking. What was in Xiao Yulong's eyes had never thought to ask anyone anything.
 
 Her fine brows drew together. "Jiang Yuan is not here," she said again, colder.
 
