@@ -25,7 +25,8 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 | Person | Age | Realm | Notes | Rows |
 |---|---|---|---|---|
 | Xiao Yulong | 20 | Nascent 3 | Clan Head's son; dantian stabbed Ch.34 (canon) | C029 |
-| Xiao Yang | 19 | Elementary 9 | Second Elder's youngest grandson | C029 |
+| Xiao Yang | 19 | Elementary 9 | Second Elder's youngest grandson; left foot broken (Chapter 05), will never walk straight | C029 |
+| Xiao Bo | *not stated* | Spirit 1 (O054, WORKING) | Second Elder; cut at the throat by Yuan's Sword Souls in the hall (Chapter 06) | O054 |
 | Xiao Yunhai | *not stated through Ch.38* | *not stated through Ch.38*; "preeminent in the Xiao Clan" in cultivation (Ch.27); below Xiao Lie, who is the city's strongest (Ch.2) | Clan Head | CANON Ch.27 |
 | Xiao Kuangyun, Xiao Ba, Xiao Jiu | *not stated through Ch.38* | Kuangyun: "only average among the Xiao Sect's young" (Ch.22), yet "higher than Yulong by many levels" (Ch.35); Xiao Moshan beside him shows no readable aura (Ch.22) | Xiao Sect visitors | C021; CANON Ch.22, 35 |
 | Chu Yueli | *not stated* | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); "ten of me together could not" (Xiao Sect guard, Ch.31) | C012; CANON Ch.31 |

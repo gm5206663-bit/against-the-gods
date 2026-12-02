@@ -1,0 +1,346 @@
+# Chapter 06 — The Weight of a Realm
+
+```card
+STATUS: draft
+CANON BASE: Ch.14 · Ch.15 · Ch.16 — the Clan Head woken by the eagle-sealed letter; Xiao Bieli and the Xiao Sect, "the clouds and the mud"; the Elders summoned; Xiao Zheng's dying wish and the youngest son of Sect Master Xiao Juetian; the clan's fever and Xiao Lie's hidden disappointment; Xiao Yulong's approach to Xia Qingyue under the pomegranate tree, the "pointers", the palm and the two front teeth
+EVIDENCE: I
+WITNESS: W-01 (Ch.14–16 read in full in the English translation), W-04 (manhua ch.9 "News From the Xiao Sect" and ch.10 "Pervert", viewed panel by panel), W-05 (donghua ep.3 watched in full: the bell, the letter, the Second Elder in the hall, Yulong thrown over the wall)
+STAGING: O054 (WORKING: the Second Elder's realm); O045, O046–O052 (USER); O019 (USER: the 54 entrances, day 2); the author's rulings that Yuan's pressure is enough and that the clan sides with strength
+OC PRESENT: yes — walks into the Elders' hall uninvited to answer for the broken foot, refuses to kneel under a Spirit Profound Elder's pressure, releases his three Sword Souls at the Second Elder's throat, answers the "wasted treasures" barb aimed at his grandfather, hides the price in his own meridians, and that night begins opening Qingyue's thirty-three closed entrances
+```
+
+<!--
+Draft for the author's acceptance. Canon Ch.14–16 at 4–5k (W-34). Coverage: canon/SCENE_COVERAGE_006.md.
+The donghua's hall (ep.3) gives the bell and the Second Elder's barbs; in this AU the grandson he despises
+is the one who broke his own grandson's foot (Chapter 05). Canon style (WRITING §8), no forced peace (§9),
+his personality (§10), POWER_SYSTEM §6. Ends on an ongoing process (the brief's cliff rotation).
+-->
+
+## The Eagle Seal
+
+The sky had barely begun to brighten when Xiao Yunhai, master of the Xiao Clan, was woken by urgent knocking on his door.
+
+"Clan Master! A letter… a letter from the Xiao Sect!"
+
+The most powerful man in Floating Cloud City after the Fifth Elder sprang out of his bed as though a dagger had been driven into it, threw on his outer robe without even straightening his hair, and seized the trembling disciple by the collar. "The Xiao Sect? You said the Xiao Sect?!"
+
+"It bears the eagle seal, Clan Master! In the whole Blue Wind Empire, who would dare forge it?"
+
+Xiao Yunhai's hands shook as he broke the seal.
+
+Though the Xiao Sect's name differed from the Xiao Clan's by a single word, that single word was the difference between the clouds and the mud. The Xiao Clan barely counted as the leading family of one small city, while the Xiao Sect stood among the four great sects of the Blue Wind Empire, level with Heavenly Sword Villa, Frozen Cloud Asgard and the Burning Heaven Clan, and even a sweeping servant of the Xiao Sect would not trouble himself to bow to a Clan Master of Floating Cloud City.
+
+Yet one hundred and sixty years ago, the founder of this clan, Xiao Bieli, had been born in the Xiao Sect. He was the bastard of an Elder, ordinary in face and poor in talent, and his father had sent him to this backwater to be forgotten. Xiao Bieli had spent his whole life cultivating in the hope of being called home, and when he died that hope passed down to every generation after him, until it became the one dream of every Clan Master… a dream that not one of them had ever come close to touching.
+
+Now, the Xiao Sect had written first.
+
+Xiao Yunhai read the letter word by word, twice, and his face turned completely red. "Strike the Heaven-Startling Bell," he said hoarsely. "Every Elder, to the main hall, at once!"
+
+Xiao Yulong stood in the doorway, already dressed. "Father, I'll carry it to the Fifth Elder's courtyard myself."
+
+Xiao Yunhai was far too dazed to wonder why his son would run an errand meant for a servant. He only waved his hand, and Yulong bowed and went, and a moment later the great bronze bell outside the ancestral hall rang out over the whole compound, once, twice, three times, so that sleepers sat up in their beds all over the Xiao Clan, and somewhere in the outer court a voice cursed whichever bastard was ringing it at this hour.
+
+## Who Else but Yulong
+
+The main hall of the Xiao Clan was built of dark stone, with braziers along the walls and the clan's ancestral tablets rising in carved tiers behind the Clan Master's raised seat, and by the time Xiao Lie strode in, the other four Elders were already there, and not one of them was sitting still.
+
+Yuan walked in three steps behind him.
+
+Nobody had invited him, and the First Elder's eyes narrowed at once, but Xiao Lie said nothing, and Yuan took up a place beside the great pillar near the door with his hands in his sleeves, as though he had come to watch a play.
+
+Xiao Yunhai held the letter in both hands and read it aloud.
+
+The Xiao Sect's Enforcement Hall Elder, Xiao Zheng, had died not long ago. He was Xiao Bieli's father, and in the last year of his life he had thought no more of fame and power, only of the son he had cast out. His dying wish was that the Sect find Xiao Bieli's descendants, choose the most talented among their young, and take that one back to the Xiao Sect to be cultivated. The party would come within days, and it would be led by the youngest son of the Sect Master, Xiao Juetian, himself.
+
+"And the one they choose," Xiao Yunhai finished, his voice shaking, "will put our branch back on the Xiao Sect's register… after one hundred and sixty years!"
+
+The hall broke into an uproar.
+
+Yuan watched them. An earthworm raised from the mud into a golden dragon overnight, and the whole family flying up behind it… he could see that exact thought pass over every Elder's face, one after another, as plainly as writing.
+
+"There's nothing to discuss," said Second Elder Xiao Bo, stroking his beard. "Who else but Yulong could it be? Nascent at twenty, the third level already… who in this generation can stand beside him?"
+
+"The Second Elder is right," said the First Elder, and the Third and Fourth agreed at once.
+
+"Your Xiao Yang is also outstanding, Second Brother," Xiao Yunhai said, pleased by the praise of his son.
+
+The smile on Xiao Bo's face slowly went out.
+
+"My Xiao Yang," he said, "is lying in the infirmary with the bones of his left foot in pieces. The physician says that he'll walk again, but never straight." He turned in his chair and looked toward the great pillar by the door. "Since the one who did it has walked in here by himself, the clan can hear it from his own mouth. In the clan's own stable, in front of forty servants, an outsider… a Jiang… forced a son of the Xiao Clan to his knees and stamped on him like a dog!"
+
+Every head in the hall turned.
+
+"I'm right here, Second Elder," Yuan said pleasantly, "so there's no need to shout."
+
+## Kneel
+
+He walked out from the pillar into the centre of the hall and stopped before the Clan Master's seat, and he bowed to Xiao Yunhai and to the tablets, but not to Xiao Bo.
+
+"It's all true," he said. "I'd only add a few small things that the Second Elder forgot. On my wedding night, Brother Xiao Yang stood in the frost under my bridal window and listened. Before dawn yesterday, he carried a sack of croton seed into the stable with his own hands and purged twenty-two of the clan's horses… and the old groom who has worked those stables for forty years will say so to anyone who asks him." He smiled. "So I thanked him, as I promised the whole court I would. One window, one foot… I thought that was a very fair price."
+
+The hall fell silent.
+
+Xiao Yunhai's face changed slightly. A clan son crouching under the bridal window of the Fifth Elder's house, days before the Xiao Sect arrived to judge their clan… that was a thing he very much wanted nobody to speak of again.
+
+Xiao Bo's face went from red to purple.
+
+"Fair?" He rose slowly from his chair. "A boy who does not even carry the Xiao name decides what is fair inside the Xiao Clan? Before the Xiao Sect's envoy sets foot in this city, you will kneel before the ancestral tablets and beg the clan's pardon… or the Fifth Elder's house will answer for you!"
+
+He did not wait for an answer.
+
+The Second Elder's aura came down on Yuan like a mountain.
+
+It was the aura of the first level of the Spirit Profound Realm, seven levels above the fourth level of the True Profound Realm and across the boundary of a whole realm, and it was aimed at one man alone, so that the Elders on either side of the hall felt only the edge of it and still went pale. All of its weight fell on Yuan's shoulders and on his back and on the backs of his knees, and the stone beneath his feet groaned.
+
+His knees bent.
+
+The bones of his legs ached under iron bars that were not there, and his breath stopped in his chest. In his newly broken-through fourth level, the Profound Energy he had not yet finished stabilising shuddered all at once, and somewhere deep in his meridians, something tore. Blood ran from his nose over his lips, and the frost scars in both forearms split open again under his sleeves.
+
+"Xiao Bo!" Xiao Lie was on his feet, and the air around him thickened at once with the aura of the peak of the Spirit Profound Realm, so that the brazier flames all over the hall flattened. "You dare!"
+
+"Grandfather." Yuan did not turn his head. His voice was hoarse but perfectly steady. "Sit down. The Second Elder only wants to see whether I'll kneel."
+
+Xiao Lie looked at the back of his grandson's head for one long moment… and slowly sat down, and his hands gripped the arms of his chair so hard that the wood cracked.
+
+Yuan's knees stopped bending.
+
+He did not know how he did it, and he did not try to know. He only felt it: under the crushing weight, his bones were learning that weight. The fiftieth breath was lighter than the tenth, the sixtieth lighter than the fiftieth, and his body, which had spent the whole of the wedding night adapting to a cold it should never have survived, was doing the same now with a realm it should never have been able to bear. The fifty-four sheaths in his body rang together, and the Sword Intent that had been with him since he was eleven rose straight up through his spine like a blade drawn from its scabbard.
+
+He straightened his knees.
+
+Then, with his weight sunk into the opening stance of the Five Returning Forms, the stance his father had left him, he took one step forward.
+
+*Crack!* The floor stone split beneath his foot, and every Elder in the hall drew in a breath. He took another step, and another, and the blood ran off his chin onto the stones, but his head stayed up, and in the depths of his eyes a red-gold light was burning.
+
+"Second Elder," he said, "I bowed to the Clan Master and to the tablets. You're neither."
+
+Then the sheath-mouths opened.
+
+Three points of light left his body at once, from his shoulder, his chest and his right palm. They were swords and yet not swords, each a thin edge of pale silver light no longer than a forearm, with a thread of dragon-fire red running along it, and they crossed the hall faster than any eye in it could follow and stopped, quivering, one at Xiao Bo's throat, one between his brows and one over his heart.
+
+The Second Elder's aura broke off as though it had been cut.
+
+He stood frozen in front of his chair with his arms half raised, while a single bead of blood swelled at his throat and slid down into his collar, and the sword at his brow was close enough that its light lit the sweat on his skin.
+
+In the whole hall, nobody breathed.
+
+A boy at the fourth level of the True Profound Realm, and a sixteen-year-old at that, had walked forward three steps under the full aura of a Spirit Profound Elder and put three swords to his throat, his brow and his heart. Every Elder there had cultivated for more than forty years, and none of them had ever seen or heard of such a thing in Floating Cloud City… not even in the stories about the Four Great Sects.
+
+The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed, and he thought, without wanting to, *the old Fifth spent twelve years raising a hawk… and it was a dragon.*
+
+"Sword Souls," the Fourth Elder whispered. "That's… that's Heavenly Sword Villa…"
+
+"It's mine," Yuan said. "The Villa only wants it."
+
+He looked at Xiao Bo across the length of the hall. "Second Elder, your grandson is alive because I chose it. In this city, nobody below the Fifth Elder can make me kneel, and today you've made very sure that the whole clan knows it."
+
+He closed his hand, and the three Sword Souls dimmed and vanished.
+
+"Enough!" Xiao Yunhai said, a moment too late, and loudly, as a Clan Master must. He looked at the cracked floor, at the blood on the Second Elder's collar, at the Fifth Elder's broken armrest… and then at the boy whom Heavenly Sword Villa would take in a month, while the Xiao Sect would arrive in a few days to judge whether this clan was worth its register.
+
+His decision took no longer than a breath.
+
+"Xiao Yang crouched under the bridal window of the Fifth Elder's house on the wedding night, and he poisoned the clan's horses," he said. "He was punished for it. This matter ends here. Second Brother, keep your grandson in his bed until our guests have gone, and let me hear no more of it."
+
+The First Elder nodded at once. "The Clan Master is wise."
+
+Xiao Bo stood there with his hand pressed to his throat, and looked around the hall at the Elders who would not meet his eyes, and understood.
+
+## After Your Hundred Years
+
+He could not touch the boy, so he turned on the old man.
+
+"Old Fifth," Xiao Bo said, and his voice was hoarse with hatred, "the Clan Master has spoken, and I've nothing more to say about my foolish grandson. But let me say this much about yours. For sixteen years, how many heavenly materials and earthly treasures has the clan poured into that crippled grandson of yours, for nothing? Elementary one at sixteen! And now the Xiao Sect is coming, and you'll still be dreaming of sending him to stand before them, I suppose? He's an embarrassment to our whole Xiao line!"
+
+Xiao Lie's face darkened. "Xiao Bo, you're going too far!"
+
+"Am I? Don't lean on the fact that nobody in this clan can beat you, old Fifth." Xiao Bo smiled thinly. "One day you'll be gone, and on that day, who will feed your cripple? The clan… the clan you are standing on right now!"
+
+The armrest under Xiao Lie's hand broke off entirely, and his aura went up, blazing.
+
+"Fifth Brother!" Xiao Yunhai rose from his seat. "Before the ancestors' tablets? Will you raise your hand in this hall?"
+
+"He won't need to," Yuan said.
+
+He wiped the blood from his lip with the back of his hand and smiled at Xiao Bo, cheerfully, the way he might have smiled at a friend across a wine table.
+
+"Second Elder, you're worried about who will feed Xiao Che after Grandfather's hundred years. That's very kind of you, so let me put your heart at ease. It'll be me." He let the smile thin slightly. "And by then I won't need to walk three steps to reach your throat."
+
+He bowed once more to the Clan Master and to the tablets.
+
+"As for the Xiao Sect, please don't worry about me either. I'm a Jiang, so their envoy won't be choosing me." He turned toward the door. "I already have a sect, Second Elder… unlike your grandson."
+
+He walked out of the hall, past the great pillar and down the steps into the morning sun, and behind him, nobody said a single word.
+
+## The Pomegranate Tree
+
+At that same moment, Xia Qingyue stood under the pomegranate tree in the centre of their courtyard with her arms raised and her eyes half closed, letting the Frozen Cloud Arts run slowly through her meridians.
+
+Through the open door behind her, on the chamber wall, Hengliu shivered.
+
+She opened her eyes. A thread of white light ran down the dark line along the sword's spine, and with it came a faint, sharp crackle, the sound of thunder heard from very far away. Then the light ran down the spine again, harder, and the sword knocked once against the wall, all on its own.
+
+Qingyue's heart tightened.
+
+She knew what that sword was to him. It was not a weapon hung on a wall; it was a part of him that he set down when he slept, joined to his body and his path, and it carried the thunder of every tribulation he had survived. If it was shaking like this, then somewhere in the Xiao Clan, at this very moment, someone was pressing on her husband very hard.
+
+She had taken a single step toward the gate when it opened.
+
+"Lady Xia."
+
+Xiao Yulong came in alone, in a pale blue robe, with his hair perfectly arranged and a gentle smile on his handsome face. He had seen her neck at breakfast. He had walked away with his steps perfectly even, and gone back to his own courtyard, and swept every cup off his table onto the floor… and then he had come straight here, the moment he knew that Jiang Yuan was standing in the Elders' hall.
+
+He saw her under the tree in the morning light, and for a moment he forgot entirely what he had meant to say.
+
+"Jiang Yuan is not here," Qingyue said.
+
+Her voice was cool and clear, and Yulong came back to himself. He bowed to her, smiling. "Then I'm unlucky… but to see Lady Xia from this close makes the trip worth it."
+
+She had been about to answer him politely. He was the Clan Master's son, after all, and he had bowed. Then she saw his eyes.
+
+There was desire in them, open and greedy, and something under the desire that was uglier still, which looked at her the way a man looks at a jade ornament on another man's shelf. She knew desire. Last night she had seen it in her husband's eyes, as hot as the fire in his blood, and she had welcomed every bit of it, because it had come asking and waited for her answer… and it had belonged to her as much as to him. What was in Xiao Yulong's eyes had never thought to ask anyone anything.
+
+Her fine brows drew together. "Jiang Yuan is not here," she said again, colder.
+
+"I've heard that Lady Xia reached the tenth level of the Elementary Profound Realm at sixteen." Yulong came a step nearer, his voice soft and warm. "Between the Elementary and the Nascent Profound lies a chasm that is very hard to cross without someone to show the way. I crossed it some years ago, and I'd be happy to share a few pointers… just a small exchange between us." He gathered Profound Strength into his hand and reached for her wrist.
+
+Qingyue lifted her hand and pushed, empty-palmed.
+
+She did not let out even a tenth of her strength, for if a disciple of the Elementary Profound Realm threw the Clan Master's son through a wall, the whole city would know by noon what she really was… so she let out only what an Elementary disciple of Frozen Cloud Asgard might plausibly have, and placed it exactly.
+
+It was more than enough.
+
+The palm struck Yulong in the stomach, and without even a sound he flew backward, turned over once in the air above the courtyard wall, and came down on the far side of it, head first, onto the stone path. When he raised his face from the stones, his two front teeth lay in the dust in front of him.
+
+The gate swung slowly on its hinges.
+
+Xia Qingyue looked at him through it, and her voice did not rise by a hair. "It seems that Young Master Xiao's pointers are not very good. Please leave."
+
+Behind her, on the chamber wall, Hengliu had gone still.
+
+She drew a long breath and let it out, and only then did she notice that her hand was shaking, and not because of Xiao Yulong.
+
+## Nothing to Do with Us
+
+Xiao Lie caught up with his grandson halfway across the outer court, and for a while the two of them walked side by side without saying anything.
+
+All around them, the Xiao Clan had changed overnight. The training yards that were usually half empty at this hour were full, and young men who never rose before noon were stripped to the waist and striking at posts, shouting so that the whole court could hear. In the shade of the corridor a disciple of eighteen was practising a bow and a speech to the empty air: "Honoured envoy, you are like a star in the dark…"
+
+"Look at them," Xiao Lie said, and laughed, and the laugh was a little too loud. "Every one of them thinks he's about to climb into the sky."
+
+"Grandfather."
+
+"It's a good thing, really. The Xiao Sect is as big as the heavens, and anyone from here who went there would be among the lowest of the low. How can that compare to living freely at the top of Floating Cloud City?" He was silent for a few steps. "Besides, it has nothing to do with us. You're a Jiang, and Che'er…"
+
+He did not finish.
+
+Yuan heard it in his voice all the same. There was not one person in the Xiao Clan who did not want to go to the Xiao Sect. Only Xiao Lie did not even dare to hope, because the grandson of his own blood had been stuck at the first level of the Elementary Profound Realm since he was seven and a half years old, and every Elder in that hall had just been reminded of it to his face.
+
+Yuan thought of last night: the black ring on the mountain, where something had poisoned the very earth and somebody had cleaned most of it away, and Che's blistered fingertips at breakfast, and the look in his brother's eyes when they had passed over the blood between his own fingers. *That was not the face of a boy who has stopped.*
+
+"Grandfather," he said, "Che isn't finished. Don't let an old dog like Xiao Bo tell you what's impossible."
+
+Xiao Lie looked at him sideways. Then he stopped walking, took hold of Yuan's wrist and turned it over, and his old face changed. "Your meridians are in chaos. Your fourth level…"
+
+"It's shaken," Yuan said. "It isn't broken."
+
+"You walked three steps under a Spirit Profound aura." Xiao Lie's grip tightened until it hurt. "Brat, do you know what you did to your body?"
+
+"I know," Yuan said. "It cost me the fifth level tonight… and maybe the next few nights too." He grinned, though his lips were still faintly red. "But the last ten breaths in there weighed less than the first ten, Grandfather. The next time somebody tries that, it'll weigh less again."
+
+Xiao Lie stared at him for a long time, and then he let go of his wrist and slapped him on the back of the head, not gently, and his eyes had gone red. "This old man's heart can't take you!"
+
+Shouting broke out by the inner gate. Two servants were half carrying the Clan Master's son toward the physician's hall, his pale blue robe covered in dust, one hand pressed over his bleeding mouth, and the servant at the back was telling everyone they passed, far too loudly, that Young Master Yulong had stumbled and fallen over a wall.
+
+Xiao Lie's mouth fell open, and Yuan looked at the dust on that pale blue robe… then at the direction it had come from… and burst out laughing so hard that his torn meridians stabbed him, and he laughed anyway.
+
+## The Thirty-Three
+
+She found the damage that night, the moment she laid her palm against his.
+
+"You let him do this to you," Qingyue said, and the lamp flame beside the bed bent away from the cold that came off her. "Your grandfather stood up for you, and you told him to sit down."
+
+"If Grandfather had stopped it, the whole clan would have learned that I need Grandfather." He lay back against the headboard, pale under the lamplight, with his Profound Energy seeping slowly through his torn meridians. "Now they've learned something else."
+
+"And it cost you the fifth level."
+
+"For a few nights." He opened one eye. "I heard you threw the Clan Master's son over a wall, wife."
+
+"He reached for my wrist." Her face did not change. "He wanted to give me pointers."
+
+"Two teeth." Yuan sighed with deep regret. "You were too gentle with him."
+
+"If I'd been less gentle, the whole city would know my realm by morning." She was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
+
+He looked at her, and his teasing faded a little. "Were you coming to the hall?"
+
+"I'd taken one step," she said, "when he opened the gate."
+
+Yuan said nothing for a while, and then he reached up and laid his hand against her cheek, and she let it stay there.
+
+"Then tonight let's do what I promised you," he said. "The fifth level can wait for me… but every morning in the hour of the tiger, the Frozen Cloud cold comes into your meridians and your hands and feet go numb, and that's not something I want to wait on."
+
+"You're injured."
+
+"Opening an entrance doesn't take force, it takes knowing where it is." He held out his hand. "And I know where every one of my fifty-four is, because I felt each of them open under a sword tribulation. Let me look at yours."
+
+She looked at him for a long moment. Then she sat down in front of him, crossed her legs, and laid both her hands in his.
+
+He closed his eyes and sent a single thread of perception into her, as fine as a hair and with no force behind it at all, and her body opened before him like a map drawn in frost.
+
+Twenty-one entrances shone in her, cool and bright, scattered through her body like stars over a winter field, and around them the great channels of her meridians ran clear and cold with the Frozen Cloud Arts. Between them lay the other thirty-three, dark and sealed, the ice of her own art gathered thick around each one. He went slowly from one to the next and counted them, and learned the shape and the depth and the cold of each, and found the places where her channels turned and narrowed and where a careless current would do harm… and laid every one of them down in his memory, one beside another, until he could have drawn the whole of her by heart.
+
+It took a long time. The lamp burned low, and outside the window the frost crept again over the flagstones of the courtyard.
+
+"Thirty-three," he said at last, and his voice was very quiet. "All of them are there, and none of them are broken. They've only been waiting."
+
+"Waiting for what?"
+
+"For someone who knew how to ask them."
+
+He took the first silver needle from the cloth beside him and set it, light as a breath, at the inside of her left wrist, over the channel that led to the nearest of the dark points. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it learn her, the way his own body had learned her cold through the whole of the wedding night, and the thread cooled, and changed, and flowed along her channel beside the Frozen Cloud current instead of against it… until it reached the first sealed entrance, and touched it, and stayed there.
+
+Qingyue drew in a breath.
+
+Something deep in her body, which had been closed since the day she was born, stirred under his touch, the way ice stirs on a river at the first breath of spring, and his hand tightened around hers.
+
+"Does it hurt?"
+
+"No," she said. "Go on."
+
+Outside, the night was still deep, and the hour of the tiger was still far away. Thirty-two dark points waited in her, and he would not reach the last of them tonight, or tomorrow, but the first was no longer quite dark… and so, very slowly, one thread at a time, with her hands in his and the lamp burning down between them, he went on.
+
+## Footer
+### State
+- Yuan realm: True Profound 4, shaken (meridians torn under the Second Elder's Spirit Profound 1 aura; the fifth level delayed some nights)
+- Entrances open: 54 (held; all three Sword Souls released once and recalled)
+- Sword Tribulations: 3 (held)
+- Sword Souls: 3 (held; first shown on the page)
+- Hengliu: on the chamber wall; shivered with thunder along its spine while he was pressed (O052)
+- Virgin Seed: intact (O022)
+- Qingyue realm: True Profound 10, hidden (S-07); 21 entrances open, 33 mapped, the first touched (O019, day 2)
+- Location: Yuan and Qingyue's chamber in the Fifth Elder's courtyard, the night of the second day
+- Wounds: Yuan: torn meridians, frost scars reopened in both forearms, nosebleed · Qingyue: palms scalded (healing) · Xiao Che: bitten and blistered fingers, scraped palm · Xiao Bo: a cut at the throat · Xiao Yulong: two front teeth out
+### Butterflies shown
+- B1 C016/W-05 -> canon's Ch.14 letter: the donghua's Heaven-Startling Bell calls the Elders; Yulong takes the summons himself (Chapter 05) because he wants to see the bride
+- B2 O045/S-08 -> the donghua's Second Elder ("who else but Yulong") now has a grandson with a broken foot to raise in the hall; Yuan walks in uninvited and states the window and the croton before the Elders
+- B3 O054/O046–O049 -> Xiao Bo presses a Spirit Profound 1 aura on a True Profound 4 boy; Yuan bleeds and his knees bend, then his body learns the weight, he walks three steps, and three Sword Souls stop at the Elder's throat, brow and heart (POWER_SYSTEM §6.1, §6.5; CHARACTER_STATS §6)
+- B4 POWER_SYSTEM §6.4 -> the clan sides with strength and backing: Xiao Yunhai closes the matter in Yuan's favour, with the Xiao Sect coming and the Villa behind the boy; the First Elder's hawk becomes a dragon
+- B5 W-05 -> the donghua's "wasted treasures" and "after you're gone the clan feeds him" barbs, aimed at Xiao Lie after Xiao Bo loses; Yuan answers: "It'll be me"; "I already have a sect"
+- B6 D04/W-50 -> canon's Ch.15 wine probe (Che's lie about the bridal night) is dead: the mark already told Yulong at breakfast; his cup-sweeping rage moves offstage, before he goes to Qingyue
+- B7 O052 -> Hengliu shivers with thunder while its master is pressed; Qingyue knows, and is a step from the gate when Yulong opens it
+- B8 S-07 -> canon's palm and two front teeth stand; the donghua's throw over the wall stands; Qingyue holds her strength to an Elementary disciple's because her realm is hidden
+- B9 O019 -> the treatment begins on day 2: he maps the 33 and touches the first with a needle and one adapted thread of Scarlet Flame
+### Wires
+SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: Yuan's shaken fourth level (the fifth delayed); his body learning a Spirit Profound aura (results only, TALENT §8); the Sword Souls seen by the whole Elder council ("that's Heavenly Sword Villa"), so the clan now fears him and the news will reach the city; Xiao Bo cut and shamed, the branch a blood enemy twice over; Xiao Yunhai's ruling, which holds only while Yuan is strong; Yulong toothless and humiliated by Qingyue, his jealousy deeper; Yulong may wonder at an Elementary palm; Xiao Lie's disappointment about Che and the Xiao Sect; "Che isn't finished"; the Xiao Sect party within days (Kuangyun, Chapter 07); the 33 entrances (days 3–4); the cold in the hour of the tiger
+### Panels
+- S1 · focal: Xiao Yunhai · source: Ch.14 (the knock, the eagle seal, Xiao Bieli, "the clouds and the mud"); donghua ep.3 04:40 (the Heaven-Startling Bell, W-05); AU (Yulong takes the summons, Chapter 05)
+- S2 · focal: Jiang Yuan · source: Ch.15 (Xiao Zheng's dying wish, the Sect Master's youngest son, the earthworm and the golden dragon); donghua ep.3 05:05–06:30 (the register; "who else but Yulong"; "your Xiao Yang is also outstanding"); AU O045, S-08
+- S3 · focal: Jiang Yuan · source: AU O054, O045, O046–O049; canon Ch.20, 26, 29 for how aura acts (canon/study/POWER_SYSTEM.md)
+- S4 · focal: Jiang Yuan · source: Ch.15 (Xiao Che's veins and the clan's contempt; Xiao Lie's hidden disappointment); donghua ep.3 05:50–07:20 (the "wasted treasures" barb, "欺人太甚", "before the ancestors", "don't rely on no one beating you", W-05)
+- S5 · focal: Xia Qingyue · source: Ch.16 (the pomegranate tree, the obscene eyes, the pointers, the palm, two front teeth); manhua ch.10 ("Xiao Che isn't here, please return later", the frozen hand, the smack, "isn't very good at one vs ones, please leave", W-04); donghua ep.3 08:00–09:20 (the chasm speech, thrown over the wall, "fell", W-05); AU O052
+- S6 · focal: Jiang Yuan · source: Ch.15 (Xiao Lie: "it has nothing to do with us", his hidden disappointment, the clan's fever); manhua ch.9 last pages (the disciples training and rehearsing flattery) and ch.10 ("no wonder those guys are training hard", W-04); donghua ep.3 09:00 ("I fell")
+- S7 · focal: Jiang Yuan · source: AU O019, MARRIAGE §4 (day 2); donghua ep.2 18:10–21:30 for the canon hour-of-the-tiger cold (W-05)
+SPECTATOR TEST: PASS — Yuan walks uninvited into the Elders' hall, tells the council why he broke a clan son's foot, refuses to kneel under a Spirit Profound Elder's aura, walks three steps through it bleeding and puts three swords of light at the Elder's throat, brow and heart; the Clan Master rules for him; Qingyue throws the Clan Master's son over a wall; that night Yuan maps his wife's thirty-three closed entrances and begins opening the first
+PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Two teeth. You were too gentle with him"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan would learn he needs it); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; the last ten breaths weighed less than the first, stronger than yesterday); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson")
+COST TEST: PASS — Yuan's unstable fourth level is torn and the fifth delayed; his scars reopen and he bleeds before the council; Xiao Lie's armrest and pride break; Xiao Bo is cut and shamed, and his branch's hatred doubles; the whole council has seen the Sword Souls, so his strength is now known and feared; Yulong loses two teeth and gains a deeper grudge; Qingyue nearly shows her realm and her hand shakes afterward

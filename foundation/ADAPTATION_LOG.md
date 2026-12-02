@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 06 (drafted 2026-12-02, W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -50,6 +50,14 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Adaptation material:** manhua ch.3–4 and donghua ep.1 (recap; P-005) per `canon/SCENE_COVERAGE_003.md`; the zhengtu and Yuanba's lift adopted under O029.
 - **HOLD E04, Frozen Cloud (Chu Yueli):** named in Qingyue's panel (the month); on stage at Ch.31.
 - **HOLD E06, Xiao Sect (Kuangyun):** still not due in Ch.4–6; first pressure in Chapter 04 onward (Ch.14).
+
+## Holds and payments — Chapter 06 (draft, 2026-12-02)
+
+- **Paid:** Chapter 05's "Xiao Bo will shout in the hall"; O019 day 2 (the 33 mapped, the first touched).
+- **Kept as canon:** the letter, Xiao Bieli and Xiao Zheng's will (Ch.14–15); Yulong's pointers, the palm and the two teeth (Ch.16).
+- **Dead (D04, W-50):** canon Ch.15's wine probe and Che's lie about the bridal night; the mark already told Yulong.
+- **Adaptation material:** manhua ch.9–10 viewed panel by panel; donghua ep.3 watched in full (`canon/SCENE_COVERAGE_006.md`).
+- **HOLD E06, Xiao Sect (Kuangyun):** the party is within days; Kuangyun arrives in Chapter 07 (Ch.16–17).
 
 ## Holds and payments — Chapter 05 (draft, 2026-12-01)
 

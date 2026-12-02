@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 06 (drafted 2026-12-02, W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -57,6 +57,14 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** he admits she chose; he will attack the promise itself.
+
+## What Chapter 06 moved (draft, 2026-12-02)
+
+- **Yuan and Xiao Bo:** open war in front of the council; the Elder pressed him to kneel and took a cut at the throat. The branch's hatred doubles; Xiao Bo now fears him.
+- **Yuan and the Elders:** they have seen the Sword Souls; the First Elder's "hawk" became a dragon in his own thought; the Clan Master rules for strength and backing.
+- **Yuan and Xiao Lie:** "Sit down" in the hall, obeyed; "Che isn't finished"; the old man's slap and red eyes.
+- **Qingyue and Xiao Yulong:** disgust; one held palm, two teeth, over the wall. His jealousy deepens.
+- **Yuan and Qingyue:** she felt Hengliu's thunder and was a step from going to him; he begins the treatment on day 2 with her hands in his.
 
 ## What Chapter 05 moved (draft, 2026-12-01)
 

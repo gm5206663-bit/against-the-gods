@@ -2,11 +2,15 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 05 (drafted 2026-12-01, W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 06 (drafted 2026-12-02, W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 05 — breakfast on the first morning)
+## Current checkpoint (end of Chapter 06 — the night of the second day)
+
+**Chapter 06 moved (supersedes the rows below where they differ):** Yuan: True 4 shaken (meridians torn under Xiao Bo's Spirit 1 aura; the fifth delayed); his three Sword Souls seen by the whole Elder council; in their chamber at night, mapping Qingyue's 33 entrances (the first touched). Qingyue: threw Yulong over the wall with a held palm (two front teeth); felt Hengliu's thunder. Xiao Lie: humiliated by the "wasted treasures" barb, defended by Yuan; hides his disappointment about Che and the Sect. Xiao Bo (Spirit 1, O054): cut at the throat, shamed, overruled by the Clan Master. Yulong: toothless, at the physician's. Xiao Clan: the letter read (Xiao Zheng's will; the Sect Master's youngest son leads the party, within days); the young disciples training and rehearsing flattery.
+
+### Rows as of Chapter 05 (breakfast on the first morning)
 
 | Entity | Location | State | Source |
 |---|---|---|---|

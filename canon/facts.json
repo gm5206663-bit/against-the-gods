@@ -1015,6 +1015,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-69); see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
    "note": "Supersedes O020's 'formal junior sword disciple' and VILLA's 'not an heir of Ling Yuefeng'. Gu Yunting still finds and tests him (O020) and teaches on the Master's behalf. Knowledge: S-13."
+  },
+  {
+   "id": "O054",
+   "claim": "Second Elder Xiao Bo is at the first level of the Spirit Profound Realm: below the Fifth Elder (Spirit 10, the city's strongest, C030) and above every young man of the clan.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/CHARACTER_STATS.md",
+   "ruling": "Sara design 2026-12-02 (W-71), OPEN-18; canon does not state the Elders' realms through Ch.38",
+   "witness": "W-01",
+   "note": "Revisable if a later canon chapter states the Second Elder's realm. Used in Chapter 06 (the hall): seven levels and a realm boundary above Yuan's True Profound 4."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

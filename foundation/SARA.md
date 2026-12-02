@@ -210,6 +210,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — fifty-fifth pass: the hall
+
+- **The author (W-71):** "Next chapter." Chapter 06 drafted from canon Ch.14–16, manhua ch.9–10 and donghua ep.3: Xiao Bo's pressure in the Elders' hall, the three Sword Souls, the "wasted treasures" barb answered, Yulong over the wall, the first of Qingyue's thirty-three entrances. O054, `canon/SCENE_COVERAGE_006.md`. Lesson L47.
+
 ### 2026-12-02 — fifty-fourth pass: watched
 
 - **The author (W-70)** accepted the Chapter 01–02 cadence revision; both re-accepted. Donghua episodes 1–3 watched in full (`canon/study/DONGHUA_S1_EP01-03.md`); P-005 paid; the Yulong-name variant withdrawn.

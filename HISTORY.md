@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-02 — Chapter 06 drafted: the hall and the first of the thirty-three (Sara, fifty-fifth pass)
+
+- **The author (W-71):** "Next chapter."
+- **Read and viewed for it:** canon Ch.14–16 in full; manhua ch.9 (last pages) and ch.10 page by page; donghua ep.3 from `canon/study/DONGHUA_S1_EP01-03.md` (watched in full in W-70).
+- **`chapters/Chapter_06.md` (draft, ~4.7k words), "The Weight of a Realm":** the eagle seal and the donghua's bell; the letter read in the Elders' hall; Xiao Bo raises his grandson's foot and presses a Spirit Profound 1 aura on Yuan to make him kneel; Yuan bleeds, his body learns the weight, he walks three steps and puts his three Sword Souls (first on the page) at the Elder's throat, brow and heart; the Clan Master rules for strength; the donghua's "wasted treasures" barb answered ("It'll be me"); Qingyue feels Hengliu's thunder and throws Yulong over the wall; Xiao Lie's hidden disappointment; that night the 33 entrances mapped and the first touched (O019, day 2). Cost: his fourth level torn, the fifth delayed.
+- **New:** O054 (WORKING: Xiao Bo at Spirit 1; canon unstated); `canon/SCENE_COVERAGE_006.md` (beats 90–110); a CHARACTER_STATS row for Xiao Bo; sync markers refreshed in STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS and ADAPTATION_LOG.
+- **Removed as dead (D04, W-50):** canon Ch.15's wine probe and Che's lie; Lingxi's blanket shame (Ch.16).
+- **My mistake:** the first footer draft carried backslash-escaped quotes into the Markdown; caught on re-read before the gates.
+- **Lesson:** L47.
+
 ## 2026-12-02 — Chapters 01–02 cadence accepted; the donghua watched (Sara, fifty-fourth pass)
 
 - **The author (W-70):** "Okay" to the Chapter 01–02 rhythm revision, and "Try" to the unwatched donghua.
