@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-01 — Request for sexual acts short of intercourse declined (Sara, forty-fourth pass)
+
+- **The author (W-53):** asked that Yuan do sexual acts with Qingyue short of intercourse, as canon does.
+- **Declined:** in this project Yuan and Qingyue are sixteen. Sara writes no sexual acts involving anyone under eighteen. The canon precedent doesn't change that. The romance, the possessiveness, the kiss and the mark stay as written. Nothing was drafted.
+
 ## 2026-12-01 — Whole-project review: the foundations put on the page (Sara, forty-third pass)
 
 - **The author (W-52):** check everything and understand; improve what can be improved, on my own initiative.
