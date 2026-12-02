@@ -1,0 +1,133 @@
+# Full audit tracker (W-85, W-86): every file, every word
+
+The author: "check everything completely every single file, things, words." This file persists across turns so the audit cannot be forgotten when working memory is condensed. Each turn reads the next files in order, fixes what it finds, and marks them here. Never mark a file done without reading it in full.
+
+## What each file is checked against
+1. The author's words W-23…latest (`Sara/AUTHOR_WORDS.md`), as one list.
+2. Naturalness (L51, L54): is every canon line still true in this story; who would naturally be there; customs of the day.
+3. Backing (L53, POWER_MAP §3b): nobody sensible targets the Villa's disciple.
+4. Yuan's personality and voice law (OC), Qing Lian (O059), private habits (O060), never-list.
+5. Canon style (W-43, W-55): clear, readable, supernatural texture, no modern words; no forced peace or balance (W-44, W-64).
+6. Facts and records agree with each other (facts.json, cards, foundation, footers).
+7. Che: not engaged or married (W-29, W-78). Both 16: intimacy affectionate and non-explicit (O022).
+8. Sources: novel, manhua and donghua for the span (W-64, W-70).
+
+## Order
+chapters → characters → foundation → canon → root files → Sara → tools
+
+## Files (words · status)
+| File | Words | Status |
+|---|---|---|
+| chapters/ACCEPTED.json | 34 | pending |
+| chapters/Chapter_01.md | 4960 | **done** (W-86): "the only grandson of the Fifth Elder" corrected to "the grandson… who carried the Xiao name" (Yuan is the second grandson of the house; my choice per W-35); rest consistent |
+| chapters/Chapter_02.md | 5850 | **done** (W-86): consistent (Yulong targets Che, not the Villa's boy; the Villa named; Che promised to no one) |
+| chapters/Chapter_03.md | 6165 | pending |
+| chapters/Chapter_04.md | 6349 | pending |
+| chapters/Chapter_05.md | 6590 | pending |
+| chapters/Chapter_06.md | 7252 | pending |
+| chapters/Chapter_07.md | 7428 | pending |
+| characters/CHU_YUELI.md | 416 | pending |
+| characters/JIANG_YANCHENG.md | 550 | pending |
+| characters/MINOR_CAST.md | 745 | pending |
+| characters/README.md | 638 | pending |
+| characters/SHEN_FAMILY.md | 528 | pending |
+| characters/SHEN_RUYAN.md | 456 | pending |
+| characters/SITU_HOUSE.md | 692 | pending |
+| characters/SITU_XUAN.md | 1834 | pending |
+| characters/VILLA.md | 1270 | pending |
+| characters/XIAO_CHE.md | 984 | pending |
+| characters/XIAO_KUANGYUN.md | 368 | pending |
+| characters/XIAO_LIE.md | 654 | pending |
+| characters/XIAO_LINGXI.md | 835 | pending |
+| characters/XIAO_YULONG.md | 551 | pending |
+| characters/XIA_HONGYI.md | 428 | pending |
+| characters/XIA_QINGYUE.md | 1554 | pending |
+| characters/XIA_YUANBA.md | 315 | pending |
+| foundation/ADAPTATION_LOG.md | 1756 | pending |
+| foundation/ADAPTATION_MODULE.md | 311 | pending |
+| foundation/ARC_01.md | 990 | pending |
+| foundation/BUTTERFLY_EFFECTS.md | 1720 | pending |
+| foundation/CAST.md | 1111 | pending |
+| foundation/CHARACTER_STATS.md | 2522 | pending |
+| foundation/FAMILY_HISTORY.md | 1083 | pending |
+| foundation/FATE.md | 1033 | pending |
+| foundation/FOUNDATION.md | 813 | pending |
+| foundation/KNOWLEDGE.md | 1310 | pending |
+| foundation/MARRIAGE.md | 2229 | pending |
+| foundation/NATURAL_TALENTS.md | 1954 | pending |
+| foundation/OC.md | 2834 | pending |
+| foundation/OPENING_MATRIX.md | 1265 | pending |
+| foundation/POWER_MAP.md | 1907 | pending |
+| foundation/RELATIONSHIPS.md | 1931 | pending |
+| foundation/ROMANCE.md | 1062 | pending |
+| foundation/SARA.md | 4036 | pending |
+| foundation/SWORD_PATH.md | 1575 | pending |
+| foundation/TALENT.md | 3176 | pending |
+| foundation/TECHNIQUES.md | 1986 | pending |
+| foundation/TIMELINE.md | 1195 | pending |
+| foundation/WORLD_STATE.md | 1582 | pending |
+| canon/RESEARCH.md | 1659 | pending |
+| canon/SCENE_COVERAGE_001.md | 1492 | pending |
+| canon/SCENE_COVERAGE_002.md | 1263 | pending |
+| canon/SCENE_COVERAGE_003.md | 1160 | pending |
+| canon/SCENE_COVERAGE_004.md | 1300 | pending |
+| canon/SCENE_COVERAGE_005.md | 1439 | pending |
+| canon/SCENE_COVERAGE_006.md | 1305 | pending |
+| canon/SCENE_COVERAGE_007.md | 2280 | pending |
+| canon/SOURCE_ARCHIVE.md | 904 | pending |
+| canon/facts.json | 10499 | pending |
+| canon/study/BODIES.md | 1018 | pending |
+| canon/study/DONGHUA_S1_EP01-03.md | 1540 | pending |
+| canon/study/DRAGONS.md | 1313 | pending |
+| canon/study/DUAL_CULTIVATION.md | 1039 | pending |
+| canon/study/HEAVENLY_SWORD_VILLA.md | 1278 | pending |
+| canon/study/POWER_SYSTEM.md | 1510 | pending |
+| canon/study/TRIALS.md | 1395 | pending |
+| canon/study/XIA_QINGYUE_LIFE.md | 1211 | pending |
+| CANON.md | 1656 | pending |
+| HISTORY.md | 10867 | pending |
+| LESSONS.md | 9515 | pending |
+| OPEN.md | 1787 | pending |
+| PROBLEMS.md | 482 | pending |
+| README.md | 1474 | pending |
+| REVISION_2026-12-01_CH01-02_CONTINUITY.md | 220 | pending |
+| REVISION_2026-12-01_CH01-02_W46.md | 531 | pending |
+| REVISION_2026-12-02_CH01-02_W66_CADENCE.md | 321 | pending |
+| RULES.md | 2014 | pending |
+| STATUS.md | 867 | pending |
+| STORY.md | 1775 | pending |
+| WRITING.md | 2747 | pending |
+| Sara/QUICK-REFERENCE.md | 874 | pending |
+| Sara/README.md | 659 | pending |
+| Sara/UNDERSTANDING.md | 663 | pending |
+| Sara/docs/03_the_growth_ledger.md | 582 | pending |
+| Sara/drafts/AUDIT_W85.md | 386 | pending |
+| Sara/drafts/CH05_CARRY.md | 925 | pending |
+| Sara/study/novel/READING_CH01-06.md | 1933 | pending |
+| tools/_common.py | 670 | pending |
+| tools/accept.py | 196 | pending |
+| tools/brief.py | 760 | pending |
+| tools/check.py | 848 | pending |
+| tools/check_sara.py | 444 | pending |
+| tools/coherence_check.py | 851 | pending |
+| tools/config.json | 1201 | pending |
+| tools/coverage_check.py | 611 | pending |
+| tools/divergence_engine.py | 601 | pending |
+| tools/ensemble_brief.py | 668 | pending |
+| tools/floors.json | 6 | pending |
+| tools/index_chapters.py | 82 | pending |
+| tools/knowledge_check.py | 659 | pending |
+| tools/label_gate.py | 621 | pending |
+| tools/lint_prose.py | 1359 | pending |
+| tools/pov_check.py | 758 | pending |
+| tools/presence_audit.py | 711 | pending |
+| tools/private_history.py | 253 | pending |
+| tools/publish_check.py | 527 | pending |
+| tools/run_all.py | 227 | pending |
+| tools/seal.py | 241 | pending |
+| tools/selftest.py | 3039 | pending |
+| tools/state.py | 376 | pending |
+| tools/sync_audit.py | 345 | pending |
+| tools/technique_ledger.py | 576 | pending |
+| tools/voice_check.py | 301 | pending |
+| tools/world_tick.py | 409 | pending |

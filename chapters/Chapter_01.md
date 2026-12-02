@@ -48,7 +48,7 @@ She was in such a hurry that she never noticed how strange he looked, and the do
 
 The moment it shut, Yun Che sat back up and took his head in both hands.
 
-Floating Cloud City, in the far east of the Blue Wind Empire, one of the Seven Empires of the Profound Sky Continent; the Xiao Clan; the only grandson of the Fifth Elder, Xiao Lie… Xiao Che, sixteen this year.
+Floating Cloud City, in the far east of the Blue Wind Empire, one of the Seven Empires of the Profound Sky Continent; the Xiao Clan; the grandson of the Fifth Elder, Xiao Lie, the one who carried the Xiao name… Xiao Che, sixteen this year.
 
 That was who he was.
 
