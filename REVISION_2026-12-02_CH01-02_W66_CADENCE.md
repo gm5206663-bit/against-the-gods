@@ -1,0 +1,22 @@
+# Revision proposal — Chapters 01 and 02: canon sentence cadence (W-66)
+
+**Owns: the proposal to rejoin the clipped narration of the accepted `chapters/Chapter_01.md` and `chapters/Chapter_02.md` into canon-length sentences.**
+
+**Status:** proposed, awaiting author. The accepted chapters are **not** changed; their hashes in `chapters/ACCEPTED.json` stand. The proposed full texts are in Sara's private drafts (`Sara/drafts/Chapter_01_W66.md`, `Sara/drafts/Chapter_02_W66.md`, not committed because `Sara/` is git-ignored).
+**Author's words (W-66):** offered "rework Ch.04/05 cadence now, and prepare a Ch.01–02 revision for approval", he answered: "Okay".
+**On his word:** the two drafts are copied over the chapters and re-accepted with `tools/accept.py`. Until then nothing moves.
+
+## What changes
+
+| Measure | Chapter 01 | Chapter 02 | Canon (novel Ch.4–13) |
+|---|---|---|---|
+| Words per sentence | 9.67 → 14.21 | 9.74 → 13.62 | 11.5–17.9, median ~15 |
+| Sentences | 414 → 287 | 485 → 352 | — |
+| Words | 4004 → 4079 | 4725 → 4796 | 4–5k rule |
+| Ellipses per 1000 | ~2.2 → 6.4 | ~4 → 6.0 | ~7 |
+
+**Method (the same as Chapters 04–05, W-66):** clipped runs of narration are joined into compound sentences with commas, semicolons, colons and "and / but / then / so / for / while"; split dialogue clauses are joined; a few full stops become ellipses or exclamations where canon would use them (Che's waking thoughts, Lingxi's chatter, Situ's flattery, Yulong's anger).
+
+## What does not change
+
+Every scene title, beat, panel holder and line of meaning; every canon line of Xiao Che and Lingxi; the Xia gate exchange; Xiao Lie at the mirror; the mule and the public stable challenge; the Sword Intent at the wine-shop step; Yulong's slap and "a living one is a handle". Knowledge (S-08) and every Butterfly into Chapters 03–05 stand as checked in `REVISION_2026-12-01_CH01-02_W46.md`.

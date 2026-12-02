@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-02 — Canon cadence for Chapters 04–05; Chapters 01–02 proposed (Sara, fiftieth pass)
+
+- **The author (W-66):** "Okay", to reworking the Chapter 04–05 cadence now and preparing a Chapter 01–02 revision for his approval.
+- **My mistake, found in W-65:** the W-55 and W-64 line edits put the canon idiom back but let clipped narration creep in again: Chapters 04–05 measured ~10 words a sentence against a canon range of 11.5–17.9, and four dialogue lines had been glued to the next speaker's line.
+- **Chapter 04 (draft):** 10.06 → 14.36 words a sentence, 4997 words. **Chapter 05 (draft):** 10.23 → 13.99, 4996 words. Joined, not rewritten: every beat, line of meaning and power moment stands. All four broken dialogue joins fixed.
+- **Chapters 01–02 (accepted, untouched):** full proposed texts at 14.21 and 13.62 in Sara's drafts; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md` awaits his word.
+- **Lesson:** L42.
+
 ## 2026-12-01 — Understand, then organise: the read-first system (Sara, forty-ninth pass)
 
 - **The author (W-65):** "Sara understand everything properly. Don't forget about organised systematic synergic and clear and clean and others."

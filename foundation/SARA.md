@@ -200,3 +200,8 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-01 — thirtieth to thirty-second passes: battle power, and the archive again
 
 - **The author** asked for Yuan's battle power, doubted the answer, then asked Sara to understand every single thing. The archive held his protocol (38 §9, 29 §9, 40). `CHARACTER_STATS.md` §5 rebuilt on it; VERDICT gate; Ch.03–04 canon and knowledge fixes; L32–L33.
+
+### 2026-12-02 — fiftieth pass: canon cadence
+
+- **The author (W-66):** "Okay." Chapters 04–05 rejoined into canon-length sentences (14.4 and 14.0 words a sentence, from ~10), four glued dialogue lines fixed, both inside 4–5k. Chapters 01–02 stay accepted and untouched; the proposed texts (14.2 and 13.6) wait for his word in `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`. Lesson L42.
+- **Ledger gap, my fault:** this public ledger skipped passes 33–49; `HISTORY.md` holds them in full. From now on, one entry per session here as well.
