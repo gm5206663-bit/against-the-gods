@@ -210,6 +210,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — fifty-ninth pass: the hand that reached
+
+- **The author (W-76, W-77):** a combat assessment given in the reply; then "Yuan cuts Yulong if he knows he tried to touch his wife, without a second thought." Asked what and when: the hand plus his cultivation, in Chapter 07. O058; Chapter 06's night now has Qingyue keep the reach to herself; Chapter 07 written (canon Ch.17–24); B-28; L50.
+
 ### 2026-12-02 — fifty-eighth pass: the room bends, he stands
 
 - **The author (W-75):** a Spirit 1 aura cannot do that to Yuan, and the Innate Sword Heart (his counterpart to her Heart of Snow Glazed Glass) was missing from the hall. Chapter 06's hall rewritten; O057; POWER_SYSTEM §6.1 now measures "stronger" in fact; L49.

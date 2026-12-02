@@ -1,0 +1,66 @@
+# SCENE COVERAGE — Chapter 07 (canon Ch.17 – Ch.24)
+
+**Owns: the source-ordered inventory for one chapter's canon span.**
+
+> Filled 2026-12-02 (W-74, W-77). Sources: Ch.17–24 in the English translation (W-01), read in full for this chapter; manhua ch.11–14, viewed page by page (W-04); donghua ep.4 from the official iQIYI YouTube channel: the English subtitle track read in full and frames at 10:12 and 11:30 viewed (W-05). The beat notes are Sara's own words. Beat numbers continue from `canon/SCENE_COVERAGE_006.md`.
+
+---
+
+## CANON BASE
+
+`CANON BASE: Ch.17 · Ch.18 · Ch.19 · Ch.20 · Ch.21 · Ch.22 · Ch.23 · Ch.24`
+
+**Why the span stops at the end of Ch.24.** Ch.24 ends at three in the morning with Xiao Lie stopping Lingxi's theft. Ch.25 opens on the morning of the assembly, where the Xiao Sect chooses, which opens Chapter 08 (day 4, O055).
+
+## Source inventory
+
+| Beat (canon order) | Type | Source | Status | Notes |
+|---|---|---|---|---|
+| 111. Yulong picks himself up; both hands reach for her arm; the second blow; he spins seven or eight times | altered | Ch.17 | read | Chapter 06 used the single palm and the wall (donghua; S-07 held her strength, D04); the ruined face is carried here as swelling and the gap (S1) |
+| 112. Yulong lies at the infirmary ("I fell training"); Xiao Gu counts the teeth; Che overhears | altered | Ch.17 | read | Chapter 06 S6 gave the servants' "fell over a wall"; Che's overhearing is dead (Yuan is the husband, D04) |
+| 113. Qingyue: "Xiao Yulong came over"; Che asks her real level | removed | Ch.17 | read | Yuan knows her realm (S-07). In this AU she tells Yuan only that "he talked too much" and keeps the reach to herself (Chapter 06, O058) |
+| 114. Che names her symptoms: the cold at three in the morning, numb hands and feet, the late period | removed | Ch.17 | read | Yuan learned them before the wedding and on night 1 (MARRIAGE §4; Chapter 06's "hour of the tiger") |
+| 115. "A doctor of miracles"; her disbelief | removed | Ch.17 | read | D08: Yuan works by his own means, not as a doctor |
+| 116. The Frozen Cloud flaw: a third of a normal lifespan at the same realm | removed | Ch.18 | read | Che's knowledge, not Yuan's; held for Che (Azure Cloud memory) |
+| 117. The first needles in her hands; the scarlet sunflower juice; the cold drawn out | altered | Ch.18 | read | Yuan's silver needles and one adapted thread of Scarlet Flame (Chapter 06, O019); the result shown in S2 (warm hands at the hour of the tiger) |
+| 118. The meridians spasm and close under the cold; her profound energy flows freely after | altered | Ch.18–19 | read | Carried as the cold "finding the paths flooded with her own clear current" (S5; D08, O019) |
+| 119. The pill that speeds cultivation; "you wouldn't agree" | removed | Ch.19 | read | Che's Azure Cloud medicine; not Yuan's method |
+| 120. Che's master, the medical saint | removed | Ch.19 | read | Che's own history; offstage |
+| 121. Her back; the 54 needles; Che drained to collapse | altered | Ch.19–20 | read | Yuan opens her sealed entrances by perception and flame (O019); fourteen tonight, sweat on his jaw (S5) |
+| 122. "Now do you believe me?"; "three reasons"; seven treatments at three in the morning | removed | Ch.20 | read | She loves him and chose him (O034); there is nothing to prove. The schedule is O055 (all 54 by night 4) |
+| 123. The clan trains under the Sect's shadow; Che the most leisurely man in the clan | retained | Ch.20 | read | S1 opening line ("while the whole clan shouted in its training yards") |
+| 124. Xiao Lie at Xiao Ying's grave: the dream of the Xiao Sect "sixteen years too late"; "not your real child", the son they died for | retained | Ch.20 | read | S1; Xiao Lie also speaks of Yancheng's boy in the hall (AU) |
+| 125. The snapped twig; Yulong's lie; Xiao Lie's peak Spirit Profound aura on him; "you are the most likely to be selected" | retained | Ch.20 | read | S1. Spirit 10 on Nascent 3 is the honest aura case (POWER_SYSTEM §6–7) |
+| 126. Yulong alone: "if this is true, this would be really interesting" | retained | Ch.20 | read | S1 ("Not his real child…") |
+| 127. Habit and "Qingyue my wife"; the second treatment; she lets him sleep on the bed | altered | Ch.21 | read | Dead with D04: they share the bed from the wedding night (S2 opening) |
+| 128. Che in the Pearl; the girl floating in it; the pendant | removed | Ch.21 | read | Che's own (S-06); offstage |
+| 129. The chicken soup; Lingxi's sourness ("she made it for you"); the warning to stay out of the Sect's way | altered | Ch.21 | read | S2: the soup is for Yuan; Lingxi, who saw the reach from the lane, says it at breakfast and Yuan goes to the gate (O058) |
+| 130. The water-blue phoenix dress, the sapphire pin, the pearl earrings | retained | Ch.22 | read | S2 ("Keep the soup warm, wife") and S4 (Kuangyun's sight of her) |
+| 131. "The Xiao Sect arrives this afternoon… Xiao Kuangyun… avoid him" | moved | Ch.22 | read | Moved to S5 as her report after she has seen him ("he is like his name") |
+| 132. The city's fear; Yunhai moves out of his courtyard; "one hundred percent confident" in Yulong | retained | Ch.22 | read | S3 opening |
+| 133. The clan waits at the gate from ten in the morning to five in the afternoon | retained | Ch.22 | read | S3 (the gate at ten), S4 (five o'clock); manhua ch.13–14 "we've waited five hours" |
+| 134. — | — | — | — | **Not canon: the gate.** Yuan cuts off Yulong's right hand and bursts the arm's meridians before the Clan Master and Elders; Yunhai's palm stopped by Xiao Lie's aura; "let them judge" (O058, B-28) |
+| 135. Kuangyun, Moshan (no realm Yunhai can sense), the two eagles; Situ Nan; Yuwen Ba's jade box; the gifts taken | retained | Ch.22 | read | S4 from Yulong's eyes |
+| 136. "The trash our Sect expelled"; "assemble everyone tomorrow morning" | retained | Ch.22–23 | read | S4 |
+| 137. Xiao Ba's Profound Opening Powder; "restores damaged profound veins"; Xiao Lie's flinch | retained | Ch.23 | read | S4 |
+| 138. Yulong offered as guide; the Heavenly Fragrant House | altered | Ch.23 | read | Yulong insists on standing at the gate with his sling; Kuangyun asks about the hand ("a man cut it off because I reached for his wife"; O058, B-28) |
+| 139. Kuangyun sees Qingyue; "married to trash"; Moshan forbids snatching wives; the whispered methods; Lingxi named; "stay at my side"; the kowtow | altered | Ch.23 | read | S4 (D04, O058): Yuan is "an outsider the Fifth Elder took in"; Moshan adds "you have just seen what that costs in this city"; the methods stay unheard (canon withholds them); the kowtow is one-handed |
+| 140. Xiao Lie's disappointment in Kuangyun; Lingxi told of the Powder; "we must get it" | altered | Ch.24 | read | Folded into S4 (Xiao Lie's flinch) and S6 (Lingxi's plea): the evening is spent on the gate's aftermath (O058) and for length (W-34) |
+| 141. "He is like his name"; the four sons; "did he see you?"; "your master is nearby?"; the icicle transmitter | retained | Ch.24 | read | S5; Yuan knows Chu Yueli is near from the frozen cup (Chapter 05) |
+| 142. "Come sleep on the bed"; "no forbidden things" | removed | Ch.24 | read | Dead with D04/O034; replaced by "tell me the same day" and the fourteen entrances |
+| 143. Three in the morning: Lingxi in black; Xiao Lie at her gate; "who will take care of Che'er?"; the black clothes taken | retained | Ch.24 | read | S6, with Lingxi's guilt (AU) |
+
+**Not canon (ours):** Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge"; "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
+
+## Adaptation inventory
+
+| Adaptation | Span | Status | Used | Notes |
+|---|---|---|---|---|
+| manhua | ch.11–14 (= novel Ch.17–24) | viewed | adopted: "we've waited five hours" (S4's seven-hour wait kept to the novel); Yulong at "the third layer"; the needle count ("the 30th… 24 more") read and not used (D08) | fetched 2026-12-02 for W-74 |
+| donghua | ep.4 (= novel Ch.24–36, compressed) | viewed | adopted: Xiao Lie's "I was worried Lingxi would do something stupid… I kept my eyes on her all night" (10:04–10:30, the Ch.24 gate; frame 10:12 shows Lingxi creeping out at night) for S6; the grave words as Yulong repeats them (11:26) checked against S1; Moshan drawn white-haired and bearded beside Kuangyun in gold (frame 11:30) | English subtitle track read in full 2026-12-02; frames 10:12 and 11:30 viewed. Most of the episode (the Powder frame, the parentage, the certificate, Chu Yueli) belongs to Chapter 08+ and is held there; variants refused: Xiao Lie as 三长老 (novel: Fifth Elder, C030), "18 years" (novel: sixteen) |
+
+## Authored (ours)
+
+- The reach kept and told, the cut, the cultivation scattered: **O058** (USER, W-77); butterfly **B-28**.
+- The aura cases: **O057**, POWER_SYSTEM §6–7 (Xiao Lie's Spirit 10 over Yulong and over the Clan Master; nobody below him presses Yuan).
+- Fourteen entrances on night 3: **O019**, **O055** (USER).

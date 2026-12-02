@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 06 (drafted 2026-12-02, W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 07 (drafted 2026-12-02, W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -50,6 +50,14 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Adaptation material:** manhua ch.3–4 and donghua ep.1 (recap; P-005) per `canon/SCENE_COVERAGE_003.md`; the zhengtu and Yuanba's lift adopted under O029.
 - **HOLD E04, Frozen Cloud (Chu Yueli):** named in Qingyue's panel (the month); on stage at Ch.31.
 - **HOLD E06, Xiao Sect (Kuangyun):** still not due in Ch.4–6; first pressure in Chapter 04 onward (Ch.14).
+
+## Holds and payments — Chapter 07 (draft, 2026-12-02)
+
+- **Paid:** O058 (the author's W-77: the hand and the cultivation, in Chapter 07); D08 (fourteen more entrances by Yuan's own means; canon's needles and "three reasons" removed); D04 (canon's "come sleep on the bed" dead).
+- **Kept as canon:** the grave and Yulong overhearing (Ch.20, Che's secret, D01 kept with Xiao Lie); the Sect's arrival at five, Moshan, the Powder, Kuangyun's sight of Qingyue, Moshan's warning, the whispered methods and the kowtow (Ch.22–23); "like his name" and the transmitter, Lingxi in black (Ch.24).
+- **New butterfly:** B-28 (Yulong crippled from day 3; canon's Ch.34 dantian stab must be re-caused).
+- **Adaptation material:** manhua ch.11–14 viewed; donghua ep.4's English subtitle track read in full and two frames viewed (it runs ahead, through Ch.25–36; held for Chapter 08) (`canon/SCENE_COVERAGE_007.md`).
+- **HOLD E06, Xiao Sect (Kuangyun):** on stage; the assembly and the parentage reveal open Chapter 08.
 
 ## Holds and payments — Chapter 06 (draft, 2026-12-02)
 

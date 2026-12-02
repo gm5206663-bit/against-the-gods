@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-02 — The hand that reached (Sara, fifty-ninth pass)
+
+- **The author (W-76):** "tell me his combat power level according to everything" — answered in the reply as an ability table (who he beats, by realm band, with the canon yardsticks Ch.164, 207, 215); not yet written into CHARACTER_STATS (awaiting his word, which the 38 §9 protocol requires before a single scale is recorded).
+- **The author (W-77):** "Yuan cuts Yulong if he knows he tried to touch his wife, without a second thought." Asked through the question panel; chosen: the hand plus his cultivation, and in Chapter 07 (Qingyue keeps it that night). **O058** (USER).
+- **Chapter 06:** the night exchange rewritten so Qingyue says only that he talked too much and keeps the reach to herself (she knows what he would do the day before the Sect arrives); "two teeth, you were too gentle" removed; the footer's PERSONALITY line and ALIVE wire updated.
+- **Chapter 07 written (W-74 resumed):** canon Ch.17–24, ~4.7k words. The grave (day 2) and Yulong overhearing under Xiao Lie's aura; Lingxi tells at breakfast; the gate: the hand and the arm's meridians, Yunhai stopped by Xiao Lie's aura, "let them judge"; the Sect at five (Moshan, the Powder, Qingyue seen, the methods, the one-handed kowtow); "like his name", the transmitter, "the same day", fourteen entrances; Lingxi in black and Moshan on the roof. `canon/SCENE_COVERAGE_007.md` (beats 111–143) and its CANON.md row.
+- **Records:** facts O058; BUTTERFLY B-28; STATUS, STORY; Yulong's card; lesson **L50**.
+
 ## 2026-12-02 — The room bends; he stands (Sara, fifty-eighth pass)
 
 - **The author (W-75), sent while Chapter 07 was being prepared:** "I check his body and one thing is missing that I designed… like Heart of Snow Glazed Glass, he had also", quoting Chapter 06's hall: "Are you serious? Just a first level of the Spirit Profound Realm do this? … this serious mistake, I repeatedly said to you."

@@ -278,11 +278,15 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "And now they know that nobody in this clan below Grandfather can make me kneel, and that the Villa is behind me." He opened one eye. "I heard you threw the Clan Master's son over a wall, wife."
 
-"He reached for my wrist." Her face did not change. "He wanted to give me pointers."
+"He came looking for you." Her face did not change. "He talked too much, so I asked him to leave."
 
-"Two teeth." Yuan sighed with deep regret. "You were too gentle with him."
+"Two teeth for talking too much?" Yuan laughed. "Wife, remind me never to talk too much."
 
-"If I'd been less gentle, the whole city would know my realm by morning." She was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
+"If I'd asked him any harder, the whole city would know my realm by morning."
+
+She did not tell him about the hand that had come for her wrist with Profound Strength gathered in it. The Xiao Sect would arrive tomorrow, and that morning Hengliu had shaken on the wall with thunder along its spine because one old man had tried to make its master kneel… she knew exactly what he would do to a man who had reached for his wife, and how many people would have to answer for it afterward.
+
+She was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
 
 He looked at her, and his teasing faded a little. "Were you coming to the hall?"
 
@@ -344,7 +348,7 @@ Outside, the night was still deep, and the hour of the tiger was still far away.
 - B8 S-07 -> canon's palm and two front teeth stand; the donghua's throw over the wall stands; Qingyue holds her strength to an Elementary disciple's because her realm is hidden
 - B9 O019 -> the treatment begins on day 2: he maps the 33 and touches the first with a needle and one adapted thread of Scarlet Flame
 ### Wires
-SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council saw a Spirit Profound Elder's full aura fail to move him (the clan recomputes him above every Elder but Xiao Lie); the Sword Souls seen by the whole Elder council ("that's Heavenly Sword Villa"), so the clan now fears him and the news will reach the city; Xiao Bo cut and shamed, the branch a blood enemy twice over; Xiao Yunhai's ruling, which holds only while Yuan is strong; Yulong toothless and humiliated by Qingyue, his jealousy deeper; Yulong may wonder at an Elementary palm; Xiao Lie's disappointment about Che and the Xiao Sect; "Che isn't finished"; the Xiao Sect party within days (Kuangyun, Chapter 07); the 33 entrances (days 3–4); the cold in the hour of the tiger
+SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council saw a Spirit Profound Elder's full aura fail to move him (the clan recomputes him above every Elder but Xiao Lie); the Sword Souls seen by the whole Elder council ("that's Heavenly Sword Villa"), so the clan now fears him and the news will reach the city; Xiao Bo cut and shamed, the branch a blood enemy twice over; Xiao Yunhai's ruling, which holds only while Yuan is strong; Yulong toothless and humiliated by Qingyue, his jealousy deeper; Yulong may wonder at an Elementary palm; Qingyue keeps the reach for her wrist from Yuan (W-77: when he learns it, he cuts, Chapter 07); Xiao Lie's disappointment about Che and the Xiao Sect; "Che isn't finished"; the Xiao Sect party within days (Kuangyun, Chapter 07); the 33 entrances (days 3–4); the cold in the hour of the tiger
 ### Panels
 - S1 · focal: Xiao Yunhai · source: Ch.14 (the knock, the eagle seal, Xiao Bieli, "the clouds and the mud"); donghua ep.3 04:40 (the Heaven-Startling Bell, W-05); AU (Yulong takes the summons, Chapter 05)
 - S2 · focal: Jiang Yuan · source: Ch.15 (Xiao Zheng's dying wish, the Sect Master's youngest son, the earthworm and the golden dragon); donghua ep.3 05:05–06:30 (the register; "who else but Yulong"; "your Xiao Yang is also outstanding"); AU O045, S-08
@@ -354,5 +358,5 @@ SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council s
 - S6 · focal: Jiang Yuan · source: Ch.15 (Xiao Lie: "it has nothing to do with us", his hidden disappointment, the clan's fever); manhua ch.9 last pages (the disciples training and rehearsing flattery) and ch.10 ("no wonder those guys are training hard", W-04); donghua ep.3 09:00 ("I fell")
 - S7 · focal: Jiang Yuan · source: AU O019, MARRIAGE §4 (day 2); donghua ep.2 18:10–21:30 for the canon hour-of-the-tiger cold (W-05)
 SPECTATOR TEST: PASS — Yuan walks uninvited into the Elders' hall, tells the council why he broke a clan son's foot, stands in a Spirit Profound Elder's full aura without bending while the Elders go pale, walks three unhurried steps through it and puts three swords of light at the Elder's throat, brow and heart; the Clan Master rules for him; Qingyue throws the Clan Master's son over a wall; that night Yuan maps his wife's thirty-three closed entrances and begins opening the first
-PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Two teeth. You were too gentle with him"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson")
+PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Wife, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson")
 COST TEST: PASS — the price falls outward and on his secrets: the whole council has seen the three Sword Souls, so his strength and the Villa behind him are now known, feared and on their way to the city and the Xiao Sect's ears; Xiao Bo is cut and shamed before every Elder, and his branch's hatred doubles; Xiao Lie's armrest breaks; Yulong loses two teeth and gains a deeper grudge; Qingyue nearly shows her realm and her hand shakes afterward; Yuan spends the night of his breakthrough on her thirty-three instead of settling his own fourth level

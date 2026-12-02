@@ -1079,6 +1079,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-75: 'Are you serious?, just a first level of the Spirit Profound Realm do this?… i repeatedly said to you'; earlier W-38, W-40, W-64 'yuan spritual pressure was enough', W-68 'almost invincible at same realm'); see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
    "note": "Chapter 06's hall rewritten W-75: the aura cracks the floor around him and pales the Elders; it does not move him. Withdraws 'True 4 shaken / meridians torn / the fifth delayed' everywhere."
+  },
+  {
+   "id": "O058",
+   "claim": "When Yuan learns that a man has reached for his wife, he answers at once and without a second thought. Xiao Yulong reached for Qingyue's wrist with Profound Strength gathered in his hand (canon Ch.16; Chapter 06). Qingyue kept it from Yuan on night 2; he learns it on day 3 (Chapter 07) and immediately cuts off Yulong's right hand and bursts the meridians of that arm, so Yulong's Nascent Profound cultivation scatters: he is crippled. Joking about it ('two teeth, you were too gentle') is out of character.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "characters/XIAO_YULONG.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-77: 'yuan cut Yu long's if he know he try to touch his wife without second thought'; question panel: 'The hand, plus his cultivation', 'he does it in Ch.07'); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-01",
+   "note": "Chapter 06 night 2: Qingyue says only that he talked too much; Chapter 07: Lingxi, who saw it from the lane, tells it at breakfast; the cut is at the clan gate before the Clan Master and Elders. Butterfly B-28 (Yulong crippled from day 3)."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

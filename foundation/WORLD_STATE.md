@@ -2,11 +2,15 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 06 (drafted 2026-12-02, W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 07 (drafted 2026-12-02, W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 06 — the night of the second day)
+## Current checkpoint (end of Chapter 07 — three in the morning, day 4)
+
+**Chapter 07 moved (supersedes everything below where they differ):** Yuan: True 4, steady; in their chamber, 15 of Qingyue's 33 sealed entrances opened (18 left for night 4, O055); he knows Yulong reached for her and has crippled him (O058); the Clan Master has asked the Xiao Sect to judge him at the morning assembly. Qingyue: has seen Kuangyun and been seen; has signalled Chu Yueli on the icicle transmitter, so her master is coming close. Xiao Yulong: right hand gone, arm meridians burst, Nascent cultivation scattered; sworn to Kuangyun with two whispered methods (Qingyue, Lingxi); knows Che is not Xiao Ying's son (the grave, day 2). Xiao Yunhai: holds the Profound Opening Powder on his body and sits by his son with murder in his eyes. Xiao Sect party (Kuangyun, Xiao Moshan, Xiao Ba, Xiao Jiu): lodged in the Clan Master's great courtyard; assembly at morning; Moshan, realm undetectable even to Xiao Lie, has watched Yuan's window from the roof. Xiao Lie: raised his aura over the Clan Master at the gate; stopped Lingxi's theft at three and keeps her black clothes. Lingxi: guilt for telling Yuan.
+
+### End of Chapter 06 — the night of the second day
 
 **Chapter 06 moved (supersedes the rows below where they differ):** Yuan: True 4, steady (Xiao Bo's full Spirit 1 aura did not move him, O039, O057); his three Sword Souls seen by the whole Elder council; in their chamber at night, mapping Qingyue's 33 entrances (the first touched). Qingyue: threw Yulong over the wall with a held palm (two front teeth); felt Hengliu's thunder. Xiao Lie: humiliated by the "wasted treasures" barb, defended by Yuan; hides his disappointment about Che and the Sect. Xiao Bo (Spirit 1, O054): cut at the throat, shamed, overruled by the Clan Master. Yulong: toothless, at the physician's. Xiao Clan: the letter read (Xiao Zheng's will; the Sect Master's youngest son leads the party, within days); the young disciples training and rehearsing flattery.
 

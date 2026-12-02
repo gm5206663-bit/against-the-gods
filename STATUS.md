@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 06 (drafted 2026-12-02, W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
+<!-- SYNC: Chapter 07 (drafted 2026-12-02, W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
 
 ---
 
@@ -15,7 +15,7 @@
 | Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
 | canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–02 accepted; 03–06 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); 03–06 drafted (canon Ch.4–16), awaiting the author |
+| chapters/ | **Chapters 01–02 accepted; 03–07 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); 03–07 drafted (canon Ch.4–24), awaiting the author |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -29,20 +29,21 @@
 | 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-02 (Sara, W-43, W-44 costs, W-66 canon cadence 14.4; ~5.0k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
 | 05 | Still Tonight | **draft** | Ch.9 (second half)–13: Yulong's order, the Pearl, the grass and the red-haired girl, Lingxi on the hill; Yuan's dawn: the robe, the stable, the mark at breakfast | 2026-12-02 (Sara, W-51, W-64 stable, W-66 canon cadence 14.0; ~5.0k words) |
 | 06 | The Weight of a Realm | **draft** | Ch.14–16: the eagle seal and the bell, the Xiao Sect letter in the Elders' hall, Xiao Bo's pressure and the Sword Souls, the "wasted treasures" barb, Yulong thrown over the wall, the first of the thirty-three | 2026-12-02 (Sara, W-71; ~4.7k words; manhua ch.9–10 and donghua ep.3 used) |
+| 07 | The Hand That Reached | **draft** | Ch.17–24: the grave and "not your real child", the chicken soup, Yulong's hand at the gate (O058), the Xiao Sect at five in the afternoon, Moshan, the Powder, the whispered methods and the kowtow, "like his name", fourteen entrances, Lingxi in black and Moshan on the roof | 2026-12-02 (Sara, W-74, W-77; ~4.7k words; manhua ch.11–14) |
 
 ## Current state
 
-Mirrors `python3 tools/state.py --current` (Chapter 06 footer).
+Mirrors `python3 tools/state.py --current` (Chapter 07 footer).
 
-- Yuan realm: True Profound 4, steady (the Second Elder's full Spirit Profound 1 aura found nothing to press: body, blood and sheaths bore its weight, and the Innate Sword Heart gave its fear nothing to hold, O039, O057); True 5 on night 4 (O055)
-- Entrances open: 54 (held; all three Sword Souls released once and recalled)
+- Yuan realm: True Profound 4, steady (O057); True 5 on night 4 (O055)
+- Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; first shown on the page)
-- Hengliu: on the chamber wall; shivered with thunder along its spine while he was pressed (O052)
+- Sword Souls: 3 (held; not drawn: the cut at the gate was a bare sword-finger, Body as the Blade)
+- Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
-- Qingyue realm: True Profound 10, hidden (S-07); 21 entrances open, 33 mapped, the first touched (O019, day 2)
-- Location: Yuan and Qingyue's chamber in the Fifth Elder's courtyard, the night of the second day
-- Wounds: Yuan: frost scars on both forearms (from the wedding night, knitting) · Qingyue: palms scalded (healing) · Xiao Che: bitten and blistered fingers, scraped palm · Xiao Bo: a cut at the throat · Xiao Yulong: two front teeth out
+- Qingyue realm: True Profound 10, hidden (S-07); 21 entrances open at birth plus 15 of the 33 opened (36 open), 18 remain for night 4 (O019, O055); the hour-of-the-tiger cold no longer reaches her hands
+- Location: Yuan and Qingyue's chamber in the Fifth Elder's courtyard, the night of the third day; Xiao Lie at Lingxi's gate at three in the morning
+- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the meridians of the right arm burst, his Nascent Profound cultivation scattered (crippled, O058), two front teeth out · Xiao Bo: a cut at the throat (bandaged)
 
 ## Open threads (pointer)
 

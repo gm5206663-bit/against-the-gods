@@ -18,6 +18,7 @@
 | After the poison fails he waits: a living brother is a handle on Yuan | the Chapter 01 change of plan | Chapter 01 |
 | In Ch.31 he cannot use Xiao Ying's rescue; he attacks the old Jiang–Xia promise instead: a promise made over infants, a dead father, an adopted son, a sect path that "forbids" marriage | the canon argument no longer works | WORKING (archive 34 §5) |
 | His aim in Ch.31 is to make Qingyue renounce the document so Kuangyun can press his suit | he serves Kuangyun to rise | WORKING (archive 34 §5) |
+| **Crippled on day 3 (Chapter 07):** Yuan takes off his right hand at the clan gate and bursts the arm's meridians, so his Nascent cultivation scatters. He meets the Sect with an empty sleeve, binds himself to Kuangyun, and kowtows with one hand. Everything after (Ch.30 reveal, Ch.31 argument, Ch.32–33 frame) is a cripple's scheme; canon's Ch.34 dantian stab has lost its target (B-28) | he reached for Qingyue's wrist (canon Ch.16); Yuan learns it on day 3 | USER (O058, W-77) |
 
 ## 3 · What they know
 
