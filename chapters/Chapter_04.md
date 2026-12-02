@@ -462,6 +462,8 @@ Yuan's eyes narrowed, and a red-gold light flickered in their depths, and then, 
 - B10 O017/MARRIAGE §2 -> True 3 → 4 at dawn in the first paired circulation, after a first clash that bloodies them both: his blood attacks, she holds the cycle, he empties his own meridians and lets her cold cut until his body learns it (archive 39 §4 reached, not given; W-44); her frost spreads into the yard and records the watcher's footprints
 ### Wires
 SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past the Second Elder's courtyard toward the Clan Head's (S-08: Yuan's suspicion of Xiao Yang now has evidence, and it points past him); Xiao Yang's blistered fingers and Yuan's promise to find out; the burned cousin and the side branches; the Second Elder's branch as open enemy; Che's vow, now shared (B-10); Yulong's orders and Che's three things (carried to Chapter 05); the month and the Villa in a month; Chu Yueli's belief that ice and fire cannot share a channel; the 54 entrances (Chapter 05, O019); the promise to wait · RESTED: Situ Xuan; Yuanba (at the far table); the Shen faction
+### Discoveries
+- S-07 Jiang Yuan -> he asks, and Qingyue tells him in the bridal chamber: the tenth level of the True Profound Realm
 ### Panels
 - S1 · focal: Jiang Yuan · source: Ch.7; manhua ch.5 (the ice crystal, the floor mist, the wedlock cup, W-04); manhua ch.12 (her palm's blue glow, "fzzz", W-04); AU O040, O034, O022
 - S2 · focal: Xia Qingyue · source: Ch.7–8; manhua ch.5 (the mist at the window, W-04); AU O037

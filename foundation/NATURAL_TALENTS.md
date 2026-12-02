@@ -2,7 +2,7 @@
 
 **Owns: Yuan's natural talents — what each one is, where it comes from, where it stands now, how it grows — and every natural talent the Adaptation Talent creates.**
 
-Holder: Jiang Yuan · Checkpoint: the wedding morning, age sixteen (Chapter 01)
+Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07); §2 "At sixteen" describes the wedding morning unless a chapter is cited
 
 Basis: the author's rulings (facts.json O004, O005, O009, O013, O014, O016, O017, O019, O022–O024); the novel's realm ladder (C006). Points marked *approved* are Sara's designs the author approved on 2026-12-01.
 
@@ -32,7 +32,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 ### 2.1 Cultivation talent
 
 - **Source:** Profound Veins of exceptional quality; 54 Profound Entrances.
-- **At sixteen:** all 54 entrances permanently open (O009). He reached True Profound at thirteen. True Profound 3 on the wedding morning, a full realm above Xiao Yulong (O030). True Profound 6 by the month's end (O017).
+- **At sixteen:** all 54 entrances permanently open (O009). He reached True Profound at thirteen. True Profound 3 on the wedding morning, a full realm above Xiao Yulong (O030). True Profound 4 on the wedding night (Chapter 04), True 5 on night 4, True 6 later under the Villa (O017 as superseded by O055).
 - **In a scene:** Profound Strength that is dense and steady for his realm; breakthroughs that come early and clean. Elders who test him see it at once.
 - **Stronger than another's 54 (USER, O047):** the sheaths, the True Dragon blood (canon C037: dragon blood expands and toughens the veins) and the Talent make his 54 carry more, flow faster and recover quicker than any other 54-open cultivator of his realm.
 - **Grows into:** faster realm breakthroughs at every stage; Profound Strength that stays denser than others of the same realm.
@@ -119,8 +119,8 @@ When Yuan does something again and again with genuine desire, the Adaptation Tal
 
 | Repeated experience | Natural talent it can become | When |
 |---|---|---|
-| Opening and purifying Qingyue's 54 entrances over many mornings (O019) | perceiving and treating Profound Veins | first month |
-| Paired circulation with Qingyue (O017, O022) | harmony in dual cultivation; ease with ice-natured energy | first month onward |
+| Opening and purifying Qingyue's 33 sealed entrances on nights 2–4 (O019, O061) | perceiving and treating Profound Veins | begun (Chapters 06–07) |
+| Paired circulation with Qingyue (O017, O022) | harmony in dual cultivation; ease with ice-natured energy | from the wedding night onward |
 | Physical intimacy with Qingyue, again and again | a natural talent in intimacy | after adulthood (O022) |
 | Facing the same fighting style many times | reading that style | whenever it happens |
 | Working with the smith on Hengliu (O014, O016) | forging | if he keeps at it |
@@ -129,7 +129,8 @@ When Yuan does something again and again with genuine desire, the Adaptation Tal
 
 | Natural talent | From | Stage (§3.1) | First seen | Latest change |
 |---|---|---|---|---|
-| Harmony in paired circulation (ice beside fire) | created by the Adaptation Talent from contact with Qingyue's cold: seven, thirteen, the wedding sedan, the first paired circulation (WORKING, OPEN-18) | 1 · Practice | Chapter 03 (the sedan: heat and cold lie side by side without fighting) | Chapter 04: a whole night of paired circulation; her current refined into his own and returned; True 3 → 4 |
+| Harmony in paired circulation (ice beside fire) | created by the Adaptation Talent from contact with Qingyue's cold: seven, thirteen, the wedding sedan, the first paired circulation (WORKING, OPEN-18) | 1 · Practice | Chapter 03 (the sedan: heat and cold lie side by side without fighting) | Chapter 04: a whole night of paired circulation; her current refined into his own and returned; True 3 → 4. Chapters 06–07: the Scarlet Flame thread takes on her cold and runs beside her current "without asking the way" |
+| Perceiving and treating Profound Veins | created by the Adaptation Talent from opening her entrances (O019, O061) | 1 · Practice | Chapter 06 (the map of all 54 and the first opening) | Chapter 07: fourteen in one night, each needle set at the right depth without searching; he stops before a fifteenth would tear her channels |
 
 ---
 
@@ -139,7 +140,7 @@ The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rise
 
 | Talent | Tier 1 (now) | Tier 2 | Tier 3 | Tier 4 |
 |---|---|---|---|---|
-| Cultivation | 54 entrances open; True 3 | Spirit–Sky | Emperor–Sovereign | Divine realms |
+| Cultivation | 54 entrances open; True 3 → 4 (True 5 on night 4) | Spirit–Sky | Emperor–Sovereign | Divine realms |
 | Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
 | Metal and Space | both active: Metal in the edge, Space in distance and position (O033) | both deepen with use | Both at Intent | Both at law |
 | Weapon resonance | all weapons answer; Hengliu used | many blades | command of many blades | weapons answer his will |

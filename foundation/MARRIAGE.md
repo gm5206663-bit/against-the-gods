@@ -1,6 +1,6 @@
 # MARRIAGE — Yuan and Qingyue
 
-**Owns: the love before the wedding, the choice, the wedding night, the four distinctions between affection and cultivation, the 54-entrance treatment, the first month's progression, and the long-distance marriage after it.**
+**Owns: the love before the wedding, the choice, the wedding night, the four distinctions between affection and cultivation, the 54-entrance treatment, the four days' progression (O055), and the long-distance marriage after it.**
 
 Qingyue herself is in `characters/XIA_QINGYUE.md`; the promise in `FAMILY_HISTORY.md` §3; the Will's side in `FATE.md`. Source: archive v1.7 files 09, 21, 25, 26, 37, 39; the author's W-31 ruling (O034). Superseded in those files: the fixed Dragon King / Dragon Emperor stages (W-28, O032).
 
@@ -25,6 +25,11 @@ They love each other before the marriage. Qingyue chose it because she wanted it
 **On the wedding morning the city sees** a genius marrying a genius: envy, calculation, gossip about two cold beauties. Not pity (O031).
 
 **The cold hand (Ch.4–6).** In canon the groom takes the bride's cold hand at the ceremony. Here it is the hand that eased his pain when he was a child, and both of them know it. His own hands are warm (dragon yang, O038); she notices, as she always has.
+
+## 1b · Their private ways (USER, O059, O060)
+
+- **Qing Lian (青莲).** His name for her, to her face and in his own address to her (W-80). To others she is "my wife" or "Qingyue"; the narration says Qingyue.
+- **Alone.** He breathes in the scent of her neck when the door is shut and sleeps with his arms around her (W-81); she lets him ("You're doing it again"). Never in front of others.
 
 ## 2 · The wedding night (USER, O022)
 
@@ -99,9 +104,9 @@ She stays with him four days (the author, W-72). Day 1 is the wedding; she leave
 | day 1 · wedding | True 3 | True 10 (presents Elementary 10) |
 | night 1 | **True 4** (first paired circulation) | settling |
 | day 2 · the letter (Chapter 06) | True 4; the Second Elder's full Spirit 1 aura does not move him (O039, O057) | the 33 mapped; the first touched at night |
-| day 3 · the Xiao Sect arrives | True 4, consolidating toward the fifth level | the 33 opened, a few at a time |
-| day 4 · the gathering (canon Ch.25–36) | stands with Xiao Lie and Xiao Che | last openings before dawn: **all 54**, Heavenly God's Spiritual Veins |
-| night 4 · the last night | **True 5** through the 54, the blood, the sword body and the paired session | learning the new circulation |
+| day 3 · the cut at the gate, the bride's return, the Xiao Sect arrives (Chapter 07) | True 4, consolidating toward the fifth level | hands wake warm; fourteen more open at night (fifteen of 33) |
+| day 4 · the gathering (canon Ch.25–36) | stands with Xiao Lie and Xiao Che | eighteen still sealed |
+| night 4 · the last night | the last eighteen and the purifying of the 21; then **True 5** through the 54, the blood, the sword body and the paired session | before the dawn of day 5: **all 54**, Heavenly God's Spiritual Veins; learning the new circulation |
 | day 5 · afternoon | leaves with her and Ling Wugou; the parting comes on the road (O056) | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |
 
 Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes in his first weeks under the Villa (date open). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.

@@ -18,18 +18,19 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 4 | The Wedding Procession | the road; Yuanba; Xia Hongyi | Yuan receives his bride; Yuanba's hug lands on Yuan | re-caused | 03 | read |
 | 5 | The Wedding Ceremony | coronet, cold hand, three bows, barbs | her hand is cold to the room, not to him; barbs come from envy | re-caused | 03 | read |
 | 6 | Peerless Beauty | the city stares; bridal chamber; her reading of him | genius marries genius; her reading is of a man she already knows | re-caused | 03 | read |
-| 7 | Frozen Cloud Asgard | her sect identity | she stays a disciple; abstinence, not a ban on marriage | kept | 04 | outline |
-| 8 | The Wedding Night | the newlyweds' night | Yuan and Qingyue; non-explicit; first paired circulation; True 4 (MARRIAGE §2) | re-caused | 04 | outline |
+| 7 | Frozen Cloud Asgard | her sect identity | she stays a disciple; abstinence, not a ban on marriage | kept | 04 | read |
+| 8 | The Wedding Night | the newlyweds' night | Yuan and Qingyue; non-explicit; first paired circulation; True 4 (MARRIAGE §2) | re-caused | 04 | read |
 | 9–13 | the night after the wedding: the Pearl, the Star Concealing Grass, Jasmine, Lingxi on the hill | Yun Che's household and his secret | Yun Che's own; Yuan finds the hill at dawn and covers them with his robe; Qingyue's blanket is dead | kept | 05 | read |
-| 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy | kept | 06 | outline |
-| 15 | Xiao Yulong's Probing | Yulong probes | his probing grows from the failed poison, not a lost bride | re-caused | 06 | outline |
-| 16 | Young Master Xiao, Looking for Death | Kuangyun's conduct | threat kept; Yuan not omnipresent | kept | 06 | outline |
-| 17–21 | medicine; acupuncture; entrances | Yun Che treats Qingyue | **Yuan** treats her on days 2–4 (O019, O055); Yun Che's medicine shown elsewhere | re-caused | 06 | outline |
-| 22–29 | the Sect party; pressure on the clan | the clan bends to its guests | rebuilt around the brothers; Yuan's Villa standing junior | kept | 07 | outline |
+| 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy; Xiao Bo presses Yuan in the hall and meets the Sword Souls (W-85: stays) | kept + new | 06 | read |
+| 15 | Xiao Yulong's Probing | Yulong probes with wine and the bridal night | dead (D04, W-50): the mark already told him | removed | 06 | read |
+| 16 | Young Master Xiao, Looking for Death | Yulong's "pointers", the palm, the two teeth | kept: Yuan is in the hall; Qingyue answers for herself and throws him over the wall | kept | 06 | read |
+| 17–21 | the infirmary; the cold; the needles; the grave | Yun Che treats Qingyue; Yulong overhears at Xiao Ying's grave | **Yuan** treats her on nights 2–4 by his own method and his mother's needles (O019, O055, O061, O062); Che is at the infirmary for himself; the grave kept | re-caused | 06–07 | read |
+| 22–24 | the Sect party; the Powder; Lingxi in black | the clan bends to its guests | kept; Yulong crippled at the gate that morning (O058); Moshan refuses to judge the Villa's disciple and forbids Kuangyun Yuan's wife (W-84, D14) | kept + new | 07 | read |
+| 25–29 | the assembly; the Sect chooses | the clan bends to its guests | to read before Chapter 08; the Villa's weight over Yuan, the clan's law over everyone else (W-84) | kept | 08 | outline |
 | 30 | (title to read) | Yulong exposes Che's parentage; Yunhai expels him | kept; Yuan's birth was never hidden; Lingxi's turn (XIAO_LINGXI §3) | kept + new | 08 | outline |
-| 31 | Frozen Cloud's Seven Fairies | the marriage argument; Kuangyun's grab for the document; Chu Yueli | the Xiao Ying argument is dead; Yulong attacks the Jiang promise; Qingyue claims it herself | re-caused | 09 | outline |
+| 31 | Frozen Cloud's Seven Fairies | the marriage argument; Kuangyun's grab for the document; Chu Yueli | not replayed as canon (W-84, D14): the Sect will not touch Yuan's wife; Chu Yueli comes down for her own cause (to decide when the span is read, L51) | re-caused | 08–09 | outline |
 | 32 | The Ice Fairy Deterrent | Chu's rule; the Powder frame-up; Reflection Gorge | kept; Yuan ready, Xiao Lie holds him back | kept | 09 | outline |
-| 33–34 | Star Concealed; Yulong's dantian | Yun Che's pill and his stab | his, for family, not for a lost bride; Yuan seeks evidence | re-caused | 10 | outline |
+| 33–34 | Star Concealed; Yulong's dantian | Yun Che's pill and his stab | Yulong already crippled (D15); Che's answer for the porridge re-caused; his act alone | re-caused | 10 | outline |
 | 35–36 | Birth Secret; My Name's Yun Che | Xiao Ying and the infant exchange | unchanged; separate from Yuan's history | kept | 10 | outline |
 | 37 | Heavenly God's Spiritual Veins | 21 natural; all 54 open | Yuan opened them | re-caused | 11 | outline |
 | 38 | Peerless Sage | Chu Yueli asks who did it; Yuanba's 9; the departure | Qingyue protects Yuan's identity; leaves on day 5, four days after the wedding (O055) | re-caused | 11 | outline |

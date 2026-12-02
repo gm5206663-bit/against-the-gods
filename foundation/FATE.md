@@ -1,6 +1,6 @@
 # FATE — the Ancestral Will, the Artifact of Fate and the Chain in this AU
 
-**Owns: what the Will did in canon, in order; what the Artifact and the Chain are; how Yancheng, Yuan and the marriage sit inside the restored history; how Yuan changes Yun Che's fate; what the Will knows; and what the young characters know at month end.**
+**Owns: what the Will did in canon, in order; what the Artifact and the Chain are; how Yancheng, Yuan and the marriage sit inside the restored history; how Yuan changes Yun Che's fate; what the Will knows; and what the young characters know when Qingyue leaves (day 5, O055).**
 
 Lingxi's two layers are in `characters/XIAO_LINGXI.md`; Qingyue's construction in `characters/XIA_QINGYUE.md`; the Talent's reach in `TALENT.md`. Source: archive v1.7 files 17, 18, 24, 32 (revised), 35; CANON Ch.1930–1931 (C024 and related rows).
 

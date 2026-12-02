@@ -10,7 +10,7 @@
 
 Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli (day 5, four days after the wedding, O055), and Yuan leaves with her; their paths part on the road north and Villa elder Ling Wugou takes him to Heavenly Sword Villa (O056). About five days of story time pass on the page: day 1 the wedding, day 2 the letter, day 3 the Xiao Sect arrives, day 4 the gathering, the expulsion and Chu Yueli, day 5 the departures (C040).
 
-**The spine:** a boy everyone thinks they've measured gets married, watches his brother come back from the dead as someone else, and finishes the month stronger than anyone guessed, with a wife who chose him and is about to leave.
+**The spine:** a boy everyone thinks they've measured gets married, watches his brother come back from the dead as someone else, and finishes the five days stronger than anyone guessed, with a wife who chose him and is about to leave.
 
 ## 2 · The spans
 
@@ -20,11 +20,11 @@ Canon content is the archive's outline (W-07, file 34) plus the provisional rows
 |---|---|---|---|---|---|
 | Ch.1–3 (**read** 2026-12-01) | waking, poison and Pearl; Situ; horse; Lingxi's dressing, kiss and promise; the procession leaves; Yulong slaps Xiao Yang (C019, C029, C030) | D04–D06; the chain is canon, its aim at Yuan is ours (O011, O018); O027 the gifts at the Xia gate; O028 Hong's move | **01 and 02 (split 2026-12-01, W-31; unaccepted)** | 01: S1 Xiao Che · S2–S3 Yuan · 02: S1–S2 Xiao Che · S3–S4 Yuan · S5 Xiao Yulong (`canon/SCENE_COVERAGE_001.md`, `canon/SCENE_COVERAGE_002.md`) | CANON + USER + WORKING |
 | Ch.4–6 (**read** 2026-12-01) | the road and Yuanba; Xia Hongyi; the coronet and the cold hand; the hall and the three bows; the Elders' barbs; the bridal chamber and her reading of him | D04: the cold hand, the barbs and her reading all land on Yuan. What she can sense of him (S-01, S-02, S-07) and what the city knows of him (a True Profound prodigy, O030; admired and envied, the city's first genius and handsomest young man, O031; birth jabs only from envy) decide every beat; Situ Xuan in the governor's party at the hall (B-12, O036) | 03 (the wedding and the chamber) | Yuan home; the chamber may open on Qingyue's panel | CANON + USER |
-| Ch.7–13 | Frozen Cloud: what Qingyue is, and what she's hiding | D08–D09: Yuan opens all 54 entrances; paired circulation; True 3 → 4 on the wedding night (T9) | 04–05 | Yuan home; Qingyue's panel where the secret is hers (S-07) | CANON + WORKING |
-| Ch.14–24 | the Xiao Sect arrives | D13 begins; Kuangyun's interest aimed at Qingyue (C021) | 06–07 | Yuan home; Yun Che's panel for his own retaliation | CANON + WORKING |
+| Ch.7–13 (**read**) | Frozen Cloud: what Qingyue is, and what she's hiding; the night of the Pearl, Jasmine and the hill | D09: paired circulation; True 3 → 4 on the wedding night (T9). The 54 wait: one entrance on night 2, fourteen on night 3, the last eighteen on night 4 (O055, O061) | 04–05 | Yuan home; Qingyue's panel where the secret is hers (S-07) | CANON + WORKING |
+| Ch.14–24 (**read**, W-74) | the letter, Yulong's pointers, the infirmary, the grave, the Sect arrives, the Powder, Lingxi in black | D14: Kuangyun sees Qingyue and Moshan forbids her, and refuses to judge Yuan (W-84); D15: Yulong crippled at the gate (O058) and turns Kuangyun on Lingxi; D08: the first fifteen entrances | 06–07 | Yuan home; Yun Che's panel for his own retaliation | CANON + WORKING |
 | Ch.25–30 | the parentage reveal and the expulsion | D13: Yuan stands with Xiao Lie and Xiao Che; Xiao Che asks him to guard Xiao Lie and Lingxi, and Yuan cannot stay: both brothers leave on day 5 (O056, B-27) | 08 | Yuan home; Xiao Lie's panel at the reveal | CANON + WORKING |
-| Ch.31–32 | the marriage confrontation; Chu Yueli intervenes; the accusation and Reflection Gorge | D07 dead (no Xiao Ying rescue argument); the attack is on a fathers' promise (E03) | 09 | Yuan home; Chu Yueli's panel when she weighs him | CANON + WORKING |
-| Ch.33–34 | Xiao Yulong | O018: Yulong's chain behind the poison surfaces (S-08) | 10 | Yuan home; Yun Che's panel for his answer | CANON + WORKING |
+| Ch.31–32 | the marriage confrontation; Chu Yueli intervenes; the accusation and Reflection Gorge | D07 dead; D14: the marriage confrontation is not replayed as canon (the Sect will not touch Yuan's wife); Chu Yueli comes down for her own cause; the Powder frame on Lingxi runs through clan law (W-84) | 09 | Yuan home; Chu Yueli's panel when she weighs him | CANON + WORKING |
+| Ch.33–34 | Xiao Yulong | D15: Yulong is already crippled; Yun Che's answer for the porridge must be re-caused around a man with nothing left but Kuangyun (B-20, B-28) | 10 | Yuan home; Yun Che's panel for his answer | CANON + WORKING |
 | Ch.35–36 | Xiao Ying | the history told to the brother who stays | 10 | Xiao Lie | CANON |
 | Ch.37–38 | the 54 entrances revealed; the departure | O055/O025: the afternoon Kuangyun's party leaves, day 5; Yuan True 5 the night before, Qingyue all 54 (Spirit 1 after); Yuan leaves with her; the paths part on the road and Ling Wugou takes him to the Villa (O056) | 11 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
 
@@ -34,7 +34,7 @@ Canon content is the archive's outline (W-07, file 34) plus the provisional rows
 
 | Debt | Where it's paid | Label |
 |---|---|---|
-| The poisoners stay hidden until a trace surfaces (E07, S-08) | spans Ch.14–34 | WORKING |
+| The poisoners stay hidden until a trace surfaces (E07, S-08) | **paid**: the footprints (Chapter 04), Yang broken at the stable (Chapter 05), Che reads Yang's eyes (Chapter 06) | WORKING |
 | Lingxi's confinement is answered by a credible path, not a promise (O-motive) | named by span Ch.31–32; paid in a forward arc | USER |
 | Qingyue's departure costs something on the page, for both of them | Ch.37–38 | USER |
 | Yun Che's road to New Moon City opens (C017) | Ch.37 | CANON |

@@ -46,22 +46,22 @@ chapters → characters → foundation → canon → root files → Sara → too
 | characters/XIA_HONGYI.md | 428 | **done** (W-88) |
 | characters/XIA_QINGYUE.md | 1554 | **done** (W-88) |
 | characters/XIA_YUANBA.md | 315 | **done** (W-88) |
-| foundation/ADAPTATION_LOG.md | 1756 | pending |
-| foundation/ADAPTATION_MODULE.md | 311 | pending |
-| foundation/ARC_01.md | 990 | pending |
-| foundation/BUTTERFLY_EFFECTS.md | 1720 | pending |
-| foundation/CAST.md | 1111 | pending |
-| foundation/CHARACTER_STATS.md | 2522 | pending |
-| foundation/FAMILY_HISTORY.md | 1083 | pending |
-| foundation/FATE.md | 1033 | pending |
-| foundation/FOUNDATION.md | 813 | pending |
-| foundation/KNOWLEDGE.md | 1310 | pending |
-| foundation/MARRIAGE.md | 2229 | pending |
-| foundation/NATURAL_TALENTS.md | 1954 | pending |
-| foundation/OC.md | 2834 | pending |
-| foundation/OPENING_MATRIX.md | 1265 | pending |
-| foundation/POWER_MAP.md | 1907 | pending |
-| foundation/RELATIONSHIPS.md | 1931 | pending |
+| foundation/ADAPTATION_LOG.md | 1756 | **done** (W-89): D09 calendar (True 6/Spirit 1 timing), D11/D13 opened by day, D07 note, D08 paid Ch07; D14 backing and D15 Yulong crippled added |
+| foundation/ADAPTATION_MODULE.md | 311 | **done** (W-89): consistent |
+| foundation/ARC_01.md | 990 | **done** (W-89): spine 'month' → five days; Ch.7–13 and Ch.14–24 rows rewritten from the page; Ch.31–34 rows under W-84/D14–D15; poisoner debt paid |
+| foundation/BUTTERFLY_EFFECTS.md | 1720 | **done** (W-89): B-01, B-07, B-11, B-14, B-24 statuses brought to the page; B-18 removed under W-84; B-28 text |
+| foundation/CAST.md | 1111 | **done** (W-89): Kuangyun and Yunhai filled from the read text; Moshan and the household rows added; Qingyue's shown realm |
+| foundation/CHARACTER_STATS.md | 2522 | **done** (W-89): Yulong crippled; Moshan row; ledger rows for Ch05 and Ch07; checkpoint |
+| foundation/FAMILY_HISTORY.md | 1083 | **done** (W-89): the needles (O062) added to Xiao Lie's finding and Yuan's memory; label bracket |
+| foundation/FATE.md | 1033 | **done** (W-89): 'month end' → day 5 |
+| foundation/FOUNDATION.md | 813 | **done** (W-89): ROMANCE row missing its Feeds cell; reading order now includes POWER_MAP §3b, ensemble_brief (L54) and all three sources |
+| foundation/KNOWLEDGE.md | 1310 | **done** (W-89): SYNC marker stuck at Chapter 02; S-10 corrected (Che, Yuan, Lingxi do not know until Ch.30; Yulong since the grave); S-04 progress; S-13 Ling Wugou, Moshan; checkpoint note. ### Discoveries added to Ch04 and Ch07 footers |
+| foundation/MARRIAGE.md | 2229 | **done** (W-89): night-4 timing of the last eighteen (O055 claim corrected to match Ch07, also TIMELINE T12, OC); day 3 row; private ways (O059, O060) added |
+| foundation/NATURAL_TALENTS.md | 1954 | **done** (W-89): 'True 6 by the month's end' corrected; vein-treatment created talent begun; checkpoint |
+| foundation/OC.md | 2834 | **done** (W-89): checkpoint 'end of the first month, True 6' → day 5, True 5 (O055); W-75 never-line added |
+| foundation/OPENING_MATRIX.md | 1265 | **done** (W-89): rows 7–8, 14–24 brought to the read text; rows 22–29 split; rows 31, 33–34 under W-84/D14–D15 |
+| foundation/POWER_MAP.md | 1907 | **done** (W-89): three chapters stale (checkpoint end of Ch04): brought to end of Ch07 in every row; Moshan and Xiao Bo rows; S-04 and S-10 |
+| foundation/RELATIONSHIPS.md | 1931 | **done** (W-89): 'junior disciple' superseded by O053; Kuangyun rows under W-84; enemy and sworn rows; misfiled Ch04 bullet moved to Ch05 |
 | foundation/ROMANCE.md | 1062 | pending |
 | foundation/SARA.md | 4036 | pending |
 | foundation/SWORD_PATH.md | 1575 | pending |

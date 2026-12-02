@@ -21,7 +21,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Jiang Yuan | son of a friend of | Xia Hongyi | USER | O006, O007 | Hongyi made the promise in gratitude; he is Qingyue's lived father |
 | Jiang Yuan | brother-in-law of | Xia Yuanba | CANON + INFERENCE | C015 | Support without overriding him: no conscription into the Villa |
 | Jiang Yuan | son of (dead) | Jiang Yancheng, Shen Ruyan | USER | O006 | He carries their deaths but does not live only for revenge. Some of the Shen are enemies; others are not |
-| Jiang Yuan | junior disciple at | Heavenly Sword Villa | USER (approved) | O020 | Recognised for his sword and his father's name; the Villa does not own his bloodline or marriage |
+| Jiang Yuan | the Villa Master's personal disciple at | Heavenly Sword Villa | USER | O020, O053 | Recognised for his sword and his father's name; formal entry after the marriage; the Villa's weight stands behind him (POWER_MAP §3b) but does not own his bloodline or marriage. ("Junior disciple" superseded by O053) |
 | Jiang Yuan | first contact | Gu Yunting | USER (approved) | O020 | Met at ~15 |
 | Jiang Yuan | personal disciple of | Ling Yuefeng | USER | O053 | the Master took him personally at ~15 |
 | Shen Bloodline Steward faction | believes dead | Jiang Yuan | USER | O006, O015, S-03 | Forward arc |
@@ -32,7 +32,10 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Xiao Yulong | instigator against | Xiao Che (to strike Yuan) | CANON + USER (approved) | C029, O011, O018, S-08 | The chain is canon (Ch.3), and the aim at Yuan is ours. After Chapter 01 he waits: 'a living one is a handle' |
 | Situ Xuan | wanted, and was declined by | Jiang Yuan | WORKING | O036 | Lantern Festival a year ago: a maid's invitation to the governor's pavilion; he thanked her and went back to Qingyue and Che. He is courteous to her and does not seek her out |
 | Situ Xuan | resents | Xia Qingyue | INFERENCE | O036 | one-sided; Qingyue has never noticed her |
-| Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (provisional) | C021 | Ch.31 pressure re-aimed (D07, D13) |
+| Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (provisional) + USER (W-84) | C021, D14 | Forbidden by Moshan ("Never this man's", Chapter 07); a fool's risk, not a plan; Ch.31 not replayed as canon |
+| Xiao Kuangyun | predatory interest in | Xiao Lingxi | CANON + WORKING | C021, D14 | Yulong's whisper (Chapter 07); Ch.32 |
+| Xiao Yulong | sworn to the side of | Xiao Kuangyun | CANON + USER | O058, D15 | the one-handed kowtow (Chapter 07) |
+| Jiang Yuan | blood enemy of | Xiao Yulong, Xiao Yang, Xiao Bo, Xiao Yunhai | WORKING + USER | O045, O054, O058 | the stable (Chapter 05), the hall (Chapter 06), the gate (Chapter 07) |
 
 ## What Chapters 01–02 moved (2026-12-01)
 
@@ -56,7 +59,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Qingyue and Chu Yueli:** the month is hers; the master's "not possible" is the first thing the disciple means to disprove.
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
-- **Xiao Yulong and Qingyue:** he admits she chose; he will attack the promise itself.
+- **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
 
 ## What Chapter 07 moved (draft, 2026-12-02)
 
@@ -88,6 +91,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Yang:** the croton, the boot; crushed to his knees by Yuan's aura, his left foot broken. Terror and blood hatred on Yang's side; contempt on Yuan's ("a dog doesn't buy its own poison").
 - **Yuan and Chu Yueli:** her first open displeasure with him, over the mark; "She's mine first."
 - **Yuan and Xiao Yulong:** Yulong saw the mark at the gate; "Look all you like."
+- **Xiao Yulong and Qingyue:** he makes Yang say the bride chose; "a promise is only words between two fathers, and words can be broken". His plan until Chapter 07, where he watches Moshan forbid her (W-84).
 - **Che and the red-haired girl:** she is inside his Pearl, unconscious; no one else knows (S-06).
 
 ## Rule

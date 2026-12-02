@@ -110,15 +110,16 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 - Never a detached, perfectly moderate husband. His desire and possessiveness are written in full. He is bold with it, openly: on the wedding night he kisses her neck and leaves a mark high where it shows, so the clan and Yulong see it (the author, W-50).
 - Never calmed, balanced or reconciled by default. His anger, cruelty and grudges land when the moment earns them, and they cost something (W-44, WRITING §9).
 - Never moralising about good and evil. He follows what he wants.
+- Never crushed by a higher realm's aura "like a mountain". The Innate Sword Heart (O039) is his one designed trait against pressure: fear auras and another's Intent do not take hold; a Spirit 1 Elder's full aura did not move him (Chapter 06). Realm gaps are real in a fight, never as a weight that buckles him (W-75).
 - Never knows what he cannot know (see `KNOWLEDGE.md`): no Artifact of Fate, no Chain, no foreknowledge of the novel.
 - Never an inborn Dragon God bloodline (his inborn line is the Scarlet Flame True Dragon, O005); never Sky Poison Pearl methods or the Villa's three famous swords. Dragon God and phoenix power gained through the trials are the author's future (W-47, O041), on the trials' own rules (O042).
 - Never narrated in modern, technical, game or corporate words (lint locks, archive file 12 §10).
 
-## Checkpoint state — end of the first married month (both sixteen)
+## Checkpoint state — day 5, when Qingyue leaves (both sixteen; O055)
 
 | Line | Value | Label | Row |
 |---|---|---|---|
-| Realm | True Profound 6 | USER (approved) | O017 |
+| Realm | True Profound 5 (night 4); True 6 later, under the Villa | USER | O017, O055 |
 | Entrances | all 54 permanently open (sword-sheaths stable) | USER | O009 |
 | Sword Tribulations | 3 passed (Elementary, Nascent, True) | USER (rule; timing approved) | O004, O024 |
 | Sword Intent / Mind | Intent strong, not perfected; Mind stable, developing | USER (approved) | O024 |
@@ -126,10 +127,10 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Hengliu Sword | restored high-grade Spirit Profound Artifact; part of him, joined to his body and sword path; carries tribulation thunder; a break costs him heavily; no consciousness yet | USER | O014, O016, O052 |
 | Virgin Seed | intact | USER | O022 |
 | Standing | **Ling Yuefeng's personal disciple**, Heavenly Sword Villa (the Villa Master took him himself); formal entry after the marriage; moves after Qingyue leaves | USER | O020, O053 |
-| Qingyue | all 54 open (his treatment) on day 4; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |
+| Qingyue | all 54 open (his treatment) on night 4, before the dawn of day 5; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |
 | Family wound | Xiao Lie and Lingxi in fifteen-year Reflection Gorge confinement; Yuan means to answer it by a credible path | CANON beat + USER (approved motive) | C021 |
 
-These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapter 01 (the wedding morning) is drafted; `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
+These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–07 are drafted (newest footer: True Profound 4, end of day 3); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
 
 ## Placed OCs
 

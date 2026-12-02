@@ -21,7 +21,7 @@ Shen Zhaoyuan guarded a wounded Scarlet Flame True Dragon and was given a Blood 
 
 ## 3 · The rescue and the promise (Yuan and Qingyue in their first months)
 
-Yancheng, passing near Floating Cloud City, drove off road raiders attacking the Xia carriage and carried newborn Qingyue out. The raiders wanted valuables and knew nothing of the child. Xia Hongyi, already his friend, promised privately: if the children grow up and accept it, Qingyue may marry Yancheng's son. Ruyan accepted it as trust, not as command. (USER, O007; USER (raiders as written in the accepted Chapter 02, W-33; archive 27 §8).)
+Yancheng, passing near Floating Cloud City, drove off road raiders attacking the Xia carriage and carried newborn Qingyue out. The raiders wanted valuables and knew nothing of the child. Xia Hongyi, already his friend, promised privately: if the children grow up and accept it, Qingyue may marry Yancheng's son. Ruyan accepted it as trust, not as command. (USER, O007; USER: raiders as written in the accepted Chapter 02, W-33; archive 27 §8.)
 
 In the Will's restored history this rescue is one real event, not an illusion and not the Will's choice of husband (`foundation/FATE.md` §3).
 
@@ -44,17 +44,17 @@ Ruyan was one of the line's strongest bearers and had married out. Yuan's birth 
 
 ## 6 · Xiao Lie at the stone shelf
 
-He came after they had gone. He found the broken Veil, heard the boy move under the stone, and dug him out. He confirmed neither parent could be saved, buried them near the ravine, and took Hengliu, the sword case and the few belongings that survived. He raised Yuan as his adopted grandson. Yuan kept the Jiang name. Xiao Lie told him the truth of the adoption as soon as he could understand it. (WORKING, archive 27 §10; USER, O001.)
+He came after they had gone. He found the broken Veil, heard the boy move under the stone, and dug him out. He confirmed neither parent could be saved, buried them near the ravine, and took Hengliu, the sword case and the few belongings that survived, among them the roll of Ruyan's silver needles in worn red cloth, tucked against the boy under the stone (O062). He raised Yuan as his adopted grandson. Yuan kept the Jiang name. Xiao Lie told him the truth of the adoption as soon as he could understand it. (WORKING, archive 27 §10; USER, O001.)
 
 ## 7 · What Yuan remembers
 
-Fragments: the smell of hot stone, red light around him, steel breaking, his mother's voice, his father's hand pressing down. Not the formation, not the names, not the reason. The rest he learns only if the story uncovers it.
+Fragments: the smell of hot stone, red light around him, steel breaking, his mother's voice, his father's hand pressing down, and the cool of her needles at his wrists when his blood ran too hot (O062; Chapter 06). Not the formation, not the names, not the reason. The rest he learns only if the story uncovers it.
 
 ## 8 · Who knows what (wedding morning → Qingyue's departure)
 
 | Person | Knows | Does not know |
 |---|---|---|
-| Yuan | parents died when he was four; Xiao Lie adopted him; father was a Villa swordsman; mother's family name | the faction, its leaders, the attackers |
+| Yuan | parents died when he was four; Xiao Lie adopted him; father was a Villa swordsman; mother's family name; the needles were hers (Xiao Lie told him) | the faction, its leaders, the attackers |
 | Xiao Lie | the place, the parents' last circumstances | the faction's hierarchy |
 | Xia Hongyi | Yancheng saved Qingyue; Yuan is his friend's son | how the parents died |
 | Shen Taicang and faction | the attack | that Yuan lived |

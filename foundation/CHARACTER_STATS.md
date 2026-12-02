@@ -11,7 +11,7 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 | Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
 |---|---|---|---|---|---|---|---|---|
 | **Jiang Yuan** | 16 | True 3 | True 5 (night 4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
-| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 soon after) | 21 natural → 54 open (day 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
+| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 soon after) | 21 natural → 54 open (night 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
 | **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | his own path (canon) | *to read* | crippled veins; Sky Poison Pearl after waking | Azure Cloud medicine and poison knowledge | none | CANON Ch.1 |
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
 | **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
@@ -24,11 +24,12 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Realm | Notes | Rows |
 |---|---|---|---|---|
-| Xiao Yulong | 20 | Nascent 3 | Clan Head's son; dantian stabbed Ch.34 (canon) | C029 |
+| Xiao Yulong | 20 | Nascent 3 → **none** (day 3) | Clan Head's son; right hand cut off at the clan gate and the arm's meridians burst by Yuan, Nascent cultivation scattered (Chapter 07, O058); canon's Ch.34 dantian stab has lost its target (D15) | C029, O058 |
 | Xiao Yang | 19 | Elementary 9 | Second Elder's youngest grandson; left foot broken (Chapter 05), will never walk straight | C029 |
 | Xiao Bo | *not stated* | Spirit 1 (O054, WORKING) | Second Elder; cut at the throat by Yuan's Sword Souls in the hall (Chapter 06) | O054 |
 | Xiao Yunhai | *not stated through Ch.38* | *not stated through Ch.38*; "preeminent in the Xiao Clan" in cultivation (Ch.27); below Xiao Lie, who is the city's strongest (Ch.2) | Clan Head | CANON Ch.27 |
-| Xiao Kuangyun, Xiao Ba, Xiao Jiu | *not stated through Ch.38* | Kuangyun: "only average among the Xiao Sect's young" (Ch.22), yet "higher than Yulong by many levels" (Ch.35); Xiao Moshan beside him shows no readable aura (Ch.22) | Xiao Sect visitors | C021; CANON Ch.22, 35 |
+| Xiao Kuangyun, Xiao Ba, Xiao Jiu | *not stated through Ch.38* | Kuangyun: "only average among the Xiao Sect's young" (Ch.22), yet "higher than Yulong by many levels" (Ch.35); Xiao Moshan beside him shows no readable aura (Ch.22) | Xiao Sect visitors; Kuangyun about twenty (Chapter 07) | C021; CANON Ch.22, 35 |
+| Xiao Moshan | old | unreadable to Xiao Yunhai (Spirit) and to Xiao Lie (Spirit 10 peak) even when looked at directly (Ch.22; Chapter 07); exact realm *to read* | the Sect's escort; black robes, corpse-still face; donghua: white-haired, bearded (ep.4) | CANON Ch.22; D14 |
 | Chu Yueli | *not stated* | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); "ten of me together could not" (Xiao Sect guard, Ch.31) | C012; CANON Ch.31 |
 | Ling Yuefeng | canon (Ch.200, 202) | Emperor (since 47) | Villa Master; Yuan's master | O053 |
 | Gu Yunting | *Sara designs* | Sky (level open) | Villa elder; found and tested Yuan | O020 |
@@ -73,17 +74,17 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equivalences as unsupported precision. Sara's W-39 and W-40 tables repeated that error. They are withdrawn here (L32).
 
-### 5.1 The ten conclusions (now: True 4, dawn after the wedding night)
+### 5.1 The ten conclusions (now: True 4, end of day 3)
 
 | # | Axis | Conclusion | Shown so far |
 |---|---|---|---|
-| 1 | Profound Realm | **True Profound 4**, not yet settled; a Spirit Profound 1 aura did not move it on day 2 (Chapter 06, O057); True 5 on night 4; True 6 later, under the Villa (O017, O055). A strong feat never promotes his realm | Ch.04 breakthrough |
+| 1 | Profound Realm | **True Profound 4**, not yet settled; a Spirit Profound 1 aura did not move it on day 2 (Chapter 06, O057); True 5 on night 4; True 6 later, under the Villa (O017, O055). A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
 | 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by three Sword Tribulations and carried by complete True Dragon blood. Not yet tested on the page | — |
 | 3 | Body with blood and Profound Energy | 54 permanently open entrances, and stronger than another man's 54 (sheaths, True Dragon blood, the Talent; O047), give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
 | 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (initial), and quick, clean recovery. Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |
 | 5 | Fire power and resistance | broad fire resistance; yang heat that can burn off wine and heat a cup; seven dragon manifestations at initial mastery. Their strength is measured by the scene, never by a rank label (archive 38 §6) | Ch.02–04 heat; Ch.04 wine, cup |
-| 6 | Dragon Aura and suppression | presses weaker beasts and weaker wills, and he can aim it, though a crowded street still feels the edge. Never mind control | Ch.03 zhengtu |
-| 7 | Sword | Returning Current art; Five Returning Forms; Five Returns, One Severing against an opponent who gives line and commitment; strong Sword Intent and a stable, developing Sword Mind; three Sword Souls (initial Myriad Swords). Absolute Sword Comprehension: he sees a witnessed sword technique's flaw at once, though executing and mastering it are separate steps. Innate Sword Heart: an enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Body as the Blade: his Profound Energy cuts, even bare-handed | Ch.03 lantern cut in four (told) |
+| 6 | Dragon Aura and suppression | presses weaker beasts and weaker wills, and he can aim it, though a crowded street still feels the edge. Never mind control | Ch.03 zhengtu; Ch.05 Xiao Yang to his knees |
+| 7 | Sword | Returning Current art; Five Returning Forms; Five Returns, One Severing against an opponent who gives line and commitment; strong Sword Intent and a stable, developing Sword Mind; three Sword Souls (initial Myriad Swords). Absolute Sword Comprehension: he sees a witnessed sword technique's flaw at once, though executing and mastering it are separate steps. Innate Sword Heart: an enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Body as the Blade: his Profound Energy cuts, even bare-handed | Ch.03 lantern cut in four (told); Ch.06 three Sword Souls; Ch.07 the two-finger cut and the burst meridians |
 | 8 | Hengliu | high-grade Spirit Profound Artifact, restored, made for his father's art, without consciousness. Part of him (O052): it releases more of his power than any other sword, performs above its grade in his hands (O049), carries tribulation thunder; breaking it costs him heavily | on the wall (Ch.03–04) |
 | 9 | Adaptation Talent in the encounter | the same attack twice finds him already moving; a style he has met loses ground the longer it runs; pressure he endures grows lighter within the fight. One overwhelming blow gives it nothing to work on | Ch.04, her current made his own |
 | 10 | The opponent | realm, art, artifact, experience, ground, numbers, intent to kill or not. **Decided per scene** | — |
@@ -103,6 +104,9 @@ File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equiv
 | 03 | a maddened zhengtu | aimed dragon presence; the beast stops, bows and backs away; the street feels the edge of it | none |
 | 04 | wine, a cup | dragon yang burns two jars of wine to nothing; a cup steams in Xiao Yang's hand | none |
 | 06 | Second Elder Xiao Bo, Spirit 1, full aura (O054, O057) | the aura cracks the floor around him and pales the Elders; he does not bend or change his breath (body, blood, sheaths; the Innate Sword Heart, O039); he walks three steps through it and three Sword Souls stop at the Elder's throat, brow and heart; Xiao Bo's own breath goes ragged | none to him; the Sword Souls are now known to the council |
+| 05 | Xiao Yang, Elementary 9, at the stable (O045) | aimed aura drives him to his knees; his left foot breaks under it; the servants at the yard's edge stagger | none to Yuan; Xiao Bo's open enmity |
+| 07 | Xiao Yulong, Nascent 3, at the clan gate (O058) | two fingers swept once: a line of Sword Intent through the wrist and not a hair into the sleeve (Body as the Blade); one thread of Sword Intent up the arm bursts every meridian from elbow to chest, and the Nascent cultivation pours out | Clan Master's hatred; the Sect asked to judge him (refused, D14) |
+| 07 | Xiao Yunhai's palm at the back of his head | he knew where it was to the inch without turning (Space affinity, O033) and knew the weak step in that palm art from one sight four years ago (Absolute Sword Comprehension reading a palm art's timing); Xiao Lie's aura stopped it first, so the exchange was never tested | none |
 
 ## 6 · Why he stands above his realm (USER, the author W-68; O046–O051)
 
