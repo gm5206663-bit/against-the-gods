@@ -18,7 +18,7 @@ Single working folder for the **Against the Gods** adaptation of the Chinese web
 4. Read `CANON.md` — how we know what we know: witness classes, the witness registry, what is contested, what is ours, what has been withdrawn.
 5. Read `LESSONS.md` — every lesson the author's earlier serials paid for, with what enforces each one here. Then `PROBLEMS.md` — everything known to be wrong or owed.
 6. Read `WRITING.md` for voice, point of view and scene craft; `foundation/ARC_01.md` for the arc plan; `foundation/CAST.md` for the canon people.
-7. Before drafting run `python3 tools/brief.py` and read everything in its §0 (the author's newest words, OC, WRITING §8–10, POWER_SYSTEM §6, ROMANCE §2, POWER_MAP, newest lessons). Work in `chapters/`. Track research in `canon/`. Keep state modules in `foundation/` and one file per person in `characters/`. Run tools from `tools/`.
+7. Before drafting run `python3 tools/brief.py` and `python3 tools/ensemble_brief.py`, and read everything in brief §0 (the author's newest words, OC, WRITING §8–10, POWER_SYSTEM §6, ROMANCE §2, POWER_MAP, newest lessons). Work in `chapters/`. Track research in `canon/`. Keep state modules in `foundation/` and one file per person in `characters/`. Run tools from `tools/`.
 
 ## Project shape
 
@@ -79,6 +79,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | — | `tools/selftest.py` | mutation red-tests prove each checker still turns red; warn probes prove the report-only layer still responds (counts printed by the run) |
 | — | `tools/run_all.py` | runs every layer, aggregates honestly |
 | — | `tools/brief.py` | next-chapter cockpit: §0 read-first list, real blockers, state, owed beats, use-everything board (`--write` saves to `Sara/`) |
+| — | `tools/ensemble_brief.py` | the carry sheet (W-79): last footer's state and live wires, every cast member's wants, fears, voice and knowledge, open butterflies, the author's newest words, and L51's two questions; filled into SCENE_COVERAGE "Where everyone is" |
 | — | `tools/accept.py` | records the **author's** acceptance of a chapter (hash-protected) |
 | — | `tools/index_chapters.py` | chapter list from the cards |
 | — | `tools/seal.py` | regenerates MANIFEST.sha256 |

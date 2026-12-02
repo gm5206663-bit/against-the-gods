@@ -45,7 +45,7 @@ Status: **carried** (shown on the page, chapter cited) · **owed** (must be show
 | B-17 | Ch.30 "not your nephew" | Lingxi's word *aunt* goes; she tells Che once at the gate (XIAO_LINGXI §3) | Lingxi, Che, Yuan | new | owed (Ch.30) |
 | B-18 | Ch.31 promise argument | Yulong cannot use Xiao Ying's rescue; attacks the Jiang promise instead; Qingyue claims it herself | Yulong, Qingyue, Hongyi, Kuangyun | re-caused | owed (Ch.31) |
 | B-19 | Ch.32 frame-up | Yuan present and ready; Xiao Lie stops him; Chu Yueli's legal point still ends it | Yuan, Xiao Lie, Chu Yueli | kept + new | owed (Ch.32) |
-| B-20 | Ch.34 Yun Che stabs Yulong | his act, his choice; Yuan learns afterward and judges it himself | Yun Che, Yuan | kept | owed |
+| B-20 | Ch.34 Yun Che stabs Yulong | his act, his choice; Yuan learns afterward and judges it himself. Re-caused by B-28: Yulong is already crippled; the porridge debt stays Che's | Yun Che, Yuan | kept | owed |
 | B-21 | D12 Shen faction believes Yuan dead | every visible Dragon Aura or Scarlet Flame is a risk of recognition | Shen Taicang's people | standing | standing |
 | B-22 | Qingyue's love for Yuan (O034) | the Chain's misfortune now has Yuan as a route (FATE §4) | Qingyue, Yuan | new | standing; never shown as a curse |
 | B-23 | Xia Yuanba's nine-tenths (Ch.1930) | unchanged cost; whether Yuan's medicine or Talent ever sees it is open | Yuanba | kept | open |

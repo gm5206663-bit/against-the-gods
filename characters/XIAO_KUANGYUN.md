@@ -24,7 +24,7 @@ Realm, age and exact rank: *to read* (Ch.14–31) before the chapters that use h
 
 ## 3 · Voice
 
-*To read.* Until read: arrogance of a big sect in a small city.
+Read Ch.22–23 (W-74): lazy and contemptuous; half-closed eyes, looks at the world down his nose; "this noble one"; short orders ("Lead the way." "Receive it."); takes every gift without thanks; calls the branch the descendants of trash the Sect threw away. Lust undoes his composure at once: stammering, trembling, "a fairy… she's simply a fairy". Obeys Xiao Moshan's one sentence. Xiao Moshan: black robes, a face that moves no more than a corpse's, realm undetectable to Xiao Yunhai (Ch.22); in the donghua drawn white-haired and bearded (ep.4). Xiao Ba and Xiao Jiu: the two eagles, expressionless.
 
 ## 4 · Forward
 

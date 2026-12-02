@@ -51,6 +51,12 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **HOLD E04, Frozen Cloud (Chu Yueli):** named in Qingyue's panel (the month); on stage at Ch.31.
 - **HOLD E06, Xiao Sect (Kuangyun):** still not due in Ch.4–6; first pressure in Chapter 04 onward (Ch.14).
 
+## W-79 integration pass (2026-12-02)
+
+- Chapter 07 re-checked against every card (L52, `tools/ensemble_brief.py`): Lingxi's theft scene made fierce rather than tearful (XIAO_LINGXI voice); Lingxi's scolding at breakfast added; Qingyue signals her master herself before Yuan asks (XIA_QINGYUE wants/fears); Che speaks once to Qingyue on the way to the gate (B-11); Xiao Gu named at the stump (Chapter 06 wire paid); Xia Hongyi placed (absent since the wedding; day 3 at noon, the side gate); Yuan's Space affinity (O033) shown in the cut and in knowing where the palm behind him was.
+- `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
+- XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
+
 ## Holds and payments — Chapter 07 (draft, 2026-12-02)
 
 - **Paid:** O058 (the author's W-77: the hand and the cultivation, in Chapter 07); D08 (fourteen more entrances by Yuan's own means; canon's needles and "three reasons" removed); D04 (canon's "come sleep on the bed" dead).

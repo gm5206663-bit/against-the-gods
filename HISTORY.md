@@ -433,3 +433,7 @@
 - Wrote `chapters/Chapter_01.md` skeleton.
 - Decisions inherited from the house system (THE TWIN / engine): canon-is-floor, witness grading, the 12-gate, the pass workflow, L-01…L-10, never-average, counts-printed-not-written. Adapted to *Ni Tian Xie Shen*.
 - **Awaiting author:** OC brief (OPEN-01), source hierarchy ruling (OPEN-02), calendar (OPEN-03), first divergence point (OPEN-04), OC ceiling (OPEN-05), GitHub/visibility (OPEN-06), first-arc scope (OPEN-07).
+
+## 61st pass · W-79 · "use everything together, completely" (2026-12-02)
+
+Audit of Chapter 07 against every card, wire, butterfly and foundation at once (L52). Placed Xia Hongyi (absent since the wedding); Qingyue signals Chu Yueli on her own decision; Lingxi's voice restored to her card (fierce, not tearful; the scolding at breakfast); Che's one line to Qingyue (B-11); Xiao Gu at the stump; Yuan's Space affinity on the page (O033). New `tools/ensemble_brief.py`; SCENE_COVERAGE_007 "Where everyone is"; Kuangyun's card voice filled; B-20 re-caused; RELATIONSHIPS, WORLD_STATE, TIMELINE, ADAPTATION_LOG, STATUS synced.

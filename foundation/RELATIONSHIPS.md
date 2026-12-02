@@ -67,6 +67,10 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Lingxi:** she told him, assuming he knew; she carries the guilt, and Xiao Lie lifts it ("what he did with it was his own").
 - **Yulong and Kuangyun:** sworn to his side, one-handed kowtow; two methods whispered.
 - **Xiao Moshan and Yuan:** unknown to Yuan; Moshan has watched his window (Xiao Lie saw).
+- **Yuan and Xiao Che (W-78/W-79):** Che knew Yulong paid before Yuan did (Chapter 06 infirmary) and kept it; at the gate he reads the burst channels as a physician and is told the porridge is still his ("Brother, you've left me the hardest part"). On the way he tells Qingyue "He's worse than you" (B-11: sister-in-law, sharp tongue, no rivalry).
+- **Yuan and Xia Hongyi (W-79):** the father-in-law comes by the side gate at noon on day 3 and sits with Yuan instead of bringing the Sect a gift; the city reads the Xia house as standing with the Fifth Elder.
+- **Qingyue and Chu Yueli (W-79):** Qingyue signals her master on her own decision, before Yuan asks; "She hasn't forgiven you the mark."
+- **Xiao Gu and Yulong:** the physician who bared the frost palm on day 2 seals the stump on day 3; he has seen both halves.
 
 ## What Chapter 06 moved (draft, 2026-12-02)
 

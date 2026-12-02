@@ -52,6 +52,27 @@
 
 **Not canon (ours):** Xiao Che follows Yuan to the gate and is told the porridge is still his; Xiao Lie at the grave speaks of the wedding-morning collapse instead of canon's "Che'er is married" (W-78); Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge"; "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
 
+## Where everyone is (day 3; from `tools/ensemble_brief.py`, L51)
+
+| Who | Where, and what they want today | On the page? |
+|---|---|---|
+| Jiang Yuan | breakfast, the gate, home by noon with Xia Hongyi, the night's entrances; wants the price paid and his wife safe from Kuangyun | S2, S3, S5 |
+| Xia Qingyue | up before dawn for the soup; lets him go; seen by Kuangyun at five; signals her master *before* Yuan asks (her own decision, her fear of being taken as a prize); promises "the same day" | S2, S4, S5 |
+| Xiao Che | breakfast; already knows Yulong paid (Chapter 06); follows Yuan, says one thing to Qingyue on the way (B-11), reads the burst channels as a physician, hears the porridge is still his; tells Lingxi the Powder cannot help him | S2, S3, S6 (reported) |
+| Xiao Lingxi | brings breakfast, tells what she saw from the lane, scolds Yuan about his soup (her card's voice); at three, the theft, fierce rather than tearful (card §5); her guilt for telling | S2, S6 |
+| Xiao Lie | at the gate with the Elders; stops the Clan Master's palm; the Powder flinch; at Lingxi's gate; sees Moshan | S3, S4, S6 |
+| Xiao Yulong | crippled at ten; refuses to hide; meets the Sect; binds himself to Kuangyun | S3, S4 |
+| Xiao Yang | infirmary bed, foot splinted (Chapter 05–06) | offstage (no new want on day 3) |
+| Xiao Bo | at the gate with the throat bandage; speaks to the First Elder after | S3 |
+| Xiao Yunhai | at the gate from ten; his son; the Powder kept on his body; sits by Yulong at night | S3, S4, S6 (reported) |
+| Xiao Gu | seals Yulong's stump (he bared the frost palm yesterday) | S4 (one line) |
+| Kuangyun, Moshan, Xiao Ba, Xiao Jiu | arrive at five; the Powder; Qingyue; Moshan's warning; Moshan on the roof | S4, S6 |
+| Xia Hongyi | hears of the gate; comes by the side gate at noon and sits with his son-in-law instead of bringing the Sect a gift (his card: careful with the powerful, unguarded with his children); the city reads it | S4 (one line) |
+| Xia Yuanba | at the Xia house | offstage (canon has him away from the clan until Ch.37) |
+| Chu Yueli | near the city; receives the transmitter's signal | S5 (the signal) |
+| Uncle Hong | the Fifth Elder's courtyard; reports the soup | S2 (reported) |
+| Jasmine | unconscious in the Pearl (S-06) | offstage, Che's |
+
 ## Adaptation inventory
 
 | Adaptation | Span | Status | Used | Notes |
