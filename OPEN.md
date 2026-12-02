@@ -96,7 +96,7 @@ Author ruling (O003): future Yuan surpasses the Ancestral God, including fate, l
 
 ### OPEN-07 · First-arc scope — **RESOLVED 2026-12-01 (designed)**
 
-The archive designs canon Ch.1–38 rebuilt, to Qingyue's departure (day 5, four days after the wedding; O055, W-72). Arc 1 = wedding morning → Qingyue's departure and Yuan's move to the Villa. Forward arcs are in `STORY.md`.
+The archive designs canon Ch.1–38 rebuilt, to Qingyue's departure (day 5, four days after the wedding; O055, W-72). Arc 1 = wedding morning → Qingyue's departure, with Yuan leaving beside her until their paths part and Ling Wugou takes him to the Villa (O056). Forward arcs are in `STORY.md`.
 
 ### OPEN-10 · Where the story's first page is — **RESOLVED 2026-12-01 (author)**
 

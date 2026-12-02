@@ -77,13 +77,14 @@ She stays with him four days (the author, W-72). Day 1 is the wedding; she leave
 | day 3 · the Xiao Sect arrives | True 4 resettling; his body has learned the Spirit Profound weight | the 33 opened, a few at a time |
 | day 4 · the gathering (canon Ch.25–36) | stands with Xiao Lie and Xiao Che | last openings before dawn: **all 54**, Heavenly God's Spiritual Veins |
 | night 4 · the last night | **True 5** through the 54, the blood, the sword body and the paired session | learning the new circulation |
-| day 5 · afternoon | the parting | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |
+| day 5 · afternoon | leaves with her and Ling Wugou; the parting comes on the road (O056) | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |
 
-Afterwards: Yuan settles True 5 with Gu Yunting's instruction on the Master's behalf; True 6 comes in his first weeks under the Villa (date open). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
+Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes in his first weeks under the Villa (date open). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
 
 ## 6 · The long-distance marriage
 
-- She leaves with Chu Yueli on the afternoon of day 5, when Kuangyun's party leaves, four days after the wedding (USER, O055); Chu Yueli has found all 54 open and will not leave her outside the sect another day (O025). He moves to the Villa after she leaves (O020).
+- She leaves with Chu Yueli on the afternoon of day 5, when Kuangyun's party leaves, four days after the wedding (USER, O055); Chu Yueli has found all 54 open and will not leave her outside the sect another day (O025).
+- **He leaves with her (USER, O056).** Villa elder Ling Wugou (canon, Ch.204) has come to escort the Master's disciple. The four fly north together, Chu Yueli carrying Qingyue (Ch.37's Profound Floating) and Ling Wugou carrying Yuan, until the way to Heavenly Sword Mountain turns away from the road to the Snow Region of Extreme Ice; there their paths part, and the elder takes him to the Villa.
 - Two cultivation lives, two sects, one method. Letters and visits keep the bond and the paired sessions; distance is a strain shown on the page, not erased (WORKING, archive 26 §8, 39).
 - Frozen Cloud does not become Yuan's; the Villa does not become hers. Each sect reads the other's spouse with its own politics (C014).
 

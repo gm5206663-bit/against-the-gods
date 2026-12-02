@@ -8,7 +8,7 @@
 
 ## 1 · Shape
 
-Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli (day 5, four days after the wedding, O055), with Yuan's move to Heavenly Sword Villa ahead at the month (O020). About five days of story time pass on the page: day 1 the wedding, day 2 the letter, day 3 the Xiao Sect arrives, day 4 the gathering, the expulsion and Chu Yueli, day 5 the departures (C040).
+Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli (day 5, four days after the wedding, O055), and Yuan leaves with her; their paths part on the road north and Villa elder Ling Wugou takes him to Heavenly Sword Villa (O056). About five days of story time pass on the page: day 1 the wedding, day 2 the letter, day 3 the Xiao Sect arrives, day 4 the gathering, the expulsion and Chu Yueli, day 5 the departures (C040).
 
 **The spine:** a boy everyone thinks they've measured gets married, watches his brother come back from the dead as someone else, and finishes the month stronger than anyone guessed, with a wife who chose him and is about to leave.
 
@@ -22,11 +22,11 @@ Canon content is the archive's outline (W-07, file 34) plus the provisional rows
 | Ch.4–6 (**read** 2026-12-01) | the road and Yuanba; Xia Hongyi; the coronet and the cold hand; the hall and the three bows; the Elders' barbs; the bridal chamber and her reading of him | D04: the cold hand, the barbs and her reading all land on Yuan. What she can sense of him (S-01, S-02, S-07) and what the city knows of him (a True Profound prodigy, O030; admired and envied, the city's first genius and handsomest young man, O031; birth jabs only from envy) decide every beat; Situ Xuan in the governor's party at the hall (B-12, O036) | 03 (the wedding and the chamber) | Yuan home; the chamber may open on Qingyue's panel | CANON + USER |
 | Ch.7–13 | Frozen Cloud: what Qingyue is, and what she's hiding | D08–D09: Yuan opens all 54 entrances; paired circulation; True 3 → 4 on the wedding night (T9) | 04–05 | Yuan home; Qingyue's panel where the secret is hers (S-07) | CANON + WORKING |
 | Ch.14–24 | the Xiao Sect arrives | D13 begins; Kuangyun's interest aimed at Qingyue (C021) | 06–07 | Yuan home; Yun Che's panel for his own retaliation | CANON + WORKING |
-| Ch.25–30 | the parentage reveal and the expulsion | D13: Yuan stands with Xiao Lie and Xiao Che; Xiao Che asks him to guard Xiao Lie and Lingxi | 08 | Yuan home; Xiao Lie's panel at the reveal | CANON + WORKING |
+| Ch.25–30 | the parentage reveal and the expulsion | D13: Yuan stands with Xiao Lie and Xiao Che; Xiao Che asks him to guard Xiao Lie and Lingxi, and Yuan cannot stay: both brothers leave on day 5 (O056, B-27) | 08 | Yuan home; Xiao Lie's panel at the reveal | CANON + WORKING |
 | Ch.31–32 | the marriage confrontation; Chu Yueli intervenes; the accusation and Reflection Gorge | D07 dead (no Xiao Ying rescue argument); the attack is on a fathers' promise (E03) | 09 | Yuan home; Chu Yueli's panel when she weighs him | CANON + WORKING |
 | Ch.33–34 | Xiao Yulong | O018: Yulong's chain behind the poison surfaces (S-08) | 10 | Yuan home; Yun Che's panel for his answer | CANON + WORKING |
 | Ch.35–36 | Xiao Ying | the history told to the brother who stays | 10 | Xiao Lie | CANON |
-| Ch.37–38 | the 54 entrances revealed; the departure | O055/O025: the afternoon Kuangyun's party leaves, day 5; Yuan True 5 the night before, Qingyue all 54 (Spirit 1 after); Yuan to the Villa at the month (O020) | 11 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
+| Ch.37–38 | the 54 entrances revealed; the departure | O055/O025: the afternoon Kuangyun's party leaves, day 5; Yuan True 5 the night before, Qingyue all 54 (Spirit 1 after); Yuan leaves with her; the paths part on the road and Ling Wugou takes him to the Villa (O056) | 11 | Chu Yueli at the discovery; Yuan at the parting | CANON + USER |
 
 **Count:** about eleven chapters (Chapter 01 was split in two, W-31; `OPENING_MATRIX.md` holds the per-chapter rows). A span may take one chapter or three; the length of the canon span decides. The order of canon beats is kept (LESSONS: dramatize source beats in order, never skip ahead).
 

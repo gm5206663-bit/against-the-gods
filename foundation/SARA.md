@@ -210,6 +210,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — fifty-seventh pass: the road north
+
+- **The author (W-73):** Yuan leaves with Qingyue, they part on the road, and a canon elder takes him. Ling Wugou (Ch.204) chosen and recorded (C041, O056); B-27 for the two grandsons leaving on one day.
+
 ### 2026-12-02 — fifty-sixth pass: four days
 
 - **The author (W-72):** Qingyue stays with Yuan four days. Canon's count checked (C040: about four to five days), placed as O055: she leaves on day 5 with Kuangyun's party; True 5 on the last night, Spirit 1 after. Every week-based checkpoint rewritten.

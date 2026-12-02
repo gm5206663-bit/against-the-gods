@@ -440,6 +440,16 @@
    "owner": "foundation/TIMELINE.md",
    "status": "canon",
    "note": "Read in the English translation 2026-12-02 (W-72). Canon's stay is about four to five days; the author's four days (O055) compresses the Sect's arrival by one day."
+  },
+  {
+   "id": "C041",
+   "claim": "Ling Wugou, Heavenly Sword Villa elder, nicknamed 'Scarless Sword'; looks like any ordinary elder; rumoured at the eighth level of the Sky Profound Realm; has hosted the Blue Wind Ranking Tournament for several years; fair and just, does not joke, well respected within the Villa (Ch.204). Frozen Cloud Asgard lies in the Snow Region of Extreme Ice, the extreme north of Blue Wind (Ch.284, 603); the Villa stands on Heavenly Sword Mountain (Ch.603). Chu Yueli takes Qingyue home by Profound Floating Technique, not by horse (Ch.37).",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "characters/VILLA.md",
+   "status": "canon",
+   "note": "Ch.204 read at inkeast 2026-12-02 (W-73); Ch.284 and 603 from search excerpts of the chapter text, Ch.37 on disk."
   }
  ],
  "authored_facts": [
@@ -661,7 +671,7 @@
    "owner": "foundation/OC.md",
    "ruling": "author-delegated working design (archive file 30, 37); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": "Superseded in part by O053 (W-69): Yuan is Ling Yuefeng's personal disciple; the timing (formal entry after the marriage, moves after month one) stands."
+   "note": "Superseded in part by O053 (W-69): Yuan is Ling Yuefeng's personal disciple; the timing (formal entry after the marriage, moves after month one) stands. Timing superseded by O056 (W-73): he leaves on day 5 with Qingyue, escorted by Ling Wugou."
   },
   {
    "id": "O021",
@@ -1047,6 +1057,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-72: 'Xia Qingyue stayed with yuan for 4 days'); the day-by-day placement and the realm consequences are Sara's under OPEN-18, revisable; see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
    "note": "Supersedes the 'third week' of O025 and the week-2/week-3 realm checkpoints of O017. Canon's own count is close (C040)."
+  },
+  {
+   "id": "O056",
+   "claim": "Yuan leaves Floating Cloud City with Qingyue on day 5. They travel together for part of the way, north, Chu Yueli carrying Qingyue and Villa elder Ling Wugou carrying Yuan; where the way to Heavenly Sword Mountain turns from the road to the Snow Region of Extreme Ice, their paths part, and the elder takes him to the Villa.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "characters/VILLA.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-73: 'Yuan also leave with her to point… then path part and he go (a elder, canon take him)'); the choice of Ling Wugou, the flight and the reason he comes early are Sara's under OPEN-18, revisable; see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Supersedes O020's 'moves there after month one'. Xiao Che leaves for New Moon City the same day (Ch.37), so Xiao Lie and Lingxi are left in Floating Cloud City (B-27)."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

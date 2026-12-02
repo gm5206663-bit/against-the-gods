@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — He leaves with her; a canon elder takes him (Sara, fifty-seventh pass)
+
+- **The author (W-73):** Yuan leaves with Qingyue, they go together part of the way, their paths part, and a canon elder takes him.
+- **Read for it:** canon Ch.204–205 at inkeast (Ling Wugou, "Scarless Sword": rumoured Sky 8, the tournament's host for years, "fair and just… does not joke around… well respected" in the Villa); Frozen Cloud in the Snow Region of Extreme Ice, the far north (Ch.284, 603); the Villa on Heavenly Sword Mountain (Ch.603); Chu Yueli flies Qingyue home (Ch.37). C041.
+- **Placed (O056, USER; the details are mine under OPEN-18):** Ling Wugou, the one named Villa elder of the Blue Wind arc, sent early by Ling Yuefeng on Gu Yunting's report of the hall (Chapter 06). On day 5 the four fly north together, Chu Yueli carrying Qingyue and Ling Wugou carrying Yuan, until the way to Heavenly Sword Mountain turns off; there they part. Supersedes O020's "after month one".
+- **Consequence (B-27):** Xiao Che leaves for New Moon City the same day (Ch.37), so both grandsons go at once and Xiao Lie and Lingxi stay behind; Che's request to guard them (D13) is asked of a brother who is leaving too.
+- **Updated:** MARRIAGE §5–§6, ARC_01, TIMELINE T13, ADAPTATION_LOG D11 and D13, OPEN, VILLA (new §5b Ling Wugou; the instruction table), HEAVENLY_SWORD_VILLA §2, BUTTERFLY B-27, O020 note.
+- **Mine to flag:** the elder is my pick; Ling Wugou is the only Villa elder canon names in this span. Ling Kun is the Region's elder, not the Villa's.
+
 ## 2026-12-02 — She stays four days (Sara, fifty-sixth pass)
 
 - **The author (W-72):** "Xia Qingyue stayed with yuan for 4 days."

@@ -24,7 +24,7 @@ Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 2
 | Xuanyuan Yufeng | Villa Mistress, late Sky Profound, jealous of Frozen Cloud women; calls them "sluts and witches" (Ch.235, 603) | Ling Yuefeng's wife |
 | Ling Yun | eldest son, Young Villa Master, twenty at the tournament; Spirit 9 at seventeen; "no one is stronger" among young men; Celestial Yuan Sword; Sword Spirit Doppelganger (Ch.200, 206, 237–238) | about eighteen |
 | Ling Jie | youngest son, sixteen at the tournament; Spirit 6; Celestial Yang Sword; Moon Break (Ch.200, 229–232) | about fourteen |
-| Ling Wugou | elder; hosts the tournament (Ch.204 by the wiki index, not yet read); on the arena in Ch.237 | elder |
+| Ling Wugou | elder, "Scarless Sword"; rumoured Sky 8; host of the tournament for several years; "fair and just… does not joke around… well respected" in the Villa (Ch.204, read 2026-12-02); on the arena in Ch.237 | elder; escorts Yuan to the Villa on day 5 (O056) |
 
 ## 3 · The techniques (CANON)
 
