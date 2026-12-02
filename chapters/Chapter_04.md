@@ -243,7 +243,7 @@ She opened her eyes, and her voice was perfectly leisurely. "I was only joking."
 
 "……" Yuan stared at her for a long moment, then slid down the door, laughing until his stomach hurt.
 
-"Twenty cups at least," he said at last, "and clear eyes, and then he poured a jar of wine out of his empty hand! Qingyue, where does a jar of wine *go*?"
+"Twenty cups at least," he said at last, "and clear eyes, and then he poured a jar of wine out of his empty hand! Qing Lian, where does a jar of wine *go*?"
 
 "Ask him."
 

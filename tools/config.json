@@ -254,6 +254,10 @@
   {
    "pattern": "\"(?:[^\"]*, )?[Ww]ife[,.!?…](?:\"|[^\"]*\")",
    "reason": "Yuan calls her Qing Lian to her face, not 'wife' (W-80, O059)"
+  },
+  {
+   "pattern": "(?:holding back at the sedan|empty hand!|what exactly are you\\?), Qingyue|\\*Qingyue, what",
+   "reason": "Yuan calls her Qing Lian to her face and in his own address to her (W-80, O059); found in the W-86 read"
   }
  ],
  "confession_patterns": [

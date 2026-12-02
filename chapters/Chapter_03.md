@@ -209,7 +209,7 @@ Through a gap in the swaying beads he caught a flash of real surprise in her eye
 
 Yuan mounted the white horse. His palm was burning and freezing at the same time… and he was grinning.
 
-*Stronger than on the night of my Third Tribulation. Much stronger!* His blood still wanted to chase after that cold, and if he was honest with himself, so did he. *Qingyue, what exactly are you? Tonight, I'm going to find out.*
+*Stronger than on the night of my Third Tribulation. Much stronger!* His blood still wanted to chase after that cold, and if he was honest with himself, so did he. *Qing Lian, what exactly are you? Tonight, I'm going to find out.*
 
 * * *
 
@@ -243,7 +243,7 @@ Xiao Lie and Xia Hongyi sat in the highest seats, smiling from ear to ear, and b
 
 In the front row of the younger generation sat Xiao Yulong, smiling warmly at Yuan. Behind him sat Xiao Yang, the left side of his face swollen and shining with salve, and his eyes kept drifting, again and again, toward the family seats.
 
-There, beside Lingxi, sat Xiao Che, and Lingxi kept a firm grip on his sleeve as if afraid he might vanish.
+There, beside Lingxi, sat Xiao Che, and Lingxi kept a firm grip on his sleeve as if afraid he might vanish. On his other side sat Xia Yuanba, far too big for his chair, who had refused to sit anywhere but next to his friend, and who glared across the hall at anyone who looked at Che for too long.
 
 Beside Governor Situ Nan sat a tall girl dressed in silks far too rich for someone else's wedding. It was Situ Xuan, whom Yuan had turned down at last year's Lantern Festival. She was not looking at him now. She was looking at the bride, with a small, fixed smile on her lips.
 
@@ -359,7 +359,7 @@ She stopped three steps from him and looked up into his face.
 
 "To tell you I was there. Not to stop you."
 
-"I know." He grinned. "If you had wanted to stop me, you would have frozen my arm to the floor. I felt how much you were holding back at the sedan, Qingyue. That cold was a great deal stronger than the *tenth level of the Elementary Profound Realm*."
+"I know." He grinned. "If you had wanted to stop me, you would have frozen my arm to the floor. I felt how much you were holding back at the sedan, Qing Lian. That cold was a great deal stronger than the *tenth level of the Elementary Profound Realm*."
 
 She did not deny it. "And whenever you look at me, there is something in your eyes that has not changed since you were twelve."
 

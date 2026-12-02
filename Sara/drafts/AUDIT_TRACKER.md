@@ -12,6 +12,9 @@ The author: "check everything completely every single file, things, words." This
 7. Che: not engaged or married (W-29, W-78). Both 16: intimacy affectionate and non-explicit (O022).
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
+## Next
+Chapters 05, 06, 07 (read in full, word by word, even though W-79–W-85 touched them), then characters/ in the listed order.
+
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
 
@@ -21,8 +24,8 @@ chapters → characters → foundation → canon → root files → Sara → too
 | chapters/ACCEPTED.json | 34 | pending |
 | chapters/Chapter_01.md | 4960 | **done** (W-86): "the only grandson of the Fifth Elder" corrected to "the grandson… who carried the Xiao name" (Yuan is the second grandson of the house; my choice per W-35); rest consistent |
 | chapters/Chapter_02.md | 5850 | **done** (W-86): consistent (Yulong targets Che, not the Villa's boy; the Villa named; Che promised to no one) |
-| chapters/Chapter_03.md | 6165 | pending |
-| chapters/Chapter_04.md | 6349 | pending |
+| chapters/Chapter_03.md | 6165 | **done** (W-86): two missed Qing Lian addresses fixed (the bridal chamber; his thought after the sedan); Xia Yuanba placed in the wedding hall beside Che (the bride's brother and Che's only friend would be there) |
+| chapters/Chapter_04.md | 6349 | **done** (W-86): read in full; one missed Qing Lian address fixed (the wine jar); Space sense, the mark, the neck habit, the bottleneck all consistent |
 | chapters/Chapter_05.md | 6590 | pending |
 | chapters/Chapter_06.md | 7252 | pending |
 | chapters/Chapter_07.md | 7428 | pending |
