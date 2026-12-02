@@ -26,8 +26,8 @@ chapters → characters → foundation → canon → root files → Sara → too
 | chapters/Chapter_02.md | 5850 | **done** (W-86): consistent (Yulong targets Che, not the Villa's boy; the Villa named; Che promised to no one) |
 | chapters/Chapter_03.md | 6165 | **done** (W-86): two missed Qing Lian addresses fixed (the bridal chamber; his thought after the sedan); Xia Yuanba placed in the wedding hall beside Che (the bride's brother and Che's only friend would be there) |
 | chapters/Chapter_04.md | 6349 | **done** (W-86): read in full; one missed Qing Lian address fixed (the wine jar); Space sense, the mark, the neck habit, the bottleneck all consistent |
-| chapters/Chapter_05.md | 6590 | pending |
-| chapters/Chapter_06.md | 7252 | pending |
+| chapters/Chapter_05.md | 6590 | **done** (W-87): the bride's tea (added W-85) happened before Xiao Lie came out of his room, so it was moved after his entrance; the zhengtu was "two days ago", corrected to yesterday; Yuan "knew" Chu Yueli's voice from a visit he was not present for, corrected to recognising whose it must be |
+| chapters/Chapter_06.md | 7252 | **done** (W-87): "an Elementary disciple of Frozen Cloud Asgard" in Qingyue's thought would hint the city knows her sect; corrected to "a girl at the tenth level of the Elementary Profound Realm"; rest consistent (W-84 backing, Che's day, the method, O060) |
 | chapters/Chapter_07.md | 7428 | pending |
 | characters/CHU_YUELI.md | 416 | pending |
 | characters/JIANG_YANCHENG.md | 550 | pending |

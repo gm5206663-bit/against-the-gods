@@ -216,7 +216,7 @@ Her fine brows drew together. "Jiang Yuan is not here," she said again, colder.
 
 Qingyue lifted her hand and pushed, empty-palmed.
 
-She did not let out even a tenth of her strength, for if a disciple of the Elementary Profound Realm threw the Clan Master's son through a wall, the whole city would know by noon what she really was… so she let out only what an Elementary disciple of Frozen Cloud Asgard might plausibly have, and placed it exactly.
+She did not let out even a tenth of her strength, for if a disciple of the Elementary Profound Realm threw the Clan Master's son through a wall, the whole city would know by noon what she really was… so she let out only what a girl at the tenth level of the Elementary Profound Realm might plausibly have, and placed it exactly.
 
 It was more than enough.
 

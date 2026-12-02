@@ -258,7 +258,7 @@ The colour drained out of Xiao Yang's face all at once, and his right foot slid 
 
 Yuan let his Profound Strength out.
 
-Without raising a hand, he released the aura of the fourth level of the True Profound Realm that he had kept folded inside him, and it rolled out through the doorway like a falling wall. Beneath it came something older, something that belonged to no realm at all: the heat of the blood in his veins, the same weight that had made a raging zhengtu drop its horns to the stones two days ago.
+Without raising a hand, he released the aura of the fourth level of the True Profound Realm that he had kept folded inside him, and it rolled out through the doorway like a falling wall. Beneath it came something older, something that belonged to no realm at all: the heat of the blood in his veins, the same weight that had made a raging zhengtu drop its horns to the stones yesterday.
 
 *Putong!*
 
@@ -316,10 +316,6 @@ Xia Qingyue sat at the table in a plain white robe, her hair pinned up, her face
 
 By noon, Yuan judged, the whole clan would know that the Fifth Elder's grandson had not spent his wedding night in a cold room.
 
-He had barely reached the table when Xiao Lie cleared his throat, and Dongling set two cushions before the old man's chair. Qingyue knelt on one without a word, and Yuan, grinning, on the other, and she poured the bride's tea and lifted it to him in both hands. "Grandfather."
-
-Xiao Lie drank it to the bottom, and then had to look up at the plum branches for a while. "Good," he said roughly. "Good. Now eat, both of you."
-
 Yuan sat down beside his wife, and the delight on his face was not hidden in the least.
 
 "Two pigs," he said.
@@ -336,7 +332,13 @@ A faint chill came off her, and the dew on the plum leaves above them turned whi
 
 "I left him a dog with three good legs, so he can run home to his master. It was Che's bowl, so Che gets the master."
 
-Xiao Lie came out of his room, saw the two of them with their heads together, and laughed aloud. "Ha! Good morning, you're up early! I thought…" His eyes reached the left side of Qingyue's neck, stopped, and travelled very carefully up into the plum tree, and he coughed hard. "Fine weather, very fine weather. Ha." Then his face settled, and he looked at Yuan's bloodied fingers. "Xiao Bo's grandson is lying in the infirmary with his foot in pieces, and Xiao Bo will be shouting in the hall before noon."
+Xiao Lie came out of his room, saw the two of them with their heads together, and laughed aloud. "Ha! Good morning, you're up early! I thought…" His eyes reached the left side of Qingyue's neck, stopped, and travelled very carefully up into the plum tree, and he coughed hard. "Fine weather, very fine weather. Ha."
+
+He sat down in his chair and cleared his throat, and Dongling set two cushions before it. Qingyue rose, knelt on one without a word, and Yuan, grinning, knelt on the other, and she poured the bride's tea and lifted it to him in both hands. "Grandfather."
+
+Xiao Lie drank it to the bottom, and then had to look up at the plum branches for a while. "Good," he said roughly. "Good."
+
+Then his face settled, and he looked at Yuan's bloodied fingers. "Xiao Bo's grandson is lying in the infirmary with his foot in pieces, and Xiao Bo will be shouting in the hall before noon."
 
 "Let him shout," Yuan said. "I'll answer him there."
 
@@ -366,7 +368,7 @@ Lingxi stared at him, then at Qingyue's ears, and went crimson all the way down 
 
 A thin, cold voice spoke inside Yuan's head.
 
-*"Restraint, Jiang Yuan."* It was the voice from the mist at the window last night: Chu Yueli, sending it into his ear alone with her Profound Strength from somewhere out of sight. *"She is still a disciple of Frozen Cloud Asgard, and if you mark her where my sect's elders will see, you make her road harder, not yours. Remember it."*
+*"Restraint, Jiang Yuan."* He had never heard that voice, yet he knew at once whose it was: Chu Yueli, sending it into his ear alone with her Profound Strength from somewhere out of sight. *"She is still a disciple of Frozen Cloud Asgard, and if you mark her where my sect's elders will see, you make her road harder, not yours. Remember it."*
 
 On the table before him, the tea in his cup froze solid with a small, sharp crack.
 
