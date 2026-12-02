@@ -38,7 +38,7 @@ Xiao Yunhai read the letter word by word, twice, and his face turned completely 
 
 Xiao Yulong stood in the doorway, already dressed. "Father, I'll carry it to the Fifth Elder's courtyard myself."
 
-Xiao Yunhai was far too dazed to wonder why his son would run an errand meant for a servant. He only waved his hand, and Yulong bowed and went, and a moment later the great bronze bell outside the ancestral hall rang out over the whole compound, once, twice, three times, and somewhere in the outer court a voice cursed whichever bastard was ringing it at this hour.
+Xiao Yunhai only waved his hand, and Yulong went, and a moment later the great bronze bell outside the ancestral hall rang out over the whole compound, once, twice, three times.
 
 ## Who Else but Yulong
 
@@ -90,7 +90,7 @@ He did not wait for an answer.
 
 The Second Elder's aura rose and fell on Yuan with all its weight.
 
-It was the aura of the first level of the Spirit Profound Realm, gathered and aimed at one man alone, and the Elders on either side of the hall felt only the edge of it and still went pale. The brazier flames lay down flat. The flagstones under Yuan's feet gave a dull groan, and fine cracks ran out from his heels across the dark stone in every direction.
+It was the aura of the first level of the Spirit Profound Realm, gathered and aimed at one man alone, and the Elders felt only the edge of it and still went pale. The brazier flames lay down flat. The flagstones under Yuan's feet gave a dull groan, and fine cracks ran out from his heels in every direction.
 
 Yuan's robe stirred against his body.
 
@@ -382,7 +382,7 @@ It took a long time. The lamp burned low.
 
 He knew because he had been that body. All fifty-four of his own entrances had opened under the Sword Heart Body, one tribulation at a time, and each had felt like a sheath waiting for its sword. Hers were shut the same way, from the inside, and a shut thing that is asked opens more willingly than one that is struck.
 
-He took the first silver needle from the cloth beside him and set it, light as a breath, at the inside of her left wrist, over the channel that led to the nearest of the dark points. A thread as fine as the one he meant to use would spread through another person's body like ink in water; the needle gave it one straight road and a point to hold to. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it learn her, the way his own body had learned her cold through the whole of the wedding night, and the thread cooled, and changed, and flowed along her channel beside the Frozen Cloud current instead of against it… until it reached the first sealed entrance, and touched it, and stayed there.
+He took the first silver needle from the worn red cloth beside him. They had been his mother's: she had set them at his wrists when he was small and his blood ran too hot for his body, and Xiao Lie had found the roll tucked against him under the stone shelf. He set it, light as a breath, at the inside of her left wrist, over the channel that led to the nearest of the dark points. A thread as fine as the one he meant to use would spread through another person's body like ink in water; the needle gave it one straight road and a point to hold to. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it learn her, the way his own body had learned her cold through the whole of the wedding night, and the thread cooled, and changed, and flowed along her channel beside the Frozen Cloud current instead of against it… until it reached the first sealed entrance, and touched it, and stayed there.
 
 Qingyue drew in a breath.
 

@@ -73,7 +73,7 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 - **Comprehension:** reads her Frozen Cloud channels and the map in one night.
 - **Adaptation Talent:** his body learned her cold through the wedding night; the Scarlet Flame thread takes on her cold quality so it runs *beside* her current, not against it.
 - **Scarlet Flame bloodline:** the thread's source; its heat must be held down the whole time.
-- **Silver needles:** a thread that fine spreads through another body like ink in water; a needle over the nearest channel gives it one straight road and a point to hold. Moved from entrance to entrance. Where the set came from is not yet shown (open for the author).
+- **Silver needles:** a thread that fine spreads through another body like ink in water; a needle over the nearest channel gives it one straight road and a point to hold. Moved from entrance to entrance. **They were his mother's (O062):** Shen Ruyan set them at his wrists when he was small and the pure Scarlet Flame blood ran too hot for a child's body; Xiao Lie found the roll tucked against him under the stone shelf at Ashen Pine Ravine. That is also where the idea of a needle as a road comes from: it was done to him first.
 
 **The steps, per entrance:**
 1. Needle over the channel nearest the sealed point.

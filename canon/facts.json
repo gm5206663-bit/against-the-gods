@@ -1122,7 +1122,18 @@
    "owner": "foundation/MARRIAGE.md",
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-82: the needles are 'okay but you should give that method everything properly'); the detailed mechanics are Sara's working design and the author can overrule",
    "witness": "W-01",
-   "note": "Shown in Chapter 06 (map, the sheath memory, the needle as a road, the first) and Chapter 07 night 3 (the steps, the settling, why fourteen). Where the needles came from is open."
+   "note": "Shown in Chapter 06 (map, the sheath memory, the needle as a road, the first) and Chapter 07 night 3 (the steps, the settling, why fourteen). The needles were his mother's (O062)."
+  },
+  {
+   "id": "O062",
+   "claim": "Yuan's silver needles were his mother Shen Ruyan's. She set them at his wrists when he was small and his pure Scarlet Flame blood ran too hot for a child's body; Xiao Lie found the roll, in worn red cloth, tucked against him under the stone shelf at Ashen Pine Ravine.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "characters/SHEN_RUYAN.md",
+   "ruling": "author: USER-CONFIRMED by delegation 2026-12-02 (W-83: 'Choose yourself'); Sara's choice, the author can overrule",
+   "witness": "W-01",
+   "note": "Shown in Chapter 06 at the first needle. Explains why he thinks of a needle as a road for a thread."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."
