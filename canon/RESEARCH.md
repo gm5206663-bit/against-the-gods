@@ -16,10 +16,11 @@
 | *Ni Tian Xie Shen*, topic chapters 193, 226, 316, 382, 557, 665, 852, 1192, 1223, 1256, 1738, 1924–1931, 2061, 2165; Baidu Baike (Xia Qingyue, Mu Xuanyin, Chu Yuechan, Feng Xue'er); fan wiki (Dragon God Legacy, Scarlet Dragon, Dragon God Realm) | W-01, W-03 | **read for topics**, 2026-12-01 (W-34) | `canon/study/DRAGONS.md`, `BODIES.md`, `DUAL_CULTIVATION.md`, `XIA_QINGYUE_LIFE.md`; O037, O038 |
 | *Ni Tian Xie Shen*, Ch.1891–1892, 1929–1931 | W-01 | **read in full** (English: novelbuddy, novgo; Chinese lines: lnmtl, hjwzw), 2026-12-01 | Situ Xuan in both timelines; the Will's account (C024, C032, C033) |
 | *Ni Tian Xie Shen*, Ch.2 (Chinese) | W-01 | read for the physician's name, 2026-12-01 | 司徒允, first physician (C034) |
+| *Ni Tian Xie Shen*, Ch.3, 14, 20, 26, 29, 31–35 | W-01 | **read for the power study** (English, on disk), 2026-12-01 (W-64) | aura on the body, power over proof, how canon retaliates: `canon/study/POWER_SYSTEM.md`, O045 |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
 | Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
-| Manhua | W-04 | **ch.1–4 viewed** | read with each novel span (OPEN-02) |
-| Donghua | W-05 | **ep.1 clips viewed** | full episode owed (P-005); read with each novel span (OPEN-02) |
+| Manhua | W-04 | **ch.1–9 viewed panel by panel; ch.11–12 mapped; ch.16–17 viewed for the power study (W-64)**; ch.10 owed before Chapter 06 | read with each novel span (OPEN-02); map (manhua → novel): ch.5 = Ch.7–8 · ch.6 = Ch.8–9 · ch.7 = Ch.10–11 · ch.8 = Ch.12–13 · ch.9 = Ch.13 end–14 · ch.11 = Ch.16–17 · ch.12 = Ch.18–19 · ch.16 ≈ Ch.24 ("Mystic Connecting Powder" = the Profound Opening Powder) · ch.17 ≈ Ch.25–28 (the theft, "room 66") |
+| Donghua | W-05 | **ep.1 clips viewed** (iQIYI official recap clips) | full episodes owed (P-005); the Xiao Sect episodes owed for the power study (`canon/study/POWER_SYSTEM.md`); read with each novel span (OPEN-02) |
 | The author's Yuan archive v1.7 | W-07 | **partly studied** (see §6) | the OC and the AU (O001–O035); `canon/SOURCE_ARCHIVE.md` |
 
 ## 2 · Source limits (declare, don't hide)

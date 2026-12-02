@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-01 — Understand, then organise: the read-first system (Sara, forty-ninth pass)
+
+- **The author (W-65):** "Sara understand everything properly. Don't forget about organised systematic synergic and clear and clean and others."
+- **What I found stale:** `Sara/QUICK-REFERENCE.md` and `Sara/UNDERSTANDING.md`, the first pages a fresh session reads, still described Chapter 01, OPEN-14, and a "short paragraphs, plain speech" voice the author rejected (W-43, W-55); no word of forced peace, power over proof, his personality, ROMANCE or the harem. `Sara/README.md` listed the study texts as Ch.1–6 (they are Ch.1–38) and an old sync table. RESEARCH still said manhua ch.1–4. RULES §2 put "0. brief" after step 3, and nothing in the pass told me to re-read OC, WRITING §8–10 or POWER_SYSTEM before writing. That gap is why the same mistakes came back.
+- **My own error, corrected:** last pass I told the author that `Sara/` being git-ignored was an undisclosed mistake. It is deliberate and documented (`Sara/README.md`): the repo is public and his words are private. Nothing changes.
+- **Done:** both Sara pages rewritten to the current orders and understanding; Sara/README corrected; `tools/brief.py` now opens with **§0 Read before writing** (config `read_first`: newest author words, OC, WRITING §8–10, POWER_SYSTEM §6, ROMANCE §2, POWER_MAP, newest lessons), lists only real blockers (20 settled OPEN items counted, not listed), and the use-everything board finds state lines through `state_probes` (before, every state read "never on page"). RULES §2 pass reordered with the read-first step; README start-here, status line, tree and tool table updated; RESEARCH rows corrected, with the manhua→novel chapter map and the power-study reading recorded.
+- **Reread for W-64's "many places":** Chapters 03–04 confrontations checked against POWER_SYSTEM §6 (the zhengtu, the hall and Xiao Bo, the burning cup, the cousin's shoulder, the window). They answer with power and cost. What still falls short of canon style is cadence (Ch.04 10.0, Ch.05 10.2 against the 11.5 floor; Ch.01–02 9.7, accepted).
+
 ## 2026-12-01 — Power, not proof: the stable rewritten; POWER_SYSTEM study (Sara, forty-eighth pass)
 
 - **The author (W-64), second offence of W-44:** the Chapter 05 Xiao Yang "no proof / beans / whose side the clan takes" scene is "complete nonsense"; "Yuan spiritual pressure was enough"; study the power system deeply in the novel, manhua and donghua; I was again forcing things balanced and peaceful; canon style and Yuan's personality are ignored in many places.

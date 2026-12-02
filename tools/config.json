@@ -281,5 +281,70 @@
   "sync_lag_tolerance": 0
  },
  "state_lines_note": "Values follow the chapter footers, not the designed checkpoint in foundation/OC.md. The first drafted chapter starts them (likely True Profound 3 / 54 / 3 / 3 / restored / intact). Realm lines lead with a number when written as e.g. '3 (True Profound)' so the monotone check can read them.",
- "skills_note": "Adaptation Talent is shown through effect, never named in narration as an agent; the probe 'adapt' only checks it is felt on the page. Every skill here must have a foundation/TECHNIQUES.md row (technique_ledger.py)."
+ "skills_note": "Adaptation Talent is shown through effect, never named in narration as an agent; the probe 'adapt' only checks it is felt on the page. Every skill here must have a foundation/TECHNIQUES.md row (technique_ledger.py).",
+ "read_first": [
+  [
+   "Sara/AUTHOR_WORDS.md",
+   "the author's newest words (bottom); every standing order is his"
+  ],
+  [
+   "foundation/OC.md",
+   "Yuan: Philosophy, Voice law, personality table (WRITING §10.1)"
+  ],
+  [
+   "WRITING.md",
+   "§8 canon style and §8.1 register; §9 no forced peace (incl. §9.8 power, not proof); §10 his personality"
+  ],
+  [
+   "canon/study/POWER_SYSTEM.md",
+   "§6 before any confrontation: the realm gap in the body; power answers, not proof"
+  ],
+  [
+   "foundation/ROMANCE.md",
+   "§2 the line by age; §4 the harem goes naturally (only O043, O044 fixed)"
+  ],
+  [
+   "foundation/POWER_MAP.md",
+   "who can do what and who knows what, now"
+  ],
+  [
+   "LESSONS.md",
+   "the newest lessons (L37–L41) are the mistakes most likely to repeat"
+  ]
+ ],
+ "state_probes": {
+  "Yuan realm": [
+   "True Profound"
+  ],
+  "Entrances open": [
+   "entrance",
+   "Profound Entrance"
+  ],
+  "Sword Tribulations": [
+   "Sword Tribulation"
+  ],
+  "Sword Souls": [
+   "Sword Soul"
+  ],
+  "Hengliu": [
+   "Hengliu"
+  ],
+  "Virgin Seed": [
+   "Virgin Seed",
+   "dragon's essence",
+   "yang essence"
+  ],
+  "Qingyue realm": [
+   "tenth level of the True Profound",
+   "tenth level of the Elementary"
+  ],
+  "Location": [
+   "courtyard"
+  ],
+  "Wounds": [
+   "frost scar",
+   "scar",
+   "blood"
+  ]
+ }
 }

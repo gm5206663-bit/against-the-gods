@@ -2,7 +2,7 @@
 
 **Owns: what the novel and manhua show about how strength acts on the weaker side: aura and pressure on the body, realm gaps, backing and status, power over truth, and how the weak behave in front of the strong. The realm ladder itself is C006; who holds which realm is `foundation/POWER_MAP.md`.**
 
-Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 "Mystic Connecting Powder" and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** the episodes exist only as video on unofficial hosts, which I can't watch. Tried 2026-12-01 (search for season 1 episode listings). Still owed.
+Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 "Mystic Connecting Powder" and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** not yet seen for these scenes. Full episodes are video on unofficial hosts that I can't play (searched 2026-12-01); the reachable route is iQIYI's official clips, as for episode 1 (P-005). Owed for the Xiao Sect episodes.
 
 ---
 

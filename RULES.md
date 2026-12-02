@@ -37,10 +37,12 @@
 ## 2 · The pass
 
 ```
+0. brief + read first            python3 tools/brief.py — its §0 lists what to re-read before any writing:
+                                 the newest author words, OC.md, WRITING §8–10, POWER_SYSTEM §6, ROMANCE §2,
+                                 POWER_MAP, the newest lessons (config read_first; W-65)
 1. identify source boundaries   exclude unrelated later/novel passages; the index cutoff is only heuristic
-2. read that span in full       novel text + any available primary map/chart; note visual/provenance gaps
+2. read that span in full       novel text + the manhua pages + the donghua where reachable; note gaps
 3. inventory in source order    identify retained, altered, already shown and deferred beats
-0. brief                         python3 tools/brief.py   (blockers, derived state, owed beats, pressure, board)
 4. write                         chapters/ — one pass, the beat written once (LESSONS F1)
 5. check                         python3 tools/run_all.py  (--selftest after any tool edit)
 5b. cold read                    the whole chapter, once, as a reader (gate 13)

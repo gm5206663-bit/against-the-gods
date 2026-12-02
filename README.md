@@ -4,7 +4,7 @@
 
 Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`).
 
-**Status, 1 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapters 01 and 02 accepted by the author (W-33); Chapters 03 and 04 drafted and awaiting the author, at 4–5k words (W-34). Before drafting, read `foundation/POWER_MAP.md` (W-38). Only the author accepts a chapter; uploading a file does not accept it.
+**Status, 1 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapters 01 and 02 accepted by the author (W-33); Chapters 03, 04 and 05 drafted and awaiting the author, at 4–5k words (W-34). Before drafting, run `python3 tools/brief.py` and re-read everything its §0 lists (W-38, W-65). Only the author accepts a chapter; uploading a file does not accept it.
 
 **Steward:** Sara. All foundation, canon, tooling and chapter bookkeeping below are maintained by Sara unless a file says otherwise. The author decides story and source questions (see `OPEN.md`).
 
@@ -18,7 +18,7 @@ Single working folder for the **Against the Gods** adaptation of the Chinese web
 4. Read `CANON.md` — how we know what we know: witness classes, the witness registry, what is contested, what is ours, what has been withdrawn.
 5. Read `LESSONS.md` — every lesson the author's earlier serials paid for, with what enforces each one here. Then `PROBLEMS.md` — everything known to be wrong or owed.
 6. Read `WRITING.md` for voice, point of view and scene craft; `foundation/ARC_01.md` for the arc plan; `foundation/CAST.md` for the canon people.
-7. Before drafting run `python3 tools/brief.py`. Work in `chapters/`. Track research in `canon/`. Keep state modules in `foundation/` and one file per person in `characters/`. Run tools from `tools/`.
+7. Before drafting run `python3 tools/brief.py` and read everything in its §0 (the author's newest words, OC, WRITING §8–10, POWER_SYSTEM §6, ROMANCE §2, POWER_MAP, newest lessons). Work in `chapters/`. Track research in `canon/`. Keep state modules in `foundation/` and one file per person in `characters/`. Run tools from `tools/`.
 
 ## Project shape
 
@@ -47,7 +47,8 @@ Against the Gods — Project (Current)/
 ├── characters/          one full file per person (README is the index and template)
 ├── canon/               RESEARCH, facts.json, scene coverage,
 │                        SOURCE_ARCHIVE (map of the author's Yuan archive in Drive),
-│                        study/ (topic studies: dragons, bodies, dual cultivation, Qingyue)
+│                        study/ (topic studies: power system, dragons, bodies, dual cultivation,
+│                        trials, Qingyue)
 ├── tools/               the sixteen-layer suite + brief, accept, seal (table below)
 ├── chapters/            Chapter_NN_*.md
 └── Sara/                Sara's private workshop (excluded from public snapshot)
@@ -77,7 +78,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | 16 | `tools/publish_check.py` | the public tree is safe: no credentials, no e-mail addresses, `Sara/` ignored and untracked |
 | — | `tools/selftest.py` | mutation red-tests prove each checker still turns red; warn probes prove the report-only layer still responds (counts printed by the run) |
 | — | `tools/run_all.py` | runs every layer, aggregates honestly |
-| — | `tools/brief.py` | next-chapter cockpit + use-everything board (`--write` saves to `Sara/`) |
+| — | `tools/brief.py` | next-chapter cockpit: §0 read-first list, real blockers, state, owed beats, use-everything board (`--write` saves to `Sara/`) |
 | — | `tools/accept.py` | records the **author's** acceptance of a chapter (hash-protected) |
 | — | `tools/index_chapters.py` | chapter list from the cards |
 | — | `tools/seal.py` | regenerates MANIFEST.sha256 |

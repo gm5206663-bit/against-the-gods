@@ -51,15 +51,27 @@ def build():
     newest = allc[-1] if allc else None
     w("# BRIEF — next chapter cockpit")
     w()
+    w("## 0 · Read before writing (W-65: understand everything properly)")
+    for path, why in cfg.get("read_first", []):
+        mark = "" if (C.root() / path.split(" ")[0]).exists() else "  [MISSING]"
+        w(f"- {path} — {why}{mark}")
+    if not cfg.get("read_first"):
+        w("- none configured (tools/config.json read_first)")
+    w()
     w("## 1 · Position")
     if newest:
         w(f"- Newest file: {newest.name} · STATUS {newest.status} · CANON BASE: {newest.card.get('CANON BASE', '—')}")
     w(f"- Drafted chapters: {len(drafted)} · next to write: Chapter {(drafted[-1].num + 1) if drafted else 1:02d}")
     w()
     w("## 2 · Blockers")
+    settled = 0
     for m in re.finditer(r"(?m)^### (OPEN-\d\d) · (.+?) — \*\*(.+?)\*\*", C.read("OPEN.md")):
-        if "RESOLVED" not in m.group(3).upper():
-            w(f"- {m.group(1)} {m.group(2)} — {m.group(3)}")
+        st = m.group(3).upper()
+        if any(k in st for k in ("RESOLVED", "DECIDED", "STANDING")):
+            settled += 1
+            continue
+        w(f"- {m.group(1)} {m.group(2)} — {m.group(3)}")
+    w(f"- ({settled} OPEN items resolved, decided or standing; not listed)")
     for c in C.problems():
         if c[-1].lower() == "open":
             w(f"- {c[0]} [{c[1]}] {c[3][:90]} — owed by {c[4]}")
@@ -102,7 +114,11 @@ def build():
         w("- no entity past its threshold")
     w()
     w("## 7 · Use-everything board")
-    names = [("state", s if isinstance(s, str) else s["name"], [s if isinstance(s, str) else s["name"]]) for s in cfg.get("state_lines", [])]
+    sp = cfg.get("state_probes", {})
+    names = []
+    for s in cfg.get("state_lines", []):
+        nm = s if isinstance(s, str) else s["name"]
+        names.append(("state", nm, sp.get(nm, [nm])))
     names += [("skill", s["name"], s.get("probes", [s["name"]])) for s in cfg.get("skills", [])]
     names += [("ensemble", e["name"], e.get("probes", [e["name"]])) for e in cfg.get("ensemble", [])]
     if cfg.get("appearance", {}).get("probes"):
