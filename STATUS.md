@@ -13,9 +13,9 @@
 | Foundation | **laid, reorganised** | 2026-12-01, Sara. Arc plan (`foundation/ARC_01.md`) and canon cast (`foundation/CAST.md`) added; CRAFT merged into WRITING §7 |
 | Lesson book | **written** | `LESSONS.md`, categories A–L |
 | Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
-| canon/facts.json | **partly verified** | W-01…W-07; C008–C019 and the new C029–C030 verified (Ch.1–6, 37, 38, 214); C020–C028 provisional (P-002, read before the chapter that leans on them); C001 and C004 withdrawn; O001–O026 author-approved; O027–O028 WORKING (OPEN-13) |
+| canon/facts.json | **partly verified** | W-01…W-07; C001–C041: C003, C007 and C021–C028 provisional (P-002, read before the chapter that leans on them), C002 contested, C001 and C004 withdrawn, the rest verified on the page (C020 from Ch.32, W-90); O001–O063 authored (each with its authority and ruling) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–02 accepted; 03–07 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); 03–07 drafted (canon Ch.4–24), awaiting the author |
+| chapters/ | **Chapters 01–02 accepted; 03–07 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); 03–07 drafted (canon Ch.4–24), awaiting the author. **Chapter 01 changed after acceptance** (W-86: "only grandson"), so its recorded sha is stale until the author re-accepts |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -23,13 +23,13 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | A Good Beginning | **accepted** (re-accepted W-70) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
+| 01 | A Good Beginning | **accepted** (re-accepted W-70; changed W-86, re-acceptance owed) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
 | 02 | The Procession | **accepted** (re-accepted W-70) | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.8k words; W-66 canon cadence 13.6 accepted W-70) |
 | 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-43 canon style, W-44 costs, W-55 register; ~5.0k words) |
 | 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-02 (Sara, W-43, W-44 costs, W-66 canon cadence 14.4; ~5.0k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
 | 05 | Still Tonight | **draft** | Ch.9 (second half)–13: Yulong's order, the Pearl, the grass and the red-haired girl, Lingxi on the hill; Yuan's dawn: the robe, the stable, the mark at breakfast | 2026-12-02 (Sara, W-51, W-64 stable, W-66 canon cadence 14.0; ~5.0k words) |
-| 06 | The Weight of a Realm | **draft** | Ch.14–16: the eagle seal and the bell, the Xiao Sect letter in the Elders' hall, Xiao Bo's pressure and the Sword Souls, the "wasted treasures" barb, Yulong thrown over the wall, the first of the thirty-three; the infirmary: Che sees Yulong's broken face and knows he paid (canon Ch.17 moved forward, W-78) | 2026-12-02 (Sara, W-71; ~4.7k words; manhua ch.9–10 and donghua ep.3 used) |
-| 07 | The Hand That Reached | **draft** | Ch.17–24: the grave and "not your real child", the chicken soup, Yulong's hand at the gate (O058), the Xiao Sect at five in the afternoon, Moshan, the Powder, the whispered methods and the kowtow, "like his name", fourteen entrances, Lingxi in black and Moshan on the roof; W-79: every cast member placed from their card (the bride's return to the Xia house with Yuanba, Qingyue signals her master, Che at the gate, Lingxi fierce); W-84: Moshan refuses to judge the Villa's disciple | 2026-12-02 (Sara, W-74, W-77; ~4.7k words; manhua ch.11–14) |
+| 06 | The Weight of a Realm | **draft** | Ch.14–16: the eagle seal and the bell, the Xiao Sect letter in the Elders' hall, Xiao Bo's pressure and the Sword Souls, the "wasted treasures" barb, Yulong thrown over the wall, the first of the thirty-three; the infirmary: Che sees Yulong's broken face and knows he paid (canon Ch.17 moved forward, W-78) | 2026-12-02 (Sara, W-71, audit W-87; ~5.5k words; manhua ch.9–10 and donghua ep.3 used) |
+| 07 | The Hand That Reached | **draft** | Ch.17–24: the grave and "not your real child", the chicken soup, Yulong's hand at the gate (O058), the Xiao Sect at five in the afternoon, Moshan, the Powder, the whispered method (one, aimed at Lingxi) and the kowtow, "like his name", fourteen entrances, Lingxi in black and Moshan on the roof; W-79: every cast member placed from their card (the bride's return to the Xia house with Yuanba, Qingyue signals her master, Che at the gate, Lingxi fierce); W-84: Moshan refuses to judge the Villa's disciple | 2026-12-02 (Sara, W-74, W-77, W-79, W-84, audit W-86–W-88; ~5.5k words; manhua ch.11–14, donghua ep.3) |
 
 ## Current state
 
@@ -47,12 +47,12 @@ Mirrors `python3 tools/state.py --current` (Chapter 07 footer).
 
 ## Open threads (pointer)
 
-`OPEN.md`: **OPEN-13** (Chapter 01's two new WORKING designs, O027 and O028; they stand unless overruled) and **OPEN-15** (adaptation staging); OPEN-14 resolved (O030). `PROBLEMS.md`: P-002 (remaining provisional rows); P-003 resolved (C006 verified).
+`OPEN.md`: nothing blocks; four questions wait on the author with standing choices (Gu Yunting's whereabouts, Chapter 01 re-acceptance, the W-76 combat table, housekeeping); OPEN-18 delegation stands. `PROBLEMS.md`: P-002 open (Ch.25–36, manhua ch.15–20 and donghua ep.4 owed before Chapter 08); P-005 paid; P-001, P-003, P-004 closed. Chapter 08's debts: `Sara/drafts/AUDIT_W85.md` § Owed to Chapter 08.
 
 ## Acceptance
 
-No chapter accepted. Uploading is not acceptance.
+Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01's text has changed since (W-86) and waits for re-acceptance. Chapters 03–07 are drafts. Uploading is not acceptance.
 
 ## Reseal
 
-MANIFEST.sha256 regenerated by `tools/seal.py` after the reorganisation pass, 2026-12-01.
+MANIFEST.sha256 is regenerated by `tools/seal.py` at the end of every pass (latest: W-90, 2026-12-02).

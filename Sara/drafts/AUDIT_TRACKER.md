@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-root files in the listed order, from HISTORY.md (chapters W-86–W-88; characters W-88; foundation W-89; canon W-90).
+root files: HISTORY.md, LESSONS.md, README.md, the three REVISION files, RULES.md, STORY.md, WRITING.md (OPEN, PROBLEMS, STATUS done W-90); then Sara/, tools/. Ordered (chapters W-86–W-88; characters W-88; foundation W-89; canon W-90).
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -90,14 +90,14 @@ chapters → characters → foundation → canon → root files → Sara → too
 | CANON.md | 1656 | **done** (W-90): W-01/W-04/W-05/W-06 rows stale; departure contest now O055; zhengtu adopted in Ch03; two donghua variants (age eighteen, '18 years'); folder index missing two study files |
 | HISTORY.md | 10867 | pending |
 | LESSONS.md | 9515 | pending |
-| OPEN.md | 1787 | pending |
-| PROBLEMS.md | 482 | pending |
+| OPEN.md | 1787 | **done** (W-90): 'Rulings needed: Nothing' hid four open author questions (Gu Yunting, Ch01 re-acceptance, W-76 table, housekeeping); OPEN-08's 'first mornings'; OPEN-13 WORKING wording |
+| PROBLEMS.md | 482 | **done** (W-90): P-002 still dated day one (Ch.4–6 Chinese, donghua clips); P-004 not marked superseded by O055 |
 | README.md | 1474 | pending |
 | REVISION_2026-12-01_CH01-02_CONTINUITY.md | 220 | pending |
 | REVISION_2026-12-01_CH01-02_W46.md | 531 | pending |
 | REVISION_2026-12-02_CH01-02_W66_CADENCE.md | 321 | pending |
 | RULES.md | 2014 | pending |
-| STATUS.md | 867 | pending |
+| STATUS.md | 867 | **done** (W-90): facts row (C020–C028, O027–O028 WORKING); 'No chapter accepted' contradicted the ledger; Ch01 stale sha not shown; Ch07 'methods'; Ch06/07 word counts ~4.7k (are ~5.5k); open-threads pointer to resolved OPEN-13/15 |
 | STORY.md | 1775 | pending |
 | WRITING.md | 2747 | pending |
 | Sara/QUICK-REFERENCE.md | 874 | pending |
@@ -152,3 +152,5 @@ Also closed: CAST (Yulong crippled, Gu Yunting away, Ling Wugou row, Lingxi's ni
 Biggest finds: RESEARCH, CANON.md and the facts witnesses still described the reading as it stood on day one (novel Ch.1–36 "owed", manhua ch.1–4, donghua "clips"). SCENE_COVERAGE_007 and the Chapter 07 footer still had Moshan's pre-W-84 line and "methods" in the plural. SCENE_COVERAGE_005 was missing the bride's tea. POWER_SYSTEM said Yuan was two realms above every young man.
 
 New, from reading the canon rows against the text: with Yulong crippled before the assembly, Kuangyun's canon pick Xiao Chengzhi (C017) becomes the natural choice at the assembly (B-29). The Third Elder is Xiao Ze (Ch.25). The Fourth Elder, Xiao Cheng, is the clan's chief of law enforcement (Ch.29–32), the man through whom the clan-law pressure of W-84 lands.
+
+Also W-90: SOURCE_ARCHIVE C020 split; facts C016 note → O055; C030 note names the Third and Fourth Elders; ADAPTATION_LOG D15 and OPENING_MATRIX rows 25–29 and 31 carry Chengzhi and Chu Yueli's Ch.32 cause; SC_001/002 acceptance history checked against git (8f14700 W-33, 6fb8c61 W-46, 6b29317 W-49, fc52d48 W-70); SC_002 sha line corrected. Root files OPEN, PROBLEMS, STATUS done.

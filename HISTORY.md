@@ -449,3 +449,7 @@ Bride's tea (Ch05), Dongling restored (Ch05, Ch07), the bride's third-day return
 ## 67th pass · W-86–W-89 the full audit (2026-12-02)
 
 Every file read in full, tracked in `Sara/drafts/AUDIT_TRACKER.md`: chapters (W-86–W-87), characters (W-88), foundation (W-89). Night-4 timing for the last eighteen entrances; POWER_MAP brought to Chapter 07; KNOWLEDGE S-10 corrected; TECHNIQUES constitution rows; TALENT under W-75; Discoveries footers in Ch04 and Ch07.
+
+## 68th pass · W-90 · 2026-12-02 · audit: canon/ and three root files
+
+The author: "Continue". Every file under canon/ read in full (RESEARCH, SOURCE_ARCHIVE, SCENE_COVERAGE_001–007, facts.json, the eight study files), then CANON.md, OPEN.md, PROBLEMS.md and STATUS.md. Found and fixed: the reading records still described day one (novel Ch.1–36 owed, manhua ch.1–4, donghua clips); SCENE_COVERAGE_007 and the Chapter 07 footer kept Moshan's pre-W-84 line and plural "methods"; SCENE_COVERAGE_005 lacked the bride's tea; POWER_SYSTEM put Yuan two realms above every young man; XIA_QINGYUE_LIFE replayed canon Ch.31; STATUS said no chapter was accepted and hid Chapter 01's stale sha; OPEN said nothing waited on the author while four questions did. Missing and now carried: Xiao Chengzhi as the Sect's natural choice once Yulong is crippled (B-29, C017), the Third Elder Xiao Ze and the Fourth Elder Xiao Cheng, chief of law enforcement (Ch.25, 29–32), Chu Yueli's own cause at the assembly (Ch.32), two donghua age variants (CANON §3). C020 verified from Ch.32. Gates: see the commit.

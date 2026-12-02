@@ -56,4 +56,4 @@ Every adaptation that covers this span, what was actually seen, and what it gave
 ## Verification
 
 - `tools/run_all.py`: see the pass record in HISTORY.
-- Human/source review: accepted by the author (W-33; rewritten W-46, re-accepted W-49 and W-70). Chapter 01's recorded sha is stale after the W-86 fix and waits for his re-acceptance.
+- Human/source review: accepted by the author (W-33; rewritten W-46, re-accepted W-49 and W-70). Chapter 02's recorded sha still matches its text (checked W-90); Chapter 01's is stale after the W-86 fix.

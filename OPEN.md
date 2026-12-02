@@ -10,7 +10,12 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 
 ## Rulings needed, not blocking
 
-Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
+Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only what truly needs the author. Each has a standing choice, so none blocks the work.
+
+- **Gu Yunting during the wedding days.** Sara's choice: away at the Villa; Ling Wugou carries his word (Chapter 08). The other way (in the city and at the wedding) would change Chapter 03.
+- **Chapter 01 re-acceptance.** The W-86 fix ("only grandson") changed the accepted text, so its recorded sha (`chapters/ACCEPTED.json`) is stale.
+- **The W-76 combat table** (Yuan at True 4 against each realm, `foundation/CHARACTER_STATS.md` §5): given in a reply, not yet confirmed.
+- **Housekeeping:** clearing `.cache` and running `git gc` to shrink the workspace.
 
 ## Resolved
 
@@ -51,7 +56,7 @@ After his order ("use novel manhua donghua and others everything possible"), Cha
 
 ### OPEN-13 · Chapter 01's new staging — **RESOLVED 2026-12-01 (author accepted Chapters 01–02, W-33)**
 
-Chapter 01 needed two things no file had decided. Both are **WORKING**, and one line from the author changes either:
+Chapter 01 needed two things no file had decided. Both were **WORKING** when asked; acceptance settled them, and one line from the author still changes either:
 - **O027 (revised in the rewrite):** at dawn Yuan rides the hurry-the-bride gifts to the Xia gate himself, which is why he is away from the bowl. The news reaches him there, and Qingyue, unseen behind the screen, sends him home: "Go. The hour can wait." This follows your archive (file 36 §5.1) and replaces my first idea, a stone on the hill.
 - **O028 (cut down in the rewrite):** Yuan sends Hong to ride at Xiao Che's stirrup out of care, because his brother went cold that morning. Yulong notices and switches from murder to patience. Yun Che's warning and Lingxi's corridor list are withdrawn: canon has no such beat, and they were explanation, not scene.
 
@@ -108,7 +113,7 @@ The author asked Sara to learn it from his other projects first. Sara studied th
 
 ### OPEN-08 · Qingyue's departure — **RESOLVED 2026-12-01 (delegated: "sara you naturally decide")**
 
-Sara's design (O025, D11), approved by the author (OPEN-11). Canon's trigger stands: she leaves the afternoon Kuangyun's party goes, before the planned month is out (C016). **Timing set by the author 2026-12-02 (W-72): she stays four days** — day 5, the afternoon after the gathering (O055, C040). Canon's early departure stays; only the cause changes. Yuan opened all 54 entrances in the first mornings, so Chu Yueli takes her at once. The cultivation checkpoint moves from month-end to the departure (O017). P-004 is closed.
+Sara's design (O025, D11), approved by the author (OPEN-11). Canon's trigger stands: she leaves the afternoon Kuangyun's party goes, before the planned month is out (C016). **Timing set by the author 2026-12-02 (W-72): she stays four days** — day 5, the afternoon after the gathering (O055, C040). Canon's early departure stays; only the cause changes. Yuan opened all 54 of her entrances over nights 2–4 (O055, O061), so Chu Yueli takes her at once. The cultivation checkpoint moves from month-end to the departure (O017). P-004 is closed.
 
 ### OPEN-09 · Written character for Yuan's name — **RESOLVED 2026-12-01 (delegated: "It's on you")**
 
