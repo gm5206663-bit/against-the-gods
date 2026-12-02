@@ -23,7 +23,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `ADAPTATION_MODULE.md` | the divergence rules: canon is the ore, the trajectory is ours | `ADAPTATION_LOG.md` |
 | `ADAPTATION_LOG.md` | the dated ledger of every divergence (D##) | `tools/divergence_engine.py` |
 | `MARRIAGE.md` | Yuan and Qingyue: love before the wedding, the wedding night, the four distinctions, the 54 treatment, the weeks before she leaves, the long-distance marriage | XIA_QINGYUE, OC, TALENT; chapters 03–04, 11 |
-| `ROMANCE.md` | love, desire and possessiveness; the intimacy line by age (on the page / off it); Yuan's harem (WORKING, OPEN-20) and Yun Che's canon harem adapted; dual cultivation on the page |
+| `ROMANCE.md` | love, desire and possessiveness; the intimacy line by age (on the page / off it); the harem's fixed points (O043 Qingyue first; O044 Shui Yingyue) with the rest left to the story; dual cultivation on the page |
 | `FAMILY_HISTORY.md` | the Jiang and Shen families, the dragon line, the rescue of Qingyue, Ashen Pine Ravine, who knows it | OC, KNOWLEDGE, `characters/` |
 | `SWORD_PATH.md` | the Returning Current, Hengliu's history, Yuan's sword milestones, inherited versus his own | TECHNIQUES, NATURAL_TALENTS |
 | `FATE.md` | the Ancestral Will, the Artifact, the Chain, how Yuan changes Yun Che's fate, what the Will knows | KNOWLEDGE, XIAO_LINGXI, XIA_QINGYUE |

@@ -1,8 +1,8 @@
 # ROMANCE — love, desire, possessiveness and the harem
 
-**Owns: the intimacy line (what goes on the page and what stays off it, by age), Yuan's way of loving and wanting, the harem structure for Yuan and for Yun Che in this AU, and how dual cultivation is written. Yuan and Qingyue's own marriage is in `MARRIAGE.md`; canon's whole record of dual cultivation is in `canon/study/DUAL_CULTIVATION.md`.**
+**Owns: the intimacy line (what goes on the page and what stays off it, by age), Yuan's way of loving and wanting, the author's fixed points for the harem (everything else develops naturally), and how dual cultivation is written. Yuan and Qingyue's own marriage is in `MARRIAGE.md`; canon's whole record of dual cultivation is in `canon/study/DUAL_CULTIVATION.md`.**
 
-Built 2026-12-01 (W-62: "do what's possible for you… you are my partner"). Source of the asks: the author's W-50 and W-53 to W-62 in `Sara/AUTHOR_WORDS.md`. The novel is a harem story, and desire and union are part of its world and its cultivation. Its people treat them as natural. This AU keeps that, and writes it inside the line in §2.
+Built 2026-12-01 (W-62: "do what's possible for you… you are my partner"). Source: the author's W-50, W-53 to W-63 in `Sara/AUTHOR_WORDS.md`. The novel is a harem story, and desire and union are part of its world and its cultivation. Its people treat them as natural. This AU keeps that, and writes it inside the line in §2.
 
 ---
 
@@ -23,26 +23,30 @@ Built 2026-12-01 (W-62: "do what's possible for you… you are my partner"). Sou
 - Euphemism doesn't move the line. `tools/config.json` locks catch the common ones in prose.
 - In the canon timeline the cast reaches 18 after Floating Cloud City and the first sect years (Yun Che enters the story at 16). Adult scenes belong there or later, never pulled earlier by changing ages for that purpose.
 
-## 3 · How Yuan loves (from OC Philosophy)
+## 3 · How Yuan loves (OC Philosophy; USER O043)
 
-1. **Desire, stated plainly.** He says what he wants and does not dress it up. Not crude, not shy.
-2. **Possessive, openly.** He marks what's his where rivals can see it: the neck mark aimed at Yulong; "She's mine first" to Chu Yueli; "Look all you like." He doesn't hide jealousy, he acts on it.
-3. **Her will counts.** He wants, she chooses. Qingyue's agency comes first in every scene (MARRIAGE §8). Possessive never means forced: anyone who takes a woman as a cauldron is a villain in this novel (DUAL_CULTIVATION §1), and Yuan despises it.
-4. **Never drops a desire, may change the method.** The Frozen Cloud wait is the model: "Then we wait", and he complains about it every night.
-5. **Playful.** Teasing is part of how he courts (the mosquito, "I'll make sure it bites again… I mean, I'll deal with it").
+1. **His taste:** strong, beautiful women (O043). Strength means more than a realm: will, pride, skill, a spine.
+2. **Qingyue is first in his heart, always.** That never changes (O043). Whoever else comes into his life, she stays first.
+3. **Desire, stated plainly.** He says what he wants and doesn't dress it up. Not crude, not shy.
+4. **Possessive, openly.** He marks what's his where rivals can see it: the neck mark aimed at Yulong; "She's mine first" to Chu Yueli; "Look all you like." He doesn't hide jealousy, he acts on it.
+5. **Her will counts.** Possessive never means forced. Anyone who takes a woman as a cauldron is a villain in this novel (DUAL_CULTIVATION §1), and Yuan despises it.
+6. **Never drops a desire, may change the method.** The Frozen Cloud wait is the model: "Then we wait", and he complains about it every night.
+7. **Playful.** Teasing is part of how he courts (the mosquito, "I'll make sure it bites again… I mean, I'll deal with it").
 
-## 4 · Yuan's harem (WORKING, OPEN-20)
+## 4 · The harem: natural, not fixed (USER, W-63)
 
-- **Qingyue is first and principal.** Childhood love, the wife who chose him (O034). No later woman displaces her, and every later woman's story is also a story about Qingyue's reaction.
-- **More women are possible, not fixed.** The novel's logic allows it, and Yuan's "desire, not labels" doesn't forbid it. Any woman added must be **earned in scenes**: a real meeting, a real pull, a cost, Qingyue's response. None is assigned in advance.
-- **His possessiveness runs both ways.** A rival for him meets Qingyue's cold, and Frozen Cloud cold is not a metaphor.
-- **Not in arc 1.** Floating Cloud City is Qingyue's month. Candidates are proposed at arc planning, recorded in OPEN-20, and the author can name, veto or reorder them at any time.
+The author: "Why you fixing things? This go naturally, we see." So this file sets no roster, no quotas and no rules about who belongs to whom. Who comes into Yuan's life, and into Che's, develops in the story from the people, the meetings and the butterflies.
 
-## 5 · Yun Che's harem in this AU (CANON, adapted)
+**Fixed by the author, and only these:**
 
-- **Changed by the AU:** Qingyue is Yuan's wife, not Che's (W-29). Che is unengaged and closer to Lingxi (Ch.05: "If you weren't my little aunt…").
-- **Canon's women stay his** and are met where canon meets them, with butterflies traced: Xiao Lingxi, Jasmine, Cang Yue, Feng Xue'er, Chu Yuechan, Caizhi, Mu Xuanyin, Shen Xi, Qianye Ying'er. Read each one's chapters in full before staging her (L38); record any change as a butterfly with an O-row.
-- **The Yuan–Che crossing:** where Yuan's path touches a woman canon gives to Che (the trials, O041/O042; Chu Yuechan's pair slot at the Dragon God's Trial stays hers and Che's, per the W-49 decision), the default is canon's pairing. Changing it needs an author ruling.
+| Ruling | Row |
+|---|---|
+| Yuan likes strong, beautiful women; Qingyue is first in his heart always | O043 |
+| Shui Yingyue joins Yuan's harem in the future | O044 |
+
+**Shui Yingyue (水映月), from canon:** eldest daughter of Glazed Light Realm King Shui Qianheng and Cheng Wanxiao; elder sister of Shui Meiyin (the "Glazed Light Twin Beauties"); one of the Four God Children of the Eastern Divine Region; Water laws; fifth level of the Divine Master Realm at the Profound God Convention, where she fights Yun Che (Ch.1216–1218); later Glazed Light Realm King. She is cool, composed and known for almost never showing emotion, and fiercely protective of her sister ("Speak! What did you do to my sister?", Ch.1204). Her name mirrors Qingyue's (映月 / 清月). In canon her mother arranges her marriage to Yun Che (Ch.1876). In this AU she is Yuan's, a butterfly whose how and when the story decides. Read those chapters in full before she is staged (L38).
+
+**Canon's other women:** where each of them ends up isn't decided here. Canon is the starting point; the story moves it. Each change is recorded as a butterfly with its O-row when it happens, not before.
 
 ## 6 · Dual cultivation on the page
 

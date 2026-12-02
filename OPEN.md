@@ -10,13 +10,15 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 
 ## Rulings needed, not blocking
 
-Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
-
-### OPEN-20 · Yuan's harem beyond Qingyue — **WORKING (Sara, 2026-12-01, W-62)**
-
-Sara's working rule (`foundation/ROMANCE.md` §4): Qingyue is first and principal; more women are possible but none is assigned in advance; each must be earned in scenes, with Qingyue's response shown; nothing in arc 1. Candidates are proposed at arc planning. The author can name, veto or reorder them at any time. Not blocking.
+Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
 
 ## Resolved
+
+### OPEN-20 · Yuan's harem beyond Qingyue — **RESOLVED 2026-12-01 by the author (W-63)**
+
+Not a roster: it goes naturally in the story. Fixed: Qingyue first in his heart always; Yuan likes strong, beautiful women (O043); Shui Yingyue joins his harem in the future (O044). Sara's W-62 rule ("none assigned", "canon's women stay Che's") was withdrawn.
+
+---
 
 ### OPEN-19 · The Phoenix God and Dragon God trials and the Dragon-Phoenix God bloodline (O041, O042) — **DIRECTION DECIDED 2026-12-01 by Sara under the author's delegation (W-47, OPEN-18)**
 

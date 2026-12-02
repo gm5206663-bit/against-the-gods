@@ -864,6 +864,28 @@
    "ruling": "Sara's decision under the author's delegation (OPEN-19, OPEN-18)",
    "witness": "W-01, W-07",
    "note": "Corrected W-48: the author pointed out that 'once in life' is per person. Final arc design after Ch.111–119, 182–190, 316 are read."
+  },
+  {
+   "id": "O043",
+   "claim": "Yuan is drawn to strong, beautiful women. Qingyue is first in his heart always, and that never changes.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ROMANCE.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-63)",
+   "witness": "W-07",
+   "note": "Also stands behind the W-50 neck-mark beat (see Sara/AUTHOR_WORDS.md). Who else enters his life develops naturally in the story; nothing beyond O043/O044 is fixed in advance."
+  },
+  {
+   "id": "O044",
+   "claim": "Shui Yingyue (水映月; Glazed Light Realm King's eldest daughter, one of the Four God Children of the Eastern Divine Region, Water laws) joins Yuan's harem in the future.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ROMANCE.md",
+   "ruling": "author: USER-CONFIRMED (2026-12-01, W-63)",
+   "witness": "W-07",
+   "note": "Butterfly: in canon she is betrothed to Yun Che by her mother Cheng Wanxiao (Ch.1876). How and when is left to the story. Canon anchors to read in full before staging: Ch.1204, Ch.1216-1218, Ch.1876."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

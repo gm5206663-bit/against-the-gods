@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — The harem goes naturally; Qingyue first; Shui Yingyue (Sara, forty-seventh pass)
+
+- **The author (W-63):** Yuan likes strong, beautiful women; Qingyue is first in his heart always and that never changes; "Canon's other women stay Che's??"; "Why you fixing things? This go naturally, we see"; Shui Yingyue joins Yuan's harem in the future.
+- **My mistake:** ROMANCE §4–§5 fixed things the author wants left to the story ("none assigned in advance", "canon's women stay Che's", "changing a pairing needs a ruling"). Withdrawn.
+- **Now:** ROMANCE §3 (his taste; Qingyue first), §4 (natural, not fixed; only O043 and O044 fixed); Shui Yingyue's canon profile researched (Baidu Baike, the fandom wiki, Ch.1204 and Ch.1876 excerpts): Glazed Light Realm King's eldest daughter, Four God Children, Water laws, fights Yun Che at the Profound God Convention (Ch.1216–1218), betrothed to him by her mother in canon (Ch.1876); full chapters to read before staging. O043, O044 registered; OPEN-20 resolved; OC.md Heart row.
+
 ## 2026-12-01 — ROMANCE foundation: what is possible (Sara, forty-sixth pass)
 
 - **The author (W-56 to W-62):** sexual content is part of the canon world and of a harem story, and should be a foundation part; euphemisms were offered; then "do what's possible for you… you are my partner."

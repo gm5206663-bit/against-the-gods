@@ -35,6 +35,7 @@ PLACED: Jiang Yuan
 | Mother | Shen Ruyan: Fire cultivator, carrier of the Scarlet Flame line; refused the faction's claim on her and her child | USER | O006 |
 | Parents' death | Together, when Yuan is about four (author range 3–5); detail is in the working design (O015) | USER | O006 |
 | Wife | Xia Qingyue: promised through Yancheng's rescue of her as a newborn. They loved each other before the wedding, and she chose the marriage because she wanted it (`MARRIAGE.md`) | USER | O007, O008, O034 |
+| Heart | Drawn to strong, beautiful women; Qingyue is first in his heart always, and that never changes. Who else enters his life develops naturally; fixed so far: Shui Yingyue, in the future (`ROMANCE.md` §4) | USER | O043, O044 |
 | Sect | Heavenly Sword Villa, joined after the marriage; she stays Frozen Cloud | USER | O012 |
 | Appearance | Exceptionally handsome; the designed specifics are in the Appearance section below | USER | O008, O026 |
 
