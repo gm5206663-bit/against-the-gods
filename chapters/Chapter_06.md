@@ -352,11 +352,11 @@ He looked at her, and his teasing faded a little. "Were you coming to the hall?"
 
 "I'd taken one step," she said, "when he opened the gate."
 
-After a while he sat up, put his arms around her from behind, and pressed his face into the side of her neck, the way he did whenever the door was shut and nobody else could see him do it. He breathed her in for a long moment and said nothing at all.
+After a while he sat up, put his arms around her from behind, and pressed his face into the side of her neck, the way he did whenever the door was shut and nobody else could see him do it. He breathed her in for a long moment, silent.
 
 "You're doing it again," she said.
 
-"I am." He did not move. "You smell like snow."
+"I am." He stayed where he was. "You smell like snow."
 
 She let him stay there.
 
