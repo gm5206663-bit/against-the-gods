@@ -139,6 +139,20 @@ The author: "Use canon style… write clear and clean and readable… the supern
 
 `tools/lint_prose.py` measures rules 1 and 5: SIMILE (FAIL on a draft over 2.5 per 1000, WARN on an accepted chapter) and SUPERNATURAL (WARN under 3.0 per 1000).
 
+### 8.1 · Canon register, not modern style (USER, W-55)
+
+The author: "don't put morden style put canon style." My W-52 lines ("first the change, then the bill"), the quips ("They undersold you", "That's the point", "Watch me", "He'll keep") and the clipped one-line beats are modern English fiction, not the translated xianxia voice of the novel.
+
+**What canon does instead** (novel Ch.4–13, the English translation):
+1. **Full sentences that carry the action through**, joined with "and", "yet", "as", "until": "Suddenly, Xia Qingyue waved her hands and a cold windy breeze extinguished the two red candles simultaneously… making Xiao Che sit in the dark shadows of the room." Not three fragments.
+2. **The narrator states the feeling**: "his heart jumped violently", "his face turned grey", "in his heart there was not a trace of regret", "Xiao Che had almost vomited out his blood". No ironic understatement in its place.
+3. **Ellipses for pauses and trailing thought**, in speech and narration; the silent reply "……".
+4. **Exclamation where someone is struck**, inner thoughts in italics with "!" (*The fourth level!*), sound words (*Gulu…*, *Ka!*, *Hum!*).
+5. **Translation idiom, not modern idiom**: "this old man", "Big Brother", "Heh…", "Hmph!", "courting death", "what a coincidence". Never "okay", "stuff", "the bill", "bad at it", "that's the point".
+6. **Banter keeps the canon shape**: Yuan stays playful and bold, but the joke is said in canon diction ("I'll make sure it bites again… I mean, I'll deal with it"), not as a dry modern one-liner.
+
+`tools/lint_prose.py` now measures it: **CADENCE** (words per sentence, WARN under 11.5; canon Ch.4–13 runs 11.5–17.9 by the same count, median ~15), **ELLIPSIS** (WARN under 3 per 1000; canon median ~7) and **MODERN** (a modern-idiom list; FAIL on a draft).
+
 ## 9 · No forced peace (USER, W-44)
 
 The author: "One thing serious mistake you trying or forceing actually things to peaceful or healthy or balance… one of biggest serious problem." He is right. My default was to smooth every conflict: ice and fire agreeing at once with no cost, Yuan's anger brought down by someone else, insults answered with only a quip, Che's darkness erased, everyone tidily content by the end of a scene.

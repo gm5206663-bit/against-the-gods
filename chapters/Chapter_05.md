@@ -18,21 +18,21 @@ Coverage: canon/SCENE_COVERAGE_005.md. Canon style (WRITING §8), no forced peac
 
 ## Not Locked Out
 
-Xiao Yulong could not sleep. He had stopped trying an hour ago. He stood at his window with his hands behind his back, looking through the dark toward the Fifth Elder's courtyard.
+Xiao Yulong could not sleep, and an hour ago he had stopped trying. He stood at his window with his hands clasped behind his back, gazing through the darkness toward the Fifth Elder's courtyard.
 
-The door opened. Xiao Yang came in hopping, one boot in his hand, and quickly shut the door behind him.
+The door opened, and Xiao Yang came hopping in with one boot in his hand and hurriedly shut the door behind him.
 
-"Well?"
+"How was it?"
 
 "Boss." Xiao Yang watched Yulong's face carefully. "He… wasn't locked out."
 
-Yulong waited.
+Yulong said nothing, waiting.
 
 "The window's dark. But the whole courtyard is cold as the depths of winter, Boss! There's frost on the flagstones, *frost*, in this season, right across the yard. I stepped in it." He held up the boot, which was soaked through. "My foot's still numb. And next to the window it was hot, like standing beside a kitchen wall." He shivered. "I don't know what they're doing in there."
 
 "But it's only the first night, Boss!" Xiao Yang hurried on. "She only let him in so the city won't laugh."
 
-Yulong turned his head and looked at him. Xiao Yang's voice died.
+Yulong turned his head and looked at him, and Xiao Yang's voice died in his throat.
 
 "You were in the hall," Yulong said. "You saw her turn for the third bow. She turned before the steward finished the word." His handsome face was perfectly calm. "She married him because she wanted to. Say it, Yang. Say it once, so you stop lying to me."
 
@@ -42,7 +42,7 @@ Xiao Yang swallowed. "She married him because she wanted to."
 
 "Yes, Boss."
 
-"And Yang." Yulong did not turn around. "Next time, don't walk in the frost."
+"And Yang…" Yulong did not turn around. "Next time, don't walk in the frost."
 
 ## The Pearl
 
@@ -50,13 +50,11 @@ On the other side of the courtyard, in a room smaller than his brother's, Xiao C
 
 A faint green light glowed in the centre of his palm.
 
-The Sky Poison Pearl. On the Azure Cloud Continent, before the end, he had overdrawn its power far past its limit. Exhausting it would have been one thing; exhausted power slowly recovers. Overdrawing it had damaged the source itself, and the source might never be restored. What remained could detoxify, refine, fuse and store; tonight it had stored a great deal of wine.
+The Sky Poison Pearl. On the Azure Cloud Continent, before the end, he had overdrawn its power far past its limit. Overdrawing it had damaged its very source, which might never be restored. What remained could detoxify, refine, fuse and store; tonight it had stored a great deal of wine.
 
-His Profound Vein was another matter. In the first hour after waking, he had examined it with every skill the Medical Saint had taught him. It had not been born crippled, as the whole clan believed. It had been damaged by someone when he was a newborn, then left to grow crooked until it set. No ordinary method could repair a vein like that. To destroy it and cultivate a new one, he needed at least three things: a Seven Profound Gem Grass, a Purple Veined Heaven Crystal, and the core of an Earth Profound Realm beast.
+His Profound Vein was another matter. In the first hour after waking, he had examined it with every skill the Medical Saint had taught him. It had been damaged by someone when he was a newborn, and not born crippled as the whole clan believed, then left to grow crooked until it set. To destroy it and cultivate a new one, he needed at least three things: a Seven Profound Gem Grass, a Purple Veined Heaven Crystal, and the core of an Earth Profound Realm beast.
 
-None of the three could be found in Floating Cloud City.
-
-He closed his hand, and the green light went out.
+Not one of the three could be found in a small place like Floating Cloud City… He closed his hand, and the green light went out.
 
 Across the courtyard, the cold had been building for hours. He had felt it through the wall: a winter that had no right to exist in this season, and wrapped inside it a heat like a banked forge. Ice-attribute Profound Energy and a fire-attribute one, both strong. Near the start they had collided: a burst of heat and a crack of cold that should have badly hurt whoever was holding them. Then, slowly, they had begun to circulate together, still pressing against each other, without either destroying the other. In both his lives he had never heard of such a thing.
 
@@ -76,13 +74,13 @@ The yard was white with his sister-in-law's frost, and Uncle Hong was asleep on 
 
 ## The Red-Haired Girl
 
-A thin mist lay over the rear mountain. Fireflies drifted above the long grass at its foot, and the Pearl's light quickened with every step he took.
+A thin mist lay over the rear mountain, and the Pearl's light quickened with every step he took.
 
-Here? Xiao Che stopped and frowned. This was only the foot of the mountain. The clan's herb gatherers walked this path every day. If anything precious grew here, it would have been dug up years ago.
+*Here?* Xiao Che stopped and frowned. This was only the foot of the mountain, where the clan's herb gatherers walked every day, and anything precious growing here would have been dug up years ago.
 
 But the Pearl was flashing faster than he had ever seen it. Whatever it had found was within ten steps.
 
-He crouched and searched the ground inch by inch. Weeds. Weeds, and more weeds. He had almost begun to doubt the Pearl when a gust of night wind swept across the slope, and beside a rock at the edge of the path, two thin blades of grass appeared for one instant… and were gone.
+He crouched and searched the ground inch by inch… weeds, weeds, and more weeds. He had almost begun to doubt the Pearl when a gust of night wind swept across the slope, and beside a rock at the edge of the path, two thin blades of grass appeared for one instant… and were gone.
 
 His breath stopped. He held his left palm over the spot. Under the green light, the two blades showed themselves again, slender and glowing faintly, each with a line of pale light running down its centre.
 
@@ -94,41 +92,39 @@ The Pearl wrapped both blades in its light and drew them into its storage space 
 
 *Heaven is helping me.* With those, he could pay back the people who had done this to him… and no one would ever see whose hand it was.
 
-The Pearl went dark. He turned to go home.
+The Pearl went dark, and he turned to go home… when, at the corner of his eye, something cold flashed in the moonlight.
 
-At the corner of his eye, something cold flashed in the moonlight.
-
-Fifty metres to the north, a white shape lay in the grass. He walked toward it, and it became a person. A girl of twelve or thirteen lay curled on her side in a torn white dress, with one black shoe on and the other foot bare. Fine scars covered her legs. Her hair was red: not brown, not dark auburn, but a bright, demonic red that spread across the grass around her head.
+Fifty metres to the north, a white shape lay in the grass, and as he walked toward it, it became a person. A girl of twelve or thirteen lay curled on her side in a torn white dress, with one black shoe on and the other foot bare. Fine scars covered her legs. Her hair was red: not brown, not dark auburn, but a bright, demonic red that spread across the grass around her head.
 
 "Little girl?" He bent and touched her shoulder.
 
 *Tzzz!*
 
-He snatched his hand back. Green smoke rose from his fingertips. Her body was ice cold, without a living person's warmth, and through her thin dress a poisonous aura had bitten straight into his skin. Every hair on his body stood up. The Pearl surged in his palm and burned the poison out of him, and his fingertips blistered anyway.
+He snatched his hand back, green smoke rising from his fingertips. Her body was ice cold, without a living person's warmth, and through her thin dress a poisonous aura had bitten straight into his skin. Every hair on his body stood up as the Pearl surged in his palm and burned the poison out of him, and his fingertips blistered anyway.
 
-He looked down. The grass around her was burned black, and the earth beneath it had turned black too, in a ring that was still slowly widening.
+He looked down and saw that the grass around her was burned black, and the earth beneath it had turned black too, in a ring that was still slowly widening.
 
 *If the Pearl had been one breath slower, I'd be dead.* In both his lives he had never met a poison like this. It went far beyond anything the Sky Poison Pearl had released even at its peak. A Sky Profound Realm expert would have died on contact.
 
 And this was the Xiao Clan's rear mountain. If the poison kept spreading, the whole mountain would die with her.
 
-He set his teeth, laid his left palm flat on her chest, and let the Pearl draw. Green light poured out of his hand. The black ring in the grass stopped widening.
+He set his teeth, laid his left palm flat on her chest, and let the Pearl draw. Green light poured out of his hand, and the black ring in the grass stopped widening.
 
-The girl's chest moved.
+Then… the girl's chest moved.
 
-Her eyes opened. They were black, completely black, and looking into them felt like falling into an abyss. A small white hand closed around his wrist with the strength of an iron clamp.
+Her eyes opened, and they were black, completely black, and looking into them felt like falling into an abyss. A small white hand closed around his wrist with the strength of an iron clamp.
 
 "Sky… Poison… Pearl…"
 
-Xiao Che went rigid. That name did not exist in this world. He had brought it here himself!
+Xiao Che went rigid, for that name did not exist in this world… he had brought it here himself!
 
 "Little girl, how do you… ah!"
 
-She bit his finger. Blood ran from his index and middle fingers into her mouth without a single drop falling. He felt the blood of his whole body pulled down his arm toward that small mouth. He wrenched with all his strength and could not move her hand by a hair. His vision swam. This body had been weak since birth…
+She bit his finger. Blood ran from his index and middle fingers into her mouth without a single drop falling. He felt the blood of his whole body pulled down his arm toward that small mouth. He wrenched with all his strength and could not move her hand by a hair. His vision began to swim. This body had been weak since birth…
 
 Then the grip loosened. She lay still, eyes shut, without breath, exactly as he had found her.
 
-A cold wind crossed the slope. Her body scattered into mist and was gone. A torn white skirt, a pair of black shoes and a red butterfly hairpin lay on the blackened grass.
+A cold wind crossed the slope, and her body scattered into mist and was gone. A torn white skirt, a pair of black shoes and a red butterfly hairpin lay on the blackened grass.
 
 Something stirred in his left palm. He sent his consciousness into the Pearl. Inside its empty green space, which no one but him should have been able to enter, a girl floated with her eyes closed, her red hair drifting around her though there was no wind.
 
@@ -136,7 +132,7 @@ He came back out, gathered the skirt, the shoes and the pin, purified them and s
 
 *Who poisoned you? Who are you? And how do you know that name?*
 
-No one answered him.
+No one answered him. Only the night wind blew across the blackened slope.
 
 ## If You Weren't My Aunt
 
@@ -150,15 +146,15 @@ He was a hundred steps from the back wall when a shadow came down the path towar
 
 "Ow! Ow! I couldn't sleep. I came out to look at the stars."
 
-"Stars." She did not let go of his arm. "So did I."
+"Stars…" She did not let go of his arm. "So did I."
 
-He saw her eyes then. They were swollen.
+Only then did he see her red, swollen eyes.
 
 "Little Aunt. You've been crying."
 
 "I have not." She turned her face away. "I just couldn't stop thinking about it. The porridge. You ate it, and you fell, and your lips were black, Little Che. I saw them. Everyone said it was your veins, and Doctor Situ said a cold room. But I made it. I stood over that pot the whole time…"
 
-Xiao Che stood very still.
+Xiao Che stood very still, and his heart ached.
 
 He knew what had been in that bowl, and he knew it had not come from her hands. He could tell her none of it. Not until he knew who had done it… and had made them pay for it.
 
@@ -168,9 +164,9 @@ He knew what had been in that bowl, and he knew it had not come from her hands. 
 
 "I do." He held her eyes. "I swear it to you, Little Aunt. It wasn't you. Believe me this once."
 
-She looked at him for a long moment. She did not quite believe him. But some of the stiffness went out of her shoulders, and she let him lead her by the hand up the slope to the old place.
+She looked at him for a long moment, and though she did not quite believe him, some of the stiffness went out of her shoulders, and she let him lead her by the hand up the slope to the old place.
 
-It was a small hilltop with a big old tree on it, covered in soft grass. When they were small they had sneaked up here a hundred times and been scolded a hundred times for it. They sat down under the tree, shoulder to shoulder. A meteor drew a white line across the sky and went out.
+It was a small grassy hilltop with a big old tree, where as children they had sneaked a hundred times and been scolded a hundred times for it. They sat down under the tree, shoulder to shoulder. A meteor drew a white line across the sky and went out.
 
 "Do you remember the winter we fell asleep here," Lingxi said, "and it snowed? Father came looking in the morning and found two snowmen."
 
@@ -190,21 +186,21 @@ He looked at her face in the starlight. The Xiao Che of yesterday would have loo
 
 "If you weren't my little aunt, I would."
 
-It was out before he could stop it. Lingxi went completely still.
+It was out before he could stop it, and Lingxi went completely still.
 
 "So what?" he said quietly. He had lost the chance to take it back, and found he did not want to. "I'm not promised to anyone. No one is waiting for me. If it's you, then I…"
 
 "Don't." Her hand pressed over his mouth and stayed there for a long time. When she took it away, she rested her head on his shoulder. "I'm a year younger than you, Little Che, but I'm your aunt. There are words you can say to any other girl in the world, and not to me. Not in this life." Her voice grew very small. "Knowing that you mean them is enough."
 
-It was not enough. He could hear that she knew it too.
+It was not enough… and he could hear in her voice that she knew it too.
 
-He put his arm around her. She trembled once and did not pull away, and then her arms went around him and held on. Neither of them spoke again, in case a word broke it. Some time before the moon set, they fell asleep.
+He put his arm around her, and she trembled once without pulling away, and then her arms went around him and held on. Neither of them spoke again, in case a word broke it. Some time before the moon set, they fell asleep.
 
 ## The Robe
 
 At dawn, Yuan followed the footprints.
 
-He went out barefoot in his inner robe with the red wedding overrobe thrown over his shoulders, and the frost bit at his soles. By the twentieth step it bit less, and then his soles had adapted to it and he stopped feeling it at all. His body had always done that. It had spent the whole night doing it in his meridians, with her cold. The five steps had been for the night. The night was over.
+He went out barefoot in his inner robe with the red wedding overrobe thrown over his shoulders, and the frost bit at his soles. By the twentieth step it bit less, and soon his soles had adapted to it completely. His body had always done that. It had spent the whole night doing it in his meridians, with her cold. The five steps had been for the night, and the night was over.
 
 The prints ran along the wall toward Che's door and stopped three paces short of it. Uncle Hong sat on a stool in front of the door, wrapped in a quilt, chin on his chest. Frost had settled on his grey hair.
 
@@ -212,19 +208,19 @@ The prints ran along the wall toward Che's door and stopped three paces short of
 
 "Uncle Hong."
 
-The old man jerked awake. Profound energy surged into his right hand, and it was on the knife at his belt before his eyes were open. "Young Master! Nobody came past, Young Master. I swear it. Nobody."
+The old man jerked awake with a start. Profound energy surged into his right hand, and it was on the knife at his belt before his eyes were open. "Young Master! I swear it, the whole night, I saw no one!"
 
-"Somebody came within three steps of you." Yuan pointed. Hong looked at the prints in the frost, and his old face went grey.
+"Somebody came within three steps of you." Yuan pointed, and when Hong looked at the prints in the frost, his old face went grey.
 
-Yuan pushed the door open. Che's bed was still made. The back window stood open, and on the sill was a smear of dried blood from a scraped hand.
+Yuan pushed the door open, and his heart sank. Che's bed had not been slept in, the back window stood open, and on the sill was a smear of dried blood from a scraped hand.
 
 The cold went straight into his chest. *Yesterday he fell at breakfast with black lips. Last night someone came to his door.*
 
 He went through the window and over the back wall in a single leap. A trail of bent grass led down toward the foot of the mountain, and he followed it at a run.
 
-Halfway there, he stopped.
+Halfway there, he suddenly stopped.
 
-Fifty metres off the path, up the slope, lay a ring of grass, withered and black, two metres across. The earth inside it was black. There was no smell of burning. The Scarlet Flame bloodline in his veins drew back from it, and his dragon senses told him one thing very clearly: *do not touch.*
+Fifty metres off the path, up the slope, lay a ring of grass, withered and black, two metres across. The earth inside it was black too, yet there was no smell of burning at all. The Scarlet Flame bloodline in his veins drew back from it, and his dragon senses told him one thing very clearly: *do not touch.*
 
 *Poison.* A great deal of it, and someone had cleaned most of it away.
 
@@ -232,19 +228,19 @@ He looked at the ring for three breaths and memorised it, the way he had memoris
 
 He found them under the old tree on the hilltop, asleep. Lingxi was curled against Che's chest with both arms around him. Che's arm was around her, and on his sleeping face was a smile Yuan had not seen there in years.
 
-Yuan stood there and let his heart slow down.
+Yuan stood there until his pounding heart slowly calmed.
 
-He was no fool. He had grown up in the same house as these two. He had seen how Lingxi looked at Che when she thought no one was watching, and how Che looked at the floor whenever anyone said *aunt*.
+He had grown up in the same house as these two. He had seen how Lingxi looked at Che when she thought no one was watching, and how Che looked at the floor whenever anyone said *aunt*.
 
 *Aunt.* A word on a family tree, hung on them by other people, and the whole clan treated it as heaven's law. Yuan had never once let someone else's word decide what he was allowed to want. This one was theirs to decide, and no one else's.
 
-He took off the red wedding robe and laid it over them both. Then he went back down the hill to see about some horses.
+He took off the red wedding robe and laid it over them both. Then he went back down the hill, for a promise about horses was still waiting to be kept.
 
 ## Still Tonight
 
 The stables lay in the outer court. By the time Yuan reached them the sun was clearing the eastern wall, and half the clan's servants had found some reason to be near the stables that morning.
 
-The head stableman came running. His eyes were red from a night without sleep. "Young Master! You said tonight, sir! We waited up with lamps until the fourth watch!"
+The head stableman came running, his eyes red from a night without sleep. "Young Master! You said tonight, sir! We waited up with lamps until the fourth watch!"
 
 "I haven't been to bed yet," Yuan said. "As far as I'm concerned, it's still tonight."
 
@@ -252,49 +248,49 @@ Someone in the crowd laughed out loud and turned it into a cough.
 
 "Every sick horse," Yuan said. "As I promised."
 
-There were twenty-two horses in the long stable, and every one of them was sick. The stalls stank. Their flanks had caved in and their eyes were dull, and the white horse that had carried him yesterday stood with its head hanging, trembling. Yuan walked the whole row slowly, stall by stall, and did not hurry for the crowd.
+There were twenty-two horses in the long stable, and every one of them was sick. The stalls stank. Their flanks had caved in and their eyes were dull, and the white horse that had carried him yesterday stood with its head hanging, trembling. Yuan walked the whole row slowly, stall by stall, without hurrying for the crowd.
 
-Xiao Yang had told the truth. The horses really did have the runs.
+Xiao Yang had told the truth: the horses really did have the runs.
 
-*Then he made sure they would.*
+*Because he made sure that they would!*
 
-At the end of the row was the feed store. Yuan went in, took a handful from the open bean sack, and spread it on his palm in the light from the door. Black beans, the ordinary feed… and scattered among them, small brown seeds with split husks.
+At the end of the row was the feed store. Yuan went in, took a handful from the open bean sack, and spread it on his palm in the light from the door. Black beans, the ordinary feed… and scattered among them were small brown seeds with split husks.
 
-He had no name for them. He held them out to the oldest groom, a man who had worked the Xiao stables for forty years.
+He had no name for them, so he held them out to the oldest groom, a man who had worked the Xiao stables for forty years.
 
 The old man looked, and his face changed. "Croton seed, Young Master. Crushed. A pinch of that will purge an ox for two days." He swallowed. "That sack came down yesterday before light. Young Master Xiao Yang carried it in himself. He said he wanted to help with the feed."
 
-The crowd went silent.
+The crowd fell silent, and many faces changed.
 
 So Xiao Yang had come here before light, purged twenty-two horses, then stood in the yard fussing over them until half the stable had seen him there. Then he had found a mule.
 
 *Why does a man work so hard to be seen in one place before dawn?*
 
-Yuan turned the question over and did not like any of the answers. *Because he needs everyone to remember he was here. And not somewhere else.*
+Yuan turned the question over in his mind, and every answer chilled him. *Because he needs everyone to remember he was here. And not somewhere else.*
 
 Only one other thing had happened before light yesterday. In the kitchens, Lingxi's porridge had sat on the stove.
 
-His hand closed slowly around the seeds.
+His hand slowly closed around the seeds, so hard that his knuckles cracked.
 
-He could not prove it. Doctor Situ, the first physician of the city, had said *a cold room* in front of the whole clan. Croton seed in a horse trough proved only that Xiao Yang was petty. Say the rest aloud, and every Elder in the hall would call it an outsider's jealous slander against a son of the Xiao Clan.
+He had no proof. Doctor Situ, the first physician of the city, had said *a cold room* in front of the whole clan. Croton seed in a horse trough proved only that Xiao Yang was petty. Say the rest aloud, and every Elder in the hall would call it an outsider's jealous slander against a son of the Xiao Clan.
 
-But now he knew where to look.
+But now, at least, he knew where to look.
 
 "Young Master Jiang." The voice came from the stable door. "Up early."
 
 Xiao Yang stood there with his hands in his sleeves. The fingertips of his right hand were bandaged where the boiling cup had blistered them last night. He was smiling. He had plainly come to watch the groom count sick horses, and he had expected anything but the groom holding his croton.
 
-Yuan looked at his feet.
+Yuan's gaze dropped to his feet.
 
 Xiao Yang's left boot was stiff and pale with dried water stains, and he stood with his weight on his right leg. In the soft earth of the doorway, his boots had left two fresh prints. Square toe. One nail missing from the left heel.
 
-An hour ago Yuan had memorised every print in the frost under his window. Square toe. One nail missing from the left heel.
+An hour ago Yuan had memorised every print in the frost under his window: a square toe, and one nail missing from the left heel.
 
 He walked over, set his own bare foot beside Xiao Yang's print in the earth, and studied the two together for a while, as if comparing sizes. Then he looked up and smiled.
 
 "Brother Xiao Yang. I promised the whole court I'd thank you in person." He opened his hand and let the croton seeds trickle into the dirt between them. "Thank you for your help with the horses."
 
-Xiao Yang's smile stiffened.
+Xiao Yang's smile stiffened on his face.
 
 "And thank you for visiting my window last night." Yuan lowered his voice so that only the two of them could hear. "It was cold, wasn't it? How's the foot?"
 
@@ -306,7 +302,7 @@ A thread of Sword Intent slid out of Yuan's body. It touched Xiao Yang's left fo
 
 "Next time you stand under my window," Yuan said pleasantly, "I'll take that foot. Go near my brother's door again, and I'll take the rest of you. Tell whoever sent you."
 
-He withdrew the Sword Intent. Xiao Yang staggered half a step and caught himself on the doorpost. When he raised his eyes, they were full of pure hatred.
+He withdrew the Sword Intent, and Xiao Yang staggered half a step and caught himself on the doorpost. When he raised his eyes, they were full of pure hatred.
 
 "You have no proof of anything, Jiang," he said hoarsely. "Not one thing. Accuse a son of the Xiao Clan in front of the Clan Head with a handful of beans, and see whose side the clan takes."
 
@@ -318,21 +314,19 @@ The frost scars in his arms ached all the way back. He had clenched his fist too
 
 Breakfast in Xiao Lie's courtyard was laid under the plum tree, and by the time Yuan came back the whole household knew where he had been.
 
-They knew something else, too.
+They knew something else too.
 
-Xia Qingyue sat at the table in a plain white robe, her hair pinned up, her face as cool and still as ever. The collar was high. The mark was higher. It sat just under her jaw on the left side, deep red on white skin, and every maid who brought a dish to the table looked at it twice and then looked anywhere else, fast. Two of them were whispering at the kitchen door. One was red to the ears.
+Xia Qingyue sat at the table in a plain white robe, her hair pinned up, her face as cool and still as ever. The collar was high, but the mark was higher still. It sat just under her jaw on the left side, deep red on white skin, and every maid who brought a dish to the table looked at it twice and then looked anywhere else, fast. Two of them were whispering at the kitchen door, one of them red to the ears.
 
 By noon, Yuan judged, the whole clan would know that the Fifth Elder's grandson had not spent his wedding night in a cold room.
 
-He sat down beside his wife and did not trouble to hide how much that pleased him.
+He sat down beside his wife, and the delight on his face was not hidden in the least.
 
 "Two pigs," he said.
 
 "One," said Qingyue. "The kitchen only had one." She pushed a bowl toward him. Her hand stayed near his wrist, and under the table a thread of cold Profound Energy slid into his arm and settled over the frost scars. The ache dulled at once. "Your fist," she said quietly. "You've opened them again." Then her brows drew together slightly. "They're closing faster than they did an hour ago. Your meridians are adapting to my Profound Energy."
 
-"Then tonight we push further."
-
-"Xiao Yang," he said, just as quietly. "The prints are his. He fed croton to the horses yesterday before light, so the stable would see him there."
+"Then tonight we push further." He lowered his voice. "Xiao Yang. The prints are his. He fed croton to the horses yesterday before light, so the stable would see him there."
 
 Her eyes moved to his face, and he saw she had reached the same place he had. "And not in the kitchens."
 
@@ -342,15 +336,15 @@ Xiao Lie came out of his room, saw the two of them with their heads together, an
 
 Then Che and Lingxi came in through the back gate.
 
-They came a few breaths apart, and they were bad at it. Lingxi had grass in her hair. Che had a damp patch on his collar and a folded red robe over his arm. He laid it on the bench beside Yuan.
+They came a few breaths apart, as if they had not come together, and they hid it very poorly. Lingxi had grass in her hair. Che had a damp patch on his collar and a folded red robe over his arm. He laid it on the bench beside Yuan.
 
 "Your robe, Brother."
 
-"You're welcome," Yuan said.
+"You're welcome," Yuan said with a smile.
 
 Che looked at him. Yuan looked back. Each knew exactly where the other had spent the night, and each had decided to say nothing about it at this table. Then Che's eyes went to the mark on his sister-in-law's neck, and the corner of his mouth twitched.
 
-Lingxi had seen it too. She leaned across the table, frowning with worry.
+Lingxi had seen it too, and she leaned across the table, frowning with worry.
 
 "Sister Qingyue! What happened to your neck? Did a mosquito bite you? It's huge!"
 
@@ -358,7 +352,7 @@ Xiao Lie choked on his tea.
 
 Che put his face in his hand. Qingyue lifted her cup and drank, and her expression did not change by a hair… but the tips of her ears had turned faintly pink.
 
-"A very big one," Yuan said gravely. "I'll deal with it."
+"A very big one," Yuan said gravely. "I'll make sure it bites again… I mean, I'll deal with it."
 
 Lingxi stared at him, then at Qingyue's ears, and went crimson all the way down to her collar. "You… you two…!"
 
@@ -368,7 +362,7 @@ A thin, cold voice spoke inside Yuan's head.
 
 On the table before him, the tea in his cup froze solid with a small, sharp crack.
 
-Only Yuan had heard the voice. Everyone saw the cup.
+Only Yuan had heard the voice, but everyone saw the cup.
 
 Yuan looked at the ice for a moment. Then he picked the cup up, turned it so the frozen tea caught the sun, and set it down again.
 
@@ -384,13 +378,13 @@ Xiao Yulong stood in the courtyard gate in a pale blue robe, handsome and compos
 
 Xiao Lie's face changed, and he was on his feet immediately.
 
-The Clan Head's son had servants to carry messages. Yulong had come himself. His eyes went around the table: Che, Lingxi, Yuan… and stopped on Qingyue. On her neck.
+The Clan Head's son had servants to carry his messages, yet Yulong had come himself, and his eyes went around the table, over Che, Lingxi and Yuan… and stopped on Qingyue's neck.
 
-His smile did not move. Only the knuckles of the hand at his side went white.
+His smile did not move; only the knuckles of the hand at his side went white.
 
 Yuan leaned back, laid one arm along the bench behind his wife, and smiled at him.
 
-"Brother Yulong. You came all the way across the compound with a message? I'm moved."
+"Brother Yulong, you came all the way across the compound just to deliver a message? I'm truly moved."
 
 "Congratulations, Brother Yuan," Yulong said softly.
 
@@ -400,7 +394,7 @@ Yulong bowed to Xiao Lie, turned, and left. His steps were perfectly even all th
 
 "You enjoyed that," Qingyue said.
 
-"Every moment of it." Yuan picked up his chopsticks. His arms ached, he had gone a night without sleep, and this morning there were more people in this clan who wanted him ruined than there had been yesterday. But yesterday he had been at the third level of the True Profound Realm, and today he was at the fourth.
+"Every moment of it!" Yuan picked up his chopsticks. His arms ached, he had gone a night without sleep, and this morning there were more people in this clan who wanted him ruined than there had been yesterday. But yesterday he had been at the third level of the True Profound Realm, and today he was at the fourth.
 
 "Tonight," he said, "the fifth."
 

@@ -17,249 +17,237 @@ Rewritten in canon style on 2026-12-01 (W-43): plain narration, Profound terms, 
 
 ## Ten Li of Red
 
-Floating Cloud City was the smallest city in the Blue Wind Empire. It lay at the empire's far eastern edge, so small and remote that travellers called it a town.
+Floating Cloud City was the smallest city in the Blue Wind Empire, so small and remote that travellers called it a town, yet on this day the whole of it had poured out into its streets.
 
-Today, the whole of it had come out into the streets.
+A red carpet ran from the gate of the Xiao Clan through every bend of the old streets to the gate of the Xia Clan, more than ten li of it and on both sides of it the crowd stood ten deep.
 
-The red carpet ran from the Xiao Clan's doorstep through every bend of the old streets to the gate of the Xia Clan, more than ten li of it, and the crowd stood ten deep along both sides.
-
-The Xia Clan were merchants, the richest family in the city, and since Xia Hongyi's daughter reached the tenth level of the Elementary Profound Realm at sixteen, every great family had learned to mind its manners when a Xia entered the room.
-
-Today was Xia Qingyue's sixteenth birthday. It was also her wedding day.
+Today was Xia Qingyue's sixteenth birthday… and it was also her wedding day.
 
 "There he is! Look, that's him!"
 
-"That's the Jiang boy? I've only ever seen him from far away. Heavens, he's tall!"
+"That's the Jiang boy? I've only ever seen him from far away… heavens, he's so tall!"
 
-"True Profound Realm at thirteen, they say. Thirteen! My son is nineteen and still stuck at the fourth level of Elementary!"
+"They say he entered the True Profound Realm at thirteen. Thirteen! My son is nineteen this year and still stuck at the fourth level of the Elementary Profound Realm!"
 
-Yuan rode at the head of the procession on the white horse, and every word reached his ears. The crowd made very little effort to be quiet.
+Yuan rode at the head of the procession on a white horse, and every word reached his ears clearly.
 
-"His father saved her, you know. Jiang Yancheng, the swordsman. Raiders hit the Xia carriage when she was a few days old, and he carried her out."
+"His father saved her life when she was a few days old, you know. Jiang Yancheng, the swordsman."
 
-"An orphan eating another clan's rice, and he gets the city's treasure." That voice was sour. "The heavens hand everything to some people."
+"An orphan eating another clan's rice, and still he gets the city's greatest treasure." This voice was sour. "The heavens really do hand everything to some people."
 
-"The heavens? He's at the third level of the True Profound Realm at sixteen. What have *you* ever handed anyone?"
+"The heavens? He's at the third level of the True Profound Realm at sixteen! What have *you* ever handed to anyone?"
 
-Laughter. Yuan found the sour voice, a thin man in a merchant's cap, and gave him a bright smile and a wave. The man went red and ducked behind his neighbour.
+The people around them burst into laughter. Yuan's eyes swept over the crowd and quickly found the sour voice, a thin man in a merchant's cap, and he gave him a bright smile and a friendly wave, as if greeting an old friend. The man's face turned red, and he hurriedly ducked behind his neighbour.
 
-The heavens had given him a great deal, it was true. They had taken his parents first. Yuan had decided long ago that whatever else he wanted, he would take himself.
+It was true that the heavens had given him a great deal… but they had taken his parents first. Long ago Yuan had decided that whatever else he wanted in this life, he would take with his own hands.
 
-"The Yuwen young master swore he'd stop this wedding. Him and those cousins from the governor's manor."
+"I heard the Yuwen young master swore he would stop this wedding."
 
-"Stop it with what? Xiao Lie is the strongest man in the city, and the Xia Clan wants this match. Besides, have you seen the Jiang boy's sword? My cousin was at the canal at the Lantern Festival. A lantern came loose from its pole, and before it touched the water, it was in four pieces!"
+"Stop it with what? Have you seen the Jiang boy's sword? At the Lantern Festival a lantern came loose from its pole, and before it touched the water, it had already been cut into four pieces!"
 
-Behind him, under the drums, the other half of the procession had an audience of its own.
+Behind him, the other half of the procession had drawn an audience of its own.
 
-"Look, there's the brother! On a donkey!"
+"Look, it's the brother! Riding a donkey!"
 
-"It's a mule, you idiot."
+"That's a mule, you idiot."
 
-"Couldn't stand to watch his brother marry the beauty, eh? Hahaha!"
+"Hahaha! He couldn't bear to watch his brother marry the beauty, so he came on a mule to lose face in front of the whole city!"
 
-Yuan turned in the saddle.
+Yuan turned around in the saddle.
 
-Che rode between his two grooms with his back straight. The bigger groom had leaned in to mutter something, and even from the white horse Yuan could smell his breath: cheap wine and something rotten underneath.
+Xiao Che rode between his two grooms with his back perfectly straight. The bigger groom had leaned over to mutter something, and even from the white horse Yuan could smell his breath, cheap wine with something rotten underneath.
 
-Che turned his head and studied the groom's face with real interest.
+Xiao Che turned his head and studied the groom's face with great interest.
 
-"Your eyes are yellow at the corners," he said pleasantly. "And you keep pressing your right side when you think nobody's looking. That smell is your liver, friend. Stop drinking today and you might see forty. Keep on like this, and I'd give you three years."
+"The corners of your eyes have turned yellow," he said pleasantly, "and whenever you think no one is looking, you press on your right side. That smell comes from your liver, friend. If you stop drinking today, you might live to see forty. If you carry on like this… I'd give you three years."
 
-The groom's mouth fell open. He looked down at his own hand pressed against his ribs and snatched it away. For the rest of the road he kept his face turned aside and breathed through his nose.
+The groom's mouth fell open. He snatched his hand away from his ribs, and for the rest of the road he kept his face turned aside.
 
-Yuan stared at his brother.
+Yuan stared at his younger brother.
 
-*Since when can Che read a man's liver from the whites of his eyes?* He set the question beside the other one, the strange calm he had seen at the mule this morning, and rode on.
+*Since when could Che read a man's liver from the whites of his eyes?* He set this question beside the other one, that strange calm he had seen on Che's face at the mule this morning, and rode on with a frown in his heart.
 
-At the Stone Bridge, the gongs startled a carter's beast.
+When the procession reached the Stone Bridge, the crashing gongs startled a carter's beast on the bank.
 
-It was a zhengtu, one of the humped, horned beasts the ore haulers used, famous for its temper. It screamed, burst its traces, and charged down the bank straight at the procession with its horns lowered and half a broken cart bouncing behind it!
+It was a zhengtu, one of the humped, horned beasts of the ore haulers, famous for its savage temper. With a piercing scream it burst its traces and charged down the bank straight at the procession, its horns lowered and half a broken cart bouncing and crashing along behind it!
 
 "Aaah!"
 
-The crowd screamed and scattered. Old Hong's saber came half out of its sheath, and the blade hummed faintly, turned toward Yuan rather than the beast. Blades did that near him when his blood stirred.
+The crowd screamed and scattered in every direction. Old Hong's saber came half out of its sheath… and the blade hummed faintly, turning toward Yuan instead of toward the beast. Blades had always done that near him whenever his blood stirred.
 
-Yuan turned the white horse across the beast's path.
+Yuan turned the white horse directly across the beast's path.
 
-Hengliu was on the wall at home, where he had promised the steward it would stay. He did not reach for any weapon. His mother had told him what lived in his blood, in the years before the ravine. In the hills behind the city he had practised releasing it where only the beasts could feel it, and every time it had come out finer than the time before, his blood adapting to his will a little more with each try.
+Hengliu was hanging on the wall at home, where he had promised the steward it would stay, and he did not reach for any other weapon. In the years before the ravine, his mother had told him what lived in his blood, and in the hills behind the city he had practised releasing it where only the wild beasts could feel it. Every time, it had come out finer than the time before, as his blood adapted to his will a little more with each attempt.
 
 He looked at the zhengtu.
 
-A red-gold light flashed in his eyes. From the Scarlet Flame True Dragon bloodline in his body, a thread of dragon might rose, and he pressed it forward in one line as narrow as a sword's edge, straight at the beast. He knew the distance without measuring it: thirty paces, then twenty.
+A red-gold light flashed through his eyes. From the Scarlet Flame True Dragon bloodline in his body, a thread of dragon might rose, and he pressed it forward in a single line as narrow as a sword's edge, straight at the charging beast. He knew the distance without measuring it… thirty paces, then twenty.
 
 *Hum!*
 
 The zhengtu stopped dead ten paces away.
 
-Its four legs locked. Its eyes rolled until they were white. A creature of its kind could not understand what had just looked at it, but its blood understood: this was something its whole bloodline had to bow to. Its head sank lower and lower until the tips of its horns scraped the flagstones. Then it backed away, trembling, one step at a time, until its carter came running and caught the broken traces.
+Its four legs locked rigid and its eyes rolled until only the whites showed, for its blood understood what had just looked at it: a presence its entire bloodline had to bow before. Its head sank until its horns scraped the flagstones, and it backed away trembling, one step at a time, until its white-faced carter caught the broken traces.
 
-The whole street had gone silent.
+The whole street had fallen completely silent.
 
-Then someone on a roof cheered, and the entire canal bank took it up.
+Then someone on a rooftop cheered, and in an instant the entire canal bank took up the cry.
 
-Yuan drew the dragon might back into his blood. On the bank, several people were rubbing their arms, flushed by the sudden heat, and a few were looking at him with something closer to fear than admiration. Yuan did not mind at all. He stood in the stirrups and looked along the bank, taking his time.
+Yuan drew the dragon might back into his blood. On the bank, quite a few people were rubbing their arms, flushed from the sudden heat, and some were looking at him with something closer to fear than admiration. Yuan did not mind in the slightest. He stood up in the stirrups and looked slowly along the bank.
 
-"Is Young Master Yuwen here?" he called. "The road's clear now. If you still mean to stop this wedding, this is a good place for it."
+"Is Young Master Yuwen here?" he called out. "The road is clear now. If you still intend to stop this wedding, this would be a very good place for it."
 
-Nobody stepped forward. Halfway down the bank a young man in blue silk found something very interesting on the far side of the canal, and the crowd roared with laughter.
+No one stepped forward. Halfway down the bank, a young man in blue silk suddenly found something extremely interesting on the far side of the canal, and the crowd roared with laughter.
 
-*Let the city remember it,* Yuan thought, and sat back down.
+*Let the whole city remember this,* Yuan thought, and sat back down in the saddle.
 
-Behind him, Che said to no one in particular, "Well. That's one way to clear a road."
+Behind him, Xiao Che shook his head and muttered to himself: "Tsk… even a raging beast knows to give way to my brother. What a pity none of the young masters of this city have its sense."
 
 ## Brother-in-Law!
 
-The road took nearly an hour and a half. The Xia gate had just come into sight when a roar went up from it that drowned out even the drums.
+The road took nearly an hour and a half. The Xia gate had only just come into sight when a roar burst out from it that drowned out even the drums.
 
 "BROTHER-IN-LAW!!"
 
-A figure came charging down the Xia steps, and the flagstones shook under its feet. It was two metres tall and built like a bull.
+A huge figure came charging down the Xia steps, and the flagstones trembled beneath its feet. It stood two metres tall and was built like a bull.
 
-Xia Yuanba was fifteen this year. Until he was eight he had been a skinny, dark little boy that other children pushed into ditches. Then, as if he had eaten something wrong, he began to grow and never stopped. Now he weighed over a hundred and seventy-five kilograms, none of it fat, and his muscles had a dark metallic sheen like bronze. His profound strength was only at the fourth level of the Elementary Profound Realm, but with his bare hands he could knock down a man at the sixth.
+Xia Yuanba was fifteen this year. Until he was eight he had been a skinny little boy whom other children pushed into ditches, and then he had begun to grow and never stopped. Now he weighed more than a hundred and seventy-five kilograms, his muscles carried a dark sheen of bronze, and though he was only at the fourth level of the Elementary Profound Realm, his bare hands could knock down a man at the sixth.
 
-He did not slow down. He threw both arms around the white horse's neck and Yuan's leg together, and heaved.
+He did not slow down at all. He threw both arms around the white horse's neck and Yuan's leg together, and heaved!
 
 The horse's forehooves left the carpet. Then its hind hooves!
 
-For one long, astonishing moment Yuan sat on a horse a hand's breadth above the ground, while the street screamed with delight.
+For one astonishing moment Yuan sat on a horse a hand's breadth above the ground.
 
-"Put us down, Yuanba!" Yuan was laughing so hard he had to grip the pommel. "Your sister wants a groom, not a flying horse!"
+"Put us down, Yuanba!" Yuan was laughing so hard that he had to grab the pommel. "Your sister wants a groom, not a flying horse!"
 
-"Brother-in-law! Today you're *really* my brother-in-law!" Yuanba set the horse down with a thump and beamed up at him. He had called Yuan that since he could talk; the word had waited his whole life to become true.
+"Brother-in-law! From today you're *really* my brother-in-law!" Yuanba set the horse down with a heavy thump and beamed up at him.
 
-Then his eyes went past the white horse, and his whole face changed.
+Then his eyes moved past the white horse, and his whole face changed.
 
 "Little Che!" He stormed down the procession. "Who put you on *that*?"
 
-"Careful." Che patted the mule's neck. "She's the prettiest girl in the procession, after the bride. Don't insult her in front of the whole city."
+"Careful." Xiao Che patted the mule's neck. "After the bride, she's the prettiest girl in the whole procession. Don't insult her in front of the entire city."
 
 "Who did it? Tell me, and I'll go and…"
 
-"After the wedding," Che said.
+"After the wedding," Xiao Che said.
 
-"Fine," Yuanba said darkly. "After the wedding." Then he slapped his own forehead. "My sister's ready! Hurry! I'll go open the inner door!" He turned and thundered back up the steps.
+"Fine," Yuanba said darkly. "After the wedding." Then he slapped his forehead with a loud *pa*. "Ah! My sister's ready! I'll go open the inner door!" He thundered back up the steps.
 
-Xia Hongyi was waiting at the gate: not tall, a little plump, with the kind of face that made strangers think of the word *honest*.
+Xia Hongyi was waiting at the gate, a little plump, with a face that made strangers think of the word *honest*.
 
 Yuan dismounted and bowed. "Uncle Xia."
 
 "Hah! Still *uncle*, after today?"
 
-Yuan straightened. "Father-in-law."
+Yuan straightened up. "Father-in-law."
 
-"Good!" Xia Hongyi laughed, then stopped laughing and put a hand on Yuan's shoulder. "Yuan'er. From today, I give you my daughter. Your father was the best man I ever knew, and I had him as a friend for far too few years. I've watched you since you were four. You have his sword and your mother's stubbornness, and I'm not worried about the sword." His hand tightened. "Treat my daughter well. As for those who wag their tongues about orphans and outside names… to hell with all of them!"
+"Good!" Xia Hongyi laughed heartily, then placed a hand on Yuan's shoulder. "Yuan'er, from today, I give you my daughter. Your father was the best man I have ever known. You have his sword and your mother's stubbornness, and the sword is the part I'm not worried about." His hand tightened. "Treat my daughter well. As for those people who wag their tongues about orphans and outside names… to hell with all of them!"
 
-Yuan thought of the voice behind the lattice this morning. Yes at twelve; yes again last spring.
+Yuan thought of the voice behind the lattice window this morning. She had said yes at twelve, and yes again last spring.
 
-"Father-in-law," he said, "if anyone thinks she married beneath her, I'll prove them wrong. If anyone thinks she married to obey you, she'll prove that wrong herself."
+"Father-in-law," he said, "if anyone thinks she married beneath her, I will prove them wrong. And if anyone thinks she married only to obey you, she will prove that wrong herself."
 
-Xia Hongyi stared at him, then broke into a grin. "She will, too. Heaven help them."
+Xia Hongyi stared at him for a moment, then broke into a wide grin. "She will, too. Heaven help them!"
 
-His eyes moved past Yuan's shoulder and stayed there.
+Then his eyes moved past Yuan's shoulder and stayed there.
 
-Xiao Che had come up the steps behind his brother. He bowed to Xia Hongyi, not low and hurried with his eyes on the ground as he always had, but evenly, and then he raised his head and met the merchant's gaze.
+Xiao Che had come up the steps behind his brother. He bowed to Xia Hongyi, not low and hurried with his eyes on the ground as in the past, but evenly, and then raised his head and met the merchant's gaze.
 
 "Uncle Xia. Congratulations on your daughter's wedding."
 
-For a heartbeat Xia Hongyi only looked at him. Yuan saw the small flicker of surprise in his face, the same one he had felt himself at the mule.
+For a heartbeat Xia Hongyi only looked at him. Yuan clearly saw a flicker of surprise pass across his face, the very same surprise he had felt himself at the mule.
 
-"Che'er," Hongyi said slowly. "You look… well."
+"Che'er," Xia Hongyi said slowly. "You look… well."
 
-"I slept badly," said Che, "and woke up better."
+"I slept badly," said Xiao Che, "and woke up better."
 
-"Good. Good." The merchant patted his shoulder too, and something thoughtful stayed in his eyes after the smile returned. "Go on in, Yuan'er. Qingyue is waiting."
+"Good… good." The merchant patted his shoulder too, and a thoughtful look stayed in his eyes even after his smile returned. "Go on in, Yuan'er. Qingyue is waiting for you."
 
 ## The Cold Hand
 
-She came out between two bridesmaids.
+She came out supported between two bridesmaids.
 
-A red phoenix coronet sat on her head, and from its rim a curtain of fine beads fell to her chin and hid her face. Her scarlet robe was embroidered with auspicious clouds and drawn in at her slender waist by a sash hung with jade.
+A red phoenix coronet sat upon her head, and from its rim a curtain of fine beads fell to her chin and hid her face completely. Her scarlet robe was embroidered all over with auspicious clouds and drawn in at her slender waist by a sash hung with jade, and she walked so lightly that she seemed to be stepping on clouds.
 
-She walked as if she were stepping on clouds.
+The inner court of the Xia house fell silent.
 
-The inner court of the Xia house fell silent. Somewhere along the gallery a maid sighed softly, "Our young lady… all those young masters in the city, and she never looked at a single one," and another maid hushed her.
+Yuan had seen her face across this courtyard a thousand times, and he knew there was nothing behind that curtain of beads that he did not already know… yet he still forgot how to breathe for three whole breaths.
 
-Yuan had seen her face across this court a thousand times. He knew there was nothing behind that curtain he did not already know. He still forgot how to breathe for three breaths.
-
-The bridesmaids brought her to the bridal sedan and stepped back. By the custom of the Blue Wind Empire, the groom handed the bride in.
+The bridesmaids brought her to the bridal sedan and stepped back. By the custom of the Blue Wind Empire, it was the groom who handed the bride in.
 
 He held out his hand.
 
-Her hand rose from her sleeve, pale and slender, and settled into his palm.
+Her hand rose from her sleeve, pale and slender, and settled lightly into his palm.
 
 *Hiss!*
 
-An ice-cold Profound Energy shot into his palm. It pierced through the Laogong point, raced up past his wrist, and the meridians it passed began to frost over. It was sudden and piercing, and it was the most familiar thing in the world.
+An ice-cold Profound Energy shot into his palm. It pierced through the Laogong point and raced up past his wrist, and every meridian it passed began to frost over. It was sudden and piercing… and it was the most familiar thing in the world to him.
 
-He had been seven the first time.
+He had been seven years old the first time.
 
-In those years the Sword Heart Body he was born with had made his own Sword Qi cut him from the inside, worst at night. One evening the Xia girl found him curled up on his bed, sat down on its edge without asking anyone, and took both his hands. Her hands were cold. While she held on, the Sword Qi went quiet. After that she came whenever her father visited, until his opened Profound Entrances began to hold the Sword Qi themselves.
+In those years the Sword Heart Body he was born with turned his own Sword Qi against him, cutting him from the inside. One evening the little Xia girl found him curled up on his bed, sat down on its edge without asking anyone, and took both his hands. Her hands were cold, and while she held on, the Sword Qi grew quiet.
 
-At thirteen, on the night of his Third Sword Tribulation, the Sword Qi went wild again. Her hands held his, and the cold that came out of them suppressed it by force, far too strong for anything the city believed she was. He never asked. She never explained. That had been their arrangement for three years.
+At thirteen, on the night of his Third Sword Tribulation, the Sword Qi went wild again, far worse than ever before. Her hands held his once more, and the cold that came out of them suppressed it by force, a cold far too strong for anything the city believed she was. He never asked, and she never explained. That had been their arrangement for three years.
 
 Today the cold was stronger than ever. It ran past his wrist toward his elbow, and his fingers began to stiffen.
 
 His blood answered.
 
-*Boom!* Inside his chest, the Scarlet Flame bloodline erupted. It had never felt her cold this strong, and it reacted the way a dragon reacts to anything that enters its territory: it attacked. Burning Profound Energy surged down his arm and slammed into the cold in his palm.
+*Boom!* Inside his chest, the Scarlet Flame bloodline erupted! It had never felt her cold this strong before, and it reacted exactly as a dragon reacts to anything that intrudes upon its territory: it attacked. Burning Profound Energy surged down his arm and slammed head-on into the cold in his palm.
 
 *Chi——!*
 
-Frost and heat tore at each other inside his meridians. The cold struck back, sharp as needles, and pain shot from his palm to his shoulder. A thin white steam rose between their joined hands, and the bridesmaid nearest them jumped back with a little cry.
+Frost and heat tore at each other inside his meridians, and pain shot from his palm up to his shoulder. A thin white steam rose from their joined hands, and the nearest bridesmaid jumped back with a little cry.
 
 Yuan did not let go.
 
-He set his teeth and forced his own blood down, a little at a time, until it stopped trying to devour her cold and only pushed back against it. Her cold pushed back too. Neither gave way. The two energies ground against each other in the meridians of his palm, and he held her hand through all of it as steadily as a groom should. Only the knuckles of his free hand had gone white.
+He gritted his teeth and forced his own blood down, a little at a time, until it stopped trying to devour her cold and only pushed back against it. Her cold pushed back as well, and neither of them gave way. The two Profound Energies ground against each other in the meridians of his palm, and through all of it he held her hand as steadily as a groom should, though the knuckles of his free hand had turned white.
 
-Through a gap in the beads he caught it: her eyes on his face, a little wider than before, a flash of real surprise. Then the beads swayed, she was calm and cool again, and the bridesmaids let down the curtain.
+Through a gap in the swaying beads he caught a flash of real surprise in her eyes. Then she was cool and composed once more, and the bridesmaids let down the curtain of the sedan.
 
-Yuan mounted the white horse. His palm was burning and freezing at the same time, and he was grinning.
+Yuan mounted the white horse. His palm was burning and freezing at the same time… and he was grinning.
 
-*Stronger than at my Third Tribulation. Much stronger.* His blood still wanted to go after that cold. So, if he was honest, did he. *What are you really, Qingyue? Tonight I'm going to find out.*
+*Stronger than on the night of my Third Tribulation. Much stronger!* His blood still wanted to chase after that cold, and if he was honest with himself, so did he. *Qingyue, what exactly are you? Tonight, I'm going to find out.*
 
 * * *
 
-Inside the sedan, Xia Qingyue laid her right hand in her lap and looked at it.
+Inside the sedan, Xia Qingyue laid her right hand in her lap and looked down at it.
 
-That cold had been a greeting. It had been their greeting since they were children: first because her hands were the only thing that eased his pain, and later as a word no one else could hear. *I am here.*
+That cold had been their greeting ever since they were children, a word that no one else could hear. *I am here.*
 
-Today she had meant to send a little more than usual. Then his blood had answered… and it had attacked her. For one breath it had tried to swallow her Profound Energy whole, and her own Frozen Cloud energy had struck back by instinct. If either of them had pushed a little harder, one of them would have been hurt. Her fingertips still stung. *Fire-attribute? No… purer and fiercer than any fire-attribute Profound Energy I've ever touched.*
+Today she had meant to send a little more than usual. Then his blood had answered… and it had attacked her. For one breath it had tried to swallow her Profound Energy whole, and her own Frozen Cloud energy had struck back by instinct. If either of them had pushed even a little harder, one of them would have been hurt, and her fingertips were still stinging. *Fire-attribute? No… this is purer and fiercer than any fire-attribute Profound Energy I have ever touched.*
 
-He had not let go. He had forced his own blood down instead, in front of the whole court, without changing his face.
+Yet he had not let go, and had forced his own blood down without the slightest change in his expression.
 
-And beneath the heat she had felt something else: his Profound Strength was surging against the bottleneck of the fourth level of the True Profound Realm, and he was suppressing it by force.
+And beneath that heat she had felt something else: his Profound Strength was surging against the bottleneck of the fourth level of the True Profound Realm, and he was suppressing it by force.
 
-She knew exactly when he had started suppressing it. It was before dawn, when a Xiao servant came galloping to her gate and every lantern along her wall had swung at once without any wind.
+She knew exactly when he had begun to suppress it. It had been before dawn, at the moment a Xiao servant came galloping to her gate and every lantern along her wall had swung at once without any wind.
 
-The first teaching of Frozen Cloud was that the heart must be like a frozen cloud: still, high and untouched. At twelve, Xia Qingyue had told her master that it would never apply to Jiang Yuan. Chu Yueli had looked at her for a long time and said nothing. When the wedding day was set, she had given her one month.
+At twelve, Xia Qingyue had told her master that the Frozen Cloud heart would never apply to Jiang Yuan. Chu Yueli had looked at her for a long time, and when the wedding day was set, she had given her one month.
 
-Xia Qingyue made her face cold again for the bridesmaids riding behind, who watched everything and talked about all of it.
-
-Under the beads, alone in the swaying red dark, she smiled.
+Beneath the beads, alone in the swaying red darkness, she smiled.
 
 ## Three Bows
 
-The road back passed without trouble, to the disappointment of everyone who had hoped for some.
+The road back passed without any trouble at all, much to the disappointment of everyone who had hoped for some.
 
 Xiao Lie stood at the gate to receive the guests, and the street behind them was packed from wall to wall.
 
-The bridal sedan stopped amid the noise. Xia Dongling, who had served Qingyue since they were both small, lifted the curtain, and Xia Qingyue stepped down.
+The bridal sedan stopped. Xia Dongling, the maid who had served Qingyue since they were both small, lifted the curtain, and when Xia Qingyue stepped down, the roar of the crowd died at once, and the whole street drew in its breath as though a painted immortal had stepped down from the wall.
 
-The roar died at once. In its place came the sound of a whole street drawing in its breath.
+Dongling wound a red silk sash around her mistress's hand, and the other end of it was already tied to Yuan's. He led her over the brazier, across the Xiao threshold and into the great hall.
 
-Her face was still hidden behind the beads, and yet the street stared at her as if a painted immortal had stepped down from the wall.
+Xiao Lie and Xia Hongyi sat in the highest seats, smiling from ear to ear, and below them sat Clan Head Xiao Yunhai and the four other Elders, all wearing pleasant faces.
 
-Dongling wound a red silk sash around her mistress's hand; the other end was tied to Yuan's. He led her over the brazier and into the hall.
+In the front row of the younger generation sat Xiao Yulong, smiling warmly at Yuan. Behind him sat Xiao Yang, the left side of his face swollen and shining with salve, and his eyes kept drifting, again and again, toward the family seats.
 
-Xiao Lie and Xia Hongyi sat in the highest seats, smiling. Three rows of rosewood chairs ran down each side of the carpet, and every chair was full. Clan Head Xiao Yunhai was there, along with the four other Elders, all wearing pleasant faces.
+There, beside Lingxi, sat Xiao Che, and Lingxi kept a firm grip on his sleeve as if afraid he might vanish.
 
-In the front row of the young sat Xiao Yulong, smiling warmly at Yuan. Behind him sat Xiao Yang. The left side of his face was swollen and shiny with salve, and his eyes kept going, again and again, to the family seats.
+Beside Governor Situ Nan sat a tall girl dressed in silks far too rich for someone else's wedding. It was Situ Xuan, whom Yuan had turned down at last year's Lantern Festival. She was not looking at him now. She was looking at the bride, with a small, fixed smile on her lips.
 
-There, beside Lingxi, sat Che. Lingxi kept a firm hold on his sleeve.
-
-Beside Governor Situ Nan sat a tall girl in silk far too rich for someone else's wedding. Situ Xuan. Yuan had turned her down at last year's Lantern Festival. She was not looking at him now. She was looking at the bride, with a small, fixed smile.
-
-As they passed her chair, Yuan heard her say to the girl beside her, a little too loudly, "Do you know what they're calling it? The match of the century." A pause. "In Floating Cloud City."
+As they passed her chair, Yuan heard her say to the girl beside her, a little too loudly: "Do you know what they're calling it? The match of the century." She paused. "…In Floating Cloud City."
 
 The girl beside her tittered.
 
@@ -267,119 +255,115 @@ Yuan glanced down as he passed and gave her a pleasant smile. "In any city, Miss
 
 Situ Xuan's fixed smile cracked.
 
-The master of ceremonies was the logistics steward, Xiao De. At his call the rites began, and the long list of honoured guests was read out.
+The master of ceremonies, the logistics steward Xiao De, began to read out the long list of honoured guests, and Yuan stopped listening.
 
-Yuan stopped listening.
-
-His palm still remembered the cold. He had kept his side of their arrangement for three years. Standing in front of the whole clan with a red sash on his wrist, he found that he no longer wanted to. Beneath that, the bottleneck of the fourth level pushed from inside, as it had since dawn. *Not here. Not in front of all of them.*
+His palm still remembered the cold. For three years he had kept his side of their arrangement, and now, standing before the whole clan with a red sash tied to his wrist, he found that he no longer wanted to keep it. Beneath that, the bottleneck of the fourth level was still pushing at him from inside, just as it had since dawn. *Not here… not in front of all of them.*
 
 Xiao De's voice stopped. After a pause it came back eight notes higher.
 
 "First bow, to heaven and earth!"
 
-They turned to the great doors and the bright noon beyond, and bowed.
+They turned toward the great doors and bowed.
 
 "Second bow, to the elders!"
 
-They turned to the high seats. Xiao Lie nodded once, firmly, his old eyes very bright. Xia Hongyi beamed until his face was round with it.
+They turned toward the high seats. Xiao Lie nodded once, firmly, his old eyes very bright, and Xia Hongyi beamed until his whole face was round with joy.
 
 "Husband and wife, bow to each other!"
 
-Yuan turned to her, and she had already turned to him. There was no hesitation in it at all; the bead curtain swung with the speed of her turn. At the back of the hall a dozen young men ground their teeth. Some of them had hoped she was being given away against her will.
+Yuan turned to her, and she had already turned to him. There was not the slightest hesitation in it; the curtain of beads swung with the speed of her turn. At the back of the hall a dozen young men ground their teeth.
 
-They bowed. As they bent toward each other, he saw her eyes through the beads. To the hall they were cool and clear and gave away nothing. To him they held a glint he knew well: the look she wore when she had won an argument.
+They bowed. As they bent toward each other, he saw her eyes through the beads. To the hall they were cool and clear and gave away nothing at all, but to him they held a glint he knew very well, the look she always wore after winning an argument.
 
-The hall broke into applause. Some of the hands near the front were slower than the rest.
+The hall broke into applause, though some of the hands near the front were noticeably slower than the rest.
 
-"The Fifth Elder is to be congratulated," said First Elder Xiao Li, from his seat beside the Clan Head. "Truly." The word came out with a strange twist to it.
+"The Fifth Elder is truly to be congratulated," said First Elder Xiao Li from his seat beside the Clan Head. "Truly…" The word came out with a strange twist to it.
 
 Second Elder Xiao Bo laughed. He was Xiao Yang's grandfather, and his smile was very much like his grandson's.
 
-"Fifth Elder, a granddaughter-in-law like this adds glory to the whole Xiao Clan. A granddaughter-in-law in a manner of speaking, of course. The boy is a Jiang. And in a month Heavenly Sword Villa takes him, and the glory goes with him." His eyes drifted to the family seats. "Still, your own grandson rode to the wedding on a mule. That's a kind of glory too."
+"Fifth Elder, a granddaughter-in-law like this adds glory to the whole Xiao Clan… a granddaughter-in-law in a manner of speaking, of course, since the boy is a Jiang. And in a month Heavenly Sword Villa will take him away, and the glory will go along with him." His eyes drifted toward the family seats. "Still, your own grandson rode to the wedding on a mule. I suppose that is a kind of glory too."
 
 A few people laughed.
 
-Yuan turned his head and smiled at him. "Then the clan should thank the mule, Second Elder. Your grandson found her himself, when every horse in the stables came down with the runs this morning. Every horse but mine."
+Yuan turned his head and smiled at him. "Then the clan should thank that mule, Second Elder. Your grandson found her himself, when every horse in the stables came down with the runs this morning… every horse except mine."
 
-This time more people laughed, and not at Xiao Che. Xiao Bo's smile stayed exactly where it was, which was worse than if it had disappeared. Behind Yulong, Xiao Yang went very still.
+This time the laughter was no longer at Xiao Che. Xiao Bo's smile stayed exactly where it was, which was worse than if it had vanished, and behind Yulong, Xiao Yang went very still.
 
-The joke had been his first answer. The rest of him wanted to give a second, and he did not hold it back.
+The joke had been Yuan's first answer, but the rest of him wanted to give a second one, and he did not hold it back.
 
-The Scarlet Flame Profound Energy in his body stirred with his anger, and heat rolled off him. The air at the front of the hall grew warm. The candle flames nearest the golden steps all leaned toward him at once, and the red-gold glint rose in his eyes.
+The Scarlet Flame Profound Energy in his body stirred with his anger, and heat rolled off him. The air at the front of the hall grew warm, the candle flames nearest the golden steps all leaned toward him at once, and a red-gold glint rose in his eyes.
 
-"Second Elder," he said pleasantly, and the whole front of the hall heard it, "you speak of glory. Your grandson is nineteen and at the ninth level of the Elementary Profound Realm. I was in the True Profound Realm at thirteen, raised in this house by the Fifth Elder. When Brother Xiao Yang reaches the True Profound Realm, please come and talk to me about glory." He smiled. "I'll wait. However long it takes."
+"Second Elder," he said pleasantly, and the whole front of the hall heard every word, "you speak of glory. Your grandson is nineteen this year and at the ninth level of the Elementary Profound Realm. I entered the True Profound Realm at thirteen, raised in this very house by the Fifth Elder. When Brother Xiao Yang reaches the True Profound Realm, please come and talk to me about glory." He smiled. "I'll wait… however long it takes."
 
-The front of the hall went silent.
+The front of the hall fell dead silent.
 
-*Ka!* Xiao Bo's teacup cracked in his hand. Tea ran over his fingers and onto his robe, and he did not seem to notice. His face had turned from red to purple. Behind Yulong, Xiao Yang's swollen face went grey.
+*Ka!* The teacup in Xiao Bo's hand cracked. Tea ran over his fingers and down onto his robe, and he did not even seem to notice, for his face had turned from red to purple. Behind Yulong, Xiao Yang's swollen face had gone grey.
 
-The sash on Yuan's wrist tugged once. A thread of ice-cold Profound Energy came through the silk, and he expected it to mean *enough*.
-
-It did not. It was only a touch, cold and steady, and through the beads he saw the glint in her eyes. She was not holding him back. She was standing with him.
+The sash on Yuan's wrist tugged once, and a thread of ice-cold Profound Energy came through the silk. It did not mean *enough*. It was only a touch, cold and steady, and through the beads he saw the glint in her eyes. She was not holding him back… she was standing with him.
 
 "Fifth Elder," Xiao Yunhai said, smiling a little too broadly, "your grandson has a sharp tongue on his wedding day."
 
-"He has a sharp sword too," said Xiao Lie. He did not tell Yuan to apologise.
+"He has a sharp sword too," said Xiao Lie, and he did not tell Yuan to apologise.
 
-In the family seats Che raised his teacup toward the Second Elder, smiling as though he had been paid a compliment. Lingxi looked ready to applaud. And Yuan knew, looking at Xiao Bo's purple face, that he had just made the Second Elder's branch his open enemy on his own wedding day. He did not regret a single word.
+In the family seats, Xiao Che raised his teacup toward the Second Elder with a smile, as if he had just been paid a compliment, and Lingxi looked ready to applaud. Looking at Xiao Bo's purple face, Yuan knew that he had just made the Second Elder's branch his open enemy on his own wedding day, and he did not regret a single word of it.
 
-Xiao Lie's face stayed exactly as it was. He had been hearing words like these for sixteen years.
+Xiao Lie's face remained exactly as it was. He had been hearing words like these for sixteen years.
 
-"Thank you all for coming in person today," he said, smiling. "Be sure to drink a few more cups."
+"Thank you all for coming in person today," he said with a smile. "Be sure to drink a few more cups."
 
-"I've given you face by coming at all. I won't need wine." The Third Elder rose from his chair. "My grandson Chengzhi reached the seventh level of the Elementary Profound Realm this morning. I must go and help him stabilise it myself." His eyes rested on the groom for a moment. "Not True Profound, of course. But a Xiao. He'll be here when the clan needs him."
+"I've already given you face by coming at all." The Third Elder rose from his chair. "My grandson Chengzhi reached the seventh level of the Elementary Profound Realm this morning, and I must go and help him stabilise it myself." His eyes rested on the groom for a moment. "Not the True Profound Realm, of course. But he is a Xiao, and he will still be here when the clan needs him."
 
-"At seventeen? His future is truly limitless!" The other Elders crowded around him with congratulations, in the middle of Xiao Lie's wedding hall.
+"At seventeen? His future is truly limitless!" The other Elders crowded around him at once with their congratulations, right in the middle of Xiao Lie's wedding hall.
 
-Xiao Lie's hands rested on the arms of his chair. The knuckles had gone white. That was all, and Yuan saw it.
+Xiao Lie's hands rested on the arms of his chair, and the knuckles had turned white. That was all, and Yuan saw it.
 
 Xiao De's voice cracked upward. "The bride and groom… to the bridal chamber! Honoured guests, please, to the banquet!"
 
-The gongs and drums crashed out, loud enough to cover anything.
+The gongs and drums crashed out, loud enough to cover anything at all.
 
 ## Red Candles
 
-The bridal chamber was Yuan's own room, in the courtyard he had shared with Che and Grandfather for twelve years. Today someone had turned it red.
+The bridal chamber was Yuan's own room, in the courtyard he had shared with Xiao Che and Grandfather for twelve years, and today someone had turned all of it red.
 
 A carpet of dragons and phoenixes covered the floor, a great double-happiness character hung on the far wall, and above the table, on its two pegs, hung Hengliu.
 
-Xia Dongling settled her mistress on the edge of the bed and slipped out. The door closed. In here there was only the hiss of the candles and two people breathing.
+Xia Dongling settled her mistress on the edge of the bed and slipped out without a sound. The door closed, and inside there was only the hiss of the red candles and the sound of two people breathing.
 
-Yuan stood at the closed door with his back to her and saw Xiao Bo's smile, and Grandfather's white knuckles.
+Yuan stood at the closed door with his back to her, and before his eyes he still saw Xiao Bo's smile and Grandfather's white knuckles.
 
 "You made an enemy of the Second Elder today," Xia Qingyue said.
 
-"He was one already. Now he knows I know it." He did not turn around. "I wanted to cut out his tongue. Watching his face was the next best thing."
+"He was one already. Now he simply knows that I know it." He did not turn around. "I wanted to cut out his tongue."
 
-"I know. The candles told me." A pause. "Good. I didn't marry you to watch you swallow insults."
+"I know. The candles told me." She paused. "Good. I did not marry you to watch you swallow insults."
 
-That turned him around. She sat with her hands folded in her lap and her face still hidden, and somehow he knew she was laughing at him.
+That made him turn around. She sat with her hands folded in her lap and her face still hidden behind the beads, and somehow he knew that she was laughing at him.
 
-By custom, the groom lifted off the coronet.
+By custom, it was the groom who lifted off the coronet.
 
 He lifted the heavy coronet with both hands, careful of the pins, and set it on the table beneath Hengliu. Then he looked down.
 
-Her eyes were clear and deep. Under the red lamps her skin was white as fresh snow, and her fine, high nose carried a pride she had been born with.
+Her eyes were clear and deep. Beneath the red lamps her skin was as white as fresh snow, and her fine, high nose carried a pride she had been born with.
 
 This girl was his wife.
 
-"The first beauty of Floating Cloud City," he murmured. "They undersold you."
+"The first beauty of Floating Cloud City," he murmured. "Those words are far too small for you."
 
-"And you're exactly what they say." She rose from the bed. "That has always been the trouble with you."
+"And you are exactly what they say you are." She rose from the bed. "That has always been your problem."
 
-She came toward him, stopped three steps away, and looked up into his face for a long time.
+She stopped three steps from him and looked up into his face.
 
-"The city says you laugh at everything and nothing ever reaches you." Her voice was low and even. "At the sedan your hand was steady and your blood was not. In the hall the candle flames leaned toward you. You answered him with a joke first, because that's what you do. Then you answered him properly."
+"The city says you laugh at everything and nothing ever reaches your heart." Her voice was low and even. "At the sedan, your hand was steady and your blood was not. In the hall, the candle flames leaned toward you. You answered him with a joke first, because that is what you always do… and then you answered him properly."
 
 "And you tugged the sash."
 
 "To tell you I was there. Not to stop you."
 
-"I know." He grinned. "If you'd wanted to stop me, you'd have frozen my arm to the floor. I felt how much you held back at the sedan, Qingyue. That cold was a great deal stronger than the *tenth level of the Elementary Profound Realm*."
+"I know." He grinned. "If you had wanted to stop me, you would have frozen my arm to the floor. I felt how much you were holding back at the sedan, Qingyue. That cold was a great deal stronger than the *tenth level of the Elementary Profound Realm*."
 
-She did not deny it. "And when you look at me, there's something in your eyes that hasn't changed since you were twelve."
+She did not deny it. "And whenever you look at me, there is something in your eyes that has not changed since you were twelve."
 
-"It isn't going to change." He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "Get used to it."
+"And it never will." He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "You'll have to get used to it."
 
 The candle flames stood very straight.
 
@@ -387,9 +371,9 @@ The candle flames stood very straight.
 
 "What about him?"
 
-"The boy who rode a mule to my gate is not the boy I've known all my life. He bowed to my father as one man greets another. The Xiao Che I know could never hold my eyes for a single breath."
+"The boy who rode a mule to my gate is not the boy I have known all my life. He bowed to my father as one man greets another. The Xiao Che I know could never hold my eyes for even a single breath."
 
-"He woke up this morning from something that should have killed him," Yuan said. "On the road he read a groom's liver from his eyes. Since when does Che know livers?"
+"This morning he woke up from something that should have killed him," Yuan said, frowning, "and on the road he read a groom's liver from his eyes."
 
 "Then watch him," said Xia Qingyue. "Gently."
 
@@ -403,15 +387,15 @@ He gave a short laugh, thinking she meant the hall. "The anger? I spent most of 
 
 She raised her hand and laid two fingers against his chest, over his heart.
 
-A thread of cool Profound Energy entered him, gentle this time, and moved slowly along every meridian, examining each as it passed. His channels took it in without a flicker, as if they had always known its shape. It went down into his dantian, found the place where his surging Profound Strength was pressing against the barrier, and stopped there.
+A thread of cool Profound Energy entered him, gentle this time, and moved slowly along every meridian, examining each one as it passed. His channels took it in without the slightest resistance, as though they had always known its shape. It went down into his dantian, found the place where his surging Profound Strength was pressing against the barrier, and stopped there.
 
-"You've been at the bottleneck of the fourth level of the True Profound Realm since dawn," Xia Qingyue said. "Since a servant came galloping to my gate." Her eyes did not leave his. "Fear can push a bottleneck like that. So can anger. So can other things. And you've been holding it shut all day by force."
+"You have been at the bottleneck of the fourth level of the True Profound Realm since dawn," Xia Qingyue said, "since the moment a servant came galloping to my gate." Her eyes did not leave his. "Fear can push a bottleneck like that. So can anger, and so can other things… and you have been holding it shut by force all day."
 
-"I wasn't going to break through on a horse with half the city watching." One corner of his mouth tilted up. "Some things I'd rather do in private. With my wife."
+"I wasn't going to break through on a horse with half the city watching." One corner of his mouth tilted up. "Some things I would rather do in private… with my wife."
 
-"No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it. This time he kept it on a short leash, and the two energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue. "And there is no city in this room."
+"No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it, but this time he held it on a short leash, and the two Profound Energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue. "And there is no city in this room."
 
-The red candles burned. Far away the banquet roared on without them. In his own room, with Hengliu on the wall, his wife kept her hand over his heart, and the bottleneck he had held shut since dawn slowly began to loosen.
+The red candles burned on. In his own room, with Hengliu on the wall, his wife kept her hand over his heart, and the bottleneck he had held shut since dawn slowly began to loosen.
 
 ## Footer
 ### State

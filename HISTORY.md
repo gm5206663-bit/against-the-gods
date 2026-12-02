@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-01 — Canon register restored in the drafts (Sara, forty-fifth pass)
+
+- **The author (W-55):** "don't put morden style put canon style."
+- **What was modern:** measured against novel Ch.4–13 with one count, the canon runs 11.5–17.9 words a sentence (median ~15) and ~7 ellipses per 1000. My drafts ran 10–12 and 1.4–4.3, with dry quips ("They undersold you", "That's the point", "Watch me", "He'll keep") and my own W-52 line "first the change, then the bill".
+- **Chapter 03 (draft):** every scene rewritten in the canon register: full sentences carried through, narrator-stated feeling, ellipses, translation idiom (Che: "Tsk… even a raging beast knows to give way to my brother"). Every beat, the Space/adaptation/resonance touches and the length (4997) kept.
+- **Chapter 04 (draft):** about 55 line edits: quips replaced ("That is exactly what I want"; "Then try to leave"; "Let him go… he won't escape"), the hunger made one canon beat (*Gulu…*), clipped beats joined, a missing beat restored after the neck kiss (her cold palm says *not yet*). 5000 words.
+- **Chapter 05 (draft):** about 50 line edits in the same way; a broken quotation in The Mark fixed ("Then tonight we push further" ran straight into a second line of his). 4999 words.
+- **Tools:** lint CADENCE, ELLIPSIS and MODERN; WRITING §8.1; lesson L40.
+- **Not touched:** Chapters 01–02 (accepted). The new lint WARNs on both (cadence 9.7; Ch.01 ellipses 2.2). Offered as a REVISION, not done.
+
 ## 2026-12-01 — Request for sexual acts short of intercourse declined (Sara, forty-fourth pass)
 
 - **The author (W-53):** asked that Yuan do sexual acts with Qingyue short of intercourse, as canon does.

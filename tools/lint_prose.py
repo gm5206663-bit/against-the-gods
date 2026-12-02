@@ -32,6 +32,10 @@ Profound terms 1.6–9.5 per 1000 words)
                style.simile_per_1000 — FAIL on a draft, WARN on an accepted chapter
   SUPERNATURAL Profound/meridian/dantian/aura terms per 1000 words under
                style.profound_per_1000_floor — WARN (the cultivation world is missing)
+  CADENCE      words per sentence under style.sentence_words_floor (11.5; canon Ch.4–13
+               11.5–17.9 by the same count) — WARN (W-55: "don't put modern style put canon style")
+  ELLIPSIS     '…' per 1000 under style.ellipsis_per_1000_floor (3) — WARN
+  MODERN       modern idioms (okay, guys, stuff, "that's the point"…) — FAIL on a draft
 NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
@@ -55,6 +59,7 @@ import _common as C  # noqa: E402
 NEG = re.compile(r"\b(not|never|no one|nobody|nothing|doesn't|don't|didn't|isn't|wasn't|won't|can't|couldn't|wouldn't|does not|did not)\b", re.I)
 SIMILE = re.compile(r"\b(the way (?:a|an|the|two|some|he|she|they|it)\b|as if|as though|like an? \w+|like two|like the)\b", re.I)
 PROFOUND = re.compile(r"(?i)profound|meridian|dantian|aura")
+MODERN = re.compile(r"(?i)\b(okay|guys?\b|kiddo|awesome|weird\b|stuff\b|literally|basically|totally|for the record|that's the point|no big deal|the bill\b|the next best thing|bad at it|one way to|undersold|you bet|sort of|kind of a)")
 HARMONY = re.compile(r"(?i)\b(peace\w*|calm\w*|balanc\w*|harmon\w*|steady|steadied|settled|reconcil\w*|soothed|gentl\w*)\b")
 SPEECH_VERBS = r"(said|says|spoke|speaks|warned|whispered|told|urged|murmured|asked|replied|announced|decided|chose|demanded)"
 ATTRIB = re.compile(r"\b(?:he|she|they|[A-Z][a-z]+)\s+(says?|said|asks?|asked|murmurs?|murmured)\s+([a-z]+\s+){0,3}(to|into|at)\s+the\s+[a-z]+", re.I)
@@ -158,6 +163,18 @@ def run():
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         if "PERSONALITY TEST:" not in ch.footer:
             msg = f"{tag} PERSONALITY: the footer has no 'PERSONALITY TEST:' line — where do his traits and philosophy show? (W-45, WRITING §10)"
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # CANON CADENCE (W-55): canon Ch.4-13 runs 15.8-19.8 words per sentence and
+        # 1.8-20.5 ellipses per 1000; clipped modern beats and quips read as modern style.
+        sl = nw / max(1, len(re.findall(r"[.!?\u2026]+[\"\u201d*]?(?=\s|$)", p)))
+        if sl < style.get("sentence_words_floor", 11.5):
+            rep.warn(f"{tag} CADENCE: {sl:.1f} words per sentence by this count (canon Ch.4-13: 11.5-17.9, median ~15) — join clipped narration beats (W-55, WRITING §8)")
+        ell = p.count("\u2026") * 1000 / nw
+        if ell < style.get("ellipsis_per_1000_floor", 3.0):
+            rep.warn(f"{tag} ELLIPSIS: {ell:.1f} per 1000 (canon median ~7) — canon trails speech and thought with '…' (W-55, WRITING §8)")
+        mods = [m.group(0) for m in MODERN.finditer(p)]
+        if mods:
+            msg = f"{tag} MODERN: {len(mods)} modern idiom(s), e.g. '{mods[0]}' — use the canon register (W-55, WRITING §8)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):
