@@ -226,6 +226,18 @@
   {
    "pattern": "\\b(system|interface|status screen|notification) (said|chimed|appeared|announced)\\b",
    "reason": "Adaptation Talent is not a system or interface (O003)"
+  },
+  {
+   "pattern": "pagoda (in|into|inside)",
+   "reason": "foundation/ROMANCE.md §2 — no sexual acts on the page, euphemism included (W-53–W-62)"
+  },
+  {
+   "pattern": "finger(s)? (in|into|inside) (her|the|his) cave",
+   "reason": "foundation/ROMANCE.md §2 — no sexual acts on the page, euphemism included (W-53–W-62)"
+  },
+  {
+   "pattern": "(in|into|inside) her cave",
+   "reason": "foundation/ROMANCE.md §2 — no sexual acts on the page, euphemism included (W-53–W-62)"
   }
  ],
  "confession_patterns": [

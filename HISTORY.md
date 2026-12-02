@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-01 — ROMANCE foundation: what is possible (Sara, forty-sixth pass)
+
+- **The author (W-56 to W-62):** sexual content is part of the canon world and of a harem story, and should be a foundation part; euphemisms were offered; then "do what's possible for you… you are my partner."
+- **Sara's line, kept:** no sexual content involving anyone under eighteen, in any wording, and the whole cast is sixteen. For adults, desire, the build-up and the morning after go on the page; the act and graphic description stay off it, euphemism included.
+- **Built:** `foundation/ROMANCE.md`: why romance is a foundation, the line by age, how Yuan loves (plain desire, open possessiveness, her will counts, playful), Yuan's harem rule (WORKING, OPEN-20), Yun Che's canon harem adapted to the AU, dual cultivation written as cultivation, checks. Indexed in FOUNDATION and README; MARRIAGE §8 points to it. `tools/config.json` locks for the common euphemisms.
+
 ## 2026-12-01 — Canon register restored in the drafts (Sara, forty-fifth pass)
 
 - **The author (W-55):** "don't put morden style put canon style."

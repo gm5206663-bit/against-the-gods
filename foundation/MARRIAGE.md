@@ -99,6 +99,6 @@ Canon's whole record of dual cultivation (every case, the vital essences, the ca
 ## 8 · Rules
 
 - Her agency first, in every scene.
-- No explicit content at sixteen; intensity of feeling is allowed.
+- No sexual content at sixteen; intensity of feeling is allowed. The full line, by age, is `ROMANCE.md` §2.
 - Track realm, entrances, Intent, Sword Mind, bloodline development, paired-circulation proficiency and Hengliu separately.
 - The Seed is intact when she leaves.

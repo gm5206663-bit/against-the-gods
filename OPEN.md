@@ -10,7 +10,11 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 
 ## Rulings needed, not blocking
 
-Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
+Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
+
+### OPEN-20 · Yuan's harem beyond Qingyue — **WORKING (Sara, 2026-12-01, W-62)**
+
+Sara's working rule (`foundation/ROMANCE.md` §4): Qingyue is first and principal; more women are possible but none is assigned in advance; each must be earned in scenes, with Qingyue's response shown; nothing in arc 1. Candidates are proposed at arc planning. The author can name, veto or reorder them at any time. Not blocking.
 
 ## Resolved
 

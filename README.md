@@ -42,7 +42,7 @@ Against the Gods — Project (Current)/
 │                        KNOWLEDGE (who knows what),
 │                        RELATIONSHIPS, TIMELINE, WORLD_STATE, ADAPTATION_MODULE,
 │                        ADAPTATION_LOG, BUTTERFLY_EFFECTS, OPENING_MATRIX,
-│                        MARRIAGE, FAMILY_HISTORY, SWORD_PATH, FATE,
+│                        MARRIAGE, ROMANCE, FAMILY_HISTORY, SWORD_PATH, FATE,
 │                        CHARACTER_STATS, SARA
 ├── characters/          one full file per person (README is the index and template)
 ├── canon/               RESEARCH, facts.json, scene coverage,
