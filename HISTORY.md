@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-01 — Whole-project review: the foundations put on the page (Sara, forty-third pass)
+
+- **The author (W-52):** check everything and understand; improve what can be improved, on my own initiative.
+- **What the review found:** I counted the foundations on the page, chapter by chapter. The Adaptation Talent's effect: 0 in Ch.01–04. Space affinity: once (Ch.04). Comprehension: never. Ch.03 (5445 words) and Ch.04 (5606) were over the 4–5k target the author set (W-34).
+- **Chapter 03 (draft, now 4996):** cut repeated description and backstory (the sash and coronet inventory, the hall's history, Xiao Lie's history that Ch.04 already tells). Added: Hong's saber hums toward Yuan when his blood stirs (weapon resonance); his dragon might has come out finer each time he practised (the Talent, by effect); he knows the zhengtu's distance without measuring (Space); his channels take Qingyue's probe "as if they had always known its shape."
+- **Chapter 04 (draft, now 4971):** cut repeats (the four sects listed again, the Frozen Cloud rule restated, banquet padding, Chu Yueli's duplicate lines). Added: his meridians adapted to her cold years ago (why her hand never hurt him); "the Space in his body had never once been wrong" for the watcher; after True 4, the Talent's cost: a hollow, savage hunger, "first the change, then the bill"; negation brought under 14/1000. The neck mark, "Leave it", the circulation and every beat stay.
+- **Chapter 05 (draft, now 4934):** comprehension, shown: Yuan watched Xiao Yang's footwork once, two years ago, and knows the shoulder tells the step before the foot takes it.
+- **Tools:** config skills now probe **Space affinity** (window 4) and **Comprehension** (window 6); TECHNIQUES.md has rows for both (NATURAL_TALENTS §2.3, §2.7). Lesson L39.
+- **Not touched:** Chapters 01–02 (accepted, protected). Proposed touches are in the reply, not made.
+- **Gates:** 0 FAIL / 3 WARN (Ch.04 LENGTH cleared).
+
 ## 2026-12-01 — Chapter 05 drafted: Still Tonight (Sara, forty-second pass)
 
 - **The author (W-51):** "Next chapter".

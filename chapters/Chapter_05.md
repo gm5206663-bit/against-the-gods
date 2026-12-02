@@ -300,6 +300,8 @@ Xiao Yang's smile stiffened.
 
 The colour drained out of Xiao Yang's face all at once. His aura, at the ninth level of the Elementary Profound Realm, flared once in panic and collapsed.
 
+His right foot slid back half a step, the opening step of the Xiao Clan's footwork, and his left shoulder dropped a breath before it. Yuan had watched Xiao Yang run that form exactly once, two years ago, from the edge of the training ground, and had seen then where it broke: the shoulder told you the step before the foot took it. It still did.
+
 A thread of Sword Intent slid out of Yuan's body. It touched Xiao Yang's left foot through the boot, light and very cold, resting there the way an edge rests on skin before it cuts. Xiao Yang's whole leg locked.
 
 "Next time you stand under my window," Yuan said pleasantly, "I'll take that foot. Go near my brother's door again, and I'll take the rest of you. Tell whoever sent you."

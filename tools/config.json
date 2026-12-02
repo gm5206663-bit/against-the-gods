@@ -129,6 +129,28 @@
     "Dragon Flame"
    ],
    "window": 6
+  },
+  {
+   "name": "Space affinity",
+   "probes": [
+    "where the people around him stood",
+    "Space in his",
+    "without measuring",
+    "stood without looking"
+   ],
+   "window": 4,
+   "note": "W-52: foundation/NATURAL_TALENTS.md §2.3 'In a scene' — shown by effect (positions, distances), never lectured."
+  },
+  {
+   "name": "Comprehension",
+   "probes": [
+    "where it broke",
+    "weak step",
+    "exactly once",
+    "seen it once"
+   ],
+   "window": 6,
+   "note": "W-52: inborn comprehension (W-27) — watching a form once and finding its weak step."
   }
  ],
  "appearance": {
