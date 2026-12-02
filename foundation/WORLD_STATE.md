@@ -8,7 +8,7 @@
 
 ## Current checkpoint (end of Chapter 06 — the night of the second day)
 
-**Chapter 06 moved (supersedes the rows below where they differ):** Yuan: True 4 shaken (meridians torn under Xiao Bo's Spirit 1 aura; the fifth delayed); his three Sword Souls seen by the whole Elder council; in their chamber at night, mapping Qingyue's 33 entrances (the first touched). Qingyue: threw Yulong over the wall with a held palm (two front teeth); felt Hengliu's thunder. Xiao Lie: humiliated by the "wasted treasures" barb, defended by Yuan; hides his disappointment about Che and the Sect. Xiao Bo (Spirit 1, O054): cut at the throat, shamed, overruled by the Clan Master. Yulong: toothless, at the physician's. Xiao Clan: the letter read (Xiao Zheng's will; the Sect Master's youngest son leads the party, within days); the young disciples training and rehearsing flattery.
+**Chapter 06 moved (supersedes the rows below where they differ):** Yuan: True 4, steady (Xiao Bo's full Spirit 1 aura did not move him, O039, O057); his three Sword Souls seen by the whole Elder council; in their chamber at night, mapping Qingyue's 33 entrances (the first touched). Qingyue: threw Yulong over the wall with a held palm (two front teeth); felt Hengliu's thunder. Xiao Lie: humiliated by the "wasted treasures" barb, defended by Yuan; hides his disappointment about Che and the Sect. Xiao Bo (Spirit 1, O054): cut at the throat, shamed, overruled by the Clan Master. Yulong: toothless, at the physician's. Xiao Clan: the letter read (Xiao Zheng's will; the Sect Master's youngest son leads the party, within days); the young disciples training and rehearsing flattery.
 
 ### Rows as of Chapter 05 (breakfast on the first morning)
 

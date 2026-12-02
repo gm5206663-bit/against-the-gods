@@ -73,8 +73,8 @@ She stays with him four days (the author, W-72). Day 1 is the wedding; she leave
 |---|---|---|
 | day 1 · wedding | True 3 | True 10 (presents Elementary 10) |
 | night 1 | **True 4** (first paired circulation) | settling |
-| day 2 · the letter (Chapter 06) | True 4 shaken under the Second Elder's aura | the 33 mapped; the first touched at night |
-| day 3 · the Xiao Sect arrives | True 4 resettling; his body has learned the Spirit Profound weight | the 33 opened, a few at a time |
+| day 2 · the letter (Chapter 06) | True 4; the Second Elder's full Spirit 1 aura does not move him (O039, O057) | the 33 mapped; the first touched at night |
+| day 3 · the Xiao Sect arrives | True 4, consolidating toward the fifth level | the 33 opened, a few at a time |
 | day 4 · the gathering (canon Ch.25–36) | stands with Xiao Lie and Xiao Che | last openings before dawn: **all 54**, Heavenly God's Spiritual Veins |
 | night 4 · the last night | **True 5** through the 54, the blood, the sword body and the paired session | learning the new circulation |
 | day 5 · afternoon | leaves with her and Ling Wugou; the parting comes on the road (O056) | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |

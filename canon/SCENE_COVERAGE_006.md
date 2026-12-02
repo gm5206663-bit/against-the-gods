@@ -38,7 +38,7 @@
 | 109. Her empty palm; he flies, flips and lands head first; two front teeth out | retained | Ch.16 | read | S5 with the donghua's throw over the wall; she holds her strength because her realm is hidden (S-07) |
 | 110. Her Frozen Cloud backing: the Clan Master would have to apologise | removed | Ch.16 | read | Not needed on the page; Yulong's "fell over a wall" carries it (S6) |
 
-**Not canon (ours):** Yuan in the Elders' hall; Xiao Bo raises the foot; his Spirit Profound 1 aura (O054); Yuan's three steps and the three Sword Souls (O045, O046–O049); the Clan Master's ruling for strength (POWER_SYSTEM §6.4); the "wasted treasures" barb answered by Yuan; Hengliu's thunder on the wall (O052); the walk with Xiao Lie and "Che isn't finished"; the night: the 33 entrances mapped and the first touched (O019).
+**Not canon (ours):** Yuan in the Elders' hall; Xiao Bo raises the foot; his full Spirit Profound 1 aura (O054), which does not move Yuan (O039, O057; rewritten W-75); Yuan's three steps and the three Sword Souls (O045, O046–O049); the Clan Master's ruling for strength (POWER_SYSTEM §6.4); the "wasted treasures" barb answered by Yuan; Hengliu's thunder on the wall (O052); the walk with Xiao Lie and "Che isn't finished"; the night: the 33 entrances mapped and the first touched (O019).
 
 ## Adaptation inventory
 
@@ -51,6 +51,6 @@
 ## Authored (ours)
 
 - The Second Elder's realm: **O054** (WORKING), OPEN-18.
-- The hall, the three steps and the Sword Souls: **O045** (USER), **O046–O049** (USER), canon/study/POWER_SYSTEM.md §6.
+- The hall, the three steps and the Sword Souls: **O057** (USER, W-75: the aura does not move him), **O039** (USER: the Innate Sword Heart), **O045** (USER), **O046–O049** (USER), canon/study/POWER_SYSTEM.md §6.
 - Hengliu's thunder: **O052** (USER).
 - The 33 entrances on day 2: **O019** (USER), foundation/MARRIAGE.md §4.

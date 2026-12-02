@@ -49,7 +49,7 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about 
 
 ## 6 · Rules for every chapter (from §1–§4)
 
-1. **Show the gap in the body.** When a stronger character's aura rises, the weaker one turns pale, sweats, can't breathe, sinks or kneels. Name the realm gap when it matters.
+1. **Show the gap in the body.** When a stronger character's aura rises, the weaker one turns pale, sweats, can't breathe, sinks or kneels. Name the realm gap when it matters. **"Stronger" means stronger in fact, not in realm numbers (§7).** For Yuan, decide it from `foundation/CHARACTER_STATS.md` §6 first: an early Spirit Profound aura does not move him at True 4 (O057), fear auras never take hold of him (the Innate Sword Heart, O039), and the room bends while he stands (NATURAL_TALENTS §2.2a). Chapter 06 broke this once, and the author corrected it (W-75); the hall is rewritten.
 2. **Power answers, not proof.** Never let a much weaker character win an exchange with "you can't prove it." He can think it; he can't say it to a stronger man's face and walk away.
 3. **No forced restraint.** When Yuan holds back, there has to be a real constraint (Qingyue's meridians in the circulation; a stronger enemy; a genuine choice in his own thought). "There's no proof, so I'll wait" is not one in this world.
 4. **The clan weighs strength and backing.** Elders take the side of whoever is stronger or better connected, and fawn on him.

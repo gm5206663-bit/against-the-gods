@@ -1068,6 +1068,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-73: 'Yuan also leave with her to point… then path part and he go (a elder, canon take him)'); the choice of Ling Wugou, the flight and the reason he comes early are Sara's under OPEN-18, revisable; see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
    "note": "Supersedes O020's 'moves there after month one'. Xiao Che leaves for New Moon City the same day (Ch.37), so Xiao Lie and Lingxi are left in Floating Cloud City (B-27)."
+  },
+  {
+   "id": "O057",
+   "claim": "An early Spirit Profound aura cannot crush Yuan at True Profound 4. Xiao Bo's full Spirit Profound 1 aura does not bend his knees, change his breath or tear his meridians: his body (bones hardened by the True Dragon blood, channels widened by 54 open sheaths, every foundation adapted by the Talent; O046–O048) bears its weight, and his Innate Sword Heart (O039) gives the aura's fear nothing to take hold of. The room bends and he stands (NATURAL_TALENTS §2.2a). The aura-gap rule (canon/study/POWER_SYSTEM.md §6.1) applies to Yuan only where his actual combat strength is lower, never by realm numbers alone.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/CHARACTER_STATS.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-75: 'Are you serious?, just a first level of the Spirit Profound Realm do this?… i repeatedly said to you'; earlier W-38, W-40, W-64 'yuan spritual pressure was enough', W-68 'almost invincible at same realm'); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Chapter 06's hall rewritten W-75: the aura cracks the floor around him and pales the Elders; it does not move him. Withdraws 'True 4 shaken / meridians torn / the fifth delayed' everywhere."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

@@ -210,6 +210,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — fifty-eighth pass: the room bends, he stands
+
+- **The author (W-75):** a Spirit 1 aura cannot do that to Yuan, and the Innate Sword Heart (his counterpart to her Heart of Snow Glazed Glass) was missing from the hall. Chapter 06's hall rewritten; O057; POWER_SYSTEM §6.1 now measures "stronger" in fact; L49.
+
 ### 2026-12-02 — fifty-seventh pass: the road north
 
 - **The author (W-73):** Yuan leaves with Qingyue, they part on the road, and a canon elder takes him. Ling Wugou (Ch.204) chosen and recorded (C041, O056); B-27 for the two grandsons leaving on one day.

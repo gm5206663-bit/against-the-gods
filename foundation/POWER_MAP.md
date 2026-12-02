@@ -18,7 +18,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 | Track | Now | What the page has shown | Owner |
 |---|---|---|---|
-| Realm | **True Profound 4**, reached before dawn. Shaken on day 2 (Chapter 06); True 5 on the last night before she leaves (night 4); True 6 later, under the Villa (O017, O055) | the door held shut since dawn (Ch.03); the breakthrough in paired circulation; hunger at dawn (Ch.04) | `STATUS.md`, `TALENT.md` §9 |
+| Realm | **True Profound 4**, reached before dawn. Unmoved by a Spirit Profound 1 aura on day 2 (Chapter 06, O057); True 5 on the last night before she leaves (night 4); True 6 later, under the Villa (O017, O055) | the door held shut since dawn (Ch.03); the breakthrough in paired circulation; hunger at dawn (Ch.04) | `STATUS.md`, `TALENT.md` §9 |
 | **Adaptation Talent** (O003) | Tier 1 Mortal Foundation, late Mature | **never named, even in narration** (TALENT §8, §10). Written only as results: he took her current in and made it his own (Ch.04) | `TALENT.md` |
 | **Nine-Tribulation Sword Heart Body** (O004) | 3 of 9 Tribulations; 54 entrances, each a sword sheath; Sword, Metal and Space active (O033); Innate Sword Heart (O039) | knives in his channels at seven, which quieted under her hands; the Third Tribulation at thirteen (Ch.03); the fifty-four sheaths ring at True 4 (Ch.04) | `OC.md`, `SWORD_PATH.md`, `BODIES` |
 | **Space sense** | the inborn sense of distance and position (O033) | follows Xiao Yang's hidden late-Elementary aura step by step without hearing it (Ch.04) | `NATURAL_TALENTS.md` |

@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — The room bends; he stands (Sara, fifty-eighth pass)
+
+- **The author (W-75), sent while Chapter 07 was being prepared:** "I check his body and one thing is missing that I designed… like Heart of Snow Glazed Glass, he had also", quoting Chapter 06's hall: "Are you serious? Just a first level of the Spirit Profound Realm do this? … this serious mistake, I repeatedly said to you."
+- **What was missing:** Qingyue has a Body and a Heart (Nine Profound Exquisite Body, Heart of Snow Glazed Glass); Yuan has the Nine-Tribulation Sword Heart Body and its **Innate Sword Heart** (O039: fear auras never take hold; an enemy's Intent cannot suppress him). It sat in NATURAL_TALENTS §2.2a, whose own scene line says the room bends and he is the one still standing. Chapter 06 wrote the opposite: Xiao Bo's Spirit 1 aura bent his knees, made him bleed, tore his meridians and delayed his fifth level. That also broke CHARACTER_STATS §6 (O046–O048) and the author's earlier words (W-38, W-40, W-64 "yuan spiritual pressure was enough", W-68).
+- **Archive checked for anything else:** v1.7, the correction pack and update 38–40 re-downloaded and searched; file 04 §3 is the Innate Sword Heart, already O039. No other heart or soul design for Yuan exists in them.
+- **Fixed (O057, USER):** the hall rewritten. The aura cracks the floor and pales the Elders; Yuan does not bend or change his breath; the fear finds a sword where his courage should shrink; Xiao Bo pours out everything until his own breath goes ragged; three unhurried steps; the Sword Souls. Xiao Lie checks his wrist on the walk: nothing torn. The night scene starts from "there's nothing". Footer, card, B3, wires and tests rewritten; the cost now falls outward (the Sword Souls known, Xiao Bo's branch, Yulong).
+- **Updated:** STATUS, STORY, WORLD_STATE, POWER_MAP, CHARACTER_STATS (§1 row; §5.3 ledger row for Chapter 06), TALENT, MARRIAGE §5 day 2–3, SCENE_COVERAGE_006, POWER_SYSTEM §6.1 ("stronger" means stronger in fact, §7), the brief's reading list (O039, O057; L39–L49). Lesson **L49**.
+- **Chapter 07 (W-74)** is paused behind this fix. Donghua ep.4 is now reachable: iQIYI's site refuses it without login (Q00505, tested), but the official iQIYI YouTube channel carries ep.4 with subtitles.
+
 ## 2026-12-02 — He leaves with her; a canon elder takes him (Sara, fifty-seventh pass)
 
 - **The author (W-73):** Yuan leaves with Qingyue, they go together part of the way, their paths part, and a canon elder takes him.

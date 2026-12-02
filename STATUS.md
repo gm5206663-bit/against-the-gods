@@ -34,7 +34,7 @@
 
 Mirrors `python3 tools/state.py --current` (Chapter 06 footer).
 
-- Yuan realm: True Profound 4, shaken (meridians torn under the Second Elder's Spirit Profound 1 aura; the fifth level delayed some nights)
+- Yuan realm: True Profound 4, steady (the Second Elder's full Spirit Profound 1 aura found nothing to press: body, blood and sheaths bore its weight, and the Innate Sword Heart gave its fear nothing to hold, O039, O057); True 5 on night 4 (O055)
 - Entrances open: 54 (held; all three Sword Souls released once and recalled)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; first shown on the page)
@@ -42,7 +42,7 @@ Mirrors `python3 tools/state.py --current` (Chapter 06 footer).
 - Virgin Seed: intact (O022)
 - Qingyue realm: True Profound 10, hidden (S-07); 21 entrances open, 33 mapped, the first touched (O019, day 2)
 - Location: Yuan and Qingyue's chamber in the Fifth Elder's courtyard, the night of the second day
-- Wounds: Yuan: torn meridians, frost scars reopened in both forearms, nosebleed · Qingyue: palms scalded (healing) · Xiao Che: bitten and blistered fingers, scraped palm · Xiao Bo: a cut at the throat · Xiao Yulong: two front teeth out
+- Wounds: Yuan: frost scars on both forearms (from the wedding night, knitting) · Qingyue: palms scalded (healing) · Xiao Che: bitten and blistered fingers, scraped palm · Xiao Bo: a cut at the throat · Xiao Yulong: two front teeth out
 
 ## Open threads (pointer)
 
