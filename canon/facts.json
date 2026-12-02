@@ -1101,6 +1101,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-80: 'Yuan acutely call his wife Qīng Lián / Cyan-Blue Lotus'); see Sara/AUTHOR_WORDS.md",
    "witness": "W-01",
    "note": "Applied in Chapters 01, 04, 06 and 07 (ten addresses). Chapter 04's 'for the first time… he said *wife*' kept: it is the word, not the address."
+  },
+  {
+   "id": "O060",
+   "claim": "When he and Qingyue are alone in their room, Yuan likes to press his face into her neck and breathe in her scent; he sleeps holding her in his arms, every night since the wedding.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ROMANCE.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-02 (W-81: 'Yuan did like to smell his Qingyue on neck when they are in room alone and also like to sleep hugging her'); see Sara/AUTHOR_WORDS.md",
+   "witness": "W-01",
+   "note": "Private only: never in front of others. Applied: Chapter 04 wedding night, Chapter 06 night 2 ('You're doing it again' / 'You smell like snow'), Chapter 07 night 2 sleep and night 3."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

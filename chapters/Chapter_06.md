@@ -352,7 +352,13 @@ He looked at her, and his teasing faded a little. "Were you coming to the hall?"
 
 "I'd taken one step," she said, "when he opened the gate."
 
-After a while he reached up and laid his hand against her cheek, and she let it stay there.
+After a while he sat up, put his arms around her from behind, and pressed his face into the side of her neck, the way he did whenever the door was shut and nobody else could see him do it. He breathed her in for a long moment and said nothing at all.
+
+"You're doing it again," she said.
+
+"I am." He did not move. "You smell like snow."
+
+She let him stay there.
 
 "Then tonight let's do what I promised you," he said. "My fourth level can settle by itself… but every morning in the hour of the tiger, the Frozen Cloud cold comes into your meridians and your hands and feet go numb, and that's not something I want to wait on."
 

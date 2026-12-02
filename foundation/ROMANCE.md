@@ -33,6 +33,8 @@ Built 2026-12-01 (W-62: "do what's possible for you… you are my partner"). Sou
 6. **Never drops a desire, may change the method.** The Frozen Cloud wait is the model: "Then we wait", and he complains about it every night.
 7. **Playful.** Teasing is part of how he courts (the mosquito, "I'll make sure it bites again… I mean, I'll deal with it").
 
+**Private habits (USER):** he calls her Qing Lian to her face (O059); alone, he breathes in her neck and sleeps holding her (O060).
+
 ## 4 · The harem: natural, not fixed (USER, W-63)
 
 The author: "Why you fixing things? This go naturally, we see." So this file sets no roster, no quotas and no rules about who belongs to whom. Who comes into Yuan's life, and into Che's, develops in the story from the people, the meetings and the butterflies.

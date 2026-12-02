@@ -63,7 +63,7 @@ He began, very slowly, to smile.
 
 The cold came at the hour of the tiger, as it did every morning, rising out of her meridians toward her hands and feet… and found them already warm.
 
-Qingyue lay awake for a while afterward and flexed her fingers in the dark, one after another, and felt every one of them answer her. Beside her, Yuan slept on his back with one arm flung across the pillow above her head, and the heat of his blood came off him the way it came off a hearthstone in winter. One entrance had been touched last night, one out of thirty-three, and already the cold had less to hold.
+Qingyue lay awake for a while afterward and flexed her fingers in the dark, one after another, and felt every one of them answer her. Yuan slept with both arms wrapped around her and his face against the back of her neck, the way he had slept every night since the wedding, as if someone might come in the dark to take her, and the heat of his blood came off him the way it came off a hearthstone in winter. One entrance had been touched last night, one out of thirty-three, and already the cold had less to hold.
 
 She looked at him for a long time. Then she got up quietly and went out to the kitchen.
 
@@ -317,7 +317,7 @@ By the time the lamp guttered out, fourteen more of the thirty-three had opened.
 
 Eighteen were left. He meant to finish them tomorrow night.
 
-At the hour of the tiger the cold rose in her again, and went looking through her body for the dark places where it had always lived, and found the paths flooded with her own clear current instead… and turned back, and in the morning she would wake with her hands warm. But that was still hours away. For now she only lay against him in the dark, with her head under his chin, and listened to the heat of his blood, and thought about the hand lying palm up on the flagstones of the gate, and found that she was not sorry at all.
+At the hour of the tiger the cold rose in her again, and went looking through her body for the dark places where it had always lived, and found the paths flooded with her own clear current instead… and turned back, and in the morning she would wake with her hands warm. But that was still hours away. For now she only lay in his arms in the dark, his face buried in the curve of her neck and his breath slow against her skin, and listened to the heat of his blood, and thought about the hand lying palm up on the flagstones of the gate, and found that she was not sorry at all.
 
 ## The Black Clothes
 

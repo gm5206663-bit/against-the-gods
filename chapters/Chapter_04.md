@@ -275,6 +275,8 @@ When he lifted his head, there was a small red mark on her snow-white skin, and 
 
 *Mine. Let the whole clan see it.*
 
+He did not lift his face away at once. He stayed with it pressed in the curve of her neck and breathed her in, slowly, the clean cold scent of her skin under the wedding perfume, as if he meant to learn it by heart tonight… and she, who had stiffened at the bite, went still in a different way and let him.
+
 "Yuan." Her voice was low. "Everyone will see that."
 
 "That is exactly what I want." He brushed the mark with his thumb. "Xiao Yulong looked at you all day, so tomorrow he can look at that."

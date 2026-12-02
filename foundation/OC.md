@@ -96,6 +96,8 @@ These are his beliefs. They decide what he does when a scene gives him a choice,
 
 ## Voice law
 
+**Alone with her (W-81, O060):** behind a shut door he presses his face into her neck and breathes her in; he sleeps holding her. Never in front of others.
+
 **What he calls her (W-80, O059):** to her face Yuan calls his wife **Qing Lian** (青莲, cyan-blue lotus), in tenderness, in teasing and in alarm alike. Not "wife" as an address. Speaking of her to others he says "my wife" or "Qingyue". The narration keeps "Qingyue" / "Xia Qingyue".
 
 **Playful, bold, quick, free-spirited, and fixed on what he wants.** He talks like someone who has already decided and is enjoying the conversation anyway. He teases, presses and answers directly. He wants to be stronger than yesterday's self and treats "impossible" as someone else's opinion. Under the play he has real heat: possessive about Qingyue, plainly in love with her, openly drawn to her strength. With Xiao Lie and Lingxi he is warm and unceremonious. With elders who sneer he gets cheeky first and cold second.
