@@ -23,12 +23,12 @@
 
 | | Knows | Does not know |
 |---|---|---|
-| Yulong | he ordered it; the intended result | why it failed; the Pearl; the Will; that Che and Yuan suspect Yang |
+| Yulong | he ordered it; the intended result; that Yang broke under Yuan's aura and Yuan knows | why it failed; the Pearl; the Will |
 | Xiao Yang | his own act and who ordered it | why Che lived |
 
 ## 4 · The case against them
 
-Evidence comes in layers (archive 23 §5, 36 §7): the porridge's route; Yun Che naming the powder (the poison, not the man); who had access after Lingxi made it; Yang's account of his movements; any packet, witness or payment. Motive is not proof. At month end the chain from Yang to Yulong is suspected, not proven. Yun Che's stab is not the case's resolution.
+In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius; Yulong is the Clan Head's son and the likely Xiao Sect pick. The porridge debt is Che's by Yuan's choice; Yun Che's own revenge (canon Ch.33–34) stays open.
 
 ## 5 · Voice
 

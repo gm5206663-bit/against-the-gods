@@ -41,7 +41,7 @@
 | 88. Qingyue finds them; her twinge; she brings the bridal blanket | altered | Ch.13 | read | Dead with D04: Yuan finds them following the prints and covers them with his own red wedding robe (S5; W-50 morning) |
 | 89. Dawn: drool on his chest; the blanket recognised; "this scenario… was truly thrilling" | altered | Ch.13 | read | Moved to breakfast: Che returns the robe, "Your robe, Brother" / "You're welcome" (S7; D04) |
 
-**Not canon (ours):** Hong at Che's door (O028); the black ring found by Yuan; the stable at dawn, the croton and the boot (Chapter 02 promise; archive 36 §7; O018, S-08); the mark seen at breakfast (W-50, O037); Chu Yueli's voice transmission; Yulong carries the summons himself (canon Ch.9's "I will personally check"; C016 the letter).
+**Not canon (ours):** Hong at Che's door (O028); the black ring found by Yuan; the stable at dawn, the croton and the boot, Yuan's aura driving Xiao Yang to his knees and the broken foot (Chapter 02 promise; O018, S-08; canon/study/POWER_SYSTEM.md); the mark seen at breakfast (W-50, O037); Chu Yueli's voice transmission; Yulong carries the summons himself (canon Ch.9's "I will personally check"; C016 the letter).
 
 ## Adaptation inventory
 
@@ -57,7 +57,7 @@
 - Hong at Che's door and the prints that stop short: **O028** (USER), OPEN-18.
 - Che and Lingxi with no engagement between them: **W-29**, **O035** (USER).
 - The robe at dawn and the brothers' silence: **D04**, XIAO_LINGXI §3 (OPEN-18).
-- The stable, the croton, the boot and the alibi: **O018** (USER), **S-08**, archive 36 §7 (OPEN-18).
+- The stable, the croton, the boot, the alibi, the aura and the foot: **O018** (USER), **S-08**, the author's ruling that Yuan's pressure was enough (`Sara/AUTHOR_WORDS.md`), canon/study/POWER_SYSTEM.md (OPEN-18).
 - The mark seen; Chu Yueli's displeasure; Yulong at the gate: **W-50** (author), **O037** (USER), OPEN-18.
 
 ## Verification

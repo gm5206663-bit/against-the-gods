@@ -61,7 +61,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Xiao Che and Lingxi:** "if you weren't my little aunt" is said, and she stops his mouth; only the word *aunt* is left between them (W-29). They wake under Yuan's robe.
 - **Yuan and Xiao Che:** each knows where the other spent the night and says nothing. Yuan keeps the hill to himself (XIAO_LINGXI §3).
-- **Yuan and Xiao Yang:** the croton, the boot, the threat to his foot. Open hatred on both sides; no proof.
+- **Yuan and Xiao Yang:** the croton, the boot; crushed to his knees by Yuan's aura, his left foot broken. Terror and blood hatred on Yang's side; contempt on Yuan's ("a dog doesn't buy its own poison").
 - **Yuan and Chu Yueli:** her first open displeasure with him, over the mark; "She's mine first."
 - **Yuan and Xiao Yulong:** Yulong saw the mark at the gate; "Look all you like."
 - **Che and the red-haired girl:** she is inside his Pearl, unconscious; no one else knows (S-06).

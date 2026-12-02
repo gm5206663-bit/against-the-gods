@@ -48,13 +48,13 @@ The author: "Why you fixing things? This go naturally, we see." So this file set
 
 **Canon's other women:** where each of them ends up isn't decided here. Canon is the starting point; the story moves it. Each change is recorded as a butterfly with its O-row when it happens, not before.
 
-## 6 · Dual cultivation on the page
+## 5 · Dual cultivation on the page
 
 - Written as **cultivation**: entry points, meridians, what the two energies do to each other, the result and its cost, as in Ch.04's ice-and-fire circulation (WRITING §8 rule 2).
 - The four distinctions in MARRIAGE §3 stay separate: affection, paired circulation, the 54-entrance treatment, and later union.
 - For adults, union is a threshold scene (§2), and what it gives (Virgin Seed, vital yin, an Exquisite World: MARRIAGE §7) is shown afterwards, in his dantian and her bloodline.
 
-## 7 · Checks
+## 6 · Checks
 
 - `tools/config.json` locks: euphemisms for sexual acts fail lint in any chapter.
 - Every chapter footer's PERSONALITY TEST names where his desire or possessiveness shows when a love interest is on the page.

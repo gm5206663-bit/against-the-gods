@@ -36,6 +36,9 @@ Profound terms 1.6–9.5 per 1000 words)
                11.5–17.9 by the same count) — WARN (W-55: "don't put modern style put canon style")
   ELLIPSIS     '…' per 1000 under style.ellipsis_per_1000_floor (3) — WARN
   MODERN       modern idioms (okay, guys, stuff, "that's the point"…) — FAIL on a draft
+  PROOF        court logic ("no proof", "can't prove it", "see whose side the clan
+               takes") — FAIL on a draft: in ATG power decides truth, not evidence
+               (W-64; canon Ch.29; canon/study/POWER_SYSTEM.md §2)
 NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
@@ -60,6 +63,7 @@ NEG = re.compile(r"\b(not|never|no one|nobody|nothing|doesn't|don't|didn't|isn't
 SIMILE = re.compile(r"\b(the way (?:a|an|the|two|some|he|she|they|it)\b|as if|as though|like an? \w+|like two|like the)\b", re.I)
 PROFOUND = re.compile(r"(?i)profound|meridian|dantian|aura")
 MODERN = re.compile(r"(?i)\b(okay|guys?\b|kiddo|awesome|weird\b|stuff\b|literally|basically|totally|for the record|that's the point|no big deal|the bill\b|the next best thing|bad at it|one way to|undersold|you bet|sort of|kind of a)")
+PROOF = re.compile(r"(?i)\b(no proof|without proof|any proof|(can't|cannot|could not|couldn't) prove|prove it|whose side the clan)")
 HARMONY = re.compile(r"(?i)\b(peace\w*|calm\w*|balanc\w*|harmon\w*|steady|steadied|settled|reconcil\w*|soothed|gentl\w*)\b")
 SPEECH_VERBS = r"(said|says|spoke|speaks|warned|whispered|told|urged|murmured|asked|replied|announced|decided|chose|demanded)"
 ATTRIB = re.compile(r"\b(?:he|she|they|[A-Z][a-z]+)\s+(says?|said|asks?|asked|murmurs?|murmured)\s+([a-z]+\s+){0,3}(to|into|at)\s+the\s+[a-z]+", re.I)
@@ -175,6 +179,10 @@ def run():
         mods = [m.group(0) for m in MODERN.finditer(p)]
         if mods:
             msg = f"{tag} MODERN: {len(mods)} modern idiom(s), e.g. '{mods[0]}' — use the canon register (W-55, WRITING §8)"
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        prf = [m.group(0) for m in PROOF.finditer(p)]
+        if prf:
+            msg = f"{tag} PROOF: court logic ('{prf[0]}') — in ATG power decides truth, not evidence; let strength answer (W-64, canon/study/POWER_SYSTEM.md §2)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):

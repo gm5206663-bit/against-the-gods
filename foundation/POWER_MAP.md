@@ -70,7 +70,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 | S-04 the 54 entrances | the event has not happened yet (days 2–4) |
 | S-06 Che's Pearl and past life | Che only. Yuan has seen the liver reading and the wine; Qingyue has seen the bow |
 | S-07 Qingyue's True 10 | Qingyue, Chu Yueli, Yuan (since Ch.04). Her father knows only that she is a Frozen Cloud disciple, not her realm (Ch.04: "the only person who knows is my father" is said of the sect) |
-| S-08 Yulong and Yang behind the poison | Yulong and Yang. Che suspects poison; Yuan has the mule, the flinch and the footprints, but no proof |
+| S-08 Yulong and Yang behind the poison | Yulong and Yang. Che suspects poison; Yuan has the footprints and Yang's own words under pressure (Yulong for the window; "kitchens" unasked); he has left the porridge to Che. Power settles this, not proof (canon/study/POWER_SYSTEM.md §2) |
 | Che's three treasures | Che only; he asks Qingyue in canon Ch.10 |
 
 ## 5 · Corrections made by this audit (W-38)

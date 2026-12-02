@@ -165,6 +165,7 @@ The author: "One thing serious mistake you trying or forceing actually things to
 5. **Nothing heals off the page.** Wounds, scars and debts carry over in the State until a scene removes them.
 6. **No tidy endings.** A scene can end with something unresolved, someone hurt, or someone angry. A chapter ends with at least one live cost.
 7. **Balance is a result, not a default.** Harmony, peace, health and balance are allowed only when the causes earn them, and they are never free.
+8. **Power answers, not proof (W-64, second offence).** In this world strength and backing decide truth (canon Ch.29). A much weaker character never wins an exchange with "you have no proof"; a stronger character's aura acts on the body (pale, sweat, no breath, knees), and Yuan's pressure is a tool he uses. Holding back needs a real constraint shown on the page, never "there's no evidence yet". Read `canon/study/POWER_SYSTEM.md` §6 before any confrontation. `tools/lint_prose.py` PROOF FAILs court logic in a draft.
 
 **Footer:** every draft carries `COST TEST:` after the SPECTATOR TEST: what this chapter's conflicts cost, and what stays open. `tools/lint_prose.py` FAILs a draft without it (WARN on an accepted chapter) and WARNs when peace/calm/balance words go over 3.0 per 1000.
 

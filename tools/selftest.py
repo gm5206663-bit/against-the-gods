@@ -236,6 +236,7 @@ MUTATIONS = [
     ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
     ("draft footer without a cost test (W-44)", "lint_prose", sub(CH, "COST TEST: PASS", "COSTS: none"), "COST", True),
     ("draft footer without a personality test (W-45)", "lint_prose", sub(CH, "PERSONALITY TEST: PASS", "TRAITS: none"), "PERSONALITY", True),
+    ("court logic instead of power (W-64)", "lint_prose", sub(CH, "Night came down", "\"You have no proof,\" he sneered. Night came down"), "PROOF", True),
     ("confession of absence", "lint_prose", sub(CH, "Night came down", "Nobody has said his name all day. Night came down"), "CONFESSION", True),
     ("character recites the law", "lint_prose", sub(CH, "\"Dawn, then,\"", "\"By the character law, dawn,\""), "LECTURE", True),
     ("OC off the page", "presence_audit", sub(CH, "Lan Ye", "the boy", 99), "MARKERS", True),

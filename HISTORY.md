@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-01 — Power, not proof: the stable rewritten; POWER_SYSTEM study (Sara, forty-eighth pass)
+
+- **The author (W-64), second offence of W-44:** the Chapter 05 Xiao Yang "no proof / beans / whose side the clan takes" scene is "complete nonsense"; "Yuan spiritual pressure was enough"; study the power system deeply in the novel, manhua and donghua; I was again forcing things balanced and peaceful; canon style and Yuan's personality are ignored in many places.
+- **My mistake:** I wrote court logic into a cultivation world, two realms down, and had Yuan accept it. Then I propagated "no proof" into WORLD_STATE, POWER_MAP, RELATIONSHIPS, KNOWLEDGE and XIAO_YULONG §4 (the archive's "evidence in layers").
+- **Study:** `canon/study/POWER_SYSTEM.md`, read from novel Ch.3, 14, 20, 26, 29, 31, 32, 34 and 35 and manhua ch.16–17 viewed page by page. Donghua still unwatchable (video only on unofficial hosts); owed.
+- **Chapter 05 (draft):** the stable scene rewritten. Yuan releases his True 4 aura and dragon might: Xiao Yang drops to his knees, can't breathe, bleeds from the nose; the sick horses go silent and the servants stagger. Under the pressure he names Yulong for the window and says "kitchens" unasked. Yuan breaks his left foot and sends him to Yulong ("the window cost one foot… the porridge will cost a great deal more, and the one who collects won't be me"). The Mark follows through: the compound felt the aura; Qingyue, Xiao Lie ("let that old thing try to make the clan swallow it"), Yulong under a thread of aura. Trimmed elsewhere to keep 4–5k (5014).
+- **Rules:** WRITING §9.8; O045; L41; lint PROOF check plus a selftest mutation (64).
+- **Small fix:** ROMANCE sections renumbered §1–§6.
+
 ## 2026-12-01 — The harem goes naturally; Qingyue first; Shui Yingyue (Sara, forty-seventh pass)
 
 - **The author (W-63):** Yuan likes strong, beautiful women; Qingyue is first in his heart always and that never changes; "Canon's other women stay Che's??"; "Why you fixing things? This go naturally, we see"; Shui Yingyue joins Yuan's harem in the future.

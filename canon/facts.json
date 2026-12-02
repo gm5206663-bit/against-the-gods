@@ -886,6 +886,17 @@
    "ruling": "author: USER-CONFIRMED (2026-12-01, W-63)",
    "witness": "W-07",
    "note": "Butterfly: in canon she is betrothed to Yun Che by her mother Cheng Wanxiao (Ch.1876). How and when is left to the story. Canon anchors to read in full before staging: Ch.1204, Ch.1216-1218, Ch.1876."
+  },
+  {
+   "id": "O045",
+   "claim": "Confrontations run on power, not proof. Yuan's spiritual pressure (True Profound aura plus Scarlet Flame True Dragon might) acts on weaker people's bodies and is enough to settle a confrontation with someone realms below him; nobody much weaker defies him with 'you have no proof'. Chapter 05: Xiao Yang is driven to his knees, names Yulong for the window, says 'kitchens' unasked, and loses his left foot.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "canon/study/POWER_SYSTEM.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-01 (the 'no proof' scene is 'complete nonsense… Yuan spiritual pressure was enough'; see Sara/AUTHOR_WORDS.md); canon basis Ch.20, 26, 29, 31–32 and manhua ch.17",
+   "witness": "W-01",
+   "note": "Supersedes the archive's court-style investigation (files 23 §5, 36 §7) for S-08. The porridge debt stays Che's by Yuan's choice."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."
