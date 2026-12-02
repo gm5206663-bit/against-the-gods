@@ -54,14 +54,14 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 | Xiao Lie | grandson | loved without condition |
 | Xia Qingyue | brother-in-law | new; no canon marriage dynamic carried over |
 | Xia Yuanba | friend | canon bond kept |
-| Xiao Yulong, Xiao Yang | enemies | he suspects Yang from the porridge route; he does not yet know Yulong ordered it |
+| Xiao Yulong, Xiao Yang | enemies | from day 2 (Chapter 06, the infirmary) he knows: Yang carried the powder and Yulong paid for it, read in Yang's eyes. He keeps it from everyone and means to collect the porridge debt himself; Yuan has said aloud that it is his (Chapters 05, 07) |
 
 ## 7 · Arc 1
 
 - **Wedding morning:** collapse; wakes; names the powder; hides the Pearl; warns Xiao Lie narrowly; trusts Yuan with a warning but not its source.
-- **Ch.9–29:** adjusts to the changed house; Jasmine; the Pearl; his own investigation.
+- **Ch.9–29:** adjusts to the changed house; Jasmine; the Pearl; his own investigation. Day 2 (Chapter 06): at the infirmary for his bitten fingers and his own herbs (the body first), he presses Xiao Yang and learns Yulong paid; sees Qingyue's frost palm on Yulong. Day 3 (Chapter 07): follows Yuan to the gate, judges Yulong's burst channels beyond any medicine, and is told the porridge is still his; tells Lingxi the Powder cannot help his veins.
 - **Ch.30:** expelled. Asks Yuan not to leave Xiao Lie and Lingxi alone; Yuan gives his word.
-- **Ch.33–34:** Star Concealing Pill; stabs Yulong's dantian. His act alone.
+- **Ch.33–34:** Star Concealing Pill; his act alone. Yulong is already crippled by Yuan (O058, B-28), so the porridge debt needs a new shape: still Che's to collect (re-cause owed).
 - **Ch.35–36:** learns he is Yun Qinghong and Mu Yurou's son.
 
 ## 8 · Forward

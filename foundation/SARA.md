@@ -210,6 +210,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — sixtieth pass: natural
+
+- **The author (W-78):** "Che'er is married now???" and Che absent from Chapter 06. The grave line adapted; Che given his natural day (the infirmary on day 2, the gate on day 3); a residue lock added; L51.
+
 ### 2026-12-02 — fifty-ninth pass: the hand that reached
 
 - **The author (W-76, W-77):** a combat assessment given in the reply; then "Yuan cuts Yulong if he knows he tried to touch his wife, without a second thought." Asked what and when: the hand plus his cultivation, in Chapter 07. O058; Chapter 06's night now has Qingyue keep the reach to herself; Chapter 07 written (canon Ch.17–24); B-28; L50.

@@ -17,7 +17,7 @@
 | Beat (canon order) | Type | Source | Status | Notes |
 |---|---|---|---|---|
 | 111. Yulong picks himself up; both hands reach for her arm; the second blow; he spins seven or eight times | altered | Ch.17 | read | Chapter 06 used the single palm and the wall (donghua; S-07 held her strength, D04); the ruined face is carried here as swelling and the gap (S1) |
-| 112. Yulong lies at the infirmary ("I fell training"); Xiao Gu counts the teeth; Che overhears | altered | Ch.17 | read | Chapter 06 S6 gave the servants' "fell over a wall"; Che's overhearing is dead (Yuan is the husband, D04) |
+| 112. Yulong lies at the infirmary ("I fell training"); Xiao Gu counts the teeth; Che overhears | moved | Ch.17 | read | Moved forward into Chapter 06 S7 (W-78): Che is at the infirmary for his own reasons, presses Xiao Yang there about the porridge, and reads Yulong in Yang's eyes; he sees the frost palm (S-08, D04) |
 | 113. Qingyue: "Xiao Yulong came over"; Che asks her real level | removed | Ch.17 | read | Yuan knows her realm (S-07). In this AU she tells Yuan only that "he talked too much" and keeps the reach to herself (Chapter 06, O058) |
 | 114. Che names her symptoms: the cold at three in the morning, numb hands and feet, the late period | removed | Ch.17 | read | Yuan learned them before the wedding and on night 1 (MARRIAGE §4; Chapter 06's "hour of the tiger") |
 | 115. "A doctor of miracles"; her disbelief | removed | Ch.17 | read | D08: Yuan works by his own means, not as a doctor |
@@ -50,7 +50,7 @@
 | 142. "Come sleep on the bed"; "no forbidden things" | removed | Ch.24 | read | Dead with D04/O034; replaced by "tell me the same day" and the fourteen entrances |
 | 143. Three in the morning: Lingxi in black; Xiao Lie at her gate; "who will take care of Che'er?"; the black clothes taken | retained | Ch.24 | read | S6, with Lingxi's guilt (AU) |
 
-**Not canon (ours):** Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge"; "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
+**Not canon (ours):** Xiao Che follows Yuan to the gate and is told the porridge is still his; Xiao Lie at the grave speaks of the wedding-morning collapse instead of canon's "Che'er is married" (W-78); Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge"; "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
 
 ## Adaptation inventory
 

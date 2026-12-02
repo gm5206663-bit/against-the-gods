@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 — Natural (Sara, sixtieth pass)
+
+- **The author (W-78):** "Che'er is married now??? … serious mistake … Xiao Che has very little in chapter 6, he's not where he should naturally be … you don't create original things naturally … understand, apply and correct."
+- **Understood:** the grave monologue in Chapter 07 was canon translated, not adapted (Che is unmarried in this AU; Yuan is the groom, O011, D04). Chapter 06 had marked Che's canon beats dead and left him nowhere, though the AU hands him strong reasons to be on the page.
+- **Corrected, Chapter 07:** the grave now speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and a Che who weighs people. Che follows Yuan to the gate, reads the burst channels with a physician's eye, and Yuan tells him the porridge is still his ("you've left me the hardest part"). Lingxi tells Xiao Lie that Che said the Powder cannot help him. A residue scan of Chapters 01–07 found one more: Chapter 06's "grandson of his own blood" (Yuan knows Che is not; now "the grandson who carried the Xiao name").
+- **Corrected, Chapter 06:** new scene "Brother Yulong, Your Face" (canon Ch.17's infirmary moved forward, Che's panel): Che, there for the bite and his own herbs, presses Xiao Yang about the porridge and reads Yulong in Yang's eyes as Yulong walks in; Xiao Gu bares the frost palm; Che keeps the debt ("It was my bowl"). The chapter trimmed back under 5.5k; KNOWLEDGE S-08, XIAO_CHE, B-28, both SCENE_COVERAGE files updated.
+- **Applied:** lesson **L51**; a residue lock in tools/config.json (fails "Che'er is married", "Che's wife", "married Xiao Che", "Qingyue my wife", "Come sleep on the bed").
+- **Flagged, not changed (accepted chapter):** Chapter 01 has Che's memory call him "the only grandson of the Fifth Elder"; in this house Yuan is the second grandson. It can be read as "the only Xiao grandson"; the author decides.
+
 ## 2026-12-02 — The hand that reached (Sara, fifty-ninth pass)
 
 - **The author (W-76):** "tell me his combat power level according to everything" — answered in the reply as an ability table (who he beats, by realm band, with the canon yardsticks Ch.164, 207, 215); not yet written into CHARACTER_STATS (awaiting his word, which the 38 §9 protocol requires before a single scale is recorded).

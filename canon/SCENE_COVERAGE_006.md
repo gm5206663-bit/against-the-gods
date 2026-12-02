@@ -38,7 +38,9 @@
 | 109. Her empty palm; he flies, flips and lands head first; two front teeth out | retained | Ch.16 | read | S5 with the donghua's throw over the wall; she holds her strength because her realm is hidden (S-07) |
 | 110. Her Frozen Cloud backing: the Clan Master would have to apologise | removed | Ch.16 | read | Not needed on the page; Yulong's "fell over a wall" carries it (S6) |
 
-**Not canon (ours):** Yuan in the Elders' hall; Xiao Bo raises the foot; his full Spirit Profound 1 aura (O054), which does not move Yuan (O039, O057; rewritten W-75); Yuan's three steps and the three Sword Souls (O045, O046–O049); the Clan Master's ruling for strength (POWER_SYSTEM §6.4); the "wasted treasures" barb answered by Yuan; Hengliu's thunder on the wall (O052); the walk with Xiao Lie and "Che isn't finished"; the night: the 33 entrances mapped and the first touched (O019).
+**Moved forward from Ch.17 (W-78):** the infirmary: Xiao Gu, Yulong's "I fell", and Xiao Che there to hear it (S7), because the infirmary is where Che naturally is on day 2 (his bitten fingers, his own herbs) and Xiao Yang lies there with the foot Yuan broke (Chapter 05, S-08). Recorded as beat 112 in `canon/SCENE_COVERAGE_007.md`.
+
+**Not canon (ours):** Xiao Che presses Xiao Yang about the porridge and reads Yulong in his eyes (S-08); the frost palm print seen by Xiao Gu and Che; Yuan in the Elders' hall; Xiao Bo raises the foot; his full Spirit Profound 1 aura (O054), which does not move Yuan (O039, O057; rewritten W-75); Yuan's three steps and the three Sword Souls (O045, O046–O049); the Clan Master's ruling for strength (POWER_SYSTEM §6.4); the "wasted treasures" barb answered by Yuan; Hengliu's thunder on the wall (O052); the walk with Xiao Lie and "Che isn't finished"; the night: the 33 entrances mapped and the first touched (O019).
 
 ## Adaptation inventory
 
