@@ -2,11 +2,15 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 07 (drafted 2026-12-02, W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 08 (drafted 2026-12-03, W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 07 — three in the morning, day 4)
+## Current checkpoint (end of Chapter 08 — the morning of day 4)
+
+**Chapter 08 moved (supersedes everything below where they differ):** the jade token answered at dawn: Ling Wugou comes tomorrow (O065). Qingyue's hands are warm at dawn; 36 of 54 entrances open, 18 left for night 4. At the assembly the box was found under the pillow in Lingxi's courtyard; the eagles stopped a pace short of Yuan, and Moshan handed the theft to the branch's own law (O063, D14). Che's questions caught Kuangyun and Xiao Li on the smell and Xiao Jiu on the pillow; the law Elder Xiao Cheng was thrown back by Xiao Lie. Xiao Lie swore to the night at Lingxi's gate, could not swear on Ying'er's honour, and admitted Che is not Xiao Ying's son. The whole city (the Xia, Situ and Yuwen heads) heard it. Xiao Che is expelled from the clan and walking to the gate; Lingxi is still accused under clan law; Kuangyun has turned back to "the thief" (Ch.32, owed to Chapter 09). Yuan asked the Elders whether the clan counts blood or what stands behind it, and none answered. Chu Yueli has not shown herself.
+
+### End of Chapter 07 — three in the morning, day 4
 
 **W-79 integration (supersedes where it differs):** Day 3 afternoon was the bride's return to the Xia house; Hongyi received them and sent no gift to the Sect (the city has seen it); Yuanba asked after Che. Day 2 morning Qingyue served Xiao Lie the bride's tea; Xia Dongling, her maid, lives in the courtyard with her (W-85). Qingyue signalled Chu Yueli before dinner on day 3, on her own decision. Xiao Gu has seen both the frost palm (day 2) and the stump (day 3). Xiao Che knows Yulong paid and that the porridge is still his.
 

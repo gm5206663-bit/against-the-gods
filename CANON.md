@@ -134,3 +134,4 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/SCENE_COVERAGE_005.md` | the same for Chapter 05 (beats 66–89, canon Ch.9 second half – Ch.13) |
 | `canon/SCENE_COVERAGE_006.md` | the same for Chapter 06 (beats 90–110, canon Ch.14–16) |
 | `canon/SCENE_COVERAGE_007.md` | the same for Chapter 07 (beats 111–143, canon Ch.17–24) |
+| `canon/SCENE_COVERAGE_008.md` | the same for Chapter 08 (beats 144–173, canon Ch.25–30) |

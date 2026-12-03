@@ -46,7 +46,7 @@ The forging hall's senior smith, known for balanced personal swords, not the sac
 - Invitation before the wedding, accepted after talking with Xiao Lie and Qingyue (WORKING, archive 30 §4).
 - **Ling Yuefeng's personal disciple** (USER, W-69, O053), accepted by the Master himself at about fifteen; formally entered after the marriage (O020's timing). This replaces "formal junior sword disciple" and "not an heir of Ling Yuefeng".
 - Not tied to any of the three sacred swords; not an elder by inheritance.
-- **Who knows (S-13):** Yuan, Xiao Lie, Gu Yunting, the Master; Qingyue. The clan knows only that the Villa will take him in a month (Chapter 03; Chu Yueli, Chapter 04). The Master sends Ling Wugou early, on word of the hall (Chapter 06; how the word reaches the Villa is owed to Chapter 08), and Yuan leaves on day 5 (O056); the Master announces his disciple at the ceremony in the Villa.
+- **Who knows (S-13):** Yuan, Xiao Lie, Gu Yunting, the Master; Qingyue. The clan knows only that the Villa will take him in a month (Chapter 03; Chu Yueli, Chapter 04). The Master sends Ling Wugou early, on word of the hall (Chapter 06; the word went by the white-jade sword-token Gu Yunting left with Xiao Lie, used on the night of day 2, and the answer came at dawn on day 4: O065, Chapter 08), and Yuan leaves on day 5 (O056); the Master announces his disciple at the ceremony in the Villa.
 - Lives in Floating Cloud City until Qingyue leaves on day 5 (O055), finishes his family duties, then moves (USER, O020).
 
 ## 5 · What the Villa knows
@@ -56,7 +56,7 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 ## 5b · Ling Wugou (凌无垢), the elder who takes him (CANON person; AU role O056)
 
 - **Canon (Ch.204):** a Heavenly Sword Villa elder called "Scarless Sword"; rumoured at the eighth level of the Sky Profound Realm; "looks like any normal elder"; has hosted the Blue Wind Ranking Tournament for several years and is "fair and just. He does not joke around and even within the Heavenly Sword Villa, he is a well respected figure" (Qin Wushang). On the arena in Ch.237.
-- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sword Souls before the Elders, Chapter 06; the route of the word is owed to Chapter 08), to bring the Master's disciple home in the Villa's name. Arrives before day 5. Flies north with Chu Yueli's party until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
+- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sword Souls before the Elders, Chapter 06; the route of the word is the jade token, O065), to bring the Master's disciple home in the Villa's name. Reaches the city on day 5 (the token's answer, Chapter 08; O065). Flies north with Chu Yueli's party until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
 - **Voice:** few words, no jokes, exact; a Sky Profound elder beside a Sky Profound Frozen Cloud Fairy, with the two sects' rivalry between them and courtesy on top.
 
 ## 6 · First instruction (WORKING, archive 30 §9; calendar per O055, O056)

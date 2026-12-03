@@ -219,7 +219,7 @@
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Text-checked Ch.37. Fuller account (Ch.35-36) is still provisional (C022)."
+   "note": "Text-checked Ch.37. Ch.35-36 read in full W-94 (the history as Xiao Lie tells it); the parents' names stay with C022 (P-006)."
   },
   {
    "id": "C019",
@@ -243,13 +243,13 @@
   },
   {
    "id": "C021",
-   "claim": "Crisis order: Ch.30 parentage revealed and Xiao Che expelled; Ch.31 marriage confrontation and Chu Yueli intervenes; Ch.32 Profound Opening Powder accusation, fifteen years in Reflection Gorge, Xiao Lie goes with Lingxi; Ch.33-34 Yun Che's Star Concealing Pill and Yulong's dantian.",
+   "claim": "Crisis order on day 4 (the gathering): Ch.25 the assembly and Yunhai's report that the Profound Opening Powder is gone; Ch.26 Xiao Jiu tracks the eagle seal to the box under the pillow of the 66th courtyard (Lingxi's); Ch.27-28 Yun Che's three questions (the unguarded infirmary, the scent trap: Thin Net Grass is sweet-bitter, Kuangyun and First Elder Xiao Li claim sweet-fishy; the bed, the pillow, its end); Ch.29 the law Elder Xiao Cheng ordered, Xiao Lie knocks him back and swears he watched her gate all night, Yulong dares him to swear on Xiao Ying; Ch.30 the parentage revealed and Xiao Che expelled; Ch.31 the marriage confrontation and Chu Yueli intervenes; Ch.32 Chu Yueli's ruling (the Powder was a gift, so the theft is the Xiao Clan's affair), fifteen years in Reflection Gorge, Xiao Lie goes with Lingxi; Ch.33-34 Yun Che's Star Concealing Pill and Yulong's dantian; Ch.35-36 Reflection Gorge and Xiao Ying's history.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.30-34. Ch.37 independently confirms Yulong was crippled (C017). 2026-12-02 (W-90): the order checked on disk by each chapter's opening and key terms: Ch.30 opens on Yulong's words and Xiao Lie's shock (the parentage), Ch.31 on Yulong stopping Che from leaving, Ch.32 on Chu Yueli, Reflection Gorge and fifteen years, Ch.33 on Che in an abandoned house with Star Concealing Grass, Ch.34 on Yulong's lower abdomen. Full reading owed before Chapter 08. AU: Ch.31 not replayed as canon (D14); Yulong crippled before Ch.34 (D15)."
+   "note": "Read in full in the English translation 2026-12-03 (W-94), Ch.25-36 (`Sara/study/novel/en/atg_ch25-36.txt`), with manhua ch.15-20 viewed page by page and donghua ep.4 subtitles read. The earlier claim put the accusation in Ch.32; the text puts it in Ch.26-29 and only the ruling in Ch.32 (corrected). AU: the frame runs through clan law (W-84), Ch.31 not replayed as canon (D14), Yulong crippled before Ch.33-34 (D15)."
   },
   {
    "id": "C022",
@@ -259,7 +259,7 @@
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.31 and Ch.36; partly confirmed by C018."
+   "note": "Archive cites Ch.31 and Ch.36. Text-checked 2026-12-03 (W-94): Ch.31 (Yulong) 'Fifth Elder's son, Xiao Ying, had saved Xia Qingyue's life in the past'; Ch.36 (Xiao Lie) the father surnamed Yun saved Xiao Ying from a profound beast, they travelled as sworn brothers, the couple came hunted with a two-month-old, Xiao Ying swapped his own son into their blankets and was killed half a month later. The names Yun Qinghong and Mu Yurou are not in Ch.36 (Xiao Lie does not know them): that half stays provisional until the later span is read."
   },
   {
    "id": "C023",
@@ -1148,14 +1148,25 @@
   },
   {
    "id": "O064",
-   "claim": "Gu Yunting is away at Heavenly Sword Villa through the wedding days (days 1–5): he is not at the wedding or in the hall. His word reaches Floating Cloud City with Ling Wugou, the elder who comes for Yuan (O056), and word of the clan's hall reaches the Villa through Ling Wugou in turn.",
+   "claim": "Gu Yunting is away at Heavenly Sword Villa through the wedding days (days 1–5): he is not at the wedding or in the hall. His word reaches Floating Cloud City with Ling Wugou, the elder who comes for Yuan (O056); word of the clan's hall reached the Villa first by the jade Gu Yunting left with Xiao Lie (O065).",
    "authority": "WORKING",
    "grade": "provisional",
    "status": "ours",
    "owner": "characters/VILLA.md",
    "ruling": "Sara design (W-35, kept W-90), OPEN-18; the author delegated it 2026-12-02 (W-91: 'You make yourself')",
    "witness": "W-01",
-   "note": "Fits what Chapters 03–07 already show (no Gu at the wedding or in the hall). Spent in Chapter 08 through Ling Wugou. Revisable by the author."
+   "note": "Fits what Chapters 03–07 already show (no Gu at the wedding or in the hall). Spent in Chapter 08 through Ling Wugou. Revisable by the author. W-94: the old last clause ('word of the hall reaches the Villa through Ling Wugou in turn') was circular, since the Master sends Ling Wugou on that word; the route is now O065."
+  },
+  {
+   "id": "O065",
+   "claim": "Word of the hall reaches the Villa by a sword-token of white jade that Gu Yunting left with Xiao Lie for Yuan's formal entry, which carries a few words to him and brings a few back. Xiao Lie uses it on the night of day 2, after the Sword Souls were seen in the Elders' hall; at dawn on day 4 it answers that the Master is sending Elder Ling Wugou, who will reach the city on day 5. Xiao Lie tells Yuan that morning (Chapter 08).",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/VILLA.md",
+   "ruling": "Sara design (W-94) under OPEN-18 and the author's delegation of O064 (W-91: 'You make yourself'); revisable",
+   "witness": "W-01",
+   "note": "Pays AUDIT_W85's 'how word of the hall reaches the Villa must be shown, not assumed'. Ling Wugou's arrival itself is day 5 (O056), in a later chapter."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

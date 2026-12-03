@@ -14,14 +14,14 @@ Method: every author entry W-23…W-85 re-read as one directive list; each chapt
 | The Xiao Sect acting against the Villa's disciple (W-84) | Chapter 07 re-staged; POWER_MAP §3b; L53 |
 
 ## Owed to Chapter 08 (day 4)
-- Ling Wugou's arrival: he carries Gu Yunting's word (O064, W-91: Gu is away at the Villa). How word of the hall reaches the Villa must be shown, not assumed.
-- Chu Yueli checks Yuanba's profound veins (canon Ch.38); Qingyue's farewell to her brother.
-- Donghua ep.4: Moshan restrains Kuangyun again ("think of the Sect's reputation"); the herbal-scent trap; Xiao Lie's all-night alibi; the grave words thrown by Yulong. In this AU Lingxi did go out at three and Xiao Lie stopped her (Chapter 07), so his alibi is true in a new way.
-- Manhua chapters for novel Ch.25–36: view page by page before drafting.
-- Dongling and Uncle Hong on the morning of the assembly.
-- Donghua ep.3 12:00–21:00 (W-90): the elders' test hall, young disciples called up one by one before Kuangyun; the donghua's staging of the selection, to be weighed with novel Ch.25–29 and ep.4.
-- B-29 (W-90): Yulong cannot be the Sect's choice; Xiao Chengzhi (the Third Elder Xiao Ze's grandson; canon Ch.37's pick) is the natural one. Chengzhi's sneer at Che on the walk to the assembly (Ch.25).
-- Chu Yueli on day 4 without Ch.31: canon Ch.32 shows her arguing the Powder itself ("a gift you already gave the Xiao Clan yesterday"), so Qingyue asking her to protect Lingxi is cause enough.
+- Ling Wugou's arrival: he carries Gu Yunting's word (O064, W-91: Gu is away at the Villa). How word of the hall reaches the Villa must be shown, not assumed. *(Route paid W-94, Chapter 08 S1: the jade token Xiao Lie used after the hall answers at dawn, Ling Wugou comes tomorrow, O065. The arrival itself moves to day 5, Chapter 10–11.)*
+- Chu Yueli checks Yuanba's profound veins (canon Ch.38); Qingyue's farewell to her brother. *(Moved W-94: canon Ch.38, Chapter 11 by span.)*
+- Donghua ep.4: Moshan restrains Kuangyun again ("think of the Sect's reputation"); the herbal-scent trap; Xiao Lie's all-night alibi; the grave words thrown by Yulong. In this AU Lingxi did go out at three and Xiao Lie stopped her (Chapter 07), so his alibi is true in a new way. *(Paid W-94, Chapter 08 S3–S4: the scent trap on Kuangyun and Xiao Li as in the novel; the alibi spoken with the black clothes; Yulong repeats Chapter 07's grave words. Moshan's restraint is spent in Chapter 07 and in his word handing the theft to clan law.)*
+- Manhua chapters for novel Ch.25–36: view page by page before drafting. *(Paid W-94: manhua ch.15–20 (= Ch.20–30) viewed, 92 pages; ch.21 onward owed to Chapter 09.)*
+- Dongling and Uncle Hong on the morning of the assembly. *(Paid W-94, S1 and S4.)*
+- Donghua ep.3 12:00–21:00 (W-90): the elders' test hall, young disciples called up one by one before Kuangyun; the donghua's staging of the selection, to be weighed with novel Ch.25–29 and ep.4. *(Weighed W-94: Kuangyun announces the test by strength in S2; the selection itself is canon Ch.37's, Chapter 11.)*
+- B-29 (W-90): Yulong cannot be the Sect's choice; Xiao Chengzhi (the Third Elder Xiao Ze's grandson; canon Ch.37's pick) is the natural one. Chengzhi's sneer at Che on the walk to the assembly (Ch.25). *(Paid W-94, S2.)*
+- Chu Yueli on day 4 without Ch.31: canon Ch.32 shows her arguing the Powder itself ("a gift you already gave the Xiao Clan yesterday"), so Qingyue asking her to protect Lingxi is cause enough. *(Moved W-94: Ch.31–32 is Chapter 09's span. Also owed there or after: night 4, the last eighteen entrances and True 5.)*
 
 ## Not yet done (honest)
 - Chapters 01–04 were checked by search against the list, not re-read word by word in this pass. *(Paid: every chapter was re-read in full in the W-86–W-88 audit, `AUDIT_TRACKER.md`.)*

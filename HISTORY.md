@@ -4,6 +4,16 @@
 
 ---
 
+## 72nd pass · W-94 · 2026-12-03 · the sources for Ch.25–36 read; Chapter 08 drafted
+
+The author: "Continue". P-002 is paid: canon Ch.25–36 read in full in English; manhua ch.15–20 viewed page by page (92 pages; notes in `Sara/study/manhua/VIEWED_CH15-20.md`, now private, like the donghua subtitles); donghua ep.4's subtitle track re-read in full. A fresh fetch of ep.3 was refused by YouTube's bot check again, so its staging comes from the W-05 notes. C021 verified (with its claim corrected); C022's note updated; O064's last clause corrected; O065 added (WORKING: Xiao Lie's jade token answers at dawn, Ling Wugou comes tomorrow), and VILLA.md now cites it. P-006 opened as a DEBT for the canon rows that are still provisional.
+
+**Chapter 08, "The Word of the Fifth Elder"** (canon Ch.25–30, about 4.5k words, draft): the token's answer; the assembly; Chengzhi (B-29); the box from the sixty-sixth courtyard; the eagles stop a pace short of Yuan and Moshan hands the theft to clan law (O063, D14); Che's three questions; Xiao Lie's strike, alibi and oath, Yulong's dare and the admission (Xiao Lie's panel); the expulsion and the kowtows; "I leave tomorrow… so guard them today" (D13). It ends on Kuangyun turning back to Lingxi. Ch.31–32 belong to Chapter 09.
+
+**Mistakes:** (1) The chapter was drafted before its ARC_01 row was rewritten (ARC_01 §4) and before `canon/SCENE_COVERAGE_008.md` existed. Both were written afterwards and checked against the draft (L56). (2) The first draft failed SIMILE (3.8 per 1000) and ran clipped (cadence 10.0). It was revised: 12 similes, about 28 negations and about 45 clipped sentences reworked. (3) An unverified detail (Chengzhi's realm and age) was taken out. (4) The oath line at S4 paraphrased the grave words. It now repeats Chapter 07's words exactly.
+
+Records: STATUS, STORY §4, WORLD_STATE, TIMELINE, RELATIONSHIPS, ADAPTATION_LOG (SYNC → Chapter 08); ARC_01 Ch.25–30 row; CANON.md row for SCENE_COVERAGE_008; AUDIT_W85 (the Villa route paid by O065; Chu Yueli, night 4 and Reflection Gorge move to Chapter 09; Yuanba's veins and the farewell to Chapter 11); C018's note; LESSONS L56. Gates: run_all 0 FAIL / 3 WARN (Chapter 02 awaits re-acceptance; SHARE in Chapters 02 and 05).
+
 ## 71st pass · W-93 · 2026-12-03 · audit: tools/ (the audit is complete)
 
 The author: "Continue". All 25 scripts in tools/, plus config.json and floors.json, were read in full. The checks were tested against the real files, not only the fixture. Five of them were doing nothing on the real project (LESSONS H17):

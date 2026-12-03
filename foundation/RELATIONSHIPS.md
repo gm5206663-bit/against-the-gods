@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 07 (drafted 2026-12-02, W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 08 (drafted 2026-12-03, W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,16 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 08 moved (draft, 2026-12-03)
+
+- **Xiao Lie and Xiao Che:** the oath he could not swear; "It's true… Che'er, I'm sorry." Che kneels three times: still his grandson. Xiao Lie owes him what he knows, "not in front of them".
+- **Xiao Lingxi and Xiao Che:** she learns from her father's silence that he is not her nephew; she holds Yuan's sleeve while the Elders say "bastard".
+- **Yuan and Xiao Che:** Yuan stood beside him and asked the Elders a question none of them answered; Che stopped him ("they'll take it out of Little Aunt") and asked him to guard Grandpa and Little Aunt. Yuan leaves tomorrow, so he guards them today.
+- **Yuan and Xiao Lie:** "Step aside, Yuan'er, because this one is mine." The old man took the fight from him so that no blow of the Villa's disciple lands on the clan's law (O063).
+- **Yuan and Xiao Chengzhi (B-29):** Chengzhi's look at Qingyue met Yuan's eyes; Chengzhi looked away first.
+- **The Xiao Clan and the Fifth Elder's house:** the Elders will not touch Yuan (three Sword Souls, the Villa behind them) and turn the weight on Lingxi, Xiao Lie and Che through clan law (D14).
+- **Xiao Lie and the Villa:** the jade token answered; Ling Wugou comes tomorrow (O065).
 
 ## What Chapter 07 moved (draft, 2026-12-02)
 

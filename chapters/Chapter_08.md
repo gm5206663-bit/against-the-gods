@@ -1,0 +1,364 @@
+# Chapter 08 — The Word of the Fifth Elder
+
+```card
+STATUS: draft
+CANON BASE: Ch.25 · Ch.26 · Ch.27 · Ch.28 · Ch.29 · Ch.30 — the morning of the assembly, the city's heads at the gate, the late arrival hand in hand and Xiao Lie's joke; Xiao Chengzhi's sneer; Kuangyun led in by the Clan Master, Moshan half a step behind; the founder's story and Xiao Zheng's dying wish; the Clan Master on his knees, the Powder "gone"; the countdown, the eagle seal, the box under the pillow of the sixty-sixth courtyard; the plea that is a charge; the three questions (the unguarded infirmary, the sweet-fishy trap, the bed and the pillow); the law Elder Xiao Cheng, Xiao Lie's strike and oath; Yulong's dare on Xiao Ying's name; the admission, the expulsion, the three kowtows
+EVIDENCE: I
+WITNESS: W-01 (Ch.25–30 read in full in the English translation, with Ch.31–36 read ahead), W-04 (manhua ch.15–20 viewed page by page, 92 pages), W-05 (donghua ep.4 English subtitle track re-read in full; ep.3 12:00–21:00 from the W-05 notes)
+STAGING: O063 and D14 (USER, W-84: the Sect will not judge or touch the Villa's disciple, so the frame on Lingxi runs through clan law); O058 and D15 (USER: Yulong already crippled; his one whispered method was this frame); D13 (Yuan stands with Xiao Lie and Xiao Che; Che asks him to guard them, and he cannot stay past day 5, O056, B-27); O065 (WORKING: the Villa's token answers at dawn), O064 (WORKING: Gu Yunting away, so the Master sends Ling Wugou); B-29 (Chengzhi the Sect's natural pick); O039, O057 (USER)
+OC PRESENT: yes — hears at dawn that Moshan watched his window and that the Villa is sending Ling Wugou for him tomorrow; answers Chengzhi's look at his wife; puts himself between the Sect's eagles and Lingxi, and the eagles stop a pace short of him, so Moshan hands the theft to clan law, where the Villa has no say; is held back by Xiao Lie's hand when the law Elder comes; learns with everyone that Xiao Che is not Xiao Ying's son, asks the Elders whether this clan counts blood or what stands behind it, and is stopped by Che himself; is asked to guard Xiao Lie and Lingxi, and has to say that he leaves tomorrow
+```
+
+<!--
+Draft for the author's acceptance. Canon Ch.25–30 at 4–5k (W-34). Coverage: canon/SCENE_COVERAGE_008.md.
+The backing decides the shape (W-84, O063, POWER_MAP §3b): the Sect's hands stop at Yuan, so the frame goes to the clan's
+own law and the pressure lands on the unbacked (Lingxi, Xiao Lie, Che). Xiao Lie's alibi is true in a new way: he did stop
+her at three (Chapter 07). Ch.31–32 (Chu Yueli, the ruling, Reflection Gorge) are Chapter 09 (ARC_01 §2). Ends short-stark
+(Chapter 07 ended mid-process).
+-->
+
+## The Jade That Answered
+
+Qingyue woke with warm hands.
+
+Yuan knew it before he opened his eyes, because her fingers lay against his chest under the quilt, and for four years the hour before dawn had turned those fingers to ice as the Frozen Cloud cold rose through her meridians. He lay still and felt them for a long while, and then he turned his face into the curve of her neck and breathed in, slowly, the faint cold scent of snow that never left her skin.
+
+"You're doing it again," she said, without opening her eyes.
+
+"Your hands are warm, Qing Lian…"
+
+After a pause she said, "…Yes."
+
+"Fourteen more last night, and eighteen tonight." His voice was hoarse with too little sleep, and pleased with itself. "Then the cold has nowhere left to live…"
+
+She opened her eyes and looked at him, very close, for a long moment. Whatever she meant to say, a knock at the door interrupted it.
+
+"Miss… Young Madam," Xia Dongling called through the door, breathless, "the heads of every great family in the city have been standing outside the clan gate since before the sky was light. The Xiao Sect's young master will come at nine, and the clan is called to the great courtyard at eight, every last person, and Uncle Hong says the Fifth Elder wants the young master in the front court now…"
+
+Yuan sighed into his wife's neck. Qingyue pushed him away with one warm hand and sat up.
+
+Uncle Hong was waiting in the front court with a lantern he had forgotten to put out, and his face was grey. Xiao Lie stood behind him under the old pagoda tree in yesterday's robe, with the red eyes of a man who had spent the whole night on his feet, and in his hand lay a slip of white jade the length of a finger, carved in the shape of a sword.
+
+Yuan knew the token, because Elder Gu had left it with the old man two years ago, for the day of the formal entry.
+
+"I used it the night of the hall, after Xiao Bo," Xiao Lie said. "Three Sword Souls in front of the whole council… the Villa had a right to hear it from me before it heard it from the street." He turned the token so that the dawn caught it. "It answered an hour ago: the Villa Master is sending an elder named Ling Wugou to bring you home in the Villa's name, and he will be here tomorrow."
+
+Tomorrow was the day Frozen Cloud would take Qingyue.
+
+"So the Villa comes for me on the same day her master comes for her…" Yuan said.
+
+"So it seems." Xiao Lie closed his hand over the jade. "And there's something else you should hear from me. Last night, at the third hour, Xi'er came out of her room in black to steal that Powder, from a Clan Master who has carried the box inside his own robe since the Sect put it in his hands. I stopped her at her gate and took the clothes; they're folded on my chair," he said, with a jerk of his chin toward his own door. "Then I stood at her gate till dawn. And while I stood there, the old one in black, Moshan, was on the Clan Master's roof, looking at your window."
+
+Yuan's eyes narrowed, and he said nothing yet.
+
+"I'm the strongest man in this city," his grandfather said quietly. "I looked straight at him, and my profound sense found an empty roof." He put his hand on Yuan's shoulder, heavily. "The Sect won't touch you, Yuan'er. That old man said so at the gate, and he meant it. Think about what that means today."
+
+Yuan thought about it for the space of three breaths.
+
+"It means whatever they came to do," he said, "they'll do to someone else…"
+
+Xiao Lie only looked at him, and that was answer enough.
+
+## The Assembly
+
+They were nearly the last to arrive.
+
+The great courtyard was full from wall to wall: the Elders on the steps, the younger generation in rows before them, the servants packed along the back. Yuan came in with Qingyue's hand in his. He walked loose and easy as always, but anyone who looked closely could see the shadows under his eyes and the pallor of a man who had spent a night pouring out his blood's heat. Beside him his wife looked as fresh as new snow.
+
+A hundred heads turned, and a cousin in the second row whispered something that made the boy beside him snort.
+
+Xiao Lie, walking ahead of them with Lingxi and Che, glanced back once at his grandson's face, and his own heavy face cracked, for the first time that morning, into something like his old grin. "Young people," he said, loud enough for the second row. "Control yourself a little, Yuan'er, since you'll need your strength today."
+
+The second row choked, and Yuan laughed out loud, and then something sharp dug into his palm: Qingyue's fingernail, pressed in hard. She was looking straight ahead with her face as cold as ever, and the tips of her ears had turned pink.
+
+He held her hand tighter, and looked thoroughly pleased with himself.
+
+They passed the front of the younger generation's rows, where a youth stood half a pace ahead of everyone else with his chin up: Xiao Chengzhi, the Third Elder Xiao Ze's youngest grandson. Since the morning before, when the Clan Master's son had come back from the gate with one hand, every eye in the clan had moved to him, and he had felt every one.
+
+"Trash," Chengzhi said as Xiao Che went by, quietly, and just loud enough.
+
+Che stopped and turned with a harmless smile. "Brother Chengzhi, were you speaking to me?"
+
+"I was speaking to a piece of trash. If Brother Che answers to it, what does that make him?"
+
+"Ah, then it wasn't me," Che said, nodding with great relief. "Big Brother, let's go, because when a toad hears it might be carried up to heaven today, it croaks at everything that walks past its well."
+
+Chengzhi's face went dark… and then his eyes slid past Che to Qingyue, and stayed, and something hungry and envious moved in them that he tried too late to put away.
+
+Yuan stepped half a pace sideways, so that the look landed on his shoulder instead.
+
+"Brother Chengzhi," he said pleasantly. "Everyone says the Sect will pick you today, so keep your eyes on the Sect, which is in front of you." The pleasantness went out of his voice and left something flat and cold in its place. "Yesterday a man looked at my wife a moment too long, and you saw his sleeve."
+
+Chengzhi's face went from dark to white. Yuan walked on without waiting for an answer.
+
+At nine, the great gate opened.
+
+Xiao Yunhai came first, walking half a step to the side with his back bent, and led the young master of the Xiao Sect up the center of the courtyard to the high seat. Kuangyun wore gold and purple and his half-closed eyes. Half a step behind him came Xiao Moshan in black, with a face that moved no more than a corpse's, and behind him Xiao Ba and Xiao Jiu. A fourth figure walked at Kuangyun's elbow: Xiao Yulong, in fresh silk, with his right sleeve pinned up empty and his face composed into perfect courtesy. Where he walked, the younger generation looked at the ground.
+
+Behind them the city's heads came in with their gifts. Situ Nan and his daughter; the Yuwen house; a dozen more, bowing. Among them came Xia Hongyi with Yuanba at his shoulder and nothing at all in his hands. His eyes found his daughter and his son-in-law and stayed on them, and Yuanba lifted one enormous hand toward Che in a wave that his father pressed down again.
+
+Kuangyun sat, let the silence grow, and spoke.
+
+He told them about the founder of their branch: an Elder's son by a serving girl, cast out and sent away to rot at the edge of the empire, which was why the Xiao Clan of Floating Cloud City existed at all. He told them that only an Elder's dying wish had brought him here, to this place, among them, and he let them hear how much it cost him. Then he said that he would test them himself, by profound strength, and take the best one back.
+
+His eyes went along the rows, and stopped on Xiao Chengzhi, and stayed. They passed over Yuan without stopping, and Yuan saw Moshan's eyes rest on the back of the young master's head as they did.
+
+"And the one I choose," Kuangyun said, "receives the Profound Opening Powder, so bring it out, Clan Master."
+
+Xiao Yunhai dropped to his knees on the stone.
+
+"Young Master, this old one deserves death! I left the Powder overnight in the infirmary, to keep its strength among the herbs, and this morning it was gone!"
+
+The whole courtyard broke into noise.
+
+Yuan stayed where he was and watched his grandfather, who had gone still at the word *infirmary*, and Che, whose eyes had narrowed to slits. Yunhai's grief was too loud, and only an hour ago, under the pagoda tree, the old man had said that the Clan Master carried that box inside his own robe.
+
+## The Box
+
+Kuangyun's rage was loud as well. "A gift from the Xiao Sect, stolen in the Xiao Sect's own branch? Xiao Ba!"
+
+"The thief has fifteen breaths to step out," Xiao Ba said, in a voice like iron. "After that, the Sect finds him."
+
+He counted them aloud, one by one, while the whole clan held its breath, and at fifteen the courtyard was exactly as it had been.
+
+"The box bears our Sect's eagle seal," Kuangyun said, and smiled for the first time. "Xiao Jiu."
+
+The second eagle closed his eyes, turned his head once to the east, where the eagle seal on the box answered the profound mark in his palm, and was gone over the wall. Before the noise could rise again he was back, landing lightly on the steps, with a box of black profound ebony in his hands.
+
+"Young Master, it was under the pillow of the owner of the sixty-sixth courtyard."
+
+Xiao Lie made a low, hoarse sound in his throat, and Lingxi's face went white. "That's… that's my room, Daddy, it wasn't me…"
+
+"Lingxi, how could you?" Yunhai's voice shook with sorrow. "Young Master, I beg you, she's only a girl, and she did it for her nephew, born with broken veins, because she heard the Powder could mend them. Look at her innocence and be lenient with her."
+
+Every word of the plea was a nail.
+
+"For the trash," the First Elder, Xiao Li, said heavily. "Of course it was for the trash."
+
+"The Fifth Elder's whole house is rotten," said Xiao Bo, the bandage white at his throat, and his eyes went once to Yuan and hated him.
+
+Kuangyun leaned forward, and for the first time his eyes opened properly. He looked at Lingxi's white face and her trembling mouth the way a man looks at a dish set down before him. "The clan's rules can't let a thief go free," he said. "I'll take her back to the Sect myself. Our Discipline Hall will judge her properly. Xiao Ba, Xiao Jiu!"
+
+The two eagles stepped off the stairs.
+
+Yuan was already standing in front of Lingxi, and the people nearest him would swear afterward that they never saw him move. He had put himself between her and the stairs as easily as a man steps around a puddle, and he stood with his hands loose at his sides and his head a little on one side, looking at the eagles with mild interest. Hengliu hung on the chamber wall, and his empty hands seemed content without it.
+
+Through his profound sense Yuan felt their two auras gather and come on, and then the eagles stopped a pace short of him, both together, as if they had walked into glass, and neither looked at Yuan; both looked at the old man in black.
+
+"What are you waiting for?" Kuangyun shouted at them.
+
+"Young Master." Xiao Moshan's voice was flat, and the courtyard went silent around it. "The Sect's hands do not go through Heavenly Sword Villa's disciple to reach a branch girl. The theft is from the branch's own infirmary. Let the branch judge its thief by its own law, in front of you. That is face enough for the Sect."
+
+Kuangyun's jaw worked, and for a moment the spoiled fool fought the Sect Master's son, until he flung himself back in the high seat. "Fine, Clan Master, judge her, and do it now."
+
+Yuan felt the trap close. The clan's own law: the one place in the world where the Villa had no voice. He looked up the steps and met Xiao Yunhai's eyes, and saw the father's hatred in them find its road at last.
+
+Behind him, Lingxi's cold fingers caught his sleeve. Then another hand closed over hers: Che's.
+
+"Little Aunt, don't be afraid, and leave the rest to me," Che murmured. He let her go, stepped out past Yuan's shoulder, and bowed to the steps with every courtesy. "Clan Master, before the clan judges, I have a few questions about this Powder."
+
+"The trash speaks," Kuangyun said, "and how generous of me to listen."
+
+"Clan Master, how precious is the Profound Opening Powder?"
+
+Yunhai's eyes flickered, and he answered, "It is beyond price."
+
+"And everyone in this clan knows how careful the Clan Master is. Then why would the Clan Master leave a treasure beyond price for a whole night in the infirmary, the one place in the compound where anyone can walk in and nobody stands guard?"
+
+"Yesterday at the gate," Xiao Lie said, into the silence, "I watched you put that box inside your robe."
+
+A ripple went through the rows, and Yunhai's face darkened. "The Powder's strength fades in the open air. I took it to the infirmary at midnight so the herbs would keep it potent. Is the Clan Master to explain his every step to a child?"
+
+"Of course the Clan Master needn't." Che smiled. "Then it lay all night in a room full of herbs, and black profound ebony drinks every scent around it. The box must still smell of the infirmary. Everyone who's been in there knows that smell, sweet and fishy, from all the vein-mending herbs Xiao Gu keeps. Young Master, would you smell it and settle my doubt?"
+
+Kuangyun snatched the box from Xiao Jiu and sniffed it, scowling. "Sweet and fishy, and so?"
+
+The First Elder took it next, and sniffed, and nodded. "Sweet and fishy, exactly so."
+
+"Strange," Che said thoughtfully, "because I misspoke just now. The herb that fills that infirmary is Thin Net Grass, and it smells sweet and bitter, clean as tea. I said the wrong word, and two noses agreed with me." He turned his harmless smile on the courtyard. "Can someone explain that to me…?"
+
+The silence was very loud.
+
+Before anyone could answer, Che turned to Xiao Jiu. "Senior, you found the box under my aunt's pillow, so tell us: does her bed face east or west, what colour is the pillow, and was it at the head or the foot?"
+
+Xiao Jiu's face stayed as still as carved wood, and so did his mouth.
+
+"There are more than two hundred courtyards in this clan built to one pattern," Che said gently, "and the sixty-sixth looks like all the rest. Did you find the box in my aunt's room, Senior? Or did someone tell you which room to find it in?"
+
+"Insolence!" Kuangyun was on his feet, red to the hair. "You dare slander the Xiao Sect? Whatever the trash says, her crime is judged!"
+
+"Seize them both," Xiao Li roared, "the thief, and the trash who slanders our guests!"
+
+"Fourth Elder Xiao Cheng," Xiao Yunhai said, and his voice was steady again, "the clan's law is yours, so take them."
+
+## The Oath
+
+Xiao Lie saw his grandson's shoulders settle.
+
+He knew that look; he had raised it. Yancheng's boy had stood in front of Lingxi with his hands empty, and now the law Elder was coming down the steps, and in another breath there would be blood on the stones of the great courtyard and a hundred witnesses to say the Fifth Elder's house had drawn it on the clan's own law. And every drop of it would be charged to Xi'er.
+
+He put his hand on Yuan's shoulder. Under his palm the young muscle was hard as a drawn bow.
+
+"Step aside, Yuan'er," he said, "because this one is mine."
+
+For a long moment the boy stayed where he was. Then, very slowly, he stepped aside, and Xiao Lie heard him say under his breath, to his wife, "Is she here?"
+
+"I don't know," the girl said.
+
+Who *she* was, Xiao Lie had no time to wonder. Xiao Cheng had reached the foot of the steps with his hand out for Lingxi's wrist, and Xiao Lie let his aura go.
+
+All of it, the peak of the tenth level of Spirit Profound, five years held: the same weight that had stopped the Clan Master's palm at the gate. Xiao Cheng staggered back three steps as if a wall had moved into him, and sat down hard on the bottom stair.
+
+"Xiao Lie, do you mean to rebel?" the First Elder bellowed.
+
+"I mean to speak." Xiao Lie's voice carried to the back wall, where the servants stood with their mouths open and Uncle Hong had his fists pressed to his chest. "At the third hour last night, my daughter came out of her room in black to take that Powder for Che'er. I stood at her gate, and I stopped her there, and I took her clothes from her. They are folded on my chair now. Then I stood at that gate until the sun came up. She meant it, and she never did it. I swear it on heaven and earth."
+
+A murmur ran through the whole courtyard. Lingxi stared at him, crimson to the throat.
+
+"Her father," Kuangyun said, with contempt. "Who else would swear for her…?"
+
+"I have lived fifty-five years in this clan," Xiao Lie said, "and every man here knows the Fifth Elder's word. I have done many foolish things. I have never told a lie."
+
+"Never?"
+
+The voice was mild and courteous, and it came from beside the high seat. Xiao Yulong stepped forward, and the empty sleeve swung against his side.
+
+"Then swear one more thing for us, Fifth Elder." His eyes were bright. "Swear on your son Xiao Ying's name that Xiao Che has your blood in his veins."
+
+Xiao Lie heard the twig snap.
+
+Two days ago, at Ying'er's grave, a twig had snapped in the grass behind him, and he had turned his aura on a swollen face and listened to a smooth lie about fetching a sword. He had searched that face, and let it go. *He isn't your real child, Ying'er.* He had said it to the stone because there was no one alive he could say it to. And now this courteous cripple had carried it into the great courtyard with the whole clan and the Xiao Sect and the city's heads watching, and laid it down at his feet.
+
+"Yulong," Xiao Yunhai said, without much conviction. "This is a matter of blood. Be careful what you say."
+
+"I only repeat what the Fifth Elder told his son's grave," Yulong said gently. "He said: *he isn't your real child, Ying'er… but he's the one you and your wife gave your lives for, and the life of your own child.* Fifth Elder… can you swear?"
+
+He could swear to many things. This one would be a lie, and in fifty-five years he had told none.
+
+He thought of Ying'er laughing in this courtyard at twenty with a brother-in-arms beside him, a stranger who had pulled him out of a profound beast's jaws. He thought of the night the two of them had come to the gate, the man and his wife, bloodied, hunted, with a child two months old wrapped in their blanket, and of Ying'er's face as he made his choice. He thought of a son who had gone away in a stranger's blanket and a stranger's son who had stayed in his.
+
+He looked at Che.
+
+The boy stood in the open space below the steps, where he had stood to ask his questions. His smile was gone.
+
+"Daddy," Lingxi whispered, "say it isn't true, tell them…"
+
+"Grandpa," Che said, "is it true?"
+
+Xiao Lie's mouth moved, and nothing came. The silence went on, and on, until the silence itself was the answer, and every person in the courtyard heard it.
+
+"It's true," Xiao Lie said at last, in a voice that had gone old. "Che'er, I'm sorry."
+
+The courtyard exploded.
+
+"A bastard!" Xiao Li was on his feet. "Sixteen years, Xiao Lie! Sixteen years you've made this clan feed a wild seed of no one's blood, and given it our name, and seated it among our sons!"
+
+"Fraud upon the clan!"
+
+"A stranger's brat!"
+
+Kuangyun threw back his head and laughed. "What a show! The Xiao Sect cast out the branch, and the branch keeps a stray in its own house and calls him a grandson. Clan Master, throw this outsider out of here!"
+
+Xiao Lie stood in the storm with his aura gone slack around him and heard none of it. He was looking at the boy in the open space, and the boy was looking back.
+
+## Three Kowtows
+
+*Not Xiao Ying's son.*
+
+The words reached Yuan and for one heartbeat meant less than the wind. Then he looked at Che standing alone below the steps, white-faced, with the whole clan shouting at him, and it came to him that the boy in front of him was exactly the boy he had always been. Che had been his brother when they were four and fighting over the last fried dough stick, and his brother on the wedding morning, lying grey on the bed with poison in his blood, and blood of the other kind had never once entered into it.
+
+Yuan's own blood was Jiang, and the whole city knew it.
+
+He walked out into the open space and stood beside Che, and the shouting faltered.
+
+"Elder Xiao Li," he said, cheerfully. "I've lived in the Fifth Elder's courtyard since I was a baby, and every drop of blood in me is Jiang. The clan has fed me for sixteen years too, and nobody in this courtyard has ever called me a bastard." He tilted his head. "So tell me, is it blood this clan counts, or what stands behind it?"
+
+The First Elder's mouth opened and shut, and Xiao Bo looked away. Every one of them knew the answer, and every one of them knew why he would keep it behind his teeth: three Sword Souls in the Elders' hall, and Heavenly Sword Villa behind them.
+
+"Jiang Yuan is a guest of this clan," Xiao Yunhai said coldly, after a moment. "He never stole a name, and Xiao Che did."
+
+Yuan's eyes went to the Clan Master, and the cheer left them. The profound energy in his meridians rose, the heat of his blood rose with it, and he took one step toward the stairs.
+
+A hand caught his sleeve.
+
+"Big Brother." Che kept his voice low. "Leave it. Every word you say for me today, they'll take out of Little Aunt." His grip tightened. "They want you to, so look at Yulong's face."
+
+Yuan looked. Yulong was watching him with bright, hungry eyes, waiting for the fire he had laid to catch. Yuan stood very still, and gave it nothing.
+
+Che let go of his sleeve and turned to the steps. "Clan Master, you needn't trouble to pronounce it. I'll walk out on my own feet."
+
+"Xiao Che." Yunhai pronounced it anyway, because Kuangyun was watching. "You are not of the Xiao Clan's blood. From this day you are struck from its register. Leave, and never set foot in this clan again."
+
+Che barely seemed to hear. He went to Xiao Lie, who stood stiff and grey before the steps, and looked up into his face.
+
+"Grandpa, who are my parents?"
+
+"Their names are beyond me." The old man's voice cracked. "Che'er… what I know, I'll tell you. Only, not in front of them."
+
+Che nodded once. Then he knelt on the stone before the whole clan, the Xiao Sect and the city's heads, and touched his forehead to the ground three times, slowly, with a sound each time that carried to the back wall.
+
+"Grandpa, you raised me for sixteen years. This life is too short to repay it." He rose. "Blood or no blood, as long as you don't turn your back on me, I'm your grandson."
+
+Xiao Lie made one sound, and then his throat closed on the rest. Lingxi had both hands over her mouth. At the side of the courtyard Yuanba took a step forward, and his father's hand closed on his arm and held him.
+
+Che smiled at Lingxi, a small crooked smile that was only for her. Then he came back to Yuan and spoke so low that only his brother and the girl at his brother's side could hear.
+
+"Big Brother, guard Grandpa and Little Aunt for me."
+
+Yuan looked at him. The words came out of him slowly, and each one cost him.
+
+"I leave tomorrow, Che…"
+
+He saw Che take it. The Villa's elder, the road north, his wife's master, all of it: the brother who had always been there would be gone in a day, and Che had known it before he asked.
+
+"I know," Che said, "so guard them today."
+
+"Today…" Yuan said.
+
+Che nodded, turned his back on the high seat, and walked toward the gate with his hands empty and his head up, while a hundred people of the Xiao Clan watched him go and not one of them said his name.
+
+Yuan went back to Lingxi and stood in front of her again, exactly where he had stood before. Qingyue came and stood at his side without a word, and her fingers found his, and they were warm.
+
+On the high seat, Kuangyun stretched out his legs and smiled down at Lingxi's white face.
+
+"Good," he said. "The trash is gone. Now. The thief."
+
+## Footer
+### State
+- Yuan realm: True Profound 4, steady (O057); True 5 on night 4 (O055)
+- Entrances open: 54 (held)
+- Sword Tribulations: 3 (held)
+- Sword Souls: 3 (held; not drawn: he stands before Lingxi with empty hands)
+- Hengliu: on the chamber wall (O052)
+- Virgin Seed: intact (O022)
+- Qingyue realm: True Profound 10, hidden (S-07); 36 of 54 entrances open, 18 remain for night 4 (O019, O055); her hands warm at dawn for the first time
+- Location: the great courtyard of the Xiao Clan, the morning of day 4; Xiao Che walking toward the gate, expelled; Lingxi accused under clan law
+- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the meridians of the right arm burst, his Nascent Profound cultivation scattered (crippled, O058), two front teeth out · Xiao Bo: a cut at the throat (bandaged)
+### Butterflies shown
+- B1 O065 -> the Villa's white-jade token, used by Xiao Lie on the night of the hall, answers at dawn: the Master is sending Ling Wugou, who reaches the city tomorrow, the same day Frozen Cloud takes Qingyue (O056, O064)
+- B2 D04/O034 -> canon's late arrival hand in hand and Xiao Lie's "control yourself" now fall on the real husband after a night of entrances; Qingyue's fingernail and pink ears (canon's nail and blush kept)
+- B3 B-29 -> Chengzhi stands half a pace ahead of the rows as the clan's new favourite since Yulong's hand; his sneer at Che is kept; his look at Qingyue meets Yuan's shoulder ("You saw his sleeve"); canon's toad line goes to Che, re-made for an unmarried Che
+- B4 O058/D15 -> Yulong walks at Kuangyun's elbow with his sleeve pinned up, and the younger generation looks at the ground; the frame on Lingxi is his one whispered method (Chapter 07)
+- B5 O063/D14 -> the Sect's eagles stop a pace short of Yuan, who stands before Lingxi with empty hands; Moshan hands the theft to clan law ("the Sect's hands do not go through Heavenly Sword Villa's disciple"), so the frame runs through the clan's own law (W-84) and the Clan Master's hatred finds its road
+- B6 D08/Chapter 07 -> Xiao Lie's alibi is true in a new way: he did stop her at three and stood at her gate till dawn; he says so, the black clothes and all, and swears on heaven and earth
+- B7 AU -> Xiao Lie adds to Che's first question that he saw Yunhai put the box in his robe (Chapter 07's "keeps that box on his own body")
+- B8 POWER_SYSTEM §6–7/O063 -> Xiao Lie holds Yuan back with a hand ("This one is mine") and strikes the law Elder with his own aura, so no blow of the Villa's disciple lands on the clan's law and on Lingxi
+- B9 D13/O056/B-27 -> canon's request to Qingyue ("keep my grandfather and little aunt safe") goes to Yuan, who has to answer "I leave tomorrow"; Che: "So guard them today"
+- B10 O063 -> Yuan asks the Elders whether the clan counts blood or what stands behind it (his own Jiang birth never hidden), and none of them answers; Che stops him ("every word you say for me today, they'll take out of Little Aunt")
+- B11 C015/L54 -> Xia Hongyi comes in among the city's heads with empty hands (no gift, as on day 3), and holds Yuanba back when Che kneels
+### Wires
+SPENT: Lingxi's attempt on the Powder (Chapter 07; now Xiao Lie's sworn alibi) · S-10 (Che's birth, now the clan's) · Yulong's one whispered method (the frame) · ALIVE: Kuangyun's "Now. The thief." (Lingxi under clan law, in front of the Sect); Chu Yueli summoned (Yuan: "Is she here?" "I don't know"); Moshan's word that the Sect will not pass through Yuan; Xiao Yunhai's hatred, running through clan law; Xiao Lie's broken word and Lingxi's knowledge of Che's birth; Che expelled and walking out, with his parents' names owed ("not here"), the porridge debt still his and Yulong in reach; Yuan's promise to guard them "today"; Ling Wugou arriving tomorrow; 18 entrances left for night 4; Chengzhi the Sect's natural pick; the Xia house openly on the Fifth Elder's side; Yuanba held back by his father
+### Discoveries
+- S-10 Yun Che -> learns he is not Xiao Ying's son when Xiao Lie cannot swear on Xiao Ying's name (S4)
+- S-10 Jiang Yuan -> learns it with the whole clan at the assembly (S4, S5)
+- S-10 Xiao Lingxi -> learns it from her father's silence (S4)
+- S-13 Jiang Yuan -> learns that the Villa Master is sending Ling Wugou for him, arriving tomorrow (S1)
+### Panels
+- S1 · focal: Jiang Yuan · source: Ch.25 (the morning of the assembly, the city's heads at the gate before light, the clan called at eight); AU O065 (the jade token's answer), O060 (warm hands at dawn); Chapter 07's three-in-the-morning beat told by Xiao Lie
+- S2 · focal: Jiang Yuan · source: Ch.25 (the late arrival hand in hand and Xiao Lie's joke, the nail and the blush; Chengzhi's "trash" and the toad; the Clan Master leading Kuangyun in, Moshan half a step behind; the city's heads with gifts; the founder's story and Xiao Zheng's wish; the test by strength; Yunhai on his knees, the Powder "gone"); AU B-29, O058
+- S3 · focal: Jiang Yuan · source: Ch.26 (Xiao Ba's fifteen breaths, the eagle seal, Xiao Jiu and the box from the sixty-sixth courtyard); Ch.27 (the plea that is a charge, Xiao Li and Xiao Bo, "leave the rest to me", the first question); Ch.28 (medicinal energy, the ebony that drinks scent, the sweet-fishy trap and Thin Net Grass, the bed and the pillow); Ch.29 (the look-alike courtyards, both arrests demanded, the law Elder ordered); AU O063, D14 (the eagles stop at Yuan; clan law)
+- S4 · focal: Xiao Lie · source: Ch.29 (Xiao Lie's aura on Xiao Cheng, "do you mean to rebel", the all-night alibi and the oath on heaven and earth, "I have never told a lie", Yulong's dare on Xiao Ying's name); Ch.30 (the grave words repeated, the silence, the admission, "bastard", Kuangyun's laughter); Ch.36 (the history behind his silence, as he remembers it); AU O058 (the empty sleeve)
+- S5 · focal: Jiang Yuan · source: Ch.30 (the expulsion ordered by Kuangyun and pronounced by Yunhai, "who are my parents", the three kowtows, "I'll always be your grandson", the request to keep his grandfather and aunt safe); Ch.32 (Kuangyun turning back to Lingxi); AU D13, O056, O063
+SPECTATOR TEST: PASS — a bride wakes with warm hands for the first time in four years; a white-jade sword answers in the night that the Villa is coming tomorrow; a youth looks at Yuan's wife and meets his shoulder ("You saw his sleeve"); two Sect eagles walk toward a girl and stop a pace short of an empty-handed boy as if they had hit glass; a box sniffed by two noses that agree with a wrong word; the strongest man in the city knocks the law Elder onto the stairs and swears his daughter went out in black and never did it; a crippled heir with one sleeve asks him to swear on his dead son, and the silence answers; three kowtows on the stone; "I leave tomorrow, Che…" "So guard them today."
+PERSONALITY TEST: PASS — playful ("Your hands are warm, Qing Lian"; laughs out loud at "control yourself"); possessive (steps into Chengzhi's look; "Yesterday a man looked at my wife a moment too long. You saw his sleeve"); bold and intelligent (stands before Lingxi with empty hands and lets the Sect choose; asks the Elders whether the clan counts blood or backing, knowing none can answer); fixed on his own (Che is his brother "when they were four and fighting over the last fried dough stick"); cruel only held back by love (takes one step toward the Clan Master; stopped by Che, not by fear); honest when it costs ("I leave tomorrow, Che")
+COST TEST: PASS — the price falls on the unbacked, as the backing decides: because the Sect will not pass through Yuan, the theft goes to the clan's law, where he has no voice and the Clan Master's hatred has a road; Xiao Lie's alibi costs him the one secret he kept for sixteen years and his name for honesty with it; Che loses his clan, his name and his register in one morning and walks out; Lingxi learns Che is not her nephew in front of everyone and is still accused; Yuan has to stand still while his brother is thrown out, and tell him he cannot stay past tomorrow

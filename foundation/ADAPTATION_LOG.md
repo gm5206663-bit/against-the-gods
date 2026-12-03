@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 07 (drafted 2026-12-02, W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 08 (drafted 2026-12-03, W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -58,6 +58,14 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - Chapter 07 re-checked against every card (L52, `tools/ensemble_brief.py`): Lingxi's theft scene made fierce rather than tearful (XIAO_LINGXI voice); Lingxi's scolding at breakfast added; Qingyue signals her master herself before Yuan asks (XIA_QINGYUE wants/fears); Che speaks once to Qingyue on the way to the gate (B-11); Xiao Gu named at the stump (Chapter 06 wire paid); Xia Hongyi placed (absent since the wedding; day 3, the bride's return to the Xia house, W-85); Yuan's Space affinity (O033) shown in the cut and in knowing where the palm behind him was.
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
+
+## Holds and payments — Chapter 08 (draft, 2026-12-03)
+
+- **Paid:** O063 at the assembly (the eagles stop at Yuan; Moshan hands the theft to clan law; Xiao Lie, not Yuan, strikes the law Elder); D13 in part (Che asks Yuan to guard them; "I leave tomorrow… so guard them today"); B-29 (Chengzhi takes the sneer, the toad line remade for an unmarried Che, D04); the Villa route (O065: the jade token, Ling Wugou tomorrow; AUDIT_W85).
+- **Kept as canon:** the assembly order, the late arrival and the joke, the founder's story, Yunhai's kneel, the countdown, the eagle seal and the pillow, the plea, the three questions and the smell trap on Kuangyun and Xiao Li, the 233 courtyards, Xiao Lie's strike and oath, Yulong's dare, the admission, "bastard", the expulsion and the kowtows (Ch.25–30).
+- **Dead (D14, W-84):** canon Ch.31's certificate and the attempt on the marriage; Ch.31–32's remainder (Chu Yueli, the ruling, Reflection Gorge) is Chapter 09's.
+- **Adaptation material:** manhua ch.15–20 viewed page by page (92 pages, `Sara/study/manhua/VIEWED_CH15-20.md`, private); donghua ep.4's English subtitle track re-read in full (`canon/SCENE_COVERAGE_008.md`). Refused: the trap on Yunhai alone (manhua), Yunhai lunging (manhua), "18 years", the Third Elder and the "Discipline Room" as clan law (donghua).
+- **HOLD E06, Xiao Sect (Kuangyun):** on stage; turned back to Lingxi at the chapter's end (Ch.32, Chapter 09).
 
 ## Holds and payments — Chapter 07 (draft, 2026-12-02)
 

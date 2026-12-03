@@ -456,7 +456,8 @@
   "Sara/provenance/",
   "Sara/study/novel/en/",
   "Sara/BRIEF_NEXT.md",
-  "Sara/study/donghua/"
+  "Sara/study/donghua/",
+  "Sara/study/manhua/"
  ],
  "private_history": ".sara-private.git"
 }
