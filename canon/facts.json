@@ -1211,6 +1211,28 @@
    "ruling": "Sara's decision under the author's delegation (OPEN-18), paying B-20 and B-28's re-cause; revisable",
    "witness": "W-01",
    "note": "Ch.33–35 read in full (W-97). The suspicion on the Fifth Elder's house is a new ripple (B-34), owed to Chapter 11, where Yuan's alibi is a Frozen Cloud fairy in his room (O068)."
+  },
+  {
+   "id": "O070",
+   "claim": "Day 5 morning (Chapter 11), canon Ch.37–38's discovery re-caused by B-13 and O068: Chu Yueli already watched the last four opened, so her examination an hour after sunrise, in the chamber, after a knock at the door, is the full one: all fifty-four permanent (none closed overnight, unlike the Profound Opening Powder's), the twenty-one cleaner than when she found Qingyue, no obstruction anywhere. Her Frozen Cloud calm breaks as in canon; she gives canon's count and names the Heavenly God's Spiritual Veins (first on the page; TERMS Held released). She asks Yuan how a True Profound boy knew how; he says only that he knows how a sealed Profound Entrance is built. He can do it for no one else (he learned her body only, MARRIAGE §4). The bargain is struck openly: she will report the Veins and who made them to Milady, whom she will not lie to, and to no one else (not the palace's other disciples, not Ling Wugou, not the Villa Master). Yuan hears the name and keeps his face still: his own fifty-four are open too (O047); Qingyue knows, Chu Yueli does not. Canon's three items (Seven Profound Gem Grass, Purple Veined Heaven Crystal, Earth beast core) are dropped: they were Yun Che's needs told to his wife, and Qingyue never heard them (D04, B-36).",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/CHU_YUELI.md",
+   "ruling": "Sara's decision under the author's delegation (OPEN-18), paying B-13 and B-14's owed examination; revisable: the author may keep Yuan's name from Milady too, or let Chu Yueli learn of Yuan's own fifty-four",
+   "witness": "W-01",
+   "note": "Ch.37–38 read in full (W-102); manhua ch.29 pp.4–10 viewed (the count drawn as figures; 'I cannot expose him or he will be hunted', given here to Chu Yueli). Chapter 11 S2. KNOWLEDGE S-04: the Frozen Cloud Palace Master will learn it on Chu Yueli's report, after the chapter."
+  },
+  {
+   "id": "O071",
+   "claim": "Day 5 (Chapter 11), the morning and afternoon around canon Ch.37's departures: (1) the Clan Master comes to the Fifth Elder's gate with Xiao Li, Xiao Bo and ten guards, naming Che and Yuan for Yulong (B-34); Chu Yueli gives the alibi aloud from the roof; (2) Ling Wugou arrives on foot mid-morning, an ordinary-looking elder whose realm Xiao Lie cannot feel, bows first to Xiao Lie and thanks him for raising Jiang Yuan, then nods to the Clan Master; Yuan returns the white-jade token and Ling Wugou gives it back to Xiao Lie on the Villa Master's word, so it stays with the family (O065); he asks the charge, accepts Chu Yueli's word, and says the Villa does not interfere in a clan's affairs but the Villa Master will ask after the family that raised his disciple (B-27); he does not say 'personal disciple' (S-13 stays closed); Yunhai turns the search on Che, who left at first light by the small roads; (3) at the western gate in the afternoon Kuangyun asks Xiao Ba to ride ahead after Che and Moshan refuses: the Sect Master's no-flying-beasts order was for learning the road, not for chasing an expelled boy with a Frozen Cloud fairy and a Villa elder watching (O069's plan for Che's road ends here; the grudge stays); Chengzhi rides with the Sect (B-29); (4) the two parties fly north-west together and part on a hilltop above the fork where the Villa's road turns west (O056).",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/VILLA.md",
+   "ruling": "Sara's decision under the author's delegation (OPEN-18), paying B-27, B-29, B-34 and O069's open plan; revisable",
+   "witness": "W-01",
+   "note": "Ch.37–38 read in full (W-102). Chapter 10's last paragraph said the elder was riding 'from the south'; the Villa's road lies west (this row), so Chapter 10 (a draft) now says 'on the road from the west'. Chapter 11 S3, S4, S5."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

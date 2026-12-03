@@ -4,6 +4,24 @@
 
 ---
 
+## 80th pass · W-102 · 2026-12-03 · Chapter 11 drafted: the grave, the Veins, the fork in the road
+
+The author: "Continue." I read it as: pay the small debts left by W-101, then write the next owed chapter, canon Ch.37–38, the end of arc 1.
+
+**Debts paid first:** OC.md's family wound now follows O067/D16 (no gorge), and its checkpoint reaches Chapter 10. XIAO_KUANGYUN got the day-4 and day-5 facts, and its "to read" realm line was settled from the text: canon never gives his rank, so none is invented. Ch10's last line now says "the road from the west", because the Villa lies west.
+
+**Chapter 11 (draft, about 5500 words, five scenes):** Yun Che at Xiao Ying's grave with Xiao Lie (the kowtow, the tablet for Sikong Han, "My name is Yun Che"); Chu Yueli's full examination an hour after sunrise, the count, and the name, the Heavenly God's Spiritual Veins, said first by her as in canon (TERMS Held released); the Clan Master at the Fifth Elder's gate for both grandsons, Chu Yueli's alibi aloud, and Ling Wugou's arrival (he bows to Xiao Lie first and leaves the token with the family); the Xiao Sect leaves with Chengzhi and Moshan refuses Kuangyun's chase; the two parties fly north-west together and part on a hilltop above the fork. New authored facts O070 (the examination, the Milady-only bargain, the three items dropped) and O071 (the gate, the alibi, Ling Wugou, the hilltop). New butterflies B-35 (Frozen Cloud now holds the Villa disciple's secret) and B-36 (canon's three items never told, so Frozen Cloud will not seek them and the later gift loses its cause).
+
+**Mistakes caught in my own draft before it reached the author:** the examination was first set "at dawn", while Che was at the grave at first light with Xiao Lie, who had to be home for the gate; moved to an hour after sunrise. Chu Yueli's alibi said she was "on that roof" all night, but O068 has her inside the chamber; now "on that roof or inside that room". Che's overheard plot had Kuangyun speaking; in Chapter 10 it was Yulong. The Clan Master's watchers were "watching since the bell stopped", but the bell called them off; now "put them back". "Two days ago there had been two grandsons" was wrong; both slept there last night. Dongling was listed as present and had no line; she has one now. Two "face darkened"/"face softened" lines, one "somewhere", and one trailing narrative ellipsis were rewritten as plain sentences. The B-ID for the three items first collided with the irony row; split into B-35 and B-36.
+
+**Synced:** STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, ADAPTATION_LOG, BUTTERFLY_EFFECTS, KNOWLEDGE (S-04, S-13), OPENING_MATRIX (rows 25–38 now read; row 32's gorge marked collapsed), ARC_01 (debts paid), CANON.md index, SCENE_COVERAGE_011.
+
+**Open:** donghua ep.5 unavailable, owed. The author to confirm O070, O071, B-35, B-36, and whether ARC_01's "Lingxi's confinement" motive still stands now that D16 removed the confinement. Chapter 12 opens arc 2; its canon span is to be planned before any prose.
+
+**Gates:** run_all 0 FAIL · 12 WARN (Ch01/02 re-acceptance, lengths, SHARE, donghua ep.5); selftest 84 + 2, 0 problems.
+
+---
+
 ## 79th pass · W-101 · 2026-12-03 · Chapters 01–10 read again, seriously: figures, footers, counts
 
 The author: "Do seriously." I read it as a judgement on W-100: it was not thorough, and it was not finished. Both were true. W-100 wrote its own leftover list and then committed without doing it. Its read also caught the short fragments CLARITY counts and missed the figures inside long sentences.

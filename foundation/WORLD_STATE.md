@@ -2,11 +2,15 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 11 (drafted 2026-12-03, W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 10 — dawn, day 5)
+## Current checkpoint (end of Chapter 11 — afternoon, day 5; the end of arc 1)
+
+**Chapter 11 moved (supersedes everything below where they differ):** Yun Che left the city at first light by the small roads, toward New Moon City, with Xiao Lie's tablet for Sikong Han and the name Yun Che; the Clan Master's men search the city for him. Chu Yueli examined all fifty-four of Qingyue's Profound Entrances and named the Heavenly God's Spiritual Veins (O070); she will report the Veins and who made them to Milady, and to no one else. The Clan Master came to the Fifth Elder's gate for both grandsons; Chu Yueli's alibi was given aloud; Ling Wugou arrived, bowed to Xiao Lie before the Clan Master, gave the white-jade token back to the family, and said the Villa Master will ask after the family that raised his disciple (O071). The Xiao Sect rode out of the western gate with Xiao Chengzhi; Moshan refused Kuangyun's chase after Che. Qingyue left with Chu Yueli by the Profound Floating Technique, and Yuan with Ling Wugou; the parties parted on a hilltop above the fork, Frozen Cloud north-west, the Villa west. Xiao Lie and Lingxi are alone in the Fifth Elder's courtyard with the token; Yulong lies mute and crippled at home.
+
+### End of Chapter 10 — dawn, day 5
 
 **Chapter 10 moved (supersedes everything below where they differ):** night 4: Yulong is cut up in the north courtyards (tongue, left hand, both legs; O069) and the Clan Master collapses; the clan's suspicion falls on the Fifth Elder's house and on Che (B-34); the infirmary and the Southern Courtyard burned briefly. Che knows his father's surname (Yun), the exchange, and the Heavenly Profound Treasure; he meets Xiao Lie at Xiao Ying's grave this morning. Qingyue has all 54 open and the 21 purified; Yuan is True Profound 5. Chu Yueli watched the last four, carried the current herself, and will say Yuan never left his room (O068). Kuangyun has lost his attendant; his plan for Che's road stays alive.
 
@@ -56,11 +60,11 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 | E01 | Xiao Clan elders | near | Xiao Clan / elders / Xiao Yunhai | keep the branch's face before the Xiao Sect | a clan ruling lands on Xiao Che or on Xiao Lie's household |
 | E02 | Xia Qingyue | near | Qingyue | her own cultivation and pride; her marriage on her terms | she acts on her own decision, not on cue |
 | E03 | The Jiang–Xia promise | object | promise / betrothal / marriage document | kept; Yulong meant to break it ("words can be broken", Chapter 05) until Moshan forbade the Sect Yuan's wife (Chapter 07, W-84) | held: no power with sense attacks it now (D14); a fool's word at the assembly is the only risk |
-| E04 | Frozen Cloud (Chu Yueli) | due | Frozen Cloud / Chu Yueli | collect its prodigy; break the Villa's suppression | Chu Yueli arrives and discovers the all-54 |
+| E04 | Frozen Cloud (Chu Yueli) | due | Frozen Cloud / Chu Yueli | collect its prodigy; break the Villa's suppression | **spent, Chapter 11**: the all-54 examined and named; Qingyue taken north-west; the report to Milady (who will learn Yuan's name, O070) is next |
 | E05 | Sky Poison Pearl / Yun Che's change | object | Sky Poison Pearl / Yun Che | Yun Che's own priorities | he acts on his own (retaliation, medicine) |
-| E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; choose one disciple; Kuangyun wants Qingyue and is forbidden her, so Yulong points him at Lingxi | the assembly on day 4; the Powder frame on Lingxi through clan law (Ch.32); **spent, Chapter 09**: the frame collapsed (D16), Kuangyun shamed by Chu Yueli; his grudge and departure on day 5 remain |
+| E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; choose one disciple; Kuangyun wants Qingyue and is forbidden her, so Yulong points him at Lingxi | the assembly on day 4; the Powder frame on Lingxi through clan law (Ch.32); **spent, Chapter 09**: the frame collapsed (D16), Kuangyun shamed by Chu Yueli; his grudge and departure on day 5 remain; **departed, Chapter 11**, with Chengzhi; Moshan refused the chase after Che (O071) |
 | E07 | The poison investigation | object | porridge / poison / Xiao Yang | the trace has surfaced (footprints Ch.04, Yang at the stable Ch.05, Yang's eyes Ch.06); the debt is Che's ("still yours", Ch.07) | Che's own answer, re-caused around a crippled Yulong (D15) |
-| E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting / Ling Wugou | bring the Master's disciple in after the marriage | Ling Wugou arrives before day 5 (O056), carrying word of how the Villa heard of the hall; the formal ceremony |
+| E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting / Ling Wugou | bring the Master's disciple in after the marriage | **spent, Chapter 11**: Ling Wugou arrived on day 5 (O056, O071), bowed to Xiao Lie first, left the token with the family; next: the road west and the formal ceremony |
 | E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc) |
 | E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a faint inner response; no consciousness yet |
 

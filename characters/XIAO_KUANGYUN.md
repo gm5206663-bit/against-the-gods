@@ -9,9 +9,9 @@
 - The Xiao Sect's letter arrives (Ch.14); its party comes to the Floating Cloud branch to inspect it and assert authority, tied to Xiao Zheng's legacy. CANON (Ch.14, Ch.22; archive 22)
 - Kuangyun, the visiting young master, is predatory: wants Qingyue (Ch.31) and Lingxi (Ch.32). CANON (C021)
 - Orders Xiao Ba to seize or destroy the marriage document; Chu Yueli stops him (Ch.31). Orders Xiao Ba and Xiao Jiu to take Lingxi for "stealing" the Profound Opening Powder (Ch.32). CANON
-- Leaves after the confinement; in the AU calendar Qingyue leaves the same afternoon, day 5 (O055). CANON + USER
+- Leaves after the confinement (canon). In this AU there is no confinement (O067); the party leaves on day 5, and Qingyue leaves with her master the same day (O055). CANON + USER
 
-Age about twenty, sallow, ordinary face (Ch.22; Chapter 07). Realm and exact rank: *to read* (Ch.23–31) before Chapter 08 uses him in a fight; Xiao Yunhai reads his cultivation "easily enough" (Ch.22).
+Age about twenty, sallow, ordinary face (Ch.22; Chapter 07). Realm and exact rank: not given in canon Ch.22–38 (read W-102): Ch.22 calls his profound strength "average among the younger generation" of the Sect, and in Ch.35 Yun Che does not know his level. He never fights in arc 1, so no number is invented; Xiao Yunhai reads his cultivation "easily enough" (Ch.22).
 
 ## 2 · In this AU
 
@@ -32,6 +32,12 @@ Read Ch.22–23 (W-74): lazy and contemptuous; half-closed eyes, looks at the wo
 
 Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to judge "the Villa's disciple for a branch clan's quarrel"; looks once at Yulong's sling; at three in the morning stands on the Clan Master's roof looking toward Yuan's window, and Xiao Lie, the strongest man in the city, feels nothing of him. Donghua ep.4: he restrains Kuangyun at the assembly (Chapter 08). Chapter 09: keeps his word to the letter ("Not through him") and lets "go round him" stand; names Chu Yueli as the fifth of the Seven Fairies ("put ten of me against her") and closes his hand on Kuangyun's sleeve (manhua ch.22).
 
+## 3b · Chapters 08–10 on the page
+
+- **Chapter 08:** the assembly; he eyes Chengzhi; the Powder "stolen"; Xiao Jiu finds the box; Moshan forbids the eagles to go through Yuan; Kuangyun accepts clan law; laughs at Che's expulsion; "Now for the thief."
+- **Chapter 09:** sends Xiao Ba round Yuan; Chu Yueli freezes Xiao Ba; Moshan names her ("Put ten of me against her"); Kuangyun swallows his words and grovels; Chu Yueli's gift argument ends his claim; Moshan withdraws the Sect's weight ("Least of all in front of Frozen Cloud"); he breaks a chair.
+- **Chapter 10:** takes Yulong as his one-handed attendant; in the Guest Hall the two plan against Che's road and against Lingxi "in a year", and Yulong boasts of the porridge (O069); that night Che, hidden by the Star Concealing Pill, cripples Yulong (tongue and tendons), and the clan's suspicion turns on the Fifth Elder's house (B-34).
+
 ## 4 · Forward
 
-Checked by Moshan and Chu Yueli, not changed. He remains dangerous to Lingxi; to Qingyue only as a fool's risk (POWER_MAP §3b).
+Checked by Moshan and Chu Yueli, not changed. He leaves on day 5 (Chapter 11) with a crippled, mute attendant and his grudge against Che and Lingxi intact. He remains dangerous to Lingxi in a year's time; to Qingyue only as a fool's risk (POWER_MAP §3b).

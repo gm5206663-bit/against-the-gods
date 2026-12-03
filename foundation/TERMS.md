@@ -27,7 +27,7 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 
 | Term | Not before | Speaker | Source |
 |---|---|---|---|
-| Heavenly God's Spiritual Veins | Chapter 11 | Chu Yueli, when she examines all fifty-four of Qingyue's Profound Entrances | canon Ch.37: a legend "only the ancient gods" had; Chapter 10 named it a chapter early in Yuan's narration (W-99) |
+| Heavenly God's Spiritual Veins | Chapter 11 | Chu Yueli, when she examines all fifty-four of Qingyue's Profound Entrances (released: Chapter 11 S2, W-102; Ledger row added) | canon Ch.37: a legend "only the ancient gods" had; Chapter 10 named it a chapter early in Yuan's narration (W-99) |
 | Spiritual Veins | Chapter 11 | Chu Yueli | as above |
 | Nine Profound Exquisite Body | Chapter 99 | not in the opening arc | S-12: Yuan knows the fact, not the name; canon Ch.2061 |
 | Artifact of Fate | Chapter 99 | not in the opening arc | S-05 |
@@ -210,3 +210,10 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Sword Tribulations | ability | AU: the OC and his world (foundation/OC.md, TECHNIQUES, O-rows) | Chapter 06 | …know where every one of my fifty-four Profound Entrances is, because I felt each of them open under a Sword Tribulation… (Chapter 06 names it; Chapter 03 gives "his Third Sword Tribulation") |
 | Xiao He | person | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 10 | …rvants passed him with a lantern. "The Clan Master sent Xiao Shan and Xiao He to watch the Fifth Elder's gate all night," one of them sai… |
 | Xiao Shan | person | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 10 | …er gate two servants passed him with a lantern. "The Clan Master sent Xiao Shan and Xiao He to watch the Fifth Elder's gate all night," one… |
+| Uncle Xiao | address/title | canon Ch.37 | Chapter 11 | …an under it had given his own son away so that Xiao Che could live.  *Uncle Xiao…* He did not yet know what else to call him.  He heard the … |
+| New Moon City | place | canon Ch.37 | Chapter 11 | … tablet with his own hand. "If you have nowhere you mean to go, go to New Moon City and ask for a man named Sikong Han. Some years ago he pa… |
+| Sikong Han | person | canon Ch.37 | Chapter 11 | …e nowhere you mean to go, go to New Moon City and ask for a man named Sikong Han. Some years ago he passed through this city, and because of… |
+| Heavenly God's Spiritual Veins | realm/energy | canon Ch.37 (released from Held in Chapter 11, where Chu Yueli says it first, as in canon; W-99, W-102) | Chapter 11 | …nd Entrances are open, it has a name in the legends. It is called the Heavenly God's Spiritual Veins. It is said that only the gods of the a… |
+| Spiritual Veins | realm/energy | canon Ch.37 (short form of Heavenly God's Spiritual Veins; released from Held in Chapter 11, W-102) | Chapter 11 | …e open, it has a name in the legends. It is called the Heavenly God's Spiritual Veins. It is said that only the gods of the ancient legends … |
+| Blue Wind Ranking Tournament | event | canon Ch.38 | Chapter 11 | … of the Frozen Cloud Immortal Palace will be open to you. At the next Blue Wind Ranking Tournament your name will be known across the whole … |
+| New Moon Profound Palace | sect/clan | canon Ch.38 | Chapter 11 | …back, won't you? Next month I'm going to New Moon City to try for the New Moon Profound Palace, so if you come back and I'm not here, you ha… |

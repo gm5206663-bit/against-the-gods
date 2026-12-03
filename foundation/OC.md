@@ -128,9 +128,9 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Virgin Seed | intact | USER | O022 |
 | Standing | **Ling Yuefeng's personal disciple**, Heavenly Sword Villa (the Villa Master took him himself); formal entry after the marriage; moves after Qingyue leaves | USER | O020, O053 |
 | Qingyue | all 54 open (his treatment) on night 4, before the dawn of day 5; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |
-| Family wound | Xiao Lie and Lingxi in fifteen-year Reflection Gorge confinement; Yuan means to answer it by a credible path | CANON beat + USER (approved motive) | C021 |
+| Family wound | canon's fifteen-year Reflection Gorge confinement does not happen: the frame collapsed in public (Chapter 09; the author's W-96 ruling, D16, O067). The wound that stands is Che's expulsion and the clan's hatred for the Fifth Elder's house, which Yuan leaves behind him on day 5 | CANON beat (C021) changed by USER (W-96) | C021, O067 |
 
-These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–07 are drafted (newest footer: True Profound 4, end of day 3); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
+These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–10 are drafted (newest footer: True Profound 5, first light of day 5); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
 
 ## Placed OCs
 

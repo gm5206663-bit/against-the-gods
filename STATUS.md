@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
+<!-- SYNC: Chapter 11 (drafted 2026-12-03, W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
 
 ---
 
@@ -13,9 +13,9 @@
 | Foundation | **laid, reorganised** | 2026-12-01, Sara. Arc plan (`foundation/ARC_01.md`) and canon cast (`foundation/CAST.md`) added; CRAFT merged into WRITING §7 |
 | Lesson book | **written** | `LESSONS.md`, categories A–L |
 | Problem list | **open** | `PROBLEMS.md`: P-006 open (canon rows past Arc 1, a DEBT); P-002 paid W-94; P-001, P-003, P-004, P-005 closed or paid |
-| canon/facts.json | **partly verified** | W-01…W-07; C001–C041: C003, C007 and C022–C028 provisional (P-006, read before the chapter that leans on them; C021 verified from Ch.25–36, W-94), C002 contested, C001 and C004 withdrawn, the rest verified on the page (C020 from Ch.32, W-90); O001–O065 authored (each with its authority and ruling) |
+| canon/facts.json | **partly verified** | W-01…W-07; C001–C041: C003, C007 and C022–C028 provisional (P-006, read before the chapter that leans on them; C021 verified from Ch.25–36, W-94), C002 contested, C001 and C004 withdrawn, the rest verified on the page (C020 from Ch.32, W-90); O001–O071 authored (each with its authority and ruling) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–02 accepted (02 awaiting re-acceptance after W-93); 03–09 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); Chapter 01's W-86 fix re-accepted (W-91); 03–08 drafted (canon Ch.4–30), awaiting the author. Chapter 01 re-accepted with the W-86 fix (W-91) |
+| chapters/ | **Chapters 01–02 accepted (both awaiting re-acceptance after the W-99, W-100 and W-101 REVISION records); 03–11 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); Chapter 01's W-86 fix re-accepted (W-91); 03–11 drafted (canon Ch.4–38, the whole of arc 1), awaiting the author. Chapter 01 re-accepted with the W-86 fix (W-91) |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -33,20 +33,21 @@
 | 08 | The Word of the Fifth Elder | **draft** | Ch.25–30: the jade token's answer (Ling Wugou tomorrow, O065), the assembly, Chengzhi, the Powder "gone", the box from the sixty-sixth courtyard, the eagles stopped at Yuan and the theft handed to clan law (O063), the three questions, Xiao Lie's oath and alibi, Yulong's dare, the admission, the expulsion, "I leave tomorrow… then guard them today" | 2026-12-03 (Sara, W-94; Ch.25–36 read, manhua ch.15–20 viewed, donghua ep.4 re-read; ~4.5k words) |
 | 09 | The Price of a Month | **draft** (rewritten W-96: butterflies carried) | Ch.31–32: the Clan Master's ruling (a thief goes to the house she robbed, O066), "go round him", Qingyue in Xiao Ba's road and the ice from a clear sky, Chu Yueli on the air and "Master" (she feels the thirty-six, O067), the marriage question, the plea paid with the rest of her month, the gift already given; the frame collapses under the changed backing (D16: Chu Yueli listening, Ling Wugou tomorrow, Hongyi's witness, Moshan withdraws): no gorge; the way home and the jade (O065); Qingyue and her master on the east wall; dusk, eighteen entrances owed | 2026-12-03 (Sara, W-95; W-96 rewrite; ~5.4k words; Chu Yueli's panel S3, Qingyue's S5) |
 | 10 | The Name Yun | **draft** | Ch.33–36 re-caused and re-placed: the Star Concealing Pill; the Guest Hall (Yulong, Kuangyun's one-handed attendant, boasts of the porridge and plans Che's road and Lingxi in a year, O069); the stab that breaks nothing left, the fires, the debt (the tongue and the tendons), the blood on the wall; the old room shared with Yuan and Lingxi's word alone (B-17); Xiao Lie's history under the pagoda tree (the name Yun) and the vow re-made for a family at home (D16); night 4: the fourteenth and the stop, Chu Yueli at the window carries the current through its turn (O068), the last four, the twenty-one, True 5 at dawn; Chu Yueli's alibi (B-34) | 2026-12-03 (Sara, W-97; ~5.5k words; Che's panels S1–S3, Xiao Lie's S4, Yuan's S5) |
+| 11 | The Heavenly God's Spiritual Veins | **draft** | Ch.37–38: Xiao Ying's grave at first light (the kowtow, the tablet for Sikong Han and New Moon City, Lingxi's "Tell him he promised", the oath, "My name is Yun Che"); Chu Yueli's full examination an hour after sunrise, by the door (none closed, the twenty-one clean), the count and the name, the Heavenly God's Spiritual Veins, first on the page; "how did a True Profound boy know" and the bargain: Milady and no one else (O070); Yuan's own fifty-four kept off his face (O047); the Clan Master at the gate and the alibi aloud; Ling Wugou bows to Xiao Lie first and gives the token back to the family (O071, B-27, B-34); Kuangyun's chase refused by Moshan, Chengzhi rides with the Sect (O069, B-29); the farewells at the western gate; the flight north-west, Yuanba's veins, the hilltop above the fork (O056) | 2026-12-03 (Sara, W-102; ~5.5k words; Che's S1, Yuan's S2 and S5, Xiao Lie's S3, Qingyue's S4) |
 
 ## Current state
 
-Mirrors `python3 tools/state.py --current` (Chapter 10 footer).
+Mirrors `python3 tools/state.py --current` (Chapter 11 footer).
 
-- Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through in the paired circulation after the fifty-four
-- Entrances open: 54 (held)
+- Yuan realm: True Profound 5 (held; broken through at first light on day 5, O055, D09)
+- Entrances open: 54 (held); by canon's count his own fifty-four are the Heavenly God's Spiritual Veins as well (O047); he heard the name today and kept it to himself; Qingyue knows his fifty-four, Chu Yueli does not
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; not drawn)
-- Hengliu: on the chamber wall (O052)
+- Hengliu: on his back (O052)
 - Virgin Seed: intact (O022)
-- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (O055, D08; canon's name for it, the Heavenly God's Spiritual Veins, is not on the page yet: Chu Yueli says it first, in Chapter 11, as in canon Ch.37), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)
-- Location: the Fifth Elder's courtyard at dawn on day 5; Xiao Lie and Lingxi at home; Xiao Che out of the clan again, to meet Xiao Lie at Xiao Ying's grave this morning
-- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); a shallow stab below the navel; tongue cut; tendons of the left hand and behind both knees severed (O069) · Xiao Yunhai: coughed blood and collapsed (alive) · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawing
+- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified: Chu Yueli examined all fifty-four on the morning of day 5 and named them the Heavenly God's Spiritual Veins (O070); flying north-west with her master to the Frozen Cloud Immortal Palace and seclusion (O066); Spirit 1 after she leaves (O055)
+- Location: the hilltop above the fork, in the afternoon of day 5; Yuan flying west with Ling Wugou toward the Villa; Qingyue flying north-west with Chu Yueli; Xiao Lie and Lingxi at home, with the Villa's white-jade token on the stone table; Yun Che gone from the city at first light by the small roads, toward New Moon City and Sikong Han; the Xiao Sect riding home with Xiao Chengzhi
+- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); tongue cut; tendons of the left hand and behind both knees severed (O069); left behind on his bed · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawed
 
 ## Open threads (pointer)
 
@@ -54,8 +55,8 @@ Mirrors `python3 tools/state.py --current` (Chapter 10 footer).
 
 ## Acceptance
 
-Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapter 02 was revised in W-93 (one line, canon copy) and awaits re-acceptance. Chapters 03–10 are drafts. Uploading is not acceptance.
+Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapter 02 was revised in W-93 (one line, canon copy) and awaits re-acceptance. Chapters 03–11 are drafts. Uploading is not acceptance.
 
 ## Reseal
 
-MANIFEST.sha256 is regenerated by `tools/seal.py` at the end of every pass (latest: W-95, 2026-12-03).
+MANIFEST.sha256 is regenerated by `tools/seal.py` at the end of every pass (latest: W-102, 2026-12-03).

@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 11 (drafted 2026-12-03, W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -17,7 +17,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Jiang Yuan | husband of (by her choice) | Xia Qingyue | USER | O007, O008, O012, O034 | **In love before the wedding, both of them**; she married because she wanted to, not from obedience, gratitude or as a shield (O034). Serious, mutually committed, physically affectionate, not tentative (update 40). Long distance from her departure. His possessiveness and her pride are both real. Full record: `MARRIAGE.md` |
 | Jiang Yuan | adopted grandson of | Xiao Lie | USER | O001 | Keeps the Jiang name and no Xiao-blood claim; Xiao Lie raised him as his own |
 | Jiang Yuan | brother (household, affection) of | Xiao Che / Yun Che | USER | O011, D03 | Yun Che came back changed after the collapse (S-06). Their paths separate by expulsion and choice, not by a broken brotherhood |
-| Jiang Yuan | family of | Xiao Lingxi | USER | D03, O035 | Grew up in the same house; she is family. What the bond becomes is open and never forced; her love for Xiao Che stays central (O035). Her confinement is the wound he means to answer. Full record: `characters/XIAO_LINGXI.md` |
+| Jiang Yuan | family of | Xiao Lingxi | USER | D03, O035 | Grew up in the same house; she is family. What the bond becomes is open and never forced; her love for Xiao Che stays central (O035). Canon's confinement was removed (D16, O067); she stays at home with Xiao Lie, and both her boys left on day 5 (B-27). Full record: `characters/XIAO_LINGXI.md` |
 | Jiang Yuan | son of a friend of | Xia Hongyi | USER | O006, O007 | Hongyi made the promise in gratitude; he is Qingyue's lived father |
 | Jiang Yuan | brother-in-law of | Xia Yuanba | CANON + INFERENCE | C015 | Support without overriding him: no conscription into the Villa |
 | Jiang Yuan | son of (dead) | Jiang Yancheng, Shen Ruyan | USER | O006 | He carries their deaths but does not live only for revenge. Some of the Shen are enemies; others are not |
@@ -61,6 +61,20 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
 
+## What Chapter 11 moved (draft, 2026-12-03)
+
+- **Yun Che – Xiao Lie:** the kowtow and the tablet at Xiao Ying's grave; Xiao Lie walks away without looking back; "I'm the one who will come home first", carried to Yuan.
+- **Yun Che – Lingxi:** the bundle and "Tell him he promised"; she could not give it herself.
+- **Jiang Yuan – Xiao Lie, Lingxi:** the kowtow at the stone table; "Grow strong, and stay alive"; Lingxi held quietly; both boys gone on one day (B-27).
+- **Jiang Yuan – Yun Che:** a race home: "Then I will have to come home earlier than him, Grandfather."
+- **Chu Yueli – Jiang Yuan:** she knocked; she asked how and got half an answer; she will tell Milady and no one else (O070); she gives the alibi aloud; her last words reach him alone: "See that you reach it as well, Jiang Yuan." Wary respect, and a rival's irony (the Villa's disciple made Frozen Cloud's best hope).
+- **Chu Yueli – Xia Qingyue:** the Heavenly God's Spiritual Veins; Milady's personal disciple; the master's calm broken.
+- **Ling Wugou – Jiang Yuan:** few words; True 5 noted: "The Villa Master will want to hear about it from you."
+- **Ling Wugou – Xiao Lie:** the first bow; the token left with the family on the Villa Master's word (O071).
+- **Xiao Yunhai – the Fifth Elder's house:** turned away at the gate by a fairy's word and a Villa elder's question; his hatred turns on Che.
+- **Kuangyun – Yun Che:** the chase refused by Moshan; the grudge and "in a year" stay.
+- **Jiang Yuan – Xia Qingyue:** the hilltop; "Every month"; "Then I will wait outside the gate, Senior, until she comes out"; her warm hand for a few breaths. The long-distance marriage begins.
+
 ## What Chapter 10 moved (draft, 2026-12-03)
 
 - **Xiao Che – Lingxi:** the word *aunt* is gone, said once and alone (B-17); he says her name bare; Xiao Lie has known for years and never stopped it.
@@ -73,7 +87,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 09 moved (draft, 2026-12-03)
 
 - **Yuan and Qingyue:** she stepped into Xiao Ba's road for his little aunt, and paid for his promise to Che with the rest of her month (O066). He saw the price and let it be hers to give; at dusk: "You paid for my promise, Qing Lian." To her master she says he is not a husband in name.
-- **Yuan and Chu Yueli:** she saw his Sword Intent a hand's width from a Xiao Sect throat and came down faster for it; she weighed him in daylight, and owed him "one look" for her disciple's entrances. She will watch him on the road north beside Ling Wugou.
+- **Yuan and Chu Yueli:** she saw his Sword Intent a hand's width from a Xiao Sect throat and came down faster for it; she weighed him in daylight, and owed him "one look" for her disciple's entrances. She watched him on the road north-west beside Ling Wugou (written: Chapter 11).
 - **Qingyue and Chu Yueli:** the first kneeling in four years outside the palace; "still the same answer". Her master knows of the thirty-six, asked "Tonight?" and got "Yes", and will look at all fifty-four tomorrow.
 - **Yuan and Xiao Lie, Lingxi:** he walked them home instead of into a gorge (D16); Xiao Lie gave him the Villa's jade and warned that Yunhai will wait until both grandsons are gone. Lingxi knows she is free because of Che's questions, and does not know what to call him now.
 - **Chu Yueli and Yuan (W-96):** she felt the thirty-six on the steps and looked at him; he smiled back. She knows whose hands did it.
