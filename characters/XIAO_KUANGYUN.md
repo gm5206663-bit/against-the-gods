@@ -20,7 +20,7 @@ Age about twenty, sallow, ordinary face (Ch.22; Chapter 07). Realm and exact ran
 | The visit still happens | its causes are the Sect's, not the marriage | WORKING (archive 34 §2) |
 | His pressure on Qingyue meets a married woman who speaks for herself | she is Yuan's wife by choice | WORKING (archive 34 §5) |
 | **The Sect will not judge Yuan or touch his wife.** Moshan refuses Xiao Yunhai's plea at the gate and forbids Kuangyun Qingyue: "Never this man's" (Chapter 07) | the Villa, strongest of the Four Great Sects, stands behind its Master's personal disciple (W-84, O053, O063, POWER_MAP §3b) | USER (W-84) |
-| **Ch.31's marriage confrontation is not replayed as canon.** The fool's hunger for Qingyue is a risk Moshan holds down, not a plan; Chu Yueli's descent on day 4 must have its own cause in Chapter 08 (Lingxi, her disciple's dignity), re-asked under L51 | the same backing | WORKING (Sara, W-35; revisable) |
+| **Ch.31's marriage confrontation is not replayed as canon.** The fool's hunger for Qingyue is a risk Moshan holds down, not a plan; Chu Yueli's descent on day 4 has its own cause (paid W-95, Chapter 09, O066): Kuangyun sends Xiao Ba round Yuan, Qingyue steps into his road, and her master comes down for her disciple; Lingxi is saved by Qingyue's plea, paid with the rest of her month | the same backing | WORKING (Sara, W-35, W-95; revisable) |
 | **Yulong turns him on Lingxi** ("nobody's wife, and no Villa stands behind her… other methods") and is promised a place at his side (Chapter 07) | pressure flows to those without backing (POWER_MAP §3b) | WORKING (O063) |
 | Pressure on the house goes through clan law, where the Villa has no say; Yuan cannot fight the clan's sentence without making it worse, and Xiao Lie holds him back | W-84 | USER (W-84) + WORKING (archive 34 §6) |
 
@@ -30,7 +30,7 @@ Read Ch.22–23 (W-74): lazy and contemptuous; half-closed eyes, looks at the wo
 
 ## 3a · Xiao Moshan on the page
 
-Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to judge "the Villa's disciple for a branch clan's quarrel"; looks once at Yulong's sling; at three in the morning stands on the Clan Master's roof looking toward Yuan's window, and Xiao Lie, the strongest man in the city, feels nothing of him. Donghua ep.4: he restrains Kuangyun at the assembly (owed to Chapter 08).
+Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to judge "the Villa's disciple for a branch clan's quarrel"; looks once at Yulong's sling; at three in the morning stands on the Clan Master's roof looking toward Yuan's window, and Xiao Lie, the strongest man in the city, feels nothing of him. Donghua ep.4: he restrains Kuangyun at the assembly (Chapter 08). Chapter 09: keeps his word to the letter ("Not through him") and lets "go round him" stand; names Chu Yueli as the fifth of the Seven Fairies ("put ten of me against her") and closes his hand on Kuangyun's sleeve (manhua ch.22).
 
 ## 4 · Forward
 

@@ -18,6 +18,7 @@
 |---|---|---|
 | She knows Qingyue waited for and chose Yuan | four years of the disciple's own words and conduct | WORKING (archive 34 §6) |
 | She intervenes for her disciple and her sect's dignity, not for Yuan | her loyalties are hers | WORKING (archive 34 §6) |
+| Day 4: she comes down when Xiao Ba, sent round Yuan for Lingxi, finds Qingyue in his path; she undoes Yunhai's "the thief goes to the house she robbed" with canon's gift argument, and takes the rest of Qingyue's month as the price of the plea (day 5, then seclusion) | canon Ch.31–32 rebuilt under D14: her disciple is her own cause | WORKING (O066) |
 | On day 5 she sees the 54 and reports the result to Frozen Cloud's leadership; Qingyue protects the practitioner's identity and will not name him, name Yun Che, or invent a senior | Qingyue's loyalty to Yuan | WORKING (archive 31 §7, 34 §9) |
 | She may suspect her disciple's husband, a new Villa disciple, since he is the obvious answer; suspicion is not knowledge | the four days' proximity (O055) | INFERENCE |
 | Yuan being a Villa disciple sharpens her view of him | the Villa suppresses her sect | INFERENCE from C014 |

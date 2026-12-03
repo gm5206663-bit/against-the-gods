@@ -2,11 +2,15 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 08 (drafted 2026-12-03, W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 09 (drafted 2026-12-03, W-95; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 08 — the morning of day 4)
+## Current checkpoint (end of Chapter 09 — sunset, day 4)
+
+**Chapter 09 moved (supersedes everything below where they differ):** the city knows Qingyue is Chu Yueli's disciple, and that Chu Yueli is one of Frozen Cloud's Seven Fairies at the Sky Profound Realm. Xiao Lingxi and Xiao Lie are shut in Reflection Gorge for fifteen years under the clan's own law, after Chu Yueli asked whose a gift was (O066). Xiao Ba was frozen on the steps (alive). Kuangyun smashed his chair; Chu Yueli told him she will stay close by. Qingyue paid for Lingxi with the rest of her month: she leaves with her master on day 5 and goes into seclusion. Chu Yueli knows Ling Wugou comes tomorrow and will travel north at the same hour; she will look at Qingyue's cultivation before they go. Yuan holds the Villa's jade token (O065), has warned the law Elder about the gorge's guards and has named the road out. Eighteen entrances remain for night 4. Che is in the city, alone.
+
+### End of Chapter 08 — the morning of day 4
 
 **Chapter 08 moved (supersedes everything below where they differ):** the jade token answered at dawn: Ling Wugou comes tomorrow (O065). Qingyue's hands are warm at dawn; 36 of 54 entrances open, 18 left for night 4. At the assembly the box was found under the pillow in Lingxi's courtyard; the eagles stopped a pace short of Yuan, and Moshan handed the theft to the branch's own law (O063, D14). Che's questions caught Kuangyun and Xiao Li on the smell and Xiao Jiu on the pillow; the law Elder Xiao Cheng was thrown back by Xiao Lie. Xiao Lie swore to the night at Lingxi's gate, could not swear on Ying'er's honour, and admitted Che is not Xiao Ying's son. The whole city (the Xia, Situ and Yuwen heads) heard it. Xiao Che is expelled from the clan and walking to the gate; Lingxi is still accused under clan law; Kuangyun has turned back to "the thief" (Ch.32, owed to Chapter 09). Yuan asked the Elders whether the clan counts blood or what stands behind it, and none answered. Chu Yueli has not shown herself.
 
@@ -52,7 +56,7 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 | E03 | The Jiang–Xia promise | object | promise / betrothal / marriage document | kept; Yulong meant to break it ("words can be broken", Chapter 05) until Moshan forbade the Sect Yuan's wife (Chapter 07, W-84) | held: no power with sense attacks it now (D14); a fool's word at the assembly is the only risk |
 | E04 | Frozen Cloud (Chu Yueli) | due | Frozen Cloud / Chu Yueli | collect its prodigy; break the Villa's suppression | Chu Yueli arrives and discovers the all-54 |
 | E05 | Sky Poison Pearl / Yun Che's change | object | Sky Poison Pearl / Yun Che | Yun Che's own priorities | he acts on his own (retaliation, medicine) |
-| E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; choose one disciple; Kuangyun wants Qingyue and is forbidden her, so Yulong points him at Lingxi | the assembly on day 4; the Powder frame on Lingxi through clan law (Ch.32) |
+| E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; choose one disciple; Kuangyun wants Qingyue and is forbidden her, so Yulong points him at Lingxi | the assembly on day 4; the Powder frame on Lingxi through clan law (Ch.32); **spent, Chapter 09**: Lingxi and Xiao Lie in Reflection Gorge, Kuangyun shamed by Chu Yueli |
 | E07 | The poison investigation | object | porridge / poison / Xiao Yang | the trace has surfaced (footprints Ch.04, Yang at the stable Ch.05, Yang's eyes Ch.06); the debt is Che's ("still yours", Ch.07) | Che's own answer, re-caused around a crippled Yulong (D15) |
 | E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting / Ling Wugou | bring the Master's disciple in after the marriage | Ling Wugou arrives before day 5 (O056), carrying word of how the Villa heard of the hall; the formal ceremony |
 | E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc) |

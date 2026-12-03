@@ -43,11 +43,11 @@ Yuan knew the token, because Elder Gu had left it with the old man two years ago
 
 "I used it the night of the hall, after Xiao Bo," Xiao Lie said. "Three Sword Souls in front of the whole council… the Villa had a right to hear it from me before it heard it from the street." He turned the token so that the dawn caught it. "It answered an hour ago: the Villa Master is sending an elder named Ling Wugou to bring you home in the Villa's name, and he will be here tomorrow."
 
-Tomorrow was the day Frozen Cloud would take Qingyue.
+Tomorrow. At the bridal-chamber window her master had granted Qingyue a month, and Yuan had meant to spend every day of it beside her; now the Villa would have him on the fifth.
 
-"So the Villa comes for me on the same day her master comes for her…" Yuan said.
+"Tomorrow…" Yuan said.
 
-"So it seems." Xiao Lie closed his hand over the jade. "And there's something else you should hear from me. Last night, at the third hour, Xi'er came out of her room in black to steal that Powder, from a Clan Master who has carried the box inside his own robe since the Sect put it in his hands. I stopped her at her gate and took the clothes; they're folded on my chair," he said, with a jerk of his chin toward his own door. "Then I stood at her gate till dawn. And while I stood there, the old one in black, Moshan, was on the Clan Master's roof, looking at your window."
+"Tomorrow." Xiao Lie closed his hand over the jade. "And there's something else you should hear from me. Last night, at the third hour, Xi'er came out of her room in black to steal that Powder, from a Clan Master who has carried the box inside his own robe since the Sect put it in his hands. I stopped her at her gate and took the clothes; they're folded on my chair," he said, with a jerk of his chin toward his own door. "Then I stood at her gate till dawn. And while I stood there, the old one in black, Moshan, was on the Clan Master's roof, looking at your window."
 
 Yuan's eyes narrowed, and he said nothing yet.
 
@@ -309,9 +309,9 @@ Yuan looked at him. The words came out of him slowly, and each one cost him.
 
 "I leave tomorrow, Che…"
 
-He saw Che take it. The Villa's elder, the road north, his wife's master, all of it: the brother who had always been there would be gone in a day, and Che had known it before he asked.
+He saw Che take it. The Villa's elder, the road north, all of it: the brother who had always been there would be gone in a day, and Che took that too without a flinch, the way he had taken everything else that morning.
 
-"I know," Che said, "so guard them today."
+"Then," Che said, "guard them today."
 
 "Today…" Yuan said.
 
@@ -335,7 +335,7 @@ On the high seat, Kuangyun stretched out his legs and smiled down at Lingxi's wh
 - Location: the great courtyard of the Xiao Clan, the morning of day 4; Xiao Che walking toward the gate, expelled; Lingxi accused under clan law
 - Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the meridians of the right arm burst, his Nascent Profound cultivation scattered (crippled, O058), two front teeth out · Xiao Bo: a cut at the throat (bandaged)
 ### Butterflies shown
-- B1 O065 -> the Villa's white-jade token, used by Xiao Lie on the night of the hall, answers at dawn: the Master is sending Ling Wugou, who reaches the city tomorrow, the same day Frozen Cloud takes Qingyue (O056, O064)
+- B1 O065 -> the Villa's white-jade token, used by Xiao Lie on the night of the hall, answers at dawn: the Master is sending Ling Wugou, who reaches the city tomorrow, more than three weeks before the month Chu Yueli granted Qingyue is out (O056, O064); Yuan thinks it and does not say her master aloud in front of Xiao Lie, who does not know of Frozen Cloud (S-07 row; Chapter 04)
 - B2 D04/O034 -> canon's late arrival hand in hand and Xiao Lie's "control yourself" now fall on the real husband after a night of entrances; Qingyue's fingernail and pink ears (canon's nail and blush kept)
 - B3 B-29 -> Chengzhi stands half a pace ahead of the rows as the clan's new favourite since Yulong's hand; his sneer at Che is kept; his look at Qingyue meets Yuan's shoulder ("You saw his sleeve"); canon's toad line goes to Che, re-made for an unmarried Che
 - B4 O058/D15 -> Yulong walks at Kuangyun's elbow with his sleeve pinned up, and the younger generation looks at the ground; the frame on Lingxi is his one whispered method (Chapter 07)
@@ -343,7 +343,7 @@ On the high seat, Kuangyun stretched out his legs and smiled down at Lingxi's wh
 - B6 D08/Chapter 07 -> Xiao Lie's alibi is true in a new way: he did stop her at three and stood at her gate till dawn; he says so, the black clothes and all, and swears on heaven and earth
 - B7 AU -> Xiao Lie adds to Che's first question that he saw Yunhai put the box in his robe (Chapter 07's "keeps that box on his own body")
 - B8 POWER_SYSTEM §6–7/O063 -> Xiao Lie holds Yuan back with a hand ("This one is mine") and strikes the law Elder with his own aura, so no blow of the Villa's disciple lands on the clan's law and on Lingxi
-- B9 D13/O056/B-27 -> canon's request to Qingyue ("keep my grandfather and little aunt safe") goes to Yuan, who has to answer "I leave tomorrow"; Che: "So guard them today"
+- B9 D13/O056/B-27 -> canon's request to Qingyue ("keep my grandfather and little aunt safe") goes to Yuan, who has to answer "I leave tomorrow"; Che: "Then guard them today"
 - B10 O063 -> Yuan asks the Elders whether the clan counts blood or what stands behind it (his own Jiang birth never hidden), and none of them answers; Che stops him ("every word you say for me today, they'll take out of Little Aunt")
 - B11 C015/L54 -> Xia Hongyi comes in among the city's heads with empty hands (no gift, as on day 3), and holds Yuanba back when Che kneels
 ### Wires

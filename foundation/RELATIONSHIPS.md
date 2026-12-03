@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 08 (drafted 2026-12-03, W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 09 (drafted 2026-12-03, W-95; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 09 moved (draft, 2026-12-03)
+
+- **Yuan and Qingyue:** she stepped into Xiao Ba's road for his little aunt, and paid for his promise to Che with the rest of her month (O066). He saw the price and let it be hers to give; at dusk: "You paid for my promise, Qing Lian." To her master she says he is not a husband in name.
+- **Yuan and Chu Yueli:** she saw his Sword Intent a hand's width from a Xiao Sect throat and came down faster for it; she weighed him in daylight (the bow "precisely as deep as it needed to be"). She will watch him on the road north beside Ling Wugou.
+- **Qingyue and Chu Yueli:** the first kneeling in four years outside the palace; "still the same answer". Her master will look at her cultivation tomorrow.
+- **Yuan and Xiao Lie, Lingxi:** he carried the quilts into Reflection Gorge; Xiao Lie gave him the Villa's jade and told him to make his name big enough. Lingxi does not know what to call Che now.
+- **Yuan and Kuangyun:** "round me is still past me". Kuangyun's hunger for Qingyue is swallowed under Chu Yueli's eyes; he lost face and smashed his chair.
+- **The city and the Xia house:** Hongyi's calm at "Master" told the city's heads he had known.
 
 ## What Chapter 08 moved (draft, 2026-12-03)
 
