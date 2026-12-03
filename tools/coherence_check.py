@@ -12,10 +12,15 @@ those are records of a moment and are never rewritten)
   PATHS    every backticked project path (`foundation/OC.md`, `tools/x.py`,
            `STORY.md` …) exists. Placeholders (<…>, NN, *) and Sara/ paths
            (private, absent from a public clone) are skipped
-  STALE    a line that names a RESOLVED OPEN-NN must not call it awaiting,
+  STALE    a line that names a RESOLVED or DECIDED OPEN-NN must not call it awaiting,
            pending, blocking, unplaced or "until … resolves" (G1, G3)
   INDEX    every file in foundation/ is named in foundation/FOUNDATION.md, every file in characters/ in characters/README.md, and
            every file in canon/ is named in CANON.md (one index per folder)
+  TALENT   the Talent's Current tier in foundation/TALENT.md fits Yuan's realm in STATUS.md (G1)
+  LEVEL    that line names the same realm and level as STATUS.md (W-38)
+  VERDICT  no living design file compresses Yuan's power into a realm-equivalent
+           verdict ("beats Spirit 3", "on par with True 9"); fights go by the ten axes
+           (W-41, CHARACTER_STATS §5; W-93 widened it from Spirit–Emperor to every realm)
 
 Usage: python3 tools/coherence_check.py [--quiet]
 """
@@ -49,7 +54,9 @@ def living_docs(root):
 
 def resolved_opens():
     t = C.read("OPEN.md")
-    return set(re.findall(r"(?m)^### (OPEN-\d\d) · .*?\*\*RESOLVED", t))
+    # W-93: DECIDED rows (OPEN-16, 17, 19) are settled too; only RESOLVED was counted, so a doc
+    # still calling a decided question "pending" passed. STANDING (OPEN-18, the delegation) stays live.
+    return set(re.findall(r"(?m)^### (OPEN-\d\d) · .*?\*\*(?:RESOLVED|(?:DIRECTION )?DECIDED)", t))
 
 
 def exists(root, rel):
@@ -99,7 +106,7 @@ def run():
 
     # TALENT: the Talent's current tier must match Yuan's realm in STATUS (TALENT.md Part III, law G1)
     tiers = {1: ("Elementary", "Nascent", "True"), 2: ("Spirit", "Earth", "Sky"),
-             3: ("Emperor", "Tyrant", "Sovereign"), 4: ("Divine Origin", "Divine Soul", "Divine Tribulation",
+             3: ("Emperor", "Tyrant", "King", "Monarch", "Sovereign"), 4: ("Divine Origin", "Divine Soul", "Divine Tribulation",
              "Divine Spirit", "Divine King", "Divine Sovereign", "Divine Master"),
              5: ("Divine Extinction", "True God"), 6: ("Creation God",), 7: ("Ancestral God",)}
     talent, status = C.read("foundation/TALENT.md"), C.read("STATUS.md")
@@ -126,7 +133,7 @@ def run():
 
     # VERDICT (W-41; the author's archive 38 §9, 29 §9, 40 item 3): Yuan's power is never compressed
     # into a realm-equivalent "combat level" or a realm-gap verdict in a living design file
-    _r = r"(?:Spirit|Earth|Sky|Emperor)(?: Profound)? \(?\d"
+    _r = r"(?:Elementary|Nascent|True|Spirit|Earth|Sky|Emperor|Tyrant|King|Sovereign)(?: Profound)? \(?\d"
     _v = r"\b(?:wins?|win against|beats?|loses?|survives?|outclass\w*|fights? (?:like|at)|equal to|on par with)\b"
     verdict = re.compile(rf"(?i){_v}[^.\n]{{0,40}}{_r}|{_r}[^.\n]{{0,40}}{_v}")
     vbad = 0

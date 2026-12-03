@@ -20,9 +20,9 @@
 | **She and Xiao Che are closer than in canon** | he is engaged to no one; only *aunt* stands between them | USER (W-29) |
 | "Marry me" is said half in earnest and not taken back | the same cause | USER (W-29); Chapter 02 |
 | Her bond with Yuan is family and **open** | they grew up together; nothing is forbidden or forced | USER (O035) |
-| She dressed the groom (Yuan) and cried over it | he is her family too | Chapter 02 |
-| She fears the porridge did it; Yuan shields her from her own fear | Xiao Che collapsed after eating it | Chapter 01; she says it aloud to Che the night of day 1 (Chapter 05) |
-| She tells Yuan that Yulong reached for Qingyue's wrist, assuming Qingyue had told him, and he goes to the gate (Chapter 07); that night she sets out in black to steal the Powder for Che, and Xiao Lie stops her: "I made Little Yuan cut off a man's hand." | Che's veins; her honesty | Chapter 07 |
+| She dressed the groom (Yuan) and cried over it | he is her family too | INFERENCE (O035); on the page in Chapter 02 |
+| She fears the porridge did it; Yuan shields her from her own fear | Xiao Che collapsed after eating it | INFERENCE (canon Ch.1–2); on the page in Chapter 01; she says it aloud to Che the night of day 1 (Chapter 05) |
+| She tells Yuan that Yulong reached for Qingyue's wrist, assuming Qingyue had told him, and he goes to the gate (Chapter 07); that night she sets out in black to steal the Powder for Che, and Xiao Lie stops her: "I made Little Yuan cut off a man's hand." | Che's veins; her honesty | SARA (delegated, W-35); the night in black at three is CANON (Ch.24); on the page in Chapter 07 |
 | **Yulong points Kuangyun at her:** nobody's wife, no Villa behind her (Chapter 07) | pressure flows to those without backing (W-84, POWER_MAP §3b) | WORKING (O063) |
 
 **What does not change:** her innocence about the powder, her love for Xiao Che as the centre of her life, the frame-up, the sentence, her metaphysical layer.

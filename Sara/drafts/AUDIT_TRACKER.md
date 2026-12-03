@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-tools/ (27 rows) in the listed order; then re-read novel Ch.25–36, manhua ch.15–20, donghua ep.4, and draft Chapter 08.
+The audit is complete: every row is done (tools/ in W-93). Next: re-read novel Ch.25–36, manhua ch.15–20 page by page and donghua ep.4, run `tools/brief.py` and `tools/ensemble_brief.py`, and draft Chapter 08. Chapter 02 awaits the author's re-acceptance (REVISION_2026-12-03_CH02_W93_CANONCOPY.md).
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -107,33 +107,33 @@ chapters → characters → foundation → canon → root files → Sara → too
 | Sara/drafts/AUDIT_W85.md | 386 | **done** (W-92): Gu Yunting → O064; the 'not yet done' items marked paid/closed |
 | Sara/drafts/CH05_CARRY.md | 925 | **done** (W-92): spent record (used W-51); consistent |
 | Sara/study/novel/READING_CH01-06.md | 1933 | **done** (W-92): Xiao Lie 'near True' → near Earth (L15, C031); 'two hours' marked against the Chinese half hour (C16) |
-| tools/_common.py | 670 | pending |
-| tools/accept.py | 196 | pending |
-| tools/brief.py | 760 | pending |
-| tools/check.py | 848 | pending |
-| tools/check_sara.py | 444 | pending |
-| tools/coherence_check.py | 851 | pending |
-| tools/config.json | 1201 | pending |
-| tools/coverage_check.py | 611 | pending |
-| tools/divergence_engine.py | 601 | pending |
-| tools/ensemble_brief.py | 668 | pending |
-| tools/floors.json | 6 | pending |
-| tools/index_chapters.py | 82 | pending |
-| tools/knowledge_check.py | 659 | pending |
-| tools/label_gate.py | 621 | pending |
-| tools/lint_prose.py | 1359 | pending |
-| tools/pov_check.py | 758 | pending |
-| tools/presence_audit.py | 711 | pending |
-| tools/private_history.py | 253 | pending |
-| tools/publish_check.py | 527 | pending |
-| tools/run_all.py | 227 | pending |
-| tools/seal.py | 241 | pending |
-| tools/selftest.py | 3039 | pending |
-| tools/state.py | 376 | pending |
-| tools/sync_audit.py | 345 | pending |
-| tools/technique_ledger.py | 576 | pending |
-| tools/voice_check.py | 301 | pending |
-| tools/world_tick.py | 409 | pending |
+| tools/_common.py | 670 | done (W-93) |
+| tools/accept.py | 196 | done (W-93) |
+| tools/brief.py | 760 | done (W-93) |
+| tools/check.py | 848 | done (W-93) |
+| tools/check_sara.py | 444 | done (W-93) |
+| tools/coherence_check.py | 851 | done (W-93) |
+| tools/config.json | 1201 | done (W-93) |
+| tools/coverage_check.py | 611 | done (W-93) |
+| tools/divergence_engine.py | 601 | done (W-93) |
+| tools/ensemble_brief.py | 668 | done (W-93) |
+| tools/floors.json | 6 | done (W-93) |
+| tools/index_chapters.py | 82 | done (W-93) |
+| tools/knowledge_check.py | 659 | done (W-93) |
+| tools/label_gate.py | 621 | done (W-93) |
+| tools/lint_prose.py | 1359 | done (W-93) |
+| tools/pov_check.py | 758 | done (W-93) |
+| tools/presence_audit.py | 711 | done (W-93) |
+| tools/private_history.py | 253 | done (W-93) |
+| tools/publish_check.py | 527 | done (W-93) |
+| tools/run_all.py | 227 | done (W-93) |
+| tools/seal.py | 241 | done (W-93) |
+| tools/selftest.py | 3039 | done (W-93) |
+| tools/state.py | 376 | done (W-93) |
+| tools/sync_audit.py | 345 | done (W-93) |
+| tools/technique_ledger.py | 576 | done (W-93) |
+| tools/voice_check.py | 301 | done (W-93) |
+| tools/world_tick.py | 409 | done (W-93) |
 
 ## W-88 · characters/ (17 files read in full)
 
@@ -164,3 +164,21 @@ O064 (Gu Yunting away, delegated); Chapter 01 re-accepted; git gc; W-76 table no
 All root files are now done, including the new REVISION_2026-12-02_CH01_W80_W86.md (written this pass, so it is not in the size table). Biggest finds: STORY §4 still described Chapter 07 as it was before W-84; README pointed at Chapter 01; RULES had no gate for L51–L54; LESSONS K14 contradicted O053/O063; an accepted chapter had been edited without its REVISION record. Lesson L55.
 
 Also W-92, Sara/ (7 tracked rows): Sara/SARA.md (private) had no entry from W-80 to W-91; one was written. The private files AUTHOR_WORDS, SARA, AGENT-OPERATING-PROFILE and provenance are not rows in this tracker (carried masters and his words, never edited).
+
+## W-93 · tools/ (27 rows)
+
+All 25 scripts plus config.json and floors.json were read in full. The biggest find was that five checks did nothing on the real files while the selftest stayed green (LESSONS H17):
+- CANON COPY read a folder that never existed. Now it reads `Sara/study/novel/en/` and FAILs if no canon text is found. It then caught a copied narration line in the accepted Chapter 02, which was rewritten under REVISION_2026-12-03_CH02_W93_CANONCOPY.md.
+- The realm floor never ran on "True Profound N".
+- check_sara could not read the new HISTORY headings.
+- label_gate read 6 files, out of the 24 with Label columns. Widening it found 5 bad labels in character files; one called an inference USER.
+- The ACCEPTED rule let any edit through once an older REVISION named the chapter (L55). It now needs the current body hash in the record.
+
+Also:
+- coherence STALE now counts DECIDED rows, and VERDICT covers every realm.
+- ensemble_brief read 2 section titles that do not exist (Chu Yueli "Wants", Kuangyun "In the novel"), and had no Villa, Situ or minor cast. It now marks any missing section aloud.
+- brief.py now points to ensemble_brief.
+- The presence markers gained Yuan: ; " and …
+- LESSONS had two blank lines that cut its L table in two.
+- Seven mutations were added. Each of the new checks was run against the old code to show it MISSES.
+

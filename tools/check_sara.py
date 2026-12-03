@@ -59,7 +59,9 @@ def run(raise_floor=False):
     dates = ledger_dates(sara)
     if not dates:
         rep.bad("foundation/SARA.md: no '## Ledger' with '### YYYY-MM-DD' entries (A3)")
-    hist = re.findall(r"(?m)^## (\d{4}-\d{2}-\d{2})", C.read("HISTORY.md"))
+    # W-93: newer headings read "## 70th pass · W-92 · 2026-12-02 · ...", with the date not first;
+    # the old pattern saw only the older headings, so a new date would have slipped past A3.
+    hist = re.findall(r"(?m)^## .*?(\d{4}-\d{2}-\d{2})", C.read("HISTORY.md"))
     if hist and max(hist) not in dates:
         rep.bad(f"foundation/SARA.md: no ledger entry for {max(hist)}, the newest HISTORY date — every session leaves an entry (A3)")
     fp = root / "tools" / "floors.json"

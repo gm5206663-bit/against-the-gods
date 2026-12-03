@@ -14,7 +14,10 @@ Mechanically checkable parts of RULES §1 and LESSONS:
   OC NAMES   an OC name in config appears in a chapter only once placed in
              foundation/OC.md under 'PLACED:' (gate 5)
   ACCEPTED   an accepted chapter's body matches the hash recorded at acceptance,
-             unless a REVISION_*.md record names it (G8)
+             unless a REVISION_*.md record names it AND carries the first 12
+             characters of the current body hash, so every edit needs its own
+             record at the time (G8, L55; naming the chapter alone once let two
+             edits through unrecorded)
   COUNTS     soft warn on hard-coded counts in prose (L-10)
 
 A PASS here is a claim about structure only — not canon truth, not quality (H1).
@@ -140,8 +143,12 @@ def run():
         if ch.status == "accepted" and ch.name not in accepted:
             rep.bad(f"ACCEPTED: {tag} says accepted but chapters/ACCEPTED.json has no record — acceptance is the author's (tools/accept.py)")
         if ch.name in accepted:
-            if accepted[ch.name].get("sha256") != body_hash(ch) and ch.name not in revisions:
-                rep.bad(f"ACCEPTED: {tag} body changed since acceptance with no REVISION_*.md naming it (G8)")
+            cur = body_hash(ch)
+            if accepted[ch.name].get("sha256") != cur:
+                if ch.name not in revisions or cur[:12] not in revisions:
+                    rep.bad(f"ACCEPTED: {tag} body changed since acceptance and no REVISION_*.md names it with the current body hash {cur[:12]} (G8, L55)")
+                else:
+                    rep.warn(f"ACCEPTED: {tag} revised under a REVISION record (hash {cur[:12]}); awaiting the author's re-acceptance")
     rep.ok(f"CHAPTERS: {len(chs)} scanned ({sum(1 for c in chs if c.is_skeleton)} skeleton)")
     return rep
 

@@ -9,9 +9,9 @@ Checks
   ROWS     every authored row (O###) has authority USER | WORKING | INFERENCE;
            USER rows cite 'USER-CONFIRMED' (or an OPEN-NN ruling); WORKING rows cite an
            OPEN-NN and are never graded 'verified'; canon rows (C###) carry no authority
-  TABLES   every table in foundation/OC.md, TECHNIQUES.md, KNOWLEDGE.md and
-           RELATIONSHIPS.md that has a 'Label' column uses only
-           USER · CANON · WORKING · INFERENCE · OPEN (combinations joined with '+' allowed)
+  TABLES   every table under foundation/, characters/ and canon/study/ that has a
+           'Label' column uses only USER · CANON · WORKING · INFERENCE · OPEN · SARA
+           (combinations allowed); a bare chapter number is not an authority
   STAGING  a chapter citing a WORKING row must name that row on its card's STAGING line,
            because authored staging is declared, never smuggled in as fact (gate 16)
 
@@ -26,9 +26,16 @@ sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(_
 import _common as C  # noqa: E402
 
 AUTH = {"USER", "WORKING", "INFERENCE"}
-LABELS = {"USER", "CANON", "WORKING", "INFERENCE", "OPEN"}
-TABLE_FILES = ["foundation/OC.md", "foundation/CAST.md", "foundation/TECHNIQUES.md", "foundation/KNOWLEDGE.md",
-               "foundation/RELATIONSHIPS.md", "foundation/ARC_01.md"]
+# SARA = "decided by Sara where the author said to decide" (characters/README.md § Labels; W-35, W-83).
+LABELS = {"USER", "CANON", "WORKING", "INFERENCE", "OPEN", "SARA"}
+# W-93: the list named six files, but Label columns stand in every character file and in
+# MARRIAGE, TIMELINE and canon/study too. Unchecked, a row labelled only "Chapter 02" and a
+# row calling an inference USER had gone unseen. Now every Label table in these folders is read.
+TABLE_GLOBS = ["foundation/*.md", "characters/*.md", "canon/study/*.md"]
+
+
+def table_files():
+    return sorted({p.relative_to(C.root()).as_posix() for g in TABLE_GLOBS for p in C.root().glob(g)})
 
 
 def label_ok(cell):
@@ -82,7 +89,7 @@ def run():
         rep.ok(f"ROWS: {len(data.get('authored_facts', []))} authored rows labelled ({len(working)} WORKING)")
 
     tbad = checked = 0
-    for rel in TABLE_FILES:
+    for rel in table_files():
         text = C.read(rel)
         if not text:
             continue

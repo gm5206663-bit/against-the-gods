@@ -14,17 +14,25 @@ Chapter file format (RULES §6):
     EVIDENCE: I | II | III
     WITNESS: W-01, ...
     STAGING: <authored material declared, or "none">
+    OC PRESENT: yes | no — <the cause, shown as a scene>
     ```
-    ---
-    <prose — scenes separated by a line '---' or a '## ' heading>
+    <!-- optional comment: history, coverage pointer (not part of the prose) -->
+    ## Scene Title
+    <prose — scenes separated by a '## ' heading or a line '---'; '* * *' marks a focal break>
     ## Footer
     ### State
     - <Line>: <value>          (every line in config state_lines; 'HELD' allowed)
     ### Butterflies shown
     - B1 <cause> -> <effect>
     ### Wires
-    SPENT: ... | ALIVE: ... | RESTED: ...
-    SPECTATOR TEST: PASS
+    SPENT: ... · ALIVE: ... · RESTED: ...
+    ### Discoveries
+    - S-NN <who> -> <how>
+    ### Panels
+    - S1 · focal: <name> · source: Ch.N / AU O###
+    SPECTATOR TEST: PASS — ...
+    PERSONALITY TEST: PASS — ...
+    COST TEST: PASS — ...
 """
 import json
 import pathlib

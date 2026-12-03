@@ -28,9 +28,22 @@ def lines_cfg():
     return out
 
 
+REALMS = ["Elementary", "Nascent", "True", "Spirit", "Earth", "Sky", "Emperor", "Tyrant", "King"]
+
+
 def lead_number(v):
+    """The value a monotone line is compared by: a leading number, or a realm and level.
+
+    W-93: 'Yuan realm' reads "True Profound 4, steady", which has no leading number,
+    so the floor on it was never checked. A realm counts as ladder index * 10 + level.
+    """
     m = re.match(r"\s*(-?\d+(?:\.\d+)?)", v)
-    return float(m.group(1)) if m else None
+    if m:
+        return float(m.group(1))
+    m = re.match(r"\s*(" + "|".join(REALMS) + r") Profound (\d+)", v)
+    if m:
+        return float(REALMS.index(m.group(1)) * 10 + int(m.group(2)))
+    return None
 
 
 def current():

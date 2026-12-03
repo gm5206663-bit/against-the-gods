@@ -129,7 +129,7 @@ He looked into her eyes. "Kiss me and I'll say it."
 
 "Young Master!" The auspicious hour could not be missed, and Hong sounded close to desperate. "Young Master, the hour!"
 
-Xiao Che put his hand on the door, but did not push it open. Without turning around, he said softly:
+Xiao Che's palm was already against the door, and there it stayed. He did not turn around, and his voice was soft:
 
 "I can't make that promise, because in my heart, you're already first. Even a hundred Xia Qingyues couldn't catch up with you, and nobody can take your place."
 

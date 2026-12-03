@@ -15,7 +15,7 @@
 | Change | Cause | Label |
 |---|---|---|
 | He poisons Xiao Che **to wound Yuan** | Yuan married the woman Yulong wanted, has his own sword and a Villa invitation; Yulong will not face him openly while Yuan is ready and surrounded | USER (O011, O018); WORKING (archive 23 §2) |
-| After the poison fails he waits: a living brother is a handle on Yuan | the Chapter 01 change of plan | Chapter 01 |
+| After the poison fails he waits: a living brother is a handle on Yuan | the Chapter 01 change of plan | INFERENCE (O011, O018); on the page in Chapter 01 |
 | ~~In Ch.31 he attacks the Jiang–Xia promise so Kuangyun can press his suit~~ **Withdrawn (W-84).** At the gate he watched Moshan forbid Kuangyun Yuan's wife and understood that the Sect will never touch Yuan or anything carrying his name (Chapter 07). He does not argue the marriage; he turns Kuangyun on Lingxi, who has no backing | the Villa behind Yuan (W-84, O063, POWER_MAP §3b) | USER (W-84) |
 | His weapons on day 4 are the ones without the Villa in them: Xiao Che's birth (overheard at Xiao Ying's grave, Chapter 07) and the Powder frame on Lingxi, both through clan law | pressure flows to the unbacked (POWER_MAP §3b) | CANON (Ch.30, Ch.32) + USER (W-84) |
 | **Crippled on day 3 (Chapter 07):** Yuan takes off his right hand at the clan gate and bursts the arm's meridians, so his Nascent cultivation scatters. He meets the Sect with an empty sleeve, binds himself to Kuangyun, and kowtows with one hand. Everything after (Ch.30 reveal, Ch.31 argument, Ch.32–33 frame) is a cripple's scheme; canon's Ch.34 dantian stab has lost its target (B-28) | he reached for Qingyue's wrist (canon Ch.16); Yuan learns it on day 3 | USER (O058, W-77) |

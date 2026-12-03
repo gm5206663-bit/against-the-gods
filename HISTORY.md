@@ -4,6 +4,25 @@
 
 ---
 
+## 71st pass · W-93 · 2026-12-03 · audit: tools/ (the audit is complete)
+
+The author: "Continue". All 25 scripts in tools/, plus config.json and floors.json, were read in full. The checks were tested against the real files, not only the fixture. Five of them were doing nothing on the real project (LESSONS H17):
+- **CANON COPY** (`lint_prose.py`) read `canon/text/`, which never existed, so the 12-word rule was idle from Chapter 01 on. It now reads `Sara/study/novel/en/` and FAILs when it finds no canon text. It then found that the accepted Chapter 02 copied canon Ch.3's narration over 14 words ("Xiao Che put his hand on the door but did not push it open"). The line was rewritten under `REVISION_2026-12-03_CH02_W93_CANONCOPY.md`, and it awaits the author's re-acceptance.
+- **The realm floor** (`state.py`) skipped "True Profound 4" because the value has no leading number. It now ranks realms.
+- **A3** (`check_sara.py`) could not read the new HISTORY headings, where the date comes after the pass number.
+- **TABLES** (`label_gate.py`) read 6 files, but 24 have Label columns. Widening it found 5 bad labels in character files: four rows labelled only by chapter, and one inference labelled USER (Xia Yuanba).
+- **ACCEPTED** (`check.py`, L55): a new edit passed if any older REVISION named the chapter. The record must now carry the current body hash (RULES §6, `accept.py`, the Chapter 01 record).
+
+Also fixed:
+- `coherence_check.py`: STALE now counts DECIDED rows, VERDICT covers every realm, and its docstring lists all six checks.
+- `ensemble_brief.py`: it read two section titles that do not exist, and it had no Villa, Situ or minor-cast entries. It now says aloud when a section is missing. `brief.py` now points to it.
+- config: seven ensemble entries, read_first, two locks, and four presence markers.
+- `_common.py` docstring; the King realm in `technique_ledger.py`.
+- LESSONS: two blank lines had split the L table.
+- Seven selftest mutations were added (71 in all). Each red test was run against the old code and MISSED there.
+
+The audit tracker has no pending rows. Next: the sources for canon Ch.25–36, then Chapter 08.
+
 ## 70th pass · W-92 · 2026-12-02 · audit: the root files
 
 The author: "Continue". Read in full: README, STORY, RULES, WRITING, LESSONS, the three REVISION records, HISTORY (and OPEN, PROBLEMS, STATUS in W-90). Fixed:

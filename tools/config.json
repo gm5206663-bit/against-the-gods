@@ -1,5 +1,5 @@
 {
- "owner": "tools/config.json — the single place the tools learn names, windows and locks. OC block filled 2026-12-01 from the author's Yuan archive (OPEN-01 resolved).",
+ "owner": "tools/config.json — the single place the tools learn names, windows and locks. OC block filled 2026-12-01 from the author's Yuan archive (OPEN-01 resolved). Audited in full 2026-12-02 (W-93).",
  "oc": {
   "names": [
    "Jiang Yuan"
@@ -12,6 +12,10 @@
    "Yuan!",
    "Yuan?",
    "Yuan—",
+   "Yuan:",
+   "Yuan;",
+   "Yuan\"",
+   "Yuan…",
    "Hengliu"
   ],
   "voice_min_turns": 4,
@@ -88,6 +92,64 @@
     "Chu Yueli"
    ],
    "window": 10
+  },
+  {
+   "name": "Xiao Yulong",
+   "probes": [
+    "Yulong"
+   ],
+   "window": 3,
+   "note": "W-93: the blood enemy; crippled day 3 (O058); he still acts (B-28)"
+  },
+  {
+   "name": "Xia Hongyi",
+   "probes": [
+    "Hongyi"
+   ],
+   "window": 4,
+   "note": "W-93 (L54): Qingyue's father, who in canon always cared for Che; absent days 4–6 of the drafts until W-85"
+  },
+  {
+   "name": "Xia Dongling",
+   "probes": [
+    "Dongling"
+   ],
+   "window": 3,
+   "note": "W-93 (L54): Qingyue's maid since childhood; vanished after Chapter 03 until W-85"
+  },
+  {
+   "name": "Uncle Hong",
+   "probes": [
+    "Uncle Hong",
+    "Xiao Hong"
+   ],
+   "window": 3,
+   "note": "W-93 (L54): the household's steward"
+  },
+  {
+   "name": "Xiao Yunhai",
+   "probes": [
+    "Yunhai",
+    "Clan Master"
+   ],
+   "window": 4,
+   "note": "W-93: the Clan Master; a father's hatred since day 3, clan law his only weapon (W-84)"
+  },
+  {
+   "name": "Xiao Kuangyun",
+   "probes": [
+    "Kuangyun"
+   ],
+   "window": 3,
+   "note": "W-93: the Xiao Sect's young master, in the clan from day 3 to day 5"
+  },
+  {
+   "name": "Xiao Moshan",
+   "probes": [
+    "Moshan"
+   ],
+   "window": 3,
+   "note": "W-93: the Sect elder beside Kuangyun; refuses to judge the Villa's disciple (W-84)"
   }
  ],
  "skills": [
@@ -258,6 +320,14 @@
   {
    "pattern": "(?:holding back at the sedan|empty hand!|what exactly are you\\?), Qingyue|\\*Qingyue, what",
    "reason": "Yuan calls her Qing Lian to her face and in his own address to her (W-80, O059); found in the W-86 read"
+  },
+  {
+   "pattern": "\\bjunior (?:Heavenly Sword )?(?:Villa )?disciple\\b",
+   "reason": "Yuan is the Villa Master's personal disciple (W-69, O053) with the Villa's weight behind him (W-84, O063); K14 struck"
+  },
+  {
+   "pattern": "(?:aura|pressure)[^.]{0,80}\\blike a (?:mountain|great mountain)\\b[^.]{0,60}\\b(?:Yuan|him)\\b",
+   "reason": "a low Spirit aura does not crush Yuan like a mountain (W-75, O039, O057, L49); weigh it from his foundations"
   }
  ],
  "confession_patterns": [
@@ -300,12 +370,16 @@
   "canon_full_streak_warn": 2,
   "sync_lag_tolerance": 0
  },
- "state_lines_note": "Values follow the chapter footers, not the designed checkpoint in foundation/OC.md. The first drafted chapter starts them (likely True Profound 3 / 54 / 3 / 3 / restored / intact). Realm lines lead with a number when written as e.g. '3 (True Profound)' so the monotone check can read them.",
+ "state_lines_note": "Values follow the chapter footers, not the designed checkpoint in foundation/OC.md. Chapter 01 started them (True Profound 3 / 54 / 3 / 3 / restored / intact); the end of Chapter 07 holds True Profound 4, with True 5 due on night 4 (O055). Realm lines lead with a number when written as e.g. '3 (True Profound)' so the monotone check can read them.",
  "skills_note": "Adaptation Talent is shown through effect, never named in narration as an agent; the probe 'adapt' only checks it is felt on the page. Every skill here must have a foundation/TECHNIQUES.md row (technique_ledger.py).",
  "read_first": [
   [
    "Sara/AUTHOR_WORDS.md",
    "the author's newest words (bottom); every standing order is his"
+  ],
+  [
+   "Sara/drafts/AUDIT_W85.md",
+   "§ Owed to Chapter 08: every debt the audit found, to be paid in the next chapter"
   ],
   [
    "foundation/OC.md",
@@ -329,11 +403,15 @@
   ],
   [
    "foundation/POWER_MAP.md",
-   "who can do what and who knows what, now"
+   "who can do what and who knows what, now; §3b who stands behind whom, before any power acts (W-84, L53)"
   ],
   [
    "LESSONS.md",
-   "the newest lessons (L39–L49) are the mistakes most likely to repeat"
+   "the newest lessons (L49–L55) are the mistakes most likely to repeat: the aura on Yuan (L49), acting when his own are touched (L50), re-ask every canon line (L51), everyone together (L52), the backing (L53), the world's own people and customs (L54), every retelling of a chapter (L55)"
+  ],
+  [
+   "foundation/MARRIAGE.md",
+   "§1b their private ways (W-81, O060) and Qing Lian (W-80, O059)"
   ]
  ],
  "state_probes": {

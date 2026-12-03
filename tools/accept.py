@@ -5,7 +5,8 @@ Run ONLY when the author has explicitly accepted the chapter in words
 (LESSONS G8: uploading is not acceptance; unaccepted is not accepted).
 Records the body hash in chapters/ACCEPTED.json so check.py can protect the
 accepted text from silent edits. Revisions to an accepted chapter need a
-REVISION_*.md record that names the chapter.
+REVISION_*.md record that names the chapter and carries the first 12
+characters of the new body hash (check.py prints it; W-93, L55).
 
 Usage: python3 tools/accept.py Chapter_01.md --said "<the author's words, quoted>"
 """

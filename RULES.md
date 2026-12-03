@@ -149,7 +149,7 @@ PERSONALITY TEST: PASS — …
 COST TEST: PASS — …
 ```
 
-`STATUS: accepted` is set only on the author's word and recorded with `tools/accept.py`; after that, any change to the body needs a `REVISION_*.md` record (LESSONS G8).
+`STATUS: accepted` is set only on the author's word and recorded with `tools/accept.py`; after that, any change to the body needs a `REVISION_*.md` record that names the chapter and carries the first 12 characters of the new body hash, which `tools/check.py` prints (LESSONS G8, L55; enforced since W-93).
 
 ## 7 · The layers (sixteen)
 

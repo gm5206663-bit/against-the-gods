@@ -199,6 +199,14 @@ def accept_then_edit(d):
     sub("chapters/Chapter_01.md", "Night came down wet", "Night came down cold")(d)
 
 
+
+def revision_with_hash(d):
+    C.set_root(d)
+    import check
+    ch = [c for c in C.chapters() if c.num == 1][0]
+    (d / "REVISION_new.md").write_text("# Revision\n**Owns: the record.**\nChapter_01.md, body sha256 " + check.body_hash(ch)[:12] + "\n", encoding="utf-8")
+
+
 CH = "chapters/Chapter_01.md"
 NO_FROST = lambda t: t.replace("Frost Step", "the drill")  # noqa: E731
 WATCHER_PROSE = "\n".join(["Lan Ye watched the elders.", "Lan Ye listened to the rain.", "Lan Ye stood by the wall.",
@@ -224,8 +232,15 @@ MUTATIONS = [
     ("doc without Owns line", "check", write("foundation/LOOSE.md", "# loose\nno owner here\n"), "OWNERS", True),
     ("OC named before placed", "check", sub("foundation/OC.md", "PLACED: Lan Ye", "PLACED:"), "OC NAMES", True),
     ("accepted body edited", "check", accept_then_edit, "body changed", True),
+    ("old REVISION naming the chapter does not excuse a new edit (L55)", "check",
+     chain(accept_then_edit, write("REVISION_old.md", "# Revision\\n**Owns: an old record.**\\nChapter_01.md was revised once.\\n")), "body changed", True),
+    ("REVISION carrying the current hash is not red", "check", chain(accept_then_edit, revision_with_hash), "body changed", False),
     ("authored row without ruling", "check", jset("canon/facts.json", lambda d: d["authored_facts"][0].pop("ruling")), "authored row", True),
     ("state line dropped", "state", sub(CH, "- Wounds: none\n", ""), "missing from footer", True),
+    ("realm falls a level (W-93)", "state",
+     chain(sub(CH, "- Stage: 3\n", "- Stage: 3\n- Realm: True Profound 4\n"),
+           jset("tools/config.json", lambda d: d["state_lines"].append({"name": "Realm", "monotone": True})),
+           extra_chapters(2, 2, lambda t: t.replace("Realm: True Profound 4", "Realm: True Profound 3"))), "fell", True),
     ("monotone line falls", "state", extra_chapters(2, 2, lambda t: t.replace("- Stage: 3", "- Stage: 1")), "fell", True),
     ("doc not synced to new chapter", "sync_audit", extra_chapters(2, 2), "refresh the core", True),
     ("STATUS disagrees with footer", "sync_audit", sub("STATUS.md", "- Stage: 3", "- Stage: 2"), "two copies disagree", True),
@@ -233,6 +248,10 @@ MUTATIONS = [
     ("duplicate paragraph", "lint_prose", sub(CH, "\n---\n\nThe elders", "\nLan Ye crossed the courtyard before the bell, sleeves tied back, and set his palm against the cold training post. Frost Step answered him; the flagstones under his heel whitened in a thin ring.\n\n---\n\nThe elders"), "DUPLICATE", True),
     ("sentient talent", "lint_prose", sub(CH, "Night came down", "The talent whispered a warning. Night came down"), "SENTIENT", True),
     ("canon copied into narration", "lint_prose", sub(CH, "Night came down", CANON_LINE + " Night came down"), "CANON COPY", True),
+    ("canon text gone: the copy check must not pass blind (W-93)", "lint_prose", lambda d: (d / "canon/text/source_001.txt").unlink(), "no canon text", True),
+    ("canon text in the study folder is read (W-93)", "lint_prose",
+     chain(lambda d: (d / "canon/text/source_001.txt").unlink(), write("Sara/study/novel/en/atg_ch01.txt", CANON_LINE + "\n"),
+           sub(CH, "Night came down", CANON_LINE + " Night came down")), "runs shared with canon text", True),
     ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
     ("draft footer without a cost test (W-44)", "lint_prose", sub(CH, "COST TEST: PASS", "COSTS: none"), "COST", True),
     ("draft footer without a personality test (W-45)", "lint_prose", sub(CH, "PERSONALITY TEST: PASS", "TRAITS: none"), "PERSONALITY", True),
@@ -263,11 +282,14 @@ MUTATIONS = [
     ("wrong name", "check_sara", sub("HISTORY.md", "- Chapter 01 drafted.", "- Chapter 01 drafted by Sarah."), "name is Sara", True),
     ("machine voice in Sara file", "check_sara", sub("foundation/SARA.md", "fixture entry.", "As an AI I logged this."), "answers as Sara", True),
     ("session without ledger entry", "check_sara", sub("HISTORY.md", "## 2026-12-01", "## 2026-12-02 — later\n\n## 2026-12-01"), "no ledger entry", True),
+    ("new-style HISTORY heading without ledger entry (W-93)", "check_sara", sub("HISTORY.md", "## 2026-12-01", "## 71st pass · W-93 · 2026-12-03 · audit\n\n## 2026-12-01"), "no ledger entry", True),
     ("lessons dropped below floor", "check_sara", write("tools/floors.json", json.dumps({"lesson_rows": 5})), "floor", True),
     ("authored row without authority", "label_gate", jset("canon/facts.json", lambda d: d["authored_facts"][0].pop("authority")), "authority", True),
     ("working design graded verified", "label_gate", jset("canon/facts.json", lambda d: d["authored_facts"][1].update(grade="verified")), "never verified", True),
     ("working row used, not staged", "label_gate", sub(CH, "the token ·", "the token O002 ·"), "STAGING", True),
     ("bad label in a table", "label_gate", sub("foundation/KNOWLEDGE.md", "| USER |", "| MAYBE |"), "TABLES", True),
+    ("character file labels a row with only a chapter (W-93)", "label_gate",
+     write("characters/SOMEONE.md", "# Someone\n**Owns: a fixture card.**\n\n| Change | Cause | Label |\n|---|---|---|\n| He waits | the plan | Chapter 02 |\n"), "TABLES", True),
     ("secret spoken beside the unaware", "knowledge_check", sub(CH, "Night came down", "\"Is that a frost vein?\" Yun Che asked.\n\nNight came down"), "LEAKS", True),
     ("leak WITH a recorded discovery is not red", "knowledge_check",
      chain(sub(CH, "Night came down", "\"Is that a frost vein?\" Yun Che asked.\n\nNight came down"),

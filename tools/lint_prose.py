@@ -77,12 +77,16 @@ def ngrams(ws, n=12):
     return {" ".join(ws[i:i + n]) for i in range(len(ws) - n + 1)}
 
 
+CANON_TEXT_DIRS = ["canon/text", "Sara/study/novel/en"]  # W-93: only canon/text was read, and it never existed, so CANON COPY sat idle through Chapters 01–07
+
+
 def canon_grams():
-    d = C.root() / "canon" / "text"
     grams = set()
-    if d.is_dir():
-        for p in d.glob("*.txt"):
-            grams |= ngrams([w.lower() for w in C.words(p.read_text(encoding="utf-8"))])
+    for rel in CANON_TEXT_DIRS:
+        d = C.root() / rel
+        if d.is_dir():
+            for p in d.glob("*.txt"):
+                grams |= ngrams([w.lower() for w in C.words(p.read_text(encoding="utf-8"))])
     return grams
 
 
@@ -168,8 +172,8 @@ def run():
         if "PERSONALITY TEST:" not in ch.footer:
             msg = f"{tag} PERSONALITY: the footer has no 'PERSONALITY TEST:' line — where do his traits and philosophy show? (W-45, WRITING §10)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
-        # CANON CADENCE (W-55): canon Ch.4-13 runs 15.8-19.8 words per sentence and
-        # 1.8-20.5 ellipses per 1000; clipped modern beats and quips read as modern style.
+        # CANON CADENCE (W-55): canon Ch.4-13 runs 11.5-17.9 words per sentence by this count
+        # (median ~15) and ~7 ellipses per 1000 (WRITING §8.1); clipped modern beats read as modern style.
         sl = nw / max(1, len(re.findall(r"[.!?\u2026]+[\"\u201d*]?(?=\s|$)", p)))
         if sl < style.get("sentence_words_floor", 11.5):
             rep.warn(f"{tag} CADENCE: {sl:.1f} words per sentence by this count (canon Ch.4-13: 11.5-17.9, median ~15) — join clipped narration beats (W-55, WRITING §8)")
@@ -192,7 +196,9 @@ def run():
             rep.warn(f"{tag} THIN: {nw} words — check for the summary disease (F3)")
         elif not lo <= nw <= hi:
             rep.warn(f"{tag} LENGTH: {nw} words — the chapter norm is 4–5k (WRITING §2, W-34)")
-    rep.ok(f"{len(chs)} drafted chapter(s) linted; canon text on disk: {'yes' if cgrams else 'none (CANON COPY idle)'}")
+    if chs and not cgrams:
+        rep.bad(f"CANON COPY: no canon text found in {', '.join(CANON_TEXT_DIRS)}; the 12-word check would pass blind (C14, W-93)")
+    rep.ok(f"{len(chs)} drafted chapter(s) linted; canon text on disk: {'yes' if cgrams else 'NONE'}")
     return rep
 
 

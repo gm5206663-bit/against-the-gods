@@ -30,7 +30,7 @@ import _common as C  # noqa: E402
 COLS = ["technique", "type", "origin", "label", "grade", "mastery", "current execution", "requirements & cost", "growth path", "row"]
 MASTERY = re.compile(r"\b(unpractised|unpracticed|comprehended|initial|minor|great|complete|passed|tier [1-7]|weapon)\b", re.I)
 GRADE_OK = re.compile(r"no canon grade stated|Profound Artifact|AU-defined:\s*O\d{3}", re.I)
-RANK = re.compile(r"\b(Elementary|Nascent|True|Spirit|Earth|Sky|Emperor|Tyrant|Sovereign)\s+Profound(?:\s+Realm)?\s*(?:level\s*)?\d+(?:\s*[-–]\s*\d+)?\s+(attack|strike|technique|skill|level attack)\b", re.I)
+RANK = re.compile(r"\b(Elementary|Nascent|True|Spirit|Earth|Sky|Emperor|Tyrant|King|Sovereign)\s+Profound(?:\s+Realm)?\s*(?:level\s*)?\d+(?:\s*[-–]\s*\d+)?\s+(attack|strike|technique|skill|level attack)\b", re.I)
 
 
 def ledger():
