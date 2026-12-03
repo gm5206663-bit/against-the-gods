@@ -154,3 +154,7 @@ Biggest finds: RESEARCH, CANON.md and the facts witnesses still described the re
 New, from reading the canon rows against the text: with Yulong crippled before the assembly, Kuangyun's canon pick Xiao Chengzhi (C017) becomes the natural choice at the assembly (B-29). The Third Elder is Xiao Ze (Ch.25). The Fourth Elder, Xiao Cheng, is the clan's chief of law enforcement (Ch.29–32), the man through whom the clan-law pressure of W-84 lands.
 
 Also W-90: SOURCE_ARCHIVE C020 split; facts C016 note → O055; C030 note names the Third and Fourth Elders; ADAPTATION_LOG D15 and OPENING_MATRIX rows 25–29 and 31 carry Chengzhi and Chu Yueli's Ch.32 cause; SC_001/002 acceptance history checked against git (8f14700 W-33, 6fb8c61 W-46, 6b29317 W-49, fc52d48 W-70); SC_002 sha line corrected. Root files OPEN, PROBLEMS, STATUS done.
+
+## W-91 · the author's answers
+
+O064 (Gu Yunting away, delegated); Chapter 01 re-accepted; git gc; W-76 table not adopted. Audit continues at the root files listed under ## Next.

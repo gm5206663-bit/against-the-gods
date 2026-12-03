@@ -12,7 +12,8 @@ OC PRESENT: yes — the groom; at the Xia gate with the dawn gifts when the news
 <!--
 Accepted 2026-12-01 (W-33), then rewritten at the author's word (W-46) in canon
 style, with real costs and Yuan's personality restored (WRITING §8–10). Record:
-REVISION_2026-12-01_CH01-02_W46.md. Awaiting re-acceptance. Coverage:
+REVISION_2026-12-01_CH01-02_W46.md. Re-accepted (W-49); cadence revision
+accepted (W-70; REVISION_2026-12-02_CH01-02_W66_CADENCE.md). W-86 fix ("only grandson") re-accepted (W-91). Coverage:
 canon/SCENE_COVERAGE_001.md.
 -->
 

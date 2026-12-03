@@ -1145,6 +1145,17 @@
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-84: 'xiao sect or anything actually don't try Target yuan you know sword sect, you can check canon information difference between xiao sect and sword sect'); canon ranking per the novel's glossary (Heavenly Sword Villa strongest, Frozen Cloud Asgard second, Xiao Sect third)",
    "witness": "W-01",
    "note": "Applied in Chapter 07 (the Sect's arrival; Yulong's one method; 'Like His Name'). Chapter 08's plan changes: no Sect judgement of Yuan. A fool (Kuangyun) may still be tempted, which is why Qingyue calls her master; the elders around him will not."
+  },
+  {
+   "id": "O064",
+   "claim": "Gu Yunting is away at Heavenly Sword Villa through the wedding days (days 1–5): he is not at the wedding or in the hall. His word reaches Floating Cloud City with Ling Wugou, the elder who comes for Yuan (O056), and word of the clan's hall reaches the Villa through Ling Wugou in turn.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/VILLA.md",
+   "ruling": "Sara design (W-35, kept W-90), OPEN-18; the author delegated it 2026-12-02 (W-91: 'You make yourself')",
+   "witness": "W-01",
+   "note": "Fits what Chapters 03–07 already show (no Gu at the wedding or in the hall). Spent in Chapter 08 through Ling Wugou. Revisable by the author."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

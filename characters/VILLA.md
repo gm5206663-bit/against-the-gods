@@ -22,7 +22,7 @@
 | What he saw | a swordsman who understands the line, not a child copying moves; Sword Intent already formed; unusual circulation through all 54 entrances he cannot explain |
 | The test | handling Hengliu; the five forms in sequence; real Sword Intent; recognising when his own method fails. Gu attacked from shifting angles and never committed; Yuan dropped his planned finish and changed his footwork. That was the pass |
 | Recommendation | reported to the Villa Master, who came to see for himself (§2a); formal acceptance after Yuan turns sixteen and marries, honouring the families' promise and Yancheng's wish that Yuan choose his own path |
-| Now | teaches Yuan on the Master's behalf on his visits to Floating Cloud City; at the wedding he is back at the Villa (WORLD_STATE E08, far), so he is not in the hall (Sara's choice, W-35; revisable). When Ling Wugou arrives (Chapter 08) he can carry Gu Yunting's word |
+| Now | teaches Yuan on the Master's behalf on his visits to Floating Cloud City; at the wedding he is back at the Villa (WORLD_STATE E08, far), so he is not in the hall (Sara's decision, W-35; O064, delegated by the author W-91). When Ling Wugou arrives (Chapter 08) he can carry Gu Yunting's word |
 | As mentor | forms versus Intent; holding Sword Mind under pressure; understanding without assuming mastery; the Terrace as a place to watch and practise, not to take swords |
 | Voice | Sara designs at first appearance on the page |
 

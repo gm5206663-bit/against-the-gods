@@ -10,14 +10,18 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 
 ## Rulings needed, not blocking
 
-Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only what truly needs the author. Each has a standing choice, so none blocks the work.
-
-- **Gu Yunting during the wedding days.** Sara's choice: away at the Villa; Ling Wugou carries his word (Chapter 08). The other way (in the city and at the wedding) would change Chapter 03.
-- **Chapter 01 re-acceptance.** The W-86 fix ("only grandson") changed the accepted text, so its recorded sha (`chapters/ACCEPTED.json`) is stale.
-- **The W-76 combat table** (Yuan at True 4 against each realm, `foundation/CHARACTER_STATS.md` §5): given in a reply, not yet confirmed.
-- **Housekeeping:** clearing `.cache` and running `git gc` to shrink the workspace.
+Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
 
 ## Resolved
+
+### W-90 questions — **RESOLVED 2026-12-02 (W-91)**
+
+- **Gu Yunting during the wedding days:** the author: "You make yourself". Sara's decision stands: away at the Villa; Ling Wugou carries his word (O064, WORKING, revisable).
+- **Chapter 01 re-acceptance:** the author: "Okay". Re-accepted with the W-86 fix (`chapters/ACCEPTED.json`).
+- **Housekeeping:** the author: "Okay". Caches cleared and both git stores compacted (`git gc`).
+- **The W-76 combat table:** no answer, so Sara decides (W-35, OPEN-18): the table is **not adopted** into any file. It names realm-by-realm outcomes, which is the realm-equivalence the archive withdrew (file 40 item 3; `foundation/CHARACTER_STATS.md` §5, L32). Fights stay decided per scene from the ten axes, with the one general statement "at the same realm he is almost invincible" (W-68).
+
+---
 
 ### OPEN-20 · Yuan's harem beyond Qingyue — **RESOLVED 2026-12-01 by the author (W-63)**
 

@@ -66,4 +66,4 @@ The road and the crowd; Floating Cloud City as the empire's forgotten corner; Yu
 ## Verification
 
 - `tools/run_all.py`: see the pass record in HISTORY.
-- Human/source review: accepted by the author (W-33; rewritten W-46, re-accepted W-49 and W-70). Chapter 01's recorded sha is stale after the W-86 fix and waits for his re-acceptance.
+- Human/source review: accepted by the author (W-33; rewritten W-46, re-accepted W-49 and W-70). Chapter 01 re-accepted with the W-86 fix (W-91).

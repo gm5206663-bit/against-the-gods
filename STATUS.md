@@ -15,7 +15,7 @@
 | Problem list | **open** | `PROBLEMS.md`: P-002 open; P-001, P-003, P-004 closed |
 | canon/facts.json | **partly verified** | W-01…W-07; C001–C041: C003, C007 and C021–C028 provisional (P-002, read before the chapter that leans on them), C002 contested, C001 and C004 withdrawn, the rest verified on the page (C020 from Ch.32, W-90); O001–O063 authored (each with its authority and ruling) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
-| chapters/ | **Chapters 01–02 accepted; 03–07 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); 03–07 drafted (canon Ch.4–24), awaiting the author. **Chapter 01 changed after acceptance** (W-86: "only grandson"), so its recorded sha is stale until the author re-accepts |
+| chapters/ | **Chapters 01–02 accepted; 03–07 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); Chapter 01's W-86 fix re-accepted (W-91); 03–07 drafted (canon Ch.4–24), awaiting the author. Chapter 01 re-accepted with the W-86 fix (W-91) |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
 | GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
 
@@ -23,7 +23,7 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | A Good Beginning | **accepted** (re-accepted W-70; changed W-86, re-acceptance owed) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
+| 01 | A Good Beginning | **accepted** (re-accepted W-70; W-86 fix re-accepted W-91) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
 | 02 | The Procession | **accepted** (re-accepted W-70) | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.8k words; W-66 canon cadence 13.6 accepted W-70) |
 | 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-43 canon style, W-44 costs, W-55 register; ~5.0k words) |
 | 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-02 (Sara, W-43, W-44 costs, W-66 canon cadence 14.4; ~5.0k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
@@ -47,11 +47,11 @@ Mirrors `python3 tools/state.py --current` (Chapter 07 footer).
 
 ## Open threads (pointer)
 
-`OPEN.md`: nothing blocks; four questions wait on the author with standing choices (Gu Yunting's whereabouts, Chapter 01 re-acceptance, the W-76 combat table, housekeeping); OPEN-18 delegation stands. `PROBLEMS.md`: P-002 open (Ch.25–36, manhua ch.15–20 and donghua ep.4 owed before Chapter 08); P-005 paid; P-001, P-003, P-004 closed. Chapter 08's debts: `Sara/drafts/AUDIT_W85.md` § Owed to Chapter 08.
+`OPEN.md`: nothing blocks; the W-90 questions resolved (W-91: Gu Yunting away, O064; Chapter 01 re-accepted; housekeeping done; the W-76 table not adopted); OPEN-18 delegation stands. `PROBLEMS.md`: P-002 open (Ch.25–36, manhua ch.15–20 and donghua ep.4 owed before Chapter 08); P-005 paid; P-001, P-003, P-004 closed. Chapter 08's debts: `Sara/drafts/AUDIT_W85.md` § Owed to Chapter 08.
 
 ## Acceptance
 
-Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01's text has changed since (W-86) and waits for re-acceptance. Chapters 03–07 are drafts. Uploading is not acceptance.
+Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapters 03–07 are drafts. Uploading is not acceptance.
 
 ## Reseal
 
