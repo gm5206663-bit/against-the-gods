@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 09 (drafted 2026-12-03, W-95; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 10 moved (draft, 2026-12-03)
+
+- **Xiao Che – Lingxi:** the word *aunt* is gone, said once and alone (B-17); he says her name bare; Xiao Lie has known for years and never stopped it.
+- **Xiao Che – Xiao Lie:** he knows he is a Yun and what the exchange cost the house; "we are family; I want nothing back"; the grave this morning.
+- **Xiao Che – Jiang Yuan:** a hand lifted to a lit window, not knocking; Yuan heard the word *Yun* and judges the night in the north courtyard himself ("Good").
+- **Xiao Che – Yulong, Kuangyun:** the porridge debt collected (O069); Kuangyun's plan for Che's road stands.
+- **Chu Yueli – Jiang Yuan:** she came in at his window, told him to take his fire out of her disciple, watched his method, and will remember he never left the room (O068, B-34). Still wary; now owes and is owed.
+- **Xiao Yunhai – the Fifth Elder's house:** suspicion of the night falls on it and on Che (B-34).
 
 ## What Chapter 09 moved (draft, 2026-12-03)
 

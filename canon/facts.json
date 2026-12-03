@@ -1189,6 +1189,28 @@
    "ruling": "author: USER-CONFIRMED 2026-12-03 (W-96: chose 'The frame collapses' and 'Right away, on the steps' from Sara's options, after 'butterfly effects not carried'); the staging of the collapse is Sara's working design and the author can overrule",
    "witness": "W-01",
    "note": "Supersedes canon Ch.32's fifteen years in Reflection Gorge (C021 stays as the canon fact). Knock-on: canon Ch.33 ('Xiao Lie and Lingxi imprisoned') and Ch.35–37 (Che's visit to the gorge with the Star Concealing Pill, Xiao Lie's account of his parents, Che's vow) must be re-placed: Xiao Lie and Lingxi are at home in the Fifth Elder's courtyard (Chapter 10 design). D16, B-30."
+  },
+  {
+   "id": "O068",
+   "claim": "Night 4 (Chapter 10): the conflict between O061 (fourteen a night at most, because after the fourteenth her current must shift to carry the new paths, and that settling takes the night) and O055 (the last eighteen on night 4, all 54 before the dawn of day 5) is resolved by Chu Yueli's choice (B-32). Yuan stops at the fourteenth, as O061 requires. Chu Yueli, who has watched from above the roofs, comes down to the window and carries her disciple's current through its shift with her own Frozen Cloud art, the same art the current is made of, so the channels settle in about an hour instead of a night; Yuan's fire is withdrawn while she does it (ice and fire do not share one cycle, Chapter 04). He then opens the last four under her eyes and purifies the twenty-one, and he reaches True 5 at dawn. She does not ask 'who'; she says she will still look at all fifty-four tomorrow (Ch.38's examination, Chapter 11). She has now seen his method and felt the heat of his blood at arm's length.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/CHU_YUELI.md",
+   "ruling": "Sara's decision under the author's delegation (OPEN-18: what he leaves unanswered she decides). The author skipped the W-97 question (three options offered) and said 'Try again'; Sara chose the option that keeps both USER rows whole and pays B-32. Revisable: the author may choose fourteen plus four at dawn, or eighteen because the channels had settled",
+   "witness": "W-01",
+   "note": "O061's ruling already says its detailed mechanics are Sara's working design; O055's count and timing are kept exactly. Chapter 10 S5."
+  },
+  {
+   "id": "O069",
+   "claim": "Night 4 (Chapter 10), canon Ch.33–35 re-caused around a Yulong already crippled (D15, O058, B-20, B-28): Yulong, with nothing left, has bound himself to Kuangyun and goes with him tomorrow as his one-handed attendant, so Yunhai still hopes. Under the Star Concealing Pill Xiao Che hears them drinking in the Guest Hall: Kuangyun means to have Che found on his road out of the city and to come back for Lingxi in a year, when the Villa boy is far away; Yulong boasts of the porridge he paid for. Che's answer is the porridge debt plus the new threat: the first stab under the navel brings the clan running (the profound heart is already empty, so it cripples nothing new); the fires in the infirmary and the Southern Courtyard raise the Clan Gathering Order and empty the room and the watchers Yunhai set on the Fifth Elder's gate; alone, Che takes what Yulong still had to hurt with: his tongue (every harm he did was a word in an ear), the tendons of his left hand and of both legs (he can neither pour Kuangyun's wine nor follow him). The blood on the wall congratulates the Clan Master on his son's going to the Xiao Sect. Canon's eyes, ears and groin are not carried: their cause (the gorge, the fifteen years, the bride taken) is gone. Xiao Li's 'an insider' points the clan at the Fifth Elder's house, whose grandson took the right hand yesterday.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "characters/XIAO_CHE.md",
+   "ruling": "Sara's decision under the author's delegation (OPEN-18), paying B-20 and B-28's re-cause; revisable",
+   "witness": "W-01",
+   "note": "Ch.33–35 read in full (W-97). The suspicion on the Fifth Elder's house is a new ripple (B-34), owed to Chapter 11, where Yuan's alibi is a Frozen Cloud fairy in his room (O068)."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

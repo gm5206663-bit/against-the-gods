@@ -2,11 +2,13 @@
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 
-<!-- SYNC: Chapter 09 (drafted 2026-12-03, W-95; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
-## Current checkpoint (end of Chapter 09 — sunset, day 4)
+## Current checkpoint (end of Chapter 10 — dawn, day 5)
+
+**Chapter 10 moved (supersedes everything below where they differ):** night 4: Yulong is cut up in the north courtyards (tongue, left hand, both legs; O069) and the Clan Master collapses; the clan's suspicion falls on the Fifth Elder's house and on Che (B-34); the infirmary and the Southern Courtyard burned briefly. Che knows his father's surname (Yun), the exchange, and the Heavenly Profound Treasure; he meets Xiao Lie at Xiao Ying's grave this morning. Qingyue has all 54 open and the 21 purified; Yuan is True Profound 5. Chu Yueli watched the last four, carried the current herself, and will say Yuan never left his room (O068). Kuangyun has lost his attendant; his plan for Che's road stays alive.
 
 **Chapter 09 moved (supersedes everything below where they differ; rewritten W-96):** the city knows Qingyue is Chu Yueli's disciple, and that Chu Yueli is one of Frozen Cloud's Seven Fairies at the Sky Profound Realm. The frame on Lingxi collapsed (D16, O067): Chu Yueli's gift argument returned the case to clan law, and under her "I will be listening", Xiao Lie's naming of Ling Wugou at the gate tomorrow, Hongyi's witness and Moshan's withdrawal, Yunhai closed it. Xiao Lie and Lingxi are at home. Yunhai and the First Elder have lost face before the city; Kuangyun broke his chair, and his grudge turns on the Fifth Elder's house and on Che. Xiao Ba was frozen on the steps (alive). Qingyue paid for Lingxi with the rest of her month: she leaves with her master on day 5 and goes into seclusion. Chu Yueli felt thirty-six of Qingyue's entrances open on the steps and knows whose hands did it; she will look at all fifty-four tomorrow and travel north at the same hour as Ling Wugou. Yuan holds the Villa's jade token (O065). Eighteen entrances remain for night 4. Che is in the city, alone; Xiao Lie expects him over the wall tonight.
 

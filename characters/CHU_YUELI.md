@@ -31,6 +31,8 @@
 | 04 | wedding night: at the bridal-chamber window; asks whether Qingyue still wants her month; watched the hall from the roof; says ice and fire cannot share one cycle. Qingyue does not tell her about the 54 |
 | 05 | day 2 morning: sends her voice into Yuan's ear alone ("Restraint, Jiang Yuan") over the mark; freezes his tea in his hand. He has never heard her voice and knows whose it must be |
 | 07 | day 3: Qingyue sends word of Kuangyun by the icicle transmitter before dinner; she will be close on day 4 |
+| 09 | day 4: the ice, "Master", the thirty-six felt on the steps, "I will be listening"; the east wall (O066, O067) |
+| 10 | night 4: on the roof from the bell; at the fourteenth she comes in at the window ("Take your fire out of her"), carries the current through its turn, watches the last four and the purification; tells Yuan she will remember he never left the room (WORKING, O068; B-32, B-34) |
 
 The month she granted (Chapter 03) is the plan; the departure on day 5 cuts it short (O055).
 

@@ -50,8 +50,8 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 
 | | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
-| Knows | she made the porridge; Che collapsed | Che is not Xiao Ying's son; she was framed; fifteen years |
-| Does not know | Xiao Yang tampered with it; the reversed death; the Will inside her | Yun Che stabbed Yulong; the Will |
+| Knows | she made the porridge; Che collapsed | Che is not Xiao Ying's son, and whose son he is (the surname Yun, Chapter 10); she was framed and the frame collapsed (D16); she has said the word *aunt* is gone (Chapter 10, B-17) |
+| Does not know | Xiao Yang tampered with it; the reversed death; the Will inside her | what Yun Che did to Yulong (she felt only that he came back that night); the Will |
 
 ## 7 · Bonds
 

@@ -87,7 +87,7 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 4. Her own Frozen Cloud current pushes the last of the seal aside and floods in; the cold breath of a closed place leaves her.
 5. She runs her art once through the new path so it stays open; he holds still.
 
-**Pace and limits.** Night 2: the map and the first (Chapter 06). Night 3: fourteen more, fifteen in all; after the fourteenth her whole current shifts to carry the new paths, and a fifteenth would tear the channels it must pass (Chapter 07). Night 4: the last eighteen, then the purifying of the 21 born open, giving the Heavenly God's Spiritual Veins (above). Only her body for now: he has learned no other.
+**Pace and limits.** Night 2: the map and the first (Chapter 06). Night 3: fourteen more, fifteen in all; after the fourteenth her whole current shifts to carry the new paths, and a fifteenth would tear the channels it must pass (Chapter 07). Night 4: the last eighteen, then the purifying of the 21 born open, giving the Heavenly God's Spiritual Veins (above). **As written (Chapter 10, O068, WORKING):** Yuan stops at the fourteenth of the eighteen, because the limit holds; Chu Yueli comes in at the window and carries her disciple's current through its turn with her own Frozen Cloud art while his fire is withdrawn, so the channels settle in about an hour; he opens the last four under her eyes and purifies the 21; Qingyue's new current on the paired cycle takes him to True 5 at first light. Only her body for now: he has learned no other.
 
 **Cost.** Yuan: deep concentration, sweat, a tired spirit, the dragon blood straining to follow the thread. Qingyue: sharp moments as each seal gives ("Go on"); her channels need the night between sessions.
 

@@ -45,7 +45,7 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 |---|---|
 | Jiang Yuan | adoptive grandson, loved as his own; Yuan keeps the Jiang name and claims no Xiao blood |
 | Xiao Che | grandson; loved without condition, blood or not |
-| Xiao Lingxi | daughter; he goes into the Gorge with her |
+| Xiao Lingxi | daughter; at home with him (no Gorge, D16); he has known for years what she and Che are to each other and never stopped it (Chapter 10) |
 | Jiang Yancheng | friend, dead; the debt of the sealed warning |
 | Xia Hongyi | old acquaintance through Yancheng |
 
@@ -54,5 +54,5 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 - **Day 1 (Chapters 01–04):** sends for Doctor Situ; the wedding; "take an early rest".
 - **Day 2 (Chapters 05–07):** receives the bride's tea after he comes out of his room ("Good"); dares Xiao Bo over the foot and watches the Sword Souls in the hall (Chapter 06); at Xiao Ying's grave in the afternoon says "not your real child" aloud, and Yulong overhears; his aura on Yulong is the honest Spirit 10 on Nascent 3 (Chapter 07).
 - **Day 3 (Chapter 07):** at the gate his aura stops Xiao Yunhai's palm at Yuan's back; "Your father would have taken the head." The Powder in the Clan Master's hands; that night he stops Lingxi going to steal it, and sees Xiao Moshan on the roof.
-- **Day 4 (Chapter 08):** cannot swear on Xiao Ying's honour (Ch.30); holds Yuan back from turning Ch.32 into a fight that would worsen the clan's sentence (W-84); chooses the Gorge.
-- **Day 5:** Yuan leaves for the Villa with the promise to bring him and Lingxi out of the Gorge; the courtyard stays with Uncle Hong.
+- **Day 4 (Chapter 08):** cannot swear on Xiao Ying's honour (Ch.30); holds Yuan back from turning Ch.32 into a fight (W-84). Chapter 09: the frame collapses (D16); he names Ling Wugou and gives Yuan the jade. **Night 4 (Chapter 10):** ignores the Gathering Order; finds Che and Lingxi in the old room ("I'm old, not blind"); tells Che under the pagoda tree that his father's surname was Yun, the exchange, Xiao Ying's death, the Heavenly Profound Treasure and the pendant; "two sons of other men's houses"; smells the blood on Che's sleeve and asks nothing; sets the grave for the morning.
+- **Day 5:** meets Che at Xiao Ying's grave (Ch.37); Yuan leaves for the Villa; Xiao Lie and Lingxi stay in the courtyard with Uncle Hong, under a Clan Master who suspects their house of the night (B-34).

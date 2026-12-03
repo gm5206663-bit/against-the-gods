@@ -78,7 +78,7 @@ File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equiv
 
 | # | Axis | Conclusion | Shown so far |
 |---|---|---|---|
-| 1 | Profound Realm | **True Profound 4**, not yet settled; a Spirit Profound 1 aura did not move it on day 2 (Chapter 06, O057); True 5 on night 4; True 6 later, under the Villa (O017, O055). A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
+| 1 | Profound Realm | **True Profound 5** since the first light of day 5 (Chapter 10; was True 4, not yet settled); a Spirit Profound 1 aura did not move it on day 2 (Chapter 06, O057); True 5 on night 4; True 6 later, under the Villa (O017, O055). A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
 | 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by three Sword Tribulations and carried by complete True Dragon blood. Not yet tested on the page | — |
 | 3 | Body with blood and Profound Energy | 54 permanently open entrances, and stronger than another man's 54 (sheaths, True Dragon blood, the Talent; O047), give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
 | 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (initial), and quick, clean recovery. Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |

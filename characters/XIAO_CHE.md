@@ -42,7 +42,7 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 
 | | Wedding morning | When Qingyue leaves (day 5) |
 |---|---|---|
-| Knows | both lives; the powder; the Pearl; Yuan is his brother; Qingyue is his sister-in-law | Yulong framed Lingxi; his own expulsion; his true birth (Ch.36) |
+| Knows | both lives; the powder; the Pearl; Yuan is his brother; Qingyue is his sister-in-law | Yulong framed Lingxi; his own expulsion; his father's surname, the exchange and the Heavenly Profound Treasure (Chapter 10); Kuangyun's plan for his road (Chapter 10) |
 | Does not know | who ordered it; the Will | the Will; that Yuan suspects him of the Yulong wound |
 
 ## 6 · Bonds
@@ -61,8 +61,8 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 - **Wedding morning:** collapse; wakes; names the powder; hides the Pearl; warns Xiao Lie narrowly; trusts Yuan with a warning but not its source. Rides to the wedding on the mule; sits in the hall with Xia Yuanba beside him (Chapter 03).
 - **Ch.9–29:** adjusts to the changed house; Jasmine; the Pearl; his own investigation. Day 2 (Chapter 06): at the infirmary for his bitten fingers and his own herbs (the body first), he presses Xiao Yang and learns Yulong paid; sees Qingyue's frost palm on Yulong. Day 3 (Chapter 07): follows Yuan to the gate, judges Yulong's burst channels beyond any medicine, and is told the porridge is still his; tells Lingxi the Powder cannot help his veins.
 - **Ch.30:** expelled. Asks Yuan to look after Xiao Lie and Lingxi; Yuan gives his word. Yuan himself leaves for the Villa on day 5 (O056), so the word is kept through the Villa's weight and his promise to bring them out of the Gorge, not by staying.
-- **Ch.33–34:** Star Concealing Pill; his act alone. Yulong is already crippled by Yuan (O058, B-28), so the porridge debt needs a new shape: still Che's to collect (re-cause owed).
-- **Ch.35–36:** learns he is Yun Qinghong and Mu Yurou's son.
+- **Ch.33–34 (Chapter 10, O069):** the Star Concealing Pill; in the Guest Hall he hears Yulong, Kuangyun's one-handed attendant, boast of the porridge and plan his road and Lingxi in a year; the stab that breaks nothing left; the fires; the tongue and the tendons; the blood on the wall. His act alone; Yuan learns at dawn and judges it himself.
+- **Ch.35–36 (Chapter 10, D16):** at home, not a gorge: the old room he shared with Yuan; Lingxi says the word *aunt* is gone (B-17); Xiao Lie tells him his father's surname was Yun (the names Yun Qinghong and Mu Yurou are not yet his; C022); the vow of three years, re-made for a family at home; the grave in the morning (Ch.37, Chapter 11).
 
 ## 8 · Forward
 

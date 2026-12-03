@@ -4,7 +4,7 @@
 
 Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07)
 
-**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 4
+**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 5
 
 Basis: the author's rulings (facts.json O003–O005, O009, O013, O017, O019, O022, O024); the novel's realm ladder (C006); the author's Adaptation Talent framework (Drive, SOURCE_ARCHIVE row 16), adapted to this world. Rows marked *design* are Sara's and can be revised.
 
@@ -231,11 +231,11 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 ## 9 · Ledger
 
-### 9.1 Now (end of day 3, end of Chapter 07)
+### 9.1 Now (dawn of day 5, end of Chapter 10)
 
 | | State |
 |---|---|
-| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 4, unmoved by a Spirit 1 aura on day 2; True 5 on night 4, the last night before she leaves; True 6 later, O017, O055) |
+| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 5 since the first light of day 5, Chapter 10; unmoved by a Spirit 1 aura on day 2; True 6 later, under the Villa, O017, O055) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed |
@@ -257,6 +257,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | (before the story) | — | → Tier 1, late Mature | birth to sixteen; tribulations 1–3 | childhood pain | Chapter 01: True Profound 3, a full realm above Yulong |
 | wedding night, before dawn | 04 | True Profound 3 → 4 (no tier change) | the first paired circulation with Qingyue: her measured Frozen Cloud current met, refined and returned as Scarlet Flame (Twin Circulation, O017); the door he had held shut since dawn | a whole night sitting; a ravenous hunger at dawn; some days to settle the level | Chapter 04, "Frost Under the Window": the fifty-four sheaths ring; "Fourth level" |
 | nights 2–3 | 06–07 | no realm change; the Scarlet Flame thread takes on her cold and runs beside her current "without asking the way"; needles set at depth without searching (created talent begun: vein treatment, NATURAL_TALENTS §3.3) | opening her entrances (O019, O061) | sweat, a tired spirit, the dragon blood straining after the thread; his own fourth level left unsettled | Chapter 06 "The Thirty-Three"; Chapter 07 "Like His Name" |
+| night 4, first light of day 5 | 10 | True Profound 4 → 5 (no tier change) | after the fifty-fourth entrance and the purification of the twenty-one, Qingyue ran her new current through him on the paired cycle; it swept every channel and met the dragon blood without fighting it (O055, D09, O068) | a whole night holding the thread and his blood's heat down; Chu Yueli has now seen the method | Chapter 10 S5 |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

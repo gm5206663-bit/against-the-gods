@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 09 (drafted 2026-12-03, W-95; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
+<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
 
 ---
 
@@ -32,20 +32,21 @@
 | 07 | The Hand That Reached | **draft** | Ch.17–24: the grave and "not your real child", the chicken soup, Yulong's hand at the gate (O058), the Xiao Sect at five in the afternoon, Moshan, the Powder, the whispered method (one, aimed at Lingxi) and the kowtow, "like his name", fourteen entrances, Lingxi in black and Moshan on the roof; W-79: every cast member placed from their card (the bride's return to the Xia house with Yuanba, Qingyue signals her master, Che at the gate, Lingxi fierce); W-84: Moshan refuses to judge the Villa's disciple | 2026-12-02 (Sara, W-74, W-77, W-79, W-84, audit W-86–W-88; ~5.5k words; manhua ch.11–14, donghua ep.3) |
 | 08 | The Word of the Fifth Elder | **draft** | Ch.25–30: the jade token's answer (Ling Wugou tomorrow, O065), the assembly, Chengzhi, the Powder "gone", the box from the sixty-sixth courtyard, the eagles stopped at Yuan and the theft handed to clan law (O063), the three questions, Xiao Lie's oath and alibi, Yulong's dare, the admission, the expulsion, "I leave tomorrow… then guard them today" | 2026-12-03 (Sara, W-94; Ch.25–36 read, manhua ch.15–20 viewed, donghua ep.4 re-read; ~4.5k words) |
 | 09 | The Price of a Month | **draft** (rewritten W-96: butterflies carried) | Ch.31–32: the Clan Master's ruling (a thief goes to the house she robbed, O066), "go round him", Qingyue in Xiao Ba's road and the ice from a clear sky, Chu Yueli on the air and "Master" (she feels the thirty-six, O067), the marriage question, the plea paid with the rest of her month, the gift already given; the frame collapses under the changed backing (D16: Chu Yueli listening, Ling Wugou tomorrow, Hongyi's witness, Moshan withdraws): no gorge; the way home and the jade (O065); Qingyue and her master on the east wall; dusk, eighteen entrances owed | 2026-12-03 (Sara, W-95; W-96 rewrite; ~5.4k words; Chu Yueli's panel S3, Qingyue's S5) |
+| 10 | The Name Yun | **draft** | Ch.33–36 re-caused and re-placed: the Star Concealing Pill; the Guest Hall (Yulong, Kuangyun's one-handed attendant, boasts of the porridge and plans Che's road and Lingxi in a year, O069); the stab that breaks nothing left, the fires, the debt (the tongue and the tendons), the blood on the wall; the old room shared with Yuan and Lingxi's word alone (B-17); Xiao Lie's history under the pagoda tree (the name Yun) and the vow re-made for a family at home (D16); night 4: the fourteenth and the stop, Chu Yueli at the window carries the current through its turn (O068), the last four, the twenty-one, True 5 at dawn; Chu Yueli's alibi (B-34) | 2026-12-03 (Sara, W-97; ~5.5k words; Che's panels S1–S3, Xiao Lie's S4, Yuan's S5) |
 
 ## Current state
 
-Mirrors `python3 tools/state.py --current` (Chapter 09 footer).
+Mirrors `python3 tools/state.py --current` (Chapter 10 footer).
 
-- Yuan realm: True Profound 4, steady (O057); True 5 on night 4 (O055)
+- Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through on the paired cycle after the fifty-four
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; not drawn: the Sword Intent on his finger stopped a hand's width from Xiao Ba when the ice came down)
+- Sword Souls: 3 (held; not drawn)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
-- Qingyue realm: True Profound 10, hidden (S-07); 36 of 54 entrances open, 18 remain for night 4 (O019, O055); her discipleship now known to the whole city; Chu Yueli has felt the thirty-six (O067); she leaves with her master on day 5 and goes into seclusion (O066)
-- Location: the Fifth Elder's courtyard at sunset on day 4; Xiao Lie and Lingxi at home, the case closed (D16); Xiao Che in the city
-- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the meridians of the right arm burst, his Nascent Profound cultivation scattered (crippled, O058), two front teeth out · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: frozen (alive, shaking)
+- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (Heavenly God's Spiritual Veins, O055, D08), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)
+- Location: the Fifth Elder's courtyard at dawn on day 5; Xiao Lie and Lingxi at home; Xiao Che out of the clan again, to meet Xiao Lie at Xiao Ying's grave this morning
+- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); a shallow stab below the navel; tongue cut; tendons of the left hand and behind both knees severed (O069) · Xiao Yunhai: coughed blood and collapsed (alive) · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawing
 
 ## Open threads (pointer)
 
@@ -53,7 +54,7 @@ Mirrors `python3 tools/state.py --current` (Chapter 09 footer).
 
 ## Acceptance
 
-Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapter 02 was revised in W-93 (one line, canon copy) and awaits re-acceptance. Chapters 03–09 are drafts. Uploading is not acceptance.
+Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapter 02 was revised in W-93 (one line, canon copy) and awaits re-acceptance. Chapters 03–10 are drafts. Uploading is not acceptance.
 
 ## Reseal
 

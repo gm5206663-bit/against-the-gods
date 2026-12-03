@@ -20,6 +20,8 @@
 | His weapons on day 4 are the ones without the Villa in them: Xiao Che's birth (overheard at Xiao Ying's grave, Chapter 07) and the Powder frame on Lingxi, both through clan law | pressure flows to the unbacked (POWER_MAP §3b) | CANON (Ch.30, Ch.32) + USER (W-84) |
 | **Crippled on day 3 (Chapter 07):** Yuan takes off his right hand at the clan gate and bursts the arm's meridians, so his Nascent cultivation scatters. He meets the Sect with an empty sleeve, binds himself to Kuangyun, and kowtows with one hand. Everything after (Ch.30 reveal, Ch.31 argument, Ch.32–33 frame) is a cripple's scheme; canon's Ch.34 dantian stab has lost its target (B-28) | he reached for Qingyue's wrist (canon Ch.16); Yuan learns it on day 3 | USER (O058, W-77) |
 
+**Night 4 (Chapter 10, O069):** goes with Kuangyun only as his one-handed attendant; in the Guest Hall boasts of the porridge and plans Che's road and Lingxi in a year; Che stabs him under the navel (nothing left to break), then, alone, cuts out his tongue and the tendons of his left hand and both legs. Mute, unable to write or walk; the Sect will not take him. WORKING (O069)
+
 ## 3 · What they know
 
 | | Knows | Does not know |

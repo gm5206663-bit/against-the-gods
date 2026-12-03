@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 09 (drafted 2026-12-03, W-95; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 10 (drafted 2026-12-03, W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -59,6 +59,15 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - Chapter 07 re-checked against every card (L52, `tools/ensemble_brief.py`): Lingxi's theft scene made fierce rather than tearful (XIAO_LINGXI voice); Lingxi's scolding at breakfast added; Qingyue signals her master herself before Yuan asks (XIA_QINGYUE wants/fears); Che speaks once to Qingyue on the way to the gate (B-11); Xiao Gu named at the stump (Chapter 06 wire paid); Xia Hongyi placed (absent since the wedding; day 3, the bride's return to the Xia house, W-85); Yuan's Space affinity (O033) shown in the cut and in knowing where the palm behind him was.
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
+
+## Holds and payments — Chapter 10 (draft, 2026-12-03)
+
+- **Paid:** D16's re-placement (the visit, the history and the vow in the Fifth Elder's courtyard, B-30); D15's re-cause of Ch.33–34 (O069: Yulong as Kuangyun's attendant, the porridge boast, the plot on Che's road; the first stab breaks nothing left); D09 (True 5 at first light, O055); D08 (all 54 and the purification, O068).
+- **New:** O068 (WORKING, OPEN-18): Chu Yueli's choice on night 4 reconciles O061 and O055. O069 (WORKING, OPEN-18). B-34: the clan suspects the Fifth Elder's house.
+- **Kept as canon:** the abandoned house; the pill; the Guest Hall; the dagger, the window, Xiao Yang; the stab under the navel; Xiao Gu; Xiao Li's insider; the fires; the debt; the blood on the wall; the old room, the clothes and the savings; the embrace; the surname Yun, the exchange, Xiao Ying's death, the Heavenly Profound Treasure, the pendant; the vow of three years (re-made).
+- **Removed:** the gorge; Chu Yueli's promised protection and "a good wife who kept the certificate" (D04, D14); canon's eyes, ears and groin (their cause is gone, O069); the narrator's warning (carried as Che's resolve).
+- **Adaptation material:** manhua ch.24 pp.9–14, ch.25–26, ch.27 pp.4–7 viewed; donghua ep.4 19:09–20:24. Adopted: "that day will never come", "not deep", the door closing on its own, "I left them a big gift", "I'm not blind".
+- **HOLD E06, Xiao Sect (Kuangyun):** loses his attendant; the plan for Che's road; leaves on day 5 with Chengzhi (Ch.37, Chapter 11).
 
 ## Holds and payments — Chapter 09 (draft, 2026-12-03; rewritten W-96)
 

@@ -4,6 +4,20 @@
 
 ---
 
+## 75th pass · W-97 · 2026-12-03 · Chapter 10 drafted (canon Ch.33–36 and night 4)
+
+The author: "Next chapter". I asked two questions (O061's fourteen-a-night limit against O055's last eighteen on night 4; whether Chu Yueli watches night 4). He skipped them and said "Try again". Under OPEN-18 I decided, labelled both decisions WORKING, and flag them in the reply.
+
+Read first: Ch.33–36 in full in English; manhua ch.24 pp.9–14, ch.25–26 and ch.27 pp.4–7 viewed page by page (51 pages, notes in `Sara/study/manhua/VIEWED_CH24-27.md`, private); donghua ep.4 19:09–20:24. BUTTERFLY_EFFECTS read: B-17, B-20, B-28, B-30 and B-32 were owed to Chapter 10. The ARC_01 rows for Ch.33–34 and Ch.35–36 were rewritten beat by beat, and `canon/SCENE_COVERAGE_010.md` was filled before drafting (L56).
+
+**Decisions (WORKING, OPEN-18, revisable):** **O068**: Yuan stops at the fourteenth (O061 holds). Chu Yueli, on the roof since the bell, comes in at the window and carries her disciple's current through its turn with her own art, so the last four open before dawn (O055 holds). She watches the purification, and Yuan reaches True 5 at first light. This also pays B-32. **O069**: Ch.33–35 re-caused around a Yulong who is already crippled. He goes with Kuangyun as his one-handed attendant, boasts of the porridge, and plans Che's road and Lingxi in a year. Che's first stab breaks nothing that was left. Under the fires Che takes the tongue and the tendons. Canon's eyes, ears and groin are not carried, because their cause (the gorge) is gone.
+
+**Chapter 10, "The Name Yun"** (about 5.5k words). S1–S2 are Che's: the pill, the Guest Hall, the window, the debt, and the blood on the wall. S3 is Che's: the old room he shared with Yuan, and Lingxi's word, alone (B-17). S4 is Xiao Lie's: "I'm old, not blind", the name Yun, the exchange, "two sons of other men's houses", and the vow re-made for a family at home. Canon's narrator warning (beat 200) is carried as Che's resolve. S5 is Yuan's: he feels Che through the wall and cannot lift the thread, then the fourteenth, Chu Yueli at the window, the fifty-four, True 5, and her alibi. New ripple **B-34**: the clan suspects the Fifth Elder's house; owed to Chapter 11.
+
+**Mistakes:** (1) The first draft was 6.2k words with 2.6 similes per thousand (FAIL), and its two `---` breaks made seven panel units against five declared (FAIL). I cut and fixed both before close. (2) My first O068 and O069 rows cited no OPEN number (label_gate FAIL); they now cite OPEN-18. (3) Coverage beat 224 first cited only a B-row; it now cites D16. (4) TALENT.md's tier line and CHARACTER_STATS still read True 4 after the breakthrough (coherence FAIL); fixed.
+
+Records: facts O068, O069; ARC_01 (Ch.33–34, Ch.35–36); SCENE_COVERAGE_010 and its CANON.md row; BUTTERFLY_EFFECTS (SYNC → Chapter 10, B-13, B-14, B-17, B-20, B-28, B-30, B-32, new B-34); STATUS (ledger row 10, current state), STORY §4, WORLD_STATE, TIMELINE T12, RELATIONSHIPS, ADAPTATION_LOG (Chapter 10 holds); KNOWLEDGE S-04, S-10; XIAO_CHE, XIAO_LIE, XIAO_LINGXI, XIAO_YULONG, CHU_YUELI; MARRIAGE §4; TALENT §9; CHARACTER_STATS; README; AUTHOR_WORDS. run_all: 0 FAIL.
+
 ## 74th pass · W-96 · 2026-12-03 · butterfly effects: Chapter 09 rewritten, the ledger enforced
 
 The author: "This is very serious problem, butterfly effects not carried." He was right. Audit: `Sara/drafts/AUDIT_W96_BUTTERFLIES.md`. Chapter 09 (W-95) had kept canon's fifteen years in Reflection Gorge over a house whose backing had changed. By then that house had the Villa Master's disciple, a Villa elder due the next morning, a Frozen Cloud granddaughter-in-law who had just knelt for Lingxi, the Xia house beside it, and Che's unanswered questions in front of the city. Chu Yueli, at Sky Profound and standing beside a disciple with thirty-six entrances open, noticed nothing until "tomorrow". Behind this, `foundation/BUTTERFLY_EFFECTS.md` had not been read or updated since W-90, and no gate read it.
