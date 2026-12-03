@@ -65,7 +65,7 @@ The groom's mouth fell open. He snatched his hand away from his ribs, and for th
 
 Yuan stared at his younger brother.
 
-*Since when could Che read a man's liver from the whites of his eyes?* He set this question beside the other one, that strange calm he had seen on Che's face at the mule this morning, and rode on with a frown in his heart.
+*Since when could Che read a man's liver from the whites of his eyes?* He set this question beside the other one, that strange calm he had seen on Che's face at the mule this morning, and rode on, frowning to himself.
 
 When the procession reached the Stone Bridge, the crashing gongs startled a carter's beast on the bank.
 
@@ -91,7 +91,7 @@ Its four legs locked rigid and its eyes rolled until only the whites showed, for
 
 The whole street had fallen completely silent.
 
-Then someone on a rooftop cheered, and in an instant the entire canal bank took up the cry.
+Then someone on a rooftop cheered, and in an instant everyone along the canal bank took up the cry.
 
 Yuan drew the dragon might back into his blood. On the bank, quite a few people were rubbing their arms, flushed from the sudden heat, and some were looking at him with something closer to fear than admiration. Yuan did not mind in the slightest. He stood up in the stirrups and looked slowly along the bank.
 
@@ -253,7 +253,7 @@ The girl beside her tittered.
 
 Yuan glanced down as he passed and gave her a pleasant smile. "In any city, Miss Situ. Thank you for coming to see it."
 
-Situ Xuan's fixed smile cracked.
+Situ Xuan's smile disappeared.
 
 The master of ceremonies, the logistics steward Xiao De, began to read out the long list of honoured guests, and Yuan stopped listening.
 
@@ -343,7 +343,7 @@ By custom, it was the groom who lifted off the coronet.
 
 He lifted the heavy coronet with both hands, careful of the pins, and set it on the table beneath Hengliu. Then he looked down.
 
-Her eyes were clear and deep. Beneath the red lamps her skin was as white as fresh snow, and her fine, high nose carried a pride she had been born with.
+Her eyes were clear and deep. Beneath the red lamps her skin was as white as fresh snow, and her fine, high nose gave her face a natural pride.
 
 This girl was his wife.
 

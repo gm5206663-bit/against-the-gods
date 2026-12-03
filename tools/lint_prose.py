@@ -52,6 +52,12 @@ Profound terms 1.6–9.5 per 1000 words)
                and listed image metaphors, in narration — FAIL on a draft, WARN on an accepted
                chapter. Canon Ch.4–36 on disk: 0 hits. W-100: the line-by-line read found these
                inside long sentences, where CLARITY's length count cannot see them.
+  SHORTHAND    compressed, metonymic shorthand that stands for a person, an event or a
+               fact instead of saying it ("a fairy's word on the Clan Master's ear", "the
+               eagles" for Xiao Ba and Xiao Jiu, "the porridge debt is yours to collect",
+               "the silence was the answer", "the Sect's hands", "the city's heads"), in
+               narration AND speech — FAIL on a draft, WARN on an accepted chapter. Canon
+               Ch.1–38 on disk: 0 hits. W-104: "clear clean, readable and understandable".
 NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
@@ -134,6 +140,34 @@ def figure_hits(prose):
         for kind, rx in FIGURE:
             for m in rx.finditer(narr):
                 hits.append((kind, narr[max(0, m.start() - 30):m.end() + 30].strip()))
+    return hits
+
+
+# SHORTHAND (W-104): compressed or metonymic shorthand, in speech as well as narration.
+# Each pattern is a shape the W-104 read corrected. Calibrated: canon Ch.1-38 on disk, 0 hits.
+SHORTHAND = [
+    ("word on an ear", re.compile(r"\b\w+'s word (?:on|in) (?:the |his |her |their )?(?:[\w ]+?'s )?ears?\b", re.I)),
+    ("eagle as a nickname", re.compile(r"\b(?:the|an?|one of the|second|two|other) (?:second |two |other )?eagles?\b(?![-]| (?:mark|seal|embroider|pattern))", re.I)),
+    ("eagle as a nickname", re.compile(r"\beagle's (?:path|road|way|brother)\b", re.I)),
+    ("debt collected", re.compile(r"\bcollect(?:s|ed|ing)? (?:the |that |this )?porridge debt\b|\bdebt (?:is |was )?(?:still )?(?:\w+ )?to collect\b", re.I)),
+    ("smile as a thing", re.compile(r"\b(?:smile|grin) (?:did not move|stayed exactly where|was perfectly in place|held)\b|\bface held its smile\b", re.I)),
+    ("silence as answer", re.compile(r"\bsilence (?:itself )?(?:was the answer|answer(?:s|ed)?\b)|\banswer enough\b", re.I)),
+    ("hands for people", re.compile(r"\bSect's hands\b|\bhands? (?:do|does|did|can|cannot|can't) (?:not )?go (?:through|round)\b", re.I)),
+    ("place for people", re.compile(r"(?<!\bon )(?<!\bat )\bthe (?:balcony|table|stable|gate) (?:shrieked|laughed|gasped|went quiet)\b|\bthe city's heads\b", re.I)),
+    ("abstract exchange", re.compile(r"\bcirculations answer each other\b|\bwhose silver\b|\bwas not my bowl\b|\bit wasn't my bowl\b", re.I)),
+]
+
+
+def shorthand_hits(prose):
+    """W-104 / WRITING §8.2: shorthand that stands for a person, an event or a fact."""
+    hits = []
+    for para in prose.split("\n"):
+        para = para.strip()
+        if not para or para.startswith(("#", "|", ">", "<!--")):
+            continue
+        for kind, rx in SHORTHAND:
+            for m in rx.finditer(para):
+                hits.append((kind, para[max(0, m.start() - 30):m.end() + 30].strip()))
     return hits
 
 
@@ -270,6 +304,13 @@ def run():
             eg = "; ".join(f"{k}: '{t}'" for k, t in fg[:6])
             msg = (f"{tag} FIGURE: {len(fg)} figurative line(s) (canon Ch.4-36: 0) — say plainly who feels or does what "
                    f"(W-98, W-100, WRITING §8.2), e.g. {eg}")
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # SHORTHAND (W-104): metonymic shorthand in speech or narration; canon Ch.1-38 has none
+        sh = shorthand_hits(p)
+        if sh:
+            eg = "; ".join(f"{k}: '{t}'" for k, t in sh[:6])
+            msg = (f"{tag} SHORTHAND: {len(sh)} compressed line(s) (canon: 0) — say plainly what happened and who did it "
+                   f"(W-104, WRITING §8.2), e.g. {eg}")
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):

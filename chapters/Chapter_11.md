@@ -34,9 +34,9 @@ Xiao Lie came and stood beside him, and for a long time the old man only looked 
 
 "Why didn't she come, Grandfather?"
 
-"The Clan Master put his two men back at our gate as soon as the bell stopped. One old man walking to his son's grave on the morning after a night like that is nothing worth following. An old man with his daughter would be followed all the way here." Xiao Lie's voice was dry. "She told me to tell you one thing. She said, 'Tell him he promised.'"
+"The Clan Master put his two men back at our gate as soon as the bell stopped. They let an old man go to his son's grave alone. If Xi'er came with me, they would follow us all the way here." Xiao Lie's voice was dry. "She told me to tell you one thing. She said, 'Tell him he promised.'"
 
-Xiao Che's throat tightened. He lowered his head and smiled, and the smile was not steady. "I remember."
+Xiao Che's throat tightened. He lowered his head and smiled, but his lips were trembling. "I remember."
 
 He turned on his knees to face his grandfather, and he kowtowed until his forehead touched the wet earth.
 
@@ -52,7 +52,7 @@ Xiao Che looked down at the tablet. Grandfather's hand was still closed around h
 
 Xiao Lie's mouth tightened. For a moment the pressure of a tenth-level Spirit Profound aura spread out around him, and the grass on the graves near them bent flat. Then he drew it back in.
 
-"That young master of theirs…" He let out a long breath. "Go on the small roads, then. And don't stop at an inn until you are three days from here."
+"That young master of theirs…" He let out a long breath. "Go on the small roads, then. And don't stop at an inn until you are three days' journey from here."
 
 "I know." Xiao Che hesitated. "Grandfather… tell Brother that I saw the light in his window last night. Tell him to go to his Villa and not to worry about me. I'm the one who will come home first."
 
@@ -60,7 +60,7 @@ The corner of Xiao Lie's mouth moved. "He'll argue with that."
 
 "Let him argue with it after he has lost."
 
-Xiao Lie laughed once, a short, rough sound, and laid his hand on the boy's shoulder and held it there. Then he turned and walked back down the path toward the clan's wall, slowly, without looking back. Xiao Che understood, because he could not bring himself to watch him go either.
+Xiao Lie laughed once, a short, rough sound, and laid his hand on the boy's shoulder and held it there. Then he turned and walked back down the path toward the clan's wall, slowly, without looking back. Xiao Che understood why. He could not have watched his grandfather walk away either.
 
 When the footsteps had faded, Xiao Che knelt in front of the grave again and kowtowed three times.
 
@@ -94,7 +94,7 @@ At the twentieth entrance her eyes narrowed. At the thirty-sixth her breathing c
 
 "Master?" Qingyue said.
 
-Chu Yueli kept silent. She sent her Profound Energy around the full circulation a second time, faster, and then a third time. Her hands had begun to tremble. Yuan had seen this woman freeze a Xiao Sect eagle with one stroke and stand in the air above a whole clan without a change in her face, and now her face was pale, and her eyes were wide.
+Chu Yueli kept silent. She sent her Profound Energy around the full circulation a second time, faster, and then a third time. Her hands had begun to tremble. Yuan had seen this woman freeze Xiao Ba with one stroke and stand in the air above a whole clan without a change in her face, and now her face was pale, and her eyes were wide.
 
 "They have not closed," she said at last, very low. "I thought… after a night, some of them would close again, as the entrances opened by the Profound Opening Powder close. None of them has closed. And the twenty-one you were born with…" She looked at Yuan for the first time. "They are cleaner than the day I found you, Qingyue. There is not one obstruction anywhere. Not one."
 
@@ -124,7 +124,7 @@ Chu Yueli released her shoulders and turned around to face Yuan. As a disciple's
 
 "I opened my wife's Profound Entrances, Senior."
 
-"You made a legend in one body in four nights, with a roll of silver needles." Chu Yueli's voice was cold again, but it cost her an effort. "If any sect in this empire learns that a boy of sixteen can open all fifty-four Profound Entrances in another person, they will want you. They will try to take you, at any price. And the ones who cannot take you will try to kill you, so that no one else can have you."
+"In four nights, with a roll of silver needles, you have given her something that until now existed only in legends." Chu Yueli's voice was cold again, but it cost her an effort. "If any sect in this empire learns that a boy of sixteen can open all fifty-four Profound Entrances in another person, they will want you. They will try to take you, at any price. And the ones who cannot take you will try to kill you, so that no one else can have you."
 
 "I know, Senior."
 
@@ -136,7 +136,7 @@ Chu Yueli looked at him for a long moment. Yuan guessed that she was thinking of
 
 "Can you do it for someone else?"
 
-"Not for just anyone, Senior." Yuan did not hesitate. "I learned her body over four nights, and my own Profound Energy had to learn her cold first. I don't know a stranger's body, and I won't learn one for anyone who asks."
+"Not for just anyone, Senior." Yuan did not hesitate. "It took me four nights to come to know her meridians, and my own Profound Energy had to adapt to her cold first. I don't know anyone else's meridians, and I won't study them for anyone who asks."
 
 "Master." Qingyue had stood up. "I ask you to keep his name."
 
@@ -156,7 +156,7 @@ Chu Yueli looked at him without any expression. Qingyue lowered her head, and Yu
 
 "I will work hard, Master," Qingyue said. "I will not disappoint you."
 
-Yuan had been thinking while they talked. Last night this woman had come in at the window and carried Qingyue's current through its turn when his own limit stopped him. Without her, the last four entrances would still be shut. And today, when the Clan Master came looking for someone to blame for his son, she was the only one whose word about that room nobody could refuse.
+Yuan had been thinking while they talked. Last night this woman had come in at the window and carried Qingyue's current through its turn when his own limit stopped him. Without her, the last four entrances would still be shut. And today, when the Clan Master came looking for someone to blame for his son, she was the only person who could tell him where Yuan had been last night, and he would have to believe her.
 
 "Senior," he said. "I owe you for last night."
 
@@ -172,7 +172,7 @@ For a moment Chu Yueli said nothing.
 
 She sat down beside Yuan on the edge of the bed and held out both her hands to him, palms up.
 
-Yuan understood her at once. Since the wedding night they had practised the paired circulation whenever they could, and each time it had grown a little easier. But since dawn it had changed completely. When the last of her entrances opened and he broke through to the fifth level, her Profound Energy no longer met any resistance in him. It passed out of her fifty-four Profound Entrances and into his fifty-four without losing anything on the way, his meridians carried it as easily as his own, and its cold no longer fought his blood. He had felt the two circulations begin to answer each other, his fire turning a little cooler wherever her energy passed and her ice a little warmer, and he had not yet had time to tell her. She had felt it too.
+Yuan understood her at once. Since the wedding night they had practised the paired circulation whenever they could, and each time it had grown a little easier. But since dawn it had changed completely. When the last of her entrances opened and he broke through to the fifth level, her Profound Energy no longer met any resistance in him. It passed out of her fifty-four Profound Entrances and into his fifty-four without losing anything on the way, his meridians carried it as easily as his own, and the cold of her energy no longer clashed with the heat of his Scarlet Flame bloodline. He had felt the two circulations begin to move together, his fire turning a little cooler wherever her energy passed and her ice a little warmer, and he had not yet had time to tell her. She had felt it too.
 
 "It will be her Frozen Cloud Profound Energy, Senior, and it will keep its own nature inside me," Yuan said. "I only guide it, and set the needles. When it reaches your seal, it is your own art that touches you, not my fire."
 
@@ -182,7 +182,7 @@ Chu Yueli looked at her disciple's hands for a long moment.
 
 Yuan unrolled his mother's silver needles on the table. He took Qingyue's left hand in his right, and she sent her Profound Energy into his palm. It ran up his arm, through his chest and down his left arm, and he could feel it the whole way, cold and clean, keeping its own nature as he had promised. He set two fingers of his left hand on Chu Yueli's wrist and let a single thread of it into her meridians to look.
 
-The cold inside her was far deeper than Qingyue's. Her Profound Energy was so dense and so strong that his thread was almost nothing beside it, and he went very slowly, one meridian at a time, until he could see the whole of her body's map. Nineteen of her fifty-four Profound Entrances were open. The other thirty-five were sealed. And around six of the sealed entrances below her dantian, the meridians themselves had narrowed. Old cold had settled in them, so thick that her own circulation passed through those meridians more slowly than through any others.
+The cold inside her was far deeper than Qingyue's. Her Profound Energy was so dense and so strong that his thread was very small compared with it, and he went very slowly, one meridian at a time, until he knew where every one of her Profound Entrances lay. Nineteen of her fifty-four Profound Entrances were open. The other thirty-five were sealed. And around six of the sealed entrances below her dantian, the meridians themselves had narrowed. Old cold had settled in them, so thick that her own circulation passed through those meridians more slowly than through any others.
 
 "Senior. The meridians around your lower entrances are blocked by old cold."
 
@@ -236,7 +236,7 @@ Lingxi, by the pagoda tree with a basket of washing, dropped it and moved behind
 
 "You expelled him yourself yesterday morning, Clan Master," Xiao Lie said. He stayed seated at the stone table. "Where an expelled man goes is no longer the clan's business, or mine."
 
-"Last night someone came into the clan, cut out my son's tongue and cut his tendons, and wrote on the wall in his blood." Xiao Yunhai's hands were shaking. "Someone who knew our walls and our courtyards. Someone whose house has already taken Yulong's hand once." His eyes went past Xiao Lie to the chamber door. "Either it was your trash grandson, or it was your other grandson. Bring them both out."
+"Last night someone came into the clan, cut out my son's tongue and cut his tendons, and wrote on the wall in his blood." Xiao Yunhai's hands were shaking. "Someone who knew our walls and our courtyards. Someone from your house, because your grandson has already cut off Yulong's hand once." His eyes went past Xiao Lie to the chamber door. "Either it was your trash grandson, or it was your other grandson. Bring them both out."
 
 The chamber door opened before Xiao Lie could answer, and Yuan came out into the courtyard with Qingyue a step behind him.
 
@@ -280,7 +280,7 @@ Ling Wugou took the token, looked at it, and then, to Xiao Lie's surprise, held 
 
 Xiao Yunhai's lips were trembling. "My son… last night…"
 
-"Fairy Chu has answered for last night." Ling Wugou did not raise his voice at all. "Does the Clan Master doubt her word?"
+"Fairy Chu has already told you where he was last night." Ling Wugou did not raise his voice at all. "Does the Clan Master doubt her word?"
 
 Nobody in the courtyard spoke. Xiao Yunhai was half mad with grief, but he would not call a Frozen Cloud fairy of the Sky Profound Realm a liar to her face, in front of a Villa elder whose realm no one there could even feel.
 
@@ -310,7 +310,7 @@ Yuan was silent for a moment. Then he laughed under his breath. "Then I will hav
 
 Yuan knelt down on both knees in front of the stone table and kowtowed to him three times, the way his brother had done at the grave that morning. Xiao Lie did not stop him. When the boy raised his head, the old man reached out and put his hand on top of it, the way he had done when Yuan was four years old and had just come into this courtyard holding the roll of needles that were all he had left of his mother.
 
-"Go, Yuan'er. Grow strong, and stay alive. That is all I want from either of you." Xiao Lie took his hand away. "Your Little Aunt and I have a Villa token on this table and a fairy's word on the Clan Master's ear. No one will touch this courtyard."
+"Go, Yuan'er. Grow strong, and stay alive. That is all I want from either of you." Xiao Lie took his hand away. "Your Little Aunt and I have the Villa's token on this table, and the Clan Master has heard Fairy Chu speak for this house with his own ears. No one will dare to touch this courtyard."
 
 Yuan stood up. Lingxi threw her arms around him and held on, and for once Yuan held her quietly, without teasing her, until she let go.
 
@@ -324,9 +324,9 @@ Dongling was waiting at the gate with the small bundle Qingyue had packed, and h
 
 In the afternoon, the nobles of Floating Cloud City gathered at the city's western gate to see off the Xiao Sect.
 
-Qingyue stood at the edge of the crowd beside her master. The Sect Master had forbidden them to use flying profound beasts on this journey so that his son would learn something on the road, and so the four of them sat on horses: Xiao Kuangyun in front, Xiao Moshan beside him, and the two eagles, Xiao Ba and Xiao Jiu, behind. A fifth horse waited behind the eagles, and Xiao Chengzhi sat on it with his back very straight.
+Qingyue stood at the edge of the crowd beside her master. The Sect Master had forbidden them to use flying profound beasts on this journey so that his son would learn something on the road, and so the four of them sat on horses: Xiao Kuangyun in front, Xiao Moshan beside him, and the two black-clothed men, Xiao Ba and Xiao Jiu, behind. A fifth horse waited behind them, and Xiao Chengzhi sat on it with his back very straight.
 
-Since the assembly the Sect's eyes had been on Chengzhi, and this morning Kuangyun had sent for him. Xiao Yulong could no longer speak or walk, and he had been left behind on his bed. The Third Elder Xiao Ze stood at the front of the clan's ranks, and his face was so full of pride that it was hard for him to keep it in order. A few paces away, Xiao Yunhai stood with Xiao Li and watched another man's grandson ride away in the place that should have been his son's, and his face was grey.
+Since the assembly Kuangyun had been watching Chengzhi, and this morning he had sent for him. Xiao Yulong could no longer speak or walk, and he had been left behind on his bed. The Third Elder Xiao Ze stood at the front of the clan's ranks, and he was so proud that he could hardly keep his face composed. A few paces away, Xiao Yunhai stood with Xiao Li and watched Xiao Ze's grandson ride away to the Xiao Sect in the place that should have gone to his own son. His face was grey.
 
 At the tenth level of the True Profound Realm, Qingyue could hear clearly across twenty paces.
 
@@ -344,7 +344,7 @@ The horses moved off through the gate. The nobles bowed, and the Xiao Clan's Eld
 
 When the dust had settled, Qingyue went to her father and her brother.
 
-Xia Hongyi had brought two profound horses, saddled and loaded, and he had been holding their reins himself for an hour so that no servant would see his face. He bowed to Chu Yueli. "Fairy Chu, the horses are ready for the journey. If Qingyue is to…"
+Xia Hongyi had brought two profound horses, saddled and loaded, and he had been holding their reins himself for an hour, so that no servant would see how he felt. He bowed to Chu Yueli. "Fairy Chu, the horses are ready for the journey. If Qingyue is to…"
 
 "There is no need," Chu Yueli said to him. "Profound horses are too slow. I will take her with the Profound Floating Technique."
 
@@ -362,7 +362,7 @@ Xia Hongyi looked at the horses, and then at his daughter, and he could not say 
 
 He put her down, and then he turned and threw his arms around Yuan as well. "Brother-in-law! You have to look after my sister!"
 
-"Your sister is going north-west and I'm going west, Yuanba," Yuan said, half laughing, with his feet off the ground. "But I'll do it from as close as I can."
+"Your sister is going north-west and I'm going west, Yuanba," Yuan said, half laughing, with his feet off the ground. "But I'll look after her as well as I can from the Villa."
 
 Qingyue looked at her younger brother and her father one more time. Then she turned and went back to her master's side, and she did not let her face show anything at all.
 
@@ -404,7 +404,7 @@ They flew on for another hour, until the plain gave way to low hills. In front o
 
 Chu Yueli slowed and came down on the top of a bare hill above the fork, and Ling Wugou set Yuan down a few paces from her. The wind was cold up here. Chu Yueli let go of Qingyue's hand.
 
-"You have as long as it takes to say it, Jiang Yuan," she said.
+"Say what you need to say, Jiang Yuan," she said.
 
 Yuan walked to his wife and stood in front of her. Ling Wugou turned and looked at the western mountains. Chu Yueli kept watching them in silence.
 
@@ -418,7 +418,7 @@ Yuan walked to his wife and stood in front of her. Ling Wugou turned and looked 
 
 "Then I will wait outside the gate, Senior, until she comes out."
 
-Qingyue looked up at him. Her face showed nothing, the way it showed nothing to the city, but she put her right hand into his, and held it. Her hand was warm. On their wedding night her hands had been ice-cold; since the third day they had been warm, because of his mother's needles. He closed his fingers around it and said nothing more. Everything else he had to say to her, he had already said behind a shut door.
+Qingyue looked up at him. Her face showed nothing, as it never did in front of other people, but she put her right hand into his, and held it. Her hand was warm. On their wedding night her hands had been ice-cold; since the third day they had been warm, because of the treatment he had given her with his mother's needles. He closed his fingers around it and said nothing more. He had already said everything else to her in private, in their own room.
 
 After a few breaths she drew her hand back.
 
@@ -428,7 +428,7 @@ After a few breaths she drew her hand back.
 
 Chu Yueli took her disciple's hand again, and the cold wind rose. In an instant the two of them were rising into the sky, and then they were two white trails, growing smaller as they flew toward the north-west.
 
-Yuan stood on the hilltop and watched until he could not see them anymore. Just before they disappeared, a cold voice sounded in his ear alone, the way it had once over his tea in the Fifth Elder's courtyard.
+Yuan stood on the hilltop and watched until he could not see them anymore. Just before they disappeared, a cold voice sounded in his ear alone, as it had on his second morning as a husband, when she froze the tea in his hand.
 
 *"Her heartbeat has become uneven. She tells me she is only a little homesick."* There was a pause. *"When she reaches the Sky Profound Realm, distance will be a small matter for her. See that you reach it as well, Jiang Yuan."*
 
@@ -436,7 +436,7 @@ Yuan bowed toward the north-west sky.
 
 "We go," Ling Wugou said behind him.
 
-Yuan turned around once, toward the east, where Floating Cloud City lay beyond the hills. Last night there had been two grandsons in the Fifth Elder's courtyard. Tonight there would be none, only an old man and a girl and a jade token on a stone table. *Wait for us, Grandfather. Wait for us, Little Aunt.*
+Yuan turned around once, toward the east, where Floating Cloud City lay beyond the hills. Last night there had been two grandsons in the Fifth Elder's courtyard. Tonight there would be only Grandfather and Little Aunt, with the Villa's jade token on the stone table. *Wait for us, Grandfather. Wait for us, Little Aunt.*
 
 Then he turned west, and Ling Wugou took him by the shoulder, and they rose into the sky toward the mountains of the Villa.
 
@@ -449,7 +449,7 @@ Then he turned west, and Ling Wugou took him by the shoulder, and they rose into
 - Hengliu: on his back (O052)
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (19 before; six opened by Yuan on the morning of day 5 with Qingyue's Profound Energy, and the blocked meridians to them cleared, O072); her current settled on the roof within the hour
-- Paired circulation: changed at dawn on day 5, after her fifty-four opened: her Profound Energy passes into him with no loss and keeps its nature in him; the two circulations answer each other (O051, O072); not yet named or tested further
+- Paired circulation: changed at dawn on day 5, after her fifty-four opened: her Profound Energy passes into him with no loss and keeps its nature in him; the two circulations move together (O051, O072); not yet named or tested further
 - Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified: Chu Yueli examined all fifty-four on the morning of day 5 and named them the Heavenly God's Spiritual Veins (O070); flying north-west with her master to the Frozen Cloud Immortal Palace and seclusion (O066); Spirit 1 after she leaves (O055)
 - Location: the hilltop above the fork, in the afternoon of day 5; Yuan flying west with Ling Wugou toward the Villa; Qingyue flying north-west with Chu Yueli; Xiao Lie and Lingxi at home, with the Villa's white-jade token on the stone table; Yun Che gone from the city at first light by the small roads, toward New Moon City and Sikong Han; the Xiao Sect riding home with Xiao Chengzhi
 - Wounds: Yuan: frost scars on both forearms (knitting); arms chilled to the elbows from carrying her energy (passing) · Qingyue: palms scalded (healing); her Profound Energy nearly spent on the morning of day 5 (recovering) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); tongue cut; tendons of the left hand and behind both knees severed (O069); left behind on his bed · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawed
@@ -481,5 +481,5 @@ SPENT: Chu Yueli's examination of all fifty-four (Ch.37) · the name, the Heaven
 - S4 · focal: Xia Qingyue · source: Ch.37 (the Sect leaves with Chengzhi on horses; the farewell to father and brother; the horses refused) and Ch.38 (Yuanba to New Moon City); AU O071, B-29
 - S5 · focal: Jiang Yuan · source: Ch.38 (the flight north-west, Yuanba's veins, "a little homesick", distance at the Sky Profound Realm); AU O056, O071, O060
 SPECTATOR TEST: PASS — a boy kneels at the wrong father's grave at dawn and an old man presses a wooden tablet into his hand; "Tell him he promised"; "My name is Yun Che"; a fairy knocks; frost cracks across the window paper as two hands close on one wrist; "the Heavenly God's Spiritual Veins"; a grey Clan Master names two grandsons and a white robe answers from the roof; an ordinary-looking elder walks past him and bows to the old man at the stone table; a jade token is handed back; "We ride"; a giant lifts his sister off her feet; two masters fly into the sky; on a bare hilltop a warm hand is held for a few breaths; "See that you reach it as well, Jiang Yuan"
-PERSONALITY TEST: PASS — bold and playful ("This time she used the door"; "Then the Villa will have to work harder, Senior"; "Then I will wait outside the gate, Senior, until she comes out"); intelligent and fixed on his own ("I know how a sealed Profound Entrance is built, Senior." "I won't say more than that."; "I don't know a stranger's body, and I won't learn one for anyone who asks"; "I owe you for last night"); competitive with his brother ("Then I will have to come home earlier than him, Grandfather"); tender only behind a shut door (O060): in front of two Sky Profound masters he only holds her hand
+PERSONALITY TEST: PASS — bold and playful ("This time she used the door"; "Then the Villa will have to work harder, Senior"; "Then I will wait outside the gate, Senior, until she comes out"); intelligent and fixed on his own ("I know how a sealed Profound Entrance is built, Senior." "I won't say more than that."; "I don't know anyone else's meridians, and I won't study them for anyone who asks"; "I owe you for last night"); competitive with his brother ("Then I will have to come home earlier than him, Grandfather"); tender only behind a shut door (O060): in front of two Sky Profound masters he only holds her hand
 COST TEST: PASS — both grandsons leave the Fifth Elder's courtyard on the same day, and an old man and a girl are left in a clan whose Clan Master hates them; Lingxi could not give Che his bundle herself; Yuan's secret now reaches a sect head through Chu Yueli's report; six entrances cost Yuan frost to the elbows and nearly all of Qingyue's Profound Energy hours before her first flight, and make Frozen Cloud his debtor; Kuangyun's grudge and his "in a year" are alive; Qingyue leaves her father, her brother and her husband in one afternoon, and goes into seclusion

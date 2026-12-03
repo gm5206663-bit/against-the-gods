@@ -257,6 +257,8 @@ MUTATIONS = [
     ("clipped, elliptical draft prose (W-98)", "lint_prose", sub(CH, "Night came down", ('"Lan." Her eyes opened. "Tomorrow she looks." Four left. Then cold. Twelve. Thirteen. Gone. ' * 6) + "Night came down"), "CLARITY", True),
     ("figurative draft prose: personification (W-101)", "lint_prose", sub(CH, "Night came down", "The room waited, and the cold answered. Night came down"), "FIGURE", True),
     ("figurative draft prose: vague something (W-101)", "lint_prose", sub(CH, "Night came down", "Something moved in her cold eyes. Night came down"), "FIGURE", True),
+    ("compressed shorthand in speech (W-104)", "lint_prose", sub(CH, "Night came down", '"We have a fairy\'s word on the Clan Master\'s ear," he said. Night came down'), "SHORTHAND", True),
+    ("person called by an emblem (W-104)", "lint_prose", sub(CH, "Night came down", "The second eagle stepped off the stairs. Night came down"), "SHORTHAND", True),
     ("term registry missing (W-99)", "term_check", lambda d: (d / "foundation/TERMS.md").unlink(), "REGISTRY", True),
     ("variant name on the page (W-99)", "term_check", sub(CH, "Night came down", "Frost Stride flared. Night came down"), "VARIANT", True),
     ("held term before its chapter (W-99)", "term_check", sub(CH, "Night came down", "The Hidden Ice Vein woke. Night came down"), "HELD", True),

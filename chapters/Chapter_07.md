@@ -31,7 +31,7 @@ He was silent for a while.
 
 "Yancheng's boy stood in the Elders' hall this morning, and Xiao Bo threw his whole aura on him, and he didn't bend a hair. I felt it from my chair. Three swords of light at Xiao Bo's throat… he really is his father's son, and more." The corner of his mouth moved. "He'll leave soon. The Villa will take him, and this little clan can't hold a sword like that.
 
-"And Che'er… he fell on his brother's wedding morning, Ying'er. He went cold under my hands, cold all over, and for the time it takes to drink a cup of tea I thought I'd lost the last thing you left me. Then he opened his eyes and smiled and told me it was nothing." His hands tightened behind his back. "The doctor called it a faint. I've felt men die, and that was no faint. And since he woke, the boy looks at people and weighs them, and keeps things behind his teeth that he never kept before.
+"And Che'er… he fell on his brother's wedding morning, Ying'er. He went cold under my hands, cold all over, and for the time it takes to drink a cup of tea I thought I'd lost the last thing you left me. Then he opened his eyes and smiled and told me it was nothing." His hands tightened behind his back. "The doctor called it a faint. I've felt men die, and that was no faint. And since he woke, the boy looks at people and weighs them, and keeps things to himself that he never kept to himself before.
 
 "His profound veins are what they are. I used to hope I'd see him married one day, to some good girl who wouldn't mind… now I only want him alive. A mediocre life has no hatred and no struggle in it, and I can make my peace with that. He isn't your real child, Ying'er, I know that. But he's the one you and your wife gave your lives for, and the life of your own child, so whoever put that cold into him, I'll guard his peace for you with whatever I have left…"
 
@@ -87,7 +87,7 @@ Yuan's spoon stopped halfway to his mouth.
 
 "Which hand?"
 
-The courtyard had gone very quiet. Xiao Che had stopped eating. Yesterday, in the infirmary, he had watched a frightened boy's eyes go to the door as Xiao Yulong came through it, and since then he had known whose silver had paid for the powder in his bowl… and now he looked at his brother's face, and his own face changed.
+The courtyard had gone very quiet. Xiao Che had stopped eating. Yesterday, in the infirmary, he had watched a frightened boy's eyes go to the door as Xiao Yulong came through it, and since then he had known who had paid for the powder in his bowl… and now he looked at his brother's face, and his own face changed.
 
 "His right," Lingxi said slowly. "Little Yuan… why are you looking like that?"
 
@@ -101,7 +101,7 @@ Yuan set the spoon down in the bowl, carefully, so that it made no sound against
 
 He walked out of the courtyard and met her in the corridor, coming back from the kitchen with a second pot in both hands. She had changed out of red into a water-blue dress with a phoenix worked in silver thread along the hem, and a sapphire pin held up her hair, and for one breath he forgot everything and only looked at her.
 
-She looked at his face, and the colour of her own changed.
+She looked at his face, and her own face went pale.
 
 "Yuan…"
 
@@ -139,7 +139,7 @@ Yuan walked past him and stopped in front of Xiao Yulong.
 
 The whole front court heard him. Every Elder's head turned, and down at the end of the row, the Second Elder, with a bandage still wound about his throat, went rigid.
 
-Yulong's face held its smile, and only his eyes moved. "Brother Yuan, there's been some misunderstanding. I went to offer Lady Xia a few pointers, between clansmen…"
+Yulong kept smiling, and only his eyes moved. "Brother Yuan, there's been some misunderstanding. I went to offer Lady Xia a few pointers, between clansmen…"
 
 "Which hand was it?" Yuan asked. "Your right, I heard. Your right, then."
 
@@ -185,11 +185,11 @@ Yunhai's whole body shook. He looked at the boy in front of him, who had put thr
 
 He turned and walked back up the long gap between the disciples, and nobody in either row looked at his face as he passed… except his brother, who stood at the very end of it with his hands in his sleeves.
 
-Yuan stopped beside him. "Don't look at me like that. I only took what he reached with."
+Yuan stopped beside him. "Don't look at me like that. I only took the hand he reached for her with."
 
 "And the porridge?" Xiao Che asked, very low.
 
-"The porridge debt is still yours to collect." Yuan's eyes did not move from the road ahead. "I told the whole stable yard that it wasn't my bowl, so it isn't my debt."
+"Making them pay for the porridge is still yours to do." Yuan's eyes did not move from the road ahead. "I told the whole stable yard that it was my brother who ate it, so it's yours to settle."
 
 Che looked past him at the man kneeling in his own blood, and for a moment the cold look of a man who had already lived one whole life showed on his young face, then disappeared. "Brother," he said, and grinned, "you've left me the hardest part."
 
@@ -213,9 +213,9 @@ The Xiao Sect arrived at five, seven hours late, and by then Xiao Yulong had mad
 
 Chief Physician Xiao Gu, who only yesterday had pulled this same young master's robe open on a frost-rimmed palm, had sealed the stump and bound the arm, and when Yulong tried to circulate his Profound Strength, there was nothing there. Fourteen years of cultivation, which had made him the pride of the clan, had been lost in a single breath.
 
-His father had wanted to hide him. He had refused. He stood at the gate again with his arm bound in a sling of white silk, and his face was grey, and his smile was perfectly in place.
+His father had wanted to hide him. He had refused. He stood at the gate again with his arm bound in a sling of white silk, and his face was grey, and he was still smiling.
 
-Four people came walking up the road. In front was a young man of about twenty, in rich robes, with a sallow, ordinary face tipped back to look at the world down his nose. Behind him came an old man in black with a face as still as a corpse's, and two young men with silver eagles on their shoulders.
+Four people came walking up the road. In front was a young man of about twenty, in rich robes, with a sallow, ordinary face tipped back to look at the world down his nose. Behind him came an old man in black with a face as still as a corpse's, and two young men in black, with a silver eagle embroidered on each shoulder.
 
 "This one is the Xiao Sect's Xiao Kuangyun," the young man said, with half-closed eyes, when Xiao Yunhai had bowed himself nearly double.
 
@@ -225,9 +225,9 @@ Four people came walking up the road. In front was a young man of about twenty, 
 
 Yulong saw his father's face change. Xiao Yunhai could read Xiao Kuangyun's cultivation easily enough. From the old man, he could sense nothing at all… and a man at the Spirit Profound Realm sensed nothing only when the other was so far above him that he could not even measure the gap.
 
-At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day of the marriage, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood that the Xia Clan had not come to court the Xiao Sect. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to spar, asking after Xiao Che every time Yuan threw him down. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
+At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the two men in black took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day of the marriage, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood that the Xia Clan had not come to court the Xiao Sect. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to spar, asking after Xiao Che every time Yuan threw him down. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
 
-Then one of the eagles set a wooden box in Xiao Yunhai's trembling hands.
+Then one of the two men in black, whom Kuangyun called Xiao Ba, set a wooden box in Xiao Yunhai's trembling hands.
 
 "Profound Opening Powder," Kuangyun said. "It clears a profound vein and speeds cultivation for a good while. It also does very well at repairing profound veins damaged for any reason."
 
@@ -269,9 +269,9 @@ Kuangyun stood with his mouth open.
 
 "Young Master." Xiao Moshan's voice was flat, and it stopped him dead. "The Sect Master sent you here to learn. He warned you not to stain the Sect's name… above all, not by taking another man's wife. Never this man's. The Sect Master will not quarrel with Heavenly Sword Villa for a woman you saw across a yard." His dead eyes moved, once, to the white sling on Yulong's arm. "And you have just seen what it costs."
 
-Kuangyun's face worked, but he stood still.
+Kuangyun's face twisted, but he stood still.
 
-Yulong watched Kuangyun swallow his lust, and understood, with a chill in his heart, that the Xiao Sect would never lay a finger on Jiang Yuan, or on anything that carried his name. Then his eyes went past the Fifth Elder's gate, to the next courtyard.
+Yulong watched Kuangyun force down his desire, and understood, with a chill in his heart, that the Xiao Sect would never lay a finger on Jiang Yuan, or on anyone who belonged to him. Then his eyes went past the Fifth Elder's gate, to the next courtyard.
 
 "Young Master Xiao," he said very low, "the Fifth Elder has a daughter, fifteen this year. She's nearly as lovely… and nobody's wife, and no Villa stands behind her. There's no need for force. There are other methods…" He leaned in to Kuangyun's ear and whispered, and when he drew back, a slow, greedy smile had spread over Kuangyun's face.
 
@@ -313,7 +313,7 @@ Yuan looked at the icicle, then at her, and slowly smiled. He had been about to 
 
 "On the day the Xiao Sect arrived. With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, but he could hear how hurt she was underneath it. "I threw him over a wall. I had already answered him."
 
-"You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. If a man reaches for my wife, he loses that hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and his voice came down. "And the next time someone reaches for you, tell me the same day."
+"You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. If a man reaches for my wife, he loses that hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and he lowered his voice. "And the next time someone reaches for you, tell me the same day."
 
 She was silent for a long time.
 
@@ -391,7 +391,7 @@ Then Xiao Moshan turned his head and looked down at him, without any expression,
 - B10 W-78/S-08 -> Xiao Che, who learned in the infirmary (Chapter 06) that Yulong paid for the powder, follows Yuan to the gate, judges the burst meridians with a physician's eye ("no medicine on this continent, or on the one I came from"), and hears from Yuan that the porridge debt is still his; canon's Ch.33–34 retaliation keeps its owner and loses its target's dantian as the only prize (B-28)
 - B11 D01/O001 -> at the grave Xiao Lie speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and of a Che who now weighs people; canon's "Che'er is married now" is dead (Yuan is the groom, O011, D04; W-78)
 ### Wires
-SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; Xiao Che's porridge debt, his to collect ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sword Souls known to the council; the bride's return: Xia Hongyi received his daughter and son-in-law and sent the Sect no gift (the Xia house openly on the Fifth Elder's side); Yuanba asking after Che; Yuan's sense of where people stand, which found the Clan Master's palm behind him
+SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; making Yulong pay for the porridge is Xiao Che's to do ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sword Souls known to the council; the bride's return: Xia Hongyi received his daughter and son-in-law and sent the Sect no gift (the Xia house openly on the Fifth Elder's side); Yuanba asking after Che; Yuan's sense of where people stand, which found the Clan Master's palm behind him
 ### Discoveries
 - S-10 Xiao Yulong -> overhears Xiao Lie at Xiao Ying's grave: "He isn't your real child, Ying'er" (S1)
 ### Panels

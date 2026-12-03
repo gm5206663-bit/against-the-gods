@@ -258,7 +258,7 @@ The colour drained out of Xiao Yang's face all at once, and his right foot slid 
 
 Yuan let his Profound Strength out.
 
-Without raising a hand, he released the aura of the fourth level of the True Profound Realm that he had kept folded inside him, and it rolled out through the doorway like a falling wall. Beneath it came the dragon might of his Scarlet Flame bloodline, which belonged to no cultivation realm at all, the same pressure that had made a raging zhengtu drop its horns to the stones yesterday.
+Without raising a hand, he released the aura of the fourth level of the True Profound Realm that he had kept folded inside him, and it pressed out through the doorway with crushing force. Beneath it came the dragon might of his Scarlet Flame bloodline, which belonged to no cultivation realm at all, the same pressure that had made a raging zhengtu drop its horns to the stones yesterday.
 
 *Putong!*
 
@@ -302,7 +302,7 @@ Xiao Yang's scream went up over the stables like a slaughtered pig's as he rolle
 
 He drew his aura back in all at once. In the stable, the horses let out a single long shuddering breath together, and the servants began to breathe again.
 
-"Crawl back to Xiao Yulong," he said, loud enough for the whole yard to hear, "and tell him the window cost one foot. The porridge will cost a great deal more… and the one who collects that debt won't be me, because it wasn't my bowl."
+"Crawl back to Xiao Yulong," he said, loud enough for the whole yard to hear, "and tell him the window cost one foot. The porridge will cost a great deal more… and the one who makes you pay for it won't be me, because it was my brother who ate it."
 
 He walked out into the morning, past a servant already running toward the Second Elder's courtyard, and let him run.
 
@@ -330,7 +330,7 @@ Her eyes moved to his face. "Nobody had said kitchens."
 
 A faint chill came off her, and the dew on the plum leaves above them turned white. "You left him alive."
 
-"I left him a dog with three good legs, so he can run home to his master. It was Che who drank from that bowl, so the right to deal with his master belongs to Che."
+"I broke only one of his feet, so he can still run home to his master. It was Che who drank from that bowl, so the right to deal with his master belongs to Che."
 
 Xiao Lie came out of his room, saw the two of them with their heads together, and laughed aloud. "Ha! Good morning, you're up early! I thought…" His eyes reached the left side of Qingyue's neck, stopped, and travelled very carefully up into the plum tree, and he coughed hard. "Fine weather, very fine weather. Ha."
 
@@ -388,9 +388,9 @@ Xiao Yulong stood in the courtyard gate in a pale blue robe, handsome and compos
 
 Xiao Lie's face changed, and he was on his feet immediately.
 
-The Clan Master's son had servants to carry his messages, yet Yulong had come himself, an hour after his dog had been carried past his door screaming, and his eyes went around the table, over Che, Lingxi and Yuan… and stopped on Qingyue's neck.
+The Clan Master's son had servants to carry his messages, yet Yulong had come himself, an hour after Xiao Yang had been carried past his door screaming, and his eyes went around the table, over Che, Lingxi and Yuan… and stopped on Qingyue's neck.
 
-His smile did not move; only the knuckles of the hand at his side went white.
+He kept smiling; only the knuckles of the hand at his side went white.
 
 Yuan leaned back, laid one arm along the bench behind his wife, and smiled at him.
 
@@ -400,7 +400,7 @@ Yuan leaned back, laid one arm along the bench behind his wife, and smiled at hi
 
 "Thank you." Yuan held his eyes, and let a single thread of his aura settle on the other man's shoulders. "Look all you like. Oh, and Brother Yulong… your Xiao Yang talks a great deal when he can't breathe."
 
-Yulong's face lost a shade of colour. Between the third level of the Nascent Profound Realm and the fourth of the True Profound, the gap was a whole realm, and his shoulders sank under it a finger's width… but the smile stayed exactly where it was. "Brother Yuan has a sense of humour."
+Yulong's face lost a shade of colour. Between the third level of the Nascent Profound Realm and the fourth of the True Profound, the gap was a whole realm, and his shoulders sank under it a finger's width… but he kept smiling. "Brother Yuan has a sense of humour."
 
 Yulong bowed to Xiao Lie, turned, and left, his steps perfectly even all the way to the gate, and Xiao Lie strode out after him.
 
@@ -427,11 +427,11 @@ Yulong bowed to Xiao Lie, turned, and left, his steps perfectly even all the way
 - B3 O018/S-08 -> Lingxi couldn't sleep for the porridge (Chapter 01's guilt), and Che, who knows it was poison, swears to her it was not her and cannot say more
 - B4 D04/W-50 -> canon's blanket from the bridal bed cannot come from a bride who spent the night in the circulation; Yuan, following the prints at dawn, covers them with his own red wedding robe (the manhua's "carpet from my room" becomes the groom's robe) and keeps their secret (XIAO_LINGXI §3)
 - B5 O029 (W-44/W-45) -> Chapter 02's public stable promise is paid at dawn ("still tonight"): twenty-two horses really sick; croton in the feed; the old groom names Xiao Yang; the prints match the frost; Yuan lets out his True Profound 4 aura and dragon might: Xiao Yang is driven to his knees two realms down, unable to breathe; the sick horses go silent; under the pressure he names Yulong for the window and says "kitchens" unasked; Yuan breaks the foot that stood in the frost and sends him back to Yulong (canon/study/POWER_SYSTEM.md §1–§2; the author's ruling that Yuan's pressure was enough)
-- B6 S-08 -> Yuan reasons from the croton to an alibi, then lets power settle it, not proof (canon Ch.29: "in the face of absolute power, this so-called truth could not even be considered as just a joke"). The archive-36 "investigation on evidence" plan is superseded. He leaves the porridge debt to Che by his own choice ("It wasn't my bowl"), and the canon Ch.33–34 road stays open
+- B6 S-08 -> Yuan reasons from the croton to an alibi, then lets power settle it, not proof (canon Ch.29: "in the face of absolute power, this so-called truth could not even be considered as just a joke"). The archive-36 "investigation on evidence" plan is superseded. He leaves the porridge debt to Che by his own choice ("it was my brother who ate it"), and the canon Ch.33–34 road stays open
 - B7 W-50 -> the mark is seen: the maids, Xiao Lie (the manhua's "now I can rest assured"), Lingxi's mosquito, Chu Yueli's voice transmission and the frozen cup ("she is my wife first, and your disciple second"), Yulong at the gate ("Look all you like. Oh, and Brother Yulong… your Xiao Yang talks a great deal when he can't breathe"; a thread of aura across one realm, and Yulong's smile holds)
 - B8 C016 -> canon Ch.14's letter from the Xiao Sect is brought to Xiao Lie's courtyard by Yulong himself, so that he can see the bride (canon Ch.9: "I will personally check")
 ### Wires
-SPENT: the stable promise (Chapter 02) · ALIVE: Jasmine in the Pearl and the Star Concealing Grass (Yun Che's own; S-06); the black ring of poisoned ground, memorised by Yuan, unexplained; Xiao Yang's foot broken, Yulong named before the stable crowd for the window, "kitchens" said unasked (S-08: Yuan knows; Che is told "it wasn't my bowl"); Xiao Bo will shout in the hall (Chapter 06); Yulong knows Yuan knows; Hong shamed by the prints; Che and Lingxi's confession, seen and kept by Yuan; Chu Yueli's displeasure with Yuan, and Qingyue's "she won't forget that"; Yulong has seen the mark; the Xiao Sect's letter (Chapter 06); the 54 entrances over the next mornings (O019, Chapter 06); "Tonight, I'll reach the fifth level" (O055: True 5 on night 4)
+SPENT: the stable promise (Chapter 02) · ALIVE: Jasmine in the Pearl and the Star Concealing Grass (Yun Che's own; S-06); the black ring of poisoned ground, memorised by Yuan, unexplained; Xiao Yang's foot broken, Yulong named before the stable crowd for the window, "kitchens" said unasked (S-08: Yuan knows; Che is told "it was my brother who ate it"); Xiao Bo will shout in the hall (Chapter 06); Yulong knows Yuan knows; Hong shamed by the prints; Che and Lingxi's confession, seen and kept by Yuan; Chu Yueli's displeasure with Yuan, and Qingyue's "she won't forget that"; Yulong has seen the mark; the Xiao Sect's letter (Chapter 06); the 54 entrances over the next mornings (O019, Chapter 06); "Tonight, I'll reach the fifth level" (O055: True 5 on night 4)
 ### Panels
 - S1 · focal: Xiao Yulong · source: Ch.9 (Yang's report); AU O018 (carried from Chapter 04)
 - S2 · focal: Xiao Che · source: Ch.9–10 (the Pearl, the three things, the Pearl senses north); manhua ch.6 last page (the Pearl glows six times, W-04); AU O028 (Hong at the door)

@@ -54,7 +54,7 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 | Xiao Lie | grandson | loved without condition |
 | Xia Qingyue | brother-in-law | new; no canon marriage dynamic carried over |
 | Xia Yuanba | friend | canon bond kept |
-| Xiao Yulong, Xiao Yang | enemies | from day 2 (Chapter 06, the infirmary) he knows: Yang carried the powder and Yulong paid for it, read in Yang's eyes. He keeps it from everyone and means to collect the porridge debt himself; Yuan has said aloud that it is his (Chapters 05, 07) |
+| Xiao Yulong, Xiao Yang | enemies | from day 2 (Chapter 06, the infirmary) he knows: Yang carried the powder and Yulong paid for it, read in Yang's eyes. He keeps it from everyone and means to make them pay for the porridge himself; Yuan has said aloud that it is his (Chapters 05, 07) |
 
 ## 7 · Arc 1
 

@@ -56,7 +56,7 @@ The Xiao Sect's Enforcement Hall Elder, Xiao Zheng, had died not long ago. He wa
 
 The hall broke into an uproar.
 
-Yuan watched them. An earthworm raised from the mud into a golden dragon overnight, and the whole family flying up behind it… he could see that exact thought pass over every Elder's face, one after another, as plainly as writing.
+Yuan watched them. He could see the same thought on every Elder's face, one after another: if his grandson was chosen, he would rise overnight from the mud to the clouds, and his whole family would rise with him.
 
 "There's nothing to discuss," said Second Elder Xiao Bo, stroking his beard. "Who else but Yulong could it be? Nascent at twenty, the third level already… who in this generation can stand beside him?"
 
@@ -100,9 +100,9 @@ His knees did not bend. His breath did not change. The aura pushed down on his s
 
 Then the aura pressed deeper, against his heart, to fill him with fear until his legs gave way.
 
-But Yuan had been born with a Sword Heart Body, and a sword heart does not bend. The pressure that was meant to frighten him found no fear in his heart to take hold of, and it slid away like water off a blade.
+But Yuan had been born with a Sword Heart Body, and a sword heart does not bend. The pressure that was meant to frighten him found no fear in his heart to take hold of, and it had no effect on him at all.
 
-"Xiao Bo!" Xiao Lie was on his feet, and the air around him thickened at once with the aura of the peak of the Spirit Profound Realm. "You dare!"
+"Xiao Bo!" Xiao Lie was on his feet, and the aura of the peak of the Spirit Profound Realm spread out from him at once. "You dare!"
 
 "Grandfather, sit down." Yuan did not turn his head, and his voice was light and easy. "The Second Elder wants to see whether I'll kneel. Let him look."
 
@@ -134,7 +134,7 @@ In the whole hall, nobody made a sound.
 
 Every Elder there had cultivated for more than forty years, and none of them had ever heard of such a thing in Floating Cloud City… not even in the stories about the four great sects.
 
-The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed, and he thought, without wanting to, *the old Fifth spent twelve years raising a hawk… and it was a dragon.*
+The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed, and he thought, without wanting to, *the old Fifth raised this boy for twelve years, and none of us ever saw what he was.*
 
 "Sword Souls," the Fourth Elder whispered. "Sword Qi raised into swords inside the body… that's Heavenly Sword Villa's art…"
 
@@ -206,7 +206,7 @@ Her voice was cool and clear, and Yulong came back to himself. He bowed to her, 
 
 She had been about to answer him politely. He was the Clan Master's son, after all, and he had bowed. Then she saw his eyes.
 
-There was desire in them, open and greedy, and under the desire something uglier still: he looked at her as if she already belonged to him, and only had to be taken. Last night she had seen desire in her husband's eyes, hot as his blood, and welcomed it, because he had waited for her answer. Xiao Yulong had never once thought to ask what she wanted.
+There was desire in them, open and greedy, and under the desire something uglier still: he looked at her as if she already belonged to him, and only had to be taken. Last night she had seen desire in her husband's eyes too, and welcomed it, because he had waited for her answer. Xiao Yulong had never once thought to ask what she wanted.
 
 Her fine brows drew together. "Jiang Yuan is not here," she said again, colder.
 
@@ -294,7 +294,7 @@ At that exact moment the door banged open, and two servants half carried Xiao Yu
 
 Xiao Yang's face went the colour of paper, and he tore his eyes away from the door so fast that his neck cracked.
 
-That glance was answer enough. Che took his fingers away.
+That glance told Che what he wanted to know, and he took his fingers away.
 
 *So it was you.*
 
@@ -316,13 +316,13 @@ He gathered his herbs into a cloth, tucked the mortar under his arm, and paused 
 
 Outside, the smile vanished from his face at once.
 
-He walked slowly back toward the Fifth Elder's courtyard with the bundle in his blistered hand, thinking of a bowl of porridge, and of Little Aunt's face when she understood that the bowl she had made had been the one to carry it. He thought of his brother in the stable yard at dawn, saying the porridge would cost a great deal more, and that he would not be the one to collect.
+He walked slowly back toward the Fifth Elder's courtyard with the bundle in his blistered hand, thinking of a bowl of porridge, and of Little Aunt's face when she understood that the bowl she had made had been the one to carry it. He thought of his brother in the stable yard at dawn, saying the porridge would cost a great deal more, and that he would not be the one to make them pay for it.
 
-*Right, Brother. It was my bowl.*
+*Right, Brother. I was the one who ate it.*
 
-He looked down at his own thin, blistered hand, the hand of the first level of the Elementary Profound Realm.
+He looked down at his own thin, blistered hand, which had only the strength of the first level of the Elementary Profound Realm.
 
-*I can't do it yet,* he thought. *But I'll collect this debt myself.*
+*I can't do it yet,* he thought. *But I will make them pay for it myself.*
 
 ## The Thirty-Three Sealed Entrances
 
@@ -418,7 +418,7 @@ Outside, the night was still deep, and the hour of the tiger was still far away.
 SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council saw a Spirit Profound Elder's full aura fail to move him (the clan recomputes him above every Elder but Xiao Lie); the Sword Souls seen by the whole Elder council ("that's Heavenly Sword Villa"), so the clan now fears him and the news will reach the city; Xiao Bo cut and shamed, the branch a blood enemy twice over; Xiao Yunhai's ruling, which holds only while Yuan is strong; Yulong toothless and humiliated by Qingyue, his jealousy deeper; Yulong may wonder at an Elementary palm; Xiao Che knows Yulong paid for the Murdering Heart Powder (Yang's eyes) and keeps it to collect himself; Xiao Gu has seen a Frozen Cloud palm print on Yulong; Qingyue keeps the reach for her wrist from Yuan (W-77: when he learns it, he cuts, Chapter 07); Xiao Lie's disappointment about Che and the Xiao Sect; "Che isn't finished"; the Xiao Sect party within days (Kuangyun, Chapter 07); the 33 entrances (days 3–4); the cold in the hour of the tiger
 ### Panels
 - S1 · focal: Xiao Yunhai · source: Ch.14 (the knock, the eagle seal, Xiao Bieli, "the clouds and the mud"); donghua ep.3 04:40 (the Heaven-Startling Bell, W-05); AU (Yulong takes the summons, Chapter 05)
-- S2 · focal: Jiang Yuan · source: Ch.15 (Xiao Zheng's dying wish, the Sect Master's youngest son, the earthworm and the golden dragon); donghua ep.3 05:05–06:30 (the register; "who else but Yulong"; "your Xiao Yang is also outstanding"); AU O045, S-08
+- S2 · focal: Jiang Yuan · source: Ch.15 (Xiao Zheng's dying wish, the Sect Master's youngest son, the earthworm and the golden dragon, written as rising from the mud to the clouds); donghua ep.3 05:05–06:30 (the register; "who else but Yulong"; "your Xiao Yang is also outstanding"); AU O045, S-08
 - S3 · focal: Jiang Yuan · source: AU O054, O039, O057, O045, O046–O049; NATURAL_TALENTS §2.2a (the room bends, he stands); canon Ch.20, 26, 29 for how aura acts (canon/study/POWER_SYSTEM.md)
 - S4 · focal: Jiang Yuan · source: Ch.15 (Xiao Che's veins and the clan's contempt; Xiao Lie's hidden disappointment); donghua ep.3 05:50–07:20 (the "wasted treasures" barb, "欺人太甚", "before the ancestors", "don't rely on no one beating you", W-05)
 - S5 · focal: Xia Qingyue · source: Ch.16 (the pomegranate tree, the obscene eyes, the pointers, the palm, two front teeth); manhua ch.10 ("Xiao Che isn't here, please return later", the frozen hand, the smack, "isn't very good at one vs ones, please leave", W-04); donghua ep.3 08:00–09:20 (the chasm speech, thrown over the wall, "fell", W-05); AU O052

@@ -222,7 +222,7 @@ Yuan was silent for a moment. Then he laughed under his breath. "Then I will hav
 
 Yuan knelt down on both knees in front of the stone table and kowtowed to him three times, the way his brother had done at the grave that morning. Xiao Lie did not stop him. When the boy raised his head, the old man reached out and put his hand on top of it, the way he had done when Yuan was four years old and had just come into this courtyard holding the roll of needles that were all he had left of his mother.
 
-"Go, Yuan'er. Grow strong, and stay alive. That is all I want from either of you." Xiao Lie took his hand away. "Your Little Aunt and I have a Villa token on this table and a fairy's word on the Clan Master's ear. No one will touch this courtyard."
+"Go, Yuan'er. Grow strong, and stay alive. That is all I want from either of you." Xiao Lie took his hand away. "Your Little Aunt and I have the Villa's token on this table, and the Clan Master has heard Fairy Chu speak for this house with his own ears. No one will dare to touch this courtyard."
 
 Yuan stood up. Lingxi threw her arms around him and held on, and for once Yuan did not tease her. He held her until she let go.
 

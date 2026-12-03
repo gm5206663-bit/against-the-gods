@@ -49,11 +49,11 @@ She was in such a hurry that she never noticed how strange he looked, and the do
 
 The moment it shut, Yun Che sat back up and took his head in both hands.
 
-Floating Cloud City, in the far east of the Blue Wind Empire, one of the Seven Empires of the Profound Sky Continent; the Xiao Clan; the grandson of the Fifth Elder, Xiao Lie, the one who carried the Xiao name… Xiao Che, sixteen this year.
+This was Floating Cloud City, in the far east of the Blue Wind Empire, one of the Seven Empires of the Profound Sky Continent. This was the Xiao Clan. He was Xiao Che, sixteen this year, the grandson of the Fifth Elder, Xiao Lie.
 
 That was who he was.
 
-And on top of it, all at once, lay twenty-four years of the Azure Cloud Continent.
+And together with those memories, all at once, he remembered twenty-four years of life on the Azure Cloud Continent.
 
 *If I'm Xiao Che, why do I remember the Azure Cloud Continent? Did I die there and come into this body?*
 
@@ -121,7 +121,7 @@ Then he looked up at the red banner over his head, and the answer came to him at
 
 The red was not for him; the whole house was red today because his brother was getting married.
 
-Jiang Yuan, whom Grandfather had brought home at four years old with his dead father's broken sword in his arms, had kept the Jiang name and grown up across the courtyard from Xiao Che as a second grandson of the house. Any sword form he was shown once, he had in his hands by evening. At thirteen he stepped into the True Profound Realm, and at sixteen he stood at its third level, a full realm above Xiao Yulong, the Clan Master's son and four years his elder, so that nobody of his generation in Floating Cloud City could stand against him. To make it worse for every young master in the city, he had the kind of face that made maids walk into doorframes… and today he was marrying Xia Qingyue.
+Jiang Yuan, whom Grandfather had brought home at four years old with his dead father's broken sword in his arms, had kept the Jiang name and grown up across the courtyard from Xiao Che as a second grandson of the house. Any sword form he was shown once, he had in his hands by evening. At thirteen he stepped into the True Profound Realm, and at sixteen he stood at its third level, a full realm above Xiao Yulong, the Clan Master's son and four years his elder, so that nobody of his generation in Floating Cloud City could stand against him. To make it worse for every young master in the city, he was so handsome that the maids of every house blushed when he walked past… and today he was marrying Xia Qingyue.
 
 Xia Qingyue was sixteen too, and the city said she had already reached the tenth level of the Elementary Profound Realm, one step from the Nascent Profound Realm. Some said that one day she would be the first of the Xia Clan ever to step into the Earth Profound Realm, or even the Sky Profound Realm that nobody in Floating Cloud City had dared to dream of. In any other year she would have been called the greatest talent of her generation, but this year she shared the title, and the city liked it that way.
 
@@ -135,7 +135,7 @@ He did not know, but he would find out.
 
 *Whoever you are,* he thought, and his eyes turned cold, *you killed Xiao Che. Xiao Che is me now. I'll pay it back to you a hundredfold.*
 
-"Women really are the root of all trouble," he muttered, swinging his legs off the bed. Then he thought of what his memory offered him of the bride, a girl crossing a street with snow-cold eyes while the whole street fell quiet behind her, and he snorted. "And it isn't even my wedding."
+"Women really are the root of all trouble," he muttered, swinging his legs off the bed. Then he thought of what his memory offered him of the bride, a girl with cold eyes crossing a street while everyone in the street stopped talking to look at her, and he snorted. "And it isn't even my wedding."
 
 He laughed out loud. "Still… two lives, a Pearl in my hand, and a grandfather and a brother like mine. This really is a good beginning."
 
@@ -151,7 +151,7 @@ The Xia gatekeeper opened the side door, saw who it was, and nearly dropped his 
 
 "Then don't tell anyone you saw me." Yuan swung down and patted the chest on top. "The mirror's for her. Tell your young lady it's so she can check she still wants me."
 
-The gatekeeper's mouth opened and closed. Behind him, deep in the inner court, one window on the upper floor was lit, and Yuan looked at it without bothering to hide that he was looking; his chest went warm, and he grinned at a closed window like a fool.
+The gatekeeper's mouth opened and closed. Behind him, deep in the inner court, one window on the upper floor was lit, and Yuan looked at it without bothering to hide that he was looking; he felt warm all through, and he grinned foolishly at a closed window.
 
 *Tonight she will be my wife.*
 
@@ -161,7 +161,7 @@ A door opened somewhere beyond the inner screen, and light footsteps crossed the
 
 Yuan's grin widened. "You're awake."
 
-"Since the fourth watch, because someone in this house believes a bride should be painted like a temple door." After a moment the voice asked, "What is the mirror for?"
+"Since the fourth watch, because someone in this house believes a bride needs three layers of powder." After a moment the voice asked, "What is the mirror for?"
 
 "So you can check you still want me."
 
@@ -187,7 +187,7 @@ A Xiao servant hauled his horse up so hard that it skidded on the flagstones, an
 
 Yuan did not hear the rest.
 
-His happiness vanished at once, and for one breath he heard nothing at all. Then the Profound Energy in his body surged up on its own, and Sword Intent spilled out of him, sharp and cold, so that the air around him tightened, the lanterns along the Xia wall swung on their hooks though there was no wind, and the gatekeeper took a step back without knowing why.
+His happiness vanished at once, and for one breath he heard nothing at all. Then the Profound Energy in his body surged up on its own, and Sword Intent spilled out of him, sharp and cold, so that the lanterns along the Xia wall swung on their hooks though there was no wind, and the gatekeeper took a step back without knowing why.
 
 Yuan was already in the saddle.
 
@@ -201,7 +201,7 @@ He turned his head, but there was no one to see, only the carved screen and the 
 
 Yuan turned his horse at once and rode for home.
 
-The streets blurred past; a dog barked, and a night-soil cart lurched out of his way. All he could see was Che at six, sitting in the dust of the practice yard with his knees pulled up after the other boys had finished with him, refusing to cry, and the next day Yuan had gone looking for those boys and come home with a split lip and three apologies. Then Che at ten, the day Doctor Situ said *broken from birth*, smiling at Grandfather so the old man would not see how much it hurt him.
+He rode through the streets as fast as the horse could go; a dog barked, and a night-soil cart lurched out of his way. All he could see was Che at six, sitting in the dust of the practice yard with his knees pulled up after the other boys had finished with him, refusing to cry, and the next day Yuan had gone looking for those boys and come home with a split lip and three apologies. Then Che at ten, the day Doctor Situ said *broken from birth*, smiling at Grandfather so the old man would not see how much it hurt him.
 
 *He was fine last night… he was laughing at me last night!*
 
@@ -221,7 +221,7 @@ Yuan's knees nearly gave way with relief.
 
 Che was sitting on the edge of the bed in his inner robe, colour in his face, his hair a mess, while Lingxi stood beside him with her hands twisted together. When the door opened, Che looked up at all of them, and his eyes landed on Yuan last and stayed there for a moment, and there was a look in his eyes that Yuan had never seen in them before, amused, calm and curious.
 
-"Oh, Che'er, you've woken up at last." Some of the stiffness ran out of Xiao Lie's shoulders. "You look well, good. Even so, let Doctor Situ see you, for today of all days, there can't be the smallest mistake. Doctor, please."
+"Oh, Che'er, you've woken up at last." Xiao Lie's shoulders relaxed a little. "You look well, good. Even so, let Doctor Situ see you, for today of all days, there can't be the smallest mistake. Doctor, please."
 
 Situ set his chest on the table, sat down across from Che, and laid two fingers on his wrist, and a thin thread of Profound Energy went from his fingertips into Che's profound veins and moved slowly through them.
 

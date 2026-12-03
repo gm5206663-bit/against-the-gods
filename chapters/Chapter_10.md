@@ -33,7 +33,7 @@ At noon a water seller gossiped in the lane outside, and through the broken wall
 
 Xiao Che laughed aloud in the empty ruin until his ribs ached.
 
-Then his laughter slowly stopped. Lingxi was free today, but tomorrow Yuan would leave for the Villa, and Grandfather and Lingxi would remain in a clan whose master had lost face to them twice in two days. *Why does everyone close to me suffer because of me?* He already knew the answer. It was because he was weak, and only strength could protect the people he cared about.
+Then his laughter slowly stopped. Lingxi was free today, but tomorrow Yuan would leave for the Villa, and Grandfather and Lingxi would remain in a clan whose master they had made lose face twice in two days. *Why does everyone close to me suffer because of me?* He already knew the answer. It was because he was weak, and only strength could protect the people he cared about.
 
 He had no strength of his own yet, but he had something else, and when the sun had set, Xiao Che stretched out his hand, and a blade of dark green grass appeared on his palm. It was one of the two Star Concealing Grasses he had found on the rear mountain. A dark green glow wrapped around it, and the grass twisted and shrank until it was only a little heap of powder; when he blew the powder away, a small transparent pill was left on his palm.
 
@@ -71,7 +71,7 @@ Xiao Yang's face turned grey. Kuangyun only waved his cup. "Then do it properly 
 
 Standing in the doorway, Xiao Che felt his whole body turn cold. A killing intent rose in his chest, and his gaze became icy and fixed.
 
-*So it was you after all, Xiao Yulong.* At the clan gate Yuan had told him that the porridge debt was still his to collect. *Very well. I will collect it tonight.*
+*So it was you after all, Xiao Yulong.* At the clan gate Yuan had told him that making them pay for the porridge was still his to do. *Very well. I will make you pay tonight.*
 
 He took the plainest dagger from the weapons rack in the East Courtyard, went to North Courtyard No.11, where the Clan Master's son lived, pressed his finger through the paper of the window beside the bed until he had made a hole the size of a fist, and waited there.
 
@@ -79,9 +79,9 @@ Before long Xiao Yang came stumbling in with Yulong's arm across his shoulders. 
 
 Yulong lay on his back with a foolish smile. "Xiao Sect…" he mumbled. "After tomorrow…"
 
-*You want to climb into the Xiao Sect on that man's coat-tails, and come back for her in a year?* Xiao Che pushed the dagger through the hole in the window paper. *That day will never come!*
+*You want to get into the Xiao Sect by serving that man, and come back for her in a year?* Xiao Che pushed the dagger through the hole in the window paper. *That day will never come!*
 
-He could have cut the throat. Instead he drove the dagger two inches below Yulong's navel, into the place where a Nascent Profound cultivator's profound heart had once been.
+He could have cut Yulong's throat. Instead he drove the dagger two inches below Yulong's navel, into the place where a Nascent Profound cultivator's profound heart had once been.
 
 He knew very well that nothing was left there to destroy. At the clan gate yesterday he had felt with a doctor's fingers how Yuan's Sword Intent had scattered all of Yulong's profound energy. This stab was not meant to cripple him.
 
@@ -107,7 +107,7 @@ Xiao Gu was silent for a moment. "Clan Master… there was nothing there to lose
 
 "Tomorrow he was going with the Young Master!" Yunhai's voice cracked. "One hand or none, he was going!"
 
-"An outsider could never walk unseen into the middle of our clan, Clan Master," Xiao Li said slowly, staring at the window. "It must be someone who knows our walls and our habits… someone whose house has already taken his hand once."
+"An outsider could never walk unseen into the middle of our clan, Clan Master," Xiao Li said slowly, staring at the window. "It must be someone who knows our walls and our habits… someone from the house that has already cut off his hand once."
 
 Every head in the room turned toward the east, where the Fifth Elder's courtyard lay.
 
@@ -121,7 +121,7 @@ Every head in the room turned toward the east, where the Fifth Elder's courtyard
 
 "What?!"
 
-Xiao Gu rushed out of the door before the words had ended, because his herbs were his life. The Elders ran after him, each of them thinking of his own rooms. Yunhai stayed one breath longer.
+Xiao Gu rushed out of the door before the man had finished shouting, because he cared about his herbs more than anything. The Elders ran after him, each of them thinking of his own rooms. Yunhai stayed one breath longer.
 
 "Rest, Yulong. I'll find the one who did this and tear him apart with my own hands!" Then he too ran toward the Southern Courtyard, where everything he had gathered in forty years was kept. Soon after, the Heaven-Startling Bell began to ring. It was the Clan Gathering Order, which called every member of the clan to the main hall, even the men on guard.
 
@@ -141,7 +141,7 @@ Xiao Che released the concealment and stood at the foot of the bed.
 
 "Help!" Yulong's cry came out thin, whistling through his broken teeth. "Someone help…!"
 
-"You have owed me since my brother's wedding morning." Xiao Che's voice was soft, almost pleasant. "You used Lingxi's porridge. You made her hands carry your powder to me, and she has cried over that bowl every night since. Then you threw my birth in front of the whole clan, because you overheard a secret at a dead man's grave. Then you put the box under her pillow. And tonight you planned my road out of the city, and Lingxi in a year." He turned the dagger over in his hand. "I've come to collect the debt."
+"You have owed me since my brother's wedding morning." Xiao Che's voice was soft, almost pleasant. "You used Lingxi's porridge. You made her carry your powder to me with her own hands, and she has cried over that bowl every night since. Then you told the whole clan the secret of my birth, which you overheard at a dead man's grave. Then you put the box under her pillow. And tonight you planned to have me killed on the road out of the city, and to come back for Lingxi in a year." He turned the dagger over in his hand. "I've come to collect the debt."
 
 "Don't… don't!" Yulong pushed himself back against the headboard with his one hand. "I'll go with the Sect and never come back! I swear it!"
 
@@ -149,7 +149,7 @@ Xiao Che released the concealment and stood at the foot of the bed.
 
 Yulong opened his mouth to scream, and the dagger went into it.
 
-What followed, Xiao Che did quickly and without hesitation, the way a physician sets a broken bone. He cut the tendons of the left hand, so that it could never pour another man's wine or write another man's letter. He cut the tendons behind both knees, so that Yulong could never follow anyone anywhere again. When he stepped back, the Clan Master's son lay on the floor in a spreading pool of blood, making a hoarse sound that had no words in it.
+What followed, Xiao Che did quickly and without hesitation, the way a physician sets a broken bone. He cut the tendons of the left hand, so that Yulong could never again pour wine for a master or write a letter for one. He cut the tendons behind both knees, so that Yulong could never walk again. When he stepped back, the Clan Master's son lay on the floor in a spreading pool of blood, making a hoarse sound that had no words in it.
 
 Xiao Che dipped two fingers in the blood and wrote on the white wall above the bed in neat characters:
 
@@ -177,7 +177,7 @@ At the far end of the courtyard the window of the bridal chamber was lit. On the
 
 His own room was on the west side of the courtyard, across from the room that had been Yuan's since they were both four years old and was now the bridal chamber. He went in without lighting the lamp. Xiao Che put the clothes Lingxi had sewn for him into the Sky Poison Pearl, then the purse under the floorboard, which held eighteen hundred yellow profound coins, his entire savings. From the shelf he took a small wooden sword that Yuan had carved for him when they were seven, when the clan's boys had laughed at him for not having one.
 
-He had used the precious Star Concealing Pill to see Grandfather and Lingxi with his own eyes; Yulong had only been on the way. The man he truly wanted to kill was Xiao Kuangyun, but a cultivator of the Xiao Sect was far beyond the reach of a crippled boy, even an invisible one. *Not yet… but one day I'll make him pay a thousand times over!*
+He had used the precious Star Concealing Pill so that he could see Grandfather and Lingxi with his own eyes; dealing with Yulong had only been something he did on the way. The man he truly wanted to kill was Xiao Kuangyun, but a cultivator of the Xiao Sect was far beyond the reach of a crippled boy, even an invisible one. *Not yet… but one day I'll make him pay a thousand times over!*
 
 He turned to leave, and then stopped.
 
@@ -189,7 +189,7 @@ Xiao Che released the concealment.
 
 Lingxi gave a small cry, the pillow fell to the floor, and she threw her arms around him so tightly that his ribs hurt. She buried her face in his shoulder and burst out crying, as if she had held back every tear since the moment he walked out of the gate.
 
-Xiao Che held her and let her cry. She cried for the box and the pillow, for the eagles, for the word *thief* that the whole clan had shouted at her, and for the gate that had shut behind him. When she finally stopped, her whole body was trembling, and she still would not let go.
+Xiao Che held her and let her cry. She cried for the box under her pillow, for the Xiao Sect's men who had come to seize her, for the word *thief* that the whole clan had shouted at her, and because he had been thrown out of the clan. When she finally stopped, her whole body was trembling, and she still would not let go.
 
 "I didn't know what to call you." Her voice was muffled against his shoulder. "All day I kept trying to say the old word, and it wouldn't come out."
 
@@ -249,7 +249,7 @@ Then he told it exactly as his son had told it to him, in this same courtyard, s
 
 Lingxi covered her mouth with her hand.
 
-"Ying hid them. Their profound strength was exhausted and their bodies were covered with wounds. They would only rest for a short time, because the people hunting them were strong enough to crush this whole city, and they refused to drag Ying down with them. Ying could see in their eyes that they did not expect to escape." Xiao Lie kept his voice even, but it cost him a visible effort. "So when he carried the baby for them, he exchanged it. He wrapped his own son in their bloodstained blanket, and put you into his son's. They were in too great a hurry to look. They carried my grandson away, and left you here."
+"Ying hid them. Their profound strength was exhausted and their bodies were covered with wounds. They would only rest for a short time, because the people hunting them were strong enough to crush this whole city, and they refused to drag Ying down with them. Ying could see in their eyes that they did not expect to escape." Xiao Lie kept his voice even, but it was plainly hard for him. "So when he carried the baby for them, he exchanged it. He wrapped his own son in their bloodstained blanket, and put you into his son's. They were in too great a hurry to look. They carried my grandson away, and left you here."
 
 The boy did not move at all.
 
@@ -257,13 +257,13 @@ The boy did not move at all.
 
 "Half a month after that, Ying was found with every meridian in his body shattered. He lived just long enough for me to reach him. The man who killed him was the same man who had hunted your parents, and he had wanted to know where they went. Ying was smiling when he died… because the question meant that the man had not found them."
 
-Xiao Lie watched the boy's face, and saw him understand it all at once. Xiao Ying had died. Xiao Ying's wife had followed him in grief, and Xiao Lie's own wife had wasted away after them. Xiao Lie's hair had turned white before he was forty, and the Fifth Elder's house had sunk to the bottom of the clan. And the root of all of it was one baby in a borrowed blanket.
+Xiao Lie watched the boy's face, and saw him understand it all at once. Xiao Ying had died. Xiao Ying's wife had followed him in grief, and Xiao Lie's own wife had wasted away after them. Xiao Lie's hair had turned white before he was forty, and the Fifth Elder's house had sunk to the bottom of the clan. And all of it had begun on the night Xiao Ying exchanged the two babies.
 
 "Grandfather." The boy's fingers had turned white on the edge of the stone. "I… everything I owe you… I can never repay it in my whole life…"
 
-"Hush." Xiao Lie reached across the table and laid his old hand over both of the boy's. "I have raised two sons of other men's houses at this table, one from the Yun and one from the Jiang, and I would do it again tomorrow. You told me once that blood or no blood, we were family. If we are family, then everything that happened was simply what happened to a family. I don't want anything back. Stay alive and stay well. That is all the repayment I will ever ask of you."
+"Hush." Xiao Lie reached across the table and laid his old hand over both of the boy's. "I have raised two boys of other families in this house, one of the Yun family and one of the Jiang family, and I would do it again tomorrow. You told me once that blood or no blood, we were family. If we are family, then everything that happened was simply what happened to a family. I don't want anything back. Stay alive and stay well. That is all the repayment I will ever ask of you."
 
-The boy swallowed the words he had been about to say. After a long moment he nodded hard, once.
+The boy did not say what he had been about to say. After a long moment he nodded hard, once.
 
 "Your father carried something called the Heavenly Profound Treasure," Xiao Lie went on in a lower voice. "That was why they were hunted. Ying told me those words must never be spoken where anyone else can hear, and he told me nothing more. And the jade pendant at your neck, which I've told you never to take off since you could walk… it was the only thing you had on you the night Ying made the exchange. If your parents are still alive, it may be how you find each other." He let out a long breath. "In sixteen years they never came back to exchange the children again. What that means, I can't tell you."
 
@@ -275,13 +275,13 @@ Xiao Lie looked up at the sky, and then at the boy. "Whatever hid you, how much 
 
 "I have to." He took both of her hands in his, looked into her face, and then looked at Xiao Lie, and spoke each word clearly. "Within three years I will come back. When I do, this clan will bow at that gate, and every man who shouted *thief* at you this morning can say it to your face again if he dares… and not one of them will dare!"
 
-Xiao Lie had seen the look in the boy's eyes only once before in his life: on a stranger covered in blood, holding a baby in this courtyard. It made the hair on his arms stand up. *The Xiao Clan will regret this day,* the boy was thinking, and it showed plainly on his face, *and Xiao Kuangyun will regret it longest of all.* Xiao Lie found that he could not bring himself to wish otherwise.
+Xiao Lie had seen the look in the boy's eyes only once before in his life: on a stranger covered in blood, holding a baby in this courtyard. It made the hair on his arms stand up. The boy's face showed plainly what he was thinking: the Xiao Clan would regret this day, and Xiao Kuangyun would regret it most of all. Xiao Lie found that he could not bring himself to wish otherwise.
 
 "Go to Ying'er's grave in the morning, before you leave the city," he said roughly. "I'll meet you there."
 
 The boy bent down and kissed the top of Lingxi's head, and let go of her hands.
 
-At the end of the courtyard he stopped in front of the lit window of the chamber, where the bent shadow still had not moved. He raised one hand toward the window as if to knock, and then lowered it. Inside, the shadow lifted its head slightly.
+At the end of the courtyard he stopped in front of the lit window of the chamber, where his brother's shadow, bent over his wife, still had not moved. He raised one hand toward the window as if to knock, and then lowered it. Inside, his brother lifted his head slightly.
 
 Then the boy walked into the darkness, and a step later he had vanished.
 
@@ -289,7 +289,7 @@ Then the boy walked into the darkness, and a step later he had vanished.
 
 Yuan had sensed his brother come over the wall while the seventh needle was in Qingyue's meridian.
 
-He had always known where the people around him stood without needing to see them, and that sense did not end at the walls of the chamber. A presence had suddenly appeared on the west side of the courtyard, and he knew it at once: Che. Yuan's whole body wanted to stand up. But at that very moment his thread of Scarlet Flame energy was resting against the eighth sealed entrance, and the ice around it had just begun to loosen.
+He had always known where the people around him stood without needing to see them, and that sense did not end at the walls of the chamber. A presence had suddenly appeared on the west side of the courtyard, and he knew it at once: Che. Yuan wanted to stand up at once. But at that very moment his thread of Scarlet Flame energy was resting against the eighth sealed entrance, and the ice around it had just begun to loosen.
 
 "Go," Qingyue said, with her eyes closed. "I'll hold it."
 
@@ -313,7 +313,7 @@ Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine al
 
 "Then open them."
 
-"A fifteenth entrance tonight would tear every meridian it passed through." His voice was flat. "I won't tear you apart just so your master's count comes out right, Qing Lian."
+"A fifteenth entrance tonight would tear every meridian it passed through." His voice was flat. "I won't injure you just so that your master finds all fifty-four open, Qing Lian."
 
 "Then what will you do?"
 
@@ -357,7 +357,7 @@ Qingyue closed her hands around his and sent her Profound Energy around once, ou
 
 *Weng…!*
 
-The window had turned grey. In the first light of the fifth day Yuan broke through to the fifth level of the True Profound Realm. The new level was wide and stable, and he could not help laughing under his breath.
+Outside the window, the sky had begun to grow light. In the first light of the fifth day Yuan broke through to the fifth level of the True Profound Realm. The new level was wide and stable, and he could not help laughing under his breath.
 
 When he opened his eyes, Chu Yueli was already standing at the window with one foot on the sill.
 
@@ -381,7 +381,7 @@ Yuan rolled his mother's needles back into their worn red cloth, set them aside,
 
 "Yes," Qingyue said.
 
-"So he collected the porridge debt himself after all." Yuan smiled. "Good."
+"So he made Yulong pay for the porridge himself after all." Yuan smiled. "Good."
 
 Qingyue raised her warm hand and laid it on the back of his head. Outside in the courtyard, Uncle Hong had begun sweeping ash off the flagstones. Somewhere on the road from the west, the Villa's elder was on his way to Floating Cloud City, and in the Clan Master's courtyard, Xiao Yunhai lay beside his son and swore that Xiao Che would pay for this with his life.
 
@@ -407,7 +407,7 @@ Qingyue raised her warm hand and laid it on the back of his head. Outside in the
 - B8 B-27 -> Che asks that Yuan be left to work; the brothers part through a lit window, a hand lifted and not knocking, the night before both leave
 - B9 B-32/B-13/B-14 (O068) -> Chu Yueli's choice on night 4: she watches from the roof from the bell onward, comes down at the fourteenth, adjusts the circulation of the Profound Energy with her own art, and watches the last four and the purification; she has now seen his method and felt the heat of his Scarlet Flame bloodline at arm's length; True 5 at dawn; "I will still examine all fifty-four of her Profound Entrances"
 - B10 B-34/O068 -> Chu Yueli heard the screaming from the roof and tells Yuan she will remember he never left the room: the Clan Master's suspicion will meet a Frozen Cloud fairy today
-- B11 B-20 -> Yuan learns of Yulong at dawn and judges it himself: "So he collected the porridge debt himself after all. Good."
+- B11 B-20 -> Yuan learns of Yulong at dawn and judges it himself: "So he made Yulong pay for the porridge himself after all. Good."
 ### Wires
 SPENT: the Star Concealing Pill (one of two; the second blade still in the Pearl) · Yulong's tongue and his errand for Kuangyun · Chu Yueli's watch over night 4 (B-32) · the last eighteen and True 5 (O055) · ALIVE: Kuangyun's plan for Che's road (Xiao Ba thawed, an afternoon's work) and for Lingxi in a year; the Clan Master's suspicion of the Fifth Elder's house and of Che (B-34); Chu Yueli's alibi; "all fifty-four" today (Ch.38); Xiao Ying's grave this morning (Ch.37); the name Yun, the Heavenly Profound Treasure and the pendant; Che's three years; Lingxi's "never call me aunt again"; Ling Wugou today
 ### Discoveries
@@ -422,5 +422,5 @@ SPENT: the Star Concealing Pill (one of two; the second blade still in the Pearl
 - S4 · focal: Xiao Lie · source: Ch.35 (the Gathering Order, "did the clan let you back", "who were my parents") and Ch.36 (the surname Yun, the exchange, Xiao Ying's death, the family, the Heavenly Profound Treasure, the pendant, the farewell, the vow); manhua ch.26–27; AU D16, B-30; Ch.32's narrator warning carried as Che's resolve (beat 200, O069)
 - S5 · focal: Jiang Yuan · source: AU O055, O061, O068 (night 4: Che felt through the wall, the fourteenth, Chu Yueli at the window, the last four, the twenty-one, True 5; the alibi), O059, O060, O062
 SPECTATOR TEST: PASS — a boy in a roofless house swallows a pill and loses his own feet; a crippled heir pours a fool's wine with his one hand and boasts of the poison; a finger goes through a paper window; the clan comes running, the infirmary burns, a door shuts by itself and a dead man's brother asks for his debt; a Clan Master reads his son's blood on the wall and falls; a girl in the dark says "was that a nephew talking?"; an old man says "Your father's surname was Yun"; a hand lifts to a lit window and does not knock; at the fourteenth needle a husband stops, frost runs across the paper, and a fairy steps in over the sill and says "take your fire out of her"; fifty-four; True 5 in the grey light; "you never left this room"
-PERSONALITY TEST: PASS — fixed on his own (he will not leave the needle for his brother, and will not tear her for the count: "I won't tear you apart just so your master's count comes out right, Qing Lian"); bold and playful ("Senior. This chamber has a door"; "Senior is truly kind"; "This junior will be waiting, Senior"); never gives up a desire, only the method (he is already hunting another way to the four when the ice comes); cruel enough to be glad ("Good"), without moralising; tender only behind a shut door (O060)
+PERSONALITY TEST: PASS — fixed on his own (he will not leave the needle for his brother, and will not injure her to meet the examination: "I won't injure you just so that your master finds all fifty-four open, Qing Lian"); bold and playful ("Senior. This chamber has a door"; "Senior is truly kind"; "This junior will be waiting, Senior"); never gives up a desire, only the method (he is already hunting another way to the four when the ice comes); cruel enough to be glad ("Good"), without moralising; tender only behind a shut door (O060)
 COST TEST: PASS — Yulong is left a mute ruin and the clan's suspicion falls on the Fifth Elder's house and on Che, the day both grandsons leave; Kuangyun's plan for Che's road and for Lingxi stays alive; Che learns that every ruin in Xiao Lie's house came from his own swaddling, and leaves anyway; Lingxi has said it, and he leaves the same night; Chu Yueli has now seen Yuan's method and felt his blood up close, and owes him nothing for it; Qingyue's seclusion still waits this afternoon

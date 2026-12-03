@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-03 — eighty-second pass: the same mistake in a smaller coat
+
+- **W-104:** "A fairy's word on the Clan Master's ear." I wrote that a few hours after promising, twice, to write plainly. I had learned to stop writing fragments and things that act like people, and the habit simply moved into shorter phrases: two named men called "the eagles", a debt "to collect", a silence that "was the answer". Each one makes the reader do my work. I read all eleven chapters again, every line, and wrote out 178 of them. I also built a check for the shapes I found, but the check is not the lesson. The lesson is the question I now ask of every line, speech included: could someone who skimmed the last page say who did what, without decoding it?
+
 ### 2026-12-03 — eighty-first pass: a scene the author asked for, and a rule of mine it broke
 
 - **W-103:** The author asked for Yuan to open some of Chu Yueli's pathways. My own O070 said he could do it for no one else, and a True 5 boy cannot touch a Sky Profound seal. I asked instead of guessing, and his answer solved both problems: Qingyue's energy, carried through their grown paired circulation, is Frozen Cloud energy, so her master's body takes it. I changed my rule to fit his story, not his story to fit my rule.

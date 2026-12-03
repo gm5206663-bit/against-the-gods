@@ -4,6 +4,22 @@
 
 ---
 
+## 82nd pass · W-104 · 2026-12-03 · Shorthand made plain in Chapters 01–11
+
+The author quoted Chapter 11's "a fairy's word on the Clan Master's ear" and wrote: "Again this instead of clear clean, readable and understandable and canon style. Correct this type of mistakes from everywhere possible." This is the third complaint of the same kind (W-98, W-101). The mistake: a small token standing for a whole event, person or fact, which the reader has to decode.
+
+**Read and fixed:** every chapter body read line by line, Chapters 01–11, with `Sara/drafts/compress_scan.py` and `Sara/drafts/list_scan.py` as wider nets. 178 lines rewritten in plain canon sentences: Ch01 9, Ch02 14, Ch03 4, Ch04 8, Ch05 6, Ch06 10, Ch07 14, Ch08 40, Ch09 46, Ch10 24, Ch11 25. The main line now reads: "Your Little Aunt and I have the Villa's token on this table, and the Clan Master has heard Fairy Chu speak for this house with his own ears. No one will dare to touch this courtyard." Xiao Ba and Xiao Jiu are never "the eagles" now (canon never calls them that); the box carries canon's "eagle mark". "The porridge debt is yours to collect" became "making them pay for the porridge is still yours to do", and Ch05–10 follow it. "The silence itself was the answer", "the Sect's hands", "the city's heads", "raising a hawk", "a dog with three good legs", "his smile did not move" and the rest are written out.
+
+**Synced:** card and footer quotes in Ch05–Ch11; RELATIONSHIPS (line 75 and two more), TERMS (snippets; Xiao Ba first in Chapter 07; Xiao Ze registered), STATUS and the Ch11 footer ("the two circulations move together"), MARRIAGE, facts.json O066 and O072 wording, ADAPTATION_LOG, SCENE_COVERAGE_008 and 009, XIAO_KUANGYUN, SITU_HOUSE, XIAO_CHE, WRITING §8.2 (rules 12–15 and the examples), `Sara/drafts/ch11_body.md`. No beat, fact, state or O-row changed in meaning.
+
+**Gate:** lint_prose **SHORTHAND** (W-104): the shapes this read corrected, in speech and narration; FAIL on a draft, WARN on an accepted chapter; canon Ch.1–38 on disk: 0 hits. Two selftest mutations.
+
+**Accepted chapters:** Chapters 01 and 02 changed again (REVISION_2026-12-03_CH01-02_W104_PLAIN.md, hashes 32071e2ac3d2 and d250b9cb0bf0); both await the author's re-acceptance. LESSONS L62; PROBLEMS P-012.
+
+**Gates:** run_all 0 FAIL · 12 WARN; selftest 86 mutations, 0 problems.
+
+---
+
 ## 81st pass · W-103 · 2026-12-03 · Chapter 11: Yuan opens six of Chu Yueli's entrances
 
 The author: "Add scene of Yuan open Chu Yueli some pathways also." I asked four questions before writing, because the request ran against O070 ("he can do it for no one else") and against the gap between True 5 and Sky Profound 7. The author answered: both Profound Entrances and meridians; after the examination; several, with Qingyue sending her Profound Energy into him through their paired circulation, which has grown with resonance; Yuan offers.

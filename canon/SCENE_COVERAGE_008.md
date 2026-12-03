@@ -21,7 +21,7 @@
 | 146. — | — | — | — | **Not canon: the jade token.** Xiao Lie's report to the Villa on the night of the hall is answered at dawn: Ling Wugou comes tomorrow (O065, O056, O064); Xiao Lie tells Yuan of Lingxi at three and of Moshan on the roof (Chapter 07) |
 | 147. The late arrival hand in hand; the crowd thinks "excess"; Xiao Lie's "control yourself"; the nail and the blush | altered | Ch.25 | read | D04, O034: the husband is Yuan; Lingxi's jealous pinch dropped (her bond with Yuan is a sister's) |
 | 148. Chengzhi, the Third Elder Xiao Ze's grandson: "trash"; the toad and the swan | altered | Ch.25 | read | B-29 (the clan's eyes moved to him after Yulong's hand, O058); D04: Che is unmarried, so the toad line is remade for him; Chengzhi's look at Qingyue meets Yuan ("you saw his sleeve") |
-| 149. Yunhai leads Kuangyun in like a steward; Moshan half a step behind; the eagles | retained | Ch.25 | read | S2; Yulong at Kuangyun's elbow with the empty sleeve (O058, D15) |
+| 149. Yunhai leads Kuangyun in like a steward; Moshan half a step behind; Xiao Ba and Xiao Jiu | retained | Ch.25 | read | S2; Yulong at Kuangyun's elbow with the empty sleeve (O058, D15) |
 | 150. The city families come in with gifts, Xia Hongyi among them | altered | Ch.25 | read | Hongyi comes with empty hands, as on day 3 (Chapter 07, W-85), and Yuanba with him (L54; O063 for the Xia house's side) |
 | 151. Kuangyun's speech: the founder an Elder's son by a servant, banished; Xiao Zheng's dying wish; the test by strength | retained | Ch.25 | read | S2, told in narration (length, W-34); his eyes stop on Chengzhi and pass over Yuan (O063) |
 | 152. Yunhai on his knees: the Powder left in the infirmary is gone; Che finds it odd | retained | Ch.25 | read | S2; Yuan and Che both see it, and Xiao Lie knows the box was in Yunhai's robe (Chapter 07) |
@@ -29,7 +29,7 @@
 | 154. Xiao Ba's fifteen-second countdown | retained | Ch.26 | read | S3 ("fifteen breaths"); donghua ep.4 counts to three |
 | 155. Xiao Jiu tracks the eagle seal; the box under the pillow of the sixty-sixth courtyard | retained | Ch.26 | read | S3 |
 | 156. Yunhai's plea ("for her crippled nephew") that is really the charge; Xiao Li and Xiao Bo condemn | retained | Ch.27 | read | S3; Xiao Bo's bandaged throat and his look at Yuan (Chapter 06) |
-| 157. Kuangyun: take her to the Sect's discipline; Xiao Ba and Xiao Jiu ordered | altered | Ch.27 | read | O063, D14: the eagles stop a pace short of Yuan, who stands before Lingxi; Moshan hands the theft to the branch's own law (W-84). Donghua ep.4 04:14 (Kuangyun's "Discipline Room") and 04:31 ("Xiao Ba, Xiao Jiu!") |
+| 157. Kuangyun: take her to the Sect's discipline; Xiao Ba and Xiao Jiu ordered | altered | Ch.27 | read | O063, D14: Xiao Ba and Xiao Jiu stop a pace short of Yuan, who stands before Lingxi; Moshan hands the theft to the branch's own law (W-84). Donghua ep.4 04:14 (Kuangyun's "Discipline Room") and 04:31 ("Xiao Ba, Xiao Jiu!") |
 | 158. Che: "leave the rest to me"; the first question, the unguarded infirmary | retained | Ch.27 | read | S3; Xiao Lie adds that he saw the box go into Yunhai's robe (Chapter 07; AU) |
 | 159. "Medicinal energy"; black profound ebony absorbs scent | retained | Ch.28 | read | S3 |
 | 160. The trap: Thin Net Grass is sweet-bitter; Kuangyun and Xiao Li both claim sweet-fishy | retained | Ch.28 | read | S3. The manhua moves the trap onto Yunhai alone (ch.19); refused, the novel governs |
@@ -47,7 +47,7 @@
 | 172. Che asks Qingyue to keep his grandfather and little aunt safe; she nods | altered | Ch.30 | read | D13, O056, B-27: he asks Yuan, who must answer that he leaves tomorrow; "then guard them today" |
 | 173. Kuangyun turns back to the thief | shown-earlier | Ch.32 | read | Pulled forward as the last line ("Now. The thief."); canon's Ch.31 certificate scene between is dead (D14); the rest of Ch.32 is Chapter 09's |
 
-**Not canon (ours):** the jade token and Ling Wugou's coming (O065); Xiao Lie's telling of Lingxi at three and of Moshan on the roof; Yuan stepping into Chengzhi's look; the eagles stopping at Yuan and Moshan's word handing the theft to clan law (O063, D14); Xiao Lie's "this one is mine"; the alibi spoken with the black clothes; Yuan beside Che and his question to the Elders; Che stopping him; "I leave tomorrow… then guard them today" (D13).
+**Not canon (ours):** the jade token and Ling Wugou's coming (O065); Xiao Lie's telling of Lingxi at three and of Moshan on the roof; Yuan stepping into Chengzhi's look; Xiao Ba and Xiao Jiu stopping at Yuan and Moshan's word handing the theft to clan law (O063, D14); Xiao Lie's "this one is mine"; the alibi spoken with the black clothes; Yuan beside Che and his question to the Elders; Che stopping him; "I leave tomorrow… then guard them today" (D13).
 
 **Owed elsewhere (AUDIT_W85 § Owed to Chapter 08, re-placed by span):** Chu Yueli's cause on day 4 (the gift argument and Qingyue's plea for Lingxi), the ruling and Reflection Gorge through clan law → Chapter 09 (Ch.31–32). Ling Wugou's arrival → day 5 (O056, O065), Chapter 10–11. Chu Yueli reading Yuanba's veins and Qingyue's farewell to him → Ch.38, Chapter 11. Night 4 (the last eighteen, True 5) → after Ch.32, Chapter 09 or 10. The Situ match, quietly dead: Situ Nan and his daughter stand among the city's heads (S2); nothing in the span asks more.
 

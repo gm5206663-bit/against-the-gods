@@ -72,7 +72,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Chu Yueli – Jiang Yuan (the six):** he repays night 4 by opening six of her sealed entrances with Qingyue's energy; she inclines her head to him for the first time: "Now Frozen Cloud owes you a debt" (O072).
 - **Ling Wugou – Jiang Yuan:** few words; True 5 noted: "The Villa Master will want to hear about it from you."
 - **Ling Wugou – Xiao Lie:** the first bow; the token left with the family on the Villa Master's word (O071).
-- **Xiao Yunhai – the Fifth Elder's house:** turned away at the gate by a fairy's word and a Villa elder's question; his hatred turns on Che.
+- **Xiao Yunhai – the Fifth Elder's house:** he had to close Lingxi's case because Chu Yueli said she would judge his sentence and Xiao Lie said a Villa elder would ask about it; he now hates Che most of all.
 - **Kuangyun – Yun Che:** the chase refused by Moshan; the grudge and "in a year" stay.
 - **Jiang Yuan – Xia Qingyue:** the hilltop; "Every month"; "Then I will wait outside the gate, Senior, until she comes out"; her warm hand for a few breaths. The long-distance marriage begins.
 
@@ -81,7 +81,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Xiao Che – Lingxi:** the word *aunt* is gone, said once and alone (B-17); he says her name bare; Xiao Lie has known for years and never stopped it.
 - **Xiao Che – Xiao Lie:** he knows he is a Yun and what the exchange cost the house; "we are family; I want nothing back"; the grave this morning.
 - **Xiao Che – Jiang Yuan:** a hand lifted to a lit window, not knocking; Yuan heard the word *Yun* and judges the night in the north courtyard himself ("Good").
-- **Xiao Che – Yulong, Kuangyun:** the porridge debt collected (O069); Kuangyun's plan for Che's road stands.
+- **Xiao Che – Yulong, Kuangyun:** Che has made Yulong pay for the poisoned porridge himself (O069); Kuangyun's plan for Che's road stands.
 - **Chu Yueli – Jiang Yuan:** she came in at his window, told him to take his fire out of her disciple, watched his method, and will remember he never left the room (O068, B-34). Still wary; now owes and is owed.
 - **Xiao Yunhai – the Fifth Elder's house:** suspicion of the night falls on it and on Che (B-34).
 
@@ -125,7 +125,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 06 moved (draft, 2026-12-02)
 
 - **Yuan and Xiao Bo:** open war in front of the council; the Elder pressed him to kneel and took a cut at the throat. The branch's hatred doubles; Xiao Bo now fears him.
-- **Yuan and the Elders:** they have seen the Sword Souls; the First Elder's "hawk" became a dragon in his own thought; the Clan Master rules for strength and backing.
+- **Yuan and the Elders:** they have seen the Sword Souls; the First Elder admits to himself that none of them ever saw what the boy was; the Clan Master rules for strength and backing.
 - **Yuan and Xiao Lie:** "Sit down" in the hall, obeyed; "Che isn't finished"; the old man's slap and red eyes.
 - **Qingyue and Xiao Yulong:** disgust; one held palm, two teeth, over the wall. His jealousy deepens.
 - **Yuan and Qingyue:** she felt Hengliu's thunder and was a step from going to him; he begins the treatment on day 2 with her hands in his.

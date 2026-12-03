@@ -147,9 +147,9 @@ The old hunter drained the cup and gripped Yuan's arm. "I walked the mountains w
 
 Xiao Li drank without looking at him and set the cup down so hard the dishes jumped. "Hmph."
 
-The First Elder's voice followed him, loud enough for three tables to hear: "The old Fifth spends twelve years raising a hawk, and another man's sect gets to fly it. Bah!"
+The First Elder's voice followed him, loud enough for three tables to hear: "The old Fifth spends twelve years raising a genius, and another man's sect gets to keep him. Bah!"
 
-Yuan turned back and bowed with a smile. "Then the clan should have raised more hawks of its own, First Elder, for it had sixteen years."
+Yuan turned back and bowed with a smile. "Then the clan should have raised a genius of its own, First Elder."
 
 Someone at the next table choked on his wine, and the jug in Uncle Hong's hands had grown warm from the heat of Yuan's anger.
 
@@ -161,7 +161,7 @@ Xiao Bo did not even raise his head from his plate. "Yang'er, drink it for me."
 
 Xiao Yang stood and reached for the cup, and Yuan held it out to him… without letting go.
 
-To the table it was only an Elder too proud to drink the groom's toast himself, but Xiao Yang was looking anywhere except at Yuan's face.
+To the others at the table, it seemed only that an Elder was too proud to drink the groom's toast himself, but Xiao Yang was looking anywhere except at Yuan's face.
 
 A thread of Scarlet Flame Profound Energy left Yuan's fingertips and entered the porcelain.
 
@@ -189,7 +189,7 @@ Yuan drank the whole bowl in one breath.
 
 "That's it!" The big one roared with laughter and slung an arm around a cousin. "Drink up, Brother Yuan! If you fall over tonight, don't worry, since someone has to keep the bride warm, and I've got a big bed…"
 
-The table laughed, and Yuan put the bowl down and laid his hand on the big man's shoulder, almost in a friendly way.
+Everyone at the table laughed, and Yuan put the bowl down and laid his hand on the big man's shoulder, almost in a friendly way.
 
 *Chi.*
 
@@ -211,15 +211,15 @@ At the far table Che sat upright among his snoring cousins, his face flushed and
 
 "Take an early rest," Xiao Lie said at last, and patted his shoulder with a gentle smile.
 
-Once, whoever offended the Fifth Elder paid tenfold; then his son died, his grandson's profound veins turned out to be crippled, and the old man taught himself to smile and endure, so that no one would collect an old grudge from Che. His back was very straight going up the steps, yet it was also, Yuan thought, a little smaller than it used to be.
+Once, whoever offended the Fifth Elder paid tenfold; then his son died, his grandson's profound veins turned out to be crippled, and the old man taught himself to smile and endure, so that no one would take revenge on Che for his grandfather's old quarrels. His back was very straight as he went up the steps, yet Yuan thought he looked older than he used to.
 
 "They'll be sorry."
 
-The voice came from beside him, low and clear, where Che stood at his elbow, steady now, watching the same back. His fists were clenched so hard the knuckles had gone white, and the corner of his mouth was lifted in a cold smile that Yuan had never seen on his face.
+The voice came from beside him, low and clear, where Che stood at his elbow, steady now, also watching Grandfather go up the steps. His fists were clenched so hard the knuckles had gone white, and the corner of his mouth was lifted in a cold smile that Yuan had never seen on his face.
 
 "They will," Yuan said. He did not say it because it was righteous, but because they had done this to his grandfather, and he wanted them to pay.
 
-Che turned his head, and for a moment the brothers looked at each other without either of them pretending to be drunk or joking, before Che's face was his own again: flushed, mild and tired.
+Che turned his head, and for a moment the brothers looked at each other without either of them pretending to be drunk or joking, before Che put on his usual face again: flushed, mild and tired.
 
 "Go to your wife, Big Brother," he said, and wandered off, swaying a little.
 

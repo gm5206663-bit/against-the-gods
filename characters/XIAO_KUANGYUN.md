@@ -34,7 +34,7 @@ Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to ju
 
 ## 3b · Chapters 08–10 on the page
 
-- **Chapter 08:** the assembly; he eyes Chengzhi; the Powder "stolen"; Xiao Jiu finds the box; Moshan forbids the eagles to go through Yuan; Kuangyun accepts clan law; laughs at Che's expulsion; "Now for the thief."
+- **Chapter 08:** the assembly; he eyes Chengzhi; the Powder "stolen"; Xiao Jiu finds the box; Moshan forbids Xiao Ba and Xiao Jiu to attack Yuan; Kuangyun accepts clan law; laughs at Che's expulsion; "Now for the thief."
 - **Chapter 09:** sends Xiao Ba round Yuan; Chu Yueli freezes Xiao Ba; Moshan names her ("Put ten of me against her"); Kuangyun swallows his words and grovels; Chu Yueli's gift argument ends his claim; Moshan withdraws the Sect's weight ("Least of all in front of Frozen Cloud"); he breaks a chair.
 - **Chapter 10:** takes Yulong as his one-handed attendant; in the Guest Hall the two plan against Che's road and against Lingxi "in a year", and Yulong boasts of the porridge (O069); that night Che, hidden by the Star Concealing Pill, cripples Yulong (tongue and tendons), and the clan's suspicion turns on the Fifth Elder's house (B-34).
 

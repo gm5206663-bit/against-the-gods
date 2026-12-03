@@ -161,10 +161,10 @@ The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she
 
 **Rules:**
 1. **Name the actor.** A pronoun points only to a person named in the same or the previous sentence. A third person in dialogue gets the name or title the speaker would use ("Master", "Senior Chu", "your master"), not a bare "she".
-2. **Name the thing and the number.** Write "the last four sealed entrances", "all fifty-four Profound Entrances", "the porridge debt", never a bare "four" or "fifty-four" or "it".
+2. **Name the thing and the number.** Write "the last four sealed entrances", "all fifty-four Profound Entrances", "making Yulong pay for the poisoned porridge", never a bare "four" or "fifty-four" or "it".
 3. **State the meaning.** If a line matters because of what follows ("so tonight he had to open the last eighteen"), the page says so. Nothing important is carried by implication alone.
 4. **No fragment beats.** No one- or two-word narration sentences ("Four left." "He stopped." "One. Then the next."). Join them into the full sentence canon would write: "Four entrances were still sealed." "The fifty-first entrance opened, and then the fifty-second."
-5. **No cryptic or aphoristic dialogue.** Characters speak in full canon sentences that answer what was asked ("The porridge debt is still yours to collect", not "Still yours"). Banter keeps its playfulness but stays plain.
+5. **No cryptic or aphoristic dialogue.** Characters speak in full canon sentences that answer what was asked ("Making them pay for the porridge is still yours to do", not "Still yours"). Banter keeps its playfulness but stays plain.
 6. **Bare-address lines are rare.** `"Yuan." Her eyes had opened. "…"` once in a scene at most; prefer: Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four entrances."
 7. **No image endings.** A section ends on what happened and what someone feels or decides, said plainly, not on an image left for the reader to decode.
 
@@ -174,8 +174,8 @@ The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she
 |---|---|
 | Four left. He sat with the sweat running off his jaw… and looked at the four dark places in her he could feel and not touch. | Four entrances were still sealed. Sweat was running down his jaw… He could feel those four sealed points clearly, and he could not touch them. |
 | "Yuan." Her eyes had opened. "Tomorrow she looks at all fifty-four." | Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four entrances." |
-| "I'm not tearing you to please your master's arithmetic, Qing Lian." | "I won't tear you apart just so your master's count comes out right, Qing Lian." |
-| He kept the porridge for himself after all. | So he collected the porridge debt himself after all. |
+| "I'm not tearing you to please your master's arithmetic, Qing Lian." | "I won't injure you just so that your master finds all fifty-four open, Qing Lian." |
+| He kept the porridge for himself after all. | So he made Yulong pay for the porridge himself after all. |
 
 `tools/lint_prose.py` **CLARITY** now counts narration fragments of one or two words (speech tags excepted) and bare-address lines per 1000 words: FAIL on a draft over 2.0 (canon Ch.4–36 runs 0–2.9, median ~0.9 by the same count), WARN on an accepted chapter, with every hit listed. The metric cannot see an unnamed "she" inside a long line, so rule 1 and rule 3 are also part of every cold read: for each line of dialogue, ask *who*, *what* and *why* and check that the page answers.
 
@@ -187,6 +187,15 @@ The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she
 11. **Footer quotes are quotes.** A footer that quotes the page quotes the page as it now reads; every prose edit greps its own footer.
 
 `tools/lint_prose.py` **FIGURE** catches the commonest shapes of 8–10 (FAIL on a draft, WARN on an accepted chapter; canon 0). It is a net, not the read.
+
+**W-104 additions (third repeat).** The author quoted Xiao Lie's line "a fairy's word on the Clan Master's ear" and wrote: "Again this instead of clear clean, readable and understandable and canon style. Correct this type of mistakes from everywhere possible." The W-101 rules caught things that act like people; they did not catch *shorthand*, where one small thing stands for a whole event, person or fact and the reader has to unpack it. The full read of Chapters 01–11 found the habit in speech as well as narration:
+
+12. **Say the event, not a token of it.** Not "a fairy's word on the Clan Master's ear" but "the Clan Master has heard Fairy Chu speak for this house with his own ears". Not "the silence itself was the answer" but "he stayed silent for so long that everyone understood it was true". Not "it wasn't my bowl" but "it was my brother who ate it".
+13. **Call people by their names.** Not "the eagles" or "the second eagle" for Xiao Ba and Xiao Jiu (canon never does): their names, "the two men in black" or "the Xiao Sect's men". Not "the Sect's hands", "the city's heads", "the balcony shrieked", "whose silver": "the Sect's men", "the heads of the city's great families", "the girls on the balcony shrieked", "who had paid".
+14. **No borrowed idiom standing for a plan or a feeling.** Not "raising a hawk", "on that man's coat-tails", "a dog with three good legs", "the porridge debt is yours to collect", "the trap closed", "swallow it": write what is planned or felt ("making them pay for the porridge is still yours to do", "Yuan understood that it was a trap", "do not say it").
+15. **A smile is not a thing that holds or moves.** Not "his smile did not move" or "the smile stayed exactly where it was": "he kept smiling".
+
+`tools/lint_prose.py` **SHORTHAND** catches the shapes the W-104 read corrected, in speech and narration (FAIL on a draft, WARN on an accepted chapter; canon Ch.1–38 on disk: 0). `Sara/drafts/compress_scan.py` and `Sara/drafts/list_scan.py` are wider nets that over-match; every hit is judged by hand. Neither replaces the line-by-line read.
 
 ### 8.3 · Every term is earned on the page (USER, W-99, "extremely serious")
 
