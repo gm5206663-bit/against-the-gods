@@ -4,6 +4,20 @@
 
 ---
 
+## 81st pass · W-103 · 2026-12-03 · Chapter 11: Yuan opens six of Chu Yueli's entrances
+
+The author: "Add scene of Yuan open Chu Yueli some pathways also." I asked four questions before writing, because the request ran against O070 ("he can do it for no one else") and against the gap between True 5 and Sky Profound 7. The author answered: both Profound Entrances and meridians; after the examination; several, with Qingyue sending her Profound Energy into him through their paired circulation, which has grown with resonance; Yuan offers.
+
+**Written (Chapter 11, S2, about 1,250 words):** after the bargain, Yuan offers to repay night 4. Chu Yueli says his energy would freeze at her first seal; Qingyue says hers will go with it. Since dawn the paired circulation has changed: her energy passes into his fifty-four with no loss and keeps its own nature, and the two circulations answer each other. Chu Yueli accepts so that she knows the method in her own body before she reports it. He finds 19 of her 54 open and the meridians to six sealed ones narrowed by old cold; he clears each meridian and opens the entrance at its end; her Sky Profound current opens each seal at once. He stops at six, because Qingyue is nearly spent and Chu Yueli's current begins its turn. "Twenty-five. In thirty years of cultivation, I opened two." "Now Frozen Cloud owes you a debt." She settles her current on the roof, which is where she stands when the Clan Master comes.
+
+**Changed to fit:** Yuan's earlier answer became "not for just anyone… a stranger's body". O070 revised; O072 new (USER, with my numbers marked as revisable); B-37 new; S-14 new. Synced CHU_YUELI, MARRIAGE (§4 and the growth rule), TECHNIQUES, RELATIONSHIPS, WORLD_STATE, STATUS, STORY, SCENE_COVERAGE_011, AUTHOR_WORDS W-103. Two lines I caught in my own new text: a guest-in-a-house simile, and "owes you one", a modern phrase; both replaced.
+
+**Open:** Chapter 11 is now about 6,800 words, above the 4–5k norm. The numbers 19, six and 25 are mine and the author can change them.
+
+**Gates:** run_all 0 FAIL · 12 WARN.
+
+---
+
 ## 80th pass · W-102 · 2026-12-03 · Chapter 11 drafted: the grave, the Veins, the fork in the road
 
 The author: "Continue." I read it as: pay the small debts left by W-101, then write the next owed chapter, canon Ch.37–38, the end of arc 1.

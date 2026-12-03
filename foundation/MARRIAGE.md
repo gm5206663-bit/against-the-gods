@@ -91,6 +91,8 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 
 **Cost.** Yuan: deep concentration, sweat, a tired spirit, the dragon blood straining to follow the thread. Qingyue: sharp moments as each seal gives ("Go on"); her channels need the night between sessions.
 
+**For anyone else (O070, O072).** He will not learn a stranger's body. The one case so far follows from the method: Chu Yueli runs the same Frozen Cloud art his Profound Energy learned through Qingyue. On day 5 Qingyue sends her own Profound Energy into him and he carries it into Chu Yueli's meridians, so her own art touches her seals; the old cold in six meridians is cleared first; a Sky Profound current opens each seal at once. Six in about an hour, then Qingyue is nearly spent and Chu Yueli's current turns. It needs Qingyue present.
+
 **Effect.** At the hour of the tiger the Frozen Cloud cold finds the dark places flooded with her own current and turns back; from day 3 her hands wake warm. Secrecy as canon C013: she keeps it; Chu Yueli's "who did this" has a new answer (B-13).
 
 The Veins are not a realm. From day 4 she feels the new speed and smoothness; she still has to cultivate the breakthrough herself, and it comes after she leaves (O055). Neither one-time essence is touched.
@@ -134,5 +136,5 @@ Canon's whole record of dual cultivation (every case, the vital essences, the ca
 - Her agency first, in every scene.
 - No sexual content at sixteen; intensity of feeling is allowed. The full line, by age, is `ROMANCE.md` §2.
 - Track realm, entrances, Intent, Sword Mind, bloodline development, paired-circulation proficiency and Hengliu separately.
-- **What they do together grows, and never stands still** (the author, W-68 and W-69, O051). His foundations take more from each circulation than an ordinary partner's would; with the Adaptation Talent working in it, the circulation, the breath resonance and what grows from them keep developing. No fixed list of what they become: each scene that uses them shows them a step further than the last. Under eighteen this is circulation only (ROMANCE §2).
+- **What they do together grows, and never stands still** (the author, W-68 and W-69, O051). His foundations take more from each circulation than an ordinary partner's would; with the Adaptation Talent working in it, the circulation, the breath resonance and what grows from them keep developing. No fixed list of what they become: each scene that uses them shows them a step further than the last. **Step shown (Chapter 11, O072):** at dawn on day 5, after her fifty-four opened, her Profound Energy passes into his fifty-four with no loss, keeps its own nature in him, and the two circulations answer each other (his fire a little cooler where hers passes, her ice a little warmer); that is what lets him carry her energy into Chu Yueli. Under eighteen this is circulation only (ROMANCE §2).
 - The Seed is intact when she leaves.

@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-03 — eighty-first pass: a scene the author asked for, and a rule of mine it broke
+
+- **W-103:** The author asked for Yuan to open some of Chu Yueli's pathways. My own O070 said he could do it for no one else, and a True 5 boy cannot touch a Sky Profound seal. I asked instead of guessing, and his answer solved both problems: Qingyue's energy, carried through their grown paired circulation, is Frozen Cloud energy, so her master's body takes it. I changed my rule to fit his story, not his story to fit my rule.
+
 ### 2026-12-03 — eightieth pass: the last chapter of arc 1, and my own clock
 
 - **W-102 ("Continue"):** I paid W-101's small debts first, then wrote Chapter 11: the grave, the Veins, the gate, the fork. The worst errors were my own timetable. I had the examination at dawn while the same old man stood at a grave at first light, and I gave Chu Yueli a night "on the roof" when my own O068 put her in the room. A chapter that ends an arc has to agree with every chapter before it, so I checked each claim against Chapter 10's text instead of my memory of it. Two butterflies came out of it: Frozen Cloud now holds a Villa disciple's secret, and canon's three items are never spoken, so a later gift loses its cause. The term the author named in W-99 is now said first by the person canon gives it to.

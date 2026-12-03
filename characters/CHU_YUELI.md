@@ -6,7 +6,7 @@
 
 ## 1 · In the novel
 
-- One of Frozen Cloud Immortal Palace's Seven Fairies; Sky Profound 7. Qingyue's master since Qingyue was twelve. CANON (Ch.31, Ch.38; C012)
+- One of Frozen Cloud Immortal Palace's Seven Fairies; Sky Profound 7. Her Profound Entrance count is not given in canon Ch.1–38; this AU sets 19, opened to 25 by Yuan on day 5 (O072). Qingyue's master since Qingyue was twelve. CANON (Ch.31, Ch.38; C012)
 - Stops Xiao Ba with Ice Profound Energy when Kuangyun orders the marriage document seized (Ch.31). States the rule: Frozen Cloud arts require restraint and abstinence; marriage is not forbidden (Ch.32). CANON
 - Stops Lingxi being taken to the Xiao Sect by pointing out that the Profound Opening Powder had already been given to the local clan, so punishment is the local clan's (Ch.32). CANON
 - Sees Qingyue's 54 open entrances, asks who did it, and takes her to Frozen Cloud Immortal Palace (Ch.38). CANON. In the AU she leaves on day 5, four days after the wedding, the afternoon Kuangyun's party goes (USER, O055, O025).
@@ -32,6 +32,7 @@
 | 05 | day 2 morning: sends her voice into Yuan's ear alone ("Restraint, Jiang Yuan") over the mark; freezes his tea in his hand. He has never heard her voice and knows whose it must be |
 | 07 | day 3: Qingyue sends word of Kuangyun by the icicle transmitter before dinner; she will be close on day 4 |
 | 09 | day 4: the ice, "Master", the thirty-six felt on the steps, "I will be listening"; the east wall (O066, O067) |
+| 11 | day 5: the full examination and the name (O070); the bargain, Milady only; Yuan repays night 4: with Qingyue's Profound Energy carried through him he opens six of her sealed entrances (19 to 25) and clears the meridians to them; "In thirty years of cultivation, I opened two"; "Now Frozen Cloud owes you a debt" (USER, O072); the alibi aloud from the roof; the flight north-west and the hilltop |
 | 10 | night 4: on the roof from the bell; at the fourteenth she comes in at the window ("Take your fire out of her"), carries the current through its turn, watches the last four and the purification; tells Yuan she will remember he never left the room (WORKING, O068; B-32, B-34) |
 
 The month she granted (Chapter 03) is the plan; the departure on day 5 cuts it short (O055).
@@ -45,7 +46,7 @@ Cold, measuring, few words. Protective only of her own. Does not explain herself
 | With | Bond |
 |---|---|
 | Xia Qingyue | master; protective |
-| Jiang Yuan | her disciple's husband; a Villa disciple; possibly the one who opened her disciple's 54. Wary interest; has not forgiven him the mark (Chapter 05, Chapter 07) |
+| Jiang Yuan | her disciple's husband; a Villa disciple; opened her disciple's 54 (she watched the last four, O068) and six of her own (O072). Wary respect; Frozen Cloud now owes him; she has not forgotten the mark (Chapter 05, Chapter 07) |
 | Xiao Kuangyun | contempt |
 
 ## 5 · Forward

@@ -2,11 +2,11 @@
 
 ```card
 STATUS: draft
-CANON BASE: Ch.37 · Ch.38 — the farewell, the kowtow and "time to spread my wings"; the wooden tablet with the white tassel, New Moon City and Sikong Han; Xiao Lie's worry under his calm; Xiao Ying's grave, the three kowtows and the oath; "my name is Yun Che"; the clan's night of searching and the suspicion of an insider; Kuangyun takes Xiao Chengzhi; the Sect leaves in the afternoon on horses by the Sect Master's order; Qingyue's farewell to her father and brother; the profound horses refused for the Profound Floating Technique; Chu Yueli's hands on the wrist, her calm broken, the count (ten, fifteen, twenty-one, Milady's thirty, fewer than five, the Powder's three or four), all fifty-four permanent, no bottleneck, and the name, the Heavenly God's Spiritual Veins; the danger of exposure; Milady's personal disciple, the Ranking Tournament and the Villa's suppression; the flight north-west; Yuanba's veins and New Moon City; "a little homesick". Re-caused: she already watched the last four (O068), so the shock is the full examination and the question goes to Yuan (B-13, O070). Dropped: the three items (B-36). New: the Clan Master at the gate, Ling Wugou, the token, Moshan's refusal, the fork (O071)
+CANON BASE: Ch.37 · Ch.38 — the farewell, the kowtow and "time to spread my wings"; the wooden tablet with the white tassel, New Moon City and Sikong Han; Xiao Lie's worry under his calm; Xiao Ying's grave, the three kowtows and the oath; "my name is Yun Che"; the clan's night of searching and the suspicion of an insider; Kuangyun takes Xiao Chengzhi; the Sect leaves in the afternoon on horses by the Sect Master's order; Qingyue's farewell to her father and brother; the profound horses refused for the Profound Floating Technique; Chu Yueli's hands on the wrist, her calm broken, the count (ten, fifteen, twenty-one, Milady's thirty, fewer than five, the Powder's three or four), all fifty-four permanent, no bottleneck, and the name, the Heavenly God's Spiritual Veins; the danger of exposure; Milady's personal disciple, the Ranking Tournament and the Villa's suppression; the flight north-west; Yuanba's veins and New Moon City; "a little homesick". Re-caused: she already watched the last four (O068), so the shock is the full examination and the question goes to Yuan (B-13, O070). Dropped: the three items (B-36). New: Yuan opens six of Chu Yueli's sealed Profound Entrances and clears the meridians to them, carrying Qingyue's Profound Energy (O072, the author W-103); the Clan Master at the gate, Ling Wugou, the token, Moshan's refusal, the fork (O071)
 EVIDENCE: I
 WITNESS: W-01 (Ch.37–38 read in full in the English translation), W-04 (manhua ch.28 pp.4–16 and ch.29 pp.4–15 viewed page by page); donghua ep.5 unavailable (what was tried is recorded in canon/SCENE_COVERAGE_011.md)
-STAGING: O070 (WORKING: the examination an hour after sunrise, by the door; the count and the name; "how did a True Profound boy know"; her body only; the bargain: Milady and no one else; Yuan's own fifty-four kept off his face; the three items dropped); O071 (WORKING: the Clan Master at the gate and the alibi aloud; Ling Wugou bows to Xiao Lie first and gives the token back to the family; the Villa does not interfere but will ask; Moshan refuses Kuangyun's chase; the hilltop above the fork); O069 (WORKING: Kuangyun's plan for Che's road, ended); O068 (WORKING: she watched the last four); O065 (WORKING: the token); O066 (WORKING: she leaves today); O067 and D16 (USER: no gorge); O055, O056 (USER: day 5; he leaves with her and Ling Wugou); O047 (Yuan's own fifty-four); O058 (Yulong crippled); O060 (tender only behind a shut door); O062 (his mother's needles)
-OC PRESENT: yes — wakes to a knock because this time the fairy used the door; watches a Sky Profound master's hands begin to shake on his wife's wrist and hears her name the legend, and keeps his face still because his own fifty-four are open too; tells her he knows how a sealed entrance is built and will say no more, and that he will learn no other body for anyone; answers the Clan Master in his grandfather's courtyard and kneels to give the Villa's token to the elder who bowed to his grandfather first; kowtows to Xiao Lie as his brother did at dawn; is carried into the sky beside his wife, and on a bare hilltop above the fork says what can be said in front of two Sky Profound masters and holds her warm hand for a few breaths
+STAGING: O072 (USER: the author W-103: Yuan offers to repay night 4; Qingyue sends her Profound Energy through him by the paired circulation, grown since her fifty-four opened; six of Chu Yueli's sealed entrances opened and the meridians to them cleared, nineteen to twenty-five; reported to Milady only; Frozen Cloud owes him); O070 (WORKING: the examination an hour after sunrise, by the door; the count and the name; "how did a True Profound boy know"; not for a stranger; the bargain: Milady and no one else; Yuan's own fifty-four kept off his face; the three items dropped); O071 (WORKING: the Clan Master at the gate and the alibi aloud; Ling Wugou bows to Xiao Lie first and gives the token back to the family; the Villa does not interfere but will ask; Moshan refuses Kuangyun's chase; the hilltop above the fork); O069 (WORKING: Kuangyun's plan for Che's road, ended); O068 (WORKING: she watched the last four); O065 (WORKING: the token); O066 (WORKING: she leaves today); O067 and D16 (USER: no gorge); O055, O056 (USER: day 5; he leaves with her and Ling Wugou); O047 (Yuan's own fifty-four); O058 (Yulong crippled); O060 (tender only behind a shut door); O062 (his mother's needles)
+OC PRESENT: yes — wakes to a knock because this time the fairy used the door; watches a Sky Profound master's hands begin to shake on his wife's wrist and hears her name the legend, and keeps his face still because his own fifty-four are open too; tells her he knows how a sealed entrance is built and will say no more, and that he will learn no stranger's body; then offers to repay her for night 4, and with his wife's Profound Energy running through his arms opens six of a Sky Profound master's sealed entrances until his hands frost over; answers the Clan Master in his grandfather's courtyard and kneels to give the Villa's token to the elder who bowed to his grandfather first; kowtows to Xiao Lie as his brother did at dawn; is carried into the sky beside his wife, and on a bare hilltop above the fork says what can be said in front of two Sky Profound masters and holds her warm hand for a few breaths
 ```
 
 <!--
@@ -136,7 +136,7 @@ Chu Yueli looked at him for a long moment. Yuan guessed that she was thinking of
 
 "Can you do it for someone else?"
 
-"No." Yuan did not hesitate. "I learned her body over four nights, and my own Profound Energy had to learn her cold first. I don't know anyone else's body, and I won't learn one for anyone."
+"Not for just anyone, Senior." Yuan did not hesitate. "I learned her body over four nights, and my own Profound Energy had to learn her cold first. I don't know a stranger's body, and I won't learn one for anyone who asks."
 
 "Master." Qingyue had stood up. "I ask you to keep his name."
 
@@ -155,6 +155,74 @@ Yuan smiled. "Then the Villa will have to work harder, Senior."
 Chu Yueli looked at him without any expression. Qingyue lowered her head, and Yuan saw the corner of her mouth move.
 
 "I will work hard, Master," Qingyue said. "I will not disappoint you."
+
+Yuan had been thinking while they talked. Last night this woman had come in at the window and carried Qingyue's current through its turn when his own limit stopped him. Without her, the last four entrances would still be shut. And today, when the Clan Master came looking for someone to blame for his son, she was the only one whose word about that room nobody could refuse.
+
+"Senior," he said. "I owe you for last night."
+
+Chu Yueli turned her head. "You owe me nothing. I did it for my disciple."
+
+"Then let me repay it for my wife's sake." Yuan bowed. "Senior asked whether I could do this for someone else. For a stranger, I can't. But over these four nights my Profound Energy has learned one kind of cold, and it is the cold of the Frozen Cloud Arts. Your meridians carry the same cold, Senior. If Senior permits, I would like to open some of Senior's sealed Profound Entrances before you leave."
+
+For a moment Chu Yueli said nothing.
+
+"You are at the fifth level of the True Profound Realm, Jiang Yuan," she said. "I am at the seventh level of the Sky Profound Realm. The moment your Profound Energy touched my first seal, my own energy would freeze it, and your meridians along with it."
+
+"His Profound Energy would not go in alone, Master," Qingyue said. "Mine would go with it."
+
+She sat down beside Yuan on the edge of the bed and held out both her hands to him, palms up.
+
+Yuan understood her at once. Since the wedding night they had practised the paired circulation whenever they could, and each time it had grown a little easier. But since dawn it had changed completely. When the last of her entrances opened and he broke through to the fifth level, her Profound Energy no longer met any resistance in him. It passed out of her fifty-four Profound Entrances and into his fifty-four without losing anything on the way, his meridians carried it as easily as his own, and its cold no longer fought his blood. He had felt the two circulations begin to answer each other, his fire turning a little cooler wherever her energy passed and her ice a little warmer, and he had not yet had time to tell her. She had felt it too.
+
+"It will be her Frozen Cloud Profound Energy, Senior, and it will keep its own nature inside me," Yuan said. "I only guide it, and set the needles. When it reaches your seal, it is your own art that touches you, not my fire."
+
+Chu Yueli looked at her disciple's hands for a long moment.
+
+"When I report this to Milady, she will ask me what this method is," she said at last. "If I am going to describe it to her, I had better know it in my own body." She sat down at the table and laid her left wrist on it. "Begin. If anything goes wrong, I will stop it myself."
+
+Yuan unrolled his mother's silver needles on the table. He took Qingyue's left hand in his right, and she sent her Profound Energy into his palm. It ran up his arm, through his chest and down his left arm, and he could feel it the whole way, cold and clean, keeping its own nature as he had promised. He set two fingers of his left hand on Chu Yueli's wrist and let a single thread of it into her meridians to look.
+
+The cold inside her was far deeper than Qingyue's. Her Profound Energy was so dense and so strong that his thread was almost nothing beside it, and he went very slowly, one meridian at a time, until he could see the whole of her body's map. Nineteen of her fifty-four Profound Entrances were open. The other thirty-five were sealed. And around six of the sealed entrances below her dantian, the meridians themselves had narrowed. Old cold had settled in them, so thick that her own circulation passed through those meridians more slowly than through any others.
+
+"Senior. The meridians around your lower entrances are blocked by old cold."
+
+"I know," Chu Yueli said. "My own art cannot move it."
+
+"Hers can, if I carry it there." Yuan took a needle. "I will clear the meridian first, and then open the entrance at its end. Six, if Senior permits."
+
+Chu Yueli closed her eyes. "Begin."
+
+He set the first needle over the meridian nearest the first of the six. Qingyue's thread ran down it beside Chu Yueli's own current, without fighting it, and at the narrow place it did not push. It stayed there, as cold as the old cold itself, and moved through it a little at a time. When the meridian was clear, Yuan felt Chu Yueli's circulation speed up through it at once. The thread went on to the sealed entrance at the end and touched the seal, and waited.
+
+With Qingyue, this had been the longest part. Each seal had needed many breaths before it began to give, and then her own current had needed time to push it aside. Chu Yueli's current was a Sky Profound master's. The moment the seal began to give, her Profound Energy struck it from inside, and the entrance opened all at once. A breath of cold air left her lips, and she drew in a sharp breath.
+
+"Run your art through it once, Senior, so that it stays open."
+
+She did. Yuan moved the needle.
+
+The second went the same way, and the third. By the fourth, his arms were cold to the elbows, and frost had formed on the backs of his hands where Qingyue's energy ran under the skin. Qingyue's face had gone white, and she kept her eyes closed and her breathing even, and did not let her hand loosen in his. By the fifth, sweat was running down Yuan's back in spite of the cold.
+
+After the sixth entrance opened, Yuan felt Qingyue's hand begin to tremble. At the same moment, the whole flow of Chu Yueli's Profound Energy began to change, exactly as Qingyue's had changed on the third night, every meridian adjusting at once to carry the new paths.
+
+Yuan drew the thread out and took the needle away. "That is six, Senior. Her energy is almost spent, and your current has begun its turn. I won't go further today."
+
+Chu Yueli sat with her eyes closed for a long time. When she opened them, she looked first at her disciple, who was leaning against Yuan's shoulder with her eyes still shut, and then at Yuan.
+
+"Twenty-five," she said quietly. "In thirty years of cultivation, I opened two."
+
+Yuan said nothing.
+
+"This will also go to Milady, and to no one else." Chu Yueli stood up, and for the first time since he had known her, she inclined her head to him slightly. "You have repaid your debt, Jiang Yuan. Now Frozen Cloud owes you a debt."
+
+She went to the window and opened it. "I will be on the roof until my current settles. It will take an hour." Then she was gone, and the frost on the window paper began to melt.
+
+Qingyue opened her eyes. Her hands were cold again for the first time in two days, and Yuan held them between his own until they were warm.
+
+"The paired circulation," she said. "You felt it change at dawn."
+
+"I felt it. So did you."
+
+"I felt it." She rested her head against his shoulder again. "We will find out what it is when I come back."
 
 ## The Villa's Elder
 
@@ -380,9 +448,11 @@ Then he turned west, and Ling Wugou took him by the shoulder, and they rose into
 - Sword Souls: 3 (held; not drawn)
 - Hengliu: on his back (O052)
 - Virgin Seed: intact (O022)
+- Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (19 before; six opened by Yuan on the morning of day 5 with Qingyue's Profound Energy, and the blocked meridians to them cleared, O072); her current settled on the roof within the hour
+- Paired circulation: changed at dawn on day 5, after her fifty-four opened: her Profound Energy passes into him with no loss and keeps its nature in him; the two circulations answer each other (O051, O072); not yet named or tested further
 - Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified: Chu Yueli examined all fifty-four on the morning of day 5 and named them the Heavenly God's Spiritual Veins (O070); flying north-west with her master to the Frozen Cloud Immortal Palace and seclusion (O066); Spirit 1 after she leaves (O055)
 - Location: the hilltop above the fork, in the afternoon of day 5; Yuan flying west with Ling Wugou toward the Villa; Qingyue flying north-west with Chu Yueli; Xiao Lie and Lingxi at home, with the Villa's white-jade token on the stone table; Yun Che gone from the city at first light by the small roads, toward New Moon City and Sikong Han; the Xiao Sect riding home with Xiao Chengzhi
-- Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); tongue cut; tendons of the left hand and behind both knees severed (O069); left behind on his bed · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawed
+- Wounds: Yuan: frost scars on both forearms (knitting); arms chilled to the elbows from carrying her energy (passing) · Qingyue: palms scalded (healing); her Profound Energy nearly spent on the morning of day 5 (recovering) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); tongue cut; tendons of the left hand and behind both knees severed (O069); left behind on his bed · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawed
 ### Butterflies shown
 - B1 B-13/O068 (O070) -> Chu Yueli watched the last four, so canon's "Impossible!" at the moment of flight is gone; the examination an hour after sunrise is the full one (none closed, the twenty-one cleaner, no obstruction), her calm breaks anyway, and her question goes to Yuan: "Do you understand what you have done?"
 - B2 B-14 -> she measures both on day 5: all fifty-four in Qingyue; Ling Wugou measures Yuan in the air ("Fifth level of the True Profound Realm.")
@@ -395,19 +465,21 @@ Then he turned west, and Ling Wugou took him by the shoulder, and they rose into
 - B9 O069 (O071) -> Kuangyun's plan for Che's road ends at the western gate on Moshan's word; Che had heard it in the Guest Hall and left by the small roads before the city woke
 - B10 B-29 -> Chengzhi rides with the Sect; Xiao Ze's pride; Yulong left behind on his bed; the suspicion that canon gives Xiao Ze has no ground here (Yulong was already ruined)
 - B11 B-30/D16 -> no gorge: the farewell and the tablet happen at Xiao Ying's grave, and Lingxi is kept home because the Clan Master's men watch the gate
+- B13 B-37 (O072) -> Yuan repays night 4: with Qingyue's Profound Energy carried through him, he opens six of Chu Yueli's sealed entrances (nineteen to twenty-five) and clears the meridians to them; "In thirty years of cultivation, I opened two"; "Now Frozen Cloud owes you a debt"
 - B12 O056 -> the two parties fly north-west together and part on a hilltop above the fork; Chu Yueli's last words are sent to Yuan alone
 ### Wires
-SPENT: Chu Yueli's examination of all fifty-four (Ch.37) · the name, the Heavenly God's Spiritual Veins (TERMS Held released) · Xiao Ying's grave and the tablet · Kuangyun's plan for Che's road · Ling Wugou's arrival (O056, O065) · Chu Yueli's alibi · ALIVE: Chu Yueli's report to Milady (who will know Yuan's name); Yuan's own fifty-four unknown to Frozen Cloud; Yuanba's veins and New Moon City next month; Sikong Han and the tablet; the white-jade token on the stone table; the Clan Master's search for Che and his hatred of the Fifth Elder's house; Kuangyun's grudge and Lingxi "in a year"; letters every month; "I'll fly to your palace myself"; Che's three years and "I'm the one who will come home first"; the Villa Master will want to hear about True 5 from Yuan
+SPENT: Chu Yueli's examination of all fifty-four (Ch.37) · the name, the Heavenly God's Spiritual Veins (TERMS Held released) · Xiao Ying's grave and the tablet · Kuangyun's plan for Che's road · Ling Wugou's arrival (O056, O065) · Chu Yueli's alibi · Yuan's debt for night 4 (repaid with six entrances, O072) · ALIVE: Frozen Cloud's debt to Yuan; what the paired circulation has become since dawn ("We will find out what it is when I come back"); Milady may want her own entrances opened; Chu Yueli's report to Milady (who will know Yuan's name); Yuan's own fifty-four unknown to Frozen Cloud; Yuanba's veins and New Moon City next month; Sikong Han and the tablet; the white-jade token on the stone table; the Clan Master's search for Che and his hatred of the Fifth Elder's house; Kuangyun's grudge and Lingxi "in a year"; letters every month; "I'll fly to your palace myself"; Che's three years and "I'm the one who will come home first"; the Villa Master will want to hear about True 5 from Yuan
 ### Discoveries
+- S-14 Chu Yueli -> Yuan opens six of her own sealed entrances with Qingyue's Profound Energy; she will tell Milady and no one else (S2)
 - S-04 Chu Yueli -> examines all fifty-four and asks Yuan how; he answers only that he knows how a sealed Profound Entrance is built (S2)
 - S-13 Clan, Xiao Yunhai -> Ling Wugou says the Villa Master sent him and will ask after the family that raised his disciple; "personal disciple" is not said (S3)
 - S-10 Jiang Yuan -> no change; Che's message through Xiao Lie says nothing of the Yun name (S3)
 ### Panels
 - S1 · focal: Yun Che · source: Ch.37 (the kowtow, the tablet, New Moon City and Sikong Han, Xiao Lie's worry, the grave, the oath, "my name is Yun Che"); manhua ch.29 p.15; AU D16, O069 (the plan for his road heard in the Guest Hall)
-- S2 · focal: Jiang Yuan · source: Ch.37 (the hands on the wrist, the calm broken, the count, the name, Milady's wish) and Ch.38 (only the ancient gods, the secret, the personal disciple, the Ranking Tournament, the Villa's suppression); manhua ch.29 pp.4–10; AU O070, O068, O047
+- S2 · focal: Jiang Yuan · source: Ch.37 (the hands on the wrist, the calm broken, the count, the name, Milady's wish) and Ch.38 (only the ancient gods, the secret, the personal disciple, the Ranking Tournament, the Villa's suppression); manhua ch.29 pp.4–10; AU O070, O068, O047, O072 (the six entrances, the author W-103)
 - S3 · focal: Xiao Lie · source: Ch.37 (the clan's night of searching, the insider); AU O071, B-34, O065, O056
 - S4 · focal: Xia Qingyue · source: Ch.37 (the Sect leaves with Chengzhi on horses; the farewell to father and brother; the horses refused) and Ch.38 (Yuanba to New Moon City); AU O071, B-29
 - S5 · focal: Jiang Yuan · source: Ch.38 (the flight north-west, Yuanba's veins, "a little homesick", distance at the Sky Profound Realm); AU O056, O071, O060
 SPECTATOR TEST: PASS — a boy kneels at the wrong father's grave at dawn and an old man presses a wooden tablet into his hand; "Tell him he promised"; "My name is Yun Che"; a fairy knocks; frost cracks across the window paper as two hands close on one wrist; "the Heavenly God's Spiritual Veins"; a grey Clan Master names two grandsons and a white robe answers from the roof; an ordinary-looking elder walks past him and bows to the old man at the stone table; a jade token is handed back; "We ride"; a giant lifts his sister off her feet; two masters fly into the sky; on a bare hilltop a warm hand is held for a few breaths; "See that you reach it as well, Jiang Yuan"
-PERSONALITY TEST: PASS — bold and playful ("This time she used the door"; "Then the Villa will have to work harder, Senior"; "Then I will wait outside the gate, Senior, until she comes out"); intelligent and fixed on his own ("I know how a sealed Profound Entrance is built, Senior." "I won't say more than that."; "I don't know anyone else's body, and I won't learn one for anyone"); competitive with his brother ("Then I will have to come home earlier than him, Grandfather"); tender only behind a shut door (O060): in front of two Sky Profound masters he only holds her hand
-COST TEST: PASS — both grandsons leave the Fifth Elder's courtyard on the same day, and an old man and a girl are left in a clan whose Clan Master hates them; Lingxi could not give Che his bundle herself; Yuan's secret now reaches a sect head through Chu Yueli's report; Kuangyun's grudge and his "in a year" are alive; Qingyue leaves her father, her brother and her husband in one afternoon, and goes into seclusion
+PERSONALITY TEST: PASS — bold and playful ("This time she used the door"; "Then the Villa will have to work harder, Senior"; "Then I will wait outside the gate, Senior, until she comes out"); intelligent and fixed on his own ("I know how a sealed Profound Entrance is built, Senior." "I won't say more than that."; "I don't know a stranger's body, and I won't learn one for anyone who asks"; "I owe you for last night"); competitive with his brother ("Then I will have to come home earlier than him, Grandfather"); tender only behind a shut door (O060): in front of two Sky Profound masters he only holds her hand
+COST TEST: PASS — both grandsons leave the Fifth Elder's courtyard on the same day, and an old man and a girl are left in a clan whose Clan Master hates them; Lingxi could not give Che his bundle herself; Yuan's secret now reaches a sect head through Chu Yueli's report; six entrances cost Yuan frost to the elbows and nearly all of Qingyue's Profound Energy hours before her first flight, and make Frozen Cloud his debtor; Kuangyun's grudge and his "in a year" are alive; Qingyue leaves her father, her brother and her husband in one afternoon, and goes into seclusion

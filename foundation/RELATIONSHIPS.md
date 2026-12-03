@@ -68,7 +68,8 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Xiao Lie, Lingxi:** the kowtow at the stone table; "Grow strong, and stay alive"; Lingxi held quietly; both boys gone on one day (B-27).
 - **Jiang Yuan – Yun Che:** a race home: "Then I will have to come home earlier than him, Grandfather."
 - **Chu Yueli – Jiang Yuan:** she knocked; she asked how and got half an answer; she will tell Milady and no one else (O070); she gives the alibi aloud; her last words reach him alone: "See that you reach it as well, Jiang Yuan." Wary respect, and a rival's irony (the Villa's disciple made Frozen Cloud's best hope).
-- **Chu Yueli – Xia Qingyue:** the Heavenly God's Spiritual Veins; Milady's personal disciple; the master's calm broken.
+- **Chu Yueli – Xia Qingyue:** the Heavenly God's Spiritual Veins; Milady's personal disciple; the master's calm broken; the disciple spends her own Profound Energy on her master's entrances.
+- **Chu Yueli – Jiang Yuan (the six):** he repays night 4 by opening six of her sealed entrances with Qingyue's energy; she inclines her head to him for the first time: "Now Frozen Cloud owes you a debt" (O072).
 - **Ling Wugou – Jiang Yuan:** few words; True 5 noted: "The Villa Master will want to hear about it from you."
 - **Ling Wugou – Xiao Lie:** the first bow; the token left with the family on the Villa Master's word (O071).
 - **Xiao Yunhai – the Fifth Elder's house:** turned away at the gate by a fairy's word and a Villa elder's question; his hatred turns on Che.
