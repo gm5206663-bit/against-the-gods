@@ -23,8 +23,8 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | A Good Beginning | **accepted** (re-accepted W-70; W-86 fix re-accepted W-91); "Clan Head" → Clan Master and three clipped lines revised W-99 (`REVISION_2026-12-03_CH01-02_W99_TERMS.md`); ten poetic or elliptical lines revised W-100 (`REVISION_2026-12-03_CH01-02_W100_CLARITY.md`), **awaiting re-acceptance** | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
-| 02 | The Procession | **accepted** (re-accepted W-70); one narration line revised W-93 (canon copy, `REVISION_2026-12-03_CH02_W93_CANONCOPY.md`) and two lines W-99 ("Clan Head", "Cover."; `REVISION_2026-12-03_CH01-02_W99_TERMS.md`); six lines W-100 (`REVISION_2026-12-03_CH01-02_W100_CLARITY.md`), **awaiting re-acceptance** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.8k words; W-66 canon cadence 13.6 accepted W-70) |
+| 01 | A Good Beginning | **accepted** (re-accepted W-70; W-86 fix re-accepted W-91); "Clan Head" → Clan Master and three clipped lines revised W-99 (`REVISION_2026-12-03_CH01-02_W99_TERMS.md`); ten poetic or elliptical lines revised W-100 (`REVISION_2026-12-03_CH01-02_W100_CLARITY.md`), nineteen figurative or unclear lines revised W-101 (`REVISION_2026-12-03_CH01-02_W101_FIGURES.md`), **awaiting re-acceptance** | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
+| 02 | The Procession | **accepted** (re-accepted W-70); one narration line revised W-93 (canon copy, `REVISION_2026-12-03_CH02_W93_CANONCOPY.md`) and two lines W-99 ("Clan Head", "Cover."; `REVISION_2026-12-03_CH01-02_W99_TERMS.md`); six lines W-100 (`REVISION_2026-12-03_CH01-02_W100_CLARITY.md`) and thirteen W-101 (`REVISION_2026-12-03_CH01-02_W101_FIGURES.md`), **awaiting re-acceptance** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.8k words; W-66 canon cadence 13.6 accepted W-70) |
 | 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-43 canon style, W-44 costs, W-55 register; ~5.0k words) |
 | 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-02 (Sara, W-43, W-44 costs, W-66 canon cadence 14.4; ~5.0k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
 | 05 | Still Tonight | **draft** | Ch.9 (second half)–13: Yulong's order, the Pearl, the grass and the red-haired girl, Lingxi on the hill; Yuan's dawn: the robe, the stable, the mark at breakfast | 2026-12-02 (Sara, W-51, W-64 stable, W-66 canon cadence 14.0; ~5.0k words) |
@@ -38,7 +38,7 @@
 
 Mirrors `python3 tools/state.py --current` (Chapter 10 footer).
 
-- Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through on the paired cycle after the fifty-four
+- Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through in the paired circulation after the fifty-four
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; not drawn)

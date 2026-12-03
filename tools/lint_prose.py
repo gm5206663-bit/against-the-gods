@@ -47,6 +47,11 @@ Profound terms 1.6–9.5 per 1000 words)
                quote followed by a narration beat and more speech ('"Yuan." Her eyes
                had opened. "…"'). W-98: "clear and clean and canon style but you do
                poetic"; WRITING §8.2. Lists every hit so each can be rewritten.
+  FIGURE       personification ("the cold … knew", "the room waited"), feeling as matter
+               ("the warmth curdled", "the smile thinned"), "something moved in her eyes",
+               and listed image metaphors, in narration — FAIL on a draft, WARN on an accepted
+               chapter. Canon Ch.4–36 on disk: 0 hits. W-100: the line-by-line read found these
+               inside long sentences, where CLARITY's length count cannot see them.
 NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
@@ -98,6 +103,37 @@ def clarity_hits(prose):
             n = len(C.words(sent))
             if 1 <= n <= 2 and not sent.startswith("*") and not TAG.match(sent):
                 hits.append(("fragment", sent[:60]))
+    return hits
+
+
+# FIGURE (W-100): figurative lines that CLARITY's length count cannot see. Calibrated on
+# canon Ch.4-36 on disk: 0 hits in all 33 chapters. Each pattern is one of the shapes the
+# author's W-98 correction named (poetic, abstract metaphor, personification) as found
+# inside long sentences by the W-100 line-by-line read.
+_INAN = (r"cold|heat|warmth|silence|quiet|wind|air|blood|fury|anger|rage|room|night|dark|darkness|"
+         r"sky|frost|ice|fire|candles?|lamp|lantern|thread|current|banner|window|pressure|jade|token|pearl")
+_MIND = (r"answered|told|knew|decided|waited|remembered|wanted|learned|listened|asked|refused|"
+         r"understood|forgot|made up its mind|went looking|did not ask|had nowhere left|had no right")
+FIGURE = [
+    ("personification", re.compile(r"(?<!\bin )(?<!\bof )(?<!\bfrom )\b(?:the|her|his|its|their|that|this)\s+(?:\w+\s+)?(?:" + _INAN + r")\s+(?:" + _MIND + r")\b", re.I)),
+    ("feeling as matter", re.compile(r"\b(?:warmth|smile|grin|laugh|cheer|anger|fury|hope)\s+(?:curdled|thinned|surfaced|sank again|went out of (?:him|her))\b", re.I)),
+    ("vague something", re.compile(r"\bsomething\s+(?:moved|crossed|stirred|surfaced|shifted|flickered|old and cold|cracked)\s+(?:in|across|at|through|over|under)\s+(?:his|her|their|the)\s+(?:\w+\s+)?(?:eyes|face|chest|heart|voice|mouth)\b", re.I)),
+    ("vague something", re.compile(r"\bsomething in (?:his|her|their) (?:face|eyes|voice|chest|heart) (?:warmed|moved|changed|cracked|eased|broke|softened)\b", re.I)),
+    ("image metaphor", re.compile(r"\b(?:like a map drawn in|the gap had no bottom|was a nail|meant less than the wind|stars over a winter|the colour of (?:cold|anger|grief|fear)(?![ ]\w))\b", re.I)),
+]
+
+
+def figure_hits(prose):
+    """W-100 / WRITING §8.2: personification and abstract metaphor inside narration."""
+    hits = []
+    for para in prose.split("\n"):
+        para = para.strip()
+        if not para or para.startswith(("#", "|", ">", "-", "<!--")):
+            continue
+        narr = QUOTE.sub(" ", para)
+        for kind, rx in FIGURE:
+            for m in rx.finditer(narr):
+                hits.append((kind, narr[max(0, m.start() - 30):m.end() + 30].strip()))
     return hits
 
 
@@ -227,6 +263,13 @@ def run():
             eg = "; ".join(f"{k}: '{t}'" for k, t in ch_hits[:6])
             msg = (f"{tag} CLARITY: {cl:.1f} clipped/elliptical lines per 1000 (canon 0–2.9, median ~0.9) — "
                    f"name who, what and why in full canon sentences (W-98, WRITING §8.2). {len(ch_hits)} hit(s), e.g. {eg}")
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # FIGURE (W-100): personification and abstract metaphor; canon Ch.4-36 has none by this count
+        fg = figure_hits(p)
+        if fg:
+            eg = "; ".join(f"{k}: '{t}'" for k, t in fg[:6])
+            msg = (f"{tag} FIGURE: {len(fg)} figurative line(s) (canon Ch.4-36: 0) — say plainly who feels or does what "
+                   f"(W-98, W-100, WRITING §8.2), e.g. {eg}")
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):

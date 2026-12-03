@@ -73,7 +73,7 @@ It was a zhengtu, one of the humped, horned beasts of the ore haulers, famous fo
 
 "Aaah!"
 
-The crowd screamed and scattered in every direction. Old Hong's saber came half out of its sheath… and the blade hummed faintly, turning toward Yuan instead of toward the beast. Blades had always done that near him whenever his blood stirred.
+The crowd screamed and scattered in every direction. Uncle Hong's saber came half out of its sheath… and the blade hummed faintly, turning toward Yuan instead of toward the beast. Blades had always done that near him whenever his blood stirred.
 
 Yuan turned the white horse directly across the beast's path.
 
@@ -87,7 +87,7 @@ A red-gold light flashed through his eyes. From the Scarlet Flame True Dragon bl
 
 The zhengtu stopped dead ten paces away.
 
-Its four legs locked rigid and its eyes rolled until only the whites showed, for its blood understood what had just looked at it: a presence its entire bloodline had to bow before. Its head sank until its horns scraped the flagstones, and it backed away trembling, one step at a time, until its white-faced carter caught the broken traces.
+Its four legs locked rigid and its eyes rolled until only the whites showed, for its bloodline had sensed the dragon might of a creature that its entire bloodline had to bow before. Its head sank until its horns scraped the flagstones, and it backed away trembling, one step at a time, until its white-faced carter caught the broken traces.
 
 The whole street had fallen completely silent.
 
@@ -97,7 +97,7 @@ Yuan drew the dragon might back into his blood. On the bank, quite a few people 
 
 "Is Young Master Yuwen here?" he called out. "The road is clear now. If you still intend to stop this wedding, this would be a very good place for it."
 
-No one stepped forward. Halfway down the bank, a young man in blue silk suddenly found something extremely interesting on the far side of the canal, and the crowd roared with laughter.
+No one stepped forward. Halfway down the bank, a young man in blue silk hurriedly turned his face away toward the far side of the canal, and the crowd roared with laughter.
 
 *Let the whole city remember this,* Yuan thought, and sat back down in the saddle.
 
@@ -135,7 +135,7 @@ Then his eyes moved past the white horse, and his whole face changed.
 
 "Fine," Yuanba said darkly. "After the wedding." Then he slapped his forehead with a loud *pa*. "Ah! My sister's ready! I'll go open the inner door!" He thundered back up the steps.
 
-Xia Hongyi was waiting at the gate, a little plump, with a face that made strangers think of the word *honest*.
+Xia Hongyi was waiting at the gate, a little plump, with an honest, kindly face.
 
 Yuan dismounted and bowed. "Uncle Xia."
 
@@ -193,9 +193,9 @@ At thirteen, on the night of his Third Sword Tribulation, the Sword Qi went wild
 
 Today the cold was stronger than ever. It ran past his wrist toward his elbow, and his fingers began to stiffen.
 
-His blood answered.
+His Scarlet Flame bloodline reacted at once.
 
-*Boom!* Inside his chest, the Scarlet Flame bloodline erupted! It had never felt her cold this strong before, and it reacted exactly as a dragon reacts to anything that intrudes upon its territory: it attacked. Burning Profound Energy surged down his arm and slammed head-on into the cold in his palm.
+*Boom!* Inside his chest, the Scarlet Flame bloodline erupted! It had never felt her cold this strong before, and it reacted exactly as a dragon reacts to anything that intrudes upon its territory: it attacked. The burning-hot Scarlet Flame Profound Energy surged down his arm and slammed head-on into the cold in his palm.
 
 *Chi——!*
 
@@ -217,7 +217,7 @@ Inside the sedan, Xia Qingyue laid her right hand in her lap and looked down at 
 
 That cold had been their private greeting ever since they were children, and it meant *I am here*.
 
-Today she had meant to send a little more than usual. Then his blood had answered… and it had attacked her. For one breath it had tried to swallow her Profound Energy whole, and her own Frozen Cloud energy had struck back by instinct. If either of them had pushed even a little harder, one of them would have been hurt, and her fingertips were still stinging. *Fire-attribute? No… this is purer and fiercer than any fire-attribute Profound Energy I have ever touched.*
+Today she had meant to send a little more than usual. Then his bloodline had reacted… and it had attacked her. For one breath it had tried to swallow her Profound Energy whole, and her own Frozen Cloud energy had struck back by instinct. If either of them had pushed even a little harder, one of them would have been hurt, and her fingertips were still stinging. *Fire-attribute? No… this is purer and fiercer than any fire-attribute Profound Energy I have ever touched.*
 
 Yet he had not let go, and had forced his own blood down without the slightest change in his expression.
 
@@ -227,7 +227,7 @@ She knew exactly when he had begun to suppress it. It had been before dawn, at t
 
 At twelve, Xia Qingyue had told her master that the Frozen Cloud rule, that a disciple's heart must stay as cold and still as a frozen cloud, would never apply where Jiang Yuan was concerned. Chu Yueli had looked at her for a long time, and when the wedding day was set, she had allowed her one month in her husband's house before she must return to the sect.
 
-Beneath the beads, alone in the swaying red darkness, she smiled.
+Beneath the beads, alone in the swaying sedan, she smiled.
 
 ## Three Bows
 
@@ -235,7 +235,7 @@ The road back passed without any trouble at all, much to the disappointment of e
 
 Xiao Lie stood at the gate to receive the guests, and the street behind them was packed from wall to wall.
 
-The bridal sedan stopped. Xia Dongling, the maid who had served Qingyue since they were both small, lifted the curtain, and when Xia Qingyue stepped down, the roar of the crowd died at once, and the whole street drew in its breath as though a painted immortal had stepped down from the wall.
+The bridal sedan stopped. Xia Dongling, the maid who had served Qingyue since they were both small, lifted the curtain, and when Xia Qingyue stepped down, the roar of the crowd died at once, and everyone in the street drew in a breath, as though an immortal had stepped down out of a painting.
 
 Dongling wound a red silk sash around her mistress's hand, and the other end of it was already tied to Yuan's. He led her over the brazier, across the Xiao threshold and into the great hall.
 
@@ -287,7 +287,7 @@ A few people laughed.
 
 Yuan turned his head and smiled at him. "Then the clan should thank that mule, Second Elder. Your grandson found her himself, when every horse in the stables came down with the runs this morning… every horse except mine."
 
-This time the laughter was no longer at Xiao Che. Xiao Bo's smile stayed exactly where it was, which was worse than if it had vanished, and behind Yulong, Xiao Yang went very still.
+This time the laughter was no longer at Xiao Che. Xiao Bo kept smiling as if nothing had happened, which was more frightening than if he had shown his anger, and behind Yulong, Xiao Yang went very still.
 
 The joke had been Yuan's first answer, but he was still angry, and this time he did not hold the anger back.
 
@@ -363,7 +363,7 @@ She stopped three steps from him and looked up into his face.
 
 She did not deny it. "And whenever you look at me, your eyes still say what they have said since you were twelve: that you want me."
 
-"And it never will." He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "You'll have to get used to it."
+"That will never change." He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "You'll have to get used to it."
 
 For a moment neither of them moved.
 
@@ -387,13 +387,13 @@ He gave a short laugh, thinking she meant the hall. "The anger? I spent most of 
 
 She raised her hand and laid two fingers against his chest, over his heart.
 
-A thread of cool Profound Energy entered him, gentle this time, and moved slowly along every meridian, examining each one as it passed. His channels took it in without the slightest resistance, as though they had always known its shape. It went down into his dantian, found the place where his surging Profound Strength was pressing against the barrier, and stopped there.
+A thread of cool Profound Energy entered him, gentle this time, and moved slowly along every meridian, examining each one as it passed. His meridians accepted it without the slightest resistance, as if they had long been used to it. It went down into his dantian, found the place where his surging Profound Strength was pressing against the barrier, and stopped there.
 
 "You have been at the bottleneck of the fourth level of the True Profound Realm since dawn," Xia Qingyue said, "since the moment a servant came galloping to my gate." Her eyes did not leave his. "Fear can push a bottleneck like that. So can anger, and so can other things… and you have been holding it shut by force all day."
 
 "I wasn't going to break through on a horse with half the city watching." One corner of his mouth tilted up. "Some things I would rather do in private… with my wife."
 
-"No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it, but this time he held it on a short leash, and the two Profound Energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue, "and no one from the city can see you in this room. Break through now."
+"No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it, but this time he kept it firmly under control, and the two Profound Energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue, "and no one from the city can see you in this room. Break through now."
 
 The red candles burned on. In his own room, with Hengliu on the wall, his wife kept her hand over his heart, and the bottleneck he had held shut since dawn slowly began to loosen.
 
@@ -413,10 +413,10 @@ The red candles burned on. In his own room, with Hengliu on the wall, his wife k
 - B2 O038/O029 -> the donghua's zhengtu on the road meets the dragon line: it stops, bows and backs away; Yuan aims his practised dragon presence at the beast; a crowded street feels the edge of it, and he lets it (W-44)
 - B3 B-10 -> Xiao Che reads the groom's liver from his eyes; Yuan, Xia Hongyi and Qingyue each notice the change in him, and Qingyue tells Yuan to watch him gently
 - B4 D04 -> Yuanba's "brother-in-law" was always Yuan's; his hug (the donghua's lift of man and horse) lands on the groom, and his anger lands on whoever put Che on the mule; the brothers' "after the wedding" heard from both
-- B5 O034 -> Xia Hongyi's speech is to Yancheng's son; Yuan's vow gives Qingyue's choice its own voice ("she'll prove that wrong herself"); canon's "sleeping dragon" vow is dead with the cripple-groom
+- B5 O034 -> Xia Hongyi's speech is to Yancheng's son; Yuan's vow gives Qingyue's choice its own voice ("she will prove that wrong herself"); canon's "sleeping dragon" vow is dead with the cripple-groom
 - B6 O040 -> the cold hand is a greeting with a history: her cold hands eased his Sword Qi at seven; Frozen Cloud ice at his Third Tribulation; today his dragon blood attacks her cold, hers strikes back, and he forces his own blood down without letting go (W-44)
 - B7 O036/B-12 -> Situ Xuan in the governor's party: a question for an insult, aimed at the bride; the Lantern Festival refusal named from Yuan's side
-- B8 B-16/D04 -> Yuan answers Xiao Bo's mule barb with a joke that turns the laugh onto the stable story, then gives the second answer in front of the hall (Xiao Yang at nineteen against True Profound at thirteen); Xiao Bo's cup cracks; her cold through the sash backs him instead of stopping him; Xiao Lie does not ask for an apology; the Second Elder's branch becomes his open enemy (W-44); the Elders' barbs cannot call the groom trash: they hit Xiao Lie through Yuan's outside name, the Villa that will take him, and Xiao Che's mule; the Third Elder's brag becomes "not True Profound, but a Xiao"
+- B8 B-16/D04 -> Yuan answers Xiao Bo's mule barb with a joke that turns the laugh onto the stable story, then gives the second answer in front of the hall (Xiao Yang at nineteen against True Profound at thirteen); Xiao Bo's cup cracks; her cold through the sash backs him instead of stopping him; Xiao Lie does not ask for an apology; the Second Elder's branch becomes his open enemy (W-44); the Elders' barbs cannot call the groom trash: they hit Xiao Lie through Yuan's outside name, the Villa that will take him, and Xiao Che's mule; the Third Elder's brag becomes "Not the True Profound Realm, of course. But he is a Xiao"
 - B9 O022/O017 -> the two-finger touch reads Yuan, not a crippled vein: he is at the edge of True 4 since dawn; the night's breakthrough is set up (Chapter 04)
 ### Wires
 SPENT: the two grooms with the breath (road) · ALIVE: the Second Elder's branch as Yuan's open enemy; Young Master Yuwen shamed on the canal bank; Situ Xuan answered to her face (W-45); the poison and who carried it (S-08); the mule and the stable lie; Xiao Yang's eyes on Che in the hall; Xiao Che's changed manner and his medicine (S-06; Yuan now watching "gently"); Qingyue's true realm (S-07: Yuan no longer wants to keep their arrangement); the fourth level opening; the month Chu Yueli gave her; Situ Xuan's resentment; Xiao Bo's barb and Xiao Lie's white knuckles; the dragon presence used once in public · RESTED: Hengliu's growth; the Villa; the Shen faction

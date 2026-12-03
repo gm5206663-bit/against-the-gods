@@ -179,6 +179,15 @@ The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she
 
 `tools/lint_prose.py` **CLARITY** now counts narration fragments of one or two words (speech tags excepted) and bare-address lines per 1000 words: FAIL on a draft over 2.0 (canon Ch.4–36 runs 0–2.9, median ~0.9 by the same count), WARN on an accepted chapter, with every hit listed. The metric cannot see an unnamed "she" inside a long line, so rule 1 and rule 3 are also part of every cold read: for each line of dialogue, ask *who*, *what* and *why* and check that the page answers.
 
+**W-101 additions ("Do seriously").** The W-100 pass fixed fragments but left figures *inside long sentences*, where CLARITY cannot see them. Canon Ch.4–36 has none of these by `Sara/drafts/figure_scan.py`:
+
+8. **No personification.** Things do not know, answer, wait, decide or want: not "the room waited", "his blood answered", "the token answered", "the cold had nowhere left to go". Write who did it: "everyone in the room waited", "his Scarlet Flame bloodline reacted", "the Villa's reply came through the token".
+9. **No feeling as matter, no vague "something".** Not "the smile went out of his face", "the warmth curdled", "something moved in her eyes", "something like respect went across his face". Write "the smile vanished from his face", "a look of respect appeared on his face".
+10. **No clever image where a plain fact will do.** Not "the colour of cold porridge", "faces like dropped dumplings", "the boredom of someone looking into a ditch", "swallowing glass", "found the flagstones very interesting". Write "his face had gone pale", "dull, sullen faces", "with complete indifference", "forcing out every word", "kept his eyes on the ground".
+11. **Footer quotes are quotes.** A footer that quotes the page quotes the page as it now reads; every prose edit greps its own footer.
+
+`tools/lint_prose.py` **FIGURE** catches the commonest shapes of 8–10 (FAIL on a draft, WARN on an accepted chapter; canon 0). It is a net, not the read.
+
 ### 8.3 · Every term is earned on the page (USER, W-99, "extremely serious")
 
 The author: "you never use term Heavenly God's Spiritual Veins and now i knowing this type of mistakes you do many places, this is serious one, extremely serious, i want you correct every type." In my Chapter 10 rewrite I had Yuan think "These were the Heavenly God's Spiritual Veins." No earlier chapter had used the term. In canon it is a legend that Chu Yueli speaks for the first time at Ch.37, when she examines her disciple, which is our Chapter 11. I had taken it from my own planning notes (MARRIAGE, STATUS), where it sat as a label, and put it in a character's head a chapter early. The audit found the same family of mistakes across Chapters 01–10.

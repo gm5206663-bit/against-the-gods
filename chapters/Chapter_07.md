@@ -63,7 +63,7 @@ He began, very slowly, to smile.
 
 At the hour of the tiger the Frozen Cloud cold rose out of her meridians toward her hands and feet, as it did every morning, but this time her hands and feet stayed warm and did not go numb.
 
-Qingyue lay awake afterward and flexed her fingers in the dark, and felt every one answer her. Yuan slept with both arms wrapped around her and his face against the back of her neck, the way he had slept every night since the wedding, as if someone might come in the dark to take her, and the heat of his blood came off him the way it came off a hearthstone in winter. Only one of her thirty-three sealed Profound Entrances had been touched last night, and already the morning cold was weaker.
+Qingyue lay awake afterward and flexed her fingers in the dark, and every one of them moved as she wished. Yuan slept with both arms wrapped around her and his face against the back of her neck, the way he had slept every night since the wedding, as if someone might come in the dark to take her, and the heat of his body came off him like the warmth of a stove in winter. Only one of her thirty-three sealed Profound Entrances had been touched last night, and already the morning cold was weaker.
 
 She looked at him for a long time. Then she got up quietly and went out to the kitchen.
 
@@ -115,7 +115,7 @@ Behind her, Xiao Che came out of the courtyard at a run, and slowed when he saw 
 
 "I know which hand," Qingyue said.
 
-Che looked at her for a moment, at the still face and the soup she was still holding level, and something like respect went across his own. "Then you knew what he'd do, and that's why you didn't tell him." He grinned crookedly. "You were right. He's worse than you."
+Che looked at her for a moment, at the still face and the soup she was still holding level, and a look of respect appeared on his face. "Then you knew what he'd do, and that's why you didn't tell him." He grinned crookedly. "You were right. Once he's angry, he's far more ruthless than you."
 
 He went after his brother at a run, with the look of a boy who already knew how this would end and wanted to see it with his own eyes.
 
@@ -153,11 +153,11 @@ For a moment nobody understood what they were looking at, Yulong least of all. A
 
 Yuan stepped in, took the arm at the elbow before Yulong could pull it back, and laid two fingers against the inside of it.
 
-A single thread of Sword Intent went into the arm and ran up it, along every meridian from the elbow to the shoulder to the chest, and wherever it passed, the channels burst. Yulong's whole body convulsed. The Nascent Profound energy he had spent fourteen years gathering poured out of him through the broken channels in a pale rush, and was gone into the morning air, and he folded onto his knees beside his own hand.
+A single thread of Sword Intent went into the arm and ran up it, along every meridian from the elbow to the shoulder to the chest, and wherever it passed, the meridians burst. Yulong's whole body convulsed. The Nascent Profound energy he had spent fourteen years gathering poured out of him through the broken meridians in a pale rush, and was gone into the morning air, and he folded onto his knees beside his own hand.
 
 Yuan let go of the arm.
 
-*Gone,* Xiao Che thought, very calm, watching the pale rush thin into the morning air. *Those channels aren't damaged. They're gone. There's no medicine on this continent, or on the one I came from, that grows them back.*
+*Gone,* Xiao Che thought, very calm, watching the pale energy disperse into the morning air. *Those meridians aren't damaged. They're destroyed. There's no medicine on this continent, or on the one I came from, that grows them back.*
 
 "He reached for her," Yuan said into the silence, and his voice carried to the last row of the court. "If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached… and the strength he gathered in it, so that he'll never gather it against anyone's wife again."
 
@@ -225,13 +225,13 @@ Four people came walking up the road. In front was a young man of about twenty, 
 
 Yulong saw his father's face change. Xiao Yunhai could read Xiao Kuangyun's cultivation easily enough. From the old man, he could sense nothing at all… and a man at the Spirit Profound Realm sensed nothing only when the other was so far above him that he could not even measure the gap.
 
-At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day of the marriage, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood what that meant. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to be thrown about and to ask after Xiao Che between falls. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
+At the clan's gate the Governor and the heads of the great families pressed forward with gifts, and at a flick of Kuangyun's finger the eagles took each one without a word. The richest man in Floating Cloud City was not in that line. It was the third day of the marriage, the day a bride goes home, and Xia Hongyi had spent the afternoon at his own gate receiving his daughter and her husband, while Dongling wept as if her mistress had been gone a year, and everyone counting the gifts understood that the Xia Clan had not come to court the Xiao Sect. Qingyue came back first, near five. Yuan was still in the Xia practice yard, where Yuanba had dragged him to spar, asking after Xiao Che every time Yuan threw him down. Inside, Kuangyun said that for the descendants of trash the Sect had thrown away, they had grown up rather well, and the Clan Master thanked him.
 
 Then one of the eagles set a wooden box in Xiao Yunhai's trembling hands.
 
 "Profound Opening Powder," Kuangyun said. "It clears a profound vein and speeds cultivation for a good while. It also does very well at repairing profound veins damaged for any reason."
 
-At the end of the Elders' row, Xiao Lie's face jerked once, and hope leapt in his eyes… and faded again, as he looked at the box in the Clan Master's hands and knew exactly how far it would ever travel from them.
+At the end of the Elders' row, Xiao Lie's face jerked once, and hope leapt in his eyes… and faded again, as he looked at the box in the Clan Master's hands and knew that the Clan Master would never let it leave his own hands.
 
 Xiao Yunhai's hands closed on the box until the wood creaked. "Young Master… Senior… This morning, at this gate, an outsider the Fifth Elder took in cut off my son's hand and scattered his cultivation. I beg the Xiao Sect to judge him tomorrow, before the whole clan."
 
@@ -289,7 +289,7 @@ The lamp burned low in their chamber, and she sat on the edge of the bed in a pl
 
 "What kind of person is he?"
 
-"He's like his name." Her brows drew together the smallest fraction. "Master told me the Sect Master has four sons. Three of them are dragons among men, and the youngest, the only son of the principal wife, is a fool whom the father spoils beyond reason."
+"He is exactly like his name: wild and arrogant." Her brows drew together the smallest fraction. "Master told me the Sect Master has four sons. Three of them are dragons among men, and the youngest, the only son of the principal wife, is a fool whom the father spoils beyond reason."
 
 "Did he see you?"
 
@@ -313,7 +313,7 @@ Yuan looked at the icicle, then at her, and slowly smiled. He had been about to 
 
 "On the day the Xiao Sect arrived. With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, but he could hear how hurt she was underneath it. "I threw him over a wall. I had already answered him."
 
-"You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. A man reaches for my wife, he gives me the hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and his voice came down. "And the next time someone reaches for you, tell me the same day."
+"You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. If a man reaches for my wife, he loses that hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and his voice came down. "And the next time someone reaches for you, tell me the same day."
 
 She was silent for a long time.
 
@@ -321,13 +321,13 @@ She was silent for a long time.
 
 He kissed the inside of her wrist, where Yulong's fingers had meant to close, and she let him… and then, because she was Xia Qingyue, she took the hand back and laid both of hers in his, palms up, in the place where the needles waited.
 
-"Thirty-two," she said. "You talk too much."
+"Thirty-two sealed Profound Entrances are left," she said. "You talk too much."
 
 He laughed, and closed his eyes.
 
 That night he went faster than he had the night before, because he knew her now. He moved a needle from meridian to meridian, and the same sense that told him where people stood let him set each needle at the right depth without searching. The thread of Scarlet Flame had already adapted to her cold and ran beside her Frozen Cloud Profound Energy without resistance. At each sealed Profound Entrance it stopped, touched the seal, and waited until the ice around the entrance began to loosen. Then it was her own Profound Energy, not his fire, that pushed the last of the seal aside and flowed in, and the Profound Entrance opened. After each one he held still while she ran her art once through the new path to fix it, and then he moved on to the next entrance, and the one after that. Sweat ran down his jaw as he held down the heat of his blood straining after the thread. Her hands in his went from cold to cool, and once she drew a sharp breath and his grip tightened, and she said, "Go on," before he could ask.
 
-After the fourteenth he felt the whole flow of her Profound Energy change to pass through the newly opened entrances, and stopped. A fifteenth tonight would have torn the channels it had to pass through.
+After the fourteenth he felt the whole flow of her Profound Energy change to pass through the newly opened entrances, and stopped. A fifteenth tonight would have torn the meridians it had to pass through.
 
 By the time the lamp guttered out, fourteen more of her thirty-three sealed Profound Entrances had opened.
 
@@ -351,7 +351,7 @@ She lifted her chin, and her eyes were fierce. "Little Che needs it more than an
 
 Xiao Lie's face twisted. "Xi'er, the Clan Master keeps that box on his own body, and tonight he's sitting up beside his son's bed with his eyes open and murder in them. If you're caught, it's the Xiao Sect's justice, and nobody in this city can save you from that. And if something happens to you… who will look after Che'er then?"
 
-The fight went out of her all at once. She pulled the black outer robe off over her head and stood in her inner clothes with her fists clenched at her sides, glaring at the ground because she refused to cry in front of him.
+Lingxi stopped arguing all at once. She pulled the black outer robe off over her head and stood in her inner clothes with her fists clenched at her sides, glaring at the ground because she refused to cry in front of him.
 
 "Daddy… this morning, I made Little Yuan cut off a man's hand."
 
@@ -388,7 +388,7 @@ Then Xiao Moshan turned his head and looked down at him, without any expression,
 - B7 D04/O034 -> canon's "Come sleep on the bed" is dead: husband and wife share the bed from the wedding night; canon's 3am treatments are Yuan's entrance work (fourteen tonight)
 - B8 C016/S-07 -> Qingyue sends word to her master by the icicle transmitter before Yuan can ask; he knows Chu Yueli is near from the frozen cup (Chapter 05)
 - B9 AU -> Xiao Moshan watches the Fifth Elder's courtyard from the Clan Master's roof at three in the morning; Xiao Lie cannot feel him
-- B10 W-78/S-08 -> Xiao Che, who learned in the infirmary (Chapter 06) that Yulong paid for the powder, follows Yuan to the gate, judges the burst channels with a physician's eye ("no medicine on this continent, or on the one I came from"), and hears from Yuan that the porridge debt is still his; canon's Ch.33–34 retaliation keeps its owner and loses its target's dantian as the only prize (B-28)
+- B10 W-78/S-08 -> Xiao Che, who learned in the infirmary (Chapter 06) that Yulong paid for the powder, follows Yuan to the gate, judges the burst meridians with a physician's eye ("no medicine on this continent, or on the one I came from"), and hears from Yuan that the porridge debt is still his; canon's Ch.33–34 retaliation keeps its owner and loses its target's dantian as the only prize (B-28)
 - B11 D01/O001 -> at the grave Xiao Lie speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and of a Che who now weighs people; canon's "Che'er is married now" is dead (Yuan is the groom, O011, D04; W-78)
 ### Wires
 SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; Xiao Che's porridge debt, his to collect ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sword Souls known to the council; the bride's return: Xia Hongyi received his daughter and son-in-law and sent the Sect no gift (the Xia house openly on the Fifth Elder's side); Yuanba asking after Che; Yuan's sense of where people stand, which found the Clan Master's palm behind him
@@ -399,8 +399,8 @@ SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal
 - S2 · focal: Jiang Yuan · source: Ch.21–22 (Lingxi's sourness over the chicken soup, the water-blue dress, the sapphire pin, the warning about the Sect); Ch.18–21 (the hour-of-the-tiger cold, carried as its retreat); AU O058, W-77
 - S3 · focal: Jiang Yuan · source: Ch.22 (the Clan Master and Elders at the gate from the morning, the moved courtyard, "one hundred percent confident" in Yulong); AU O058, O045, O057; POWER_SYSTEM §6–7; Xiao Che at the end of the rows (S-08, W-78)
 - S4 · focal: Xiao Yulong · source: Ch.22 (five in the afternoon, Kuangyun, Moshan's undetectable realm, Situ Nan, Yuwen Ba's jade box, "the trash our Sect expelled"); Ch.23 (Xiao Ba's Profound Opening Powder and Xiao Lie's flinch, tomorrow's assembly, Kuangyun sees Qingyue, Moshan's warning, the whispered methods, Lingxi named, "stay at my side", the kowtow); manhua ch.13–14 ("we've waited five hours", W-04)
-- S5 · focal: Jiang Yuan · source: Ch.24 ("he is like his name", the four sons, "did he see you", "your master is near", the icicle transmitter); AU O019, O055 (fourteen entrances)
+- S5 · focal: Jiang Yuan · source: Ch.24 ("he is exactly like his name", the four sons, "did he see you", "your master is near", the icicle transmitter); AU O019, O055 (fourteen entrances)
 - S6 · focal: Xiao Lie · source: Ch.24 (Lingxi in black at three in the morning, Xiao Lie at her gate, "who will take care of Che'er", the black clothes taken); AU (Lingxi's guilt; Moshan on the roof)
-SPECTATOR TEST: PASS — a girl at breakfast says one sentence and Yuan sets down his spoon without a sound; he passes his wife in a blue dress with "keep the soup warm"; at the gate, before the whole clan waiting for the Xiao Sect, two fingers and a line of light take off the Clan Master's son's hand and a thread of Sword Intent scatters fourteen years of cultivation into the morning air; the Clan Master's palm stops a foot from his head under Xiao Lie's aura and he never turns around; the crippled heir kowtows to Kuangyun with one hand; Xiao Che reads the burst channels with a physician's eye and is told the porridge is still his; a man nobody can feel watches Yuan's window from the roof
+SPECTATOR TEST: PASS — a girl at breakfast says one sentence and Yuan sets down his spoon without a sound; he passes his wife in a blue dress with "keep the soup warm"; at the gate, before the whole clan waiting for the Xiao Sect, two fingers and a line of light take off the Clan Master's son's hand and a thread of Sword Intent scatters fourteen years of cultivation into the morning air; the Clan Master's palm stops a foot from his head under Xiao Lie's aura and he never turns around; the crippled heir kowtows to Kuangyun with one hand; Xiao Che reads the burst meridians with a physician's eye and is told the porridge is still his; a man nobody can feel watches Yuan's window from the roof
 PERSONALITY TEST: PASS — playful ("Keep the soup warm, Qing Lian… I'll be back before it cools"; "Brother Yulong", pleasantly); possessive and cruel when what is his is touched, without a second thought ("If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached"; "He has one hand left for bowing"); intelligent (does it at the gate so the clan and the Sect see the price; "This way, you only had to choose whether to stand behind me"; reads Chu Yueli's nearness and Kuangyun's danger); bold ("Good. Let them."); tender ("tell me the same day"; the kiss on the wrist)
 COST TEST: PASS — the price falls outward: Xiao Lie has to raise his aura over the Clan Master before the whole clan, and Yunhai's hatred is now a father's, and the Xiao Sect refuses to judge Yuan, so it turns on the clan's own people; Yulong, crippled, has nothing left to lose and binds himself to Kuangyun with a method aimed at Lingxi, the one Yuan loves whom no Villa covers; Moshan has marked Yuan's window; Lingxi carries the guilt of having told; Qingyue's silence is broken in front of everyone, and she has to promise him the same day; Yuan spends a second night of his breakthrough on her entrances and leaves his own fourth level unsettled

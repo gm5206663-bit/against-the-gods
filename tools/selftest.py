@@ -255,6 +255,8 @@ MUTATIONS = [
            sub(CH, "Night came down", CANON_LINE + " Night came down")), "runs shared with canon text", True),
     ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
     ("clipped, elliptical draft prose (W-98)", "lint_prose", sub(CH, "Night came down", ('"Lan." Her eyes opened. "Tomorrow she looks." Four left. Then cold. Twelve. Thirteen. Gone. ' * 6) + "Night came down"), "CLARITY", True),
+    ("figurative draft prose: personification (W-101)", "lint_prose", sub(CH, "Night came down", "The room waited, and the cold answered. Night came down"), "FIGURE", True),
+    ("figurative draft prose: vague something (W-101)", "lint_prose", sub(CH, "Night came down", "Something moved in her cold eyes. Night came down"), "FIGURE", True),
     ("term registry missing (W-99)", "term_check", lambda d: (d / "foundation/TERMS.md").unlink(), "REGISTRY", True),
     ("variant name on the page (W-99)", "term_check", sub(CH, "Night came down", "Frost Stride flared. Night came down"), "VARIANT", True),
     ("held term before its chapter (W-99)", "term_check", sub(CH, "Night came down", "The Hidden Ice Vein woke. Night came down"), "HELD", True),

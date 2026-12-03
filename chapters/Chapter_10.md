@@ -5,8 +5,8 @@ STATUS: draft
 CANON BASE: Ch.33 · Ch.34 · Ch.35 · Ch.36 — Xiao Che in the abandoned house; the Star Concealing Pill; through the gate unseen; the Guest Hall, Yulong drunk at Kuangyun's elbow; the dagger, North Courtyard No.11, the hole in the window, Xiao Yang carrying him in; the stab under the navel; the scream, the Clan Master, Xiao Gu, Xiao Li's "someone who knows our walls"; the fires in the infirmary and the Southern Courtyard; Che alone with Yulong and the debt; the blood on the wall and the Clan Master's fall; the clothes and the savings from the old room; the Gathering Order; the embrace; "did the clan let you back?"; the surname Yun, the sworn brother, the infants exchanged, Xiao Ying's death, the Heavenly Profound Treasure and the pendant; the vow of three years. Re-placed: no gorge (D16), so the visit is to the Fifth Elder's courtyard; re-caused: Yulong was already crippled (D15, O069). Then night 4, which canon does not have: the last eighteen and True 5 (O055, O068)
 EVIDENCE: I
 WITNESS: W-01 (Ch.33–36 read in full in the English translation), W-04 (manhua ch.24 pp.9–14, ch.25, ch.26, ch.27 pp.4–7 viewed page by page), W-05 (donghua ep.4 19:09–20:24, English subtitle track re-read)
-STAGING: O069 (WORKING: Yulong goes with Kuangyun as his one-handed attendant; the Guest Hall plot against Che's road and against Lingxi in a year; the porridge boast; the stab that cripples nothing new; the insider pointed at the Fifth Elder's house; the tongue and the tendons, and canon's eyes, ears and groin not carried); O068 (WORKING: night 4: the fourteenth and the stop, Chu Yueli at the window carrying the current through its shift, the last four, True 5); O066 (WORKING: Qingyue's month paid, she leaves tomorrow); O065 (WORKING: Ling Wugou tomorrow); O067 and D16 (USER: no gorge; Chu Yueli has felt the thirty-six); O055, O061 (USER); O058 (Yulong crippled); O059, O060, O062 (USER)
-OC PRESENT: yes — feels his brother come over the wall with the seventh needle in his wife's channel and cannot lift the thread; hears the voice through the wall that says the name Yun and does not go out; stops at the fourteenth because a fifteenth would tear her, and is still deciding how to get the other four when a Sky Profound fairy comes in through his window and tells him to take his fire out of her; opens the last four under her eyes, purifies the twenty-one, and breaks into True 5 at the first grey light; hears what was done in the north courtyard and judges it himself
+STAGING: O069 (WORKING: Yulong goes with Kuangyun as his one-handed attendant; the Guest Hall plot against Che's road and against Lingxi in a year; the porridge boast; the stab that cripples nothing new; the insider pointed at the Fifth Elder's house; the tongue and the tendons, and canon's eyes, ears and groin not carried); O068 (WORKING: night 4: the fourteenth and the stop, Chu Yueli at the window adjusting the Profound Energy's circulation for her, the last four, True 5); O066 (WORKING: Qingyue's month paid, she leaves tomorrow); O065 (WORKING: Ling Wugou tomorrow); O067 and D16 (USER: no gorge; Chu Yueli has felt the thirty-six); O055, O061 (USER); O058 (Yulong crippled); O059, O060, O062 (USER)
+OC PRESENT: yes — feels his brother come over the wall with the seventh needle in his wife's meridian and cannot lift the thread; hears the voice through the wall that says the name Yun and does not go out; stops at the fourteenth because a fifteenth would tear her, and is still deciding how to get the other four when a Sky Profound fairy comes in through his window and tells him to take his fire out of her; opens the last four under her eyes, purifies the twenty-one, and breaks into True 5 at the first grey light; hears what was done in the north courtyard and judges it himself
 ```
 
 <!--
@@ -69,7 +69,7 @@ Then the wine went to Yulong's head, and his laugh turned shrill and bitter.
 
 Xiao Yang's face turned grey. Kuangyun only waved his cup. "Then do it properly this time."
 
-Standing in the doorway, Xiao Che felt his whole body turn cold. A killing intent rose in his chest, and his eyes became frighteningly calm.
+Standing in the doorway, Xiao Che felt his whole body turn cold. A killing intent rose in his chest, and his gaze became icy and fixed.
 
 *So it was you after all, Xiao Yulong.* At the clan gate Yuan had told him that the porridge debt was still his to collect. *Very well. I will collect it tonight.*
 
@@ -123,7 +123,7 @@ Every head in the room turned toward the east, where the Fifth Elder's courtyard
 
 Xiao Gu rushed out of the door before the words had ended, because his herbs were his life. The Elders ran after him, each of them thinking of his own rooms. Yunhai stayed one breath longer.
 
-"Rest, Yulong. I'll find the one who did this and tear him apart with my own hands!" Then he too ran toward the Southern Courtyard, where everything he had gathered in forty years was kept. Soon after, the great bell of the Clan Gathering Order began to ring.
+"Rest, Yulong. I'll find the one who did this and tear him apart with my own hands!" Then he too ran toward the Southern Courtyard, where everything he had gathered in forty years was kept. Soon after, the Heaven-Startling Bell began to ring. It was the Clan Gathering Order, which called every member of the clan to the main hall, even the men on guard.
 
 Xiao Yulong lay alone on the bed where they had lifted him. He was too weak even to raise his head.
 
@@ -145,7 +145,7 @@ Xiao Che released the concealment and stood at the foot of the bed.
 
 "Don't… don't!" Yulong pushed himself back against the headboard with his one hand. "I'll go with the Sect and never come back! I swear it!"
 
-"My brother cut off the hand that reached for his wife," Xiao Che said, "and he left you your tongue. My brother is too generous with his enemies." He leaned closer, and his eyes were as cold as ice. "Everything you ever did to us, Xiao Yulong, you did with that tongue. A word to Xiao Yang. A word at the grave. A word in a fool's ear… and another one tonight."
+"My brother cut off the hand that reached for his wife," Xiao Che said, "and he left you your tongue. My brother is too generous with his enemies." He leaned closer, and his eyes were as cold as ice. "Everything you ever did to us, Xiao Yulong, you did with that tongue. You whispered to Xiao Yang. You whispered at the grave. You whispered in a fool's ear… and tonight you whispered again."
 
 Yulong opened his mouth to scream, and the dagger went into it.
 
@@ -163,11 +163,11 @@ Xiao Che turned and went east across the roofs.
 
 ## The Room
 
-The bell was still ringing when Xiao Che dropped over the wall of the Fifth Elder's courtyard. Nobody was guarding the gate, because Xiao Shan and Xiao He had answered the Gathering Order like everyone else.
+The bell was still ringing when Xiao Che dropped over the wall of the Fifth Elder's courtyard. Nobody was guarding the gate, because Xiao Shan and Xiao He had answered the Clan Gathering Order like everyone else.
 
 Uncle Hong stood at the inner gate with a lantern, and Grandfather sat in his chair under the old pagoda tree with his eyes half closed.
 
-"Fifth Elder, the Gathering Order," the old servant said anxiously. "Must we go?"
+"Fifth Elder, the Clan Gathering Order," the old servant said anxiously. "Must we go?"
 
 "Let it ring," Xiao Lie said, without opening his eyes.
 
@@ -175,7 +175,7 @@ At the far end of the courtyard the window of the bridal chamber was lit. On the
 
 *Not tonight, Brother,* he thought. *Finish what you're doing.*
 
-His own room was on the west side of the courtyard. He had shared it with Yuan since they were both four years old, and he went in without lighting the lamp. There were two beds, his own and Yuan's, and Yuan's had been bare since the wedding. Xiao Che put the clothes Lingxi had sewn for him into the Sky Poison Pearl, then the purse under the floorboard, which held eighteen hundred yellow profound coins, his entire savings. From the shelf he took a small wooden sword that Yuan had carved for him when they were seven, when the clan's boys had laughed at him for not having one.
+His own room was on the west side of the courtyard, across from the room that had been Yuan's since they were both four years old and was now the bridal chamber. He went in without lighting the lamp. Xiao Che put the clothes Lingxi had sewn for him into the Sky Poison Pearl, then the purse under the floorboard, which held eighteen hundred yellow profound coins, his entire savings. From the shelf he took a small wooden sword that Yuan had carved for him when they were seven, when the clan's boys had laughed at him for not having one.
 
 He had used the precious Star Concealing Pill to see Grandfather and Lingxi with his own eyes; Yulong had only been on the way. The man he truly wanted to kill was Xiao Kuangyun, but a cultivator of the Xiao Sect was far beyond the reach of a crippled boy, even an invisible one. *Not yet… but one day I'll make him pay a thousand times over!*
 
@@ -221,7 +221,7 @@ They sat at the stone table under the pagoda tree, with Lingxi holding tightly t
 
 "Did Yunhai let you back in, Che'er?"
 
-"I let myself in." The boy smiled, and there was something new in that smile which Xiao Lie decided not to ask about. "The clan is very busy tonight, Grandfather. I left the Clan Master a big gift."
+"I let myself in." The boy smiled, and there was a coldness in that smile that Xiao Lie had never seen before, but he decided not to ask about it. "The clan is very busy tonight, Grandfather. I left the Clan Master a big gift."
 
 Xiao Lie smelled the blood on his sleeve and asked nothing. He had given up on that clan this morning, when its Elders shouted *bastard* at this child, and even if it burned to the ground tonight, he would only sit under his tree and watch.
 
@@ -287,7 +287,7 @@ Then the boy walked into the darkness, and a step later he had vanished.
 
 ## The Last Four Entrances
 
-Yuan had sensed his brother come over the wall while the seventh needle was in Qingyue's channel.
+Yuan had sensed his brother come over the wall while the seventh needle was in Qingyue's meridian.
 
 He had always known where the people around him stood without needing to see them, and that sense did not end at the walls of the chamber. A presence had suddenly appeared on the west side of the courtyard, and he knew it at once: Che. Yuan's whole body wanted to stand up. But at that very moment his thread of Scarlet Flame energy was resting against the eighth sealed entrance, and the ice around it had just begun to loosen.
 
@@ -301,23 +301,23 @@ Later, footsteps stopped outside the window, and he felt Che's hand rise toward 
 
 *I know, Che.* Yuan raised his head a little toward the window, and the footsteps went away.
 
-Now it was past midnight. Qingyue sat cross-legged in front of him in her white inner robe, with her hair tied up off her neck and her palms resting in his. One needle after another moved along her arms, her shoulders and her spine, wherever the thread needed a road. The twelfth entrance opened, then the thirteenth. At the fourteenth she drew in a sharp breath and said, "Go on." Yuan went on, and felt the seal give way and her own Frozen Cloud current pour into the new path…
+Now it was past midnight. Qingyue sat cross-legged in front of him in her white inner robe, with her hair tied up off her neck and her palms resting in his. One needle after another moved along her arms, her shoulders and her spine, wherever the thread needed a path to follow. The twelfth entrance opened, then the thirteenth. At the fourteenth she drew in a sharp breath and said, "Go on." Yuan went on, and felt the seal give way and her own Frozen Cloud Profound Energy flow into the newly opened entrance.
 
-Then her whole meridian current began to shift, every channel changing at once to carry the new paths, exactly as it had last night.
+Then the whole flow of her Profound Energy began to change, every meridian at once adjusting to pass through the newly opened entrances, exactly as it had last night.
 
-Yuan stopped at once. Four entrances were still sealed. Sweat was running down his jaw, and the heat of his dragon blood strained after a thread that had nowhere left to go. He could feel those four sealed points clearly, and he could not touch them.
+Yuan stopped at once. Four entrances were still sealed. Sweat was running down his jaw, and the heat of his dragon blood surged, eager to go on, but there was nowhere it could safely go. He could feel those four sealed Profound Entrances clearly, and he could not touch them.
 
-Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four entrances."
+Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four of my Profound Entrances."
 
 "I know."
 
 "Then open them."
 
-"A fifteenth entrance tonight would tear every channel it passed through." His voice was flat. "I won't tear you apart just so your master's count comes out right, Qing Lian."
+"A fifteenth entrance tonight would tear every meridian it passed through." His voice was flat. "I won't tear you apart just so your master's count comes out right, Qing Lian."
 
 "Then what will you do?"
 
-Yuan was already searching for another way. His Scarlet Flame could run beside an ice current, but it could never carry one through its turn. Only her own Frozen Cloud art could do that, and it needed a full night, which they no longer had…
+Yuan was already searching for another way. His Scarlet Flame energy could flow beside her ice-attribute Profound Energy, but it could not help her meridians adjust to the newly opened entrances. Only Frozen Cloud Profound Energy could do that, and on her own it would take her a full night, which they no longer had…
 
 Suddenly the lamp flame shrank and turned blue, and a layer of white frost spread across the inside of the window paper.
 
@@ -329,13 +329,13 @@ The shutters swung open. Chu Yueli stepped down from the windowsill in her white
 
 "Senior." Yuan did not take his hands away either. "This chamber has a door."
 
-"I am aware of the door." Chu Yueli looked at the needles in her disciple's back and at Yuan's hands, and her face showed nothing at all. "I have been on your roof since your clan rang its bell. I felt the fourteenth entrance open, and I felt you stop." She came to Qingyue's side. "Ice and fire cannot share one cycle. Take all of yours out, and keep it out until I tell you."
+"I am aware of the door." Chu Yueli looked at the needles in her disciple's back and at Yuan's hands, and her face showed nothing at all. "I have been on your roof since your clan rang its bell. I felt the fourteenth entrance open, and I felt you stop." She came to Qingyue's side. "Ice and fire cannot share one circulation. Take all of yours out, and keep it out until I tell you."
 
-Yuan looked at her for a moment. Then, needle by needle, he slowly withdrew the thread of Scarlet Flame from his wife's body, and laid his hands on his knees. The heat of his blood rushed back into his own meridians.
+Yuan looked at her for a moment. Then, needle by needle, he slowly withdrew the thread of Scarlet Flame from his wife's body, and laid his hands on his knees. The Scarlet Flame energy flowed back into his own meridians.
 
 Chu Yueli placed two fingers between Qingyue's shoulder blades.
 
-Yuan felt it clearly through his own hands on hers. A pure, deep Ice-attribute profound energy entered Qingyue's meridians, joined her own current, and ran together with it. It was the same Frozen Cloud art and the same ice, and it carried her current through its turn one channel at a time. Last night that turn had taken until the hour of the tiger. Tonight it was finished before the lamp had burned down a finger's width, and Yuan felt the last channel settle into its new path.
+Yuan felt it clearly through his own hands on hers. A pure, deep ice-attribute Profound Energy entered Qingyue's meridians, joined her own, and flowed together with it. It was the same Frozen Cloud Profound Energy, and it guided her meridians through their adjustment one at a time. Last night that adjustment had taken until the hour of the tiger. Tonight it was finished before the lamp had burned down a finger's width, and Yuan felt the last meridian settle.
 
 *Sky Profound Realm…!* He drew in a breath. *So this is what a Sky Profound master can do.*
 
@@ -345,7 +345,7 @@ Yuan smiled at her for the first time since the fourteenth entrance. "Senior is 
 
 "I want my disciple whole. Begin."
 
-So Yuan opened the last four entrances under the eyes of a Sky Profound master of the very palace that had failed to open them for four years. He set each needle without searching. He sent one thread of Scarlet Flame, adapted to her cold, along the channel beside her current, touched the seal, and waited, until her own current pushed the last of the ice aside. The fifty-first entrance opened, and then the fifty-second. At the fifty-third Qingyue's fingers dug into his palms. At the fifty-fourth, the last cold breath of a sealed entrance left her body in a long sigh, and the chamber went silent.
+So Yuan opened the last four entrances under the eyes of a Sky Profound master of the very palace that had failed to open them for four years. He set each needle without searching. He sent one thread of Scarlet Flame, adapted to her cold, along the meridian beside her Profound Energy, touched the seal, and waited, until her own Profound Energy pushed the last of the ice aside. The fifty-first entrance opened, and then the fifty-second. At the fifty-third Qingyue's fingers dug into his palms. At the fifty-fourth, the last seal broke, Qingyue let out a long breath, and the chamber went silent.
 
 Yuan did not rest. He turned at once to the twenty-one entrances that had been open since her birth, and ran the thread once along each of them, burning away the impurities of sixteen years. One after another they became clean. When the last was done, her profound energy flowed through all fifty-four entrances at once, faster and smoother than it had ever flowed before. All fifty-four of Yuan's own entrances had opened under his Sword Heart Body, one tribulation at a time, but he had never heard of anyone opening all fifty-four in another person's body.
 
@@ -353,17 +353,17 @@ Even Chu Yueli's eyes widened slightly.
 
 "Qing Lian," Yuan said hoarsely. "Run it through me."
 
-Qingyue closed her hands around his and sent her new current around once, out of her body, into his, and back again, along the paired circulation they had found on the wedding night. The cool profound energy poured into his meridians in a great wave, swept through every channel from end to end, and met the heat of his dragon blood without fighting it. At the bottom of his dantian, the bottleneck that had been pressing for four days broke open.
+Qingyue closed her hands around his and sent her Profound Energy around once, out of her body, into his, and back again, along the paired circulation they had found on the wedding night. The cool profound energy poured into his meridians in a great wave, swept through every meridian from end to end, and met the heat of his dragon blood without fighting it. At the bottom of his dantian, the bottleneck that had been pressing for four days broke open.
 
 *Weng…!*
 
-The window had turned grey. In the first light of the fifth day Yuan felt the True Profound Realm's fifth level open inside him, wide and solid, and he could not help laughing under his breath.
+The window had turned grey. In the first light of the fifth day Yuan broke through to the fifth level of the True Profound Realm. The new level was wide and stable, and he could not help laughing under his breath.
 
 When he opened his eyes, Chu Yueli was already standing at the window with one foot on the sill.
 
 "Something happened in your clan tonight," she said, without turning around. "From your roof I heard a man screaming in the north courtyards for a long time. The Clan Master's son, I believe." She paused. "From the hour the bell rang until now, you never left this room, Jiang Yuan. If anyone asks, I will remember that."
 
-Yuan remembered the presence that had appeared on the west side of the courtyard at the very hour the bell began to ring, and the hand that had risen toward his window and stopped. His heart grew hot, but he kept his face completely still.
+Yuan remembered the presence that had appeared on the west side of the courtyard at the very hour the bell began to ring, and the hand that had risen toward his window and stopped. He was deeply moved, but he kept his face completely still.
 
 "Thank you, Senior."
 
@@ -383,11 +383,11 @@ Yuan rolled his mother's needles back into their worn red cloth, set them aside,
 
 "So he collected the porridge debt himself after all." Yuan smiled. "Good."
 
-Qingyue raised her warm hand and laid it on the back of his head. Outside in the courtyard, Uncle Hong had begun sweeping ash off the flagstones. Somewhere on the road from the south, the Villa's elder was riding toward Floating Cloud City, and in the Clan Master's courtyard, Xiao Yunhai lay beside his son and blamed the wrong person.
+Qingyue raised her warm hand and laid it on the back of his head. Outside in the courtyard, Uncle Hong had begun sweeping ash off the flagstones. Somewhere on the road from the south, the Villa's elder was riding toward Floating Cloud City, and in the Clan Master's courtyard, Xiao Yunhai lay beside his son and swore that Xiao Che would pay for this with his life.
 
 ## Footer
 ### State
-- Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through on the paired cycle after the fifty-four
+- Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through in the paired circulation after the fifty-four
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; not drawn)
@@ -399,21 +399,21 @@ Qingyue raised her warm hand and laid it on the back of his head. Outside in the
 ### Butterflies shown
 - B1 B-20/B-28 (O069, D15) -> Yulong is already crippled and goes with Kuangyun tomorrow only as his one-handed attendant; in the Guest Hall the two of them plan Che's road out of the city and Lingxi in a year, and Yulong boasts of the porridge he paid for; that, not a Sect place, is what Che answers
 - B2 B-28 (O069) -> the first stab breaks nothing left (the profound heart was empty since the gate); it is an alarm; Xiao Gu says so aloud
-- B3 B-34 (O069) -> Xiao Li's "someone whose house has already taken his hand once": the clan's suspicion falls on the Fifth Elder's house; Xiao Bo says the boy is in his chamber; Yunhai turns it on Che ("the bastard"); at dawn the Clan Master has a name on his lips that is the wrong one
+- B3 B-34 (O069) -> Xiao Li's "someone whose house has already taken his hand once": the clan's suspicion falls on the Fifth Elder's house; Xiao Bo says the boy is in his chamber; Yunhai turns it on Che ("the bastard"); at dawn the Clan Master has Che's name on his lips, and Chu Yueli's word keeps it off Yuan
 - B4 B-30 (D16) -> no gorge: the fires and the Gathering Order call off the two men Yunhai set at the Fifth Elder's gate, and the history and the vow happen under the pagoda tree; Xiao Lie ignores the bell
 - B5 B-17 -> Lingxi tells Che alone, in his old room, that the word *aunt* is gone, on Chapter 02's door promise ("Was that a nephew talking?"); he says her name bare for the first time; Xiao Lie has known for years and never stopped it (manhua ch.27)
 - B6 B-03/D03 -> Che's old room was shared with Yuan from age four; Yuan's stripped bed; the wooden sword Yuan whittled for him at seven goes into the Pearl
 - B7 D04/D14 -> canon's "a good wife who kept the certificate" and Chu Yueli's promised protection are dead; Xiao Lie speaks instead of the girl who knelt for Lingxi and of the Villa elder tomorrow
 - B8 B-27 -> Che asks that Yuan be left to work; the brothers part through a lit window, a hand lifted and not knocking, the night before both leave
-- B9 B-32/B-13/B-14 (O068) -> Chu Yueli's choice on night 4: she watches from the roof from the bell onward, comes down at the fourteenth, carries the current through its turn with her own art, and watches the last four and the purification; she has now seen his method and felt his blood's heat at arm's length; True 5 at dawn; "I will still look at all fifty-four"
+- B9 B-32/B-13/B-14 (O068) -> Chu Yueli's choice on night 4: she watches from the roof from the bell onward, comes down at the fourteenth, adjusts the circulation of the Profound Energy with her own art, and watches the last four and the purification; she has now seen his method and felt the heat of his Scarlet Flame bloodline at arm's length; True 5 at dawn; "I will still examine all fifty-four of her Profound Entrances"
 - B10 B-34/O068 -> Chu Yueli heard the screaming from the roof and tells Yuan she will remember he never left the room: the Clan Master's suspicion will meet a Frozen Cloud fairy today
-- B11 B-20 -> Yuan learns of Yulong at dawn and judges it himself: "He kept the porridge for himself after all. Good."
+- B11 B-20 -> Yuan learns of Yulong at dawn and judges it himself: "So he collected the porridge debt himself after all. Good."
 ### Wires
 SPENT: the Star Concealing Pill (one of two; the second blade still in the Pearl) · Yulong's tongue and his errand for Kuangyun · Chu Yueli's watch over night 4 (B-32) · the last eighteen and True 5 (O055) · ALIVE: Kuangyun's plan for Che's road (Xiao Ba thawed, an afternoon's work) and for Lingxi in a year; the Clan Master's suspicion of the Fifth Elder's house and of Che (B-34); Chu Yueli's alibi; "all fifty-four" today (Ch.38); Xiao Ying's grave this morning (Ch.37); the name Yun, the Heavenly Profound Treasure and the pendant; Che's three years; Lingxi's "never call me aunt again"; Ling Wugou today
 ### Discoveries
 - S-10 Yun Che, Xiao Lingxi -> told by Xiao Lie under the pagoda tree: the surname Yun, the sworn brother, the exchange of the infants, Xiao Ying's death, the Heavenly Profound Treasure, the pendant (S4)
 - S-10 Jiang Yuan -> hears only the word *Yun* through the chamber wall (S5); the rest stays Che's to tell
-- S-04 Chu Yueli -> watches the last four opened and the twenty-one purified, sees the needles and the adapted thread, and carries the current herself (S5)
+- S-04 Chu Yueli -> watches the last four opened and the twenty-one purified, sees the needles and the adapted thread, and adjusts the Profound Energy's circulation herself (S5)
 - S-08 Yun Che -> hears Yulong say aloud in the Guest Hall that he paid for the powder and Yang carried it (S1)
 ### Panels
 - S1 · focal: Xiao Che · source: Ch.33 (the abandoned house, the pill, the gate, the whispers, the Guest Hall, the dagger, North Courtyard No.11, the hole, Xiao Yang, the stab under the navel); donghua ep.4 19:40–20:24; manhua ch.24–25; AU O069, D16, D15
@@ -422,5 +422,5 @@ SPENT: the Star Concealing Pill (one of two; the second blade still in the Pearl
 - S4 · focal: Xiao Lie · source: Ch.35 (the Gathering Order, "did the clan let you back", "who were my parents") and Ch.36 (the surname Yun, the exchange, Xiao Ying's death, the family, the Heavenly Profound Treasure, the pendant, the farewell, the vow); manhua ch.26–27; AU D16, B-30; Ch.32's narrator warning carried as Che's resolve (beat 200, O069)
 - S5 · focal: Jiang Yuan · source: AU O055, O061, O068 (night 4: Che felt through the wall, the fourteenth, Chu Yueli at the window, the last four, the twenty-one, True 5; the alibi), O059, O060, O062
 SPECTATOR TEST: PASS — a boy in a roofless house swallows a pill and loses his own feet; a crippled heir pours a fool's wine with his one hand and boasts of the poison; a finger goes through a paper window; the clan comes running, the infirmary burns, a door shuts by itself and a dead man's brother asks for his debt; a Clan Master reads his son's blood on the wall and falls; a girl in the dark says "was that a nephew talking?"; an old man says "Your father's surname was Yun"; a hand lifts to a lit window and does not knock; at the fourteenth needle a husband stops, frost runs across the paper, and a fairy steps in over the sill and says "take your fire out of her"; fifty-four; True 5 in the grey light; "you never left this room"
-PERSONALITY TEST: PASS — fixed on his own (he will not leave the needle for his brother, and will not tear her for the count: "I'm not tearing you to please your master's arithmetic"); bold and playful ("Senior, there's a door"; "Senior is very kind"; "It's already tomorrow"); never gives up a desire, only the method (he is already hunting another way to the four when the ice comes); cruel enough to be glad ("Good"), without moralising; tender only behind a shut door (O060)
+PERSONALITY TEST: PASS — fixed on his own (he will not leave the needle for his brother, and will not tear her for the count: "I won't tear you apart just so your master's count comes out right, Qing Lian"); bold and playful ("Senior. This chamber has a door"; "Senior is truly kind"; "This junior will be waiting, Senior"); never gives up a desire, only the method (he is already hunting another way to the four when the ice comes); cruel enough to be glad ("Good"), without moralising; tender only behind a shut door (O060)
 COST TEST: PASS — Yulong is left a mute ruin and the clan's suspicion falls on the Fifth Elder's house and on Che, the day both grandsons leave; Kuangyun's plan for Che's road and for Lingxi stays alive; Che learns that every ruin in Xiao Lie's house came from his own swaddling, and leaves anyway; Lingxi has said it, and he leaves the same night; Chu Yueli has now seen Yuan's method and felt his blood up close, and owes him nothing for it; Qingyue's seclusion still waits this afternoon

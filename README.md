@@ -63,7 +63,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | 1 | `tools/check.py` | card, witnesses, citations, withdrawn rows, fact hygiene, owner lines, this README map, OC name gate, accepted-chapter protection |
 | 2 | `tools/state.py` | the footer state chain — every line every chapter, floors hold; `--current` prints derived state |
 | 3 | `tools/sync_audit.py` | living docs synced to the newest chapter; STATUS agrees with the footers; HISTORY records it |
-| 4 | `tools/lint_prose.py` | locks, confessions, sentient talents, lectures, withdrawn claims, duplicates, 12-gram canon copy; rot warnings |
+| 4 | `tools/lint_prose.py` | locks, confessions, sentient talents, lectures, withdrawn claims, duplicates, 12-gram canon copy; CLARITY (W-98) and FIGURE (W-101: personification, feeling as matter, vague "something", listed image metaphors; canon Ch.4–36 = 0); rot warnings |
 | 5 | `tools/voice_check.py` | sentence length, dialogue share, OC active vs watcher verbs — reported, not enforced |
 | 6 | `tools/presence_audit.py` | OC presence, voice, scene share, spectator claim, fences, silence windows with debts |
 | 7 | `tools/divergence_engine.py` | the divergence ledger, butterflies on the page, dead breaks stay dead, storm clocks |

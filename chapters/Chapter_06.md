@@ -30,7 +30,7 @@ Xiao Yunhai's hands shook as he broke the seal.
 
 Though the Xiao Sect's name differed from the Xiao Clan's by a single word, that single word was the difference between the clouds and the mud. The Xiao Sect stood among the four great sects of the Blue Wind Empire, and its sweeping servants would not bow to a Clan Master of Floating Cloud City.
 
-Yet one hundred and sixty years ago, the founder of this clan, Xiao Bieli, an Elder's bastard of poor talent, had been sent here to be forgotten, and his hope of being called home had passed down to every Clan Master after him… a dream not one of them had ever come close to touching.
+Yet one hundred and sixty years ago, the founder of this clan, Xiao Bieli, an Elder's bastard of poor talent, had been sent here to be forgotten, and his hope of being called home had passed down to every Clan Master after him… a dream that not one of them had ever come close to fulfilling.
 
 Now, the Xiao Sect had written first.
 
@@ -64,7 +64,7 @@ Yuan watched them. An earthworm raised from the mud into a golden dragon overnig
 
 "Your Xiao Yang is also outstanding, Second Brother," Xiao Yunhai said, pleased by the praise of his son.
 
-The smile on Xiao Bo's face slowly went out.
+The smile slowly disappeared from Xiao Bo's face.
 
 "My Xiao Yang," he said, "is lying in the infirmary with the bones of his left foot in pieces. The physician says that he'll walk again, but never straight." He turned in his chair and looked toward the great pillar by the door. "Since the one who did it has walked in here by himself, the clan can hear it from his own mouth. In the clan's own stable, in front of forty servants, an outsider… a Jiang… forced a son of the Xiao Clan to his knees and stamped on him like a dog!"
 
@@ -206,7 +206,7 @@ Her voice was cool and clear, and Yulong came back to himself. He bowed to her, 
 
 She had been about to answer him politely. He was the Clan Master's son, after all, and he had bowed. Then she saw his eyes.
 
-There was desire in them, open and greedy, and something under the desire that was uglier still, which looked at her the way a man looks at a jade ornament on another man's shelf. Last night she had seen desire in her husband's eyes, hot as his blood, and welcomed it, because he had waited for her answer. Xiao Yulong had never once thought to ask what she wanted.
+There was desire in them, open and greedy, and under the desire something uglier still: he looked at her as if she already belonged to him, and only had to be taken. Last night she had seen desire in her husband's eyes, hot as his blood, and welcomed it, because he had waited for her answer. Xiao Yulong had never once thought to ask what she wanted.
 
 Her fine brows drew together. "Jiang Yuan is not here," she said again, colder.
 
@@ -224,7 +224,7 @@ The gate swung slowly on its hinges.
 
 Xia Qingyue looked at him through it, and her voice did not rise by a hair. "It seems that Young Master Xiao's pointers are not very good. Please leave."
 
-Behind her, on the chamber wall, Hengliu had gone still.
+Behind her, on the chamber wall, Hengliu had stopped shaking.
 
 She drew a long breath and let it out, and only then did she notice that her hand was shaking, and not because of Xiao Yulong.
 
@@ -250,7 +250,7 @@ Yuan thought of last night: the black ring of poisoned earth on the mountain, ha
 
 Xiao Lie looked at him sideways. Then he stopped walking, took hold of Yuan's wrist and turned it over, and sent a thread of his own Profound Energy into it, as he had done ten thousand times since the boy was four. His old face changed.
 
-Yuan's fourth level, broken through only the night before, lay in his body as calm as a lake at dawn. There was not a single tear in his meridians.
+Yuan's fourth level, broken through only the night before, was perfectly stable in his body. There was not a single tear in his meridians.
 
 "Nothing," Xiao Lie said slowly. "He threw his whole aura at you, and there's nothing."
 
@@ -314,7 +314,7 @@ He gathered his herbs into a cloth, tucked the mortar under his arm, and paused 
 
 "Brother Yulong, rest well." He smiled at him, the old, harmless smile the whole clan knew. "Walls are dangerous. Next time, look where you're going."
 
-Outside, the smile went out of his face all at once.
+Outside, the smile vanished from his face at once.
 
 He walked slowly back toward the Fifth Elder's courtyard with the bundle in his blistered hand, thinking of a bowl of porridge, and of Little Aunt's face when she understood that the bowl she had made had been the one to carry it. He thought of his brother in the stable yard at dawn, saying the porridge would cost a great deal more, and that he would not be the one to collect.
 
@@ -322,15 +322,15 @@ He walked slowly back toward the Fifth Elder's courtyard with the bundle in his 
 
 He looked down at his own thin, blistered hand, the hand of the first level of the Elementary Profound Realm.
 
-*Not yet,* he thought. *But I'll collect it myself.*
+*I can't do it yet,* he thought. *But I'll collect this debt myself.*
 
 ## The Thirty-Three Sealed Entrances
 
 That night, the moment she laid her palm against his, she sent her own Profound Energy into him to look.
 
-"There's nothing," Qingyue said after a while, and there was something in her voice that was almost displeasure. "Not a single tear. The whole courtyard heard that the Second Elder had pressed you with his aura… I thought you'd been hurt."
+"There's nothing," Qingyue said after a while, and she sounded almost displeased. "Not a single tear. The whole courtyard heard that the Second Elder had pressed you with his aura… I thought you'd been hurt."
 
-"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you wound me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was asking."
+"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you wound me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was trying to make kneel."
 
 "And now they've all seen your Sword Souls."
 
@@ -342,7 +342,7 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "If I'd asked him any harder, the whole city would know my realm by morning."
 
-She did not tell him about the hand that had come for her wrist with Profound Strength gathered in it. The Xiao Sect would arrive tomorrow, and she knew exactly what her husband would do to a man who had reached for his wife… and how many people would have to answer for it afterward.
+She did not tell him about the hand that had come for her wrist with Profound Strength gathered in it. The Xiao Sect would arrive within days, and she knew exactly what her husband would do to a man who had reached for his wife… and how many people would have to answer for it afterward.
 
 She was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
 
@@ -362,13 +362,13 @@ She let him stay there.
 
 "You broke through only last night. You should be settling it."
 
-"Opening an entrance doesn't take force, it takes knowing where it is." He held out his hand. "And I know where every one of my fifty-four Profound Entrances is, because I felt each of them open under a Sword Tribulation. Let me look at yours."
+"Opening a Profound Entrance doesn't take force, it takes knowing exactly where it is." He held out his hand. "And I know where every one of my fifty-four Profound Entrances is, because I felt each of them open under a Sword Tribulation. Let me look at yours."
 
 She looked at him for a long moment. Then she sat down in front of him, crossed her legs, and laid both her hands in his.
 
 He closed his eyes and sent a single thread of perception into her, as fine as a hair and with no force behind it at all, and he could feel the whole structure of her body, as clearly as if he were reading a map.
 
-Twenty-one opened Profound Entrances shone in her, cool and bright, scattered through her body, and around them the great channels of her meridians ran clear and cold with the Frozen Cloud Arts. Between them lay her other thirty-three Profound Entrances, dark and sealed, the ice of her own art gathered thick around each one. He went slowly from one to the next. The same sense that told him where every man in a hall was standing told him exactly where each sealed Profound Entrance lay in her, and how deep, and how thick the ice was around it, until he could have drawn the whole of her by heart.
+Twenty-one opened Profound Entrances shone in her, cool and bright, scattered through her body, and around them her meridians ran clear and cold with the Frozen Cloud Arts. Between them lay her other thirty-three Profound Entrances, dark and sealed, the ice of her own art gathered thick around each one. He went slowly from one to the next. The same sense that told him where every man in a hall was standing told him exactly where each sealed Profound Entrance lay in her, and how deep, and how thick the ice was around it, until he could have drawn every one of them from memory.
 
 It took a long time. The lamp burned low.
 
@@ -380,7 +380,7 @@ It took a long time. The lamp burned low.
 
 He knew this from his own body. All fifty-four of his own Profound Entrances had been sealed like hers once, and they had opened one at a time, each under a Sword Tribulation of his Sword Heart Body. Hers were sealed in the same way, from the inside, and a sealed Profound Entrance that was coaxed open gently would open more easily, and with less harm, than one that was struck open by force.
 
-He took the first silver needle from the worn red cloth beside him. They had been his mother's: she had set them at his wrists when he was small and his blood ran too hot for his body, and when Xiao Lie found him after his parents died, the roll had been tucked inside his clothes. He set it, light as a breath, at the inside of her left wrist, over the channel that led to the nearest of the dark points. A thread as fine as the one he meant to use would spread through another person's body like ink in water; the needle gave it one straight road and a point to hold to. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it adapt to her Profound Energy, the way his own body had adapted to her cold through the whole of the wedding night. The thread of Scarlet Flame cooled and changed, and flowed along her meridian beside her Frozen Cloud Profound Energy instead of against it, until it reached the first sealed Profound Entrance, touched it, and stayed there.
+He took the first silver needle from the worn red cloth beside him. They had been his mother's: she had set them at his wrists when he was small and his blood ran too hot for his body, and when Xiao Lie found him after his parents died, the roll had been tucked inside his clothes. He set it very lightly at the inside of her left wrist, over the meridian that led to the nearest sealed Profound Entrance. A thread of Profound Energy as fine as the one he meant to use would spread out and scatter inside another person's body; the needle gave it a single straight path and a fixed point to follow. Then he let out the smallest portion of his own Profound Energy, a single thread of Scarlet Flame, and did not push it at her ice. He let it adapt to her Profound Energy, the way his own body had adapted to her cold through the whole of the wedding night. The thread of Scarlet Flame cooled and changed, and flowed along her meridian beside her Frozen Cloud Profound Energy instead of against it, until it reached the first sealed Profound Entrance, touched it, and stayed there.
 
 Qingyue drew in a breath.
 

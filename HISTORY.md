@@ -4,6 +4,27 @@
 
 ---
 
+## 79th pass · W-101 · 2026-12-03 · Chapters 01–10 read again, seriously: figures, footers, counts
+
+The author: "Do seriously." I read it as a judgement on W-100: it was not thorough, and it was not finished. Both were true. W-100 wrote its own leftover list and then committed without doing it. Its read also caught the short fragments CLARITY counts and missed the figures inside long sentences.
+
+**Measured first:** `Sara/drafts/figure_scan.py` gave a canon baseline over Ch.4–36. Personification is **0** in every canon chapter. Ours ran 0.2–1.2 per 1000 in six chapters, and "went"/"thinned" feelings ran above canon's top in Chapters 01, 02, 08 and 09.
+
+**Read:** every prose line of Chapters 01–10, section by section, plus every footer line that quotes the page.
+
+**Found and fixed (about 220 lines; 19 and 13 in Chapters 01–02 under `REVISION_2026-12-03_CH01-02_W101_FIGURES.md`):**
+- **Personification:** "The room waited", "the court went quiet", "His blood answered" (03, twice), "It answered an hour ago" (the token, 08), "Laughter ran ahead of them", "the whole street drew in its breath", "pleased with itself" (a voice), "the Pearl's faint breath".
+- **Feelings as matter and vague "something":** "the smile thinned", "the warmth in his chest went out", "something in his face warmed", "something like respect went across his own", "something close to a smile crossed the cold face", "the smile went out of his face", "The fight went out of her", "something in Xiao Yang's shoulders creaked", "his voice had thinned".
+- **Clever images and quips:** "the colour of cold porridge", "faces like dropped dumplings", "found the flagstones very interesting" (and its twin on the canal bank), "the boredom of someone looking into a ditch", "swallowing glass", "the colour of old candle wax", "as if she had grown a second head", "the way a cook looks at a pot that refuses to boil", "the way a man looks at a jade ornament on another man's shelf", "wore gold and purple and his half-closed eyes", "lay in his body as calm as a lake at dawn".
+- **Cryptic or elliptical lines:** "round me is still past me", "He's worse than you", "He's like his name", "A man reaches for my wife, he gives me the hand", "Che gets the master", "a dog doesn't buy its own poison", "the spoiled fool fought the Sect Master's son", "did not kneel for half a thing", "the Master's own sword", "Your law.", "Fifteen!", "Thirty-six.", "Tonight?", "Thirty-two", "Tonight, the fifth", "you saw his sleeve", "Now. The thief."
+- **Terms:** "channel(s)" for meridians (03, 04, 06, 07, 10), Chapter 10's "current"/"turn" in the footer, Chapter 04's footer "cycle", "the Frozen Cloud road", "the dark points". "Grandpa" became canon's "Grandfather" (08, 09). Narration's "Old Hong" became "Uncle Hong" (02, 03, 04); the TERMS Ledger row now cites Chapter 09, where "Old Hong" is his own word for himself.
+- **Counts and continuity:** "four nights ago" became "three nights ago" (09: wedding night 1 → assembly day 4); Yuan "since I was a baby" became "since I was four years old" (08, against Ch01's twelve years); "born crippled" became "his profound veins turned out to be crippled" (04, against Ch02's diagnosis at ten and Ch05's damage at birth); Qingyue's "The Xiao Sect would arrive tomorrow" became "within days" (06: no one had told her the day). Xiao Ying's death: canon ch.01 says "a month after Xiao Che was born", but canon ch.36 has the exchange at two months and the death half a month later. Chapter 01 now says "when Che was not yet three months old", which is true to both.
+- **Footers:** about forty quotations re-aligned with the page in Chapters 04, 05, 07, 08, 09 and 10. Canon quotations in the source and contrast lines were left as canon.
+
+**Gate:** `tools/lint_prose.py` FIGURE (personification, feeling as matter, vague "something", listed images; 0 hits on canon Ch.4–36 on disk, 0 on ours after the read), FAIL on a draft and WARN on an accepted chapter, with two selftest mutations. Also RULES gate 25, WRITING §8.2 rules 8–11, README row 4, L61 and P-011.
+
+**Not changed:** beats, scenes, panels, canon facts and footer states. Canon-normal action beats ("His face darkened.", "his voice cracked") stay. Of the W-99 leftovers, "Burning Profound Energy" (03, 04), which is not a canon term, is now "the burning-hot Scarlet Flame Profound Energy"; Star Concealing and the Ice-attribute Profound Art were checked and are explained where they first appear. The Ledger noise rows and the "Palace Master" source check are still open.
+
 ## 78th pass · W-100 · 2026-12-03 · Chapters 01–09 read line by line, not by the gates
 
 The author: "Continue Correct all back chapter's." I read it as: bring every earlier chapter to the W-98 and W-99 standard by reading each line, not by trusting the gates, because the gates were already green.

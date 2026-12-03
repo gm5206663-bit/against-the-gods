@@ -95,21 +95,21 @@ He had swallowed it on the cliff because there was nothing else left to do, with
 
 "Sky Poison Pearl…" he whispered.
 
-The mark flashed green, a wave of dizziness rolled over him, and his eyes fell shut. When he opened them, the room was gone, and there was only green, wide and open in every direction, with no edge anywhere and the Pearl's faint breath in all of it.
+The mark flashed green, a wave of dizziness rolled over him, and his eyes fell shut. When he opened them, the room was gone, and there was only green, wide and open in every direction, with no end to it in any direction, and the Pearl's faint aura filling all of it.
 
 He stayed there, dazed, for a long while. *There's a whole world inside the Pearl, and it came with me… it's part of my body now.*
 
 *If there's a way in, there's a way out.*
 
-He closed his eyes and wanted to leave, and the green melted away, and when he opened his eyes, he was back in the room he knew: the lamp, the banner, the grey window.
+He closed his eyes and willed himself to leave, and the green melted away, and when he opened his eyes, he was back in the room he knew: the lamp, the banner, the grey window.
 
 Xiao Che looked at the faint green mark and slowly smiled.
 
 *I don't know why any of this happened, but I died, and I'm alive, and I've kept both lives. Maybe even the heavens couldn't bear to watch any more, and gave me one more chance.*
 
-Then he took stock of the body, and the smile thinned.
+Then he examined the body, and his smile faded.
 
-He closed his eyes and sent his awareness down into his dantian, where a thin thread of Profound Energy lay, weak enough to laugh at. He followed it out into his profound veins, and almost at once it stopped, for the veins were narrow and twisted and broken in places, and only a trickle of energy could squeeze through: the first level of the Elementary Profound Realm, and not one step more.
+He closed his eyes and sent his awareness down into his dantian, where a thin thread of Profound Energy lay, so weak that it was laughable. He followed it out into his profound veins, and almost at once it stopped, for the veins were narrow and twisted and broken in places, and only a trickle of energy could squeeze through: the first level of the Elementary Profound Realm, and not one step more.
 
 On the Azure Cloud Continent, Yun Che had shaken the world on his own before the end, and this body was the weakest thing he had ever lived in. Xiao Che had begun training at seven and a half and touched the first level of the Elementary Profound Realm at eight, and there he had stayed for eight years while the whole clan laughed. When Grandfather finally brought Doctor Situ to look at him, the verdict was damaged profound veins, broken from birth and almost impossible to mend, so that however hard he trained, he would stand on that first step for the rest of his life.
 
@@ -187,7 +187,7 @@ A Xiao servant hauled his horse up so hard that it skidded on the flagstones, an
 
 Yuan did not hear the rest.
 
-The warmth in his chest went out, and for one breath the street was very quiet. Then the Profound Energy in his body surged up on its own, and Sword Intent spilled out of him, sharp and cold, so that the air around him tightened, the lanterns along the Xia wall swung on their hooks though there was no wind, and the gatekeeper took a step back without knowing why.
+His happiness vanished at once, and for one breath he heard nothing at all. Then the Profound Energy in his body surged up on its own, and Sword Intent spilled out of him, sharp and cold, so that the air around him tightened, the lanterns along the Xia wall swung on their hooks though there was no wind, and the gatekeeper took a step back without knowing why.
 
 Yuan was already in the saddle.
 
@@ -201,7 +201,7 @@ He turned his head, but there was no one to see, only the carved screen and the 
 
 Yuan turned his horse at once and rode for home.
 
-The streets blurred past; a dog barked, and a night-soil cart lurched out of his way. All he could see was Che at six, sitting in the dust of the practice yard with his knees pulled up after the other boys had finished with him, refusing to cry, and the next day Yuan had gone looking for those boys and come home with a split lip and three apologies. Then Che at ten, the day Doctor Situ said *broken from birth*, smiling at Grandfather so the old man would not have to see his face.
+The streets blurred past; a dog barked, and a night-soil cart lurched out of his way. All he could see was Che at six, sitting in the dust of the practice yard with his knees pulled up after the other boys had finished with him, refusing to cry, and the next day Yuan had gone looking for those boys and come home with a split lip and three apologies. Then Che at ten, the day Doctor Situ said *broken from birth*, smiling at Grandfather so the old man would not see how much it hurt him.
 
 *He was fine last night… he was laughing at me last night!*
 
@@ -211,7 +211,7 @@ He drove his heels in harder.
 
 Yuan reached the gate of their courtyard at the same moment Grandfather did.
 
-Xiao Lie came up the path at a stride that was nearly a run, and he had not fully drawn in his Spirit Profound aura, so the leaves of the courtyard tree trembled as he passed beneath it. Uncle Hong was at his shoulder, and behind them came Doctor Situ with his medicine chest, puffing and dignified, the first physician of Floating Cloud City dragged out of bed before dawn by the strongest man in it.
+Xiao Lie came up the path at a stride that was nearly a run, and he had not fully drawn in his Spirit Profound aura, so the leaves of the courtyard tree trembled as he passed beneath it. Uncle Hong, the Fifth Elder's old housekeeper, was at his shoulder, and behind them came Doctor Situ with his medicine chest, puffing and dignified, the first physician of Floating Cloud City dragged out of bed before dawn by the strongest man in it.
 
 Grandfather saw Yuan and said only, "Come."
 
@@ -219,13 +219,13 @@ Inside the room a voice said, easy and a little hoarse, "Little Aunt, is Grandfa
 
 Yuan's knees nearly gave way with relief.
 
-Che was sitting on the edge of the bed in his inner robe, colour in his face, his hair a mess, while Lingxi stood beside him with her hands twisted together. When the door opened, Che looked up at all of them, and his eyes landed on Yuan last and stayed there for a moment, with something new in that look, amused and steady and curious.
+Che was sitting on the edge of the bed in his inner robe, colour in his face, his hair a mess, while Lingxi stood beside him with her hands twisted together. When the door opened, Che looked up at all of them, and his eyes landed on Yuan last and stayed there for a moment, and there was a look in his eyes that Yuan had never seen in them before, amused, calm and curious.
 
 "Oh, Che'er, you've woken up at last." Some of the stiffness ran out of Xiao Lie's shoulders. "You look well, good. Even so, let Doctor Situ see you, for today of all days, there can't be the smallest mistake. Doctor, please."
 
 Situ set his chest on the table, sat down across from Che, and laid two fingers on his wrist, and a thin thread of Profound Energy went from his fingertips into Che's profound veins and moved slowly through them.
 
-The room waited, and Lingxi's lips were pressed white. "Doctor Situ, how is he? Is it serious?"
+Everyone in the room waited, and Lingxi's lips were pressed white. "Doctor Situ, how is he? Is it serious?"
 
 Xiao Lie said nothing, but his face had set hard, and Yuan saw that Grandfather did not believe this was a faint.
 
@@ -241,7 +241,7 @@ His eyes went to Yuan in the doorway, mud-splashed riding coat and all, and his 
 
 "The heavens and her father," Yuan said. "I'll thank them both tonight."
 
-Situ laughed as though it were the wittiest thing he had heard all year.
+Situ laughed loudly, to flatter the Fifth Elder.
 
 "It must have been hard on you, Doctor, being hauled out so early," Xiao Lie said smoothly. "Hong, take Doctor Situ to the front hall to rest."
 
@@ -253,37 +253,37 @@ When the door had closed behind them, Xiao Lie stayed where he was, frowning dow
 
 "Che'er, are you really all right? Does anything feel wrong?"
 
-Yuan knew that frown. When Che fell, Grandfather had felt him go cold with his own hands and felt the life draining out of him, and a breath that turned over in a cold room did not do that; the doctor could say what he liked, but the old man would carry the doubt with him all day.
+Yuan knew that frown. When Che fell, Grandfather had felt him go cold with his own hands and felt the life draining out of him, and a chill caught from a cold room could not do that to anyone; the doctor could say what he liked, but the old man would carry the doubt with him all day.
 
 "I really am all right, Grandfather. You can stop worrying."
 
 Che's voice was easy, but then he looked up at Xiao Lie's head, and his mouth tightened, and his eyes went red at the rims.
 
-Yuan stared, for in twelve years he had never seen Che look at Grandfather like that, with the look of someone coming home after a very long time away.
+Yuan stared, for in twelve years he had never seen Che look at Grandfather like that, as though he had not seen the old man for many years and had only now come home.
 
-Xiao Lie had entered the tenth level of the Spirit Profound Realm five years ago, and now he stood at its peak, one step from the Earth Profound Realm, with every hair on his head white, and the whole city knew why. Sixteen years ago his only son, Xiao Ying, the greatest genius Floating Cloud City had ever seen, was cut down by assassins a month after Che was born, and Che's mother could not bear it and followed her husband soon after. Grandfather's hair turned white in a single night. Lingxi came into the world nine months later, and her mother, broken by the loss of her only son, died a month after that, and the killer had never been found.
+Xiao Lie had entered the tenth level of the Spirit Profound Realm five years ago, and now he stood at its peak, one step from the Earth Profound Realm, with every hair on his head white, and the whole city knew why. Sixteen years ago his only son, Xiao Ying, the greatest genius Floating Cloud City had ever seen, was cut down by assassins when Che was not yet three months old, and Che's mother could not bear it and followed her husband soon after. Grandfather's hair turned white in a single night. Lingxi came into the world nine months later, and her mother, broken by the loss of her only son, died a month after that, and the killer had never been found.
 
 The city knew that story. Yuan knew the rest of it: a lamp burning in Grandfather's study at the third watch, a list of every physician in the empire who had ever claimed he could mend a broken vein, and the names on it crossed off one by one as each of them failed.
 
 Che blinked hard and smiled. "I mean it. I'm fine."
 
-Xiao Lie studied him a moment longer, then let it go, though Yuan could see he would pick it up again later.
+Xiao Lie studied him a moment longer, then let the matter drop, though Yuan could see he would raise it again later.
 
 "Good," he said quietly, and turned to Yuan. "I sent word to the Xias that we'd be late."
 
 "Qingyue already knows," Yuan said. "She said the hour can wait."
 
-Grandfather's white brows lifted, and something in his face warmed. "Did she, now…"
+Grandfather's white brows lifted, and his face softened. "Did she, now…"
 
 "She did." Yuan could not keep the pride out of it.
 
-"Then we won't make her wait long." Xiao Lie glanced at the window, which had gone from grey to pearl. "The hour's close, and Yuan'er, you look like you've ridden through a pigsty, so go and be made into a groom while I see to the procession." He looked back at Che, and his voice gentled. "Che'er, you can rest today, and nobody will say a word. Or if you'd like, I'll have a carriage put at the back of the procession, and…"
+"Then we won't make her wait long." Xiao Lie glanced at the window, where the sky had turned pale with dawn. "The hour's close, and Yuan'er, you look like you've ridden through a pigsty, so go and change into your wedding clothes while I see to the procession." He looked back at Che, and his voice gentled. "Che'er, you can rest today, and nobody will say a word. Or if you'd like, I'll have a carriage put at the back of the procession, and…"
 
 "A carriage?" Che laughed. "Of course I'm riding a horse!"
 
-Xiao Lie's mouth stayed slightly open.
+Xiao Lie stared at him in surprise.
 
-Yuan's did too, for yesterday's Che would have chosen the carriage, or more likely the shutters. The road to the Xia gate would be lined with half the city, come to watch its jewel carried off, and half of them would want something to sneer at, and the groom's crippled brother was the easiest target in the procession.
+So did Yuan, for yesterday's Che would have chosen the carriage, or more likely stayed in his room behind closed shutters. The road to the Xia gate would be lined with half the city, come to watch its jewel carried off, and half of them would want something to sneer at, and the groom's crippled brother was the easiest target in the procession.
 
 "My brother's getting married," Che said, "so I'll ride behind him, in the open. Don't worry about me, Grandfather; I won't let you lose any face over me today."
 
@@ -321,7 +321,7 @@ She went, but at the door she stopped and looked back toward the kitchens, and h
 
 Yuan stood a moment longer under the eaves. Situ was the first physician in the city, and Situ said a cold room, but Grandfather had held Che in his own hands while he went cold… and Yuan knew which of the two he believed.
 
-Then he went to be made into a groom.
+Then he went to change into his wedding clothes.
 
 ## Footer
 ### State
