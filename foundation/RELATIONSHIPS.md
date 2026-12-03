@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 13 (drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 14 (drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,17 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 14 moved (draft, 2026-12-03)
+
+- **Jiang Yuan – Ling Yuefeng:** before the whole Villa the Master names him Jiang Yancheng's son and his personal disciple; incense to the founder, tea, the register, three rules; "I will never lie to you. But there may be things I cannot tell you" / "That is not the same thing. I know the difference"; the first lesson in the Heaven's Might Sword Art, one thread of the Master's energy along the route; "Then I'll take less than a month, Master."
+- **Jiang Yuan – Xuanyuan Yufeng:** she must take his tea before the elders; one mouthful; "Serve your master well" / "I will, Mistress"; she leaves the hall first and does not look back.
+- **Jiang Yuan – Gu Yunting:** "Your father wore that robe once"; Yancheng's disciple token, kept twelve years and given back to his son.
+- **Jiang Yuan – Qiu Shouyi:** the smith who forged Hengliu looks at its spine before the elders: "It holds"; every month at the forging hall.
+- **Jiang Yuan – Ling Wugou:** an inner vest of profound silk, "I heard about your shoulder".
+- **Jiang Yuan – Ling Jie:** "The day after tomorrow" / "Tomorrow, if you like"; dawn on day 18.
+- **Jiang Yuan – the Villa's elders:** two look at each other at Yancheng's name; an old elder remembers Yancheng breaking his old sword three times in a year.
+- **Yun Che – Jasmine:** she wakes after seven days and finds him under the waterfall; "Don't… help… me…"; she does not help; "Demon Skull Vine!"; "has he been through hell?"; "a princess, but not an imperial one"; the five secret grounds told; the clothes refused.
 
 ## What Chapter 13 moved (draft, 2026-12-03)
 

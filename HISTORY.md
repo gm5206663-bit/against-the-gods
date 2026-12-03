@@ -4,6 +4,24 @@
 
 ---
 
+## 89th pass · W-111 · 2026-12-03 · Chapter 14, the ceremony and the waterfall
+
+The author: "Next chapter" (recorded in `Sara/AUTHOR_WORDS.md` W-111).
+
+**Mistakes, mine:**
+1. The W-110 date records (88th item 3, the SARA date line) called 2026-12-01 "the session clock" and asked the author to say which date was right. That was wrong: `date` in the sandbox reads 2026-12-03 UTC, and 2026-12-01 is the date supplied to the sessions (Asia/Calcutta). Both lines are corrected in place with a note, and the question to the author is withdrawn. The ledger keeps 2026-12-03.
+2. Caught on my own read of the draft: the Master said Ling Jie would come "the day after tomorrow" on day 17, when the match is the next morning; Yancheng's token "came back to the Villa" with no carrier; Jasmine's view of Ch.47 sat inside a unit labelled Che's. All three fixed before the gates were final.
+
+**Read first:** canon Ch.47–48 in full, Ch.49–50 in full, the opening of Ch.51 (`Sara/study/novel/en/`); manhua ch.39–42 viewed page by page (`Sara/study/manhua/VIEWED_CH39-42.md`; pictures deleted); ARC_02, TIMELINE T14b–T15, VILLA.md, the Villa study, TECHNIQUES, JIANG_YANCHENG, SHEN_FAMILY, KNOWLEDGE S-03 and S-13, Chapters 12–13.
+
+**Written:**
+- `canon/SCENE_COVERAGE_014.md` (beats 367–388) before the prose.
+- Chapter 14, "The Waterfall" (~4.9k words): S1 day 16, the ceremony before the whole Villa (the Master names Jiang Yancheng's son; incense and three kowtows to the founder; tea to the Master and to the Villa Mistress, "Serve your master well"; the register of the Master's line; three rules; "I will never lie to you. But there may be things I cannot tell you" / "That is not the same thing"; the elders' gifts: Yancheng's disciple token from Gu Yunting, Ling Wugou's inner vest, Qiu Shouyi's look at the spine and a monthly order, pellets, a Spirit Profound beast core; Ling Jie's second match fixed for dawn on day 18, Yuan offering the next morning). S2–S4 canon Ch.47 (S3 in Jasmine's view, as canon gives it). S5 day 17, the first lesson in the Heaven's Might Sword Art (route understood on the first pass; the Returning Current habit turns the energy back at the elbow; one in three by evening; forty breaths for the Sword Soul). S6 canon Ch.48 to the shop; the town says Kuangyun's party left east after searching two days (B-38).
+- O078 (WORKING, OPEN-18); B-43 (new: the name Jiang Yancheng's son travels; a road to the Shen); B-38, B-39, B-40, B-42 carried.
+- TERMS: Demon Skull Vine, Returning Current Profound Art, Mighty Heavenly Sword Region, Master Qiu. ARC_02 row 21 rewritten from the reading and the next span planned; VILLA.md §4 and §6; TECHNIQUES (the art begun); KNOWLEDGE S-03 path (B-43); CHARACTER_STATS §5.1 header (the W-110 leftover); STATUS row 14 and current state; STORY; WORLD_STATE; TIMELINE T15 written, T16 planned; RELATIONSHIPS; ADAPTATION_LOG; CANON.md index.
+
+**Gates:** run_all 0 FAIL · 22 WARN (new: the Chapter 14 donghua row and the deferred four months, both coverage WARNs; the OC panel share); selftest 86 mutations + 2 probes, 0 problems.
+
 ## 88th pass · W-110 · 2026-12-03 · Yuan does not back away, and the Villa gives its Master's disciple what he should have
 
 The author, on Chapter 13's "Then wait for me, Ling Jie. It won't be long": Yuan never backs away from a battle, and the line shows a wrong idea of who he is; his Villa arrangement is "too bad", with no resources, no canon places and no gifts "and others All things"; "everything completely everything" is bad (recorded in `Sara/AUTHOR_WORDS.md` W-110 by its quoted phrases).
@@ -11,7 +29,7 @@ The author, on Chapter 13's "Then wait for me, Ling Jie. It won't be long": Yuan
 **Mistakes, mine:**
 1. I wrote Yuan deferring Ling Jie's challenge. I let seven levels stand as a verdict, which POWER_MAP §2 and CHARACTER_STATS §5.2 forbid, and I wrote against the OC's character. Now he answers at once and the fight is decided by its causes.
 2. I gave the Villa Master's personal disciple a "small courtyard" and nothing else. Canon's Villa gives guests eight-room courtyards (Ch.203); canon's sects give a disciple a token with his imprint, a cultivation room, a pellet issue and a weapon (Ch.134–135). None of that was on the page.
-3. The dates. The session clock here shows 2026-12-01, but the project's records from W-105 onward carry 2026-12-03. In W-109 I dated the records by the clock and told the author, as a plain fact, that today was 2026-12-01 and that the earlier 12-02 and 12-03 entries were "later than today". I should have reported the clash instead of asserting one side. So that the ledger runs in order, the W-109 records now carry 2026-12-03 like the passes before them (HISTORY, SARA, AUTHOR_WORDS, the SYNC markers of STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, KNOWLEDGE, ADAPTATION_LOG, the STATUS row, SCENE_COVERAGE_013, facts.json, the manhua note). The author decides which date is right.
+3. The dates. Two sources disagree and I conflated them. The date supplied to these sessions is 2026-12-01 (Asia/Calcutta); the sandbox clock (`date`) reads 2026-12-03 UTC; the project records from W-105 onward carry 2026-12-03. In W-109 I told the author, as a plain fact, that today was 2026-12-01 and that the earlier entries were "later than today". So that the ledger runs in order, the W-109 records now carry 2026-12-03 like the passes before them (HISTORY, SARA, AUTHOR_WORDS, the SYNC markers of STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, KNOWLEDGE, ADAPTATION_LOG, the STATUS row, SCENE_COVERAGE_013, facts.json, the manhua note). *(Corrected in W-111: this item first called the 12-01 figure "the session clock". The clock reads 12-03; 12-01 is the supplied date. Records keep the ledger date 2026-12-03 and say both figures where it matters.)*
 
 **Read first:** canon Ch.162–163 (Yun Che and Ling Jie, three strikes: the model for the spar); Ch.56, 58, 134–135, 141, 143 (spatial rings, the Profound Imprint, the Profound Gathering Tower, the disciple's pellet issue by name, coins); Ch.200, 203 (the range's riches; the eight-room guest courtyards; the Sword Management Terrace and the Sword Discourse Arena); Ch.230 and 241–242 fetched (the Terrace's swords; "the Sword Management Terrace also has many good heavy swords"); the Villa study §1–§5, VILLA.md, CHARACTER_STATS §5–6, POWER_MAP §2, NATURAL_TALENTS §2.2–2.2a, OC never-list.
 

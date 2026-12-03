@@ -74,7 +74,7 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equivalences as unsupported precision. Sara's W-39 and W-40 tables repeated that error. They are withdrawn here (L32).
 
-### 5.1 The ten conclusions (now: True 4, end of day 3)
+### 5.1 The ten conclusions (written at True 4, end of day 3; now True 5, day 18: the rows below stand, and §5.3 logs each fight since)
 
 | # | Axis | Conclusion | Shown so far |
 |---|---|---|---|

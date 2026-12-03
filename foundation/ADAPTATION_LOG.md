@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 13 (drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 14 (drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -59,6 +59,15 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - Chapter 07 re-checked against every card (L52, `tools/ensemble_brief.py`): Lingxi's theft scene made fierce rather than tearful (XIAO_LINGXI voice); Lingxi's scolding at breakfast added; Qingyue signals her master herself before Yuan asks (XIA_QINGYUE wants/fears); Che speaks once to Qingyue on the way to the gate (B-11); Xiao Gu named at the stump (Chapter 06 wire paid); Xia Hongyi placed (absent since the wedding; day 3, the bride's return to the Xia house, W-85); Yuan's Space affinity (O033) shown in the cut and in knowing where the palm behind him was.
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
+
+## Holds and payments — Chapter 14 (draft, 2026-12-03)
+
+- **Paid:** the ceremony on day 16 (O074) with the elders' gifts and the Ancestral Hall (O077 wire); the Heaven's Might Sword Art begun; "are you a princess?" (Chapter 13 wire) answered in canon order.
+- **New:** O078 (WORKING, OPEN-18); B-43.
+- **Kept as canon:** Elementary 1 in seven days through all fifty-four entrances; Jasmine's seven days; the waterfall, the two blows, "Don't… help… me…", her skirt (once), the vine pool and the herbs; "More or less"; "I won't let myself die"; the boulder; the method; "until I've conquered this waterfall"; the clothes; "not an imperial princess"; the taboo poison; the five secret grounds and the Seeds; the shop in Cyan Forest Town, in canon's order and before the four months.
+- **Changed:** his family's humiliation is the Fifth Elder's house at its gate, and his brother is among his reasons (D16, B-27); the town talk says why Kuangyun left (O075, B-38).
+- **Deferred:** the four months into winter and everything after (Ch.48 end onward) to Chapter 15.
+- **Adaptation material:** manhua ch.39–42 viewed (Sara/study/manhua/VIEWED_CH39-42.md); refused: "Mo Li", "Mystic", "Heavenly Poison Bead", "Evil God", "Burning Heaven Sect", the "breeze" joke, the shop moved after the four months. Donghua unavailable.
 
 ## Holds and payments — Chapter 13 (draft, 2026-12-03)
 
