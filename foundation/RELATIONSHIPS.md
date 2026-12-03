@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 13 (drafted 2026-12-01, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 13 (drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -61,17 +61,18 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
 
-## What Chapter 13 moved (draft, 2026-12-01)
+## What Chapter 13 moved (draft, 2026-12-03)
 
-- **Jiang Yuan – Ling Yuefeng:** the Master comes down to the practice ground and fixes in one sentence a fault Yuan has carried since he was fourteen; sets the Sword Soul exercise and leaves Gu Yunting to count.
+- **Jiang Yuan – Ling Yuefeng:** the Master comes down to the practice ground and fixes in one sentence a fault Yuan has carried since he was fourteen; sets the Sword Soul exercise and leaves Gu Yunting to count; lets his disciple answer his son's challenge, sets three exchanges and watches, and then tells his son the mistake was his own and his disciple that he paid for his gap with his shoulder.
 - **Jiang Yuan – Gu Yunting:** "I have been telling you about that change for a whole year"; the warning about the surname Chu; Yuan yields "for you, not for her".
-- **Jiang Yuan – Ling Jie:** frank curiosity; "When you can beat me, I'll call you Senior Brother"; "Then wait for me"; "My mother isn't usually like that."
-- **Jiang Yuan – Xuanyuan Yufeng:** polite questions, then cold at Chu Yueli's name; "Remember which sect you belong to"; answered to her face (B-40, O076). Hostile from day 9.
+- **Jiang Yuan – Ling Jie:** frank curiosity; "When you can beat me, I'll call you Senior Brother"; "Then why wait? Draw your sword"; three exchanges, the third Yuan's; Ling Jie bows and calls him Senior Brother in front of the practice ground, without sulking, and carries his mother's gift boxes to the courtyard; "My mother isn't usually like that" (O077, W-110; the deferral "Then wait for me" withdrawn).
+- **Jiang Yuan – Ling Yun:** meets him over the cuts from the spar, with the Villa's wound medicine ("I am sorry it had to be you on your first morning" / "I'm not sorry, Senior Brother. He's very good"); shows him the Villa on day 8 at his father's word, sees the swords of the Terrace ring for him, gives him the jade tablet of the range's paths. Senior and junior brother from the start (O077, B-42).
+- **Jiang Yuan – Xuanyuan Yufeng:** brings the Villa's gifts for the Master's disciple (robes of the Master's line, sword oils and whetstones); polite questions, then cold at Chu Yueli's name; "Remember which sect you belong to"; answered to her face (B-40, O076). Hostile from day 9.
 - **Yun Che – Jasmine:** master and disciple on his terms ("Jasmine", no kowtow, but he kneels); the shoulder; what he saw; the blood given as gift and punishment; her shock at his silence and at the fifty-four; she sleeps, and he goes on alone (canon Ch.43–46).
 
 ## What Chapter 12 moved (draft, 2026-12-03)
 
-- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
+- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's profound imprint, the spatial ring, the monthly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
 - **Jiang Yuan – Gu Yunting:** a laugh at the gate and both hands on his shoulders; surprise at True 5.
 - **Jiang Yuan – Ling Wugou:** one question about the frost scars; a dry warning about the Villa's older disciples.
 - **Jiang Yuan – Xia Qingyue:** apart; the circulation will not run without her (B-37); the first letter written and kept in the drawer.

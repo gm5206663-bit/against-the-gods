@@ -2,11 +2,11 @@
 
 ```card
 STATUS: draft
-CANON BASE: Ch.43 · Ch.44 · Ch.45 · Ch.46 — the three conditions: a Netherworld Udumbara Flower, three Profound Beast Cores of the Tyrant Profound Realm and thirty-five kilos of Purple Veined God Crystal within thirty years, to rebuild her body; the Sovereign Profound Realm within thirty years; kneel to her as master ("Thirteen"); he will not kowtow, and she forces him down and stamps his shoulder out of joint; what he saw under her skirt, said once; "Jasmine" instead of "Master"; a place no one comes; the Indestructible Blood of the Heretic God, the last True God of the Era of the Gods; the blood rebuilds veins and wipes out their strength; driven into his chest; the old veins eaten, the pain borne without a sound, her smile turning to shock; new veins in under two minutes, eleven entrances, the zeroth level; the vow; "open all fifty-four"; the Pearl opens them in half a minute; "Purifying Medicine"; the Seven Gates in the shape of the Big Dipper; the Heretic God Arts, attribute Berserk, five named realms; a gate beyond the body kills; three days in the Pearl; away from Cyan Forest Town into the range. Dropped: canon's memory of opening Qingyue's entrances in Floating Cloud City (D04, O061); the aside on profound arts. Re-caused: the vow is the one made at home (Chapter 10). New: Yuan's days 7–9 at the Villa (O076, B-40)
+CANON BASE: Ch.43 · Ch.44 · Ch.45 · Ch.46 — the three conditions: a Netherworld Udumbara Flower, three Profound Beast Cores of the Tyrant Profound Realm and thirty-five kilos of Purple Veined God Crystal within thirty years, to rebuild her body; the Sovereign Profound Realm within thirty years; kneel to her as master ("Thirteen"); he will not kowtow, and she forces him down and stamps his shoulder out of joint; what he saw under her skirt, said once; "Jasmine" instead of "Master"; a place no one comes; the Indestructible Blood of the Heretic God, the last True God of the Era of the Gods; the blood rebuilds veins and wipes out their strength; driven into his chest; the old veins eaten, the pain borne without a sound, her smile turning to shock; new veins in under two minutes, eleven entrances, the zeroth level; the vow; "open all fifty-four"; the Pearl opens them in half a minute; "Purifying Medicine"; the Seven Gates in the shape of the Big Dipper; the Heretic God Arts, attribute Berserk, five named realms; a gate beyond the body kills; three days in the Pearl; away from Cyan Forest Town into the range. Dropped: canon's memory of opening Qingyue's entrances in Floating Cloud City (D04, O061); the aside on profound arts. Re-caused: the vow is the one made at home (Chapter 10). New: Yuan's days 7–9 at the Villa: the spar with Ling Jie, the Villa shown by Ling Yun, the Villa Mistress's gifts and her coldness (O076, O077, B-40, B-42)
 EVIDENCE: I
 WITNESS: W-01 (Ch.43–46 read in full in the English translation; Ch.47 read to fix the stop), W-04 (manhua ch.35 pp.12–14 and ch.36–38 viewed page by page); donghua unavailable (recorded in canon/SCENE_COVERAGE_013.md)
-STAGING: O076 (WORKING: day 7 on the practice ground, the Five Returning Forms, the Master's correction of the turn from Backwash into Divided River, the Sword Soul held behind his back, Ling Jie watching; True 5 settled on the night of day 8; day 9, the Villa Mistress and Ling Jie at his courtyard, the Mistress hears from Yuan that his wife is Chu Yueli's disciple, her coldness and his answer, Gu Yunting's warning about the name Chu); O073 (USER: the author W-105: both threads alternate); O074 (the Villa, the ceremony on day 16); O064 (Gu Yunting at the Villa); O066 (Qingyue's seclusion); O053 (the Master's personal disciple); O061 (Yuan opened Qingyue's entrances, not Che); O070 (the Heavenly God's Spiritual Veins); O051 (the paired circulation)
-OC PRESENT: yes — corrected by his master in one sentence and made to hold a Sword Soul behind his back where his eyes cannot help him, fifteen breaths on the first day and thirty on the third; tells a fourteen-year-old at the Spirit Profound Realm that he will catch up with him; when the Villa Mistress says Frozen Cloud women make men forget where they belong, answers her to her face that his wife sent him to the Villa herself; refuses Gu Yunting's advice to hide whose disciple his wife is, and keeps the name Chu from the Mistress only because he is asked to
+STAGING: O077 (WORKING: Ling Jie's challenge answered on the spot; three exchanges judged by Gu Yunting, the Master watching; Elegant Upheaval split by three Sword Souls, then entered; Hengliu at Ling Jie's throat; "Senior Brother"; Ling Yun's wound medicine; day 8, the Sword Management Terrace, the Sword Discourse Arena, the training and trial grounds, the herb gardens and beast areas, the Ancestral Hall, Ling Yun's jade tablet; True 5 settled in the cultivation room on night 8; the Villa Mistress's gifts); O076 (WORKING: day 7 on the practice ground, the Five Returning Forms, the Master's correction of the turn from Backwash into Divided River, the Sword Soul held behind his back; day 9, the Villa Mistress and Ling Jie at his courtyard, the Mistress hears from Yuan that his wife is Chu Yueli's disciple, her coldness and his answer, Gu Yunting's warning about the name Chu); O073 (USER: the author W-105: both threads alternate); O074 (the Villa, the ceremony on day 16); O064 (Gu Yunting at the Villa); O066 (Qingyue's seclusion); O053 (the Master's personal disciple); O061 (Yuan opened Qingyue's entrances, not Che); O070 (the Heavenly God's Spiritual Veins); O051 (the paired circulation)
+OC PRESENT: yes — corrected by his master in one sentence and made to hold a Sword Soul behind his back where his eyes cannot help him, fifteen breaths on the first day and thirty on the third; answers a fourteen-year-old at the second level of the Spirit Profound Realm, seven levels above him, with "Then why wait? Draw your sword", is driven back four steps and then five, splits Elegant Upheaval with three Sword Souls, goes into it the second time, takes two cuts, and stops Hengliu at Ling Jie's throat; walks onto the Sword Management Terrace and the swords ring for him, and keeps his own sword; when the Villa Mistress says Frozen Cloud women make men forget where they belong, answers her to her face that his wife sent him to the Villa herself; refuses Gu Yunting's advice to hide whose disciple his wife is, and keeps the name Chu from the Mistress only because he is asked to
 ```
 
 <!--
@@ -14,7 +14,8 @@ Draft for the author's acceptance. Canon Ch.43–46 plus Yuan's thread (W-34); b
 Coverage: canon/SCENE_COVERAGE_013.md (L56); plan: foundation/ARC_02.md.
 Butterflies first (W-96): Yuan opened Qingyue's entrances, so Che's memory of the silver needles in Floating Cloud City is gone
 (D04, O061). The Villa Mistress learns of the Frozen Cloud marriage from Yuan himself (B-40). Che's vow is the one he made at
-home (Chapter 10). Chapter 12 ended short and stark; this one ends on an ongoing process, Che walking into the range.
+home (Chapter 10). W-110: Yuan answers Ling Jie's challenge on the spot (the deferral was withdrawn) and the
+Villa gives its Master's disciple what such a disciple has: places, resources, gifts (O077). Chapter 12 ended short and stark; this one ends on an ongoing process, Che walking into the range.
 -->
 
 ## The Practice Ground
@@ -65,9 +66,69 @@ The boy stayed where he was for a moment, then came across the ground and stoppe
 
 "The second level of the Spirit Profound Realm," Gu Yunting said. "At fourteen."
 
-Yuan looked at the boy for a moment. Seven levels above him, and two years younger. He laughed. "Then wait for me, Ling Jie. It won't be long."
+Seven levels above him, and two years younger. Yuan let the Sword Soul behind him fade, turned Hengliu in his hand, and grinned.
 
-That night he cultivated alone again. With Qingyue gone, the circulation went more slowly than it had in the four nights with her, and he kept at it until midnight all the same. On the night of the eighth day the fifth level of the True Profound Realm finally settled, and stayed settled.
+"Then why wait? Draw your sword."
+
+The watching disciples went quiet. Ling Jie blinked, and then his face lit up, and he pulled the long sword from his back.
+
+Ling Yuefeng had stopped halfway up the steps. He looked down at the two of them for a moment. "Three exchanges," he said. "Elder Gu will judge. Jie'er, no killing intent. Jiang Yuan, the same." Then he stood where he was and watched.
+
+Ling Jie did not use any form for the first exchange. He cut once at Yuan's chest with a plain stroke, and it was plain that he had not put even half his strength into it. But behind that stroke was the Profound Energy of the second level of the Spirit Profound Realm.
+
+Yuan met it with Backwash. Hengliu took the blade near the guard and turned it aside past his left shoulder, and still the force drove him back four steps, so that his boots scraped white lines across the stone. But at the end of Backwash his weight was already forward, as the Master had told him an hour before, and Divided River came out of it with no pause at all. Hengliu's edge passed along Ling Jie's left sleeve and cut it open from the elbow to the wrist without touching the skin.
+
+Ling Jie looked down at his sleeve. Someone at the edge of the ground drew in a breath.
+
+"First exchange," Gu Yunting said. "Jiang Yuan gave four steps. Ling Jie gave a sleeve."
+
+Ling Jie's round face became serious. He raised his sword and pointed it at the sky, and sword energy rose from it and gathered above its point until the air there shook.
+
+"Heaven's Might Sword Formation — Elegant Upheaval!"
+
+The gathered sword energy burst apart into hundreds of sword silhouettes, and they came at Yuan from the front and from both sides in one wave. The pressure of them pushed the watching disciples back several steps, and a few of them raised their own Profound Energy to stand against it. Ling Jie's Sword Intent came down on Yuan with the wave, the Intent of a sword genius of the Villa, which could pin a man of his own realm where he stood. It found nothing in Yuan to press on. His Sword Heart did not move, and he did not step back.
+
+He watched the wave come. Every silhouette in it was thrown by the one sword in Ling Jie's hand, and in front of him they crossed at three places, where the force of the formation gathered. Between those three places the silhouettes were thin.
+
+Yuan opened his left hand, and three Sword Souls flew from it and struck the three crossing points. The wave split open in the middle. He went into the gap with Cut the Shoal, and Hengliu met Ling Jie's sword with a ringing that hurt the ears of everyone on the ground.
+
+Ling Jie was driven back three steps. Yuan was driven back five, and both his arms went numb to the elbows.
+
+"Little Jie!" A young man in white had come running down from the upper terrace. "Elegant Upheaval, against a True Profound junior?"
+
+"Second exchange," Gu Yunting said. "Even."
+
+Yuan breathed in twice. The Profound Energy stored in his fifty-four Profound Entrances poured back into his meridians, and the numbness went out of his arms. He lifted Hengliu again.
+
+Ling Jie's face had gone red. He did not look at the young man in white. "Third exchange," he said, and raised his sword to the sky again, and this time he put all of his Profound Energy into it. The sword silhouettes came out faster and thicker than before, and the stone under Ling Jie's feet cracked. On the steps Ling Yuefeng said nothing.
+
+This time Yuan moved before the wave had finished forming. He had seen this form once, and his body already knew where its three crossing points would be. He did not wait to meet the wave; he went into it. The three Sword Souls struck the crossing points at the moment the silhouettes reached them, and the gap opened, narrower than before. Yuan went through it. The silhouettes at the edges of the gap cut through his robe and opened his left shoulder and his left forearm. Then Ling Jie's real sword came out of the wave at his chest. Backwash turned it past his ribs, his weight was already forward, and with Return to the Deep he brought Hengliu's edge to the side of Ling Jie's throat and stopped it there.
+
+The sword silhouettes faded. No one on the practice ground spoke.
+
+"Enough," Gu Yunting said. "The third exchange is Jiang Yuan's."
+
+Ling Jie looked at the old sword against his neck, and then at the blood running down Yuan's left arm. Yuan took Hengliu away.
+
+"You saw the formation the first time," Ling Jie said slowly. "Didn't you?"
+
+"I saw where it crossed."
+
+Ling Jie put his sword back on his back, put his fist into his palm, and bowed. "Senior Brother." He said it clearly, in front of every disciple on the ground, and he did not sulk.
+
+Yuan laughed and returned the bow. "Your second stroke drove me back five steps, and my arms are still shaking. You will make me work for this."
+
+"Jie'er," Ling Yuefeng said from the steps. "You used the same form twice against a swordsman who had already seen it once. That was your own mistake, not his luck." His eyes moved to Yuan's shoulder. "And you paid for that gap with your shoulder. Next time, make the gap wider before you go through it." Then he went up the steps to his courtyard.
+
+The young man in white came over. He was eighteen or nineteen, tall, with a handsome, upright face, and he looked at the cuts on Yuan's arm before he looked at anything else. He took a jade bottle from his sleeve.
+
+"The Villa's wound medicine. Put it on before the blood dries." He smiled a little. "I am Ling Yun. My brother has wanted to fight someone new for months, and I am sorry it had to be you on your first morning."
+
+"I'm not sorry, Senior Brother," Yuan said, taking the bottle. "He's very good."
+
+"He is. He also used Elegant Upheaval twice, and he will hear about that from Father tonight." Ling Yun looked at Ling Jie, who had gone red again. "Father told me this morning that I am to show you the Villa. I will come for you tomorrow, after the morning practice."
+
+That night Yuan cultivated alone in the room beneath his courtyard. With Qingyue gone, the circulation went more slowly than it had in the four nights with her, but the profound energy of the range gathered there and was drawn into his meridians without his having to draw it, and he kept at it until midnight.
 
 ## Three Conditions
 
@@ -127,17 +188,45 @@ Jasmine's eyes moved slightly at the last words. Then her voice went cold again.
 
 ## The Villa Mistress
 
+On the morning of the eighth day, after the practice, Ling Yun came for Yuan as he had said he would, and took him across the Villa.
+
+They went first to the Sword Management Terrace, on a broad shoulder of the main peak. Thousands of swords stood there in rows of stone racks, and hundreds more hung in the air above the terrace and moved slowly through it. Every one of them had its own sword energy. When Yuan stepped onto the terrace, the swords in the nearest racks began to ring. The ringing went out across the terrace row after row, and the swords hanging in the air turned their points toward him. Some of the swords in the racks rose a few inches from their stands. On his back, Hengliu shook in its sheath.
+
+Ling Yun stopped walking. "I have never seen them do that for a new disciple," he said.
+
+Yuan put his hand on Hengliu's hilt, and the sword on his back went still. The swords on the terrace went on ringing for a while and then settled back one by one.
+
+"A disciple who wants a sword from this terrace has to choose it and subdue it," Ling Yun said. "Father told me you may come and choose one whenever you like."
+
+"I have my sword, Senior Brother," Yuan said. "But I will come here to practise."
+
+They went on to the Sword Discourse Arena, a great stone ground with one main stage in the centre and thirty smaller stages around it. Ling Yun told him that the Blue Wind Ranking Tournament was held there, and that the young disciples of sects from across the empire fought on the small stages first, and the last thirty-two on the main stage. He did not say that he had won the last tournament there at seventeen. Yuan already knew it, because everyone in Blue Wind knew it.
+
+From the edge of the arena Ling Yun pointed out the rest across the six lower summits: the training grounds on the nearest summit, where disciples were already practising in rows; the trial grounds on the summit beyond it; the herb gardens on the eastern slopes; and the profound beast areas in the valleys to the south, which the Villa had left wild on purpose. "Your token opens the training grounds and the trial grounds. For the gardens and the beast areas, ask Elder Gu first. Some of the beasts in the southern valleys are at the Spirit Profound Realm."
+
+Last, they climbed to a hall near the summit of the main peak, with its doors closed. Ling Yun did not go near the doors.
+
+"The Heavenly Sword Ancestral Hall," he said. "On the day of the ceremony you will kneel to Father in there, in front of the elders." He took a small jade tablet from his sleeve and gave it to Yuan. "Every path in the range is recorded in this. Send a thread of Profound Energy into it and you will see them. I made it when I was younger than you, so that I would stop getting lost in the southern valleys."
+
+Yuan sent a thread of Profound Energy into the tablet, and the paths of the whole range appeared in his mind, summit by summit. "Thank you, Senior Brother."
+
+"Thank me by letting your arm heal before Jie'er comes for a second match," Ling Yun said. "He will."
+
+"Then I'll be ready for him, Senior Brother."
+
+That night Yuan took one Profound Recovering Pellet and went down into the room beneath his courtyard. The range's profound energy gathered there, and the pellet's power spread through his meridians. His meridians had borne the pressure of three exchanges with Ling Jie the day before, and now they carried his Profound Energy more steadily than before. Before midnight the fifth level of the True Profound Realm settled, and stayed settled.
+
 On the evening of the ninth day, Gu Yunting was in Yuan's courtyard going over the turn from Backwash to Divided River with him when two people came through the gate.
 
-The first was Ling Jie. The second was a woman who looked about thirty, in robes of deep red with gold thread, with a beautiful face and an air of command. Gu Yunting stepped back and bowed at once.
+The first was Ling Jie, carrying two lacquered boxes, one on top of the other. The second was a woman who looked about thirty, in robes of deep red with gold thread, with a beautiful face and an air of command. Gu Yunting stepped back and bowed at once.
 
 "Greetings, Villa Mistress."
 
 Yuan bowed as well, and the Villa Mistress, Xuanyuan Yufeng, looked him over from his face to the old sword on his back.
 
-"So you are the disciple my husband went all the way to Floating Cloud City to see." Her voice was pleasant. "Jie'er would not stop talking about you, so I came to look for myself. Sit. How is your grandfather?"
+"So you are the disciple my husband went all the way to Floating Cloud City to see." Her voice was pleasant. "Jie'er has called you Senior Brother since the day before yesterday and would not stop talking about you, so I came to look for myself." She nodded to her son, and Ling Jie set the boxes on the stone table. "The Villa's gifts for the Master's disciple: robes of the Master's own line, and the oils and whetstones every disciple of his line is given for his sword. Sit. How is your grandfather?"
 
-Yuan answered her questions about his grandfather and his aunt politely, and she listened. Then she said, "I hear you were married just before you came."
+Yuan thanked her and bowed again before he sat. He answered her questions about his grandfather and his aunt politely, and she listened. Then she said, "I hear you were married just before you came."
 
 "Yes, Madam. Eight days ago."
 
@@ -163,7 +252,7 @@ The Villa Mistress was silent. Gu Yunting, standing behind her, closed his eyes 
 
 Yuan stood up as well, and he did not lower his eyes. "Madam, my wife is the one who told me to come to the Villa. If she had wanted me to forget where I belong, she would have kept me."
 
-For a moment the courtyard was silent. Then the Villa Mistress looked at him with a face that was merely polite. "Jie'er, we are leaving."
+For a moment the courtyard was silent. Then the Villa Mistress looked at him with a face that was merely polite. "Jie'er, we are leaving." She did not take the boxes with her.
 
 Ling Jie looked from his mother to Yuan and back, puzzled, and followed her out. At the gate he turned and said, "My mother isn't usually like that," and then he was gone.
 
@@ -303,35 +392,38 @@ He looked out over the Scarlet Dragon Mountain Range, ridge after ridge of fores
 
 ## Footer
 ### State
-- Yuan realm: True Profound 5 (settled on the night of day 8)
+- Yuan realm: True Profound 5 (settled on the night of day 8, in the cultivation room beneath his courtyard, after one Profound Recovering Pellet)
 - Entrances open: 54 (held); by canon's count the Heavenly God's Spiritual Veins as well (O047); still known to Qingyue only
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held); one held behind his back where he cannot see it: five breaths on day 7, fifteen that evening, thirty by the evening of day 9; "in three months, the whole sequence" (O076)
 - Five Returning Forms: the turn from Backwash into Divided River corrected by the Master on day 7 (weight forward at the end of Backwash)
-- Hengliu: on his back (O052)
+- Hengliu: on his back (O052); the swords of the Sword Management Terrace rang and rose for him on day 8; he may subdue one of them whenever he chooses, and has not
+- What he holds (O077): the token of the Master's personal disciple with his profound imprint; the spatial ring with this month's pellets (one Profound Recovering Pellet used on night 8) and a hundred Purple Profound Coins; Ling Yun's jade tablet of the range's paths; the Villa's gifts from the Villa Mistress (robes of the Master's line; sword oils and whetstones); Ling Yun's wound medicine
+- Ling Jie: lost three exchanges on day 7 (CHARACTER_STATS §5.3) and calls Yuan Senior Brother
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); at the Frozen Cloud Immortal Palace with Qingyue (off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); Yuan cultivates alone at the Villa
 - Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open, the Heavenly God's Spiritual Veins (O070); in seclusion at the Frozen Cloud Immortal Palace (O066); Spirit 1 after she leaves (O055)
 - Yun Che: the Heretic God's profound veins (C027, C043); 54 of 54 entrances open by the Sky Poison Pearl; the zeroth level of the Elementary Profound Realm; the Seven Gates closed; three conditions accepted (the three items and the Sovereign Profound Realm within thirty years; Jasmine as his master, called "Jasmine")
 - Location: Yuan in his courtyard at Heavenly Sword Villa (evening of day 9); the ceremony on day 16; Yun Che walking south into the Scarlet Dragon Mountain Range, away from Cyan Forest Town (evening of day 10); Jasmine inside the Pearl for three days; Kuangyun, Moshan and Chengzhi at the Cyan Forest Town inn, Xiao Ba and Xiao Jiu not returned; Xiao Lie and Lingxi at home with the token
-- Wounds: Yuan: frost scars on both forearms (nearly healed) · Yun Che: left shoulder forced out of its joint by Jasmine and set back by himself (aching); the cut in his chest where the blood entered; five cuts on the neck; right forefinger bitten; blistered feet; hungry since the morning · Jasmine: the poison driven deeper into her soul by two uses of her power; three days' sleep in the Pearl to clear it
+- Wounds: Yuan: frost scars on both forearms (nearly healed); two shallow sword cuts from the spar on day 7, left shoulder and left forearm, dressed with the Villa's wound medicine (closing) · Yun Che: left shoulder forced out of its joint by Jasmine and set back by himself (aching); the cut in his chest where the blood entered; five cuts on the neck; right forefinger bitten; blistered feet; hungry since the morning · Jasmine: the poison driven deeper into her soul by two uses of her power; three days' sleep in the Pearl to clear it
 ### Butterflies shown
 - B1 B-40/O076 -> the Villa Mistress hears from Yuan himself, on day 9, that the disciple her husband chose is married to Chu Yueli's disciple; she tells him Frozen Cloud women make men forget where they belong, and he answers her to her face; Gu Yunting asks him never to say the surname Chu in front of her
 - B2 D04/O061 -> canon's memory of opening Qingyue's entrances with silver needles is gone; Yuan opened them; Che remembers only that opening another person's entrances cost him effort in his past life
 - B3 D16/Chapter 10 -> Che's vow on getting his veins is the one he made at home (the clan bows at that gate within three years), not canon's Xiao Sect kneeling; he thinks of the message he left for his brother
 - B4 B-38 -> Che cannot return to Cyan Forest Town, because Kuangyun will tie Xiao Ba's and Xiao Jiu's deaths to him
-- B5 B-37 -> Yuan still cultivates alone; True 5 settles on the night of day 8, more slowly than in the four nights with Qingyue
+- B5 B-37 -> Yuan still cultivates alone; True 5 settles on the night of day 8, more slowly than in the four nights with Qingyue, in the cultivation room the Master chose for him
+- B6 B-42/O077 -> the disciples who have waited years for the Master's eye watch the Master's new disciple, seven levels below Ling Jie, take the third exchange from him on his first morning; Ling Jie calls him Senior Brother in front of all of them; Ling Yun meets him over a wound, not at the ceremony
 ### Wires
-SPENT: Jasmine's three conditions and the veins "with the strength of a god" (Ch.43–45) · the Villa Mistress learns of the Frozen Cloud marriage (B-40, how she learns) · True 5 settled · ALIVE: the ceremony on day 16 with the Villa Mistress beside the Master; what the Villa Mistress does with the name Chu; Gu Yunting's "ask the Villa Master one day, if you dare"; the Master's silence at Chu Yueli's name; Ling Jie's "when you can beat me, I'll call you Senior Brother"; the Sword Soul behind the back ("in three months"); the letter in the drawer; Kuangyun and Moshan at the inn; what Moshan reports about two dead guards; the Seven Gates and the Berserk attribute; the three items and the Sovereign Profound Realm in thirty years; "are you a princess?"; the great dragon at the range's centre; Che's "I'm the one who will come home first"; the Heavenly Profound Treasure and Che's parents; Chu Yueli's report to Milady (B-35, B-37); letters every month · RESTED: Yuanba and New Moon City; Sikong Han and the tablet; the Clan Master's hatred of the house; Ling Yun
+SPENT: Ling Jie's "when you can beat me, I'll call you Senior Brother" (day 7) · Ling Yun on the page · Jasmine's three conditions and the veins "with the strength of a god" (Ch.43–45) · the Villa Mistress learns of the Frozen Cloud marriage (B-40, how she learns) · True 5 settled · ALIVE: the ceremony on day 16 with the Villa Mistress beside the Master; what the Villa Mistress does with the name Chu; Gu Yunting's "ask the Villa Master one day, if you dare"; the Master's silence at Chu Yueli's name; the swords of the Terrace and the one he may choose; the Heaven's Might Sword Art after the ceremony; the monthly issue from the pellet store; the herb gardens and beast areas (with Elder Gu's leave); the Ancestral Hall on day 16; Ling Jie, who will hear about Elegant Upheaval from his father; what the disciples who waited years say now (B-42); the Sword Soul behind the back ("in three months"); the letter in the drawer; Kuangyun and Moshan at the inn; what Moshan reports about two dead guards; the Seven Gates and the Berserk attribute; the three items and the Sovereign Profound Realm in thirty years; "are you a princess?"; the great dragon at the range's centre; Che's "I'm the one who will come home first"; the Heavenly Profound Treasure and Che's parents; Chu Yueli's report to Milady (B-35, B-37); letters every month · RESTED: Yuanba and New Moon City; Sikong Han and the tablet; the Clan Master's hatred of the house
 ### Discoveries
 - S-06 Jasmine -> learns that Yun Che can open all fifty-four of his own entrances with the Pearl and has opened thousands in "his lifetime"; she does not know of his past life (S5)
 ### Panels
-- S1 · focal: Jiang Yuan · source: AU O076, O064, O053 (the practice ground; the Five Returning Forms; the Master's correction; the Sword Soul behind his back; Ling Jie; True 5 settled)
+- S1 · focal: Jiang Yuan · source: AU O076, O077, O064, O053 (the practice ground; the Five Returning Forms; the Master's correction; the Sword Soul behind his back; Ling Jie's challenge answered; three exchanges; Elegant Upheaval, canon Ch.163; "Senior Brother"; Ling Yun)
 - S2 · focal: Yun Che · source: Ch.43 (the three conditions; the Netherworld Udumbara Flower, the Tyrant cores, the God Crystal; the Sovereign Profound Realm; "Thirteen"; the kowtow refused; the shoulder) and Ch.44 (what he saw; her fury; "Jasmine"; his promise; "no disrespect")
-- S3 · focal: Jiang Yuan · source: AU O076, B-40 (the Villa Mistress and Ling Jie at his courtyard; Chu Yueli's name; her coldness; his answer; Gu Yunting's warning)
+- S3 · focal: Jiang Yuan · source: AU O077, O076, B-40; canon Ch.200, 203, 230 (the Villa shown by Ling Yun: the Sword Management Terrace, the Sword Discourse Arena, the training and trial grounds, the herb gardens and beast areas, the Ancestral Hall; the jade tablet; True 5 settled in the cultivation room; the Villa Mistress and Ling Jie at his courtyard with the Villa's gifts; Chu Yueli's name; her coldness; his answer; Gu Yunting's warning)
 - S4 · focal: Yun Che · source: Ch.44 (a place no one comes; the Indestructible Blood of the Heretic God; what it really does; the drop in his chest) and Ch.45 (the devouring; her smile and her shock; the new veins; eleven; the vow; "all fifty-four"; the Pearl's purification; her stare)
 - S5 · focal: Yun Che · source: Ch.46 ("Purifying Medicine"; the Seven Gates; the Heretic God Arts; Berserk and the five realms; death beyond the body's limit; three days in the Pearl; away from Cyan Forest Town into the range)
-SPECTATOR TEST: PASS — a scholar in a blue robe fixes in one sentence a fault Yuan has carried since he was fourteen; a Sword Soul hangs behind a boy's back and fades on the fifth breath; a fourteen-year-old at the Spirit Profound Realm promises to call him Senior Brother when he can win; a woman in red and gold stops smiling at the surname Chu; a girl of thirteen stamps a boy's shoulder out of joint; a drop of red light pierces his chest and he makes no sound for half a quarter of an hour; "Sky Poison… Purification!"; seven marks in the shape of the Big Dipper
-PERSONALITY TEST: PASS — cheeky with his elder ("You told me it was slow, Elder. Master told me why"); fixed on what he wants ("Then wait for me, Ling Jie. It won't be long"); possessive and bold for his wife to the Villa Mistress's face ("If she had wanted me to forget where I belong, she would have kept me"); stubborn with Gu Yunting, then yielding only for him ("For you, not for her")
-COST TEST: PASS — Yuan's answer to the Villa Mistress gives her jealousy a target inside the Villa seven days before she stands beside his master at the ceremony; without Qingyue his cultivation is slower; Che's shoulder is forced out of its joint and he kneels; the blood's pain is the worst he has borne, given as punishment; his veins hold no strength at all, and he cannot go back to the town for food; Jasmine's two uses of her power cost her three days in the Pearl
+SPECTATOR TEST: PASS — a scholar in a blue robe fixes in one sentence a fault Yuan has carried since he was fourteen; a Sword Soul hangs behind a boy's back and fades on the fifth breath; "Then why wait? Draw your sword"; hundreds of sword silhouettes split open by three small swords of light; an old sword stopped at the throat of the Villa Master's son, and the son bows and says "Senior Brother"; thousands of swords ring when a boy steps onto their terrace; a woman in red and gold stops smiling at the surname Chu; a girl of thirteen stamps a boy's shoulder out of joint; a drop of red light pierces his chest and he makes no sound for half a quarter of an hour; "Sky Poison… Purification!"; seven marks in the shape of the Big Dipper
+PERSONALITY TEST: PASS — cheeky with his elder ("You told me it was slow, Elder. Master told me why"); never backs from a fight and grins into it ("Then why wait? Draw your sword"); generous to the boy he beat ("Your second stroke drove me back five steps… You will make me work for this"); keeps his father's sword on the Terrace ("I have my sword, Senior Brother"); possessive and bold for his wife to the Villa Mistress's face ("If she had wanted me to forget where I belong, she would have kept me"); stubborn with Gu Yunting, then yielding only for him ("For you, not for her")
+COST TEST: PASS — the spar costs Yuan four steps, five steps, numb arms and two cuts, and the Master tells him he paid for his gap with his shoulder; it shames the Villa Master's son in front of the disciples who have waited years; Yuan's answer to the Villa Mistress gives her jealousy a target inside the Villa seven days before she stands beside his master at the ceremony; without Qingyue his cultivation is slower; Che's shoulder is forced out of its joint and he kneels; the blood's pain is the worst he has borne, given as punishment; his veins hold no strength at all, and he cannot go back to the town for food; Jasmine's two uses of her power cost her three days in the Pearl

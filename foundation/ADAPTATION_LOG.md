@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 13 (drafted 2026-12-01, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 13 (drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -60,7 +60,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
 
-## Holds and payments — Chapter 13 (draft, 2026-12-01)
+## Holds and payments — Chapter 13 (draft, 2026-12-03)
 
 - **Paid:** Jasmine's offer (Chapter 12 wire); B-40 on the page (the Villa Mistress learns, from Yuan himself, day 9); the Sword Soul correction begun ("in three months"); C027 verified (Ch.45–46).
 - **New:** O076 (WORKING, OPEN-18); C043 (canon Ch.43–46).

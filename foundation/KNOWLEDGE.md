@@ -2,7 +2,7 @@
 
 **Owns: the information state of every secret at the current checkpoint, and the discovery paths that may change it.**
 
-<!-- SYNC: Chapter 13 (W-109, 2026-12-01: S-06 Jasmine; Chapter 12 W-105, 2026-12-03: S-06 Jasmine, S-14 Ling Yuefeng; Chapter 07 audited W-89, 2026-12-02; Chapter 02 accepted W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 13 (W-109, 2026-12-03: S-06 Jasmine; Chapter 12 W-105, 2026-12-03: S-06 Jasmine, S-14 Ling Yuefeng; Chapter 07 audited W-89, 2026-12-02; Chapter 02 accepted W-33) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ## Rules
 

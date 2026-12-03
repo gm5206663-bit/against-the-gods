@@ -4,7 +4,29 @@
 
 ---
 
-## 87th pass · W-109 · 2026-12-01 · Chapter 13, the Blood of the Heretic God
+## 88th pass · W-110 · 2026-12-03 · Yuan does not back away, and the Villa gives its Master's disciple what he should have
+
+The author, on Chapter 13's "Then wait for me, Ling Jie. It won't be long": Yuan never backs away from a battle, and the line shows a wrong idea of who he is; his Villa arrangement is "too bad", with no resources, no canon places and no gifts "and others All things"; "everything completely everything" is bad (recorded in `Sara/AUTHOR_WORDS.md` W-110 by its quoted phrases).
+
+**Mistakes, mine:**
+1. I wrote Yuan deferring Ling Jie's challenge. I let seven levels stand as a verdict, which POWER_MAP §2 and CHARACTER_STATS §5.2 forbid, and I wrote against the OC's character. Now he answers at once and the fight is decided by its causes.
+2. I gave the Villa Master's personal disciple a "small courtyard" and nothing else. Canon's Villa gives guests eight-room courtyards (Ch.203); canon's sects give a disciple a token with his imprint, a cultivation room, a pellet issue and a weapon (Ch.134–135). None of that was on the page.
+3. I dated every W-109 record 2026-12-01 when the date was 2026-12-03, and in the W-109 reply I told the author that today was 2026-12-01 and that the earlier 12-02 and 12-03 entries were "later than today". That was false. All W-109 dates are corrected to 2026-12-03 (HISTORY, SARA, AUTHOR_WORDS, the SYNC markers of STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, KNOWLEDGE, ADAPTATION_LOG, the STATUS row, SCENE_COVERAGE_013, facts.json, the manhua note).
+
+**Read first:** canon Ch.162–163 (Yun Che and Ling Jie, three strikes: the model for the spar); Ch.56, 58, 134–135, 141, 143 (spatial rings, the Profound Imprint, the Profound Gathering Tower, the disciple's pellet issue by name, coins); Ch.200, 203 (the range's riches; the eight-room guest courtyards; the Sword Management Terrace and the Sword Discourse Arena); Ch.230 and 241–242 fetched (the Terrace's swords; "the Sword Management Terrace also has many good heavy swords"); the Villa study §1–§5, VILLA.md, CHARACTER_STATS §5–6, POWER_MAP §2, NATURAL_TALENTS §2.2–2.2a, OC never-list.
+
+**Written:**
+- O077 (WORKING, OPEN-18 inside the author's W-110 orders): the arrangement, the spar, day 8 and the gifts. O076's deferral marked superseded.
+- Chapter 12 S3: the token with his profound imprint; the spatial ring with the month's pellets (Profound Recovering Pellets, Bone Quenching Pellets, two small Heaven Returning Pellets) and a hundred Purple Profound Coins; the monthly issue; the places open to him; the Heaven's Might Sword Art after the ceremony; the courtyard of eight rooms with its practice ground and a cultivation room cut into the rock where the range's profound energy gathers. "Cheap inn" made "small inn".
+- Chapter 13 S1: "Then why wait? Draw your sword." Three exchanges judged by Gu Yunting, the Master watching: Backwash and Divided River against a plain stroke (four steps given, a sleeve cut); Elegant Upheaval split at its three crossing points by three Sword Souls (five steps, numb arms); Elegant Upheaval again, entered, two cuts, Hengliu at Ling Jie's throat. Ling Jie calls him Senior Brother. Ling Yun arrives, gives the Villa's wound medicine.
+- Chapter 13 S3: day 8, Ling Yun shows him the Sword Management Terrace (the swords ring and rise for him; he keeps Hengliu; he may choose one whenever he likes), the Sword Discourse Arena, the training and trial grounds, the herb gardens and beast areas, the Ancestral Hall; Ling Yun's jade tablet; True 5 settles in the cultivation room after one Profound Recovering Pellet. Day 9: the Villa Mistress brings the Villa's gifts (robes of the Master's line, sword oils and whetstones) and leaves them when she leaves cold.
+- B-42 (new, carried); CHARACTER_STATS §5.3 the spar logged by axis; VILLA.md §2 and §4 (what the standing gives him, listed); the study §5 row; OC never-list (never backs away from a fight); RELATIONSHIPS (Ling Jie, Ling Yun, the Master, the Mistress); TIMELINE T14b; WORLD_STATE; STORY; STATUS rows 12–13 and current state; ARC_02 (the standing row; Chapter 14's ceremony in the Ancestral Hall with the elders' gifts); SCENE_COVERAGE_012 beat 330 and SCENE_COVERAGE_013 beat 366 and cast; 13 TERMS rows, and the stale first page of "Sword Heart" corrected; LESSONS L66.
+
+**Audit of Chapters 11–13 for the same two faults:** no other place where Yuan avoids or defers a fight. Chapter 11 has no Villa arrangement to give (Ling Wugou's arrival and escort only). Chapter 12's arrival and Chapter 13's days 7–9 were the places that lacked it; both fixed. Chapters 01–02 needed nothing (no Villa scene, no challenge).
+
+**Gates:** run_all 0 FAIL · 19 WARN (the two new WARNs are length: Chapter 12 at about 6.2k and Chapter 13 at about 6.7k words after the additions); selftest 86 mutations + 2 probes, 0 problems.
+
+## 87th pass · W-109 · 2026-12-03 · Chapter 13, the Blood of the Heretic God
 
 The author: "Next chapter".
 

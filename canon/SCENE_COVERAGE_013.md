@@ -2,7 +2,7 @@
 
 **Owns: the source-ordered inventory for one chapter's canon span.**
 
-> Filled 2026-12-01 (W-109), **before the chapter was drafted** (L56). Sources: Ch.43–46 in the English translation (W-01), read in full for this chapter (`Sara/study/novel/en/atg_ch43.txt` to `atg_ch46.txt`); Ch.47 read as well to fix where the span stops; manhua ch.35 pp.12–14 and ch.36–38 (= Ch.43–46), viewed page by page (W-04; notes in `Sara/study/manhua/VIEWED_CH35-38.md`). Donghua: unavailable (see the adaptation inventory).
+> Filled 2026-12-03 (W-109), **before the chapter was drafted** (L56). Sources: Ch.43–46 in the English translation (W-01), read in full for this chapter (`Sara/study/novel/en/atg_ch43.txt` to `atg_ch46.txt`); Ch.47 read as well to fix where the span stops; manhua ch.35 pp.12–14 and ch.36–38 (= Ch.43–46), viewed page by page (W-04; notes in `Sara/study/manhua/VIEWED_CH35-38.md`). Donghua: unavailable (see the adaptation inventory).
 
 ---
 
@@ -51,7 +51,7 @@
 | 363. "Too early to ask"; his resolve; his stomach growls | retained | Ch.46 | read | S5 |
 | 364. She returns to the Pearl for three days; the poison, driven deeper by her two uses of power, must be cleared before it reaches the origin of her soul; "are you a princess?" unanswered | retained | Ch.46 | read | S5 |
 | 365. He cannot go back to Cyan Forest Town (Kuangyun will link the two deaths to him) and walks the other way, into the range | retained | Ch.46 | read | S5 end, as an ongoing process |
-| 366. — | — | — | — | **Not canon (ours, O076):** S1, Yuan on the morning of day 7: Gu Yunting and the Five Returning Forms on the practice ground below the Master's courtyard; the Master's correction of the turn from Backwash into Divided River; the Sword Soul held behind his back where his eyes cannot reach it; Ling Jie watching. S3, Yuan on the evening of day 9: the Villa Mistress, Xuanyuan Yufeng, comes to his courtyard with Ling Jie, asks about his family and his wife, and hears from Yuan himself that his wife is Chu Yueli's disciple at Frozen Cloud; her coldness; Yuan's answer; Gu Yunting's warning about the name Chu (B-40) |
+| 366. — | — | — | — | **Not canon (ours, O076, O077):** S1, Yuan on the morning of day 7: Gu Yunting and the Five Returning Forms on the practice ground below the Master's courtyard; the Master's correction of the turn from Backwash into Divided River; the Sword Soul held behind his back where his eyes cannot reach it; Ling Jie's challenge answered at once (W-110: the deferral withdrawn); three exchanges judged by Gu Yunting with the Master watching (canon's three strikes, Ch.162–163, as the model; Elegant Upheaval, Ch.163); "Senior Brother"; Ling Yun's wound medicine (O077). S3, day 8: Ling Yun shows him the Sword Management Terrace (Ch.203, 230), the Sword Discourse Arena (Ch.203), the training and trial grounds, the herb gardens and beast areas (Ch.200), the Ancestral Hall (Ch.602), and gives him the jade tablet; night 8, True 5 settles in the cultivation room (O077). Day 9 evening: the Villa Mistress, Xuanyuan Yufeng, comes to his courtyard with Ling Jie and the Villa's gifts, asks about his family and his wife, and hears from Yuan himself that his wife is Chu Yueli's disciple at Frozen Cloud; her coldness; Yuan's answer; Gu Yunting's warning about the name Chu (B-40) |
 
 ## Where everyone is (days 7, 9 and 10; L51, L54)
 
@@ -60,9 +60,9 @@
 | Jiang Yuan | Heavenly Sword Villa: the practice ground (day 7), his courtyard (day 9) | S1, S3 |
 | Gu Yunting | teaches him on the Master's behalf (O064) | S1, S3 |
 | Ling Yuefeng | comes down to the practice ground on day 7; not told about the Mistress's visit on the page | S1 |
-| Ling Jie | fourteen or fifteen, Spirit Profound; curious about the disciple his father chose | S1, S3 |
+| Ling Jie | fourteen or fifteen, Spirit Profound; curious about the disciple his father chose; challenges him and loses the third exchange, calls him Senior Brother (O077) | S1, S3 |
 | Xuanyuan Yufeng | the Villa Mistress; wants to see the disciple her husband went to Floating Cloud City to see | S3 |
-| Ling Yun | at the Villa; not at a lesson for a True Profound disciple nor on his mother's visit; meets Yuan at the ceremony or later | spoken of by Ling Jie (S3) |
+| Ling Yun | at the Villa; comes running at the noise of Elegant Upheaval (W-110, O077: the Villa's pride would come when his brother uses the Sword Formation on a newcomer, canon Ch.163's "Little Jie!"); shows Yuan the Villa on day 8; not on his mother's visit | S1, S3 |
 | Villa disciples | the practice ground's edge | S1 (seen) |
 | Yun Che | the Scarlet Dragon Mountain Range, south of Cyan Forest Town, afternoon and evening of day 10 | S2, S4, S5 |
 | Jasmine | outside the Pearl until the end of S5, then inside it for three days | S2, S4, S5 |
