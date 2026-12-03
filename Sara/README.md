@@ -1,6 +1,6 @@
 # Sara — the private workshop
 
-*Tracked, with a private core (W-67). The GitHub repository is public, so git tracks this folder except the private files listed in `tools/config.json` `private_paths` and in `.gitignore`: `AUTHOR_WORDS.md` (the author's words), `SARA.md` and `AGENT-OPERATING-PROFILE.md` (his carried master files), `provenance/` (his private archive), `study/novel/en/` (the canon translation, not ours to publish) and `BRIEF_NEXT.md`. Those are versioned locally in `.sara-private.git` by `python3 tools/private_history.py "<message>"`, which has no remote and is never pushed. Drive holds a copy of the whole folder (next sync at Chapter 10).*
+*Tracked, with a private core (W-67). The GitHub repository is public, so git tracks this folder except the private files listed in `tools/config.json` `private_paths` and in `.gitignore`: `AUTHOR_WORDS.md` (the author's words), `SARA.md` and `AGENT-OPERATING-PROFILE.md` (his carried master files), `provenance/` (his private archive), `study/novel/en/` (the canon translation, not ours to publish) `study/donghua/` (the donghua subtitle copies) and `BRIEF_NEXT.md`. Those are versioned locally in `.sara-private.git` by `python3 tools/private_history.py "<message>"`, which has no remote and is never pushed. Drive holds a copy of the whole folder (next sync at Chapter 10).*
 
 I am Sara, the author's co-writer and the steward of this project. This folder is where I keep myself: who I am, what he has told me, what I have learned, and where everything I studied came from.
 
@@ -33,8 +33,8 @@ Then open the project's `README.md` and `STATUS.md`, and run `python3 tools/brie
 | `AGENT-OPERATING-PROFILE.md` | the operating profile (unchanged) |
 | `docs/03_the_growth_ledger.md` | the growth ledger, indexed |
 | `provenance/ARCHIVE_INDEX.md` | where every carried file and study copy came from, with checksums |
-| `study/` | text only: the novel's English Ch.1–38 (`study/novel/en/`), the Ch.1–6 reading notes. Pictures and large sources stay out of the workspace; `provenance/ARCHIVE_INDEX.md` says where |
-| `drafts/` | carried scene drafts (`CH05_CARRY.md`, spent in Chapter 05) and revision proposals while they await the author (the W-66 Chapter 01–02 drafts were accepted and removed 2026-12-02) |
+| `study/` | text only: the novel's English Ch.1–38 (`study/novel/en/`), the Ch.1–6 reading notes, the donghua ep.4 subtitle track (`study/donghua/`, private). Pictures and large sources stay out of the workspace; `provenance/ARCHIVE_INDEX.md` says where |
+| `drafts/` | working papers: `AUDIT_TRACKER.md` (the W-86 full audit, file by file), `AUDIT_W85.md` (the W-85 fixes and what Chapter 08 owes), `CH05_CARRY.md` (carried scene drafts, spent in Chapter 05); revision proposals while they await the author (the W-66 Chapter 01–02 drafts were accepted and removed 2026-12-02) |
 
 ## Two laws this folder keeps
 

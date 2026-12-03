@@ -4,7 +4,7 @@ Witness: W-01 via the English translation on wuxiaworld (class T for wording; P 
 
 ## Ch.1 — Yun Che, Xiao Che
 - Pre-dawn, wedding day. Yun Che wakes in Xiao Che's body under red banners; Lingxi (in green, ~15–16 look) is at the bed, relieved: his temperature is back; Xiao Lie "almost went crazy" and went himself to fetch Doctor Situ. She leaves to tell him.
-- Two hours earlier Lingxi woke him, dressed him in the red robe, and he ate porridge SHE made → went limp. (Poison was in her porridge; she is not the poisoner.)
+- Two hours earlier *(the English; the Chinese says 两刻钟, about half an hour, and governs: C019, LESSONS C16; noted 2026-12-02)* Lingxi woke him, dressed him in the red robe, and he ate porridge SHE made → went limp. (Poison was in her porridge; she is not the poisoner.)
 - Taste on lips → Murdering Heart Powder: soul grass + purple striae of cherry-apple; colourless, tasteless, kills in ~10 s, traceless.
 - He reads it as: original Xiao Che died; he arrived in the corpse. Green round mark on left palm = Sky Poison Pearl; enters its green inner world, exits by will.
 - Background: Floating Cloud City, far east, one of Seven Empires of Profound Sky. Xiao Che: only grandson of Fifth Elder Xiao Lie, 16; trained from 7.5, Elementary 1 at 8, stuck 8 years; Doctor Situ found damaged profound veins.
@@ -17,7 +17,7 @@ Witness: W-01 via the English translation on wuxiaworld (class T for wording; P 
 - Lingxi: Xiao Lie's late daughter, 15 (one year younger than Xiao Che), Elementary 6 early; valued by the clan.
 - Xiao Lie enters with housekeeper Xiao Hong(cang) and Doctor Situ. Situ takes the pulse: nothing wrong, "blood rushed to his head from excitement"; poorly hidden contempt for the match. Xiao Lie sends Hong to escort him out; invites him to the wedding drink.
 - Xiao Lie still uneasy: temperature had dropped, vitality faded — not excitement.
-- Xiao Lie: 55, white hair; Spirit Profound 10 peak for five years, near True. Five elders; he is Fifth but strongest (strongest in the city).
+- Xiao Lie: 55, white hair; Spirit Profound 10 peak for five years, ~~near True~~ one step short of **Earth** *(corrected 2026-12-02: the English's "True" is the translation slip the Chinese and C031 correct, LESSONS L15)*. Five elders; he is Fifth but strongest (strongest in the city).
 - White hair: son Xiao Ying (genius; True at 23) killed in an assassination a month after Xiao Che's birth; days before, he had saved the Xia daughter and fought at half strength; wife died of grief; Xiao Lie's hair white overnight; Lingxi born nine months later; her mother died a month after. Murderer never found.
 - Xiao Che resolves to live for his grandfather; as a medical saint's successor he could restore his veins in ~3 weeks with the right medicine.
 - Brightening sky: "the hour is near". Horse or carriage? Old Xiao Che would hide in the carriage; new one: horse, openly, for grandfather's face. Xiao Lie: "Good."

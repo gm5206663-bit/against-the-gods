@@ -14,7 +14,7 @@ Method: every author entry W-23…W-85 re-read as one directive list; each chapt
 | The Xiao Sect acting against the Villa's disciple (W-84) | Chapter 07 re-staged; POWER_MAP §3b; L53 |
 
 ## Owed to Chapter 08 (day 4)
-- Ling Wugou's arrival: how the Villa heard of the hall (Gu Yunting's report) must be shown, not assumed.
+- Ling Wugou's arrival: he carries Gu Yunting's word (O064, W-91: Gu is away at the Villa). How word of the hall reaches the Villa must be shown, not assumed.
 - Chu Yueli checks Yuanba's profound veins (canon Ch.38); Qingyue's farewell to her brother.
 - Donghua ep.4: Moshan restrains Kuangyun again ("think of the Sect's reputation"); the herbal-scent trap; Xiao Lie's all-night alibi; the grave words thrown by Yulong. In this AU Lingxi did go out at three and Xiao Lie stopped her (Chapter 07), so his alibi is true in a new way.
 - Manhua chapters for novel Ch.25–36: view page by page before drafting.
@@ -24,5 +24,5 @@ Method: every author entry W-23…W-85 re-read as one directive list; each chapt
 - Chu Yueli on day 4 without Ch.31: canon Ch.32 shows her arguing the Powder itself ("a gift you already gave the Xiao Clan yesterday"), so Qingyue asking her to protect Lingxi is cause enough.
 
 ## Not yet done (honest)
-- Chapters 01–04 were checked by search against the list, not re-read word by word in this pass.
-- Open decisions: Chapter 01 "the only grandson of the Fifth Elder"; the W-76 combat table.
+- Chapters 01–04 were checked by search against the list, not re-read word by word in this pass. *(Paid: every chapter was re-read in full in the W-86–W-88 audit, `AUDIT_TRACKER.md`.)*
+- Open decisions: Chapter 01 "the only grandson of the Fifth Elder"; the W-76 combat table. *(Closed W-91: fixed and re-accepted; the table was not adopted.)*

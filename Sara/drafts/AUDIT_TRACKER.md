@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-Sara/: QUICK-REFERENCE, README, UNDERSTANDING, docs/03_the_growth_ledger, drafts/AUDIT_W85, drafts/CH05_CARRY, study/novel/READING_CH01-06; then tools/ (26 rows); then re-read novel Ch.25–36, manhua ch.15–20, donghua ep.4, and draft Chapter 08.
+tools/ (27 rows) in the listed order; then re-read novel Ch.25–36, manhua ch.15–20, donghua ep.4, and draft Chapter 08.
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -100,13 +100,13 @@ chapters → characters → foundation → canon → root files → Sara → too
 | STATUS.md | 867 | **done** (W-90): facts row (C020–C028, O027–O028 WORKING); 'No chapter accepted' contradicted the ledger; Ch01 stale sha not shown; Ch07 'methods'; Ch06/07 word counts ~4.7k (are ~5.5k); open-threads pointer to resolved OPEN-13/15 |
 | STORY.md | 1775 | **done** (W-92): §3 checkpoint still the wedding morning; §4 Chapter 07 'two methods', transmitter, Moshan's order, bride's return missing; Chapter 05 tea; arc-end table; ladder end; names |
 | WRITING.md | 2747 | **done** (W-92): accepted lengths; all three sources together (W-79/W-85); L54 paragraph |
-| Sara/QUICK-REFERENCE.md | 874 | pending |
-| Sara/README.md | 659 | pending |
-| Sara/UNDERSTANDING.md | 663 | pending |
-| Sara/docs/03_the_growth_ledger.md | 582 | pending |
-| Sara/drafts/AUDIT_W85.md | 386 | pending |
-| Sara/drafts/CH05_CARRY.md | 925 | pending |
-| Sara/study/novel/READING_CH01-06.md | 1933 | pending |
+| Sara/QUICK-REFERENCE.md | 874 | **done** (W-92): chapters line (03–05, next 06); none of W-72–W-91's fixed points; method said 'donghua where reachable'; audit and Ch08-debt pointers added |
+| Sara/README.md | 659 | **done** (W-92): study/donghua/ missing from the private list and the study row; drafts/ row lacked the two audit files |
+| Sara/UNDERSTANDING.md | 663 | **done** (W-92): 'Sara/ is private' (tracked since W-67); 'still don't understand' listed two answered items; backing (W-84), aura and the Sword Heart (W-75), 'naturally there' (W-78/W-85) and forgetting (W-86) added |
+| Sara/docs/03_the_growth_ledger.md | 582 | **done** (W-92): index stopped at private entry 4 and public pass 9; rebuilt from both ledgers (53 private, 42 public) |
+| Sara/drafts/AUDIT_W85.md | 386 | **done** (W-92): Gu Yunting → O064; the 'not yet done' items marked paid/closed |
+| Sara/drafts/CH05_CARRY.md | 925 | **done** (W-92): spent record (used W-51); consistent |
+| Sara/study/novel/READING_CH01-06.md | 1933 | **done** (W-92): Xiao Lie 'near True' → near Earth (L15, C031); 'two hours' marked against the Chinese half hour (C16) |
 | tools/_common.py | 670 | pending |
 | tools/accept.py | 196 | pending |
 | tools/brief.py | 760 | pending |
@@ -162,3 +162,5 @@ O064 (Gu Yunting away, delegated); Chapter 01 re-accepted; git gc; W-76 table no
 ## W-92 · root files (12)
 
 All root files are now done, including the new REVISION_2026-12-02_CH01_W80_W86.md (written this pass, so it is not in the size table). Biggest finds: STORY §4 still described Chapter 07 as it was before W-84; README pointed at Chapter 01; RULES had no gate for L51–L54; LESSONS K14 contradicted O053/O063; an accepted chapter had been edited without its REVISION record. Lesson L55.
+
+Also W-92, Sara/ (7 tracked rows): Sara/SARA.md (private) had no entry from W-80 to W-91; one was written. The private files AUTHOR_WORDS, SARA, AGENT-OPERATING-PROFILE and provenance are not rows in this tracker (carried masters and his words, never edited).

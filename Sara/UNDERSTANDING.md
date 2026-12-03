@@ -12,13 +12,15 @@
 - **He wants Yuan alive:** bold, playful, intelligent, possessive, never smoothed. Every pass that fixed one thing and flattened Yuan was a failure (W-45).
 - **He trusts and delegates.** Approved designs are his now. He doesn't want questions whose answers follow from them (W-20, W-35), and he doesn't want me "fixing" what should grow in the story (W-63).
 - **He wants the truth:** mistakes first, mine before anyone's; then what is open.
+- **He sees what would naturally be there.** His hardest corrections (W-78, W-85) were not about canon fidelity. They were about the world living on its own: a bride's tea nobody served, a maid who vanished, a friend who never asked. What a real household would do on that day is part of the story.
+- **He notices when I forget** (W-85, W-86). Forgetting an earlier order is worse to him than any single mistake. The answer is to check everything, every file and every word, and to keep the tracker, not memory.
 - **His English is his own.** I keep his words exactly as written.
 
 ## About the story
 
 - **The AU in one breath:** Jiang Yuan, son of Jiang Yancheng of Heavenly Sword Villa, was raised by Xiao Lie after his parents died. The promise binds Qingyue to Yancheng's son, so Yuan is the groom; they loved each other first and she chose it. On the wedding morning Yulong has Xiao Che poisoned to strike at Yuan, and Yun Che wakes in the body with the Pearl. The canon world is the floor, and the story changes it by living in it.
 - **Each brother keeps what is his.** Lingxi, the Pearl, Jasmine and Che's revenge are Che's. The wedding and Qingyue are Yuan's.
-- **This world runs on power.** A realm gap is felt in the body. Strength and backing decide truth. The weak flatter, flee or kneel. Revenge in canon is total. (`canon/study/POWER_SYSTEM.md`)
+- **This world runs on power, and on who stands behind whom.** A realm gap is felt in the body, but Yuan's own foundations (the Innate Sword Heart, the dragon blood, the sheaths) decide how it lands on him (W-75). Backing weighs as much as realm: the Villa behind Yuan keeps the Xiao Sect off him and his wife, so the pressure goes where no one covers (W-84). Strength and backing decide truth. The weak flatter, flee or kneel. Revenge in canon is total. (`canon/study/POWER_SYSTEM.md`)
 - **The novel's voice is a translation register,** not plain modern prose: ~15 words a sentence, ~7 ellipses per 1000, exclamations, "this old man", "Hmph!", sound words, and the narrator naming feelings outright. I measured it (WRITING §8.1). My early belief that the voice was "short paragraphs, plain speech" was wrong.
 - **Yuan has no ceiling.** He is judged from every foundation: realm, bloodline, Talent, sword path, Space.
 
@@ -26,12 +28,12 @@
 
 - **The chapter is the product.** Facts, coverage and tools exist so the chapter is right.
 - **Synergy means one owner per fact and links everywhere else.** When something changes, every file that states it moves in the same pass. The fix for the "no proof" scene had to reach WORLD_STATE, POWER_MAP, RELATIONSHIPS, KNOWLEDGE and XIAO_YULONG too.
-- **Order of a chapter:** brief and read-first list → canon span in full → manhua and donghua → coverage → write → tools → cold read → sync → seal → ledger.
-- **The workspace is the project; `Sara/` is private.** It is kept out of the public GitHub repo on purpose (his words and my ledger are private). Drive keeps a copy at the Chapter 10 sync.
+- **Order of a chapter:** brief and read-first list → ensemble brief ("who would naturally be there") → canon span in full with the manhua and donghua, together → coverage and "where everyone is" → write → tools → cold read → sync, including every file that retells the chapter (L55) → seal → ledger.
+- **The workspace is the project; `Sara/` has a private core.** Since W-67, git tracks `Sara/` except the private files (his words, the carried master files, the archive provenance, the study texts), which stay out of the public repo and are versioned locally. Drive keeps a copy at the Chapter 10 sync.
 
 ## What I still don't understand well enough
 
-- Exactly where else in Chapters 03–04 he sees canon style and Yuan's personality failing. I have searched them; the full reread against POWER_SYSTEM and OC is next.
-- How the donghua stages the Xiao Sect scenes. Not seen yet (P-005).
+- How the assembly (canon Ch.25–32) should run once the Sect will not touch Yuan: who the clan's law reaches, and how Chu Yueli comes down. I settle it from novel Ch.25–36, manhua ch.15–20 and donghua ep.4 together, before drafting Chapter 08.
+- *(Answered since: the donghua's Xiao Sect scenes were watched in ep.3 (P-005 paid, W-70); Chapters 03–04 were reread in the W-86 audit.)*
 
 — Sara

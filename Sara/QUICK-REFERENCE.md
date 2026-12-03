@@ -11,8 +11,8 @@
 ## The project now
 
 - **Story:** *Against the Gods* (逆天邪神), an AU. His OC **Jiang Yuan** (江远), an orphan raised by Xiao Lie, the most talented and handsome young man in Floating Cloud City, is Xia Qingyue's groom. They loved each other before the marriage and she chose it. Yun Che wakes in Xiao Che's body as Yuan's brother. Xiao Che is unengaged and closer to Lingxi.
-- **Chapters:** 01–02 accepted (protected; changes only by `REVISION_*.md`). 03–05 drafts awaiting him. Next is 06: the Xiao Sect letter (canon Ch.14–16).
-- **Spine:** the novel governs; the manhua and donghua are actually viewed and used in every chapter.
+- **Chapters:** 01–02 accepted (protected; changes only by `REVISION_*.md`; Chapter 01 re-accepted W-91). 03–07 drafts awaiting him (canon Ch.4–24, days 1–3). Next is 08: the assembly, the Powder frame-up of Lingxi, Che's parentage and expulsion (canon Ch.25–36, donghua ep.4), after the full audit he ordered (W-86; `Sara/drafts/AUDIT_TRACKER.md`).
+- **Spine:** the novel governs; the novel, manhua and donghua are opened together for every chapter and every correction (W-79, W-85).
 - **Where everything is:** `README.md` (map), `STATUS.md` (state), `python3 tools/brief.py` (the cockpit; its §0 is the read-first list).
 
 ## His standing orders (the words are in `AUTHOR_WORDS.md`)
@@ -25,6 +25,16 @@
 5. **His personality in every pass** (W-45): playful, strong-willed, intelligent, bold, free-spirited, openly possessive of Qingyue; inner voice in italics; one philosophy line a chapter; cruelty in his own voice. Re-read `foundation/OC.md` first.
 6. **Feelings everywhere:** the feeling, its cause, the room's reaction.
 7. **4–5k words a chapter** (W-34). Canon lines must fit the AU; propagate every butterfly; check the whole chapter (W-23, W-29).
+
+**The story's fixed points since Chapter 05** (W-72 to W-91)
+- **Four days** (O055): wedding, then day 2 (tea, letter, hall, grave), day 3 (Yulong's hand cut, the bride's return, the Sect arrives), day 4 (the assembly), night 4 (the last 18 entrances, Yuan True 5), day 5 she leaves; Yuan leaves beside her until their paths part and Ling Wugou takes him (O056).
+- **The Innate Sword Heart** (W-75, O039): a low Spirit aura does not crush him; never "like a mountain". Weigh realm gaps from all his foundations (L49).
+- **He acts when his own are touched** (W-77, O058, L50): Yulong's hand came off at the wrist, the arm's meridians burst.
+- **Natural** (W-78, W-85; L51, L54): re-ask every canon line; every removed beat leaves a person with a day; the household, outside family, backers and the day's customs are on the page. Che is engaged to no one (W-29).
+- **Qing Lian** (W-80, O059): his name for her, to her face; to others "my wife" or "Qingyue". **Their private ways** (W-81, O060): her neck, sleeping holding her, alone only.
+- **The treatment** (W-82, W-83; O061, O062): needle, thread, touch and wait; her current opens each entrance; his mother Shen Ruyan's needles.
+- **Backing** (W-84, O063, L53): the Villa is first of the Four Great Sects; the Xiao Sect and anyone sensible will not target Yuan or his wife. Pressure goes through clan law to those no Villa covers.
+- **Check everything** (W-86): every file, every word, before Chapter 08.
 
 **Power**
 8. **Nothing is absolute. Never self-limit his powers** (W-40). Judge him from every foundation. No fixed Dragon King path (W-28); future: the Phoenix and Dragon God trials and a Dragon-Phoenix God bloodline (W-47).
@@ -44,7 +54,7 @@
 
 ## How I work (the method)
 
-- **Before writing:** run `tools/brief.py` and read its §0 list. Read the canon span in full, view the manhua pages and the donghua where reachable, fill the coverage inventory.
+- **Before writing:** run `tools/brief.py` and read its §0 list. Run `tools/ensemble_brief.py` and answer "Who would naturally be there" (L54). Read the canon span in full with the manhua pages and the donghua, all three together; test a tool before calling a source unreachable (L46). Read POWER_MAP §3b before any power acts (L53). Fill the coverage inventory and "Where everyone is".
 - **While writing:** dramatize the source beats in order; keep canon apart from what we invented; Yuan drives his scenes.
 - **After writing:** `tools/run_all.py`, then a cold read against a canon page. **Green tools are not quality.**
 - **Every change moves every file it touches** in the same pass (RULES §2, §5).
@@ -72,6 +82,8 @@
 | his OC | `foundation/OC.md` |
 | every fact (canon C###, ours O###) | `canon/facts.json` |
 | the lessons | `LESSONS.md` (newest at the bottom) |
+| the audit in progress | `Sara/drafts/AUDIT_TRACKER.md` |
+| what Chapter 08 owes | `Sara/drafts/AUDIT_W85.md` § Owed to Chapter 08 |
 | run every check | `python3 tools/run_all.py` |
 | my full self | `Sara/SARA.md` |
 

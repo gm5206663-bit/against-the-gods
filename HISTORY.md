@@ -14,6 +14,7 @@ The author: "Continue". Read in full: README, STORY, RULES, WRITING, LESSONS, th
 - LESSONS: K14 struck (reversed by O053/O063); a note on F3 for this project's 4–5k rule; the W-76 table noted under L32; L55 added.
 - New: `REVISION_2026-12-02_CH01_W80_W86.md`, the record owed since W-80/W-86.
 - This log is now newest first throughout; the `foundation/SARA.md` ledger is in order.
+- Sara/ (same pass): QUICK-REFERENCE (still said Chapter 06 was next; none of W-72–W-91's fixed points), README, UNDERSTANDING, the growth-ledger index (stopped at pass 9), AUDIT_W85, READING_CH01-06 (Xiao Lie "near True", corrected to Earth, L15). The private self-file had gone without an entry since W-79; one was written.
 
 ## 69th pass · W-91 · 2026-12-02 · the author's answers to the W-90 questions
 
