@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 11 (drafted 2026-12-03, W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 12 (drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,15 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 12 moved (draft, 2026-12-03)
+
+- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
+- **Jiang Yuan – Gu Yunting:** a laugh at the gate and both hands on his shoulders; surprise at True 5.
+- **Jiang Yuan – Ling Wugou:** one question about the frost scars; a dry warning about the Villa's older disciples.
+- **Jiang Yuan – Xia Qingyue:** apart; the circulation will not run without her (B-37); the first letter written and kept in the drawer.
+- **Yun Che – Jasmine:** she saves him twice and threatens him once; he names the bond (if he dies, she dies); she drinks his blood; "Are you related to a dog?"; she offers him new profound veins (canon Ch.40–42).
+- **Xiao Moshan – Xiao Kuangyun:** a second objection, then silence (O075, B-38).
 
 ## What Chapter 11 moved (draft, 2026-12-03)
 

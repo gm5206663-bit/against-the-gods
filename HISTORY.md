@@ -4,6 +4,24 @@
 
 ---
 
+## 83rd pass · W-105 · 2026-12-03 · Chapter 12, the opening of arc 2
+
+The author: "Next chapter." The span was settled with the author before writing (O073): both threads, alternating; canon Ch.39–42 for Yun Che, ending on Jasmine's offer; Kuangyun sends Xiao Ba openly, Moshan objects with canon's line and then says nothing more; Ling Yuefeng meets Yuan when he arrives.
+
+**Read first:** canon Ch.39–42 in full (Ch.43–50 on disk for Chapter 13); manhua ch.30–35 viewed page by page (`Sara/study/manhua/VIEWED_CH30-35.md`); donghua searched, no transcript (recorded as unavailable). Plan before prose: `foundation/ARC_02.md` and `canon/SCENE_COVERAGE_012.md` (beats 281–330).
+
+**Written:** `chapters/Chapter_12.md`, "A Jasmine Dyed Red with Blood", seven scenes, about 5,500 words. Night 5: Ling Wugou's one question about the frost scars, and the paired circulation will not run without Qingyue (B-37). Che on the small roads. Day 6: Gu Yunting at the gate; Ling Yuefeng asks after the family, measures True 5 and the Frozen Cloud energy in both arms, is silent at Chu Yueli's name, lets Yuan keep his word (O074, B-39), corrects the Sword Soul and sets the ceremony for day 16. Day 10, from Moshan's view: Cyan Forest Town, Yin Long, Xiao Ba, Che at the door, the open order and Moshan's second objection (O075, B-38). Canon Ch.40–42 in order to Jasmine's offer.
+
+**New rows:** O073 (USER, W-105), O074 and O075 (WORKING, OPEN-18); B-38 and B-39; S-06 (Jasmine) and S-14 (Ling Yuefeng suspects); 17 TERMS rows; TIMELINE T14 and T15.
+
+**Mistakes, fixed before the commit:** the ceremony first set "in three days" (now day 16, when the away elders return; chapter, ARC_02, SCENE_COVERAGE_012, O074); "porridge debt" still in three footers and in XIAO_YULONG.md; Che's thought placing Yuan "with the Villa Master's hand on his wrist", which he could not know (L63); "the Villa Master's disciple" in Kuangyun's mouth, which he does not know (K5); "the back mountain" for Chapter 05's rear mountain; a stray comma; "said a few words in his ear" made plain.
+
+**Synced:** STATUS (ledger row 12, current state from the footer), STORY §3 and §4, WORLD_STATE, TIMELINE, RELATIONSHIPS, ADAPTATION_LOG, KNOWLEDGE, BUTTERFLY_EFFECTS (SYNC at Chapter 12).
+
+**Gates:** run_all 0 FAIL · 15 WARN; selftest 0 problems; cold read done.
+
+---
+
 ## 82nd pass · W-104 · 2026-12-03 · Shorthand made plain in Chapters 01–11
 
 The author quoted Chapter 11's "a fairy's word on the Clan Master's ear" and wrote: "Again this instead of clear clean, readable and understandable and canon style. Correct this type of mistakes from everywhere possible." This is the third complaint of the same kind (W-98, W-101). The mistake: a small token standing for a whole event, person or fact, which the reader has to decode.

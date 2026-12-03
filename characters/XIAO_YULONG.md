@@ -31,7 +31,7 @@
 
 ## 4 · The case against them
 
-In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius with the Villa behind him; Yulong was the Clan Master's son and the likely Xiao Sect pick, and since day 3 he is a cripple whom the Sect's young master keeps as a guide. The porridge debt is Che's by Yuan's choice; Yun Che's own revenge (canon Ch.33–34) stays open.
+In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius with the Villa behind him; Yulong was the Clan Master's son and the likely Xiao Sect pick, and since day 3 he is a cripple whom the Sect's young master keeps as a guide. By Yuan's choice, making Yulong and Yang pay for the porridge is Che's to do; Yun Che's own revenge (canon Ch.33–34) stays open.
 
 ## 5 · Voice
 

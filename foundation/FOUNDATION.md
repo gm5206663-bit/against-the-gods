@@ -11,6 +11,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | File | Owns | Feeds |
 |---|---|---|
 | `ARC_01.md` | the arc plan: canon span → our chapters, bends, panels | each chapter card |
+| `ARC_02.md` | the arc plan for arc 2 (the road and the Villa): canon span → our chapters, bends, panels; both threads alternate (W-105) | each chapter card from Chapter 12 |
 | `CAST.md` | the canon people of arc 1: who, wants, voice, their panels | `WRITING.md` §6; voice checks |
 | `OC.md` | Jiang Yuan: profile, appearance, voice law, state, authority labels | presence, voice, label checks |
 | `TECHNIQUES.md` | every ability, classified | `tools/technique_ledger.py` |
