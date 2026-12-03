@@ -77,7 +77,7 @@ The crowd screamed and scattered in every direction. Old Hong's saber came half 
 
 Yuan turned the white horse directly across the beast's path.
 
-Hengliu was hanging on the wall at home, where he had promised the steward it would stay, and he did not reach for any other weapon. In the years before the ravine, his mother had told him what lived in his blood, and in the hills behind the city he had practised releasing it where only the wild beasts could feel it. Every time, it had come out finer than the time before, as his blood adapted to his will a little more with each attempt.
+Hengliu was hanging on the wall at home, where he had promised the steward it would stay, and he did not reach for any other weapon. Before his parents died, his mother had told him what lived in his blood, and in the hills behind the city he had practised releasing it where only the wild beasts could feel it. Every time, it had come out finer than the time before, as his blood adapted to his will a little more with each attempt.
 
 He looked at the zhengtu.
 
@@ -187,9 +187,9 @@ An ice-cold Profound Energy shot into his palm. It pierced through the Laogong p
 
 He had been seven years old the first time.
 
-In those years the Sword Heart Body he was born with turned his own Sword Qi against him, cutting him from the inside. One evening the little Xia girl found him curled up on his bed, sat down on its edge without asking anyone, and took both his hands. Her hands were cold, and while she held on, the Sword Qi grew quiet.
+He had been born with a Sword Heart Body, a rare physique whose body and heart were made for the sword, and whose Sword Qi grew inside it on its own. In those years that Sword Qi turned against him, cutting him from the inside. One evening the little Xia girl found him curled up on his bed, sat down on its edge without asking anyone, and took both his hands. Her hands were cold, and while she held on, the Sword Qi grew quiet.
 
-At thirteen, on the night of his Third Sword Tribulation, the Sword Qi went wild again, far worse than ever before. Her hands held his once more, and the cold that came out of them suppressed it by force, a cold far too strong for anything the city believed she was. He never asked, and she never explained. That had been their arrangement for three years.
+At thirteen, on the night of his Third Sword Tribulation, the Sword Qi went wild again, far worse than ever before. Her hands held his once more, and the cold that came out of them suppressed it by force, a cold far stronger than a girl at her known level of cultivation could possibly have. He never asked, and she never explained. That had been their arrangement for three years.
 
 Today the cold was stronger than ever. It ran past his wrist toward his elbow, and his fingers began to stiffen.
 
@@ -215,7 +215,7 @@ Yuan mounted the white horse. His palm was burning and freezing at the same time
 
 Inside the sedan, Xia Qingyue laid her right hand in her lap and looked down at it.
 
-That cold had been their greeting ever since they were children, a word that no one else could hear. *I am here.*
+That cold had been their private greeting ever since they were children, and it meant *I am here*.
 
 Today she had meant to send a little more than usual. Then his blood had answered… and it had attacked her. For one breath it had tried to swallow her Profound Energy whole, and her own Frozen Cloud energy had struck back by instinct. If either of them had pushed even a little harder, one of them would have been hurt, and her fingertips were still stinging. *Fire-attribute? No… this is purer and fiercer than any fire-attribute Profound Energy I have ever touched.*
 
@@ -225,7 +225,7 @@ And beneath that heat she had felt something else: his Profound Strength was sur
 
 She knew exactly when he had begun to suppress it. It had been before dawn, at the moment a Xiao servant came galloping to her gate and every lantern along her wall had swung at once without any wind.
 
-At twelve, Xia Qingyue had told her master that the Frozen Cloud heart would never apply to Jiang Yuan. Chu Yueli had looked at her for a long time, and when the wedding day was set, she had given her one month.
+At twelve, Xia Qingyue had told her master that the Frozen Cloud rule, that a disciple's heart must stay as cold and still as a frozen cloud, would never apply where Jiang Yuan was concerned. Chu Yueli had looked at her for a long time, and when the wedding day was set, she had allowed her one month in her husband's house before she must return to the sect.
 
 Beneath the beads, alone in the swaying red darkness, she smiled.
 
@@ -257,7 +257,7 @@ Situ Xuan's fixed smile cracked.
 
 The master of ceremonies, the logistics steward Xiao De, began to read out the long list of honoured guests, and Yuan stopped listening.
 
-His palm still remembered the cold. For three years he had kept his side of their arrangement, and now, standing before the whole clan with a red sash tied to his wrist, he found that he no longer wanted to keep it. Beneath that, the bottleneck of the fourth level was still pushing at him from inside, just as it had since dawn. *Not here… not in front of all of them.*
+His palm could still feel her cold. For three years he had kept his side of their arrangement, and now, standing before the whole clan with a red sash tied to his wrist, he found that he no longer wanted to keep it. Beneath that, the bottleneck of the fourth level was still pushing at him from inside, just as it had since dawn. *Not here… not in front of all of them.*
 
 Xiao De's voice stopped. After a pause it came back eight notes higher.
 
@@ -289,7 +289,7 @@ Yuan turned his head and smiled at him. "Then the clan should thank that mule, S
 
 This time the laughter was no longer at Xiao Che. Xiao Bo's smile stayed exactly where it was, which was worse than if it had vanished, and behind Yulong, Xiao Yang went very still.
 
-The joke had been Yuan's first answer, but the rest of him wanted to give a second one, and he did not hold it back.
+The joke had been Yuan's first answer, but he was still angry, and this time he did not hold the anger back.
 
 The Scarlet Flame Profound Energy in his body stirred with his anger, and heat rolled off him. The air at the front of the hall grew warm, the candle flames nearest the golden steps all leaned toward him at once, and a red-gold glint rose in his eyes.
 
@@ -315,11 +315,11 @@ Xiao Lie's face remained exactly as it was. He had been hearing words like these
 
 "At seventeen? His future is truly limitless!" The other Elders crowded around him at once with their congratulations, right in the middle of Xiao Lie's wedding hall.
 
-Xiao Lie's hands rested on the arms of his chair, and the knuckles had turned white. That was all, and Yuan saw it.
+Xiao Lie's hands rested on the arms of his chair, and the knuckles had turned white. That was the only sign of his anger, and Yuan saw it.
 
 Xiao De's voice cracked upward. "The bride and groom… to the bridal chamber! Honoured guests, please, to the banquet!"
 
-The gongs and drums crashed out, loud enough to cover anything at all.
+The gongs and drums crashed out, loud enough to cover the awkward silence in the hall.
 
 ## Red Candles
 
@@ -335,7 +335,7 @@ Yuan stood at the closed door with his back to her, and before his eyes he still
 
 "He was one already. Now he simply knows that I know it." He did not turn around. "I wanted to cut out his tongue."
 
-"I know. The candles told me." She paused. "Good. I did not marry you to watch you swallow insults."
+"I know. I saw the candle flames lean toward you in the hall." She paused. "Good. I did not marry you to watch you swallow insults."
 
 That made him turn around. She sat with her hands folded in her lap and her face still hidden behind the beads, and somehow he knew that she was laughing at him.
 
@@ -349,7 +349,7 @@ This girl was his wife.
 
 "The first beauty of Floating Cloud City," he murmured. "Those words are far too small for you."
 
-"And you are exactly what they say you are." She rose from the bed. "That has always been your problem."
+"And you are exactly as sweet-tongued as the city says." She rose from the bed. "That has always been your problem."
 
 She stopped three steps from him and looked up into his face.
 
@@ -361,11 +361,11 @@ She stopped three steps from him and looked up into his face.
 
 "I know." He grinned. "If you had wanted to stop me, you would have frozen my arm to the floor. I felt how much you were holding back at the sedan, Qing Lian. That cold was a great deal stronger than the *tenth level of the Elementary Profound Realm*."
 
-She did not deny it. "And whenever you look at me, there is something in your eyes that has not changed since you were twelve."
+She did not deny it. "And whenever you look at me, your eyes still say what they have said since you were twelve: that you want me."
 
 "And it never will." He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "You'll have to get used to it."
 
-The candle flames stood very straight.
+For a moment neither of them moved.
 
 "Your brother," she said.
 
@@ -393,7 +393,7 @@ A thread of cool Profound Energy entered him, gentle this time, and moved slowly
 
 "I wasn't going to break through on a horse with half the city watching." One corner of his mouth tilted up. "Some things I would rather do in private… with my wife."
 
-"No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it, but this time he held it on a short leash, and the two Profound Energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue. "And there is no city in this room."
+"No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it, but this time he held it on a short leash, and the two Profound Energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue, "and no one from the city can see you in this room. Break through now."
 
 The red candles burned on. In his own room, with Hengliu on the wall, his wife kept her hand over his heart, and the bottleneck he had held shut since dawn slowly began to loosen.
 

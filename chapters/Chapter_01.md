@@ -25,7 +25,7 @@ Yun Che's consciousness came back slowly.
 
 Nothing hurt, not his chest, not his bones, not even a little.
 
-He opened his eyes and sat up, and found himself in a soft bed, under a long red banner, bright and festive, the kind a house hangs for only one kind of day.
+He opened his eyes and sat up, and found himself in a soft bed, under a long red banner, bright and festive, the kind of banner a house hangs only for a wedding.
 
 "Ah! Little Che! You… you're awake!"
 
@@ -65,7 +65,7 @@ And on top of it, all at once, lay twenty-four years of the Azure Cloud Continen
 
 He had been Yun Che… no, he was Xiao Che now. He sat without moving for a long time, until his breathing slowed and his thoughts fell into line.
 
-It was still early; the window was a grey square, and the sky had not yet made up its mind to be morning. About half an hour ago, Little Aunt had shaken him awake and put a bowl of porridge in his hands, for she had stood over the rice herself before the cooks were up, because today was a big day and she wanted him fed before the noise began. He had eaten it, and then all the strength had drained out of his limbs at once, and after that there was nothing.
+It was still early; the window was grey, and the sky was not yet light. About half an hour ago, Little Aunt had shaken him awake and put a bowl of porridge in his hands, for she had stood over the rice herself before the cooks were up, because today was a big day and she wanted him fed before the noise began. He had eaten it, and then all the strength had drained out of his limbs at once, and after that there was nothing.
 
 Nothing except a voice, very close, saying *Father's gone for Doctor Situ, hold on, Little Che, hold on*, over and over.
 
@@ -117,7 +117,7 @@ If not for Xiao Lie, the strongest man in the Xiao Clan and perhaps in all of Fl
 
 *A nobody. So who spends a fortune's worth of Murdering Heart Powder on a nobody?*
 
-The banner over his head answered before he had finished asking.
+Then he looked up at the red banner over his head, and the answer came to him at once.
 
 The red was not for him; the whole house was red today because his brother was getting married.
 
@@ -129,7 +129,7 @@ Xia Hongyi had promised her to Yuan's father the year she was born, when Jiang Y
 
 Who knew how many young masters were grinding their teeth this morning?
 
-*And on my brother's wedding morning, somebody kills me.* Xiao Che frowned at the green mark. *A death in the house on the wedding day, so the red comes down, the white goes up, and the wedding waits a hundred days… was that it? Or does someone just hate this house that much?*
+*And on my brother's wedding morning, somebody kills me.* Xiao Che frowned at the green mark. *If someone in the house dies on the wedding day, the red wedding silk comes down, the white mourning cloth goes up, and the wedding must wait a hundred days… was that the aim? Or does someone just hate this house that much?*
 
 He did not know, but he would find out.
 
@@ -153,7 +153,7 @@ The Xia gatekeeper opened the side door, saw who it was, and nearly dropped his 
 
 The gatekeeper's mouth opened and closed. Behind him, deep in the inner court, one window on the upper floor was lit, and Yuan looked at it without bothering to hide that he was looking; his chest went warm, and he grinned at a closed window like a fool.
 
-*Tonight.*
+*Tonight she will be my wife.*
 
 A door opened somewhere beyond the inner screen, and light footsteps crossed the inner court and stopped on the far side of the carved lattice.
 
@@ -165,13 +165,13 @@ Yuan's grin widened. "You're awake."
 
 "So you can check you still want me."
 
-"I told my father yes when I was twelve, and again last spring when he asked whether I was sure, and I am not going to change my mind over a mirror." The pause was shorter this time. "Bring it closer."
+"I told my father yes when I was twelve, and again last spring when he asked whether I was sure, and I am not going to change my mind over a mirror." This time she answered more quickly. "Bring it closer."
 
 He lifted the chest down himself and carried it to the edge of the court, as near as custom let a groom come on the morning, and set it by the screen, though through the lattice he could see only lamplight and the edge of a white sleeve.
 
 "Qing Lian."
 
-*Cyan-blue lotus.* The city called her Xia Qingyue; that was the name Yuan called her by.
+Qing Lian means cyan-blue lotus. The city called her Xia Qingyue, but since they were children Yuan had called her Qing Lian.
 
 "Go home and be dressed, Jiang Yuan, because if you stand there any longer, the whole street will know the groom came to the bride's gate before dawn like a thief."
 
@@ -217,7 +217,7 @@ Grandfather saw Yuan and said only, "Come."
 
 Inside the room a voice said, easy and a little hoarse, "Little Aunt, is Grandfather back?"
 
-Yuan's knees nearly went.
+Yuan's knees nearly gave way with relief.
 
 Che was sitting on the edge of the bed in his inner robe, colour in his face, his hair a mess, while Lingxi stood beside him with her hands twisted together. When the door opened, Che looked up at all of them, and his eyes landed on Yuan last and stayed there for a moment, with something new in that look, amused and steady and curious.
 
@@ -263,7 +263,7 @@ Yuan stared, for in twelve years he had never seen Che look at Grandfather like 
 
 Xiao Lie had entered the tenth level of the Spirit Profound Realm five years ago, and now he stood at its peak, one step from the Earth Profound Realm, with every hair on his head white, and the whole city knew why. Sixteen years ago his only son, Xiao Ying, the greatest genius Floating Cloud City had ever seen, was cut down by assassins a month after Che was born, and Che's mother could not bear it and followed her husband soon after. Grandfather's hair turned white in a single night. Lingxi came into the world nine months later, and her mother, broken by the loss of her only son, died a month after that, and the killer had never been found.
 
-The city knew that story. Yuan knew the rest of it: a lamp burning in Grandfather's study at the third watch, a list of every physician in the empire who had ever claimed he could mend a broken vein, and a name crossed off, and another.
+The city knew that story. Yuan knew the rest of it: a lamp burning in Grandfather's study at the third watch, a list of every physician in the empire who had ever claimed he could mend a broken vein, and the names on it crossed off one by one as each of them failed.
 
 Che blinked hard and smiled. "I mean it. I'm fine."
 
@@ -317,7 +317,7 @@ She made a sound halfway between a sob and a laugh and hit his arm, a real blow 
 
 "There," he said, "now go back in and make sure he doesn't put his sash on inside out."
 
-She went, but at the door she stopped and looked back toward the kitchens, and her face was pinched again; he had not talked her out of it, only talked her quiet.
+She went, but at the door she stopped and looked back toward the kitchens, and her face was pinched again; he had not convinced her, only quieted her.
 
 Yuan stood a moment longer under the eaves. Situ was the first physician in the city, and Situ said a cold room, but Grandfather had held Che in his own hands while he went cold… and Yuan knew which of the two he believed.
 

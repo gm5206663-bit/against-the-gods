@@ -21,7 +21,7 @@ canon/SCENE_COVERAGE_002.md.
 
 When the door had shut on his brother, and opened again on Little Aunt, Xiao Che's eyes stayed on it a moment longer.
 
-*That white hair.*
+*Grandfather's hair is completely white, and it turned white because of this family's grief.*
 
 Even if this second life did nothing else, even if all it ever did was let that old man stop worrying, he had to live, and live well. So what if the profound veins were broken? He was the successor of a medical saint, and given the right herbs, in three weeks he could make these profound veins whole again.
 
@@ -155,7 +155,7 @@ Yuan watched the old man's face in the mirror. Grandfather spoke of his parents 
 
 "Like a man carrying a sword he wasn't allowed to draw." Xiao Lie's mouth twitched. "You walk the same."
 
-"Hengliu stays on the wall today. I promised the steward."
+"My father's sword Hengliu stays on the wall today. I promised the steward."
 
 "Good, for the Xias have enough to fear from you already." The old man's hand came down on his shoulder, heavy and warm, and stayed there a breath longer than it needed to, and through the palm Yuan could feel Grandfather's Spirit Profound Energy, deep and vast, held tightly in. "Yancheng carried that girl out of a raiders' ambush before she could open her eyes. He would have liked to see who she grew into… and whom she chose."
 
@@ -177,7 +177,7 @@ The steward bowed. "Young Master, all is ready."
 
 Yuan looked at the sedan. Tonight she would step out of it, and the house would be full of noise, and later it would be quiet, and she would be in his room… the thought went through him low and hot, and he had to look at the white horse very hard for a moment.
 
-Then he looked past the white horse, and the warmth curdled.
+Then he looked past the white horse, and his good mood vanished.
 
 Where a second horse should have stood for the groom's brother, there stood a mule.
 
@@ -259,13 +259,13 @@ Few people ever came to Che's door: Grandfather did, and Little Aunt, and Yuan f
 
 "Today and every day after," Yuan agreed pleasantly.
 
-Yulong's smile did not move as he turned it on the mule. "And Brother Xiao Che! Riding too, and on…" The smallest pause. "Well, a steady mount is wise, with your health. We heard a rumour you'd been taken ill this morning, and I'm so glad to see it was nonsense."
+Yulong's smile did not move as he turned it on the mule. "And Brother Xiao Che! Riding too, and on…" He paused for the briefest moment. "Well, a steady mount is wise, with your health. We heard a rumour you'd been taken ill this morning, and I'm so glad to see it was nonsense."
 
 "Rumours," Xiao Che said agreeably, "are what this city runs on."
 
 Xiao Yang was staring at him.
 
-He had never looked straight at Che in his life, yet now he could not seem to look anywhere else. Che sat on the mule in the morning light with good colour in his face and a pleasant expression, and something crossed Xiao Yang's face, too fast to name, and was gone.
+He had never looked straight at Che in his life, yet now he could not seem to look anywhere else. Che sat on the mule in the morning light with good colour in his face and a pleasant expression, and a look of shock crossed Xiao Yang's face and was gone at once.
 
 Yuan saw it. *Surprised he came out at all,* he thought, *and surprised the mule didn't send him back to bed.* He kept smiling.
 
@@ -353,7 +353,7 @@ Slowly, the darkness left Yulong's face, and his narrow eyes half closed as he t
 
 "You make a reasonable point," he murmured. "Looks like failing to poison that trash might be a good thing after all."
 
-He was quiet a moment. "A dead brother is a grief," he said softly, "but a living one is a handle."
+He was quiet a moment. "If the cripple had died, that house would only have mourned him," he said softly. "Alive, he's something we can use against them."
 
 Then he looked down at Xiao Yang, smiled, and held out a hand to help him up out of the dust, as kindly as he did everything.
 
@@ -372,7 +372,7 @@ Then he looked down at Xiao Yang, smiled, and held out a hand to help him up out
 - Wounds: none
 ### Butterflies shown
 - B1 D04 -> Lingxi's pout becomes "you'll gawk at your sister-in-law like the rest", and her pride is "in the end she's marrying our Yuan"
-- B2 O028 -> Hong rides at Xiao Che's stirrup because Yuan fears another collapse, not because he suspects poison; Yulong misreads it ("someone in that house is thinking") and turns from murder to patience ("a living one is a handle")
+- B2 O028 -> Hong rides at Xiao Che's stirrup because Yuan fears another collapse, not because he suspects poison; Yulong misreads it ("someone in that house is thinking") and turns from murder to patience ("Alive, he's something we can use against them")
 - B3 O031 -> the orphan is the city's first genius and its handsomest young man: maids and the street react to his looks; the scorn of canon falls on the brother's mule, not the groom; orphan jabs live only in envy (Yulong)
 - B4 O031 -> Yulong has been eclipsed since Yuan's True Profound at thirteen: the clan's "he will lead" survives, its praise thins; envy joins desire in his motive
 - B5 O031 -> Xiao Yang sneers at Che only out of Yuan's hearing; the mule is "help" he can deny
@@ -390,5 +390,5 @@ SPENT: — · ALIVE: the poison and who carried it (S-08); the mule and the stab
 - S4 · focal: Jiang Yuan · source: Ch.3; manhua ch.3 (the jeering street, W-04); donghua ep.1 (Yulong's dress and straight face, W-05); AU O029
 - S5 · focal: Xiao Yulong · source: Ch.3 (motive re-aimed by O011, O018); manhua ch.3 ("why is he still alive", W-04)
 SPECTATOR TEST: PASS — Yuan hears his parents' story from Grandfather and answers with a joke because the truth would choke him, turns the mule into a public challenge to Xiao Yang, sends Hong to guard Xiao Che, and silences the street's jeer with Sword Intent; the poisoner changes his plan because of what Yuan did
-COST TEST: PASS — Che rides the mule through the jeering city; Xiao Yang's slap; the stable challenge makes the Second Elder's grandson Yuan's open quarry; Yulong turns from murder to a longer plan ("a living one is a handle")
+COST TEST: PASS — Che rides the mule through the jeering city; Xiao Yang's slap; the stable challenge makes the Second Elder's grandson Yuan's open quarry; Yulong turns from murder to a longer plan ("Alive, he's something we can use against them")
 PERSONALITY TEST: PASS — playful ("She chose the handsome one"; winks at Auntie Wu; tosses the sachet back, "Not today!"); wanting (the sedan thought, low and hot); possessive ("Today and every day after" to Yulong); bold and cruel in his own voice (the public stable challenge, "I'll want to thank Brother Xiao Yang in person"; the jeerer's throat); intelligent (sends Hong to Che, "nobody will be watching him"); strong-willed (the anger goes down for the hour, his reason, not Che's)

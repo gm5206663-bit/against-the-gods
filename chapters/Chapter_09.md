@@ -26,7 +26,7 @@ Xiao Yulong bent to the young master's ear before anyone else could move, and wh
 
 "Clan Master," Kuangyun said, stretching each word out with pleasure. "My elder says your branch must judge its own thief by its own law, and I'm a reasonable man. So tell me… what does your law do with a girl who steals another house's treasure?"
 
-Xiao Yunhai's eyes went first to Yuan, standing before Lingxi with his empty hands, and stayed there for a long moment. Yuan watched the hatred in them settle into something patient and cold.
+Xiao Yunhai's eyes went first to Yuan, standing before Lingxi with his empty hands, and stayed there for a long moment. Yuan saw hatred in them, now patient and calculating.
 
 "The clan's law gives a thief to the house she robbed, to be judged under that house's law." The Clan Master's voice carried to the back wall. "The Profound Opening Powder is the Xiao Sect's treasure, brought here by the Xiao Sect's hand. Xiao Lingxi goes to the Xiao Sect."
 
@@ -42,7 +42,7 @@ The old man stopped. Yuan saw his grandfather's aura gather around him and then,
 
 "Of course not, Elder." Kuangyun smiled down at the courtyard. "Xiao Ba, go round him."
 
-Moshan said nothing more. Yuan understood, in that silence, exactly how far the old man's word reached: to the edge of his own body, and one finger's breadth past it, and no further.
+Moshan said nothing more. In that silence Yuan understood exactly how far the old man's order went: the Sect's men must not go through Yuan himself, and Moshan would forbid nothing else.
 
 The eagle came down the steps at an easy walk, swinging wide to Yuan's left, where the space between him and the rows of the younger generation was widest.
 
@@ -56,11 +56,11 @@ She did it without hurry, her water-blue skirt barely moving, and stood between 
 
 "Out of the way, girl." Xiao Ba's voice was bored. He lifted his hand, with a thread of profound energy already gathered in the palm, to move her aside by the shoulder.
 
-Yuan's sword-finger came up.
+Yuan raised two fingers together as a sword-finger.
 
-He felt the three Sword Souls wake in his meridians and the Sword Intent gather on the tip of his finger, fine and bright and murderous, and he knew to the hair where it would go: through the wrist that was reaching for his wife, and on through the throat behind it. He had promised the whole city on the third day what a reaching hand would cost. Somewhere at the edge of his mind he knew what a Sect man's blood on these stones would cost Lingxi, and Xiao Lie, and the old man in black whose word had just reached its end, and none of it slowed his finger at all.
+He felt the three Sword Souls wake in his meridians and the Sword Intent gather on the tip of his finger, fine and bright and murderous, and he knew to the hair where it would go: through the wrist that was reaching for his wife, and on through the throat behind it. He had promised the whole city on the third day what a reaching hand would cost. Somewhere at the edge of his mind he knew what a Sect man's blood on these stones would cost Lingxi, and Xiao Lie, and the old man in black whose order Kuangyun had just found a way around, and none of it slowed his finger at all.
 
-It was a hand's width from Xiao Ba's throat when the cold came down.
+It was a hand's width from Xiao Ba's throat when a blast of cold came down from the sky.
 
 It fell out of a clear blue sky with a whistling sound, a wind so cold that the breath of every person in the courtyard turned white at once, and it struck Xiao Ba before his fingers touched cloth. He went backward through the air, landed on the stairs below the high seat with a crack, and lay there. A skin of ice spread over him while they watched, creaking as it grew, until the Xiao Sect's eagle lay sealed in it from his hair to his boots, shivering, his eyes open and frightened.
 
@@ -84,19 +84,19 @@ The words went through the courtyard faster than the cold had. Every cultivator 
 
 Xiao Moshan had opened his eyes, and his profound sense went up toward her once and came back at once, and for the first time since he had walked through the clan gate, his face moved.
 
-"Frozen Cloud's Seven Fairies," he said, very low.
+"The Frozen Cloud Seven Fairies," he said, very low.
 
 "What?" Kuangyun was staring upward with his mouth loose and his eyes shining, and he had already half risen from the high seat. "What a… Elder, what a beauty, she's simply a…"
 
 Moshan's hand closed on the young master's sleeve, hard enough that the silk creased, and the young master sat down again.
 
-"She is Chu Yueli, the fifth of Frozen Cloud's Seven Fairies," the old man said, quietly and very fast. "Your father bows to her palace. I don't know why she is here, Young Master, and I don't care. Put ten of me against her and she would still be the one walking away… so whatever you are thinking, swallow it."
+"She is Chu Yueli, the fifth of the Frozen Cloud Seven Fairies," the old man said, quietly and very fast. "Your father bows to her palace. I don't know why she is here, Young Master, and I don't care. Put ten of me against her and she would still be the one walking away… so whatever you are thinking, swallow it."
 
 Kuangyun swallowed it. The colour went out of his face, and his eyes went back to their careful half-close, and when he spoke again it was in a voice Yuan had never heard from him: soft, eager, and terribly polite.
 
 "So it's Fairy Chu of Frozen Cloud Immortal Palace. This junior is Xiao Kuangyun, and to meet you in such a remote place is my great fortune." He bowed from his seat, deeply. "My father has always taught me to show a fairy of Frozen Cloud every courtesy. May I ask what brings Fairy Chu down to this little city? If there is any way this junior can serve…"
 
-"You were serving already," Chu Yueli said. Her voice was flat and clear, and every syllable arrived in the courtyard with frost on it. "Your dog was about to lay hands on my disciple. Did you think I would watch?"
+"You were serving already," Chu Yueli said. Her voice was flat and clear, and every syllable was as cold as frost. "Your dog was about to lay hands on my disciple. Did you think I would watch?"
 
 "Your… disciple?" Kuangyun's eyes moved, slowly, from the sky to the courtyard, and found the girl in water-blue standing in the eagle's road. "Fairy Chu… surely you don't mean…"
 
@@ -120,7 +120,7 @@ Beside the high seat, Xiao Yulong had gone the colour of old candle wax. Yuan wa
 
 Among the city's heads, Yuanba's voice boomed out before anyone could stop him. "Sister's a *fairy*?"
 
-His father's hand landed on his arm again. Yuan looked past the boy at Xia Hongyi himself, and saw that the merchant's face had not changed at all. His eyes were on his daughter, and in his face there was only a father's quiet pride, and a tiredness that had carried something heavy for four years. The men beside him saw that he was not surprised, and Yuan saw them see it, and saw them begin, one by one, to count what it meant.
+His father's hand landed on his arm again. Yuan looked past the boy at Xia Hongyi himself, and saw that the merchant's face had not changed at all. His eyes were on his daughter, and in his face there was only a father's quiet pride, and the weariness of a man who had kept a heavy secret for four years. The men beside him saw that he was not surprised, and Yuan saw them see it, and saw them begin, one by one, to count what it meant.
 
 "So… so Xia Qingyue was Fairy Chu's noble disciple all along." Kuangyun's smile was stiff. "This junior had no idea. It was all a misunderstanding."
 
@@ -140,7 +140,7 @@ The corner of Qingyue's mouth moved. "Master is always close by, even when I don
 
 Chu Yueli had not come down for the boy.
 
-She had been on the clan's eastern roof since before the assembly began, and had told her disciple nothing. She had heard the clever expelled boy and his questions, and the old man who could swear to everything except the one thing, and the Clan Master's ruling. None of it had been hers to touch, and she had kept her hands in her sleeves.
+She had been on the clan's eastern roof since before the assembly began, and had told her disciple nothing. She had heard the clever expelled boy and his questions, and the old man who could swear to everything except Xiao Che's blood, and the Clan Master's ruling. None of it had been hers to touch, and she had kept her hands in her sleeves.
 
 Then a dog of the Xiao Sect had lifted his hand toward Qingyue's shoulder, and Chu Yueli had moved.
 
@@ -148,15 +148,15 @@ But in the instant before her wind struck, she had seen the boy's finger come up
 
 And when Qingyue bowed beneath her and said *Master*, Chu Yueli's profound sense had touched her disciple as it had done every day for four years, out of habit, and stopped.
 
-Four nights ago, at the bridal-chamber window, the girl's meridians had been what they had always been: twenty-one entrances open from birth, and thirty-three sealed, which no elixir and no art of the palace had ever moved. Now thirty-six stood open. The current ran down roads it had never had, settled and smooth, with nothing of a pill's violence anywhere in them; each new entrance had been opened from the inside, as gently as a door is opened by someone who knows exactly where the latch is. That was why the girl's hands had warmth in them. In three nights, someone had done what Frozen Cloud's elders had called impossible.
+Four nights ago, at the bridal-chamber window, the girl's meridians had been what they had always been: twenty-one Profound Entrances open from birth, and thirty-three sealed, which no elixir and no art of the palace had ever moved. Now thirty-six of her Profound Entrances stood open. Her Profound Energy flowed through the newly opened entrances smoothly and steadily, and there was no trace of the damage a pill forcing them open would have left; each new Profound Entrance had been opened gently from the inside, by someone who knew exactly where its seal lay. That was why the girl's hands had warmth in them. In three nights, someone had done what Frozen Cloud's elders had called impossible.
 
 Chu Yueli's eyes had gone to the boy before she could stop them. He had smiled back at her, pleasantly, and she had kept her face exactly as it was, because half a city was watching and the Xiao Sect's fool would sell such a thing in any market in the empire.
 
 Now she stood on the top step and looked at him properly, for the first time in daylight.
 
-The boy was sixteen years old. His profound energy ran hot through his meridians even at rest, with a heat that no Xiao Clan body should have had. Frost scars on both forearms; eyes gone back to cheerful as soon as the danger passed; and her disciple's fingers in his again.
+The boy was sixteen years old. His profound energy ran hot through his meridians even at rest, with a heat that no Xiao Clan body should have had. There were frost scars on both his forearms, his eyes had turned cheerful again as soon as the danger passed, and her disciple's fingers were in his again.
 
-*That one,* she thought, as she had thought on the wedding night. *Of all the men in the empire. And it was his hands.*
+*That one,* she thought, as she had thought on the wedding night. *Of all the men in the empire, she chose him, and it was his hands that opened her sealed Profound Entrances.*
 
 "With Fairy Chu's presence," Kuangyun was saying, with the effort of a man swallowing glass, "this little clan has been graced beyond its station. And so we may finish what we came here for." His eyes left Qingyue at last and turned toward the white-faced girl behind the Villa's boy. "The Clan Master has ruled, and the thief is given to my Sect. Xiao Jiu, take her!"
 
@@ -174,7 +174,7 @@ In four years Chu Yueli had never seen her disciple kneel to anyone but the Pala
 
 Behind her, Chu Yueli saw the boy go still.
 
-He understood it before anyone else in the courtyard. She watched the cheer leave his face: the month, gone; and after it, the closed doors, and years. His hand closed at his side. For one moment Chu Yueli expected him to step forward and refuse it for her, as men did. He stayed where he was, and let whatever was in his face be there, and kept his mouth shut, because it was hers to give.
+He understood it before anyone else in the courtyard. She watched the cheer leave his face as he understood: the rest of their month was gone, and after it would come closed-door cultivation, perhaps for years. His hand closed at his side. For one moment Chu Yueli expected him to step forward and refuse it for her, as men did. He stayed where he was, did not hide the pain in his face, and kept his mouth shut, because the choice was hers.
 
 Chu Yueli sighed, very softly.
 
@@ -196,13 +196,13 @@ Xiao Yunhai looked at Kuangyun. Kuangyun stared at the arm of his chair.
 
 "Before you choose, Clan Master," Chu Yueli said, "know that my disciple knelt on your stones for that girl." She did not raise her voice. She did not need to; the air around the high seat had turned so cold that the Elders' breath smoked. "Whatever sentence you give, I will be listening to how it is given."
 
-It was the most she had said for a stranger in twenty years, and none of her reasons was the girl. A disciple of Frozen Cloud did not kneel for half a thing. And the girl was that boy's family, and his hands had done for her disciple what her own palace never had. She had owed him one look; this was it.
+It was the most she had said for a stranger in twenty years, and none of her reasons was the girl. A disciple of Frozen Cloud did not kneel for half a thing. And the girl was that boy's family, and his hands had done for her disciple what her own palace never had. She owed him at least this much.
 
 The old man in the plain robe stepped forward then, the one who had been unable to swear on his son's name. He bowed to her first, low, with both fists together, a bow with gratitude in it and an old fighter's respect. Then he straightened, and turned to the Clan Master, and held up a white-jade sword the length of a finger.
 
 "Then let the Clan Master weigh one more thing," Xiao Lie said, quite steadily. "This token answered me at dawn. Elder Ling Wugou of Heavenly Sword Villa reaches this city tomorrow, to take my grandson to the Villa. When he walks through our gate, he will ask how the boy's family was treated on the day before he came." He lowered the jade. "Judge my daughter, Clan Master. Only judge her in a way you can repeat to his face."
 
-The name went through the rows like a dropped blade. Chu Yueli felt it go through her as well, and kept it out of her face. *Ling Wugou.* The Villa Master did not send his own sword across half the empire for an ordinary boy of sixteen.
+At that name, a stir ran through the rows. Chu Yueli felt it go through her as well, and kept it out of her face. *Ling Wugou.* The Villa Master did not send his own sword across half the empire for an ordinary boy of sixteen.
 
 Among the heads of the city a plump man with an honest face let go of his son's arm and stepped out of the crowd: the girl's father. Xia Hongyi bowed to the steps with a merchant's careful courtesy.
 
@@ -210,7 +210,7 @@ Among the heads of the city a plump man with an honest face let go of his son's 
 
 Murmurs ran through the rows of the city's heads, and more than one of them nodded.
 
-Chu Yueli watched the Clan Master's face, and saw the arithmetic in it. On one side: a father's hatred, and a young master whose anger would leave this city tomorrow. On the other: a Frozen Cloud fairy on his top step, a Villa elder at his gate in the morning, the richest house in the city, and questions his whole city had heard and no one had answered. His eyes went last to the old man in black behind the high seat, looking for the Sect's weight.
+Chu Yueli watched the Clan Master's face, and saw him weighing it. On one side were a father's hatred, and a young master whose anger would leave this city tomorrow. On the other were a Frozen Cloud fairy on his top step, a Villa elder at his gate in the morning, the richest house in the city, and questions his whole city had heard and no one had answered. His eyes went last to the old man in black behind the high seat, looking for the Sect's weight.
 
 Xiao Moshan had closed his eyes again.
 
@@ -234,7 +234,7 @@ The clan made way for them. The young men who had shouted *thief* an hour ago fo
 
 "I packed quilts," the old servant kept saying. "Old Hong packed quilts for the rear mountain, the good ones…"
 
-"Then unpack them, Uncle Hong," Lingxi said, and her voice cracked in the middle and came back together. "I'm not going anywhere."
+"Then unpack them, Uncle Hong," Lingxi said, and her voice cracked in the middle, but she steadied it. "I'm not going anywhere."
 
 In the Fifth Elder's courtyard Lingxi stopped under the pagoda tree and looked round as if she had been away a year. Then she went to Yuan and straightened his collar, hard, the way she did every morning when he came to breakfast untidy.
 
@@ -280,15 +280,15 @@ Qingyue stood with her back to the city and waited, as she had waited every time
 
 Qingyue said nothing.
 
-"At the window, four nights ago, there were twenty-one, as there have been since the day I found you. Thirty-three sealed, which no elixir in my palace could move." Chu Yueli's eyes were unreadable. "Today, thirty-six open. Opened from the inside, one at a time, by someone who knew how each one was built. Not a pill. Not my palace's arts. And your hands are warm." She let the wind fill the silence. "I felt his profound energy on the steps. It runs hot enough to boil a Xiao Clan body, and it doesn't boil his."
+"At the window, four nights ago, twenty-one of your Profound Entrances were open, as they have been since the day I found you. Thirty-three were sealed, which no elixir in my palace could move." Chu Yueli's eyes were unreadable. "Today, thirty-six are open. Opened from the inside, one at a time, by someone who knew how each one was built. It was not done with a pill, and not with my palace's arts. And your hands are warm." She let the wind fill the silence. "I felt his profound energy on the steps. It runs hot enough to boil a Xiao Clan body, and it doesn't boil his."
 
 "Master…"
 
-"You needn't tell me who. I saw your face when I looked at him." Something moved at the corner of the cold mouth. "And his. He smiled at me."
+"You needn't tell me who. I saw your face when I looked at him." The corner of her cold mouth moved slightly. "And his. He smiled at me."
 
 Qingyue bowed her head.
 
-"Eighteen still shut?"
+"Eighteen still sealed?"
 
 "Eighteen."
 
@@ -296,21 +296,21 @@ Qingyue bowed her head.
 
 The wind went over the parapet. Qingyue lifted her head and met her master's eyes, and said, "Yes, Master."
 
-Chu Yueli looked out over the plain for a long time. When she spoke again, it was not about the entrances. "Kneeling. In front of a third-rate sect's son and a whole city of merchants. And for that you gave me the month you fought me for at that window." Her voice was neither cruel nor kind. "You know what I'll ask for, behind closed doors. Not a season. Years."
+Chu Yueli looked out over the plain for a long time. When she spoke again, it was not about the entrances. "You knelt in front of a third-rate sect's son and a whole city of merchants. And for that you gave me the month you fought me for at that window." Her voice was neither cruel nor kind. "You know what I'll ask for, behind closed doors. Not one season, but years."
 
 "Yes, Master. I knew it before I knelt."
 
 "To walk the Frozen Cloud road, a disciple's heart must be frozen. Whatever he is to you, out there he will be a husband in name, and in the palace there will be nothing else. You need not carry guilt for what you leave behind."
 
-"He isn't my husband in name, Master." Qingyue said it in the same quiet, level voice in which she had once told her master, at twelve, that she would not leave the city. "We keep your rule. That doesn't make him a name."
+"He isn't my husband in name, Master." Qingyue said it in the same quiet, level voice in which she had once told her master, at twelve, that she would not leave the city. "We keep your rule. That doesn't make him my husband only in name."
 
-For a long moment her master said nothing at all. Then something moved again at the corner of the cold mouth that was not quite a smile.
+For a long moment her master said nothing at all. Then the corner of her cold mouth moved again, in something that was not quite a smile.
 
 "Four years," Chu Yueli said, "and still the same answer." She turned from the parapet. "The Villa sends Ling Wugou, the Master's own sword, across half the empire for a boy of sixteen. This morning I wondered why. Now I begin to see it." She weighed that in silence, and Qingyue watched her weigh it: the Sword Intent on a True Profound boy's finger, the bow, the thirty-six open Profound Entrances she had felt in her disciple on the steps, and the rivalry of several hundred years. "We'll go north at the same hour as the Villa's elder, and as far as our roads run together, I will watch him. You will say your farewells on the road, where I can see them." She paused. "And tomorrow, before we go, I will examine all fifty-four of your Profound Entrances."
 
 Qingyue bowed, so that her master would not see her face, and said, "Yes, Master."
 
-Her master would examine all fifty-four entrances before they left, so tonight Yuan had to open all eighteen that were still sealed.
+Her master would examine all fifty-four of her Profound Entrances before they left, so tonight Yuan had to open all eighteen that were still sealed.
 
 The sun was low when she came down from the wall. She heard her own name at every corner, *Frozen Cloud, the fairy in the sky*, and at the Xiao Clan's gate the guards bowed lower than they ever had. Through the arch of the great courtyard she saw the high seat standing empty, and beside it the broken pieces of a chair that no one had yet dared to clear away.
 
@@ -318,17 +318,17 @@ In the Fifth Elder's courtyard, Xiao Lie sat under the pagoda tree with his eyes
 
 Yuan was waiting at the inner gate with a lantern he had not yet lit. He had sat there, she saw, for some time.
 
-He did not ask what her master had said. He stood up and looked at her, and the look went on long enough that she felt the warmth of it on her face; then he took her hand, and found it warm, and held it.
+He did not ask what her master had said. He stood up and looked at her for a long time; then he took her hand, and found it warm, and held it.
 
 "You paid for my promise, Qing Lian," he said quietly.
 
-"Che asked you. I was standing beside you." She let him keep the hand. "Master knows, Yuan. She felt the thirty-six open entrances when she touched me on the steps. And tomorrow, before we leave, she will examine all fifty-four."
+"Che asked you. I was standing beside you." She let him keep the hand. "Master knows, Yuan. She felt the thirty-six open Profound Entrances when she touched me on the steps. And tomorrow, before we leave, she will examine all fifty-four of my Profound Entrances."
 
-For a heartbeat his face went perfectly still; then the old light came into it, slow and wicked and pleased, and he smiled down at her in the last of the sun.
+For a heartbeat his face went perfectly still; then his familiar grin came back, slow and wicked and pleased, and he smiled down at her in the last of the sun.
 
-"Then tonight I'll open the last eighteen, so that your master finds all fifty-four open," he said.
+"Then tonight I'll open the last eighteen, so that your master finds all fifty-four of your Profound Entrances open," he said.
 
-The lantern stood unlit, and the sun went down behind the rear mountain, behind the gorge that stood empty tonight, behind the clan that had spent the day swallowing what it had tried to do; and in the room at the end of the courtyard, under Hengliu on its wall, a basin of water waited beside a roll of silver needles. Eighteen sealed entrances in a girl's meridians were waiting too, for the hour after dark, when her husband would sit down beside her with his blood running hot, and somewhere above the roofs her master would be deciding whether to watch.
+The sun went down behind the rear mountain, and Yuan did not light the lantern. In the room at the end of the courtyard, under Hengliu on its wall, a basin of water and a roll of silver needles had been set out ready. Eighteen sealed Profound Entrances remained in Qingyue's body, and after dark Yuan would open them, while somewhere above the roofs her master decided whether to watch.
 
 ## Footer
 ### State
@@ -367,5 +367,5 @@ SPENT: Kuangyun's "Now. The thief." (the ruling, then the collapse) · Yulong's 
 - S4 · focal: Jiang Yuan · source: Ch.32 (the chair smashed); AU D16, B-27, B-30, O065 (the way home instead of the rear mountain; the jade; Xiao Lie's "until tomorrow")
 - S5 · focal: Xia Qingyue · source: AU O067, O066, O056, O055 (her master on the east wall: the thirty-six, "Tonight?", the seclusion, the frozen heart, Ling Wugou, "all fifty-four"); Ch.32 (canon's "Qingyue, let us depart" re-placed to tomorrow); Ch.38 owed (the 54)
 SPECTATOR TEST: PASS — a clan master gives a girl away by law and an old man in black keeps his word to the letter; a fool says "go round him", a boy says round him is still past him; a bride steps into an eagle's road and her husband's finger rises, and the ice falls out of a clear sky; a woman on the air looks at her disciple's hands and then at the boy, and he smiles at her; a girl kneels for her husband's little aunt and pays with her month; a gift is asked whose it is; "fifteen!" — and then a fairy says she will be listening, an old man holds up a jade sword and names tomorrow's guest, a merchant says he will remember, and the old man in black closes his eyes; the case is closed; a chair breaks; a lantern waits unlit, and above the roofs someone decides whether to watch
-PERSONALITY TEST: PASS — playful ("round me is still past me"; smiles back at the fairy; "Then tonight I'll open the last eighteen, so that your master finds all fifty-four open"); possessive (his finger is rising before he has decided anything, through the wrist that reached for his wife and the throat behind it); bold and intelligent (sees what Yunhai will do once both grandsons are gone, and plans the Clan Master's view of Ling Wugou's first bow); fixed on his own ("You paid for my promise, Qing Lian"); he lets her give what is hers to give
+PERSONALITY TEST: PASS — playful ("round me is still past me"; smiles back at the fairy; "Then tonight I'll open the last eighteen, so that your master finds all fifty-four of your Profound Entrances open"); possessive (his finger is rising before he has decided anything, through the wrist that reached for his wife and the throat behind it); bold and intelligent (sees what Yunhai will do once both grandsons are gone, and plans the Clan Master's view of Ling Wugou's first bow); fixed on his own ("You paid for my promise, Qing Lian"); he lets her give what is hers to give
 COST TEST: PASS — Lingxi goes free, but the Clan Master has lost face to her house twice in two days, and both its grandsons leave tomorrow; Qingyue pays with the rest of her month and with years behind closed doors, so Yuan loses his wife to the palace the day he goes to the Villa; Chu Yueli now knows what his hands did to her disciple, before the last eighteen are opened; Yuan's finger, a breath from a Sect throat, would have charged his house with a war; Kuangyun's grudge falls on Che, who is outside the clan with no one

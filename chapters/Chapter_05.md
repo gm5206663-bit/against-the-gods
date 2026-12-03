@@ -48,13 +48,13 @@ On the other side of the courtyard, in a room smaller than his brother's, Xiao C
 
 A faint green light glowed in the centre of his palm.
 
-It was the Sky Poison Pearl. On the Azure Cloud Continent he had overdrawn it far past its limit and damaged its very source, and what remained could only detoxify, refine, fuse and store. His Profound Vein had been damaged by someone when he was a newborn, not born crippled as the whole clan believed, and to rebuild it he needed three things not one of which could be found in a small place like Floating Cloud City. He closed his hand, and the green light went out.
+It was the Sky Poison Pearl. On the Azure Cloud Continent he had overdrawn it far past its limit and damaged its very source, and what remained could only detoxify, refine, fuse and store. His profound veins had been damaged by someone when he was a newborn, not born crippled as the whole clan believed, and to rebuild it he needed three things not one of which could be found in a small place like Floating Cloud City. He closed his hand, and the green light went out.
 
 Across the courtyard, the cold had been building for hours, and he had felt it through the wall: a winter that had no right to exist in this season, and wrapped inside it a heat like a banked forge. Ice and fire, both strong, had collided hard enough to hurt whoever held them, and then begun to circulate together without either destroying the other, a thing he had never heard of in both his lives.
 
 "Brother," Che murmured to the dark, "just what did you marry?"
 
-The Sky Poison Pearl answered him.
+Just then, the Sky Poison Pearl reacted.
 
 A throb ran through his left palm, and the pattern in it lit, went dark, and lit again; six times it flashed in quick succession, and then it went on flashing, faint and fast.
 
@@ -176,7 +176,7 @@ He put his arm around her. She trembled once, then her arms went around him and 
 
 At dawn, Yuan followed the footprints.
 
-He went out barefoot with the red wedding overrobe over his shoulders, and the frost bit at his soles, but by the twentieth step it bit less, for his body had spent the whole night adapting to her cold, and it did not stop at the door.
+He went out barefoot with the red wedding overrobe over his shoulders, and the frost bit at his soles, but by the twentieth step it bit less, for his body had spent the whole night adapting to her cold, and it was still adapting now.
 
 The prints ran along the wall toward Che's door and stopped three paces short of it, where Uncle Hong sat on a stool in front of the door, chin on his chest, frost in his grey hair. *So that's why they turned back!*
 
@@ -188,7 +188,7 @@ The old man jerked awake with a start, and Profound energy surged into his right
 
 Yuan pushed the door open, and his heart sank, for Che's bed had not been slept in, the back window stood open, and on the sill was a smear of dried blood from a scraped hand.
 
-The cold went straight into his chest. *Yesterday he fell at breakfast with black lips, and last night someone came to his door!*
+Fear went straight into his chest. *Yesterday he fell at breakfast with black lips, and last night someone came to his door!*
 
 He went through the window and over the back wall in a single leap, and followed a trail of bent grass at a run down toward the foot of the mountain, until halfway there, he suddenly stopped.
 
@@ -258,7 +258,7 @@ The colour drained out of Xiao Yang's face all at once, and his right foot slid 
 
 Yuan let his Profound Strength out.
 
-Without raising a hand, he released the aura of the fourth level of the True Profound Realm that he had kept folded inside him, and it rolled out through the doorway like a falling wall. Beneath it came something older, something that belonged to no realm at all: the heat of the blood in his veins, the same weight that had made a raging zhengtu drop its horns to the stones yesterday.
+Without raising a hand, he released the aura of the fourth level of the True Profound Realm that he had kept folded inside him, and it rolled out through the doorway like a falling wall. Beneath it came the dragon might of his Scarlet Flame bloodline, which belonged to no cultivation realm at all, the same pressure that had made a raging zhengtu drop its horns to the stones yesterday.
 
 *Putong!*
 
@@ -288,7 +288,7 @@ The words were out before he understood them, but nobody in the yard had said *k
 
 *So it was you.*
 
-The fury that rose in him then was white and very quiet. Lingxi had carried that bowl across the courtyard with her own hands, and Che had drunk it in front of her and come within a breath of dying in his own bed, while this man stood in a stable being seen. His fist clenched again, and the frost scars in his forearms split open, so that two lines of blood ran down to his fingers, and he did not notice them.
+Yuan was so furious that for a moment he could not speak. Lingxi had carried that bowl across the courtyard with her own hands, and Che had drunk it in front of her and come within a breath of dying in his own bed, while this man had stood in the stable making sure that everyone saw him there. His fist clenched again, and the frost scars in his forearms split open, so that two lines of blood ran down to his fingers, and he did not notice them.
 
 *Killing him here would be easy, too easy, and a dog doesn't buy its own poison.*
 
@@ -298,7 +298,7 @@ He stood up, set his heel on Xiao Yang's left foot, the foot that had stood in t
 
 Xiao Yang's scream went up over the stables like a slaughtered pig's as he rolled sideways in the mud, clutching his ankle, and the boot under Yuan's heel had gone flat in a way no boot with a foot inside it should.
 
-"I told you I would thank you in person," Yuan said, "and I told you what the next visit would cost. I always keep my word to the whole court."
+"I told you I would thank you in person," Yuan said, "and I am thanking you now, in front of the whole court. I always keep my word."
 
 He drew his aura back in all at once. In the stable, the horses let out a single long shuddering breath together, and the servants began to breathe again.
 

@@ -16,9 +16,12 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Profound Breath | Profound Energy | not a canon term (W-99) |
 | Nascent Realm | Nascent Profound Realm | canon always gives the full realm name (W-99) |
 | Four Great Sects | four great sects | Chapter 04 and Chapter 06 wrote it two ways; lower case, as Chapter 04 and Chapter 06's first use (W-99) |
-| Space affinity | his sense of where the people around him stand | an OC-file term (OC.md, NATURAL_TALENTS); Yuan does not know its name on the page, and Chapters 03–09 never used it (W-99) |
+| Space affinity | his sense of where the people around him stand | an OC-file term (OC.md, NATURAL_TALENTS); Yuan does not know its name on the page, and Chapters 03–09 never used the name (W-99; Chapter 04's "the Space in his body" was found and removed in W-100) |
 | Space sense | his sense of where the people around him stand | as above (W-99) |
+| Space in his body | his sense of where the people around him stand | Chapter 04 still said "the Space in his body had never once been wrong" after W-99; found by reading, not by the gate (W-100) |
 | Adaptation Talent | (results only, never the name) | S-01: no one knows it by name, Yuan included |
+
+**Number words (W-100 ruling):** compound numbers are hyphenated by English rule ("fifty-four", "thirty-three", "twenty-one"). Canon's translation writes "Fifty Four Profound Entrances" without a hyphen; that is a typesetting habit of the translation, not a different name, so it is not a Variant. A count must name what it counts on the page ("all fifty-four of his Profound Entrances"), never a bare "all fifty-four" (W-99).
 
 ## Held (not on the page before the chapter named)
 
@@ -133,6 +136,8 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Ice-attribute Profound Art | ability | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 04 | …heart jumping violently. Nobody in Floating Cloud City cultivated an Ice-attribute Profound Art, so ever since he was seven, when her hands first calmed th… |
 | Palace Master | address/title | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 04 | …rriage, yet I am the first disciple in several hundred years that the Palace Master has allowed to marry, because she would rather allow it tha… |
 | Profound Entrances | person | canon Ch.37; early: common knowledge among profound practitioners (canon Ch.38) and Yuan's own fifty-four (O047); the legend's name for all fifty-four open is Held | Chapter 04 | …e bed turned to beads of water. *Weng——* Inside him, all fifty-four Profound Entrances rang at once, and because each opened entrance was also a s… |
+| Profound Entrance | person | canon Ch.37 (singular of Profound Entrances); early: as Profound Entrances | Chapter 04 | …In a Sword Heart Body every opened Profound Entrance was also a sheath for Sword Qi… (W-100) |
+| Sword Tribulation | ability | AU: the OC and his world (foundation/OC.md, TECHNIQUES, O-rows); singular of Sword Tribulations | Chapter 06 | …because I felt each of them open under a Sword Tribulation… (W-100) |
 | Seventh Uncle Liu | address/title | canon Ch.8 | Chapter 04 | …, and Yuan went from table to table with Old Hong carrying the jug. "Seventh Uncle Liu, please drink." The old hunter drained the cup and gripped… |
 | Xiao Li | person | canon Ch.1 | Chapter 04 | …phew. If only he could see you today!" "First Elder, please drink." Xiao Li drank without looking at him and set the cup down so hard t… |
 | Profound Vein | person | canon Ch.1 | Chapter 05 | …e, and what remained could only detoxify, refine, fuse and store. His Profound Vein had been damaged by someone when he was a newborn, not born… |
@@ -203,6 +208,6 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Sky Profound | realm/energy | canon Ch.1 | Chapter 10 | …r's width, and Yuan felt the last channel settle into its new path. *Sky Profound Realm…!* He drew in a breath. *So this is what a Sky Profou… |
 | Southern Courtyard | place | canon Ch.34 | Chapter 10 | …dried herbs, and waited until the flames caught. Then he went to the Southern Courtyard, where the Clan Master and the Elders kept their rooms and… |
 | Star Concealing Grasses | object | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 10 | …blade of dark green grass appeared on his palm. It was one of the two Star Concealing Grasses he had found on the rear mountain. A dark green glow wrappe… |
-| Sword Tribulations | ability | AU: the OC and his world (foundation/OC.md, TECHNIQUES, O-rows) | Chapter 10 | …before. All fifty-four of Yuan's own entrances had been opened by his Sword Tribulations, but he had never heard of anyone opening all fifty-four in… |
+| Sword Tribulations | ability | AU: the OC and his world (foundation/OC.md, TECHNIQUES, O-rows) | Chapter 06 | …know where every one of my fifty-four Profound Entrances is, because I felt each of them open under a Sword Tribulation… (Chapter 06 names it; Chapter 03 gives "his Third Sword Tribulation") |
 | Xiao He | person | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 10 | …rvants passed him with a lantern. "The Clan Master sent Xiao Shan and Xiao He to watch the Fifth Elder's gate all night," one of them sai… |
 | Xiao Shan | person | AU / this story's wording (not in canon Ch.1–38 text) | Chapter 10 | …er gate two servants passed him with a lantern. "The Clan Master sent Xiao Shan and Xiao He to watch the Fifth Elder's gate all night," one… |

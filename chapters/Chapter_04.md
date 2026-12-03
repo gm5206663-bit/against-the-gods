@@ -113,13 +113,13 @@ A wisp of white mist drifted in through the gap in the shutters, gathered in the
 
 Xia Qingyue raised her eyes. "I want the month because it's mine."
 
-"I watched the hall from the roof," said Chu Yueli, "and felt the heat of his body through the roof tiles, and then he made the Second Elder his enemy in front of the whole clan, smiling." Something moved in her eyes. "That is no ordinary boy, Qingyue, and in a month he goes to Heavenly Sword Villa. Of all the men in this empire, you chose that one."
+"I watched the hall from the roof," said Chu Yueli, "and felt the heat of his body through the roof tiles, and then he made the Second Elder his enemy in front of the whole clan, smiling." A complicated look passed through her eyes. "That is no ordinary boy, Qingyue, and in a month he goes to Heavenly Sword Villa. Of all the men in this empire, you chose that one."
 
 "I didn't choose him from among the men of the empire, Master. I chose him."
 
 "I know; I have heard you say it for four years." Something close to a smile crossed the cold face and was gone. "Talent like yours is the only reason the Palace Master allowed this, so do not make her regret it. I will come for you when the month is over, and until then I will not go far."
 
-"Yes, Master." Xia Qingyue hesitated. "Master, could ice and fire ever cultivate together, in one cycle?"
+"Yes, Master." Xia Qingyue hesitated. "Master, could ice and fire ever be cultivated together, in one circulation?"
 
 Chu Yueli shook her head without hesitation.
 
@@ -275,13 +275,13 @@ When he lifted his head, there was a small red mark on her snow-white skin, and 
 
 *Mine. Let the whole clan see it.*
 
-He did not lift his face away at once. He stayed with it pressed in the curve of her neck and breathed her in, slowly, the clean cold scent of her skin under the wedding perfume, as if he meant to learn it by heart tonight… and she, who had stiffened at the bite, went still in a different way and let him.
+He did not lift his face away at once. He stayed with it pressed in the curve of her neck and breathed her in, slowly, the clean cold scent of her skin under the wedding perfume, as if he meant to learn it by heart tonight… and she, who had stiffened at the bite, slowly relaxed and let him.
 
 "Yuan." Her voice was low. "Everyone will see that."
 
 "That is exactly what I want." He brushed the mark with his thumb. "Xiao Yulong looked at you all day, so tomorrow he can look at that."
 
-Her cold palm pressed flat against his chest, and the cold in it said what her lips did not… *not yet*.
+Her cold palm pressed flat against his chest, and he understood without being told that she meant *not yet*.
 
 "We wait," Yuan said, his voice shaking as he kept hold of her, "but I'm going to complain about it every single night, and you'll have to listen."
 
@@ -293,7 +293,7 @@ She waved one hand, a gust of cold air crossed the room, and both red candles we
 
 In the dark they sat down on the bed facing each other, cross-legged, still in their wedding robes, so close their knees touched.
 
-"Grandfather's old books have a few lines on paired circulation," Yuan said quietly, "two people, one cycle of Profound Energy, and every one of them says the two energies must share an attribute. Ice with fire… they say it kills."
+"Grandfather's old books have a few lines on paired circulation," Yuan said quietly, "two people circulating one flow of Profound Energy between them, and every one of them says the two energies must share an attribute. Ice with fire… they say it kills."
 
 "So does my master," Xia Qingyue said.
 
@@ -311,7 +311,7 @@ A pale blue glow lit up at her palms, and ice-cold Profound Energy entered him t
 
 Yuan's Scarlet Flame bloodline exploded.
 
-It had held back at the sedan because he had forced it to, but now the cold was inside, deep in his arms and heading for his heart, and the dragon blood did not ask his permission. Burning Profound Energy roared out of his dantian and smashed into her current head-on.
+It had held back at the sedan because he had forced it to, but now the cold was inside, deep in his arms and heading for his heart, and the dragon blood did not ask his permission. Burning Profound Energy roared out of his dantian and smashed head-on into her Frozen Cloud Profound Energy.
 
 *Chi——!*
 
@@ -329,13 +329,13 @@ Yuan clenched his teeth until his jaw ached. *Then I won't break it, and I won't
 
 He could not order a dragon's blood to stop, so he did the only thing left: he stopped feeding it, pulling his own Profound Energy back from his arms, thread by thread, and leaving his meridians open, with nothing to defend them.
 
-The ice-cold current rushed into the empty space at once.
+Her ice-cold Profound Energy rushed into his empty meridians at once.
 
 It hurt worse than the fire: frost formed inside the channels of both arms, fine cracks spread through it, and every crack was a line of pain, while blood ran from his nose onto his red robe, and he let it run.
 
-And then… his body began to change.
+Then his body began to change.
 
-It was the same thing that had happened all his life, from the first sword placed in his hand to the Sword Qi that had torn him apart at seven: whatever hurt him, his body adapted to. He felt the cold current's temperature, speed and weight, and how it moved, tightly bound, always seeking the narrowest path, and his meridians stopped fighting it and began to give way in the right places, until the frost stopped cracking. Before long the cold no longer tore through his channels but flowed through them, and he could draw it in, refine it and pass it on.
+It was the same thing that had happened all his life, from the first sword placed in his hand to the Sword Qi that had torn him apart at seven: whatever hurt him, his body adapted to. He felt her cold Profound Energy's temperature, speed and weight, and how it moved, tightly bound, always seeking the narrowest path, and his meridians stopped fighting it and began to give way in the right places, until the frost stopped cracking. Before long the cold no longer tore through his channels but flowed through them, and he could draw it in, refine it and pass it on.
 
 Only then did he let a single thread of Scarlet Flame Profound Energy go back into her palms.
 
@@ -343,7 +343,7 @@ A faint crimson glow lit up beside her blue, and her meridians tensed hard when 
 
 Cold came to him, and heat went to her.
 
-The first full cycle took nearly an hour and hurt from start to finish, and the second took less. By the fifth, neither energy was attacking the other any more; ice stayed ice and fire stayed fire, running side by side through two bodies in one great cycle. They were not at peace, for they pressed against each other at every turn, and each of them had to hold their side with every breath.
+The first full circulation took nearly an hour and hurt from start to finish, and the second took less. By the fifth, neither energy was attacking the other any more; ice stayed ice and fire stayed fire, running side by side through two bodies in one great circulation. They were not at peace, for they pressed against each other at every turn, and each of them had to hold their side with every breath.
 
 Frost crept from under the bed, across the floor, under the door and out into the courtyard, but around Yuan's body it stopped short, and the air there wavered with heat. The blue and crimson glows flickered at their palms, and in their light he could see the dried blood on her chin, as she could see his.
 
@@ -357,9 +357,9 @@ Some time after midnight, both of them suddenly lifted their heads at the same m
 
 "At the courtyard gate," said Yuan.
 
-He did not need to hear it, for since childhood he had always known where the people around him stood and how far away, to the pace; the Space in his body had never once been wrong. One person, with footsteps that were light and trying to be lighter and a late-stage Elementary Profound aura suppressed to the limit, came in through the gate, crossed the courtyard toward his window in nine careful steps, and stopped six paces from the wall.
+He did not need to hear it, for since childhood he had always known where the people around him stood and how far away, to the pace, and that sense had never once been wrong. One person, with footsteps that were light and trying to be lighter and a late-stage Elementary Profound aura suppressed to the limit, came in through the gate, crossed the courtyard toward his window in nine careful steps, and stopped six paces from the wall.
 
-Fury surged through Yuan, the fire in his arms flared with it, and the whole cycle lurched. Xia Qingyue gasped as the heat slammed into her meridians.
+Fury surged through Yuan, the fire in his arms flared with it, and the whole circulation lurched. Xia Qingyue gasped as the heat slammed into her meridians.
 
 "Don't," she said through her teeth, without lowering her palms. "Both of us would pay for it for a month."
 
@@ -369,7 +369,7 @@ He followed every footstep without opening his eyes, as they stood in the courty
 
 *Nine steps to the window, a long stop, then to Che's door.* Yuan fixed every one of them in his memory. *I'll know that step anywhere now, so walk past me in daylight, and see what happens.*
 
-Her palms stayed against his, the ice-cold current came again, and he took it in.
+Her palms stayed against his, her ice-cold Profound Energy came into him again, and he took it in.
 
 ## Frost Under the Window
 
@@ -377,13 +377,13 @@ A little before dawn, the bottleneck broke.
 
 *Boom!*
 
-The barrier of the fourth level of the True Profound Realm shattered, and all the Profound Strength he had pressed down since the previous dawn poured through at once; his meridians filled, widened under the pressure and filled again, and his dantian swelled and settled into a new, deeper shape. The Scarlet Flame bloodline in his blood surged in answer, and her ice-cold current ran right beside it, steady, and did not retreat.
+The barrier of the fourth level of the True Profound Realm shattered, and all the Profound Strength he had pressed down since the previous dawn poured through at once; his meridians filled, widened under the pressure and filled again, and his dantian swelled and settled into a new, deeper shape. The Scarlet Flame bloodline in his blood surged in answer, and her ice-cold Profound Energy ran right beside it, steady, and did not retreat.
 
 A wave of heat burst out from his body, and for an instant the frost nearest the bed turned to beads of water.
 
 *Weng——*
 
-Inside him, all fifty-four Profound Entrances rang at once, and because each opened entrance was also a sword sheath, all fifty-four sang one clear sword note that only he could hear, while on the wall above the table, Hengliu hung silent in its scabbard.
+Inside him, all fifty-four of his Profound Entrances resonated at once. In a Sword Heart Body every opened Profound Entrance was also a sheath for Sword Qi, and together the fifty-four of them gave out one clear sound, like a sword ringing, that only he could hear, while on the wall above the table, Hengliu hung silent in its scabbard.
 
 *The fourth level of the True Profound Realm!*
 
@@ -435,7 +435,7 @@ Beyond the gate the frost ended, but the prints went on, for one soaked boot had
 
 Yuan's eyes narrowed, and a red-gold light flickered in their depths, and then, slowly, he smiled.
 
-"Thank you, Qing Lian," he said to the frost.
+"Thank you, Qing Lian," he said, for her frost had kept every one of the intruder's steps.
 
 ## Footer
 ### State

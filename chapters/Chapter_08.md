@@ -29,7 +29,7 @@ Yuan knew it before he opened his eyes, because her fingers lay against his ches
 
 After a pause she said, "…Yes."
 
-"Fourteen more last night, and eighteen tonight." His voice was hoarse with too little sleep, and pleased with itself. "Then the cold has nowhere left to live…"
+"Fourteen more entrances opened last night, and the last eighteen tonight." His voice was hoarse with too little sleep, and pleased with itself. "Then the Frozen Cloud cold will have nowhere left to gather…"
 
 She opened her eyes and looked at him, very close, for a long moment. Whatever she meant to say, a knock at the door interrupted it.
 
@@ -67,7 +67,7 @@ The great courtyard was full from wall to wall: the Elders on the steps, the you
 
 A hundred heads turned, and a cousin in the second row whispered something that made the boy beside him snort.
 
-Xiao Lie, walking ahead of them with Lingxi and Che, glanced back once at his grandson's face, and his own heavy face cracked, for the first time that morning, into something like his old grin. "Young people," he said, loud enough for the second row. "Control yourself a little, Yuan'er, since you'll need your strength today."
+Xiao Lie, walking ahead of them with Lingxi and Che, glanced back once at his grandson's face, and for the first time that morning, his heavy face broke into his old grin. "Young people," he said, loud enough for the second row. "Control yourself a little, Yuan'er, since you'll need your strength today."
 
 The second row choked, and Yuan laughed out loud, and then something sharp dug into his palm: Qingyue's fingernail, pressed in hard. She was looking straight ahead with her face as cold as ever, and the tips of her ears had turned pink.
 
@@ -83,11 +83,11 @@ Che stopped and turned with a harmless smile. "Brother Chengzhi, were you speaki
 
 "Ah, then it wasn't me," Che said, nodding with great relief. "Big Brother, let's go, because when a toad hears it might be carried up to heaven today, it croaks at everything that walks past its well."
 
-Chengzhi's face went dark… and then his eyes slid past Che to Qingyue, and stayed, and something hungry and envious moved in them that he tried too late to put away.
+Chengzhi's face went dark… and then his eyes slid past Che to Qingyue, and stayed, and lust and envy showed in them, which he tried too late to hide.
 
 Yuan stepped half a pace sideways, so that the look landed on his shoulder instead.
 
-"Brother Chengzhi," he said pleasantly. "Everyone says the Sect will pick you today, so keep your eyes on the Sect, which is in front of you." The pleasantness went out of his voice and left something flat and cold in its place. "Yesterday a man looked at my wife a moment too long, and you saw his sleeve."
+"Brother Chengzhi," he said pleasantly. "Everyone says the Sect will pick you today, so keep your eyes on the Sect, which is in front of you." Then his voice turned flat and cold. "Yesterday a man looked at my wife a moment too long, and you saw his sleeve."
 
 Chengzhi's face went from dark to white. Yuan walked on without waiting for an answer.
 
@@ -131,17 +131,17 @@ Xiao Lie made a low, hoarse sound in his throat, and Lingxi's face went white. "
 
 "Lingxi, how could you?" Yunhai's voice shook with sorrow. "Young Master, I beg you, she's only a girl, and she did it for her nephew, born with broken veins, because she heard the Powder could mend them. Look at her innocence and be lenient with her."
 
-Every word of the plea was a nail.
+Every word of the plea sounded like a request for mercy, and every word made her guilt more certain.
 
 "For the trash," the First Elder, Xiao Li, said heavily. "Of course it was for the trash."
 
-"The Fifth Elder's whole house is rotten," said Xiao Bo, the bandage white at his throat, and his eyes went once to Yuan and hated him.
+"The Fifth Elder's whole house is rotten," said Xiao Bo, the bandage white at his throat, and he glanced once at Yuan with open hatred.
 
 Kuangyun leaned forward, and for the first time his eyes opened properly. He looked at Lingxi's white face and her trembling mouth the way a man looks at a dish set down before him. "The clan's rules can't let a thief go free," he said. "I'll take her back to the Sect myself. Our Discipline Hall will judge her properly. Xiao Ba, Xiao Jiu!"
 
 The two eagles stepped off the stairs.
 
-Yuan was already standing in front of Lingxi, and the people nearest him would swear afterward that they never saw him move. He had put himself between her and the stairs as easily as a man steps around a puddle, and he stood with his hands loose at his sides and his head a little on one side, looking at the eagles with mild interest. Hengliu hung on the chamber wall, and his empty hands seemed content without it.
+Yuan was already standing in front of Lingxi, and the people nearest him would swear afterward that they never saw him move. He had put himself between her and the stairs as easily as a man steps around a puddle, and he stood with his hands loose at his sides and his head a little on one side, looking at the eagles with mild interest. Hengliu hung on the chamber wall, and he did not seem to need it.
 
 Through his profound sense Yuan felt their two auras gather and come on, and then the eagles stopped a pace short of him, both together, as if they had walked into glass, and neither looked at Yuan; both looked at the old man in black.
 
@@ -151,7 +151,7 @@ Through his profound sense Yuan felt their two auras gather and come on, and the
 
 Kuangyun's jaw worked, and for a moment the spoiled fool fought the Sect Master's son, until he flung himself back in the high seat. "Fine, Clan Master, judge her, and do it now."
 
-Yuan felt the trap close. The clan's own law: the one place in the world where the Villa had no voice. He looked up the steps and met Xiao Yunhai's eyes, and saw the father's hatred in them find its road at last.
+Yuan felt the trap close. The clan's own law: the one place in the world where the Villa had no voice. He looked up the steps and met Xiao Yunhai's eyes, and saw in them a father's hatred that had at last found a way to take revenge.
 
 Behind him, Lingxi's cold fingers caught his sleeve. Then another hand closed over hers: Che's.
 
@@ -177,7 +177,7 @@ The First Elder took it next, and sniffed, and nodded. "Sweet and fishy, exactly
 
 "Strange," Che said thoughtfully, "because I misspoke just now. The herb that fills that infirmary is Thin Net Grass, and it smells sweet and bitter, clean as tea. I said the wrong word, and two noses agreed with me." He turned his harmless smile on the courtyard. "Can someone explain that to me…?"
 
-The silence was very loud.
+No one in the courtyard said a word.
 
 Before anyone could answer, Che turned to Xiao Jiu. "Senior, you found the box under my aunt's pillow, so tell us: does her bed face east or west, what colour is the pillow, and was it at the head or the foot?"
 
@@ -195,7 +195,7 @@ Xiao Jiu's face stayed as still as carved wood, and so did his mouth.
 
 Xiao Lie saw his grandson's shoulders settle.
 
-He knew that look; he had raised it. Yancheng's boy had stood in front of Lingxi with his hands empty, and now the law Elder was coming down the steps, and in another breath there would be blood on the stones of the great courtyard and a hundred witnesses to say the Fifth Elder's house had drawn it on the clan's own law. And every drop of it would be charged to Xi'er.
+He knew that look; he had seen it on the boy's face since he was small. Yancheng's boy had stood in front of Lingxi with his hands empty, and now the law Elder was coming down the steps, and in another breath there would be blood on the stones of the great courtyard and a hundred witnesses to say the Fifth Elder's house had drawn it on the clan's own law. And every drop of it would be charged to Xi'er.
 
 He put his hand on Yuan's shoulder. Under his palm the young muscle was hard as a drawn bow.
 
@@ -207,7 +207,7 @@ For a long moment the boy stayed where he was. Then, very slowly, he stepped asi
 
 Who *she* was, Xiao Lie had no time to wonder. Xiao Cheng had reached the foot of the steps with his hand out for Lingxi's wrist, and Xiao Lie let his aura go.
 
-All of it, the peak of the tenth level of Spirit Profound, five years held: the same weight that had stopped the Clan Master's palm at the gate. Xiao Cheng staggered back three steps as if a wall had moved into him, and sat down hard on the bottom stair.
+He let out all of it, the peak of the tenth level of the Spirit Profound Realm, which he had held back for five years: the same weight that had stopped the Clan Master's palm at the gate. Xiao Cheng staggered back three steps as if a wall had moved into him, and sat down hard on the bottom stair.
 
 "Xiao Lie, do you mean to rebel?" the First Elder bellowed.
 
@@ -225,9 +225,9 @@ The voice was mild and courteous, and it came from beside the high seat. Xiao Yu
 
 "Then swear one more thing for us, Fifth Elder." His eyes were bright. "Swear on your son Xiao Ying's name that Xiao Che has your blood in his veins."
 
-Xiao Lie heard the twig snap.
+Xiao Lie remembered the twig snapping.
 
-Two days ago, at Ying'er's grave, a twig had snapped in the grass behind him, and he had turned his aura on a swollen face and listened to a smooth lie about fetching a sword. He had searched that face, and let it go. *He isn't your real child, Ying'er.* He had said it to the stone because there was no one alive he could say it to. And now this courteous cripple had carried it into the great courtyard with the whole clan and the Xiao Sect and the city's heads watching, and laid it down at his feet.
+Two days ago, at Ying'er's grave, a twig had snapped in the grass behind him, and he had turned his aura on a swollen face and listened to a smooth lie about a message for a grandfather's grave. He had searched that face, and let it go. *He isn't your real child, Ying'er.* He had said it to the stone because there was no one alive he could say it to. And now this courteous cripple had carried it into the great courtyard with the whole clan and the Xiao Sect and the city's heads watching, and laid it down at his feet.
 
 "Yulong," Xiao Yunhai said, without much conviction. "This is a matter of blood. Be careful what you say."
 
@@ -235,7 +235,7 @@ Two days ago, at Ying'er's grave, a twig had snapped in the grass behind him, an
 
 He could swear to many things. This one would be a lie, and in fifty-five years he had told none.
 
-He thought of Ying'er laughing in this courtyard at twenty with a brother-in-arms beside him, a stranger who had pulled him out of a profound beast's jaws. He thought of the night the two of them had come to the gate, the man and his wife, bloodied, hunted, with a child two months old wrapped in their blanket, and of Ying'er's face as he made his choice. He thought of a son who had gone away in a stranger's blanket and a stranger's son who had stayed in his.
+He thought of Ying'er laughing in this courtyard at twenty with a brother-in-arms beside him, a stranger who had pulled him out of a profound beast's jaws. He thought of the night the two of them had come to the gate, the man and his wife, bloodied, hunted, with a child two months old wrapped in their blanket, and of Ying'er's face as he made his choice. He thought of how Ying'er's own son had been sent away wrapped in the strangers' blanket, while the strangers' son stayed behind, wrapped in Ying'er's.
 
 He looked at Che.
 
@@ -245,7 +245,7 @@ The boy stood in the open space below the steps, where he had stood to ask his q
 
 "Grandpa," Che said, "is it true?"
 
-Xiao Lie's mouth moved, and nothing came. The silence went on, and on, until the silence itself was the answer, and every person in the courtyard heard it.
+Xiao Lie's mouth moved, but no words came out. The silence went on and on, until the silence itself was the answer, and every person in the courtyard heard it.
 
 "It's true," Xiao Lie said at last, in a voice that had gone old. "Che'er, I'm sorry."
 
@@ -265,7 +265,7 @@ Xiao Lie stood in the storm with his aura gone slack around him and heard none o
 
 *Not Xiao Ying's son.*
 
-The words reached Yuan and for one heartbeat meant less than the wind. Then he looked at Che standing alone below the steps, white-faced, with the whole clan shouting at him, and it came to him that the boy in front of him was exactly the boy he had always been. Che had been his brother when they were four and fighting over the last fried dough stick, and his brother on the wedding morning, lying grey on the bed with poison in his blood, and blood of the other kind had never once entered into it.
+For one heartbeat the words meant nothing to Yuan. Then he looked at Che standing alone below the steps, white-faced, with the whole clan shouting at him, and it came to him that the boy in front of him was exactly the boy he had always been. Che had been his brother when they were four and fighting over the last fried dough stick, and his brother on the wedding morning, lying grey on the bed with poison in his blood, and whose blood ran in Che's veins had never once mattered.
 
 Yuan's own blood was Jiang, and the whole city knew it.
 
@@ -283,7 +283,7 @@ A hand caught his sleeve.
 
 "Big Brother." Che kept his voice low. "Leave it. Every word you say for me today, they'll take out of Little Aunt." His grip tightened. "They want you to, so look at Yulong's face."
 
-Yuan looked at Yulong. Yulong was watching him with bright, hungry eyes, waiting for the fire he had laid to catch. Yuan stood very still, and gave it nothing.
+Yuan looked at Yulong. Yulong was watching him with bright, eager eyes, waiting for Yuan to lose his temper and attack the Clan Master in front of the Xiao Sect. Yuan stood very still, and did not give him the chance.
 
 Che let go of his sleeve and turned to the steps. "Clan Master, you needn't trouble to pronounce it. I'll walk out on my own feet."
 
@@ -309,11 +309,11 @@ Yuan looked at him. The words came out of him slowly, and each one cost him.
 
 "I leave tomorrow, Che…"
 
-He saw Che take it. The Villa's elder, the road north, all of it: the brother who had always been there would be gone in a day, and Che took that too without a flinch, the way he had taken everything else that morning.
+He saw Che understand it: the Villa's elder was coming, and the brother who had always been there would be gone in a day. Che accepted that too without flinching, the way he had accepted everything else that morning.
 
 "Then," Che said, "guard them today."
 
-"Today…" Yuan said.
+"Today, I will," Yuan said.
 
 Che nodded, turned his back on the high seat, and walked toward the gate with his hands empty and his head up, while a hundred people of the Xiao Clan watched him go and not one of them said his name.
 

@@ -4,6 +4,24 @@
 
 ---
 
+## 78th pass · W-100 · 2026-12-03 · Chapters 01–09 read line by line, not by the gates
+
+The author: "Continue Correct all back chapter's." I read it as: bring every earlier chapter to the W-98 and W-99 standard by reading each line, not by trusting the gates, because the gates were already green.
+
+**Read:** every prose line of Chapters 01–09 (about 44,000 words), against WRITING §8.2 (who, what and why on the page; no personification, aphorism, fragment beat or image ending) and §8.3 (given to the reader, canon's order, the POV can know it, one canon name).
+
+**Found and fixed (about 150 lines; 10 and 6 in the accepted Chapters 01–02 under `REVISION_2026-12-03_CH01-02_W100_CLARITY.md`):**
+- **Personification and abstract metaphor:** "the sky had not yet made up its mind to be morning" (01), "the warmth curdled" (02), "The candles told me" and "there is no city in this room" (03), "the cold in it said what her lips did not" (04), "The fury that rose in him then was white and very quiet" (05), "There was a sword standing there… standing straight was all it knew" and "her body opened before him like a map drawn in frost" (06), "the cold… found them already warm" and the hour-of-the-tiger paragraph (07), "Every word of the plea was a nail" and "meant less than the wind" (08), "the gap had no bottom", "saw the arithmetic in it" and the image ending (07, 09).
+- **Aphorism and riddle:** "a living one is a handle" (02), "a shut thing that is asked opens more willingly" and "For someone who knew how to ask them" (06), "She had owed him one look; this was it" and "That doesn't make him a name" (09).
+- **Terms the gate missed:** "the Space in his body" (04), an OC-file word that W-99 had removed from Chapter 10 only; it is now a Variant. "Before the ravine" (03) and "under the stone shelf" (06), two references to a scene the reader has never been given. "The Frozen Cloud heart" (03), used before the rule it names. "current" as a noun for Profound Energy (04, 06, 07) and "one cycle" against Chapter 04's paired circulation. "Profound Vein" (05) for canon's profound veins. "Frozen Cloud's Seven Fairies" (09) for canon's Frozen Cloud Seven Fairies. "Sword Heart Body", "Sword Souls", "Five Returning Forms" and the Heaven-Startling Bell are now each said for what they are at first use (03, 06).
+- **Bare counts:** "the thirty-three", "fourteen more of the thirty-three", "Eighteen were left", "all fifty-four" and "thirty-six open" now name the Profound Entrances they count (04, 06, 07, 08, 09).
+- **A contradiction found by reading:** Chapter 08 had Xiao Lie remember "a smooth lie about fetching a sword" at the grave; Chapter 07's lie is a message for Yulong's grandfather's grave. Corrected.
+- **Footers:** Chapter 02's two quotes of the old aphorism and Chapter 07's "Space sense" now say what the page says.
+
+**TERMS.md:** the Variant "Space in his body"; Ledger rows "Profound Entrance" and "Sword Tribulation" (singular), and "Sword Tribulations" first in Chapter 06; and the number-word ruling: compound numbers are hyphenated by English rule ("fifty-four"), because canon's unhyphenated "Fifty Four" is a typesetting habit of the translation, not a different name. A count names what it counts.
+
+**Not changed:** beats, scenes, panels, canon facts and footer states. Short action beats such as "He grinned." stay, because canon uses them; CLARITY now reads 0.5–1.6 per 1000.
+
 ## 77th pass · W-99 · 2026-12-03 · Terms the page had not earned: audited, fixed, gated
 
 The author: "you never use term Heavenly God's Spiritual Veins and now i knowing this type of mistakes you do many places, this is serious one, extremely serious, i want you correct every type." He was right. My W-98 rewrite of Chapter 10 put "These were the Heavenly God's Spiritual Veins" in Yuan's head. No chapter had used it, and canon keeps it for Chu Yueli at Ch.37 (our Chapter 11), as a legend. It came from my planning notes.
