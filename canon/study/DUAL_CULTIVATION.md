@@ -12,9 +12,9 @@ Read 2026-12-01 (W-34). Sources: novel Ch.7, 32, 193, 226, 382, 665, 852, 2061; 
 |---|---|
 | 双修 dual cultivation | cultivation through a pair, usually through union; can be a blessing between lovers or a crime |
 | 元阴 vital (primordial) yin | a virgin woman's one-time essence. Lost to an ordinary man it can stifle her bloodline (Ch.852) |
-| 元阳 primordial yang | a virgin man's one-time essence. Dragon God blood makes it a Virgin Dragon Seed (Ch.193) |
+| 元阳 primordial yang | a virgin man's one-time essence. Dragon God blood makes it a Virgin Dragon Seed, single in a life (Ch.192) |
 | 鼎炉 cauldron, incubator | a person used as a cultivation vessel. The word carries the novel's judgement: taking someone as a cauldron is predation |
-| 阴阳 yin and yang | "a virgin male and a virgin maiden… your Yin and Yang are extremely compatible" (Ch.193); the Exquisite World forms "during the intercourse of Yin and Yang" (Ch.226) |
+| 阴阳 yin and yang | "a virgin male and a virgin maiden… your Yin and Yang are extremely compatible" (Ch.192); the Exquisite World forms "during the intercourse of Yin and Yang" (Ch.226) |
 
 ## 2 · Every case the novel shows (CANON)
 

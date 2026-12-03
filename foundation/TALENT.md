@@ -31,7 +31,7 @@ The Adaptation Talent acts on them in four ways:
 | **Strengthens** | Raises a natural talent above its inborn level, and keeps raising it | Sword Intent is already strong at sixteen; his entrances stayed stable as they opened |
 | **Harmonizes** | Makes his natural talents work as one | The constitution's Sword Qi and the bloodline's Fire live in one body without harming it |
 | **Creates** | Turns repeated genuine experience into a new natural talent: practice → skill → instinct → natural talent → growing talent | Opening Qingyue's entrances can become a talent for treating Profound Veins (`NATURAL_TALENTS.md` §3) |
-| **Fuses** | Joins a bloodline, energy or inheritance he acquires with what he already has, making something new (O032) | **Author's future (W-47, O041):** after the Phoenix God and Dragon God trials it joins what he takes from them with his Scarlet Flame True Dragon blood into a Dragon-Phoenix God bloodline (`canon/study/TRIALS.md`) |
+| **Fuses** | Joins a bloodline, energy or inheritance he acquires with what he already has, making something new (O032) | **Author's future (W-47, O041):** after the Phoenix God and Dragon God trials it joins what he takes from them with his Scarlet Flame True Dragon blood into a Dragon-Phoenix God bloodline. Design (O042, W-108): three Dragon God drops and one phoenix drop joined with his line after both trials; the two fires repel before they mix, and the joining costs a long seclusion (`canon/study/TRIALS.md` §6.4) |
 
 ---
 

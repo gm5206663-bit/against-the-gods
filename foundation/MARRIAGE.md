@@ -122,9 +122,9 @@ Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes in h
 
 ## 7 · Later, as adults (not in arc 1)
 
-Conditions: both adults; Qingyue has fully cultivated the Frozen End Divine Arts (CANON Ch.382); they are strong and independent enough to withstand outside pressure. Then:
+Conditions: both adults; Qingyue has fully cultivated the Frozen End Divine Arts (CANON Ch.382, the Grand Asgard Mistress's condition as Yun Che reports it; C026); they are strong and independent enough to withstand outside pressure. Then:
 
-- his Virgin Seed gives her genuine Scarlet Flame True Dragon inheritance, which changes her foundation without erasing her own body;
+- his Virgin Seed gives her genuine Scarlet Flame True Dragon inheritance, which changes her foundation without erasing her own body. He has one Seed in his life (Ch.192); if his Dragon-Phoenix God fusion comes before the exchange, the Seed carries the joined line and she receives a share of it (WORKING, `canon/study/TRIALS.md` §6.5);
 - her vital Yin forms an Exquisite World in his dantian (CANON Ch.226 precedent) and carries the Frozen Cloud inheritance associated with it.
 
 What that inheritance makes of his bloodline, and of hers, is open (O032).

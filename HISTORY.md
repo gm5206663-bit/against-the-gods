@@ -4,6 +4,34 @@
 
 ---
 
+## 86th pass · W-108 · 2026-12-03 · The trials read in full, and Yuan's design finished
+
+The author: "continue your research and check everything like plan of Yuan in dragon and phonixe God trials, dragon phonix God bloodline and others many things, check and understand everything".
+
+**Read:** the canon text of Ch.51–125, 157–204, 286, 315–317, 382, 450–451, 457–458, 557, 852, 1192, 1223 and 1256 saved privately (wuxiaworld.eu; its numbers run three to five ahead of canon's, so every file is named from its chapter title). Read in full: the Phoenix arc Ch.101–125, the Wasteland and the Dragon God's Trial Ch.165–199, Ch.315–316, 450, 457. Every anchor in TRIALS, DRAGONS, DUAL_CULTIVATION and facts C025, C026, C028, C035, C036, O042 checked on the page.
+
+**Mistakes found and fixed (all in records; no chapter touched):**
+1. O042 and TRIALS §5 planned "two grounds, so two possible trials". The Divine Phoenix spirit dies in the year Feng Xue'er turns thirteen, about the time of Yun Che's pass, and its ground was closed to outsiders (Ch.457, Ch.107). Yuan has one phoenix ground: the Blue Wind one.
+2. The design never said what a phoenix pass gives. A normal pass gives one drop, the most a normal person's veins can hold; Yun Che's three were an exception for the Treasure, the Evil God's power and his perfect third stage (Ch.112).
+3. TRIALS did not record that only one person enters the phoenix ground each month (Ch.114) or that the seal opens only with phoenix blood (Ch.107–108).
+4. TRIALS quoted the third stage's hint as its rule. Ch.112: the hint is deliberately false; the pass is refusing to hurt the person one loves.
+5. "129 died" was anchored to Ch.180; the Azure Dragon says it in Ch.179. The second stage's one-year limit (Ch.187), the gate's test of character and "many at once" (Ch.179) were missing.
+6. The Dragon God's residual soul passes away in Ch.316 after giving Yun Che the Marrow and Soul. The design had no closing date; Yuan's window is now Ch.194–316.
+7. C035 said Yun Che went "Nascent 2 → 10"; he went from Nascent 1 (Ch.113, Ch.116).
+8. DRAGONS cited Ch.193 for the Seed quote, "no element", "tyrannical" and "surpass the average True Dragon"; all are Ch.192. It said only a six-drop man has a Seed (canon: one Seed in a life, Ch.192; six drops were the healing method's condition, Ch.191), and gave the blood "great regeneration", which belongs to the Marrow (Ch.316). DUAL_CULTIVATION had the same Ch.193 anchor twice.
+9. TRIALS §4 and DRAGONS §3–§4 said divine bloodlines "normally refuse each other". Ch.1223 says it of the three divine flames (Vermillion Bird, Phoenix, Golden Crow); dragon and phoenix are paired in canon (Ch.852, "Dragon Phoenix Dual Cultivation"). The fusion's cost is now grounded in density, heat and similar flames that repel or mix.
+10. TIMELINE gave the Phoenix arc as Ch.104–119 (it starts at Ch.101) and the Dragon arc as Ch.174–192.
+11. With the larger canon text on disk, the copy guard found a twelve-word run in Chapter 03 (draft) shared with canon ("of the fourth level of the True Profound Realm, and he was"). Rewritten in our own words.
+12. The same text showed eight TERMS rows filed as "not in canon" that canon does use, only later than our chapters (Sword Intent Ch.162, Scarlet Flame Ch.55, Profound Energies Ch.108, Ice-attribute Profound Art Ch.144, Palace Master Ch.168, Second Brother Ch.198, Sword Soul Ch.316, one phrase Ch.72). Each now has its canon source and the reason it may appear early; "Sword Soul" also records that canon's sword soul (the soul inside a sword) is a different thing.
+
+**A false alarm cleared:** my W-108 notes said the Ch.106–110 anchors sat three chapters early. That came from the first, mis-numbered download. On the correctly named text they are right.
+
+**Written:** TRIALS rewritten (§2–§4 canon, §5 constraints, §6 the design, §7 corrections); O042 final; OPEN-19 designed; C025, C026, C028 verified (P-006 shortened); C035, C036 rewritten; B-41; S-15; L65; TALENT and MARRIAGE pointers.
+
+**The design (WORKING, OPEN-18; the author can overrule):** the Dragon God's Trial first, alone, after the tournament and before Ch.316, learned from Yun Che, three drops, no Marrow or Soul; the Blue Wind Phoenix trial second, by Yun Che asking the spirit's leave and Feng Baichuan opening the seal, one drop, a Divine Phoenix Pellet and a month with World Ode stages 5–6, no soul gift; then the Adaptation Talent joins the three lines at a cost. One Seed in his life; if the fusion comes first, it carries the joined line to Qingyue.
+
+**Checked and sound:** Chapter 09 line 171, "the Palace Master" in narration, is canon's title for the Frozen Cloud head (Ch.168); "Milady" is only Chu Yueli's form of address. No fix. C026's condition is on the page in Ch.382; its reason is not, and stays unverified.
+
 ## 85th pass · W-107 · 2026-12-03 · The whole project checked, the Villa first
 
 The author: "check everything completely completely about everything and also about sword sect and it's all things and others". "Sword sect" is his name for Heavenly Sword Villa (W-84); the Xiao Sect's own Sword Sect (Ch.200) is recorded so the two are never confused.

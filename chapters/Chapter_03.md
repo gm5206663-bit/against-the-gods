@@ -221,7 +221,7 @@ Today she had meant to send a little more than usual. Then his bloodline had rea
 
 Yet he had not let go, and had forced his own blood down without the slightest change in his expression.
 
-And beneath that heat she had felt something else: his Profound Strength was surging against the bottleneck of the fourth level of the True Profound Realm, and he was suppressing it by force.
+And beneath that heat she had felt something else: his Profound Strength was surging against the bottleneck of the True Profound Realm's fourth level, and he was holding it down by force.
 
 She knew exactly when he had begun to suppress it. It had been before dawn, at the moment a Xiao servant came galloping to her gate and every lantern along her wall had swung at once without any wind.
 

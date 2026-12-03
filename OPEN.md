@@ -29,9 +29,16 @@ Not a roster: it goes naturally in the story. Fixed: Qingyue first in his heart 
 
 ---
 
-### OPEN-19 · The Phoenix God and Dragon God trials and the Dragon-Phoenix God bloodline (O041, O042) — **DIRECTION DECIDED 2026-12-01 by Sara under the author's delegation (W-47, OPEN-18)**
+### OPEN-19 · The Phoenix God and Dragon God trials and the Dragon-Phoenix God bloodline (O041, O042) — **DESIGNED 2026-12-03 by Sara under the author's delegation (W-47, W-108, OPEN-18)**
 
-The author fixed the future (O041): Yuan takes part in both sets of trials and makes a Dragon-Phoenix God bloodline. Sara's working direction (O042, `canon/study/TRIALS.md` §5), corrected in W-48 after the author pointed out that "once in life" is per person: both trials let more than one challenger pass (Ch.107, Ch.191), so Yuan passes them as his own challenger and takes nothing from Yun Che; only the true one-time gifts (each phoenix spirit's soul and origin energy, the Azure Dragon's extra gifts) are decided by a scene's causes; the Adaptation Talent joins the three lines, at a cost. The full design is written after Ch.111–119, 182–190 and 316 are read, before the arc reaches them. Overrule any part at any time.
+The author fixed the future (O041): Yuan takes part in both trials and makes a Dragon-Phoenix God bloodline. W-48 set the direction after the author pointed out that "once in life" is per person. **W-108 read the whole arcs on the page** (Ch.101–125, 165–199, 315–317, 382, 450–458) and wrote the full design (`canon/study/TRIALS.md` §5–§6, O042):
+
+- **Dragon God's Trial first** (window Ch.194–316, Yuan about 17–19, after the tournament): Yun Che tells him; he enters alone; three drops; no Marrow or Soul.
+- **Phoenix trial second**, at the Blue Wind ground only (the Divine Phoenix spirit is dead, Ch.457): Yun Che asks the spirit's leave and Feng Baichuan opens the seal; one attempt; one drop, a Divine Phoenix Pellet, a month with World Ode stages 5–6; no soul gift (Yun Che's).
+- **Fusion after both**, by the Adaptation Talent, at a cost; one Seed only, which then carries the joined line.
+- Canon's pair (Yun Che and Chu Yuechan), Feng Xue'er and every one-time gift stay as canon has them.
+
+Overrule any part at any time.
 
 ---
 
