@@ -368,7 +368,7 @@ Lingxi stared at him, then at Qingyue's ears, and went crimson all the way down 
 
 A thin, cold voice spoke inside Yuan's head.
 
-*"Restraint, Jiang Yuan."* He had never heard that voice, yet he knew at once whose it was: Chu Yueli, sending it into his ear alone with her Profound Strength from somewhere out of sight. *"She is still a disciple of Frozen Cloud Asgard, and if you mark her where my sect's elders will see, you make her road harder, not yours. Remember it."*
+*"Restraint, Jiang Yuan."* He had never heard that voice, yet he knew at once whose it was: Chu Yueli, sending it into his ear alone with her Profound Strength from somewhere out of sight. *"She is still a disciple of Frozen Cloud Immortal Palace, and if you mark her where my sect's elders will see, you make her road harder, not yours. Remember it."*
 
 On the table before him, the tea in his cup froze solid with a small, sharp crack.
 
@@ -388,7 +388,7 @@ Xiao Yulong stood in the courtyard gate in a pale blue robe, handsome and compos
 
 Xiao Lie's face changed, and he was on his feet immediately.
 
-The Clan Head's son had servants to carry his messages, yet Yulong had come himself, an hour after his dog had been carried past his door screaming, and his eyes went around the table, over Che, Lingxi and Yuan… and stopped on Qingyue's neck.
+The Clan Master's son had servants to carry his messages, yet Yulong had come himself, an hour after his dog had been carried past his door screaming, and his eyes went around the table, over Che, Lingxi and Yuan… and stopped on Qingyue's neck.
 
 His smile did not move; only the knuckles of the hand at his side went white.
 

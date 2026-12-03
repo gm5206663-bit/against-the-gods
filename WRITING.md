@@ -179,6 +179,20 @@ The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she
 
 `tools/lint_prose.py` **CLARITY** now counts narration fragments of one or two words (speech tags excepted) and bare-address lines per 1000 words: FAIL on a draft over 2.0 (canon Ch.4–36 runs 0–2.9, median ~0.9 by the same count), WARN on an accepted chapter, with every hit listed. The metric cannot see an unnamed "she" inside a long line, so rule 1 and rule 3 are also part of every cold read: for each line of dialogue, ask *who*, *what* and *why* and check that the page answers.
 
+### 8.3 · Every term is earned on the page (USER, W-99, "extremely serious")
+
+The author: "you never use term Heavenly God's Spiritual Veins and now i knowing this type of mistakes you do many places, this is serious one, extremely serious, i want you correct every type." In my Chapter 10 rewrite I had Yuan think "These were the Heavenly God's Spiritual Veins." No earlier chapter had used the term. In canon it is a legend that Chu Yueli speaks for the first time at Ch.37, when she examines her disciple, which is our Chapter 11. I had taken it from my own planning notes (MARRIAGE, STATUS), where it sat as a label, and put it in a character's head a chapter early. The audit found the same family of mistakes across Chapters 01–10.
+
+**The four tests for any name, term, title or fact on the page:**
+1. **Given to the reader.** At its first use the page shows what it is (Herb Refinement is shown, then named; "Sword Souls" are three points of light the Elders see). A term that exists only in my notes never reaches the page: no "Space affinity" (the page says he knows where the people around him stand), no "paired cycle" when Chapter 04 called it "paired circulation", no "the thirty-six" or "all fifty-four" without "Profound Entrances" near it.
+2. **Revealed in order.** If canon reveals a term or fact at a later chapter than the one I am writing, it waits for that chapter, unless an O/D/S row moves it earlier for a reason shown on the page (Qingyue names her master on the wedding night because she tells her husband her sect, S-07). Canon's big reveals belong to the person who reveals them in canon.
+3. **Known by the point of view.** Narration in a character's scene uses only what that character knows (KNOWLEDGE S-rows). Yuan cannot narrate the Adaptation Talent by name, or the Sky Poison Pearl.
+4. **One canon name.** The same thing has the same name in every chapter, and that name is canon's: Clan Master (not "Clan Head"), Frozen Cloud Immortal Palace (not "Asgard", which is only a translator's chapter title), Palace Master (not "Palace Mistress"), Nascent Profound Realm (not "Nascent Realm"), Profound Energy (not "Profound Breath").
+
+**Fixed in W-99:** Chapter 10 (the Spiritual Veins line, "Space affinity" twice, "paired cycle", "the last four", "all fifty-four", the section title "Fifty-Four"); Chapter 09 ("the thirty-six", "look at all fifty-four", "Palace Mistress"); Chapter 07 ("Nascent Realm"); Chapter 06 ("Four Great Sects", the section title "The Thirty-Three"); Chapters 04–05 ("Frozen Cloud Asgard", "Palace Mistress", "Profound Breath"); Chapters 01–06 ("Clan Head", six chapters). The planning notes that fed the drift were brought in line, and the held term is marked in MARRIAGE and XIA_QINGYUE.
+
+**Enforced:** `foundation/TERMS.md` (Variants · Held · Ledger of 173 terms, each with its source and first-use sentence) and `tools/term_check.py` (Layer 17: VARIANT, HELD, UNREGISTERED, FIRST, CANON ORDER, POV), red-tested by six selftest mutations. Before drafting, read TERMS Variants and Held; after drafting, every new term gets a Ledger row or leaves the prose.
+
 ## 9 · No forced peace (USER, W-44)
 
 The author: "One thing serious mistake you trying or forceing actually things to peaceful or healthy or balance… one of biggest serious problem." He is right. My default was to smooth every conflict: ice and fire agreeing at once with no cost, Yuan's anger brought down by someone else, insults answered with only a quip, Che's darkness erased, everyone tidily content by the end of a scene.

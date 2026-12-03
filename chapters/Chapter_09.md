@@ -168,7 +168,7 @@ Chu Yueli felt the look her disciple gave her, and the hope in it, and kept her 
 
 Qingyue left the boy's side, came to the foot of the steps, and knelt on the stone.
 
-In four years Chu Yueli had never seen her disciple kneel to anyone but the Palace Mistress.
+In four years Chu Yueli had never seen her disciple kneel to anyone but the Palace Master.
 
 "Master, everything today happened because of me." Qingyue's voice was quiet, which meant it was costing her a great deal. "The young master wanted me, and when he could not have me, that one with the empty sleeve gave him Xiao Lingxi instead. Before Xiao Che walked out, he asked my husband to guard his grandfather and his little aunt, and I was standing beside him and heard it. My husband leaves tomorrow… so I am the one who can still answer for it today." She lifted her head. "Help her. After this I won't ask for the rest of the month. When the Xiao Sect leaves tomorrow, I'll go with you, and I'll stay in the palace and cultivate behind closed doors for as long as you say. I beg you, Master."
 
@@ -306,7 +306,7 @@ Chu Yueli looked out over the plain for a long time. When she spoke again, it wa
 
 For a long moment her master said nothing at all. Then something moved again at the corner of the cold mouth that was not quite a smile.
 
-"Four years," Chu Yueli said, "and still the same answer." She turned from the parapet. "The Villa sends Ling Wugou, the Master's own sword, across half the empire for a boy of sixteen. This morning I wondered why. Now I begin to see it." She weighed that in silence, and Qingyue watched her weigh it: the Sword Intent on a True Profound boy's finger, the bow, the thirty-six, the rivalry of several hundred years. "We'll go north at the same hour as the Villa's elder, and as far as our roads run together, I will watch him. You will say your farewells on the road, where I can see them." She paused. "And tomorrow, before we go, I will look at all fifty-four."
+"Four years," Chu Yueli said, "and still the same answer." She turned from the parapet. "The Villa sends Ling Wugou, the Master's own sword, across half the empire for a boy of sixteen. This morning I wondered why. Now I begin to see it." She weighed that in silence, and Qingyue watched her weigh it: the Sword Intent on a True Profound boy's finger, the bow, the thirty-six open Profound Entrances she had felt in her disciple on the steps, and the rivalry of several hundred years. "We'll go north at the same hour as the Villa's elder, and as far as our roads run together, I will watch him. You will say your farewells on the road, where I can see them." She paused. "And tomorrow, before we go, I will examine all fifty-four of your Profound Entrances."
 
 Qingyue bowed, so that her master would not see her face, and said, "Yes, Master."
 

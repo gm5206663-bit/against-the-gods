@@ -39,7 +39,7 @@ Nobody in Floating Cloud City cultivated an Ice-attribute Profound Art, so ever 
 
 His mind was already running: of the four great sects of the Blue Wind Empire, only one was built on ice, and only one took nothing but women.
 
-"Frozen Cloud Asgard," he said.
+"Frozen Cloud Immortal Palace," he said.
 
 Her eyebrows rose very slightly. "…You guessed it."
 
@@ -79,7 +79,7 @@ He saw her make up her mind in less than a breath.
 
 Then her expression turned serious.
 
-"There's a rule, and you need to hear it from me." She folded her hands. "Frozen Cloud's first teaching is that the heart must be like a frozen cloud, and its disciples must stay pure while they cultivate; the Frozen Cloud Arts require it. The sect has never forbidden marriage, yet I am the first disciple in several hundred years that the Palace Mistress has allowed to marry, because she would rather allow it than lose me. The condition is that I stay as I am until my arts are complete, which will take years." Her eyes held his. "When that day comes, there are things I can give you, and things you can give me, that can only be given once, and not before."
+"There's a rule, and you need to hear it from me." She folded her hands. "Frozen Cloud's first teaching is that the heart must be like a frozen cloud, and its disciples must stay pure while they cultivate; the Frozen Cloud Arts require it. The sect has never forbidden marriage, yet I am the first disciple in several hundred years that the Palace Master has allowed to marry, because she would rather allow it than lose me. The condition is that I stay as I am until my arts are complete, which will take years." Her eyes held his. "When that day comes, there are things I can give you, and things you can give me, that can only be given once, and not before."
 
 "Then we wait."
 
@@ -117,7 +117,7 @@ Xia Qingyue raised her eyes. "I want the month because it's mine."
 
 "I didn't choose him from among the men of the empire, Master. I chose him."
 
-"I know; I have heard you say it for four years." Something close to a smile crossed the cold face and was gone. "Talent like yours is the only reason the Palace Mistress allowed this, so do not make her regret it. I will come for you when the month is over, and until then I will not go far."
+"I know; I have heard you say it for four years." Something close to a smile crossed the cold face and was gone. "Talent like yours is the only reason the Palace Master allowed this, so do not make her regret it. I will come for you when the month is over, and until then I will not go far."
 
 "Yes, Master." Xia Qingyue hesitated. "Master, could ice and fire ever cultivate together, in one cycle?"
 
@@ -267,7 +267,7 @@ She crossed the room and held out her hand, and he took it and let her pull him 
 
 Yuan's laughter stopped.
 
-He held her, and she let him; he said her name, and then, for the first time, low against her hair, he said *wife*, and felt her breath catch. She kissed him, and he kissed her back, and as their breathing fell into one rhythm their auras touched for a moment: a wisp of cool Profound Breath slipped into him, and a wisp of warmth went back into her, a faint resonance gone in a few breaths. When they parted, both of them were breathing faster than before.
+He held her, and she let him; he said her name, and then, for the first time, low against her hair, he said *wife*, and felt her breath catch. She kissed him, and he kissed her back, and as their breathing fell into one rhythm their auras touched for a moment: a wisp of her cool Profound Energy slipped into him, and a wisp of warmth went back into her, a faint resonance gone in a few breaths. When they parted, both of them were breathing faster than before.
 
 He bent his head and kissed the side of her neck, high, just above the collar of her wedding robe, and he did not stop until her fingers closed hard on his sleeve.
 
@@ -431,7 +431,7 @@ The frost was hers, but the footprints in it were not.
 
 One line of them came in at the gate, crossed the yard, and stood under his window for a long time, deep enough to melt through to the stone, before they went along the wall toward Che's door, turned, and went back out.
 
-Beyond the gate the frost ended, but the prints went on, for one soaked boot had left its shape on the dry stone, darker at every second step, down the path that ran past the Second Elder's courtyard and on toward the Clan Head's.
+Beyond the gate the frost ended, but the prints went on, for one soaked boot had left its shape on the dry stone, darker at every second step, down the path that ran past the Second Elder's courtyard and on toward the Clan Master's.
 
 Yuan's eyes narrowed, and a red-gold light flickered in their depths, and then, slowly, he smiled.
 
@@ -461,7 +461,7 @@ Yuan's eyes narrowed, and a red-gold light flickered in their depths, and then, 
 - B11 W-50/OC never-list -> the author's beat: on the wedding night Yuan kisses her neck and leaves a mark, high, where it shows, on purpose ("Tomorrow he can look at that"); at dawn she could erase it with one thread of cold and he says "Leave it"; she does. Seen in Chapter 05 by the house, Yulong and Chu Yueli (`Sara/drafts/CH05_CARRY.md`)
 - B10 O017/MARRIAGE §2 -> True 3 → 4 at dawn in the first paired circulation, after a first clash that bloodies them both: his blood attacks, she holds the cycle, he empties his own meridians and lets her cold cut until his body learns it (archive 39 §4 reached, not given; W-44); her frost spreads into the yard and records the watcher's footprints
 ### Wires
-SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past the Second Elder's courtyard toward the Clan Head's (S-08: Yuan's suspicion of Xiao Yang now has evidence, and it points past him); Xiao Yang's blistered fingers and Yuan's promise to find out; the burned cousin and the side branches; the Second Elder's branch as open enemy; Che's vow, now shared (B-10); Yulong's orders and Che's three things (carried to Chapter 05); the month and the Villa in a month; Chu Yueli's belief that ice and fire cannot share a channel; the 54 entrances (Chapter 05, O019); the promise to wait · RESTED: Situ Xuan; Yuanba (at the far table); the Shen faction
+SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past the Second Elder's courtyard toward the Clan Master's (S-08: Yuan's suspicion of Xiao Yang now has evidence, and it points past him); Xiao Yang's blistered fingers and Yuan's promise to find out; the burned cousin and the side branches; the Second Elder's branch as open enemy; Che's vow, now shared (B-10); Yulong's orders and Che's three things (carried to Chapter 05); the month and the Villa in a month; Chu Yueli's belief that ice and fire cannot share a channel; the 54 entrances (Chapter 05, O019); the promise to wait · RESTED: Situ Xuan; Yuanba (at the far table); the Shen faction
 ### Discoveries
 - S-07 Jiang Yuan -> he asks, and Qingyue tells him in the bridal chamber: the tenth level of the True Profound Realm
 ### Panels
@@ -472,5 +472,5 @@ SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past
 - S5 · focal: Jiang Yuan · source: Ch.8 (the candles); Ch.9 (the footsteps); AU O017 (archive 39 §4: the paired circulation)
 - S6 · focal: Jiang Yuan · source: AU O017
 SPECTATOR TEST: PASS — Yuan learns his wife is seven levels above him and laughs for joy, promises to wait and says plainly what it costs him, burns a man for a joke about her, threatens Xiao Yang over a boiling cup, takes his brother's vow as his own, bleeds through the first cycle rather than stop, and breaks through at dawn to find the footprints in her frost
-PERSONALITY TEST: PASS — intelligent (guesses Frozen Cloud Asgard and that her realm is high True Profound before she says it); "impossible only means nobody has done it yet" (the circulation is his idea, against every book and her master); stronger than yesterday ("Mine changes tonight"; thinking of the fifth level before the laugh ends; "Again tonight… then they'll learn faster"); strong-willed (he decides not to break the cycle and not to let the blood decide; he holds at the intruder by choice); playful cruelty (Xiao Yang's "lucky man", the cousin's "say it again, louder"); desire, not labels ("not because it was righteous"); playful with her ("a law you can't enforce"; "complain every single night"; "Thank you, wife")
+PERSONALITY TEST: PASS — intelligent (guesses Frozen Cloud Immortal Palace and that her realm is high True Profound before she says it); "impossible only means nobody has done it yet" (the circulation is his idea, against every book and her master); stronger than yesterday ("Mine changes tonight"; thinking of the fifth level before the laugh ends; "Again tonight… then they'll learn faster"); strong-willed (he decides not to break the cycle and not to let the blood decide; he holds at the intruder by choice); playful cruelty (Xiao Yang's "lucky man", the cousin's "say it again, louder"); desire, not labels ("not because it was righteous"); playful with her ("a law you can't enforce"; "complain every single night"; "Thank you, wife")
 COST TEST: PASS — the first circulation wounds both of them; two new grudges (the burned cousin, Xiao Yang's fingers) join the Second Elder's; the watcher is not caught; Chu Yueli is only "nearly" wrong

@@ -46,7 +46,7 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 | "Inherited gift" wording for the Evil God veins | W-01 (from memory) | C002 **contested**: do not cite until the inheritance is reached and read |
 | Realm-ladder names past Sovereign | W-02 vs translations | **Settled 2026-12-01:** C006 verified (seven divine realms, then Divine Extinction, True God, Creation God, Ancestral God); P-003 resolved |
 | Time from the porridge to the waking (Ch.1) | W-01 Chinese 两刻钟 (about half an hour) vs W-01 English translation "two hours" | **The Chinese governs:** about half an hour (C019; LESSONS C16) |
-| Xiao Lie's rank | W-01 五长老 (Fifth Elder); W-04 "Fifth Elder" (agrees); W-05 三长老 (Third Elder), and the Clan Head calls him 三弟 (ep.1, ep.3, full episodes) | **Novel governs:** Fifth Elder (C030) |
+| Xiao Lie's rank | W-01 五长老 (Fifth Elder); W-04 "Fifth Elder" (agrees); W-05 三长老 (Third Elder), and the Clan Master calls him 三弟 (ep.1, ep.3, full episodes) | **Novel governs:** Fifth Elder (C030) |
 | Yulong's name | W-01 萧玉龙; W-05 recap caption 萧云龙, but the full episode says 玉龙 (ep.1 15:00) | **No contest:** 萧玉龙, Xiao Yulong (corrected 2026-12-02) |
 | The clan's name | W-01 萧家 (Xiao Clan); W-05 萧门 | **Novel governs:** the Xiao Clan |
 | Who leaves the wedding feast early | W-01 the Third Elder, for Xiao Chengzhi (Elementary 7); W-05 Xiao Yang's grandfather, for Xiao Yang (Elementary 9) | **Novel governs** |

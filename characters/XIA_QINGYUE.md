@@ -83,11 +83,11 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Wedding night (Ch.8):** non-explicit closeness; first paired circulation; Yuan True 3 → 4. Her vital Yin stays intact (O022).
 - **Day 2 (Chapters 05–06):** the bride's tea to Xiao Lie; Chu Yueli's voice and the frozen cup; throws Yulong over the wall; consents to the treatment; the first entrance opens that night (O061).
 - **Day 3 (Chapter 07):** chicken soup at dawn; does not tell Yuan about Yulong, because she knew what he would do, and promises "the same day" next time; the bride's return to the Xia house; sees Kuangyun and sends word to her master; fourteen entrances open.
-- **Day 4 (Chapter 08):** the assembly; that night the last eighteen open, all 54 before the dawn of day 5. Heavenly God's Spiritual Veins. At the assembly she asks Chu Yueli to protect Lingxi (Ch.32). Ch.31's marriage confrontation is not replayed as canon (W-84).
+- **Day 4 (Chapter 08):** the assembly; that night the last eighteen open, all 54 before the dawn of day 5. Heavenly God's Spiritual Veins (the name is held off the page until Chu Yueli says it in Chapter 11, as in canon Ch.37; foundation/TERMS.md Held, W-99). At the assembly she asks Chu Yueli to protect Lingxi (Ch.32). Ch.31's marriage confrontation is not replayed as canon (W-84).
 - **Day 5 (Ch.37–38; O055, O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); leaves with Chu as Yuan's wife, all 54 open, Spirit 1 soon after. They agree on letters and family channels.
 
 ## 9 · Forward
 
 **The spine of the marriage (INFERENCE from canon §2 of the study).** Her instinct is canon's: love by deeds, in silence, taking the cost onto herself and letting others hate her for it. Yuan is open and will not let her carry anything alone. Every great choice she makes in the story is that conflict.
 
-Frozen Cloud Asgard and her rise; the long-distance marriage; the Frozen End Divine Arts and the later one-time exchange (O022); the Chain's misfortune reaching the people she values, which now includes Yuan (WORKING, archive 35 §7); the Artifact truth, revealed far later.
+Frozen Cloud Immortal Palace and her rise; the long-distance marriage; the Frozen End Divine Arts and the later one-time exchange (O022); the Chain's misfortune reaching the people she values, which now includes Yuan (WORKING, archive 35 §7); the Artifact truth, revealed far later.

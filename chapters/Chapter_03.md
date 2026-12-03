@@ -239,7 +239,7 @@ The bridal sedan stopped. Xia Dongling, the maid who had served Qingyue since th
 
 Dongling wound a red silk sash around her mistress's hand, and the other end of it was already tied to Yuan's. He led her over the brazier, across the Xiao threshold and into the great hall.
 
-Xiao Lie and Xia Hongyi sat in the highest seats, smiling from ear to ear, and below them sat Clan Head Xiao Yunhai and the four other Elders, all wearing pleasant faces.
+Xiao Lie and Xia Hongyi sat in the highest seats, smiling from ear to ear, and below them sat Clan Master Xiao Yunhai and the four other Elders, all wearing pleasant faces.
 
 In the front row of the younger generation sat Xiao Yulong, smiling warmly at Yuan. Behind him sat Xiao Yang, the left side of his face swollen and shining with salve, and his eyes kept drifting, again and again, toward the family seats.
 
@@ -277,7 +277,7 @@ They bowed. As they bent toward each other, he saw her eyes through the beads. T
 
 The hall broke into applause, though some of the hands near the front were noticeably slower than the rest.
 
-"The Fifth Elder is truly to be congratulated," said First Elder Xiao Li from his seat beside the Clan Head. "Truly…" The word came out with a strange twist to it.
+"The Fifth Elder is truly to be congratulated," said First Elder Xiao Li from his seat beside the Clan Master. "Truly…" The word came out with a strange twist to it.
 
 Second Elder Xiao Bo laughed. He was Xiao Yang's grandfather, and his smile was very much like his grandson's.
 

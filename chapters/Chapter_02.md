@@ -243,7 +243,7 @@ The one in front was twenty, of middle height, and handsome in an easy, elegant 
 
 "Brother Jiang, off to fetch your bride? Felicitations!"
 
-Xiao Yulong was the only son of the Clan Head, Xiao Yunhai, and at twenty he had already reached the third level of the Nascent Profound Realm. For years the clan had said that in looks, talent, speech and judgement nobody of his generation came near him, and that he would lead it one day; then, three years ago, a thirteen-year-old with the Jiang name had stepped into the True Profound Realm. The clan still said Yulong would lead it, but it said the rest less often. He was famous for never being arrogant, and he was courteous to everyone, even to Che, and over the years he had been the first to say how sorry he was about Che's veins, so regularly that Yuan had once found it kind.
+Xiao Yulong was the only son of the Clan Master, Xiao Yunhai, and at twenty he had already reached the third level of the Nascent Profound Realm. For years the clan had said that in looks, talent, speech and judgement nobody of his generation came near him, and that he would lead it one day; then, three years ago, a thirteen-year-old with the Jiang name had stepped into the True Profound Realm. The clan still said Yulong would lead it, but it said the rest less often. He was famous for never being arrogant, and he was courteous to everyone, even to Che, and over the years he had been the first to say how sorry he was about Che's veins, so regularly that Yuan had once found it kind.
 
 The one behind him was the Second Elder's youngest grandson, Xiao Yang, nineteen, at the ninth level of the Elementary Profound Realm, who had followed Yulong since they were boys. He had a smile for Yulong and none for anyone else, and when Che spoke to him, he looked over his head.
 
@@ -329,7 +329,7 @@ Xiao Yang touched his swelling cheek. "Nobody's thinking about the kitchens, Bos
 
 "And the mule?"
 
-"Cover." Xiao Yang tried a grin and winced. "Who poisons a man and then bothers to find him a mule? Let them call me petty."
+"The mule is our cover." Xiao Yang tried a grin and winced. "Who poisons a man and then bothers to find him a mule? Let them call me petty."
 
 "The Jiang boy told the whole court he'll count your sick horses tonight," Yulong said, "and thank you in person."
 

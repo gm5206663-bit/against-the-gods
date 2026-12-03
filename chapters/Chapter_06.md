@@ -2,7 +2,7 @@
 
 ```card
 STATUS: draft
-CANON BASE: Ch.14 · Ch.15 · Ch.16 — the Clan Head woken by the eagle-sealed letter; Xiao Bieli and the Xiao Sect, "the clouds and the mud"; the Elders summoned; Xiao Zheng's dying wish and the youngest son of Sect Master Xiao Juetian; the clan's fever and Xiao Lie's hidden disappointment; Xiao Yulong's approach to Xia Qingyue under the pomegranate tree, the "pointers", the palm and the two front teeth · Ch.17 (first part, moved forward): the infirmary, Xiao Gu, Yulong's "I fell" and Xiao Che there to hear it
+CANON BASE: Ch.14 · Ch.15 · Ch.16 — the Clan Master woken by the eagle-sealed letter; Xiao Bieli and the Xiao Sect, "the clouds and the mud"; the Elders summoned; Xiao Zheng's dying wish and the youngest son of Sect Master Xiao Juetian; the clan's fever and Xiao Lie's hidden disappointment; Xiao Yulong's approach to Xia Qingyue under the pomegranate tree, the "pointers", the palm and the two front teeth · Ch.17 (first part, moved forward): the infirmary, Xiao Gu, Yulong's "I fell" and Xiao Che there to hear it
 EVIDENCE: I
 WITNESS: W-01 (Ch.14–16 read in full in the English translation), W-04 (manhua ch.9 "News From the Xiao Sect" and ch.10 "Pervert", viewed panel by panel), W-05 (donghua ep.3 watched in full: the bell, the letter, the Second Elder in the hall, Yulong thrown over the wall)
 STAGING: O054 (WORKING: the Second Elder's realm); O039 (USER: the Innate Sword Heart), O057 (USER: an early Spirit Profound aura does not crush him, W-75), O045, O046–O052 (USER); O019 (USER: the 54 entrances, day 2); the author's rulings that Yuan's pressure is enough and that the clan sides with strength
@@ -134,7 +134,7 @@ He stood frozen in front of his chair with his arms half raised, while a single 
 
 In the whole hall, nobody breathed.
 
-Every Elder there had cultivated for more than forty years, and none of them had ever heard of such a thing in Floating Cloud City… not even in the stories about the Four Great Sects.
+Every Elder there had cultivated for more than forty years, and none of them had ever heard of such a thing in Floating Cloud City… not even in the stories about the four great sects.
 
 The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed, and he thought, without wanting to, *the old Fifth spent twelve years raising a hawk… and it was a dragon.*
 
@@ -326,7 +326,7 @@ He looked down at his own thin, blistered hand, the hand of the first level of t
 
 *Not yet,* he thought. *But I'll collect it myself.*
 
-## The Thirty-Three
+## The Thirty-Three Sealed Entrances
 
 That night, the moment she laid her palm against his, she sent her own Profound Energy into him to look.
 

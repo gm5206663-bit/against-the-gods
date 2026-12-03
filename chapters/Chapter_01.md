@@ -63,7 +63,7 @@ And on top of it, all at once, lay twenty-four years of the Azure Cloud Continen
 
 *What the hell is going on?*
 
-Yun Che… no. The present Xiao Che sat without moving for a long time, until his breathing slowed and his thoughts fell into line.
+He had been Yun Che… no, he was Xiao Che now. He sat without moving for a long time, until his breathing slowed and his thoughts fell into line.
 
 It was still early; the window was a grey square, and the sky had not yet made up its mind to be morning. About half an hour ago, Little Aunt had shaken him awake and put a bowl of porridge in his hands, for she had stood over the rice herself before the cooks were up, because today was a big day and she wanted him fed before the noise began. He had eaten it, and then all the strength had drained out of his limbs at once, and after that there was nothing.
 
@@ -121,7 +121,7 @@ The banner over his head answered before he had finished asking.
 
 The red was not for him; the whole house was red today because his brother was getting married.
 
-Jiang Yuan, whom Grandfather had brought home at four years old with his dead father's broken sword in his arms, had kept the Jiang name and grown up across the courtyard from Xiao Che as a second grandson of the house. Any sword form he was shown once, he had in his hands by evening. At thirteen he stepped into the True Profound Realm, and at sixteen he stood at its third level, a full realm above Xiao Yulong, the Clan Head's son and four years his elder, so that nobody of his generation in Floating Cloud City could stand against him. To make it worse for every young master in the city, he had the kind of face that made maids walk into doorframes… and today he was marrying Xia Qingyue.
+Jiang Yuan, whom Grandfather had brought home at four years old with his dead father's broken sword in his arms, had kept the Jiang name and grown up across the courtyard from Xiao Che as a second grandson of the house. Any sword form he was shown once, he had in his hands by evening. At thirteen he stepped into the True Profound Realm, and at sixteen he stood at its third level, a full realm above Xiao Yulong, the Clan Master's son and four years his elder, so that nobody of his generation in Floating Cloud City could stand against him. To make it worse for every young master in the city, he had the kind of face that made maids walk into doorframes… and today he was marrying Xia Qingyue.
 
 Xia Qingyue was sixteen too, and the city said she had already reached the tenth level of the Elementary Profound Realm, one step from the Nascent Profound Realm. Some said that one day she would be the first of the Xia Clan ever to step into the Earth Profound Realm, or even the Sky Profound Realm that nobody in Floating Cloud City had dared to dream of. In any other year she would have been called the greatest talent of her generation, but this year she shared the title, and the city liked it that way.
 
@@ -161,7 +161,7 @@ A door opened somewhere beyond the inner screen, and light footsteps crossed the
 
 Yuan's grin widened. "You're awake."
 
-"Since the fourth watch, because someone in this house believes a bride should be painted like a temple door." A pause. "The mirror?"
+"Since the fourth watch, because someone in this house believes a bride should be painted like a temple door." After a moment the voice asked, "What is the mirror for?"
 
 "So you can check you still want me."
 
@@ -199,7 +199,7 @@ He turned his head, but there was no one to see, only the carved screen and the 
 
 "Go," Qingyue said. "The hour can wait."
 
-He went.
+Yuan turned his horse at once and rode for home.
 
 The streets blurred past; a dog barked, and a night-soil cart lurched out of his way. All he could see was Che at six, sitting in the dust of the practice yard with his knees pulled up after the other boys had finished with him, refusing to cry, and the next day Yuan had gone looking for those boys and come home with a split lip and three apologies. Then Che at ten, the day Doctor Situ said *broken from birth*, smiling at Grandfather so the old man would not have to see his face.
 

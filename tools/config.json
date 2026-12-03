@@ -383,6 +383,10 @@
    "every ripple already created and its deadline: carry each one the chapter touches (W-96; divergence_engine B-LEDGER)"
   ],
   [
+   "foundation/TERMS.md",
+   "Variants never on the page and terms Held until a chapter; every new term needs a Ledger row with its source and the sentence that introduces it (W-99; term_check)"
+  ],
+  [
    "Sara/drafts/AUDIT_W85.md",
    "§ Owed to Chapter 08: every debt the audit found, to be paid in the next chapter"
   ],

@@ -6,7 +6,7 @@
 
 ## 1 · In the novel
 
-- **Xiao Yulong:** twenty, Nascent 3; son of Clan Head Xiao Yunhai; the clan's heir in waiting. Warm and cultured in public, cold in private. Desired Qingyue from first sight; paid for the Murdering Heart Powder. CANON (Ch.3; C029)
+- **Xiao Yulong:** twenty, Nascent 3; son of Clan Master Xiao Yunhai; the clan's heir in waiting. Warm and cultured in public, cold in private. Desired Qingyue from first sight; paid for the Murdering Heart Powder. CANON (Ch.3; C029)
 - **Xiao Yang:** nineteen, Elementary 9; the Second Elder's youngest grandson; Yulong's shadow; put the powder in the porridge. CANON (Ch.3; C029)
 - Yulong exposes Xiao Che's birth (Ch.30), argues the marriage should be undone (Ch.31), plots with Kuangyun to frame Lingxi (Ch.32–33). Yun Che stabs his dantian (Ch.34). CANON
 
@@ -31,7 +31,7 @@
 
 ## 4 · The case against them
 
-In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius with the Villa behind him; Yulong was the Clan Head's son and the likely Xiao Sect pick, and since day 3 he is a cripple whom the Sect's young master keeps as a guide. The porridge debt is Che's by Yuan's choice; Yun Che's own revenge (canon Ch.33–34) stays open.
+In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_SYSTEM.md §2). The archive's court-style "evidence in layers" (archive 23 §5, 36 §7) is superseded by the author's ruling that Yuan's pressure was enough. Chapter 05: under Yuan's aura Yang named Yulong for the window and said "kitchens" unasked, before the stable crowd; his left foot is broken. The clan weighs it by strength and backing: Yuan is the stronger genius with the Villa behind him; Yulong was the Clan Master's son and the likely Xiao Sect pick, and since day 3 he is a cripple whom the Sect's young master keeps as a guide. The porridge debt is Che's by Yuan's choice; Yun Che's own revenge (canon Ch.33–34) stays open.
 
 ## 5 · Voice
 

@@ -21,7 +21,7 @@ The novel does not say how Situ Yun is related to the governor.
 
 | Person | Design | Cause | Label |
 |---|---|---|---|
-| Situ Nan | True Profound 10. Rules by keeping on good terms with every stronger house: the Xiao Clan Head, Xiao Lie, the Xia money, the Yuwen. Bows lower to whoever is strongest in the room | he could not save his own daughter (he is below Spirit Profound), and Ch.22 shows how he meets a stronger house | WORKING (O036) |
+| Situ Nan | True Profound 10. Rules by keeping on good terms with every stronger house: the Xiao Clan Master, Xiao Lie, the Xia money, the Yuwen. Bows lower to whoever is strongest in the room | he could not save his own daughter (he is below Spirit Profound), and Ch.22 shows how he meets a stronger house | WORKING (O036) |
 | Situ Nan | Free of any debt to the Xiao. Is negotiating Situ Xuan's match with Xiao Yunhai for Yulong; the talks stall on Yulong | the first timeline's rumour, re-caused (SITU_XUAN §2) | WORKING (O036) |
 | Situ Nan | Attends the Xiao wedding with his household; congratulates Xiao Lie on a genius grandson | the city's first genius marries its first beauty (O031); a governor is seen there | WORKING (O036) |
 | Situ Yun | The governor's younger cousin. Kept the newborn Situ Xuan alive for a year with medicine and silver needles; that year made his name as the city's first physician. Later he supplied the medicines for the Jiang boy's childhood Sword Qi strain, paid for by Xiao Lie (O040), so he has known Yuan since Yuan was small | the restored history needed her alive without Xiao Ying (SITU_XUAN §2) | WORKING (O036) |

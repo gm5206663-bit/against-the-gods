@@ -18,7 +18,7 @@ sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(_
 LAYERS = ["check", "state", "sync_audit", "lint_prose", "voice_check", "presence_audit",
           "divergence_engine", "world_tick", "coverage_check", "check_sara",
           "label_gate", "knowledge_check", "technique_ledger", "pov_check",
-          "coherence_check", "publish_check"]
+          "coherence_check", "publish_check", "term_check"]
 
 
 def run_layers(quiet=True):

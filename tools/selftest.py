@@ -104,6 +104,7 @@ FILES = {
     "canon/text/source_001.txt": CANON_LINE + "\n",
     "chapters/Chapter_01.md": CARD + PROSE + FOOTER,
     "foundation/KNOWLEDGE.md": "# K\n" + OWN + "## Ledger\n\n| ID | Secret | Label | Knows | Suspects | Does not know | Probes | Discovery path |\n|---|---|---|---|---|---|---|---|\n| S-01 | Lan Ye carries a hidden frost vein | USER | Lan Ye | — | Yun Che | frost vein | Lan Ye shows it in the dawn duel |\n",
+    "foundation/TERMS.md": "# TERMS\n" + OWN + "## Variants\n\n| Variant | Use | Why |\n|---|---|---|\n| Frost Stride | Frost Step | one name |\n\n## Held\n\n| Term | Not before | Speaker | Source |\n|---|---|---|---|\n| Hidden Ice Vein | Chapter 05 | the elder | the duel |\n\n## Ledger\n\n| Term | Kind | Source | First on page | Introduced |\n|---|---|---|---|---|\n| Lan Ye | person | AU | Chapter 01 | the OC |\n| Yun Che | person | canon Ch.1 | Chapter 01 | canon |\n| Frost Step | ability | AU O001 | Chapter 01 | the drill |\n",
     "foundation/TECHNIQUES.md": "# T\n" + OWN + "## Ledger\n\n| Technique | Type | Origin | Label | Grade | Mastery | Current execution | Requirements & cost | Growth path | Row |\n|---|---|---|---|---|---|---|---|---|---|\n| Frost Step | movement skill | self-taught | USER | no canon grade stated | initial | a ring of frost under the heel | cold-attribute energy | longer chains of steps | O001 |\n",
 }
 
@@ -254,6 +255,12 @@ MUTATIONS = [
            sub(CH, "Night came down", CANON_LINE + " Night came down")), "runs shared with canon text", True),
     ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
     ("clipped, elliptical draft prose (W-98)", "lint_prose", sub(CH, "Night came down", ('"Lan." Her eyes opened. "Tomorrow she looks." Four left. Then cold. Twelve. Thirteen. Gone. ' * 6) + "Night came down"), "CLARITY", True),
+    ("term registry missing (W-99)", "term_check", lambda d: (d / "foundation/TERMS.md").unlink(), "REGISTRY", True),
+    ("variant name on the page (W-99)", "term_check", sub(CH, "Night came down", "Frost Stride flared. Night came down"), "VARIANT", True),
+    ("held term before its chapter (W-99)", "term_check", sub(CH, "Night came down", "The Hidden Ice Vein woke. Night came down"), "HELD", True),
+    ("unregistered term on the page (W-99)", "term_check", sub(CH, "Night came down", "Elder Mo Han nodded. Night came down"), "UNREGISTERED", True),
+    ("ledger first-on-page untrue (W-99)", "term_check", sub("foundation/TERMS.md", "| Frost Step | ability | AU O001 | Chapter 01 |", "| Frost Step | ability | AU O001 | Chapter 03 |"), "FIRST", True),
+    ("POV narration names a secret its holder lacks (W-99)", "term_check", chain(sub(CH, "focal: Lan Ye", "focal: Yun Che", 3), sub(CH, "Night came down", "Yun Che thought of the frost vein. Night came down")), "POV", True),
     ("draft footer without a cost test (W-44)", "lint_prose", sub(CH, "COST TEST: PASS", "COSTS: none"), "COST", True),
     ("draft footer without a personality test (W-45)", "lint_prose", sub(CH, "PERSONALITY TEST: PASS", "TRAITS: none"), "PERSONALITY", True),
     ("court logic instead of power (W-64)", "lint_prose", sub(CH, "Night came down", "\"You have no proof,\" he sneered. Night came down"), "PROOF", True),

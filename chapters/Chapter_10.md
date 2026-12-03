@@ -285,11 +285,11 @@ At the end of the courtyard he stopped in front of the lit window of the chamber
 
 Then the boy walked into the darkness, and a step later he had vanished.
 
-## Fifty-Four
+## The Last Four Entrances
 
 Yuan had sensed his brother come over the wall while the seventh needle was in Qingyue's channel.
 
-His Space affinity let him feel the position of everything around him, and it did not end at the walls of the chamber. A presence had suddenly appeared on the west side of the courtyard, and he knew it at once: Che. Yuan's whole body wanted to stand up. But at that very moment his thread of Scarlet Flame energy was resting against the eighth sealed entrance, and the ice around it had just begun to loosen.
+He had always known where the people around him stood without needing to see them, and that sense did not end at the walls of the chamber. A presence had suddenly appeared on the west side of the courtyard, and he knew it at once: Che. Yuan's whole body wanted to stand up. But at that very moment his thread of Scarlet Flame energy was resting against the eighth sealed entrance, and the ice around it had just begun to loosen.
 
 "Go," Qingyue said, with her eyes closed. "I'll hold it."
 
@@ -335,11 +335,11 @@ Yuan looked at her for a moment. Then, needle by needle, he slowly withdrew the 
 
 Chu Yueli placed two fingers between Qingyue's shoulder blades.
 
-Yuan felt it clearly with his Space sense. A pure, deep Ice-attribute profound energy entered Qingyue's meridians, joined her own current, and ran together with it. It was the same Frozen Cloud art and the same ice, and it carried her current through its turn one channel at a time. Last night that turn had taken until the hour of the tiger. Tonight it was finished before the lamp had burned down a finger's width, and Yuan felt the last channel settle into its new path.
+Yuan felt it clearly through his own hands on hers. A pure, deep Ice-attribute profound energy entered Qingyue's meridians, joined her own current, and ran together with it. It was the same Frozen Cloud art and the same ice, and it carried her current through its turn one channel at a time. Last night that turn had taken until the hour of the tiger. Tonight it was finished before the lamp had burned down a finger's width, and Yuan felt the last channel settle into its new path.
 
 *Sky Profound Realm…!* He drew in a breath. *So this is what a Sky Profound master can do.*
 
-Chu Yueli took her hand away. "Now open the last four. I will watch."
+Chu Yueli took her hand away. "Now open the last four sealed entrances. I will watch."
 
 Yuan smiled at her for the first time since the fourteenth entrance. "Senior is truly kind."
 
@@ -347,13 +347,13 @@ Yuan smiled at her for the first time since the fourteenth entrance. "Senior is 
 
 So Yuan opened the last four entrances under the eyes of a Sky Profound master of the very palace that had failed to open them for four years. He set each needle without searching. He sent one thread of Scarlet Flame, adapted to her cold, along the channel beside her current, touched the seal, and waited, until her own current pushed the last of the ice aside. The fifty-first entrance opened, and then the fifty-second. At the fifty-third Qingyue's fingers dug into his palms. At the fifty-fourth, the last cold breath of a sealed entrance left her body in a long sigh, and the chamber went silent.
 
-Yuan did not rest. He turned at once to the twenty-one entrances that had been open since her birth, and ran the thread once along each of them, burning away the impurities of sixteen years. One after another they became clean. When the last was done, her profound energy flowed through all fifty-four entrances at once, faster and smoother than it had ever flowed before. Yuan knew it at once. These were the Heavenly God's Spiritual Veins.
+Yuan did not rest. He turned at once to the twenty-one entrances that had been open since her birth, and ran the thread once along each of them, burning away the impurities of sixteen years. One after another they became clean. When the last was done, her profound energy flowed through all fifty-four entrances at once, faster and smoother than it had ever flowed before. All fifty-four of Yuan's own entrances had opened under his Sword Heart Body, one tribulation at a time, but he had never heard of anyone opening all fifty-four in another person's body.
 
 Even Chu Yueli's eyes widened slightly.
 
 "Qing Lian," Yuan said hoarsely. "Run it through me."
 
-Qingyue closed her hands around his and sent her new current around once, out of her body, into his, and back again, along the paired cycle they had found on the wedding night. The cool profound energy poured into his meridians in a great wave, swept through every channel from end to end, and met the heat of his dragon blood without fighting it. At the bottom of his dantian, the bottleneck that had been pressing for four days broke open.
+Qingyue closed her hands around his and sent her new current around once, out of her body, into his, and back again, along the paired circulation they had found on the wedding night. The cool profound energy poured into his meridians in a great wave, swept through every channel from end to end, and met the heat of his dragon blood without fighting it. At the bottom of his dantian, the bottleneck that had been pressing for four days broke open.
 
 *Weng…!*
 
@@ -367,7 +367,7 @@ Yuan remembered the presence that had appeared on the west side of the courtyard
 
 "Thank you, Senior."
 
-"Before we leave, I will still examine all fifty-four."
+"Before we leave, I will still examine all fifty-four of her Profound Entrances."
 
 "This junior will be waiting, Senior."
 
@@ -393,7 +393,7 @@ Qingyue raised her warm hand and laid it on the back of his head. Outside in the
 - Sword Souls: 3 (held; not drawn)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
-- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (Heavenly God's Spiritual Veins, O055, D08), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)
+- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (O055, D08; canon's name for it, the Heavenly God's Spiritual Veins, is not on the page yet: Chu Yueli says it first, in Chapter 11, as in canon Ch.37), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)
 - Location: the Fifth Elder's courtyard at dawn on day 5; Xiao Lie and Lingxi at home; Xiao Che out of the clan again, to meet Xiao Lie at Xiao Ying's grave this morning
 - Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); a shallow stab below the navel; tongue cut; tendons of the left hand and behind both knees severed (O069) · Xiao Yunhai: coughed blood and collapsed (alive) · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawing
 ### Butterflies shown

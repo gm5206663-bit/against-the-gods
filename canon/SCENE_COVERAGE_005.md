@@ -10,7 +10,7 @@
 
 `CANON BASE: Ch.9 (second half) · Ch.10 · Ch.11 · Ch.12 · Ch.13`
 
-**Why the span stops at the end of Ch.13.** Ch.14 opens with the Clan Head woken by the Xiao Sect's letter, the start of the Sect visit (Chapter 06). Chapter 05 ends on that letter arriving, so Chapter 06 starts in the hall.
+**Why the span stops at the end of Ch.13.** Ch.14 opens with the Clan Master woken by the Xiao Sect's letter, the start of the Sect visit (Chapter 06). Chapter 05 ends on that letter arriving, so Chapter 06 starts in the hall.
 
 ## Source inventory
 
@@ -53,7 +53,7 @@
 |---|---|---|---|---|
 | manhua | ch.7 "A Red Haired Girl" (= novel Ch.10–11) | viewed | adopted: mist and fireflies at the foot of the mountain; the hidden grass glowing in his palm; the poison's "tzzz", green smoke and his blistered hand; her grip with sparks; the bite; her vanishing and the glow in his palm (S3) | 14 pages; Che in his red wedding clothes |
 | manhua | ch.8 "If Only You Aren't My Aunty" (= novel Ch.11–13) | viewed | adopted: her green dress; the big tree on the hill; the meteor; the two snowmen; "so what? I want to marry you"; "knowing that you love me is enough"; the red cover from the bridal room at dawn (S4, S5) | 17 pages; Qingyue watching from behind the tree is dead (D04) |
-| manhua | ch.9 "News From the Xiao Sect" (= novel Ch.14) | viewed | adopted: Xiao Lie's morning visit, "now I can rest assured, seeing you two happy together"; Qingyue's frost when touched; the Elders summoned to the hall (S7) | 15 pages; the hand-holding joke is Che's in canon and dead here (D04); the Clan Head's letter itself opens Chapter 06 |
+| manhua | ch.9 "News From the Xiao Sect" (= novel Ch.14) | viewed | adopted: Xiao Lie's morning visit, "now I can rest assured, seeing you two happy together"; Qingyue's frost when touched; the Elders summoned to the hall (S7) | 15 pages; the hand-holding joke is Che's in canon and dead here (D04); the Clan Master's letter itself opens Chapter 06 |
 | donghua | ep.2 (= novel Ch.4–13, compressed and reordered) | viewed | confirmed: Xiao Lie's gratitude at the morning tea (ep.2 15:45); the canon symptom times and Frozen Cloud cost that Yuan's own treatment answers (ep.2 18:10–21:30, O019). Jasmine (ep.2 11:40) stays Yun Che's | Full episode watched 2026-12-02 (`canon/study/DONGHUA_S1_EP01-03.md`) |
 
 ## Authored (ours)

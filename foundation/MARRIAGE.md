@@ -66,7 +66,7 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 |---|---|
 | 2 | she agrees; he examines all 54 and the connected veins, confirms the 21, maps the 33; first controlled portion |
 | 3 | he opens the 33 gradually, adapting his circulation to her Ice channels instead of forcing Dragon Fire through them; her foundation receives |
-| 4 | the last openings; he purifies the 21 already open; **Heavenly God's Spiritual Veins**, permanent |
+| 4 | the last openings; he purifies the 21 already open; **Heavenly God's Spiritual Veins** (the name is held off the page until Chu Yueli says it in Chapter 11, as in canon Ch.37; foundation/TERMS.md Held, W-99), permanent |
 
 ### The method in full (O061, W-82)
 
@@ -106,7 +106,7 @@ She stays with him four days (the author, W-72). Day 1 is the wedding; she leave
 | day 2 · the letter (Chapter 06) | True 4; the Second Elder's full Spirit 1 aura does not move him (O039, O057) | the 33 mapped; the first touched at night |
 | day 3 · the cut at the gate, the bride's return, the Xiao Sect arrives (Chapter 07) | True 4, consolidating toward the fifth level | hands wake warm; fourteen more open at night (fifteen of 33) |
 | day 4 · the gathering (canon Ch.25–36) | stands with Xiao Lie and Xiao Che | eighteen still sealed |
-| night 4 · the last night | the last eighteen and the purifying of the 21; then **True 5** through the 54, the blood, the sword body and the paired session | before the dawn of day 5: **all 54**, Heavenly God's Spiritual Veins; learning the new circulation |
+| night 4 · the last night | the last eighteen and the purifying of the 21; then **True 5** through the 54, the blood, the sword body and the paired session | before the dawn of day 5: **all 54**, Heavenly God's Spiritual Veins (the name is held off the page until Chu Yueli says it in Chapter 11, as in canon Ch.37; foundation/TERMS.md Held, W-99); learning the new circulation |
 | day 5 · afternoon | leaves with her and Ling Wugou; the parting comes on the road (O056) | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |
 
 Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes in his first weeks under the Villa (date open). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.

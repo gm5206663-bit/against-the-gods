@@ -18,7 +18,7 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 4 | The Wedding Procession | the road; Yuanba; Xia Hongyi | Yuan receives his bride; Yuanba's hug lands on Yuan | re-caused | 03 | read |
 | 5 | The Wedding Ceremony | coronet, cold hand, three bows, barbs | her hand is cold to the room, not to him; barbs come from envy | re-caused | 03 | read |
 | 6 | Peerless Beauty | the city stares; bridal chamber; her reading of him | genius marries genius; her reading is of a man she already knows | re-caused | 03 | read |
-| 7 | Frozen Cloud Asgard | her sect identity | she stays a disciple; abstinence, not a ban on marriage | kept | 04 | read |
+| 7 | Frozen Cloud Immortal Palace | her sect identity | she stays a disciple; abstinence, not a ban on marriage | kept | 04 | read |
 | 8 | The Wedding Night | the newlyweds' night | Yuan and Qingyue; non-explicit; first paired circulation; True 4 (MARRIAGE §2) | re-caused | 04 | read |
 | 9–13 | the night after the wedding: the Pearl, the Star Concealing Grass, Jasmine, Lingxi on the hill | Yun Che's household and his secret | Yun Che's own; Yuan finds the hill at dawn and covers them with his robe; Qingyue's blanket is dead | kept | 05 | read |
 | 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy; Xiao Bo presses Yuan in the hall and meets the Sword Souls (W-85: stays) | kept + new | 06 | read |

@@ -31,6 +31,7 @@
 | 22 | **Ensemble** | someone who would naturally be there that day (household, family outside the clan, backers, servants, the maid) is missing without a cause; a custom of the day is skipped; a canon line is kept without being re-asked; a removed beat leaves a person with no day (LESSONS L51, L52, L54; SCENE_COVERAGE "Where everyone is") |
 | 23 | **Backing** | a power acts against someone without weighing who stands behind them, by canon's order (`foundation/POWER_MAP.md` §3b; LESSONS L53, W-84) |
 | 21 | **Public safety** | the public tree holds a credential, an e-mail address, or a private file; `.gitignore` stops excluding a private path (`tools/config.json` `private_paths`) (`tools/publish_check.py`; LESSONS H16) |
+| 24 | **Terms** | a name, term, title or reveal reaches the page before the story or canon has earned it, by a variant name, or from a point of view that cannot know it: Heavenly God's Spiritual Veins in Chapter 10 a chapter before Chu Yueli says it; "Clan Head" for canon's Clan Master; "Space affinity" where the page says his sense of where people stand (`foundation/TERMS.md`; `tools/term_check.py`; WRITING §8.3; LESSONS L59, W-99) |
 
 **Hard fails, no repair in the same pass:** a chapter with no card · a fact from memory · an averaged detail · an OC name too early · a time-lapse over a pivotal beat · writing an OC as less capable than the cast around them, treating the canon lead as incapable of growth, or forcing an unchanged canon outcome despite the divergence.
 

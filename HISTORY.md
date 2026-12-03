@@ -4,6 +4,21 @@
 
 ---
 
+## 77th pass · W-99 · 2026-12-03 · Terms the page had not earned: audited, fixed, gated
+
+The author: "you never use term Heavenly God's Spiritual Veins and now i knowing this type of mistakes you do many places, this is serious one, extremely serious, i want you correct every type." He was right. My W-98 rewrite of Chapter 10 put "These were the Heavenly God's Spiritual Veins" in Yuan's head. No chapter had used it, and canon keeps it for Chu Yueli at Ch.37 (our Chapter 11), as a legend. It came from my planning notes.
+
+**Audit:** every multi-word term in Chapters 01–10 (174) was compared with its first appearance in the canon text on disk and with the canon chapters each chapter covers. The first use of every OC and AU term was read, and notes shorthand and variant names were searched. Found:
+- **Ahead of reveal:** the Spiritual Veins line.
+- **Not in the reader's hands:** "Space affinity" twice in Chapter 10, where the page had always shown it by effect; "paired cycle" against Chapter 04's "paired circulation"; "the thirty-six", "all fifty-four" and "the last four" as bare numbers; and the number-riddle section titles "Fifty-Four" and "The Thirty-Three".
+- **Drifting names:** "Clan Head" (Chapters 01–06) for canon's Clan Master; "Frozen Cloud Asgard" (Chapters 04–05) against Chapter 09's Frozen Cloud Immortal Palace; "Palace Mistress" (Chapters 04, 09); "Nascent Realm" (Chapter 07); "Profound Breath" (Chapter 04); "Four Great Sects" written two ways.
+
+Fourteen early canon terms were checked and each has a shown reason (e.g. Qingyue names her master on the wedding night, S-07; Profound Entrances are common knowledge, canon Ch.38). POV narration was checked against every KNOWLEDGE S-row: no leaks.
+
+**Fixed:** all of the above in Chapters 03–10. In Chapters 01–02: "Clan Head", plus four clipped lines left from W-98, under `REVISION_2026-12-03_CH01-02_W99_TERMS.md` (awaiting re-acceptance). Planning notes normalised in 15 files, and the held term marked in MARRIAGE and XIA_QINGYUE.
+
+**Gate:** `foundation/TERMS.md` (9 variants, 4 held terms, 173-term ledger with source and first-use sentence) and `tools/term_check.py`, Layer 17 (VARIANT, HELD, UNREGISTERED, FIRST, CANON ORDER, POV), with six selftest mutations. Also RULES gate 24, WRITING §8.3, L59, P-009, config read_first and the README and FOUNDATION indexes.
+
 ## 76th pass · W-98 · 2026-12-03 · Poetic, elliptical prose: second offence, fixed and gated
 
 The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she looks at all fifty-four."` and wrote: "you do poetic… i completely don't want you to do a mistake second time." He was right, and it was the third ruling on the same habit (W-43, W-55, W-98). The line hid who "she" was (Chu Yueli), what fifty-four counted (Profound Entrances) and why it mattered (her examination before leaving).

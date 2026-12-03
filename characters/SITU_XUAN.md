@@ -44,7 +44,7 @@ The novel does not say how the restored history kept her alive without Xiao Ying
 | **She resents Qingyue, who has never once noticed her** | the city calls Qingyue its first beauty and its first talent (Elementary 10 at sixteen) and she took the one man worth having. Qingyue's indifference to the manor's young men (Ch.9) covers Situ Xuan too | INFERENCE |
 | **Xiao Che is invisible to her, and then a stain on Yuan** | without the engagement she has no reason to speak to him, so her canon silence holds. What she says about him is said to others: Yuan drags a cripple behind him like a family debt | INFERENCE |
 | **Xiao Che's memory of her is faint; Yuan's is clear** | the Will's fog sits in Xiao Che's memory, which Yun Che inherits (Ch.1892). Yuan remembers the pavilion invitation exactly | CANON (Ch.1892) + WORKING (O036) |
-| **Her father is negotiating her match with Xiao Yulong** | the first timeline's rumour, re-caused: with no debt, Situ Nan is free to buy the Clan Head's favour with his daughter. Yulong stalls because he wants Qingyue (Ch.9). Situ Xuan does not want Yulong (Nascent 3 at twenty, beneath her measure of Yuan) and does not refuse him either | WORKING (O036) |
+| **Her father is negotiating her match with Xiao Yulong** | the first timeline's rumour, re-caused: with no debt, Situ Nan is free to buy the Clan Master's favour with his daughter. Yulong stalls because he wants Qingyue (Ch.9). Situ Xuan does not want Yulong (Nascent 3 at twenty, beneath her measure of Yuan) and does not refuse him either | WORKING (O036) |
 
 ## 3 · Wants and fears (wedding day)
 
@@ -64,7 +64,7 @@ The novel does not say how the restored history kept her alive without Xiao Ying
 
 | | Knows | Does not know |
 |---|---|---|
-| Wedding morning | Yuan is True 3 (the city knows, OPEN-14); Qingyue is Elementary 10; Xiao Che collapsed at breakfast (the city hears by noon); her father's talks with the Clan Head | Qingyue's true realm and sect; the poison; the Will; her first life |
+| Wedding morning | Yuan is True 3 (the city knows, OPEN-14); Qingyue is Elementary 10; Xiao Che collapsed at breakfast (the city hears by noon); her father's talks with the Clan Master | Qingyue's true realm and sect; the poison; the Will; her first life |
 | Days 3–5 | the Xiao Sect's visit; Kuangyun's interest in Qingyue; the Ch.30 expulsion; Qingyue's Frozen Cloud identity once it is public (Ch.31) | that Yuan opened Qingyue's entrances; what Chu Yueli reports |
 
 ## 6 · Bonds

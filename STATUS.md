@@ -23,8 +23,8 @@
 
 | # | Title | State | Source span | Last pass |
 |---|---|---|---|---|
-| 01 | A Good Beginning | **accepted** (re-accepted W-70; W-86 fix re-accepted W-91) | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
-| 02 | The Procession | **accepted** (re-accepted W-70); one narration line revised W-93 (canon copy, `REVISION_2026-12-03_CH02_W93_CANONCOPY.md`), **awaiting re-acceptance** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.8k words; W-66 canon cadence 13.6 accepted W-70) |
+| 01 | A Good Beginning | **accepted** (re-accepted W-70; W-86 fix re-accepted W-91); "Clan Head" → Clan Master and three clipped lines revised W-99 (`REVISION_2026-12-03_CH01-02_W99_TERMS.md`), **awaiting re-acceptance** | Ch.1–2 (first half): waking, the Xia gate, Doctor Situ | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.1k words; W-66 canon cadence 14.2 accepted W-70) |
+| 02 | The Procession | **accepted** (re-accepted W-70); one narration line revised W-93 (canon copy, `REVISION_2026-12-03_CH02_W93_CANONCOPY.md`) and two lines W-99 ("Clan Head", "Cover."; `REVISION_2026-12-03_CH01-02_W99_TERMS.md`), **awaiting re-acceptance** | Ch.2 (second half)–3: Lingxi, the mule, the procession, the slap | 2026-12-01 (Sara, W-46 rewrite: canon style, costs, personality; ~4.8k words; W-66 canon cadence 13.6 accepted W-70) |
 | 03 | The Cold Hand | **draft** | Ch.4–6: the road, Yuanba, Xia Hongyi, the cold hand, the three bows, the bridal chamber | 2026-12-01 (Sara, W-43 canon style, W-44 costs, W-55 register; ~5.0k words) |
 | 04 | Frost Under the Window | **draft** | Ch.7–9 (first half): her secret, Chu Yueli and the month, the toasts, the wedding night, True 4 | 2026-12-02 (Sara, W-43, W-44 costs, W-66 canon cadence 14.4; ~5.0k words; Yulong's report and the Pearl carried to Chapter 05 in `Sara/drafts/CH05_CARRY.md`) |
 | 05 | Still Tonight | **draft** | Ch.9 (second half)–13: Yulong's order, the Pearl, the grass and the red-haired girl, Lingxi on the hill; Yuan's dawn: the robe, the stable, the mark at breakfast | 2026-12-02 (Sara, W-51, W-64 stable, W-66 canon cadence 14.0; ~5.0k words) |
@@ -44,7 +44,7 @@ Mirrors `python3 tools/state.py --current` (Chapter 10 footer).
 - Sword Souls: 3 (held; not drawn)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
-- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (Heavenly God's Spiritual Veins, O055, D08), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)
+- Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (O055, D08; canon's name for it, the Heavenly God's Spiritual Veins, is not on the page yet: Chu Yueli says it first, in Chapter 11, as in canon Ch.37), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)
 - Location: the Fifth Elder's courtyard at dawn on day 5; Xiao Lie and Lingxi at home; Xiao Che out of the clan again, to meet Xiao Lie at Xiao Ying's grave this morning
 - Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); a shallow stab below the navel; tongue cut; tendons of the left hand and behind both knees severed (O069) · Xiao Yunhai: coughed blood and collapsed (alive) · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawing
 

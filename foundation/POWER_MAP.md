@@ -70,7 +70,7 @@ Realm is not the only weight. Before any person or power acts against someone, a
 | Power | Canon standing in Blue Wind | Behind Yuan? |
 |---|---|---|
 | Heavenly Sword Villa | strongest of the Four Great Sects (initial ranking); Sword Saint Ling Tianni the strongest man in the empire; Emperor Profound practitioners | **yes**: Villa Master Ling Yuefeng's personal disciple (O053); the city knows the Villa is taking him |
-| Frozen Cloud Asgard | second | behind Qingyue (Chu Yueli) |
+| Frozen Cloud Immortal Palace | second | behind Qingyue (Chu Yueli) |
 | Xiao Sect | third (Xiao Juetian) | no; it will not cross the Villa for a branch clan (Moshan, Chapter 07) |
 | Burning Heaven Clan | fourth | — |
 | Xiao Clan, Floating Cloud City | a branch the Sect threw away 160 years ago | — |

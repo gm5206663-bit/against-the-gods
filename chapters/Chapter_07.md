@@ -347,7 +347,7 @@ A small figure in black slipped out into the courtyard, with a black cloth tied 
 
 "You're going to steal the Profound Opening Powder." He sighed. "You're my daughter. You had that look in your eyes all through dinner, so I came to stand at your gate."
 
-She lifted her chin, and her eyes were fierce. "Little Che needs it more than anyone in this clan. They'll pour it into some cousin at the Nascent Realm, and everyone will keep laughing at him, and he'll keep pretending not to hear, and come and comfort *me…*" Her voice shook, but it did not break. "He told me tonight that the Powder can't help him, that veins like his need things nobody in this empire has ever seen… but he always says things like that, so I won't cry. If it would mend his veins, I'd be a thief a hundred times."
+She lifted her chin, and her eyes were fierce. "Little Che needs it more than anyone in this clan. They'll pour it into some cousin at the Nascent Profound Realm, and everyone will keep laughing at him, and he'll keep pretending not to hear, and come and comfort *me…*" Her voice shook, but it did not break. "He told me tonight that the Powder can't help him, that veins like his need things nobody in this empire has ever seen… but he always says things like that, so I won't cry. If it would mend his veins, I'd be a thief a hundred times."
 
 Xiao Lie's face twisted. "Xi'er, the Clan Master keeps that box on his own body, and tonight he's sitting up beside his son's bed with his eyes open and murder in them. If you're caught, it's the Xiao Sect's justice, and nobody in this city can save you from that. And if something happens to you… who will look after Che'er then?"
 
