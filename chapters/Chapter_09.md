@@ -134,7 +134,7 @@ His father's hand landed on his arm again. Yuan looked past the boy at Xia Hongy
 
 Yuan bent his head close to his wife's ear as she came back to his side. "So she *was* here," he murmured.
 
-The corner of Qingyue's mouth moved. "She always is, when I don't know."
+The corner of Qingyue's mouth moved. "Master is always close by, even when I don't know she is there."
 
 ## A Gift Already Given
 
@@ -154,7 +154,7 @@ Chu Yueli's eyes had gone to the boy before she could stop them. He had smiled b
 
 Now she stood on the top step and looked at him properly, for the first time in daylight.
 
-Sixteen. His profound energy ran hot through his meridians even at rest, with a heat that no Xiao Clan body should have had. Frost scars on both forearms; eyes gone back to cheerful as soon as the danger passed; and her disciple's fingers in his again.
+The boy was sixteen years old. His profound energy ran hot through his meridians even at rest, with a heat that no Xiao Clan body should have had. Frost scars on both forearms; eyes gone back to cheerful as soon as the danger passed; and her disciple's fingers in his again.
 
 *That one,* she thought, as she had thought on the wedding night. *Of all the men in the empire. And it was his hands.*
 
@@ -248,7 +248,7 @@ Yuan waited.
 
 "Sixteen years I called him nephew," Lingxi said, and her voice went very flat. "And now I don't know what to call him. I don't know what I'll say when I see him." She let go of the collar. "I'm going to make soup. Nobody is to come into the kitchen."
 
-She went. A moment later they heard a pot hit the stove much harder than it needed to.
+Lingxi went into the kitchen. A moment later they heard a pot hit the stove much harder than it needed to.
 
 Xiao Lie lowered himself into his chair under the pagoda tree, slowly, an old man after a long morning, and for a while he only breathed. Then he reached into his robe and brought out the white-jade sword, and held it out.
 
@@ -310,7 +310,7 @@ For a long moment her master said nothing at all. Then something moved again at 
 
 Qingyue bowed, so that her master would not see her face, and said, "Yes, Master."
 
-All fifty-four. Then tonight had to hold all eighteen.
+Her master would examine all fifty-four entrances before they left, so tonight Yuan had to open all eighteen that were still sealed.
 
 The sun was low when she came down from the wall. She heard her own name at every corner, *Frozen Cloud, the fairy in the sky*, and at the Xiao Clan's gate the guards bowed lower than they ever had. Through the arch of the great courtyard she saw the high seat standing empty, and beside it the broken pieces of a chair that no one had yet dared to clear away.
 
@@ -322,11 +322,11 @@ He did not ask what her master had said. He stood up and looked at her, and the 
 
 "You paid for my promise, Qing Lian," he said quietly.
 
-"Che asked you. I was standing beside you." She let him keep the hand. "She knows, Yuan. She felt the thirty-six on the steps. And tomorrow she'll look at all fifty-four."
+"Che asked you. I was standing beside you." She let him keep the hand. "Master knows, Yuan. She felt the thirty-six open entrances when she touched me on the steps. And tomorrow, before we leave, she will examine all fifty-four."
 
 For a heartbeat his face went perfectly still; then the old light came into it, slow and wicked and pleased, and he smiled down at her in the last of the sun.
 
-"Then we'd better not let her count short…" he said.
+"Then tonight I'll open the last eighteen, so that your master finds all fifty-four open," he said.
 
 The lantern stood unlit, and the sun went down behind the rear mountain, behind the gorge that stood empty tonight, behind the clan that had spent the day swallowing what it had tried to do; and in the room at the end of the courtyard, under Hengliu on its wall, a basin of water waited beside a roll of silver needles. Eighteen sealed entrances in a girl's meridians were waiting too, for the hour after dark, when her husband would sit down beside her with his blood running hot, and somewhere above the roofs her master would be deciding whether to watch.
 
@@ -367,5 +367,5 @@ SPENT: Kuangyun's "Now. The thief." (the ruling, then the collapse) · Yulong's 
 - S4 · focal: Jiang Yuan · source: Ch.32 (the chair smashed); AU D16, B-27, B-30, O065 (the way home instead of the rear mountain; the jade; Xiao Lie's "until tomorrow")
 - S5 · focal: Xia Qingyue · source: AU O067, O066, O056, O055 (her master on the east wall: the thirty-six, "Tonight?", the seclusion, the frozen heart, Ling Wugou, "all fifty-four"); Ch.32 (canon's "Qingyue, let us depart" re-placed to tomorrow); Ch.38 owed (the 54)
 SPECTATOR TEST: PASS — a clan master gives a girl away by law and an old man in black keeps his word to the letter; a fool says "go round him", a boy says round him is still past him; a bride steps into an eagle's road and her husband's finger rises, and the ice falls out of a clear sky; a woman on the air looks at her disciple's hands and then at the boy, and he smiles at her; a girl kneels for her husband's little aunt and pays with her month; a gift is asked whose it is; "fifteen!" — and then a fairy says she will be listening, an old man holds up a jade sword and names tomorrow's guest, a merchant says he will remember, and the old man in black closes his eyes; the case is closed; a chair breaks; a lantern waits unlit, and above the roofs someone decides whether to watch
-PERSONALITY TEST: PASS — playful ("round me is still past me"; smiles back at the fairy; "Then we'd better not let her count short…"); possessive (his finger is rising before he has decided anything, through the wrist that reached for his wife and the throat behind it); bold and intelligent (sees what Yunhai will do once both grandsons are gone, and plans the Clan Master's view of Ling Wugou's first bow); fixed on his own ("You paid for my promise, Qing Lian"); he lets her give what is hers to give
+PERSONALITY TEST: PASS — playful ("round me is still past me"; smiles back at the fairy; "Then tonight I'll open the last eighteen, so that your master finds all fifty-four open"); possessive (his finger is rising before he has decided anything, through the wrist that reached for his wife and the throat behind it); bold and intelligent (sees what Yunhai will do once both grandsons are gone, and plans the Clan Master's view of Ling Wugou's first bow); fixed on his own ("You paid for my promise, Qing Lian"); he lets her give what is hers to give
 COST TEST: PASS — Lingxi goes free, but the Clan Master has lost face to her house twice in two days, and both its grandsons leave tomorrow; Qingyue pays with the rest of her month and with years behind closed doors, so Yuan loses his wife to the palace the day he goes to the Villa; Chu Yueli now knows what his hands did to her disciple, before the last eighteen are opened; Yuan's finger, a breath from a Sect throat, would have charged his house with a war; Kuangyun's grudge falls on Che, who is outside the clan with no one

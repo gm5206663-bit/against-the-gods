@@ -111,7 +111,7 @@ She stood in the corridor with the pot in her hands and watched him go. She did 
 
 Behind her, Xiao Che came out of the courtyard at a run, and slowed when he saw her face.
 
-"Sister-in-law. Little Aunt told him." He was a little out of breath. "He asked which hand."
+"Sister-in-law, Little Aunt told Big Brother that Yulong grabbed your wrist." He was a little out of breath. "He asked her which hand Yulong used."
 
 "I know which hand," Qingyue said.
 
@@ -189,7 +189,7 @@ Yuan stopped beside him. "Don't look at me like that. I only took what he reache
 
 "And the porridge?" Xiao Che asked, very low.
 
-"Still yours." Yuan's eyes did not move from the road ahead. "I told the whole stable yard. It wasn't my bowl."
+"The porridge debt is still yours to collect." Yuan's eyes did not move from the road ahead. "I told the whole stable yard that it wasn't my bowl, so it isn't my debt."
 
 Che looked past him at the man kneeling in his own blood, and for a moment something old and cold surfaced in his young face and sank again. "Brother," he said, and grinned, "you've left me the hardest part."
 
@@ -235,7 +235,7 @@ At the end of the Elders' row, Xiao Lie's face jerked once, and something leapt 
 
 Xiao Yunhai's hands closed on the box until the wood creaked. "Young Master… Senior… This morning, at this gate, an outsider the Fifth Elder took in cut off my son's hand and scattered his cultivation. I beg the Xiao Sect to judge him tomorrow, before the whole clan."
 
-"An outsider." Kuangyun yawned. "Then kill him, Clan Master. Why trouble this noble one?"
+"So he's an outsider?" Kuangyun yawned. "Then kill him, Clan Master. Why trouble this noble one?"
 
 "Jiang Yuan," said Xiao Moshan.
 
@@ -265,7 +265,7 @@ Kuangyun stood with his mouth open.
 
 *There it is.* Yulong's heart twisted, and then, slowly, went still. "Xia Qingyue. The richest merchant's daughter, and the most beautiful woman in Floating Cloud City. She married the day before yesterday… to Jiang Yuan." He watched the name land, and saw Kuangyun remember the Villa, and the hunger stay anyway.
 
-"Married." Kuangyun's sallow face flushed dark. "A fairy like that, married to a clan's stray… That's absurd!" He took a step toward the Fifth Elder's gate.
+"She's already married?" Kuangyun's sallow face flushed dark. "A fairy like that, married to a clan's stray… That's absurd!" He took a step toward the Fifth Elder's gate.
 
 "Young Master." Xiao Moshan's voice was flat, and it stopped him dead. "The Sect Master sent you here to learn. He warned you not to stain the Sect's name… above all, not by taking another man's wife. Never this man's. The Sect Master will not quarrel with Heavenly Sword Villa for a woman you saw across a yard." His dead eyes moved, once, to the white sling on Yulong's arm. "And you have just seen what it costs."
 
@@ -299,9 +299,9 @@ She lifted the small icicle of carved jade that hung at her sash, so that he cou
 
 Yuan looked at the icicle, then at her, and slowly smiled. He had been about to ask her to do exactly that. "So the woman who froze my tea in my hand yesterday will be close tomorrow. For once, I'm glad of it."
 
-"She hasn't forgiven you the mark."
+"Master still hasn't forgiven you for the mark on my neck."
 
-"She can forgive me after Kuangyun's gone." The smile thinned. "Grandfather heard the old one at the gate: the Sect won't touch the Villa's boy, or his wife. But a fool spoiled beyond reason doesn't always listen to his old men… and Yulong was walking at his side, whispering."
+"Your master can forgive me after Kuangyun has gone." The smile thinned. "Grandfather heard the old one at the gate: the Sect won't touch the Villa's boy, or his wife. But a fool spoiled beyond reason doesn't always listen to his old men… and Yulong was walking at his side, whispering."
 
 "Lingxi told you," she said.
 
@@ -325,7 +325,7 @@ He kissed the inside of her wrist, where Yulong's fingers had meant to close, an
 
 He laughed, and closed his eyes.
 
-That night he went faster than he had the night before, because he knew her now. He moved a needle from channel to channel, and his sense of where things lay set each one at the right depth without searching. The thread of Scarlet Flame had already learned her cold and ran beside her current without asking the way. At each sealed entrance it stopped, and touched, and waited until the ice around the entrance remembered that it could move… and then it was her own current, not his fire, that pushed the last of the seal aside and flooded in, and the cold breath of a closed place left her. After each one he held still while she ran her art once through the new path to fix it. One. Then the next. Then the next. Sweat ran down his jaw as he held down the heat of his blood straining after the thread. Her hands in his went from cold to cool, and once she drew a sharp breath and his grip tightened, and she said, "Go on," before he could ask.
+That night he went faster than he had the night before, because he knew her now. He moved a needle from channel to channel, and his sense of where things lay set each one at the right depth without searching. The thread of Scarlet Flame had already learned her cold and ran beside her current without asking the way. At each sealed entrance it stopped, and touched, and waited until the ice around the entrance remembered that it could move… and then it was her own current, not his fire, that pushed the last of the seal aside and flooded in, and the cold breath of a closed place left her. After each one he held still while she ran her art once through the new path to fix it, and then he moved on to the next entrance, and the one after that. Sweat ran down his jaw as he held down the heat of his blood straining after the thread. Her hands in his went from cold to cool, and once she drew a sharp breath and his grip tightened, and she said, "Go on," before he could ask.
 
 After the fourteenth he felt her whole meridian current shift to carry the new paths, and stopped. A fifteenth tonight would have torn the channels it had to pass through.
 
@@ -357,7 +357,7 @@ The fight went out of her all at once. She pulled the black outer robe off over 
 
 "No," Xiao Lie said. "You told him the truth. What he did with it was his own." He put his hand on her head. "And what he did, his father would have done… only worse. Go to bed. About the Powder, I'll think of something. I still have a voice in this clan."
 
-She went. Xiao Lie picked the black robe up off the ground, because he knew his daughter, and folded it over his arm.
+Lingxi went back to her room. Xiao Lie picked the black robe up off the ground, because he knew his daughter, and folded it over his arm.
 
 He turned toward his own door, and then he stopped.
 

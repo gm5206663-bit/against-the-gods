@@ -310,7 +310,7 @@ Yulong gave him one murderous look and a cold snort, and walked straight past.
 
 Xiao Gu pulled his robe open and drew a sharp breath. Pressed into the skin of Yulong's stomach was the print of a small, slender palm, every finger of it clear, and around its edges, in the warm air of the infirmary, lay a rim of white frost that would not melt.
 
-Che saw it over the physician's shoulder, and his brows rose a fraction. *There's only one person in this clan whose palm leaves frost.* *Sister-in-law… you're crueller than I thought. Good.*
+Che saw it over the physician's shoulder, and his brows rose a fraction. *There's only one person in this clan whose palm leaves frost.* *Sister-in-law… you're crueller than I thought. Good, he deserved it.*
 
 He gathered his herbs into a cloth, tucked the mortar under his arm, and paused beside the bed on his way out.
 

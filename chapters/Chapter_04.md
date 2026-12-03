@@ -45,7 +45,7 @@ Her eyebrows rose very slightly. "…You guessed it."
 
 "When we were twelve you put frost on my sword in the middle of summer and told me it was dew." His heart was pounding, yet he grinned.
 
-"My master is one of the Frozen Cloud Seven Fairies, who found me when I was twelve, and I've been her disciple ever since." She held his eyes steadily. "In this city, the only person who knows is my father, and now you are the second." She paused. "You should have been the first. I'm sorry for the three years."
+"My master is one of the Frozen Cloud Seven Fairies, who found me when I was twelve, and I've been her disciple ever since." She held his eyes steadily. "In this city, the only person who knows is my father, and now you are the second." After a moment she added quietly, "You should have been the first. I'm sorry for the three years."
 
 Yuan looked at her for a long time.
 
@@ -185,7 +185,7 @@ Five young men from the side branches had cornered him beside a pillar with a wi
 
 The big one pushed a bowl, not a cup, into his hands, for a groom carried to his bridal chamber dead drunk would be a joke for ten years, and half of these men had wanted the bride.
 
-He drank.
+Yuan drank the whole bowl in one breath.
 
 "That's it!" The big one roared with laughter and slung an arm around a cousin. "Drink up, Brother Yuan! If you fall over tonight, don't worry, since someone has to keep the bride warm, and I've got a big bed…"
 
@@ -249,9 +249,9 @@ She opened her eyes, and her voice was perfectly leisurely. "I was only joking."
 
 "He'll tell me when he is ready."
 
-He sobered. "He said the Elders will be sorry, like a man who has already decided how, and I told him they will."
+Then his face turned serious. "He said the Elders will be sorry, like a man who has already decided how, and I told him they will."
 
-"Good." She stood. "They spent the whole day looking down on your grandfather in front of me, so after today, I want the same thing."
+"Good." Qingyue rose to her feet. "They spent the whole day looking down on your grandfather in front of me, so after today, I want the same thing."
 
 She crossed the room and held out her hand, and he took it and let her pull him to his feet; her hand was cold, as it had always been.
 
@@ -285,7 +285,7 @@ Her cold palm pressed flat against his chest, and the cold in it said what her l
 
 "We wait," Yuan said, his voice shaking as he kept hold of her, "but I'm going to complain about it every single night, and you'll have to listen."
 
-"We wait." A faint colour had risen in her cheeks, something he had never once seen in all these years. "But the bottleneck you've been holding all day doesn't have to."
+"Yes, we wait." A faint colour had risen in her cheeks, something he had never once seen in all these years. "But the bottleneck you've been holding all day doesn't have to."
 
 She waved one hand, a gust of cold air crossed the room, and both red candles went out at once.
 

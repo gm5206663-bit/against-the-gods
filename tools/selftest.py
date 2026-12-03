@@ -253,6 +253,7 @@ MUTATIONS = [
      chain(lambda d: (d / "canon/text/source_001.txt").unlink(), write("Sara/study/novel/en/atg_ch01.txt", CANON_LINE + "\n"),
            sub(CH, "Night came down", CANON_LINE + " Night came down")), "runs shared with canon text", True),
     ("simile-heavy draft prose (W-43)", "lint_prose", sub(CH, "Night came down", "He moved as if in a dream, like a ghost, as though the yard were water, the way a fish swims, like a reed, as if lost, like a lamp, as though asleep, like a stone, as if gone, like a bell, as though drowned. " * 3 + "Night came down"), "SIMILE", True),
+    ("clipped, elliptical draft prose (W-98)", "lint_prose", sub(CH, "Night came down", ('"Lan." Her eyes opened. "Tomorrow she looks." Four left. Then cold. Twelve. Thirteen. Gone. ' * 6) + "Night came down"), "CLARITY", True),
     ("draft footer without a cost test (W-44)", "lint_prose", sub(CH, "COST TEST: PASS", "COSTS: none"), "COST", True),
     ("draft footer without a personality test (W-45)", "lint_prose", sub(CH, "PERSONALITY TEST: PASS", "TRAITS: none"), "PERSONALITY", True),
     ("court logic instead of power (W-64)", "lint_prose", sub(CH, "Night came down", "\"You have no proof,\" he sneered. Night came down"), "PROOF", True),

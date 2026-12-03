@@ -39,6 +39,14 @@ Profound terms 1.6–9.5 per 1000 words)
   PROOF        court logic ("no proof", "can't prove it", "see whose side the clan
                takes") — FAIL on a draft: in ATG power decides truth, not evidence
                (W-64; canon Ch.29; canon/study/POWER_SYSTEM.md §2)
+  CLARITY      clipped, elliptical lines per 1000 words over style.clarity_per_1000
+               (2.0; canon Ch.4–36 runs 0–2.9, median ~0.9 by the same count) — FAIL
+               on a draft, WARN on an accepted chapter. Counts (a) narration
+               fragments of one or two words ("Four left." "Twelve. Thirteen."),
+               speech tags excepted, and (b) bare address lines, a one- or two-word
+               quote followed by a narration beat and more speech ('"Yuan." Her eyes
+               had opened. "…"'). W-98: "clear and clean and canon style but you do
+               poetic"; WRITING §8.2. Lists every hit so each can be rewritten.
 NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
@@ -67,6 +75,30 @@ PROOF = re.compile(r"(?i)\b(no proof|without proof|any proof|(can't|cannot|could
 HARMONY = re.compile(r"(?i)\b(peace\w*|calm\w*|balanc\w*|harmon\w*|steady|steadied|settled|reconcil\w*|soothed|gentl\w*)\b")
 SPEECH_VERBS = r"(said|says|spoke|speaks|warned|whispered|told|urged|murmured|asked|replied|announced|decided|chose|demanded)"
 ATTRIB = re.compile(r"\b(?:he|she|they|[A-Z][a-z]+)\s+(says?|said|asks?|asked|murmurs?|murmured)\s+([a-z]+\s+){0,3}(to|into|at)\s+the\s+[a-z]+", re.I)
+
+
+QUOTE = re.compile(r'"[^"\n]*"|\u201c[^\u201d\n]*\u201d')
+TAG = re.compile(r"(?i)^(?:he|she|they|it|[A-Z][a-z]+(?: [A-Z][a-z]+)?|the \w+)\s+(?:said|asked|says|asks|mumbled|murmured|whispered|called|shouted|cried|answered|replied|added|breathed)\b")
+
+
+def clarity_hits(prose):
+    """W-98 / WRITING §8.2: clipped narration fragments and bare address lines."""
+    hits = []
+    for para in prose.split("\n"):
+        para = para.strip()
+        if not para or para.startswith(("#", "*", "|", ">", "-", "<!--")):
+            continue
+        for m in QUOTE.finditer(para):
+            q = m.group(0)
+            rest = para[m.end():]
+            if 1 <= len(C.words(q)) <= 2 and re.search(r"\.[\"\u201d]$", q) and re.match(r"\s*[A-Z]", rest) and QUOTE.search(rest):
+                hits.append(("address", para[:90]))
+        for sent in re.split(r"(?<=[.!?\u2026])\s+", QUOTE.sub(" ", para)):
+            sent = sent.strip()
+            n = len(C.words(sent))
+            if 1 <= n <= 2 and not sent.startswith("*") and not TAG.match(sent):
+                hits.append(("fragment", sent[:60]))
+    return hits
 
 
 def unquoted(text):
@@ -187,6 +219,14 @@ def run():
         prf = [m.group(0) for m in PROOF.finditer(p)]
         if prf:
             msg = f"{tag} PROOF: court logic ('{prf[0]}') — in ATG power decides truth, not evidence; let strength answer (W-64, canon/study/POWER_SYSTEM.md §2)"
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # CLARITY (W-98): clipped, elliptical, poetic lines; canon states things in full sentences
+        ch_hits = clarity_hits(p)
+        cl = len(ch_hits) * 1000 / nw
+        if cl > style.get("clarity_per_1000", 2.0):
+            eg = "; ".join(f"{k}: '{t}'" for k, t in ch_hits[:6])
+            msg = (f"{tag} CLARITY: {cl:.1f} clipped/elliptical lines per 1000 (canon 0–2.9, median ~0.9) — "
+                   f"name who, what and why in full canon sentences (W-98, WRITING §8.2). {len(ch_hits)} hit(s), e.g. {eg}")
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):

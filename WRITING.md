@@ -155,6 +155,30 @@ The author: "don't put morden style put canon style." My W-52 lines ("first the 
 
 `tools/lint_prose.py` now measures it: **CADENCE** (words per sentence, WARN under 11.5; canon Ch.4–13 runs 11.5–17.9 by the same count, median ~15), **ELLIPSIS** (WARN under 3 per 1000; canon median ~7) and **MODERN** (a modern-idiom list; FAIL on a draft).
 
+### 8.2 · Clear statement, not poetic or elliptical lines (USER, W-98, second offence)
+
+The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she looks at all fifty-four."` and wrote: "things should be like clear and clean and canon style but you do poetic… I completely don't want you to do a mistake second time." That was the third time I had been told about this (W-43, W-55, W-98). The line made the reader work out three things the page never said: *who* "she" was (Chu Yueli, last named pages earlier), *what* "fifty-four" counted (Profound Entrances), and *why* it mattered (her master would examine them before leaving). It sat in a run of the same habit: "Four left." "Twelve. Thirteen." "Still yours." "She went." "Sixteen." "All fifty-four."
+
+**Rules:**
+1. **Name the actor.** A pronoun points only to a person named in the same or the previous sentence. A third person in dialogue gets the name or title the speaker would use ("Master", "Senior Chu", "your master"), not a bare "she".
+2. **Name the thing and the number.** Write "the last four sealed entrances", "all fifty-four Profound Entrances", "the porridge debt", never a bare "four" or "fifty-four" or "it".
+3. **State the meaning.** If a line matters because of what follows ("so tonight he had to open the last eighteen"), the page says so. Nothing important is carried by implication alone.
+4. **No fragment beats.** No one- or two-word narration sentences ("Four left." "He stopped." "One. Then the next."). Join them into the full sentence canon would write: "Four entrances were still sealed." "The fifty-first entrance opened, and then the fifty-second."
+5. **No cryptic or aphoristic dialogue.** Characters speak in full canon sentences that answer what was asked ("The porridge debt is still yours to collect", not "Still yours"). Banter keeps its playfulness but stays plain.
+6. **Bare-address lines are rare.** `"Yuan." Her eyes had opened. "…"` once in a scene at most; prefer: Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four entrances."
+7. **No image endings.** A section ends on what happened and what someone feels or decides, said plainly, not on an image left for the reader to decode.
+
+**Before and after (Chapter 10, W-98):**
+
+| Before | After |
+|---|---|
+| Four left. He sat with the sweat running off his jaw… and looked at the four dark places in her he could feel and not touch. | Four entrances were still sealed. Sweat was running down his jaw… He could feel those four sealed points clearly, and he could not touch them. |
+| "Yuan." Her eyes had opened. "Tomorrow she looks at all fifty-four." | Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four entrances." |
+| "I'm not tearing you to please your master's arithmetic, Qing Lian." | "I won't tear you apart just so your master's count comes out right, Qing Lian." |
+| He kept the porridge for himself after all. | So he collected the porridge debt himself after all. |
+
+`tools/lint_prose.py` **CLARITY** now counts narration fragments of one or two words (speech tags excepted) and bare-address lines per 1000 words: FAIL on a draft over 2.0 (canon Ch.4–36 runs 0–2.9, median ~0.9 by the same count), WARN on an accepted chapter, with every hit listed. The metric cannot see an unnamed "she" inside a long line, so rule 1 and rule 3 are also part of every cold read: for each line of dialogue, ask *who*, *what* and *why* and check that the page answers.
+
 ## 9 · No forced peace (USER, W-44)
 
 The author: "One thing serious mistake you trying or forceing actually things to peaceful or healthy or balance… one of biggest serious problem." He is right. My default was to smooth every conflict: ice and fire agreeing at once with no cost, Yuan's anger brought down by someone else, insults answered with only a quip, Che's darkness erased, everyone tidily content by the end of a scene.

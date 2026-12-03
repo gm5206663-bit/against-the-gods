@@ -4,6 +4,16 @@
 
 ---
 
+## 76th pass · W-98 · 2026-12-03 · Poetic, elliptical prose: second offence, fixed and gated
+
+The author quoted my Chapter 10 line `"Yuan." Her eyes had opened. "Tomorrow she looks at all fifty-four."` and wrote: "you do poetic… i completely don't want you to do a mistake second time." He was right, and it was the third ruling on the same habit (W-43, W-55, W-98). The line hid who "she" was (Chu Yueli), what fifty-four counted (Profound Entrances) and why it mattered (her examination before leaving).
+
+**Why the gates missed it:** SIMILE counts comparisons and CADENCE averages sentence length; neither sees a one-word beat or a cryptic reply. A new count (narration fragments of one or two words, speech tags excepted, plus bare-address lines) puts canon Ch.4–36 at 0–2.9 per 1000 (median ~0.9) and my Chapters 01–09 at 2.2–4.9 before this pass.
+
+**Fixed:** Chapter 10's prose rewritten in full in plain canon statement, same five sections, beats, facts and O-rows (O068, O069): names and terms stated, consequences stated, no fragment beats (CLARITY 1.9 → under 1.5; about 5.8k words). In Chapters 04–09 (drafts), 23 lines rewritten, among them "Still yours." → "The porridge debt is still yours to collect.", "One. Then the next. Then the next." → "and then he moved on to the next entrance, and the one after that", "Sixteen." → "The boy was sixteen years old.", "She always is, when I don't know." → "Master is always close by, even when I don't know she is there.", "She's mine first." → "But she is my wife first, and your disciple second." Footer quotes, RELATIONSHIPS and ROMANCE brought in line. Chapter 01 (accepted, 3.2) and Chapter 02 (awaiting re-acceptance, 2.9) measured and left untouched; offered to the author as a REVISION.
+
+**Gate:** `lint_prose.py` CLARITY (FAIL on a draft over 2.0 per 1000, WARN on an accepted chapter, every hit listed); selftest mutation. WRITING §8.2 (seven rules and a before/after table); L58; P-008 opened and paid; AUTHOR_WORDS W-98.
+
 ## 75th pass · W-97 · 2026-12-03 · Chapter 10 drafted (canon Ch.33–36 and night 4)
 
 The author: "Next chapter". I asked two questions (O061's fourteen-a-night limit against O055's last eighteen on night 4; whether Chu Yueli watches night 4). He skipped them and said "Try again". Under OPEN-18 I decided, labelled both decisions WORKING, and flag them in the reply.

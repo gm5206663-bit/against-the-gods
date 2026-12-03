@@ -28,7 +28,7 @@ Built 2026-12-01 (W-62: "do what's possible for you… you are my partner"). Sou
 1. **His taste:** strong, beautiful women (O043). Strength means more than a realm: will, pride, skill, a spine.
 2. **Qingyue is first in his heart, always.** That never changes (O043). Whoever else comes into his life, she stays first.
 3. **Desire, stated plainly.** He says what he wants and doesn't dress it up. Not crude, not shy.
-4. **Possessive, openly.** He marks what's his where rivals can see it: the neck mark aimed at Yulong; "She's mine first" to Chu Yueli; "Look all you like." He doesn't hide jealousy, he acts on it.
+4. **Possessive, openly.** He marks what's his where rivals can see it: the neck mark aimed at Yulong; "She is my wife first, and your disciple second" to Chu Yueli; "Look all you like." He doesn't hide jealousy, he acts on it.
 5. **Her will counts.** Possessive never means forced. Anyone who takes a woman as a cauldron is a villain in this novel (DUAL_CULTIVATION §1), and Yuan despises it.
 6. **Never drops a desire, may change the method.** The Frozen Cloud wait is the model: "Then we wait", and he complains about it every night.
 7. **Playful.** Teasing is part of how he courts (the mosquito, "I'll make sure it bites again… I mean, I'll deal with it").

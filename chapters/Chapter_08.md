@@ -43,7 +43,7 @@ Yuan knew the token, because Elder Gu had left it with the old man two years ago
 
 "I used it the night of the hall, after Xiao Bo," Xiao Lie said. "Three Sword Souls in front of the whole council… the Villa had a right to hear it from me before it heard it from the street." He turned the token so that the dawn caught it. "It answered an hour ago: the Villa Master is sending an elder named Ling Wugou to bring you home in the Villa's name, and he will be here tomorrow."
 
-Tomorrow. At the bridal-chamber window her master had granted Qingyue a month, and Yuan had meant to spend every day of it beside her; now the Villa would have him on the fifth.
+The Villa's elder would arrive tomorrow. At the bridal-chamber window her master had granted Qingyue a month, and Yuan had meant to spend every day of it beside her; now the Villa would have him on the fifth.
 
 "Tomorrow…" Yuan said.
 
@@ -55,7 +55,7 @@ Yuan's eyes narrowed, and he said nothing yet.
 
 Yuan thought about it for the space of three breaths.
 
-"It means whatever they came to do," he said, "they'll do to someone else…"
+"It means that whatever the Sect came here to do, they'll do it to someone else in our house instead of me…" he said. "To Che, or to Lingxi."
 
 Xiao Lie only looked at him, and that was answer enough.
 
@@ -283,7 +283,7 @@ A hand caught his sleeve.
 
 "Big Brother." Che kept his voice low. "Leave it. Every word you say for me today, they'll take out of Little Aunt." His grip tightened. "They want you to, so look at Yulong's face."
 
-Yuan looked. Yulong was watching him with bright, hungry eyes, waiting for the fire he had laid to catch. Yuan stood very still, and gave it nothing.
+Yuan looked at Yulong. Yulong was watching him with bright, hungry eyes, waiting for the fire he had laid to catch. Yuan stood very still, and gave it nothing.
 
 Che let go of his sleeve and turned to the steps. "Clan Master, you needn't trouble to pronounce it. I'll walk out on my own feet."
 
