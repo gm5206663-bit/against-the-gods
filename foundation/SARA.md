@@ -261,7 +261,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-03 — eighty-eighth pass: he never backs away, and the Villa gives him what he should have
 
 - **W-110:** the author rejected Yuan's "Then wait for me" to Ling Jie and the bare Villa arrangement. I had let a seven-level gap decide a scene before its causes did, and I had given the Master's own disciple less than canon's Villa gives a guest. Now Yuan draws at once and takes the third of three exchanges on his causes (Innate Sword Heart, the crossing points read on first sight, three Sword Souls, the fifty-four, the Talent in the second meeting, Hengliu), and pays four steps, five steps, numb arms and two cuts for it. The Villa gives him a token with his imprint, a spatial ring, a monthly pellet issue by canon's names, a courtyard with a cultivation room over the range's profound energy, the Terrace, the grounds and the Ancestral Hall, and gifts from the Master, Ling Yun and the Villa Mistress (O077, B-42, L66).
-- **The date:** I wrote the W-109 records as 2026-12-01 and told the author that was today. It was 2026-12-03. Corrected everywhere; the error is named in the reply.
+- **The date:** the session clock says 2026-12-01; the project's records since W-105 say 2026-12-03. In W-109 I asserted the clock's date to the author and called the earlier entries "later than today" instead of reporting the clash. The W-109 records now carry 2026-12-03 so the ledger runs in order, and the reply names the clash for the author to settle.
 
 ### 2026-12-03 — eighty-seventh pass: Chapter 13, and the Villa Mistress
 
