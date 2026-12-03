@@ -4,6 +4,25 @@
 
 ---
 
+## 87th pass · W-109 · 2026-12-01 · Chapter 13, the Blood of the Heretic God
+
+The author: "Next chapter".
+
+**Read first:** canon Ch.43–46 in full (`Sara/study/novel/en/atg_ch43.txt` to `atg_ch46.txt`), with Ch.47 read to fix the stop; the manhua's ch.35 pp.12–14 and ch.36–38 viewed page by page (notes in `Sara/study/manhua/VIEWED_CH35-38.md`; the pictures deleted after viewing). The plan was written before the prose: the ARC_02 Ch.43–46 row was rewritten from the reading, Ch.47–50 got a new placeholder, and `canon/SCENE_COVERAGE_013.md` (beats 331–366) was filled.
+
+**Mistakes found and fixed:**
+1. In my first draft, three lines in Che's panels told what Jasmine thought ("even my father could not bear this", "how could he have a will like that", "no one outside her family had dared meet her eyes"). The focal character is Che. Now he sees her face and draws his own conclusion, as the coverage row said he would.
+2. The draft said Ling Jie, at Spirit 2, was "two realms and a half" above Yuan at True 5. It is seven levels. Fixed.
+3. The draft had Gu Yunting complain of "two years" of telling Yuan about the turn. He first met Yuan at about fifteen (O020), so it is "a whole year". Fixed in the chapter and RELATIONSHIPS.
+4. The gates caught one shorthand line ("her smile stopped reaching her eyes"), negation at 17.6 per 1000 words, short cadence, two altered coverage beats without an O/D row, a WORKING row (O066) missing from the card's STAGING line, and thirty-five unregistered terms. All fixed. Thirty-three TERMS rows were added, each with its canon source; the ones that canon first uses after Ch.46 (Ling Jie Ch.161, Villa Mistress Ch.200, Xuanyuan Yufeng Ch.202, Senior Brother Ch.60) have "early:" reasons.
+5. A W-108 leftover: BUTTERFLY_EFFECTS had no blank line before "## 3". Fixed.
+
+**Written:** `chapters/Chapter_13.md` (draft, about 4,900 words of prose); O076 (WORKING, OPEN-18); C043 (canon Ch.43–46, verified); C027 verified (Ch.45–46); B-40 carried; B-37 and B-38 carried forward; S-06 updated; T14b; STATUS, STORY, WORLD_STATE, RELATIONSHIPS and ADAPTATION_LOG synced; CANON.md index.
+
+**Choices that were mine (OPEN-18, revisable):** the Villa Mistress learns from Yuan himself on day 9, with Ling Jie and Gu Yunting present. She stops short of canon's later "sluts and witches". Ling Jie is at Spirit 2 at fourteen, below canon's Spirit 3 at fifteen and a half. The joke under her skirt is said once and plainly. The manhua's beating and its offer to ease the pain were refused.
+
+**Gates:** run_all 0 FAIL · 17 WARN (the two new ones are Chapter 13's donghua line and the OC's share of panels, 2 of 5); selftest below.
+
 ## 86th pass · W-108 · 2026-12-03 · The trials read in full, and Yuan's design finished
 
 The author: "continue your research and check everything like plan of Yuan in dragon and phonixe God trials, dragon phonix God bloodline and others many things, check and understand everything".

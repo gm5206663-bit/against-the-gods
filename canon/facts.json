@@ -305,11 +305,11 @@
    "id": "C027",
    "claim": "Yun Che later opens all 54 of his own entrances with the Sky Poison Pearl and says he could do it without it, given Purifying Medicine.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.45-46."
+   "note": "Read on the page W-109 (2026-12-01): Ch.45 (\"Sky Poison… Purification!\": all fifty-four open in under half a minute) and Ch.46 (\"as long as we find the Purifying Medicine, I can still find a method to open all my profound entrances\")."
   },
   {
    "id": "C028",
@@ -460,6 +460,16 @@
    "owner": "canon/study/HEAVENLY_SWORD_VILLA.md",
    "status": "canon",
    "note": "Ch.200–203 read in full at novelfull 2026-12-03 (W-107). Ch.200 prints the second son once as 'Ling Chen': a translation slip, refused (TERMS Variants); canon's name is Ling Jie (Ch.202 'Ling Yun and Ling Jie'). Canon gives no compass bearing for the range."
+  },
+  {
+   "id": "C043",
+   "claim": "Jasmine's three conditions and the Heretic God's profound veins (Ch.43–46): (1) within thirty years a Netherworld Udumbara Flower (extremely Yin, blooms once in twenty-four years, withers in three days), three Profound Beast Cores of the Tyrant Profound Realm or above (none seen in Blue Wind for a thousand years) and at least thirty-five kilos of Purple Veined God Crystal (refined from Purple Veined Heaven Crystal, a fingernail's worth from a house-sized piece), to rebuild her body once the Pearl has cleared the poison from her soul; (2) the Sovereign Profound Realm within thirty years; (3) take her as master ('Thirteen'; he is sixteen); he refuses to kowtow and she forces him down and dislocates his shoulder. The Indestructible Blood of the Heretic God (the last True God of the Era of the Gods; found a month before) devours the old veins and grows new ones in under two minutes, erasing all strength: eleven entrances open, zeroth level of the Elementary Profound Realm. All fifty-four must be open to bring out its power (with twenty, thirty years; with eleven, not in a hundred); the Pearl opens all fifty-four. Seven Gates in the trunk in the shape of the Big Dipper; the Heretic God Arts need no cultivation, one realm per gate, attribute Berserk; realms Heretic Soul, Burning Heart, Purgatory, Rumbling Heaven, Hell Monarch; the sixth and seventh unknown; a gate beyond the body's limit injures or kills; with his body now the first gate kills. Jasmine sleeps three days in the Pearl; Che walks away from Cyan Forest Town into the Scarlet Dragon Mountain Range.",
+   "class": "P",
+   "grade": "verified",
+   "status": "canon",
+   "witness": "W-01",
+   "owner": "canon/SCENE_COVERAGE_013.md",
+   "note": "Read in full W-109 (Sara/study/novel/en/atg_ch43.txt to atg_ch46.txt); manhua ch.35–38 agree in order (VIEWED_CH35-38)."
   }
  ],
  "authored_facts": [
@@ -1287,6 +1297,17 @@
    "ruling": "Sara's decision under the author's delegation (OPEN-18), inside O073; revisable",
    "witness": "W-01",
    "note": "Canon gives no day count for the walk; two hundred kilometres in five and a half days is about forty kilometres a day on foot. B-38: Xiao Ba and Xiao Jiu do not come back."
+  },
+  {
+   "id": "O076",
+   "claim": "Chapter 13's authored staging (S1, S3) and its two bends in Yun Che's thread. Yuan's thread, days 7–9 at Heavenly Sword Villa: on day 7 Gu Yunting has him run the Five Returning Forms on the practice ground below the Master's courtyard; Ling Yuefeng comes down and corrects the turn from Backwash into Divided River (his weight is on the back foot when Backwash ends) and sets the Sword Soul exercise: hold one behind his back where his eyes cannot reach it while he runs the forms (five breaths on day 7, fifteen that evening, thirty by day 9; 'in three months, the whole sequence'); Ling Jie, the Master's second son, fourteen, at the second level of the Spirit Profound Realm (canon: Spirit 3 at fifteen and a half, Ch.161), watches and promises to call him Senior Brother when he can win. True 5 settles on the night of day 8. On the evening of day 9 the Villa Mistress, Xuanyuan Yufeng, comes to his courtyard with Ling Jie, asks after his family and his marriage, and hears from Yuan himself that his wife is Xia Qingyue, Chu Yueli's disciple at Frozen Cloud; she goes cold at the surname Chu and tells him Frozen Cloud women make men forget where they belong; he answers that his wife sent him to the Villa herself; Gu Yunting, present, asks him never to say the surname Chu in front of her, and he agrees for Gu Yunting's sake (B-40: she learns before the ceremony, from the disciple, not from her husband). Yun Che's thread: what he sees under Jasmine's skirt (canon Ch.43–44) is said once and plainly, without lingering (the author's standing order on restraint; the manhua's coarser version and the beating refused).",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "canon/SCENE_COVERAGE_013.md",
+   "ruling": "Sara's decision under the author's delegation (OPEN-18), inside O073; revisable",
+   "witness": "W-01",
+   "note": "Ling Jie's realm at fourteen is Sara's estimate below canon's Spirit 3 at fifteen and a half. The Villa Mistress's words stop short of canon's later 'sluts and witches' (Ch.235, 603): a first meeting with her husband's disciple."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

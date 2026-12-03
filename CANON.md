@@ -139,3 +139,4 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/SCENE_COVERAGE_010.md` | the same for Chapter 10 (beats 200 and 203–236, canon Ch.33–36 and night 4) |
 | `canon/SCENE_COVERAGE_011.md` | the same for Chapter 11 (beats 237–280, canon Ch.37–38; donghua ep.5 unavailable, owed) |
 | `canon/SCENE_COVERAGE_012.md` | the same for Chapter 12 (beats 281–330, canon Ch.39–42; manhua ch.30–35 viewed; donghua unavailable) |
+| `canon/SCENE_COVERAGE_013.md` | the same for Chapter 13 (beats 331–366, canon Ch.43–46; manhua ch.35–38 viewed; donghua unavailable) |

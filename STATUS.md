@@ -2,7 +2,7 @@
 
 **Owns: the live state of the project at a glance.**
 
-<!-- SYNC: Chapter 12 (drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
+<!-- SYNC: Chapter 13 (drafted 2026-12-01, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49, cadence revision accepted W-70) -->
 
 ---
 
@@ -35,22 +35,25 @@
 | 10 | The Name Yun | **draft** | Ch.33–36 re-caused and re-placed: the Star Concealing Pill; the Guest Hall (Yulong, Kuangyun's one-handed attendant, boasts of the porridge and plans Che's road and Lingxi in a year, O069); the stab that breaks nothing left, the fires, the debt (the tongue and the tendons), the blood on the wall; the old room shared with Yuan and Lingxi's word alone (B-17); Xiao Lie's history under the pagoda tree (the name Yun) and the vow re-made for a family at home (D16); night 4: the fourteenth and the stop, Chu Yueli at the window carries the current through its turn (O068), the last four, the twenty-one, True 5 at dawn; Chu Yueli's alibi (B-34) | 2026-12-03 (Sara, W-97; ~5.5k words; Che's panels S1–S3, Xiao Lie's S4, Yuan's S5) |
 | 11 | The Heavenly God's Spiritual Veins | **draft** | Ch.37–38: Xiao Ying's grave at first light (the kowtow, the tablet for Sikong Han and New Moon City, Lingxi's "Tell him he promised", the oath, "My name is Yun Che"); Chu Yueli's full examination an hour after sunrise, by the door (none closed, the twenty-one clean), the count and the name, the Heavenly God's Spiritual Veins, first on the page; "how did a True Profound boy know" and the bargain: Milady and no one else (O070); Yuan repays night 4 by opening six of Chu Yueli's sealed entrances with Qingyue's Profound Energy carried through the grown paired circulation (O072, the author W-103); Yuan's own fifty-four kept off his face (O047); the Clan Master at the gate and the alibi aloud; Ling Wugou bows to Xiao Lie first and gives the token back to the family (O071, B-27, B-34); Kuangyun's chase refused by Moshan, Chengzhi rides with the Sect (O069, B-29); the farewells at the western gate; the flight north-west, Yuanba's veins, the hilltop above the fork (O056) | 2026-12-03 (Sara, W-102; ~5.5k words; Che's S1, Yuan's S2 and S5, Xiao Lie's S3, Qingyue's S4) |
 | 12 | A Jasmine Dyed Red with Blood | **draft** | Ch.39–42 and the Villa (arc 2 opens; both threads alternate): Yuan and Ling Wugou at a hill-town inn on night 5 (the frost scars, "Can you hold a sword?"; alone, the paired circulation does not run, B-37); Che on the small roads with eighteen hundred coins and Lingxi's bundle; day 6 at Heavenly Sword Villa: Gu Yunting at the gate, the Villa Master Ling Yuefeng asks after the family, measures True 5 and the Frozen Cloud energy in both arms, hears Chu Yueli's name, accepts Yuan's kept word (O074, B-39), corrects the Sword Soul, sets the ceremony for day 16; the first letter to Qingyue kept in the drawer; day 10 at Cyan Forest Town (Moshan's view): Yin Long and the Silver Dragon Mercenary Group, Xiao Ba breaks them, Kuangyun sends Xiao Ba after Che openly, Moshan objects with the Sect Master's rule and then keeps silent (O073, O075, B-38); the herbs and the powder; the Scarlet Dragon Mountain Range; Jasmine kills Xiao Ba and Xiao Jiu, the poison's rebound, the wolf, the blood, her verdict on his veins and her offer: "Profound veins with the strength of a god!" | W-105 |
+| 13 | The Blood of the Heretic God | **draft** | Ch.43–46 and the Villa (both threads alternate): day 7 on the practice ground (the Five Returning Forms, the Master corrects the turn from Backwash into Divided River, the Sword Soul held behind his back; Ling Jie, Spirit 2 at fourteen: "When you can beat me, I'll call you Senior Brother"); Jasmine's three conditions (the Netherworld Udumbara Flower, three Tyrant cores, thirty-five kilos of Purple Veined God Crystal; the Sovereign Profound Realm; kneel), the shoulder stamped out of joint; day 9, the Villa Mistress Xuanyuan Yufeng hears from Yuan that his wife is Chu Yueli's disciple, and his answer (B-40, O076); the Indestructible Blood of the Heretic God, the rebirth, eleven entrances, all fifty-four by the Pearl; the Seven Gates and the Heretic God Arts; into the range | 2026-12-01 (Sara, W-109; Ch.43–46 read, manhua ch.35–38 viewed) |
 
 ## Current state
 
-Mirrors `python3 tools/state.py --current` (Chapter 12 footer).
+Mirrors `python3 tools/state.py --current` (Chapter 13 footer).
 
-- Yuan realm: True Profound 5 (held; a little more settled on the night of day 5; the Villa Master: "nearly settled")
+- Yuan realm: True Profound 5 (settled on the night of day 8)
 - Entrances open: 54 (held); by canon's count the Heavenly God's Spiritual Veins as well (O047); still known to Qingyue only
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; one shown to the Villa Master on day 6 and corrected: his eyes, not his Sword Intent, hold it)
-- Hengliu: on his back (O052); the Villa Master knows Qiu Shouyi's repair
+- Sword Souls: 3 (held); one held behind his back where he cannot see it: five breaths on day 7, fifteen that evening, thirty by the evening of day 9; "in three months, the whole sequence" (O076)
+- Five Returning Forms: the turn from Backwash into Divided River corrected by the Master on day 7 (weight forward at the end of Backwash)
+- Hengliu: on his back (O052)
 - Virgin Seed: intact (O022)
-- Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); back at the Frozen Cloud Immortal Palace with Qingyue (off the page)
-- Paired circulation: grown on day 5 (O051, O072); does not run when Qingyue is not beside him (found on the night of day 5, B-37)
+- Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); at the Frozen Cloud Immortal Palace with Qingyue (off the page)
+- Paired circulation: does not run when Qingyue is not beside him (B-37); Yuan cultivates alone at the Villa
 - Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open, the Heavenly God's Spiritual Veins (O070); in seclusion at the Frozen Cloud Immortal Palace (O066); Spirit 1 after she leaves (O055)
-- Location: Yuan at Heavenly Sword Villa from the afternoon of day 6, in a small courtyard below the Master's; the ceremony is set for day 16; Yun Che at the edge of the Scarlet Dragon Mountain Range south of Cyan Forest Town, in the afternoon of day 10, with Jasmine awake; Kuangyun, Moshan and Chengzhi at the Cyan Forest Town inn, waiting for Xiao Ba and Xiao Jiu; Xiao Lie and Lingxi at home with the token
-- Wounds: Yuan: frost scars on both forearms (knitting) · Yun Che: five cuts on the neck from Jasmine's fingers; right forefinger bitten; shoulder of his robe torn by the wolf (skin unbroken); blistered feet · Jasmine: the Absolute God Slaying Poison rebounding after two uses of her power, held down by the Pearl and his blood · Xiao Ba: dead (cut to pieces by Jasmine) · Xiao Jiu: dead (destroyed by Jasmine) · Yin Long: both arms broken; three of his men with broken bones · Xiao Yulong: as Chapter 11 (left behind on his bed)
+- Yun Che: the Heretic God's profound veins (C027, C043); 54 of 54 entrances open by the Sky Poison Pearl; the zeroth level of the Elementary Profound Realm; the Seven Gates closed; three conditions accepted (the three items and the Sovereign Profound Realm within thirty years; Jasmine as his master, called "Jasmine")
+- Location: Yuan in his courtyard at Heavenly Sword Villa (evening of day 9); the ceremony on day 16; Yun Che walking south into the Scarlet Dragon Mountain Range, away from Cyan Forest Town (evening of day 10); Jasmine inside the Pearl for three days; Kuangyun, Moshan and Chengzhi at the Cyan Forest Town inn, Xiao Ba and Xiao Jiu not returned; Xiao Lie and Lingxi at home with the token
+- Wounds: Yuan: frost scars on both forearms (nearly healed) · Yun Che: left shoulder forced out of its joint by Jasmine and set back by himself (aching); the cut in his chest where the blood entered; five cuts on the neck; right forefinger bitten; blistered feet; hungry since the morning · Jasmine: the poison driven deeper into her soul by two uses of her power; three days' sleep in the Pearl to clear it
 
 ## Open threads (pointer)
 
@@ -58,8 +61,8 @@ Mirrors `python3 tools/state.py --current` (Chapter 12 footer).
 
 ## Acceptance
 
-Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapter 02 was revised in W-93 (one line, canon copy) and awaits re-acceptance. Chapters 03–12 are drafts. Uploading is not acceptance.
+Chapters 01–02 accepted (`chapters/ACCEPTED.json`); Chapter 01 re-accepted W-91 after the W-86 fix. Chapter 02 was revised in W-93 (one line, canon copy) and awaits re-acceptance. Chapters 03–13 are drafts. Uploading is not acceptance.
 
 ## Reseal
 
-MANIFEST.sha256 is regenerated by `tools/seal.py` at the end of every pass (latest: W-105, 2026-12-03).
+MANIFEST.sha256 is regenerated by `tools/seal.py` at the end of every pass (latest: W-109, 2026-12-01).

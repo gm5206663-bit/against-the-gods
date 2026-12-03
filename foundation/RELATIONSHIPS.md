@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 12 (drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 13 (drafted 2026-12-01, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,14 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 13 moved (draft, 2026-12-01)
+
+- **Jiang Yuan – Ling Yuefeng:** the Master comes down to the practice ground and fixes in one sentence a fault Yuan has carried since he was fourteen; sets the Sword Soul exercise and leaves Gu Yunting to count.
+- **Jiang Yuan – Gu Yunting:** "I have been telling you about that change for a whole year"; the warning about the surname Chu; Yuan yields "for you, not for her".
+- **Jiang Yuan – Ling Jie:** frank curiosity; "When you can beat me, I'll call you Senior Brother"; "Then wait for me"; "My mother isn't usually like that."
+- **Jiang Yuan – Xuanyuan Yufeng:** polite questions, then cold at Chu Yueli's name; "Remember which sect you belong to"; answered to her face (B-40, O076). Hostile from day 9.
+- **Yun Che – Jasmine:** master and disciple on his terms ("Jasmine", no kowtow, but he kneels); the shoulder; what he saw; the blood given as gift and punishment; her shock at his silence and at the fifty-four; she sleeps, and he goes on alone (canon Ch.43–46).
 
 ## What Chapter 12 moved (draft, 2026-12-03)
 
