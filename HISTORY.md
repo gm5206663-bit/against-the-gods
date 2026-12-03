@@ -4,6 +4,41 @@
 
 ---
 
+## 70th pass · W-92 · 2026-12-02 · audit: the root files
+
+The author: "Continue". Read in full: README, STORY, RULES, WRITING, LESSONS, the three REVISION records, HISTORY (and OPEN, PROBLEMS, STATUS in W-90). Fixed:
+- README: the status and "Latest chapter" (still Chapter 01), the missing POWER_MAP and study files, the chapter file name, the missing `private_history.py` row, and the false "`Sara/` is never pushed".
+- STORY: the checkpoint (still the wedding morning); the Chapter 07 summary ("two methods", "Yuan sends Qingyue to the transmitter", the order of Moshan's refusal, the bride's return missing); the Chapter 05 tea; the arc-end table (junior disciple, Qingyue's Spirit 1); the ladder's end (Ancestral God); names added (Ling Wugou, Moshan, the Elders, O064).
+- RULES: gates 22 (Ensemble, L51/L52/L54) and 23 (Backing, L53); pass step 0b (ensemble_brief) and step 2 (all three sources together, W-79/W-85); the full footer format; the dead `STATUS §9` pointer.
+- WRITING: the accepted chapters' lengths; all three sources together; the world keeps its own day (L54).
+- LESSONS: K14 struck (reversed by O053/O063); a note on F3 for this project's 4–5k rule; the W-76 table noted under L32; L55 added.
+- New: `REVISION_2026-12-02_CH01_W80_W86.md`, the record owed since W-80/W-86.
+- This log is now newest first throughout; the `foundation/SARA.md` ledger is in order.
+
+## 69th pass · W-91 · 2026-12-02 · the author's answers to the W-90 questions
+
+Gu Yunting: "You make yourself" → Sara's decision kept and recorded as O064 (WORKING, OPEN-18): away at the Villa through the wedding days; Ling Wugou carries his word; CAST, VILLA and HEAVENLY_SWORD_VILLA now cite O064. Chapter 01: "Okay" → re-accepted with the W-86 fix (`tools/accept.py`); STATUS, SCENE_COVERAGE_001/002 and the Chapter 01–02 header comments (stale "Awaiting re-acceptance" since W-49) corrected. Housekeeping: "Okay" → no `.cache` was left in the workspace; both git stores compacted with `git gc`. The W-76 combat table went unanswered, so under OPEN-18 Sara does not adopt it (realm-by-realm outcomes are the equivalence the archive withdrew, CHARACTER_STATS §5, L32). OPEN.md: nothing waits on the author.
+
+## 68th pass · W-90 · 2026-12-02 · audit: canon/ and three root files
+
+The author: "Continue". Every file under canon/ read in full (RESEARCH, SOURCE_ARCHIVE, SCENE_COVERAGE_001–007, facts.json, the eight study files), then CANON.md, OPEN.md, PROBLEMS.md and STATUS.md. Found and fixed: the reading records still described day one (novel Ch.1–36 owed, manhua ch.1–4, donghua clips); SCENE_COVERAGE_007 and the Chapter 07 footer kept Moshan's pre-W-84 line and plural "methods"; SCENE_COVERAGE_005 lacked the bride's tea; POWER_SYSTEM put Yuan two realms above every young man; XIA_QINGYUE_LIFE replayed canon Ch.31; STATUS said no chapter was accepted and hid Chapter 01's stale sha; OPEN said nothing waited on the author while four questions did. Missing and now carried: Xiao Chengzhi as the Sect's natural choice once Yulong is crippled (B-29, C017), the Third Elder Xiao Ze and the Fourth Elder Xiao Cheng, chief of law enforcement (Ch.25, 29–32), Chu Yueli's own cause at the assembly (Ch.32), two donghua age variants (CANON §3). C020 verified from Ch.32. Gates: see the commit.
+
+## 67th pass · W-86–W-89 the full audit (2026-12-02)
+
+Every file read in full, tracked in `Sara/drafts/AUDIT_TRACKER.md`: chapters (W-86–W-87), characters (W-88), foundation (W-89). Night-4 timing for the last eighteen entrances; POWER_MAP brought to Chapter 07; KNOWLEDGE S-10 corrected; TECHNIQUES constitution rows; TALENT under W-75; Discoveries footers in Ch04 and Ch07.
+
+## 66th pass · W-85 "things naturally going" (2026-12-02)
+
+Bride's tea (Ch05), Dongling restored (Ch05, Ch07), the bride's third-day return with Hongyi and Yuanba (Ch07), Yuanba's canon whereabouts corrected, donghua ep.4 subtitles re-downloaded (private), ensemble_brief "Who would naturally be there", L54, `Sara/drafts/AUDIT_W85.md`.
+
+## 62nd–65th passes · W-80–W-84 (2026-12-02)
+
+W-80 Qing Lian (O059, address lock). W-81 his private habits (O060). W-82 the entrance-opening method given in full (O061; MARRIAGE §4, TECHNIQUES). W-83 the needles were Shen Ruyan's (O062). W-84 the Villa's backing (O063): canon ranks Heavenly Sword Villa first of the Four Great Sects, the Xiao Sect third; Moshan refuses to judge the Villa's disciple and forbids Kuangyun his wife; Yulong's one method goes to Lingxi; POWER_MAP §3b; L53.
+
+## 61st pass · W-79 · "use everything together, completely" (2026-12-02)
+
+Audit of Chapter 07 against every card, wire, butterfly and foundation at once (L52). Placed Xia Hongyi (absent since the wedding); Qingyue signals Chu Yueli on her own decision; Lingxi's voice restored to her card (fierce, not tearful; the scolding at breakfast); Che's one line to Qingyue (B-11); Xiao Gu at the stump; Yuan's Space affinity on the page (O033). New `tools/ensemble_brief.py`; SCENE_COVERAGE_007 "Where everyone is"; Kuangyun's card voice filled; B-20 re-caused; RELATIONSHIPS, WORLD_STATE, TIMELINE, ADAPTATION_LOG, STATUS synced.
+
 ## 2026-12-02 — Natural (Sara, sixtieth pass)
 
 - **The author (W-78):** "Che'er is married now??? … serious mistake … Xiao Che has very little in chapter 6, he's not where he should naturally be … you don't create original things naturally … understand, apply and correct."
@@ -11,7 +46,7 @@
 - **Corrected, Chapter 07:** the grave now speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and a Che who weighs people. Che follows Yuan to the gate, reads the burst channels with a physician's eye, and Yuan tells him the porridge is still his ("you've left me the hardest part"). Lingxi tells Xiao Lie that Che said the Powder cannot help him. A residue scan of Chapters 01–07 found one more: Chapter 06's "grandson of his own blood" (Yuan knows Che is not; now "the grandson who carried the Xiao name").
 - **Corrected, Chapter 06:** new scene "Brother Yulong, Your Face" (canon Ch.17's infirmary moved forward, Che's panel): Che, there for the bite and his own herbs, presses Xiao Yang about the porridge and reads Yulong in Yang's eyes as Yulong walks in; Xiao Gu bares the frost palm; Che keeps the debt ("It was my bowl"). The chapter trimmed back under 5.5k; KNOWLEDGE S-08, XIAO_CHE, B-28, both SCENE_COVERAGE files updated.
 - **Applied:** lesson **L51**; a residue lock in tools/config.json (fails "Che'er is married", "Che's wife", "married Xiao Che", "Qingyue my wife", "Come sleep on the bed").
-- **Flagged, not changed (accepted chapter):** Chapter 01 has Che's memory call him "the only grandson of the Fifth Elder"; in this house Yuan is the second grandson. It can be read as "the only Xiao grandson"; the author decides.
+- **Flagged, not changed (accepted chapter):** Chapter 01 has Che's memory call him "the only grandson of the Fifth Elder"; in this house Yuan is the second grandson. It can be read as "the only Xiao grandson"; the author decides. *(Resolved: fixed W-86, re-accepted by the author W-91.)*
 
 ## 2026-12-02 — The hand that reached (Sara, fifty-ninth pass)
 
@@ -433,27 +468,3 @@
 - Wrote `chapters/Chapter_01.md` skeleton.
 - Decisions inherited from the house system (THE TWIN / engine): canon-is-floor, witness grading, the 12-gate, the pass workflow, L-01…L-10, never-average, counts-printed-not-written. Adapted to *Ni Tian Xie Shen*.
 - **Awaiting author:** OC brief (OPEN-01), source hierarchy ruling (OPEN-02), calendar (OPEN-03), first divergence point (OPEN-04), OC ceiling (OPEN-05), GitHub/visibility (OPEN-06), first-arc scope (OPEN-07).
-
-## 61st pass · W-79 · "use everything together, completely" (2026-12-02)
-
-Audit of Chapter 07 against every card, wire, butterfly and foundation at once (L52). Placed Xia Hongyi (absent since the wedding); Qingyue signals Chu Yueli on her own decision; Lingxi's voice restored to her card (fierce, not tearful; the scolding at breakfast); Che's one line to Qingyue (B-11); Xiao Gu at the stump; Yuan's Space affinity on the page (O033). New `tools/ensemble_brief.py`; SCENE_COVERAGE_007 "Where everyone is"; Kuangyun's card voice filled; B-20 re-caused; RELATIONSHIPS, WORLD_STATE, TIMELINE, ADAPTATION_LOG, STATUS synced.
-
-## 62nd–65th passes · W-80–W-84 (2026-12-02)
-
-W-80 Qing Lian (O059, address lock). W-81 his private habits (O060). W-82 the entrance-opening method given in full (O061; MARRIAGE §4, TECHNIQUES). W-83 the needles were Shen Ruyan's (O062). W-84 the Villa's backing (O063): canon ranks Heavenly Sword Villa first of the Four Great Sects, the Xiao Sect third; Moshan refuses to judge the Villa's disciple and forbids Kuangyun his wife; Yulong's one method goes to Lingxi; POWER_MAP §3b; L53.
-
-## 66th pass · W-85 "things naturally going" (2026-12-02)
-
-Bride's tea (Ch05), Dongling restored (Ch05, Ch07), the bride's third-day return with Hongyi and Yuanba (Ch07), Yuanba's canon whereabouts corrected, donghua ep.4 subtitles re-downloaded (private), ensemble_brief "Who would naturally be there", L54, `Sara/drafts/AUDIT_W85.md`.
-
-## 67th pass · W-86–W-89 the full audit (2026-12-02)
-
-Every file read in full, tracked in `Sara/drafts/AUDIT_TRACKER.md`: chapters (W-86–W-87), characters (W-88), foundation (W-89). Night-4 timing for the last eighteen entrances; POWER_MAP brought to Chapter 07; KNOWLEDGE S-10 corrected; TECHNIQUES constitution rows; TALENT under W-75; Discoveries footers in Ch04 and Ch07.
-
-## 68th pass · W-90 · 2026-12-02 · audit: canon/ and three root files
-
-The author: "Continue". Every file under canon/ read in full (RESEARCH, SOURCE_ARCHIVE, SCENE_COVERAGE_001–007, facts.json, the eight study files), then CANON.md, OPEN.md, PROBLEMS.md and STATUS.md. Found and fixed: the reading records still described day one (novel Ch.1–36 owed, manhua ch.1–4, donghua clips); SCENE_COVERAGE_007 and the Chapter 07 footer kept Moshan's pre-W-84 line and plural "methods"; SCENE_COVERAGE_005 lacked the bride's tea; POWER_SYSTEM put Yuan two realms above every young man; XIA_QINGYUE_LIFE replayed canon Ch.31; STATUS said no chapter was accepted and hid Chapter 01's stale sha; OPEN said nothing waited on the author while four questions did. Missing and now carried: Xiao Chengzhi as the Sect's natural choice once Yulong is crippled (B-29, C017), the Third Elder Xiao Ze and the Fourth Elder Xiao Cheng, chief of law enforcement (Ch.25, 29–32), Chu Yueli's own cause at the assembly (Ch.32), two donghua age variants (CANON §3). C020 verified from Ch.32. Gates: see the commit.
-
-## 69th pass · W-91 · 2026-12-02 · the author's answers to the W-90 questions
-
-Gu Yunting: "You make yourself" → Sara's decision kept and recorded as O064 (WORKING, OPEN-18): away at the Villa through the wedding days; Ling Wugou carries his word; CAST, VILLA and HEAVENLY_SWORD_VILLA now cite O064. Chapter 01: "Okay" → re-accepted with the W-86 fix (`tools/accept.py`); STATUS, SCENE_COVERAGE_001/002 and the Chapter 01–02 header comments (stale "Awaiting re-acceptance" since W-49) corrected. Housekeeping: "Okay" → no `.cache` was left in the workspace; both git stores compacted with `git gc`. The W-76 combat table went unanswered, so under OPEN-18 Sara does not adopt it (realm-by-realm outcomes are the equivalence the archive withdrew, CHARACTER_STATS §5, L32). OPEN.md: nothing waits on the author.

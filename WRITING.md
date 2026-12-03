@@ -25,7 +25,7 @@
 
 A chapter outside the band fails RULES gate 10. Choose the levels by chapter type and state them on the card.
 
-**Length (USER, W-34).** A chapter is **4,000–5,000 words** of prose, the length of the accepted Chapters 01 (3,756) and 02 (4,424). The length is filled with scenes, never with summary: more beats walked, more reaction in the room, more of the people in it. `tools/lint_prose.py` warns outside 3,500–5,500 (`config.json` `style.chapter_words`).
+**Length (USER, W-34).** A chapter is **4,000–5,000 words** of prose, the length of the accepted Chapters 01 and 02 (about 3.8k and 4.4k when first accepted; about 4.1k and 4.8k after the W-46 rewrite). The length is filled with scenes, never with summary: more beats walked, more reaction in the room, more of the people in it. `tools/lint_prose.py` warns outside 3,500–5,500 (`config.json` `style.chapter_words`).
 
 ---
 
@@ -100,7 +100,9 @@ The author's OC(s) get a voice law in `foundation/OC.md`: a one-line "how they s
 
 **Point of view.** §6 governs: Yuan is the main viewpoint; canon beats stay with their owners; one mind per unit.
 
-**Using the adaptations (OPEN-02).** The novel decides what happens; the manhua and donghua show how it looks. Take faces, clothes, rooms, light and blocking from them wherever they agree with the novel, and note each in the coverage file.
+**Using the adaptations (OPEN-02, W-79, W-85).** The novel decides what happens; the manhua and donghua show how it looks. All three are opened together for every chapter and every correction, never one alone. Take faces, clothes, rooms, light, blocking and lines from the adaptations wherever they agree with the novel, and note each in the coverage file.
+
+**The world keeps its own day (L54).** The people who would naturally be there (the household, family outside the clan, backers, servants, the maid) and the customs of the day (the bride's tea, the third-day return) are on the page whether or not the plot needs them. A removed canon beat leaves its person a day of their own (L51).
 
 **Failures I watch for (learned from the author's reassessment of another project, W-35; my words).**
 - A scene is not a receipt for an old correction. If a beat exists only to show a complaint was fixed, it is dead.

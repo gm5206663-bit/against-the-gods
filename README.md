@@ -4,7 +4,7 @@
 
 Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`).
 
-**Status, 1 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapters 01 and 02 accepted by the author (W-33); Chapters 03, 04 and 05 drafted and awaiting the author, at 4–5k words (W-34). Before drafting, run `python3 tools/brief.py` and re-read everything its §0 lists (W-38, W-65). Only the author accepts a chapter; uploading a file does not accept it.
+**Status, 2 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapters 01 and 02 accepted by the author (W-33, re-accepted W-49 and W-70; Chapter 01's W-86 fix re-accepted W-91); Chapters 03–07 drafted (canon Ch.4–24) and awaiting the author, at 4–5k words (W-34). Chapter 08 (canon Ch.25–36, donghua ep.4) is next, after the W-86 full audit (`Sara/drafts/AUDIT_TRACKER.md`). Live state: `STATUS.md`. Before drafting, run `python3 tools/brief.py` and re-read everything its §0 lists (W-38, W-65). Only the author accepts a chapter; uploading a file does not accept it.
 
 **Steward:** Sara. All foundation, canon, tooling and chapter bookkeeping below are maintained by Sara unless a file says otherwise. The author decides story and source questions (see `OPEN.md`).
 
@@ -41,16 +41,16 @@ Against the Gods — Project (Current)/
 │                        OC, TALENT (Adaptation Talent), NATURAL_TALENTS, TECHNIQUES,
 │                        KNOWLEDGE (who knows what),
 │                        RELATIONSHIPS, TIMELINE, WORLD_STATE, ADAPTATION_MODULE,
-│                        ADAPTATION_LOG, BUTTERFLY_EFFECTS, OPENING_MATRIX,
+│                        ADAPTATION_LOG, BUTTERFLY_EFFECTS, OPENING_MATRIX, POWER_MAP,
 │                        MARRIAGE, ROMANCE, FAMILY_HISTORY, SWORD_PATH, FATE,
 │                        CHARACTER_STATS, SARA
 ├── characters/          one full file per person (README is the index and template)
 ├── canon/               RESEARCH, facts.json, scene coverage,
 │                        SOURCE_ARCHIVE (map of the author's Yuan archive in Drive),
 │                        study/ (topic studies: power system, dragons, bodies, dual cultivation,
-│                        trials, Qingyue)
+│                        trials, Qingyue, Heavenly Sword Villa, donghua ep.1–3)
 ├── tools/               the sixteen-layer suite + brief, accept, seal, private_history (table below)
-├── chapters/            Chapter_NN_*.md
+├── chapters/            Chapter_NN.md, ACCEPTED.json (the author's acceptances)
 └── Sara/                Sara's workshop: tracked, except her private files (W-67, `Sara/README.md`)
 ```
 
@@ -83,6 +83,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | — | `tools/accept.py` | records the **author's** acceptance of a chapter (hash-protected) |
 | — | `tools/index_chapters.py` | chapter list from the cards |
 | — | `tools/seal.py` | regenerates MANIFEST.sha256 |
+| — | `tools/private_history.py` | versions Sara's private files in the local `.sara-private.git`, outside the public tree (W-67) |
 | — | `tools/_common.py` | shared reader (chapter format lives here once) |
 
 ## Source and scope
@@ -94,13 +95,13 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 
 ## Latest chapter
 
-Chapter 01, "A Good Beginning" (canon Ch.1–3, the wedding morning): rewritten 2026-12-01 after the author's rejection, eight titled scenes, awaiting acceptance.
+Chapter 07, "The Hand That Reached" (canon Ch.17–24, day 3: the grave, Yulong's hand at the gate, the bride's return, the Xiao Sect's arrival, Moshan's refusal, the Powder, fourteen entrances): drafted 2026-12-02, awaiting the author.
 
 ## Links & backups
 
-- Drive root: created 2026-12-01 under "Against the Gods — Project (Current)".
-- GitHub (public, OPEN-06): https://github.com/gm5206663-bit/against-the-gods. First pushed 2026-12-01 through GitHub's device sign-in, which the author approved in his browser (public-repo scope only). Each push is a deliberate snapshot, never auto-sync, and never carries a credential. `Sara/` is never pushed.
-- Sara's private files (`Sara/`) and the private workshop manifest are excluded from any public snapshot.
+- Drive: the project folder "Against the Gods — Project (Current)" was created 2026-12-01; the study pictures were moved there (`Sara/study_images/`). The full sync waits for Chapter 10 (OPEN-06).
+- GitHub (public, OPEN-06): https://github.com/gm5206663-bit/against-the-gods. First pushed 2026-12-01 through GitHub's device sign-in, which the author approved in his browser (public-repo scope only). Each push is a deliberate snapshot, never auto-sync, and never carries a credential. The next push waits for Chapter 10 (OPEN-06).
+- `Sara/` is tracked except her private files (`tools/config.json` `private_paths`, `.gitignore`; W-67), which `tools/publish_check.py` keeps out of every public snapshot.
 
 ## Honesty notes (carried from the house system)
 

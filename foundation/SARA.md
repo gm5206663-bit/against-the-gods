@@ -210,6 +210,38 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 - **The author (W-67):** "Do." `Sara/` is tracked now, except the private files (his words, his carried master files, the archive provenance, the canon study texts), which get their own local history through `tools/private_history.py`. Xiao Bo has his own cast row, O028 points to O045, and the thirty-third pass heading is fixed. Lesson L43.
 
+### 2026-12-02 — fifty-second pass: added up
+
+- **The author (W-68)** explained why Yuan stands above his realm. Checked in canon (Ch.192, 230), written as `foundation/CHARACTER_STATS.md` §6 and O046–O051: almost invincible at the same realm. Lesson L44.
+
+### 2026-12-02 — fifty-third pass: his master
+
+- **The author (W-69)** named Yuan's master, Ling Yuefeng, and made Hengliu part of him, with tribulation thunder and a heavy price if it breaks. The Villa read in full chapters and written as `canon/study/HEAVENLY_SWORD_VILLA.md`, C039, O052, O053. My Gu Yunting assumption corrected everywhere. Lesson L45.
+
+### 2026-12-02 — fifty-fourth pass: watched
+
+- **The author (W-70)** accepted the Chapter 01–02 cadence revision; both re-accepted. Donghua episodes 1–3 watched in full (`canon/study/DONGHUA_S1_EP01-03.md`); P-005 paid; the Yulong-name variant withdrawn.
+
+### 2026-12-02 — fifty-fifth pass: the hall
+
+- **The author (W-71):** "Next chapter." Chapter 06 drafted from canon Ch.14–16, manhua ch.9–10 and donghua ep.3: Xiao Bo's pressure in the Elders' hall, the three Sword Souls, the "wasted treasures" barb answered, Yulong over the wall, the first of Qingyue's thirty-three entrances. O054, `canon/SCENE_COVERAGE_006.md`. Lesson L47.
+
+### 2026-12-02 — fifty-sixth pass: four days
+
+- **The author (W-72):** Qingyue stays with Yuan four days. Canon's count checked (C040: about four to five days), placed as O055: she leaves on day 5 with Kuangyun's party; True 5 on the last night, Spirit 1 after. Every week-based checkpoint rewritten.
+
+### 2026-12-02 — fifty-seventh pass: the road north
+
+- **The author (W-73):** Yuan leaves with Qingyue, they part on the road, and a canon elder takes him. Ling Wugou (Ch.204) chosen and recorded (C041, O056); B-27 for the two grandsons leaving on one day.
+
+### 2026-12-02 — fifty-eighth pass: the room bends, he stands
+
+- **The author (W-75):** a Spirit 1 aura cannot do that to Yuan, and the Innate Sword Heart (his counterpart to her Heart of Snow Glazed Glass) was missing from the hall. Chapter 06's hall rewritten; O057; POWER_SYSTEM §6.1 now measures "stronger" in fact; L49.
+
+### 2026-12-02 — fifty-ninth pass: the hand that reached
+
+- **The author (W-76, W-77):** a combat assessment given in the reply; then "Yuan cuts Yulong if he knows he tried to touch his wife, without a second thought." Asked what and when: the hand plus his cultivation, in Chapter 07. O058; Chapter 06's night now has Qingyue keep the reach to herself; Chapter 07 written (canon Ch.17–24); B-28; L50.
+
 ### 2026-12-02 — sixtieth pass: natural
 
 - **The author (W-78):** "Che'er is married now???" and Che absent from Chapter 06. The grave line adapted; Che given his natural day (the infirmary on day 2, the gate on day 3); a residue lock added; L51.
@@ -220,34 +252,8 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **The author (W-85, W-86):** "there is many things you missed"; "you start to forget many things… check everything completely every single file". He was right. The bride's tea, Dongling and the third-day return restored (L54); then a file-by-file audit in `Sara/drafts/AUDIT_TRACKER.md`: chapters (W-86–W-87), characters (W-88), foundation (W-89). The audit found POWER_MAP three chapters stale, KNOWLEDGE's S-10 giving the grave's secret to people who were not there, and the last eighteen entrances recorded on the wrong night against Chapter 07.
 - **Lesson for me:** a ruling changes every file that repeats it, and the files that repeat it are the ones I stop reading.
 
-### 2026-12-02 — fifty-ninth pass: the hand that reached
+### 2026-12-02 — sixty-eighth to seventieth passes: canon/ read through, the author's answers, the root files
 
-- **The author (W-76, W-77):** a combat assessment given in the reply; then "Yuan cuts Yulong if he knows he tried to touch his wife, without a second thought." Asked what and when: the hand plus his cultivation, in Chapter 07. O058; Chapter 06's night now has Qingyue keep the reach to herself; Chapter 07 written (canon Ch.17–24); B-28; L50.
-
-### 2026-12-02 — fifty-eighth pass: the room bends, he stands
-
-- **The author (W-75):** a Spirit 1 aura cannot do that to Yuan, and the Innate Sword Heart (his counterpart to her Heart of Snow Glazed Glass) was missing from the hall. Chapter 06's hall rewritten; O057; POWER_SYSTEM §6.1 now measures "stronger" in fact; L49.
-
-### 2026-12-02 — fifty-seventh pass: the road north
-
-- **The author (W-73):** Yuan leaves with Qingyue, they part on the road, and a canon elder takes him. Ling Wugou (Ch.204) chosen and recorded (C041, O056); B-27 for the two grandsons leaving on one day.
-
-### 2026-12-02 — fifty-sixth pass: four days
-
-- **The author (W-72):** Qingyue stays with Yuan four days. Canon's count checked (C040: about four to five days), placed as O055: she leaves on day 5 with Kuangyun's party; True 5 on the last night, Spirit 1 after. Every week-based checkpoint rewritten.
-
-### 2026-12-02 — fifty-fifth pass: the hall
-
-- **The author (W-71):** "Next chapter." Chapter 06 drafted from canon Ch.14–16, manhua ch.9–10 and donghua ep.3: Xiao Bo's pressure in the Elders' hall, the three Sword Souls, the "wasted treasures" barb answered, Yulong over the wall, the first of Qingyue's thirty-three entrances. O054, `canon/SCENE_COVERAGE_006.md`. Lesson L47.
-
-### 2026-12-02 — fifty-fourth pass: watched
-
-- **The author (W-70)** accepted the Chapter 01–02 cadence revision; both re-accepted. Donghua episodes 1–3 watched in full (`canon/study/DONGHUA_S1_EP01-03.md`); P-005 paid; the Yulong-name variant withdrawn.
-
-### 2026-12-02 — fifty-third pass: his master
-
-- **The author (W-69)** named Yuan's master, Ling Yuefeng, and made Hengliu part of him, with tribulation thunder and a heavy price if it breaks. The Villa read in full chapters and written as `canon/study/HEAVENLY_SWORD_VILLA.md`, C039, O052, O053. My Gu Yunting assumption corrected everywhere. Lesson L45.
-
-### 2026-12-02 — fifty-second pass: added up
-
-- **The author (W-68)** explained why Yuan stands above his realm. Checked in canon (Ch.192, 230), written as `foundation/CHARACTER_STATS.md` §6 and O046–O051: almost invincible at the same realm. Lesson L44.
+- **W-90 ("Continue"):** all 19 canon/ files and CANON.md read in full. The reading records were still dated to day one. Moshan's pre-W-84 line was still in the Chapter 07 footer. Chengzhi was found as the Sect's natural choice (B-29), and the Third and Fourth Elders were named. OPEN, PROBLEMS and STATUS were corrected.
+- **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
+- **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.

@@ -28,6 +28,8 @@
 | 18 | **Technique** | an ability appears with no `foundation/TECHNIQUES.md` row; a row lacks type, origin, grade (or "no canon grade stated"), mastery, execution, cost or growth; a feat is graded with an exact realm-equivalent rank (LESSONS K6, K7, E-series) |
 | 19 | **Point of view** | a unit (scene or `* * *` break) has no focal line in `### Panels`; a panel's focal character is not on the page; a non-OC panel cites neither a canon chapter nor an AU row; a panel knows what its holder couldn't (cold read; `WRITING.md` §6) |
 | 20 | **Coherence** | a living doc points at a file that doesn't exist, still treats a resolved OPEN question as open, or a folder index misses a file (`tools/coherence_check.py`; LESSONS B15) |
+| 22 | **Ensemble** | someone who would naturally be there that day (household, family outside the clan, backers, servants, the maid) is missing without a cause; a custom of the day is skipped; a canon line is kept without being re-asked; a removed beat leaves a person with no day (LESSONS L51, L52, L54; SCENE_COVERAGE "Where everyone is") |
+| 23 | **Backing** | a power acts against someone without weighing who stands behind them, by canon's order (`foundation/POWER_MAP.md` §3b; LESSONS L53, W-84) |
 | 21 | **Public safety** | the public tree holds a credential, an e-mail address, or a private file; `.gitignore` stops excluding a private path (`tools/config.json` `private_paths`) (`tools/publish_check.py`; LESSONS H16) |
 
 **Hard fails, no repair in the same pass:** a chapter with no card · a fact from memory · an averaged detail · an OC name too early · a time-lapse over a pivotal beat · writing an OC as less capable than the cast around them, treating the canon lead as incapable of growth, or forcing an unchanged canon outcome despite the divergence.
@@ -40,8 +42,12 @@
 0. brief + read first            python3 tools/brief.py — its §0 lists what to re-read before any writing:
                                  the newest author words, OC.md, WRITING §8–10, POWER_SYSTEM §6, ROMANCE §2,
                                  POWER_MAP, the newest lessons (config read_first; W-65)
+0b. ensemble                     python3 tools/ensemble_brief.py — answer "Who would naturally be there"
+                                 (household, outside family, backers, the day's customs; L54) and fill
+                                 SCENE_COVERAGE "Where everyone is" (L52); POWER_MAP §3b before any power acts (L53)
 1. identify source boundaries   exclude unrelated later/novel passages; the index cutoff is only heuristic
-2. read that span in full       novel text + the manhua pages + the donghua where reachable; note gaps
+2. read that span in full       novel text + the manhua pages + the donghua, all three together, every chapter
+                                 and every correction (W-79, W-85); test the tools before calling one unreachable (L46)
 3. inventory in source order    identify retained, altered, already shown and deferred beats
 4. write                         chapters/ — one pass, the beat written once (LESSONS F1)
 5. check                         python3 tools/run_all.py  (--selftest after any tool edit)
@@ -88,7 +94,7 @@
 
 ## 4 · OC continuity — manual check before and after writing
 
-The author has stressed that how the OC fits into the story needs as much care as his powers. For any scene in which an OC's ability, training, growth, recovery or elapsed time matters, compare the actual manuscripts with `STATUS §9`, `foundation/OC.md`, `foundation/ADAPTATION_MODULE.md` and the latest author directions. Summaries and passing tools cannot replace this comparison.
+The author has stressed that how the OC fits into the story needs as much care as his powers. For any scene in which an OC's ability, training, growth, recovery or elapsed time matters, compare the actual manuscripts with `STATUS.md` (Current state), `foundation/CHARACTER_STATS.md` §5, `foundation/OC.md`, `foundation/ADAPTATION_MODULE.md` and the latest author directions. Summaries and passing tools cannot replace this comparison.
 
 1. **Start from what the OC has already become.** Identify earlier established abilities and their real conditions; do not reset the OC to an old state.
 2. **Count the time and causes.** What training, combat, ordinary life, rest, recovery and environmental exposure have actually occurred.
@@ -134,7 +140,13 @@ OC PRESENT: yes | no — <the cause, shown as a scene>
 - B1 <cause (D##)> -> <effect>
 ### Wires
 SPENT: … · ALIVE: … · RESTED: …
-SPECTATOR TEST: PASS | FAIL
+### Discoveries
+- S-NN <who> -> <how>   (or: none)
+### Panels
+- S1 · focal: <name> · source: Ch.N … / AU O###
+SPECTATOR TEST: PASS — …
+PERSONALITY TEST: PASS — …
+COST TEST: PASS — …
 ```
 
 `STATUS: accepted` is set only on the author's word and recorded with `tools/accept.py`; after that, any change to the body needs a `REVISION_*.md` record (LESSONS G8).
@@ -161,4 +173,4 @@ SPECTATOR TEST: PASS | FAIL
 | 16 | `publish_check.py` | gate 21 · H16, the no-credentials rule |
 | — | `selftest.py` | H2: every checker proven able to fail |
 
-**Never weaken a checker to pass it. After any tool edit: `python3 tools/run_all.py --selftest`.** Gates 3, 7–12 and 13 remain human/source review; gate 4 is half mechanical (layer 12 catches spoken leaks, not every inference a character draws).
+**Never weaken a checker to pass it. After any tool edit: `python3 tools/run_all.py --selftest`.** Gates 3, 7–12, 13, 22 and 23 remain human/source review (22 is helped by `tools/ensemble_brief.py`); gate 4 is half mechanical (layer 12 catches spoken leaks, not every inference a character draws).

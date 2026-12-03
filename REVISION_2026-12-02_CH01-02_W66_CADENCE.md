@@ -4,7 +4,7 @@
 
 **Status:** **accepted 2026-12-02 (W-70, the author: "Okay")**; the drafts were copied over both chapters and re-accepted with `tools/accept.py` (new hashes in `chapters/ACCEPTED.json`); the drafts were then removed. Before that it was a proposal, with the full texts kept as Sara's drafts (Sara/drafts, Chapter_01_W66 and Chapter_02_W66, W-67) while the old accepted text stood.
 **Author's words (W-66):** offered "rework Ch.04/05 cadence now, and prepare a Ch.01–02 revision for approval", he answered: "Okay".
-**On his word:** the two drafts are copied over the chapters and re-accepted with `tools/accept.py`. Until then nothing moves.
+**Done on his word (W-70):** the two drafts were copied over the chapters and re-accepted with `tools/accept.py`. Chapter 01 changed twice after that; see `REVISION_2026-12-02_CH01_W80_W86.md`.
 
 ## What changes
 

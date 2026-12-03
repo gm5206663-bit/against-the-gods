@@ -2,7 +2,7 @@
 
 **Owns: the record of the W-42 line corrections to the accepted `chapters/Chapter_01.md` and `chapters/Chapter_02.md`.**
 
-**Status:** applied for the author's acceptance; each line can be reverted on his word.
+**Status:** applied; carried into the W-46 rewrite, which the author re-accepted (W-49, and the cadence revision W-70). Each line can still be reverted on his word.
 **Cause:** the author asked Sara to check the chapters she wrote (W-42). A full re-read of Chapters 01–04 against each other and canon found these points in the accepted chapters.
 
 | Chapter | Was | Now | Why |

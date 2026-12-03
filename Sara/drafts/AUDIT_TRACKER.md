@@ -13,7 +13,7 @@ The author: "check everything completely every single file, things, words." This
 8. Sources: novel, manhua and donghua for the span (W-64, W-70).
 
 ## Next
-root files: HISTORY.md, LESSONS.md, README.md, the three REVISION files, RULES.md, STORY.md, WRITING.md (OPEN, PROBLEMS, STATUS done W-90); then Sara/, tools/. Ordered (chapters W-86–W-88; characters W-88; foundation W-89; canon W-90).
+Sara/: QUICK-REFERENCE, README, UNDERSTANDING, docs/03_the_growth_ledger, drafts/AUDIT_W85, drafts/CH05_CARRY, study/novel/READING_CH01-06; then tools/ (26 rows); then re-read novel Ch.25–36, manhua ch.15–20, donghua ep.4, and draft Chapter 08.
 
 ## Order
 chapters → characters → foundation → canon → root files → Sara → tools
@@ -88,18 +88,18 @@ chapters → characters → foundation → canon → root files → Sara → too
 | canon/study/TRIALS.md | 1395 | **done** (W-90): consistent |
 | canon/study/XIA_QINGYUE_LIFE.md | 1211 | **done** (W-90): arc-1 row had Ch.31 as canon (W-84); the treatment wording; her silent cost shown in Ch06–07 |
 | CANON.md | 1656 | **done** (W-90): W-01/W-04/W-05/W-06 rows stale; departure contest now O055; zhengtu adopted in Ch03; two donghua variants (age eighteen, '18 years'); folder index missing two study files |
-| HISTORY.md | 10867 | pending |
-| LESSONS.md | 9515 | pending |
+| HISTORY.md | 10867 | **done** (W-92): read through; entries are dated records, so superseded statements stand as history. The 61st–69th passes were appended oldest-first under a newest-first log (now reordered). The 60th pass's "only grandson" flag was marked resolved |
+| LESSONS.md | 9515 | **done** (W-92): K14 (unbacked junior disciple) struck, reversed by O053/O063; F3 note (4–5k, W-34); K2 O025→O055; the W-76 table noted under L32; L55 added |
 | OPEN.md | 1787 | **done** (W-90): 'Rulings needed: Nothing' hid four open author questions (Gu Yunting, Ch01 re-acceptance, W-76 table, housekeeping); OPEN-08's 'first mornings'; OPEN-13 WORKING wording |
 | PROBLEMS.md | 482 | **done** (W-90): P-002 still dated day one (Ch.4–6 Chinese, donghua clips); P-004 not marked superseded by O055 |
-| README.md | 1474 | pending |
-| REVISION_2026-12-01_CH01-02_CONTINUITY.md | 220 | pending |
-| REVISION_2026-12-01_CH01-02_W46.md | 531 | pending |
-| REVISION_2026-12-02_CH01-02_W66_CADENCE.md | 321 | pending |
-| RULES.md | 2014 | pending |
+| README.md | 1474 | **done** (W-92): status and latest chapter still Chapter 01; POWER_MAP and two study files missing from the map; Chapter_NN name; private_history row; '`Sara/` is never pushed' false (W-67) |
+| REVISION_2026-12-01_CH01-02_CONTINUITY.md | 220 | **done** (W-92): status said awaiting acceptance |
+| REVISION_2026-12-01_CH01-02_W46.md | 531 | **done** (W-92): 'its hashes stay in ACCEPTED.json' false since W-49 |
+| REVISION_2026-12-02_CH01-02_W66_CADENCE.md | 321 | **done** (W-92): 'Until then nothing moves' stale; pointer to the new W-80/W-86 record, which was missing (written: REVISION_2026-12-02_CH01_W80_W86.md) |
+| RULES.md | 2014 | **done** (W-92): no gates for ensemble (L51/52/54) or backing (L53), now 22 and 23; step 0b ensemble_brief; step 2 'donghua where reachable' → all three always; footer format lacked Discoveries, Panels, two TESTS; dead STATUS §9 pointer |
 | STATUS.md | 867 | **done** (W-90): facts row (C020–C028, O027–O028 WORKING); 'No chapter accepted' contradicted the ledger; Ch01 stale sha not shown; Ch07 'methods'; Ch06/07 word counts ~4.7k (are ~5.5k); open-threads pointer to resolved OPEN-13/15 |
-| STORY.md | 1775 | pending |
-| WRITING.md | 2747 | pending |
+| STORY.md | 1775 | **done** (W-92): §3 checkpoint still the wedding morning; §4 Chapter 07 'two methods', transmitter, Moshan's order, bride's return missing; Chapter 05 tea; arc-end table; ladder end; names |
+| WRITING.md | 2747 | **done** (W-92): accepted lengths; all three sources together (W-79/W-85); L54 paragraph |
 | Sara/QUICK-REFERENCE.md | 874 | pending |
 | Sara/README.md | 659 | pending |
 | Sara/UNDERSTANDING.md | 663 | pending |
@@ -158,3 +158,7 @@ Also W-90: SOURCE_ARCHIVE C020 split; facts C016 note → O055; C030 note names 
 ## W-91 · the author's answers
 
 O064 (Gu Yunting away, delegated); Chapter 01 re-accepted; git gc; W-76 table not adopted. Audit continues at the root files listed under ## Next.
+
+## W-92 · root files (12)
+
+All root files are now done, including the new REVISION_2026-12-02_CH01_W80_W86.md (written this pass, so it is not in the size table). Biggest finds: STORY §4 still described Chapter 07 as it was before W-84; README pointed at Chapter 01; RULES had no gate for L51–L54; LESSONS K14 contradicted O053/O063; an accepted chapter had been edited without its REVISION record. Lesson L55.
