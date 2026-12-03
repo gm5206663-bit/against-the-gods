@@ -23,13 +23,13 @@ After his brother had gone out and Little Aunt had come back in, Xiao Che kept l
 
 *Grandfather's hair is completely white, and it turned white because of this family's grief.*
 
-Even if this second life did nothing else, even if all it ever did was let that old man stop worrying, he had to live, and live well. So what if the profound veins were broken? He was the successor of a medical saint, and given the right herbs, in three weeks he could make these profound veins whole again.
+Even if this second life did nothing else, even if all it ever did was let that old man stop worrying, he had to live, and live well. So what if the Profound Veins were broken? He was the successor of a medical saint, and given the right herbs, in three weeks he could make these Profound Veins whole again.
 
 "Hmph."
 
 Xiao Lingxi had planted herself in front of him with her lips pushed out.
 
-Xiao Lingxi was the daughter of Xiao Lie's middle years, his aunt in name, though she had turned fifteen only this year and was a year younger than Xiao Che, and already her beauty was the kind people turned to look at. Her profound strength stood at the early sixth level of the Elementary Profound Realm, which was nothing next to Xia Qingyue but more than respectable, and the clan treasured her for it.
+Xiao Lingxi was the daughter of Xiao Lie's middle years, his aunt in name, though she had turned fifteen only this year and was a year younger than Xiao Che, and already her beauty was the kind people turned to look at. Her Profound Strength stood at the early sixth level of the Elementary Profound Realm, which was nothing next to Xia Qingyue but more than respectable, and the clan treasured her for it.
 
 "Sat up half the night!" she said. "And I worried myself sick for nothing, when I heard you two through the wall, laughing until the third watch! What was so funny? Xia Qingyue, I bet. Every boy in this city goes stupid at her name, and tonight she'll be living in our house, so I suppose you'll stand there gawking at your sister-in-law like all the rest of them. She's Floating Cloud City's number one beauty, huh!"
 

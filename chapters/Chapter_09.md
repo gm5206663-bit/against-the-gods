@@ -54,7 +54,7 @@ Then Qingyue let go of Yuan's hand, and stepped sideways into Xiao Ba's path.
 
 She did it without hurry, her water-blue skirt barely moving, and stood between Xiao Ba and the girl behind Yuan's back with her face as cold and smooth as a frozen pond. "So when the Sect's men cannot go through him, they go round him," she said. "And when going round fails, they use force?"
 
-"Out of the way, girl." Xiao Ba's voice was bored. He lifted his hand, with a thread of profound energy already gathered in the palm, to move her aside by the shoulder.
+"Out of the way, girl." Xiao Ba's voice was bored. He lifted his hand, with a thread of Profound Energy already gathered in the palm, to move her aside by the shoulder.
 
 Yuan raised two fingers together as a sword-finger.
 
@@ -80,9 +80,9 @@ Her aura lay over the courtyard, cold and vast and perfectly calm, and for a lon
 
 "She… she's floating. Nothing's holding her up. It's the Profound Floating Technique!"
 
-The words spread through the courtyard at once. Every cultivator in Floating Cloud City knew them from stories: a body held in the sky by its own profound strength alone, the mark of the Sky Profound Realm, which no one in this little city had ever reached. Yuan saw the First Elder's mouth hang open, and Xiao Bo's bandaged throat working, and the Clan Master half rise from his bow.
+The words spread through the courtyard at once. Every cultivator in Floating Cloud City knew them from stories: a body held in the sky by its own Profound Strength alone, the mark of the Sky Profound Realm, which no one in this little city had ever reached. Yuan saw the First Elder's mouth hang open, and Xiao Bo's bandaged throat working, and the Clan Master half rise from his bow.
 
-Xiao Moshan had opened his eyes, and his profound sense went up toward her once and came back at once, and for the first time since he had walked through the clan gate, his face moved.
+Xiao Moshan had opened his eyes and probed her Profound Strength once, and for the first time since he had walked through the clan gate, his face moved.
 
 "The Frozen Cloud Seven Fairies," he said, very low.
 
@@ -146,7 +146,7 @@ Then one of the Xiao Sect's men had lifted his hand toward Qingyue's shoulder, a
 
 But in the instant before her wind struck, she had seen the boy's finger come up, and she had felt what was on it. It was Sword Intent, fine and dense and utterly without hesitation, in a body that was only in the fourth level of True Profound. For one breath she had been certain that the Villa's newest disciple was going to put that finger through a Xiao Sect throat in front of the whole city, and that Heavenly Sword Villa and the Xiao Sect would be at war within the month, with her disciple standing in the middle of it. So she had come down a little faster than she meant to.
 
-And when Qingyue bowed beneath her and said *Master*, Chu Yueli's profound sense had touched her disciple as it had done every day for four years, out of habit, and stopped.
+And when Qingyue bowed beneath her and said *Master*, Chu Yueli had probed her disciple's Profound Strength as she had done every day for four years, out of habit, and stopped.
 
 Three nights ago, at the bridal-chamber window, the girl's meridians had been what they had always been: twenty-one Profound Entrances open from birth, and thirty-three sealed, which no elixir and no art of the palace had ever moved. Now thirty-six of her Profound Entrances stood open. Her Profound Energy flowed through the newly opened entrances smoothly and steadily, and there was no trace of the damage a pill forcing them open would have left; each new Profound Entrance had been opened gently from the inside, by someone who knew exactly where its seal lay. That was why the girl's hands had warmth in them. In three nights, someone had done what Frozen Cloud's elders had called impossible.
 
@@ -154,7 +154,7 @@ Chu Yueli's eyes had gone to the boy before she could stop them. He had smiled b
 
 Now she stood on the top step and looked at him properly, for the first time in daylight.
 
-The boy was sixteen years old. His profound energy ran hot through his meridians even at rest, with a heat that no Xiao Clan body should have had. There were frost scars on both his forearms, his eyes had turned cheerful again as soon as the danger passed, and her disciple's fingers were in his again.
+The boy was sixteen years old. His Profound Energy ran hot through his meridians even at rest, with a heat that no Xiao Clan body should have had. There were frost scars on both his forearms, his eyes had turned cheerful again as soon as the danger passed, and her disciple's fingers were in his again.
 
 *That one,* she thought, as she had thought on the wedding night. *Of all the men in the empire, she chose him, and it was his hands that opened her sealed Profound Entrances.*
 
@@ -280,7 +280,7 @@ Qingyue stood with her back to the city and waited, as she had waited every time
 
 Qingyue said nothing.
 
-"At the window, three nights ago, twenty-one of your Profound Entrances were open, as they have been since the day I found you. Thirty-three were sealed, which no elixir in my palace could move." Chu Yueli's eyes were unreadable. "Today, thirty-six are open. Opened from the inside, one at a time, by someone who knew exactly where each seal lay. It was not done with a pill, and not with my palace's arts. And your hands are warm." She was silent for a moment. "I felt his profound energy on the steps. It is hot enough to burn an ordinary body from the inside, yet it does him no harm."
+"At the window, three nights ago, twenty-one of your Profound Entrances were open, as they have been since the day I found you. Thirty-three were sealed, which no elixir in my palace could move." Chu Yueli's eyes were unreadable. "Today, thirty-six are open. Opened from the inside, one at a time, by someone who knew exactly where each seal lay. It was not done with a pill, and not with my palace's arts. And your hands are warm." She was silent for a moment. "I felt his Profound Energy on the steps. It is hot enough to burn an ordinary body from the inside, yet it does him no harm."
 
 "Master…"
 

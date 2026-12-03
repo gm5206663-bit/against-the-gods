@@ -51,7 +51,7 @@ The Villa's elder would arrive tomorrow. At the bridal-chamber window her master
 
 Yuan's eyes narrowed, and he said nothing yet.
 
-"I'm the strongest man in this city," his grandfather said quietly. "I looked straight at him, and my profound sense told me the roof was empty." He put his hand on Yuan's shoulder, heavily. "The Sect won't touch you, Yuan'er. That old man said so at the gate, and he meant it. Think about what that means today."
+"I'm the strongest man in this city," his grandfather said quietly. "I looked straight at him, and I sensed nothing at all on that roof." He put his hand on Yuan's shoulder, heavily. "The Sect won't touch you, Yuan'er. That old man said so at the gate, and he meant it. Think about what that means today."
 
 Yuan thought about it for the space of three breaths.
 
@@ -99,7 +99,7 @@ Behind them the heads of the city's great families came in with their gifts and 
 
 Kuangyun sat, let the silence grow, and spoke.
 
-He told them about the founder of their branch: an Elder's son by a serving girl, cast out and sent away to rot at the edge of the empire, which was why the Xiao Clan of Floating Cloud City existed at all. He told them that only an Elder's dying wish had brought him here, and he made it plain that he was unhappy to be among them. Then he said that he would test them himself, by profound strength, and take the best one back.
+He told them about the founder of their branch: an Elder's son by a serving girl, cast out and sent away to rot at the edge of the empire, which was why the Xiao Clan of Floating Cloud City existed at all. He told them that only an Elder's dying wish had brought him here, and he made it plain that he was unhappy to be among them. Then he said that he would test them himself, by Profound Strength, and take the best one back.
 
 His eyes went along the rows, and stopped on Xiao Chengzhi, and stayed. They passed over Yuan without stopping, and Yuan saw Moshan's eyes rest on the back of the young master's head as they did.
 
@@ -123,7 +123,7 @@ He counted them aloud, one by one, while the whole clan held its breath, and at 
 
 "The box bears our Sect's eagle mark," Kuangyun said, and smiled for the first time. "Xiao Jiu."
 
-Xiao Jiu closed his eyes. The profound mark in his palm could sense the eagle mark on the box, and he turned his head once to the east and leapt over the wall. Before the noise could rise again he was back, landing lightly on the steps, with a box of black profound ebony in his hands.
+Xiao Jiu closed his eyes. The Xiao Sect's Profound Strength in his palm could sense the eagle mark on the box, and he turned his head once to the east and leapt over the wall. Before the noise could rise again he was back, landing lightly on the steps, with a box of Black Profound Ebony in his hands.
 
 "Young Master, it was under the pillow of the owner of the sixty-sixth courtyard."
 
@@ -143,7 +143,7 @@ Xiao Ba and Xiao Jiu stepped off the stairs.
 
 Yuan was already standing in front of Lingxi, and the people nearest him would swear afterward that they never saw him move. He had put himself between her and the stairs without any effort, and he stood with his hands loose at his sides and his head a little on one side, looking at the two men in black with mild interest. Hengliu hung on the chamber wall, and he did not seem to need it.
 
-Through his profound sense Yuan felt their two auras gather and come on, and then the two men stopped a pace short of him, both at once, and neither looked at Yuan; both looked at the old man in black.
+Yuan felt their two auras gather and come on, and then the two men stopped a pace short of him, both at once, and neither looked at Yuan; both looked at the old man in black.
 
 "What are you waiting for?" Kuangyun shouted at them.
 
@@ -169,7 +169,7 @@ Yunhai's eyes flickered, and he answered, "It is beyond price."
 
 A ripple went through the rows, and Yunhai's face darkened. "The Powder's strength fades in the open air. I took it to the infirmary at midnight so the herbs would keep it potent. Is the Clan Master to explain his every step to a child?"
 
-"Of course the Clan Master needn't." Che smiled. "Then it lay all night in a room full of herbs, and black profound ebony absorbs every scent around it. The box must still smell of the infirmary. Everyone who's been in there knows that smell, sweet and fishy, from all the vein-mending herbs Xiao Gu keeps. Young Master, would you smell it and settle my doubt?"
+"Of course the Clan Master needn't." Che smiled. "Then it lay all night in a room full of herbs, and Black Profound Ebony absorbs every scent around it. The box must still smell of the infirmary. Everyone who's been in there knows that smell, sweet and fishy, from all the vein-mending herbs Xiao Gu keeps. Young Master, would you smell it and settle my doubt?"
 
 Kuangyun snatched the box from Xiao Jiu and sniffed it, scowling. "Sweet and fishy, and so?"
 
@@ -235,7 +235,7 @@ Two days ago, at Ying'er's grave, a twig had snapped in the grass behind him, an
 
 He could swear to many things. This one would be a lie, and in fifty-five years he had told none.
 
-He thought of Ying'er laughing in this courtyard at twenty with a brother-in-arms beside him, a stranger who had pulled him out of a profound beast's jaws. He thought of the night the two of them had come to the gate, the man and his wife, bloodied, hunted, with a child two months old wrapped in their blanket, and of Ying'er's face as he made his choice. He thought of how Ying'er's own son had been sent away wrapped in the strangers' blanket, while the strangers' son stayed behind, wrapped in Ying'er's.
+He thought of Ying'er laughing in this courtyard at twenty with a brother-in-arms beside him, a stranger who had pulled him out of a Profound Beast's jaws. He thought of the night the two of them had come to the gate, the man and his wife, bloodied, hunted, with a child two months old wrapped in their blanket, and of Ying'er's face as he made his choice. He thought of how Ying'er's own son had been sent away wrapped in the strangers' blanket, while the strangers' son stayed behind, wrapped in Ying'er's.
 
 He looked at Che.
 
@@ -277,7 +277,7 @@ The First Elder's mouth opened and shut, and Xiao Bo looked away. Every one of t
 
 "Jiang Yuan is a guest of this clan," Xiao Yunhai said coldly, after a moment. "He never stole a name, and Xiao Che did."
 
-Yuan's eyes went to the Clan Master, and the cheerful look left them. The profound energy in his meridians surged, the heat of his Scarlet Flame bloodline surged with it, and he took one step toward the stairs.
+Yuan's eyes went to the Clan Master, and the cheerful look left them. The Profound Energy in his meridians surged, the heat of his Scarlet Flame bloodline surged with it, and he took one step toward the stairs.
 
 A hand caught his sleeve.
 

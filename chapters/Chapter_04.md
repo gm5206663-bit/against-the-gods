@@ -211,7 +211,7 @@ At the far table Che sat upright among his snoring cousins, his face flushed and
 
 "Take an early rest," Xiao Lie said at last, and patted his shoulder with a gentle smile.
 
-Once, whoever offended the Fifth Elder paid tenfold; then his son died, his grandson's profound veins turned out to be crippled, and the old man taught himself to smile and endure, so that no one would take revenge on Che for his grandfather's old quarrels. His back was very straight as he went up the steps, yet Yuan thought he looked older than he used to.
+Once, whoever offended the Fifth Elder paid tenfold; then his son died, his grandson's Profound Veins turned out to be crippled, and the old man taught himself to smile and endure, so that no one would take revenge on Che for his grandfather's old quarrels. His back was very straight as he went up the steps, yet Yuan thought he looked older than he used to.
 
 "They'll be sorry."
 

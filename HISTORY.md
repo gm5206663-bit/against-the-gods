@@ -4,6 +4,29 @@
 
 ---
 
+## 90th pass · W-112 · 2026-12-03 · A self-audit: the mistakes I found myself and corrected
+
+The author: "Now seriously there too many mistakes, i don't tell single you need find and correct yourself everything" (recorded in `Sara/AUTHOR_WORDS.md` W-112). He named none, so every item below is one I found myself.
+
+**Mistakes found and corrected:**
+1. **One term written two ways.** In the chapters, "Profound Energy" appeared 92 times and "profound energy" 22 times. The other counts were "Profound Strength" 12 against "profound strength" 11, and "profound veins" 39 against "Profound Veins" 3. Profound Beast, Profound Art, Profound Skill, Profound Heart, Profound Imprint, Black Profound Ebony and Beast Core were also mixed. WRITING §8 rules 1 and 4 already required one name and the capitalised form, so all fourteen chapters now use the capitalised form. WRITING §8 rule 4 now has a casing note. TERMS has a Variants row for every lowercase form, so the gate catches it from now on.
+2. **A term canon does not have.** "Profound sense" (Chapter 08 twice, Chapter 09 twice) has no hits in the canon text on disk. Those lines now say what canon says: "probed her Profound Strength" (as in canon Ch.59), "sensed nothing", "felt their two auras". Chapter 08's "profound mark in his palm" now names the Xiao Sect's Profound Strength sensing the eagle mark (canon Ch.26). "Profound sense" is now a Variant.
+3. **Chapter 14 gave Yancheng the Master's-line robe.** Gu Yunting said, "Your father wore that robe once… when the Villa gave him his sword rank." The robe carries the colours of the Master's line, and JIANG_YANCHENG §1 says he was never of that line. Gu now says his father never wore these colours and called the Master's line one with too many rules. O078, JIANG_YANCHENG §1 and RELATIONSHIPS are updated to match.
+4. **Chapter 14's "fourteen years".** The Master said Yuan's body had "fourteen years of the other way in it". Yuan began cultivating at six (Elementary 1, SWORD_PATH §3) and is sixteen, so it is ten years. The prose, the card, the COST TEST line and O078 are corrected.
+5. **Chapter 14's hall.** The elders stood outside on the steps, and then "the elders in the hall" were watching, though no one had brought them in. The ceremony also ended with "the doors opened again" when the doors had never been shut. The chapter now says who went in, and that the disciples stayed in the square, and it closes with "they came out of the hall again".
+6. **Chapter 14's waterfall.** The chapter called it two or three hundred metres high and then "not especially high". Canon says this too, but it puts the 200–300 metres on the cliff face. The line now reads "not one of the highest waterfalls in the range".
+7. **Chapter 13's skirt.** Chapter 12 dresses Jasmine in a white dress (canon Ch.40–41: a white one-piece), and Chapter 13 called it a "short white skirt". It is now "the skirt of her short white dress".
+8. **Chapter 13's ellipses.** The rate was 2.2 per 1000, below the floor of 3 (canon median about 7). I added seventeen trailing pauses in speech where a speaker hesitates. The WARN is closed.
+9. **Chapter 13's "Heretic God Profound Skill".** Canon Ch.46 says "Heretic God's Profound Skill", and the line now says that too.
+10. **Forty-one stale TERMS rows.** Thirty-nine "Introduced" quotes no longer appeared in their chapters, because the W-100 and W-104 rewrites had changed those lines. The Profound Vein row named a Chapter 05 line that no longer exists. The Xiao Cheng row quoted a line about Xiao Chengzhi. All forty-one rows now quote the chapters as they stand. The casing decision also moved two first appearances earlier: Yellow Profound Coins now first appears in Chapter 10 and Profound Art in Chapter 11, and both rows are updated. Nine new rows were added for the forms the casing now puts on the page.
+11. **Stale records.** VILLA §2a still said the ceremony "waits for the marriage", and it now records day 16. JIANG_YANCHENG §6 did not list the token, and it now gives the token and its route. KNOWLEDGE S-13 did not list the people who learned of Yuan in Chapters 12–14, including the whole Villa at the ceremony. S-06 did not record what Jasmine saw in Chapter 14. The KNOWLEDGE SYNC marker still named Chapter 13.
+
+**Checked and found right:** the date records. The date supplied to these sessions is 2026-12-01 (Asia/Calcutta), and the sandbox clock reads 2026-12-03 UTC, as the 89th entry says. "A year ago" for the Master taking Yuan agrees with VILLA §2a (about fifteen). The token's route agrees with Chapter 14, O078 and now JIANG_YANCHENG. Nothing was lost in the W-110 diffs of Chapters 12 and 13. Every removed line is either in its new place or was withdrawn on purpose (the deferral).
+
+**Revision:** Chapters 01 and 02 changed only in letter case (five words). `REVISION_2026-12-03_CH01-02_W112_CASING.md` records the change, and both chapters await re-acceptance. The drafts (03–14) changed under the same decision.
+
+**Gates:** run_all 0 FAIL · 21 WARN (the Chapter 13 ELLIPSIS WARN closed; two ACCEPTED WARNs for the revision record).
+
 ## 89th pass · W-111 · 2026-12-03 · Chapter 14, the ceremony and the waterfall
 
 The author: "Next chapter" (recorded in `Sara/AUTHOR_WORDS.md` W-111).

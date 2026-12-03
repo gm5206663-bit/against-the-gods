@@ -10,7 +10,7 @@
 |---|---|---|
 | Name | Jiang Yancheng (江延成) | USER (O006, name approved) |
 | Family | the Jiang family: modest, respected Blue Wind cultivators with a sword tradition; no hidden treasure, no great clan behind them | WORKING (archive 27 §2) |
-| Sect | Heavenly Sword Villa, entered young on sword talent; a respected swordsman, trusted with serious work and with teaching basics; not an elder, never near the sacred swords | USER (O006); WORKING (archive 28 §1) |
+| Sect | Heavenly Sword Villa, entered young on sword talent; a respected swordsman, trusted with serious work and with teaching basics; not an elder, never near the sacred swords; never of the Master's line (he said it had too many rules, Gu Yunting, Chapter 14) | USER (O006); WORKING (archive 28 §1) |
 | Realm at death | Earth Profound 4; about thirty-five | WORKING (archive 27 §7) |
 | Friends | Xiao Lie; Xia Hongyi; Gu Yunting trained alongside him; Seventh Uncle Liu, his hunting friend, who never let him carry the heavier pack (toasted first at the wedding, Chapter 04) | USER; WORKING (archive 30 §1) |
 | Wife | Shen Ruyan, chosen against her family's faction | USER (O006) |
@@ -40,4 +40,4 @@ He chose the road because it led toward Xiao Lie. Shen Taicang's force and Shen 
 
 ## 6 · What he left Yuan
 
-Hengliu; the sword case; written notes on the Five Returning Forms; the friendships with Xiao Lie, Xia Hongyi and Gu Yunting; the promise; the Villa's memory of his name. Not his soul, not a sealed spirit.
+Hengliu; the sword case; written notes on the Five Returning Forms; his white-jade disciple token, its Profound Imprint faded at his death (Xiao Lie sent it back to the Villa, as the token of a dead disciple must be sent back; Gu Yunting asked to keep it and gave it to Yuan at the ceremony on day 16, Chapter 14, O078); the friendships with Xiao Lie, Xia Hongyi and Gu Yunting; the promise; the Villa's memory of his name. Not his soul, not a sealed spirit.

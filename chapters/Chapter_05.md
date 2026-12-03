@@ -48,7 +48,7 @@ On the other side of the courtyard, in a room smaller than his brother's, Xiao C
 
 A faint green light glowed in the centre of his palm.
 
-It was the Sky Poison Pearl. On the Azure Cloud Continent he had overdrawn it far past its limit and damaged its very source, and what remained could only detoxify, refine, fuse and store. His profound veins had been damaged by someone when he was a newborn, not born crippled as the whole clan believed, and to rebuild them he needed three things not one of which could be found in a small place like Floating Cloud City. He closed his hand, and the green light went out.
+It was the Sky Poison Pearl. On the Azure Cloud Continent he had overdrawn it far past its limit and damaged its very source, and what remained could only detoxify, refine, fuse and store. His Profound Veins had been damaged by someone when he was a newborn, not born crippled as the whole clan believed, and to rebuild them he needed three things not one of which could be found in a small place like Floating Cloud City. He closed his hand, and the green light went out.
 
 Across the courtyard, the cold had been building for hours, and he had felt it through the wall: a winter that had no right to exist in this season, and wrapped inside it a heat like a banked forge. Ice and fire, both strong, had collided hard enough to hurt whoever held them, and then begun to circulate together without either destroying the other, a thing he had never heard of in both his lives.
 
@@ -124,7 +124,7 @@ He was a hundred steps from the back wall when a shadow came down the path towar
 
 "…Little Aunt?"
 
-"Xiao Che?" Xiao Lingxi ran the last few steps and seized his arm. "Wandering the rear mountain in the dark? There are profound beasts out here!" She pinched his arm hard.
+"Xiao Che?" Xiao Lingxi ran the last few steps and seized his arm. "Wandering the rear mountain in the dark? There are Profound Beasts out here!" She pinched his arm hard.
 
 "Ow, ow! I couldn't sleep, so I came out to look at the stars."
 
@@ -182,7 +182,7 @@ The prints ran along the wall toward Che's door and stopped three paces short of
 
 "Uncle Hong."
 
-The old man jerked awake with a start, and Profound energy surged into his right hand, which was on the knife at his belt before his eyes were open. "Young Master! I swear it, the whole night, I saw no one!"
+The old man jerked awake with a start, and Profound Energy surged into his right hand, which was on the knife at his belt before his eyes were open. "Young Master! I swear it, the whole night, I saw no one!"
 
 "Somebody came within three steps of you." When Hong saw the prints, his old face went grey.
 

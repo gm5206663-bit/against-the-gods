@@ -65,7 +65,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Jiang Yuan – Ling Yuefeng:** before the whole Villa the Master names him Jiang Yancheng's son and his personal disciple; incense to the founder, tea, the register, three rules; "I will never lie to you. But there may be things I cannot tell you" / "That is not the same thing. I know the difference"; the first lesson in the Heaven's Might Sword Art, one thread of the Master's energy along the route; "Then I'll take less than a month, Master."
 - **Jiang Yuan – Xuanyuan Yufeng:** she must take his tea before the elders; one mouthful; "Serve your master well" / "I will, Mistress"; she leaves the hall first and does not look back.
-- **Jiang Yuan – Gu Yunting:** "Your father wore that robe once"; Yancheng's disciple token, kept twelve years and given back to his son.
+- **Jiang Yuan – Gu Yunting:** "Your father never wore these colours" (Yancheng was never of the Master's line); Yancheng's disciple token, kept twelve years and given back to his son.
 - **Jiang Yuan – Qiu Shouyi:** the smith who forged Hengliu looks at its spine before the elders: "It holds"; every month at the forging hall.
 - **Jiang Yuan – Ling Wugou:** an inner vest of profound silk, "I heard about your shoulder".
 - **Jiang Yuan – Ling Jie:** "The day after tomorrow" / "Tomorrow, if you like"; dawn on day 18.
@@ -83,7 +83,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapter 12 moved (draft, 2026-12-03)
 
-- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's profound imprint, the spatial ring, the monthly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
+- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's Profound Imprint, the spatial ring, the monthly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
 - **Jiang Yuan – Gu Yunting:** a laugh at the gate and both hands on his shoulders; surprise at True 5.
 - **Jiang Yuan – Ling Wugou:** one question about the frost scars; a dry warning about the Villa's older disciples.
 - **Jiang Yuan – Xia Qingyue:** apart; the circulation will not run without her (B-37); the first letter written and kept in the drawer.

@@ -81,9 +81,9 @@ Yulong lay on his back with a foolish smile. "Xiao Sect…" he mumbled. "After t
 
 *You want to get into the Xiao Sect by serving that man, and come back for her in a year?* Xiao Che pushed the dagger through the hole in the window paper. *That day will never come!*
 
-He could have cut Yulong's throat. Instead he drove the dagger two inches below Yulong's navel, into the place where a Nascent Profound cultivator's profound heart had once been.
+He could have cut Yulong's throat. Instead he drove the dagger two inches below Yulong's navel, into the place where a Nascent Profound cultivator's Profound Heart had once been.
 
-He knew very well that nothing was left there to destroy. At the clan gate yesterday he had felt with a doctor's fingers how Yuan's Sword Intent had scattered all of Yulong's profound energy. This stab was not meant to cripple him.
+He knew very well that nothing was left there to destroy. At the clan gate yesterday he had felt with a doctor's fingers how Yuan's Sword Intent had scattered all of Yulong's Profound Energy. This stab was not meant to cripple him.
 
 It was meant to make the whole clan come running.
 
@@ -103,7 +103,7 @@ Xiao Yunhai knelt on the floor with his son's head in his lap, his face as pale 
 
 "And his…" Yunhai could not finish.
 
-Xiao Gu was silent for a moment. "Clan Master… there was nothing there to lose. His profound heart has been empty since yesterday. Whoever did this either knew it or didn't care." He glanced at the hole in the window paper. "He only wanted the boy to suffer."
+Xiao Gu was silent for a moment. "Clan Master… there was nothing there to lose. His Profound Heart has been empty since yesterday. Whoever did this either knew it or didn't care." He glanced at the hole in the window paper. "He only wanted the boy to suffer."
 
 "Tomorrow he was going with the Young Master!" Yunhai's voice cracked. "One hand or none, he was going!"
 
@@ -175,7 +175,7 @@ At the far end of the courtyard the window of the bridal chamber was lit. On the
 
 *Not tonight, Brother,* he thought. *Finish what you're doing.*
 
-His own room was on the west side of the courtyard, across from the room that had been Yuan's since they were both four years old and was now the bridal chamber. He went in without lighting the lamp. Xiao Che put the clothes Lingxi had sewn for him into the Sky Poison Pearl, then the purse under the floorboard, which held eighteen hundred yellow profound coins, his entire savings. From the shelf he took a small wooden sword that Yuan had carved for him when they were seven, when the clan's boys had laughed at him for not having one.
+His own room was on the west side of the courtyard, across from the room that had been Yuan's since they were both four years old and was now the bridal chamber. He went in without lighting the lamp. Xiao Che put the clothes Lingxi had sewn for him into the Sky Poison Pearl, then the purse under the floorboard, which held eighteen hundred Yellow Profound Coins, his entire savings. From the shelf he took a small wooden sword that Yuan had carved for him when they were seven, when the clan's boys had laughed at him for not having one.
 
 He had used the precious Star Concealing Pill so that he could see Grandfather and Lingxi with his own eyes; dealing with Yulong had only been something he did on the way. The man he truly wanted to kill was Xiao Kuangyun, but a cultivator of the Xiao Sect was far beyond the reach of a crippled boy, even an invisible one. *Not yet… but one day I'll make him pay a thousand times over!*
 
@@ -243,17 +243,17 @@ He closed his eyes.
 
 "Your father's surname was Yun."
 
-Then he told it exactly as his son had told it to him, in this same courtyard, sixteen years ago. When Xiao Ying was young, he had travelled across the Blue Wind Empire, and a man surnamed Yun had saved his life from a powerful profound beast. They travelled together for a time and swore brotherhood before they parted. Xiao Ying came home full of praise for him: he was handsome and generous, and his talent was so far beyond Floating Cloud City's that when Xiao Lie asked his realm, Xiao Ying only smiled and said his father would not believe him.
+Then he told it exactly as his son had told it to him, in this same courtyard, sixteen years ago. When Xiao Ying was young, he had travelled across the Blue Wind Empire, and a man surnamed Yun had saved his life from a powerful Profound Beast. They travelled together for a time and swore brotherhood before they parted. Xiao Ying came home full of praise for him: he was handsome and generous, and his talent was so far beyond Floating Cloud City's that when Xiao Lie asked his realm, Xiao Ying only smiled and said his father would not believe him.
 
 "Later Ying married, and had a son," Xiao Lie said. "Two months after the child was born, his sworn brother came back… with his wife, and a baby of two months in her arms. All three of them were covered in blood."
 
 Lingxi covered her mouth with her hand.
 
-"Ying hid them. Their profound strength was exhausted and their bodies were covered with wounds. They would only rest for a short time, because the people hunting them were strong enough to crush this whole city, and they refused to drag Ying down with them. Ying could see in their eyes that they did not expect to escape." Xiao Lie kept his voice even, but it was plainly hard for him. "So when he carried the baby for them, he exchanged it. He wrapped his own son in their bloodstained blanket, and put you into his son's. They were in too great a hurry to look. They carried my grandson away, and left you here."
+"Ying hid them. By then their Profound Strength was exhausted and their bodies were covered with wounds. They would only rest for a short time, because the people hunting them were strong enough to crush this whole city, and they refused to drag Ying down with them. Ying could see in their eyes that they did not expect to escape." Xiao Lie kept his voice even, but it was plainly hard for him. "So when he carried the baby for them, he exchanged it. He wrapped his own son in their bloodstained blanket, and put you into his son's. They were in too great a hurry to look. They carried my grandson away, and left you here."
 
 The boy did not move at all.
 
-"Afterwards Ying came to me, knelt in this courtyard, and begged my forgiveness. He said he was young and could have other sons. But if you died, his sworn brother's bloodline would end, and nobody would be left to avenge them." Xiao Lie opened his eyes. "What could I say to a son like that? I forgave him before he had finished asking. You were injured that night as well. It took half a month for you to recover, and your profound veins never did. Whatever struck at your mother that night struck you too, and that is where your veins were crippled, Che'er. It was never any fault of yours.
+"Afterwards Ying came to me, knelt in this courtyard, and begged my forgiveness. He said he was young and could have other sons. But if you died, his sworn brother's bloodline would end, and nobody would be left to avenge them." Xiao Lie opened his eyes. "What could I say to a son like that? I forgave him before he had finished asking. You were injured that night as well. It took half a month for you to recover, and your Profound Veins never did. Whatever struck at your mother that night struck you too, and that is where your veins were crippled, Che'er. It was never any fault of yours.
 
 "Half a month after that, Ying was found with every meridian in his body shattered. He lived just long enough for me to reach him. The man who killed him was the same man who had hunted your parents, and he had wanted to know where they went. Ying was smiling when he died… because the question meant that the man had not found them."
 
@@ -347,13 +347,13 @@ Yuan smiled at her for the first time since the fourteenth entrance. "Senior is 
 
 So Yuan opened the last four entrances under the eyes of a Sky Profound master of the very palace that had failed to open them for four years. He set each needle without searching. He sent one thread of Scarlet Flame, adapted to her cold, along the meridian beside her Profound Energy, touched the seal, and waited, until her own Profound Energy pushed the last of the ice aside. The fifty-first entrance opened, and then the fifty-second. At the fifty-third Qingyue's fingers dug into his palms. At the fifty-fourth, the last seal broke, Qingyue let out a long breath, and the chamber went silent.
 
-Yuan did not rest. He turned at once to the twenty-one entrances that had been open since her birth, and ran the thread once along each of them, burning away the impurities of sixteen years. One after another they became clean. When the last was done, her profound energy flowed through all fifty-four entrances at once, faster and smoother than it had ever flowed before. All fifty-four of Yuan's own entrances had opened under his Sword Heart Body, one tribulation at a time, but he had never heard of anyone opening all fifty-four in another person's body.
+Yuan did not rest. He turned at once to the twenty-one entrances that had been open since her birth, and ran the thread once along each of them, burning away the impurities of sixteen years. One after another they became clean. When the last was done, her Profound Energy flowed through all fifty-four entrances at once, faster and smoother than it had ever flowed before. All fifty-four of Yuan's own entrances had opened under his Sword Heart Body, one tribulation at a time, but he had never heard of anyone opening all fifty-four in another person's body.
 
 Even Chu Yueli's eyes widened slightly.
 
 "Qing Lian," Yuan said hoarsely. "Run it through me."
 
-Qingyue closed her hands around his and sent her Profound Energy around once, out of her body, into his, and back again, along the paired circulation they had found on the wedding night. The cool profound energy poured into his meridians in a great wave, swept through every meridian from end to end, and met the heat of his dragon blood without fighting it. At the bottom of his dantian, the bottleneck that had been pressing for four days broke open.
+Qingyue closed her hands around his and sent her Profound Energy around once, out of her body, into his, and back again, along the paired circulation they had found on the wedding night. The cool Profound Energy poured into his meridians in a great wave, swept through every meridian from end to end, and met the heat of his dragon blood without fighting it. At the bottom of his dantian, the bottleneck that had been pressing for four days broke open.
 
 *Weng…!*
 
@@ -398,7 +398,7 @@ Qingyue raised her warm hand and laid it on the back of his head. Outside in the
 - Wounds: Yuan: frost scars on both forearms (knitting) · Qingyue: palms scalded (healing) · Xiao Yulong: right hand cut off at the wrist, the right arm's meridians burst, cultivation scattered (O058); a shallow stab below the navel; tongue cut; tendons of the left hand and behind both knees severed (O069) · Xiao Yunhai: coughed blood and collapsed (alive) · Xiao Bo: a cut at the throat (bandaged) · Xiao Ba: thawing
 ### Butterflies shown
 - B1 B-20/B-28 (O069, D15) -> Yulong is already crippled and goes with Kuangyun tomorrow only as his one-handed attendant; in the Guest Hall the two of them plan Che's road out of the city and Lingxi in a year, and Yulong boasts of the porridge he paid for; that, not a Sect place, is what Che answers
-- B2 B-28 (O069) -> the first stab breaks nothing left (the profound heart was empty since the gate); it is an alarm; Xiao Gu says so aloud
+- B2 B-28 (O069) -> the first stab breaks nothing left (the Profound Heart was empty since the gate); it is an alarm; Xiao Gu says so aloud
 - B3 B-34 (O069) -> Xiao Li's "someone whose house has already taken his hand once": the clan's suspicion falls on the Fifth Elder's house; Xiao Bo says the boy is in his chamber; Yunhai turns it on Che ("the bastard"); at dawn the Clan Master has Che's name on his lips, and Chu Yueli's word keeps it off Yuan
 - B4 B-30 (D16) -> no gorge: the fires and the Gathering Order call off the two men Yunhai set at the Fifth Elder's gate, and the history and the vow happen under the pagoda tree; Xiao Lie ignores the bell
 - B5 B-17 -> Lingxi tells Che alone, in his old room, that the word *aunt* is gone, on Chapter 02's door promise ("Was that a nephew talking?"); he says her name bare for the first time; Xiao Lie has known for years and never stopped it (manhua ch.27)

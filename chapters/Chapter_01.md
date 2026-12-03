@@ -109,9 +109,9 @@ Xiao Che looked at the faint green mark and slowly smiled.
 
 Then he examined the body, and his smile faded.
 
-He closed his eyes and sent his awareness down into his dantian, where a thin thread of Profound Energy lay, so weak that it was laughable. He followed it out into his profound veins, and almost at once it stopped, for the veins were narrow and twisted and broken in places, and only a trickle of energy could squeeze through: the first level of the Elementary Profound Realm, and not one step more.
+He closed his eyes and sent his awareness down into his dantian, where a thin thread of Profound Energy lay, so weak that it was laughable. He followed it out into his Profound Veins, and almost at once it stopped, for the veins were narrow and twisted and broken in places, and only a trickle of energy could squeeze through: the first level of the Elementary Profound Realm, and not one step more.
 
-On the Azure Cloud Continent, Yun Che had shaken the world on his own before the end, and this body was the weakest thing he had ever lived in. Xiao Che had begun training at seven and a half and touched the first level of the Elementary Profound Realm at eight, and there he had stayed for eight years while the whole clan laughed. When Grandfather finally brought Doctor Situ to look at him, the verdict was damaged profound veins, broken from birth and almost impossible to mend, so that however hard he trained, he would stand on that first step for the rest of his life.
+On the Azure Cloud Continent, Yun Che had shaken the world on his own before the end, and this body was the weakest thing he had ever lived in. Xiao Che had begun training at seven and a half and touched the first level of the Elementary Profound Realm at eight, and there he had stayed for eight years while the whole clan laughed. When Grandfather finally brought Doctor Situ to look at him, the verdict was damaged Profound Veins, broken from birth and almost impossible to mend, so that however hard he trained, he would stand on that first step for the rest of his life.
 
 If not for Xiao Lie, the strongest man in the Xiao Clan and perhaps in all of Floating Cloud City, and for a brother nobody in the clan cared to cross, nobody would have looked at him twice.
 
@@ -223,7 +223,7 @@ Che was sitting on the edge of the bed in his inner robe, colour in his face, hi
 
 "Oh, Che'er, you've woken up at last." Xiao Lie's shoulders relaxed a little. "You look well, good. Even so, let Doctor Situ see you, for today of all days, there can't be the smallest mistake. Doctor, please."
 
-Situ set his chest on the table, sat down across from Che, and laid two fingers on his wrist, and a thin thread of Profound Energy went from his fingertips into Che's profound veins and moved slowly through them.
+Situ set his chest on the table, sat down across from Che, and laid two fingers on his wrist, and a thin thread of Profound Energy went from his fingertips into Che's Profound Veins and moved slowly through them.
 
 Everyone in the room waited, and Lingxi's lips were pressed white. "Doctor Situ, how is he? Is it serious?"
 

@@ -33,7 +33,7 @@ He was silent for a while.
 
 "And Che'er… he fell on his brother's wedding morning, Ying'er. He went cold under my hands, cold all over, and for the time it takes to drink a cup of tea I thought I'd lost the last thing you left me. Then he opened his eyes and smiled and told me it was nothing." His hands tightened behind his back. "The doctor called it a faint. I've felt men die, and that was no faint. And since he woke, the boy looks at people and weighs them, and keeps things to himself that he never kept to himself before.
 
-"His profound veins are what they are. I used to hope I'd see him married one day, to some good girl who wouldn't mind… now I only want him alive. A mediocre life has no hatred and no struggle in it, and I can make my peace with that. He isn't your real child, Ying'er, I know that. But he's the one you and your wife gave your lives for, and the life of your own child, so whoever put that cold into him, I'll guard his peace for you with whatever I have left…"
+"His Profound Veins are what they are. I used to hope I'd see him married one day, to some good girl who wouldn't mind… now I only want him alive. A mediocre life has no hatred and no struggle in it, and I can make my peace with that. He isn't your real child, Ying'er, I know that. But he's the one you and your wife gave your lives for, and the life of your own child, so whoever put that cold into him, I'll guard his peace for you with whatever I have left…"
 
 *Snap.*
 
@@ -153,7 +153,7 @@ For a moment nobody understood what they were looking at, Yulong least of all. A
 
 Yuan stepped in, took the arm at the elbow before Yulong could pull it back, and laid two fingers against the inside of it.
 
-A single thread of Sword Intent went into the arm and ran up it, along every meridian from the elbow to the shoulder to the chest, and wherever it passed, the meridians burst. Yulong's whole body convulsed. The Nascent Profound energy he had spent fourteen years gathering poured out of him through the broken meridians in a pale rush, and was gone into the morning air, and he folded onto his knees beside his own hand.
+A single thread of Sword Intent went into the arm and ran up it, along every meridian from the elbow to the shoulder to the chest, and wherever it passed, the meridians burst. Yulong's whole body convulsed. The Nascent Profound Energy he had spent fourteen years gathering poured out of him through the broken meridians in a pale rush, and was gone into the morning air, and he folded onto his knees beside his own hand.
 
 Yuan let go of the arm.
 
@@ -229,7 +229,7 @@ At the clan's gate the Governor and the heads of the great families pressed forw
 
 Then one of the two men in black, whom Kuangyun called Xiao Ba, set a wooden box in Xiao Yunhai's trembling hands.
 
-"Profound Opening Powder," Kuangyun said. "It clears a profound vein and speeds cultivation for a good while. It also does very well at repairing profound veins damaged for any reason."
+"Profound Opening Powder," Kuangyun said. "It clears a Profound Vein and speeds cultivation for a good while. It also does very well at repairing Profound Veins damaged for any reason."
 
 At the end of the Elders' row, Xiao Lie's face jerked once, and hope leapt in his eyes… and faded again, as he looked at the box in the Clan Master's hands and knew that the Clan Master would never let it leave his own hands.
 

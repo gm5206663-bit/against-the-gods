@@ -44,7 +44,7 @@ He turned on his knees to face his grandfather, and he kowtowed until his forehe
 
 "Good… good." Xiao Lie nodded slowly, and his old eyes had turned red. He took Xiao Che by both arms and pulled him to his feet, and then he took a small wooden tablet from inside his robe. It was old and dark with handling, and a white tassel hung from one end. He pressed it into the boy's hand.
 
-"The clan has expelled you, and there is no place left for you in Floating Cloud City. Your profound veins are crippled, and you have never once set foot outside these walls." Xiao Lie closed the boy's fingers over the tablet with his own hand. "If you have nowhere you mean to go, go to New Moon City and ask for a man named Sikong Han. Some years ago he passed through this city, and because of a certain matter he came to owe me a debt, so he gave me this tablet. Show it to him and tell him you are my grandson. He may find you a place to stay."
+"The clan has expelled you, and there is no place left for you in Floating Cloud City. Your Profound Veins are crippled, and you have never once set foot outside these walls." Xiao Lie closed the boy's fingers over the tablet with his own hand. "If you have nowhere you mean to go, go to New Moon City and ask for a man named Sikong Han. Some years ago he passed through this city, and because of a certain matter he came to owe me a debt, so he gave me this tablet. Show it to him and tell him you are my grandson. He may find you a place to stay."
 
 Xiao Che looked down at the tablet. Grandfather's hand was still closed around his, and it was trembling slightly. The old man was trying to look at ease, but his eyes were full of worry, and he could not hide it.
 
@@ -104,7 +104,7 @@ She let go of Qingyue's wrist and took her by both shoulders instead.
 
 Her voice had risen. Yuan had never heard it rise before.
 
-"And yours are all fifty-four, and they are permanent. Your cultivation will be nearly twice as fast as Milady's, and five times as fast as an ordinary person's. Whatever profound art you practise, it will have no limit. And when you break through a realm, you will never meet a bottleneck." She drew a breath. "When all fifty-four Profound Entrances are open, it has a name in the legends. It is called the Heavenly God's Spiritual Veins. It is said that only the gods of the ancient legends ever possessed them. In all the history of the Blue Wind Empire, it has never happened even once."
+"And yours are all fifty-four, and they are permanent. Your cultivation will be nearly twice as fast as Milady's, and five times as fast as an ordinary person's. Whatever Profound Art you practise, it will have no limit. And when you break through a realm, you will never meet a bottleneck." She drew a breath. "When all fifty-four Profound Entrances are open, it has a name in the legends. It is called the Heavenly God's Spiritual Veins. It is said that only the gods of the ancient legends ever possessed them. In all the history of the Blue Wind Empire, it has never happened even once."
 
 The chamber was silent.
 
@@ -324,7 +324,7 @@ Dongling was waiting at the gate with the small bundle Qingyue had packed, and h
 
 In the afternoon, the nobles of Floating Cloud City gathered at the city's western gate to see off the Xiao Sect.
 
-Qingyue stood at the edge of the crowd beside her master. The Sect Master had forbidden them to use flying profound beasts on this journey so that his son would learn something on the road, and so the four of them sat on horses: Xiao Kuangyun in front, Xiao Moshan beside him, and the two black-clothed men, Xiao Ba and Xiao Jiu, behind. A fifth horse waited behind them, and Xiao Chengzhi sat on it with his back very straight.
+Qingyue stood at the edge of the crowd beside her master. The Sect Master had forbidden them to use flying Profound Beasts on this journey so that his son would learn something on the road, and so the four of them sat on horses: Xiao Kuangyun in front, Xiao Moshan beside him, and the two black-clothed men, Xiao Ba and Xiao Jiu, behind. A fifth horse waited behind them, and Xiao Chengzhi sat on it with his back very straight.
 
 Since the assembly Kuangyun had been watching Chengzhi, and this morning he had sent for him. Xiao Yulong could no longer speak or walk, and he had been left behind on his bed. The Third Elder Xiao Ze stood at the front of the clan's ranks, and he was so proud that he could hardly keep his face composed. A few paces away, Xiao Yunhai stood with Xiao Li and watched Xiao Ze's grandson ride away to the Xiao Sect in the place that should have gone to his own son. His face was grey.
 
@@ -394,7 +394,7 @@ Ling Wugou looked at him for a long moment, without smiling, and asked nothing. 
 
 From the right, Chu Yueli's voice reached them through the wind. She was speaking to Qingyue, but she did not lower it.
 
-"Your younger brother, Xia Yuanba. Yesterday I took the chance to examine his profound veins. He was born with nine open Profound Entrances, so his talent is ordinary, but his profound veins are a full two times as thick as an ordinary person's. I have never seen that before in anyone. It may be part of why he is so big. When we reach the palace, I will look into it."
+"Your younger brother, Xia Yuanba. Yesterday I took the chance to examine his Profound Veins. He was born with nine open Profound Entrances, so his talent is ordinary, but his Profound Veins are a full two times as thick as an ordinary person's. I have never seen that before in anyone. It may be part of why he is so big. When we reach the palace, I will look into it."
 
 "Thank you, Master," Qingyue said. "He means to go to New Moon City by himself next month. I hope that no one there bullies him… and that he lives in peace."
 

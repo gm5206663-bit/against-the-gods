@@ -5,8 +5,8 @@ STATUS: draft
 CANON BASE: Ch.47 · Ch.48 — he draws vitality from his own body into the new veins through all fifty-four entrances and reaches the first level of the Elementary Profound Realm in seven days (half a year for mediocre talent, three to four months for great talent, a month at least with every entrance open); Jasmine said three days and sleeps seven; the waterfall of two to three hundred metres in the Scarlet Dragon Mountain Range; the blow, the pool, the second blow, the wounds on his back; "Do not… help… me…"; she does not help, and remembers her skirt; he swims out and stands; the dug pool of black liquid and the Demon Skull Vine with over twenty herbs; "More or less"; "I won't let myself die"; a boulder in the falls; why he is desperate (his master forced to die, his family humiliated, the new veins, her thirty years); the method; "until I conquer this waterfall"; clothes, underwear, shoes and hair ribbons; "a princess, but not an imperial one"; the people who chased her are dead; the taboo poison; the Heretic God's five secret grounds, one near eastern Blue Wind; five Seeds that only his inheritor can find; "when you can look down on all of Blue Wind"; seven days on he goes back to Cyan Forest Town; the shop (no purple, too crude, rather nothing, New Moon City, "underclothes first?", her threat). Deferred: the four months and everything after (Chapter 15). Re-caused: the family's humiliation is the Fifth Elder's house; the town says why Kuangyun left (B-38). New: Yuan's day 16 ceremony and day 17 first lesson (O078, B-43)
 EVIDENCE: I
 WITNESS: W-01 (Ch.47–48 read in full in the English translation; Ch.49–50 and the start of Ch.51 read to fix the stop), W-04 (manhua ch.39–42 viewed page by page); donghua unavailable (recorded in canon/SCENE_COVERAGE_014.md)
-STAGING: O078 (WORKING: day 16, the square of the Heavenly Sword Ancestral Hall before the whole Villa; the Master names him Jiang Yancheng's son and his personal disciple; inside, incense and three kowtows to the founder's tablet; tea to the Master and to the Villa Mistress; his name written in the register of the Master's line; the three rules and "I will not lie to you; there may be things I cannot tell you"; the elders' gifts: Yancheng's disciple token from Gu Yunting, an inner vest of profound silk from Ling Wugou, Qiu Shouyi's look at Hengliu's spine and "bring it to the forging hall at the end of every month", pellets and a Spirit Profound beast core from the other elders; Ling Jie's second match on day 18; day 17, the first lesson in the Heaven's Might Sword Art: the Master sends his own Profound Energy along the art's route once, Yuan sees the principle at once, and his energy turns back at the elbow by habit until evening); O077 (the standing of the Master's personal disciple); O076 (the Villa Mistress knows the name Chu); O074 (the ceremony on day 16 when the elders return); O064 (Gu Yunting at the Villa); O056 (Ling Wugou); O053 (the Master's personal disciple); O070 (the Heavenly God's Spiritual Veins, Qingyue's, in the State); O066 (Qingyue's seclusion); O073 (USER: the author W-105: both threads alternate)
-OC PRESENT: yes — kneels in the Ancestral Hall and kowtows to his master without a moment's hesitation, offers tea to the Villa Mistress who told him seven days ago to remember where he belongs, and looks her in the eye while she decides whether to take it; tells his master to his face that he will never lie to him and that there may still be things he cannot tell him; holds his father's old disciple token for the first time; answers Ling Jie's "the day after tomorrow" with "Tomorrow, if you like"; takes the Heaven's Might Sword Art's route into his meridians on the first try and fails the stroke all day because fourteen years of Returning Current turn his energy back at the elbow, and by evening it turns back one time in three
+STAGING: O078 (WORKING: day 16, the square of the Heavenly Sword Ancestral Hall before the whole Villa; the Master names him Jiang Yancheng's son and his personal disciple; inside, incense and three kowtows to the founder's tablet; tea to the Master and to the Villa Mistress; his name written in the register of the Master's line; the three rules and "I will not lie to you; there may be things I cannot tell you"; the elders' gifts: Yancheng's disciple token from Gu Yunting, an inner vest of profound silk from Ling Wugou, Qiu Shouyi's look at Hengliu's spine and "bring it to the forging hall at the end of every month", pellets and a Spirit Profound Beast Core from the other elders; Ling Jie's second match on day 18; day 17, the first lesson in the Heaven's Might Sword Art: the Master sends his own Profound Energy along the art's route once, Yuan sees the principle at once, and his energy turns back at the elbow by habit until evening); O077 (the standing of the Master's personal disciple); O076 (the Villa Mistress knows the name Chu); O074 (the ceremony on day 16 when the elders return); O064 (Gu Yunting at the Villa); O056 (Ling Wugou); O053 (the Master's personal disciple); O070 (the Heavenly God's Spiritual Veins, Qingyue's, in the State); O066 (Qingyue's seclusion); O073 (USER: the author W-105: both threads alternate)
+OC PRESENT: yes — kneels in the Ancestral Hall and kowtows to his master without a moment's hesitation, offers tea to the Villa Mistress who told him seven days ago to remember where he belongs, and looks her in the eye while she decides whether to take it; tells his master to his face that he will never lie to him and that there may still be things he cannot tell him; holds his father's old disciple token for the first time; answers Ling Jie's "the day after tomorrow" with "Tomorrow, if you like"; takes the Heaven's Might Sword Art's route into his meridians on the first try and fails the stroke all day because ten years of the Returning Current turn his energy back at the elbow, and by evening it turns back one time in three
 ```
 
 <!--
@@ -25,11 +25,11 @@ On the sixteenth day, Yuan woke before dawn and put on the robe the Villa Mistre
 
 Gu Yunting came for him while the sky was still grey. He looked Yuan up and down and straightened the strap that held Hengliu across his back.
 
-"Your father wore that robe once, for a single day," he said. "When the Villa gave him his sword rank. He complained about the collar the whole morning."
+"Your father never wore these colours," he said. "He was never of the Master's line. If he could see you in them now, he would laugh first, and then he would be very proud."
 
-"Did it suit him, Elder?"
+"Would he have wanted them, Elder?"
 
-"No." Gu Yunting laughed. "Come. They are waiting."
+"No." Gu Yunting laughed. "He said the Master's line had too many rules. Come. They are waiting."
 
 The square in front of the Heavenly Sword Ancestral Hall was already full. The disciples of the Villa stood in rows across the whole of it, hundreds of them, with the core disciples at the front and the newest at the back by the steps down the mountain. When Gu Yunting led Yuan between the rows, the whispering began at once and followed him all the way to the front.
 
@@ -51,7 +51,7 @@ The square fell silent when the Villa Master raised his hand.
 
 At the name Jiang Yancheng, two of the elders turned to look at each other, and an old elder with a white beard nodded slowly. A murmur went through the rows of disciples and died again under the Master's eyes.
 
-Yuan climbed the steps. Ling Yuefeng waved his sleeve, and the doors of the Ancestral Hall swung open inward.
+Yuan climbed the steps. Ling Yuefeng waved his sleeve, and the doors of the Ancestral Hall swung open inward. The Master and the Villa Mistress went in first, with Yuan behind them, and the elders, Ling Yun and Ling Jie followed. The disciples stayed in the square.
 
 Inside, the hall was cool and dim, and smelled of old incense. At the far end, on a long altar of black stone, stood the spirit tablets of the Villa's past Masters in rows, and above them all, alone, the tablet of the founder. An old sword in a plain sheath lay across the altar in front of it. Ling Yuefeng lit three sticks of incense and gave them to Yuan.
 
@@ -85,7 +85,7 @@ The elders looked at each other. Gu Yunting closed his eyes. Ling Yuefeng looked
 
 Yuan stood up.
 
-The elders came forward one at a time. The old elder with the white beard gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized profound beast core from a Spirit Profound beast of the southern valleys. Others gave pellets, a box of sword oil, a book of notes on footwork. Ling Wugou came forward with a folded garment of thin grey silk.
+The elders came forward one at a time. The old elder with the white beard gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized Beast Core, taken in the southern valleys from a Profound Beast at the Spirit Profound Realm. Others gave pellets, a box of sword oil, a book of notes on footwork. Ling Wugou came forward with a folded garment of thin grey silk.
 
 "An inner vest of profound silk," he said. "It will turn a blade of the Spirit Profound Realm. I heard about your shoulder." He went back to his place without another word.
 
@@ -99,9 +99,9 @@ Gu Yunting came last. He held out a small token of white jade, older than Yuan's
 
 "This was your father's," he said. "His disciple token. After he died, your grandfather sent it back to the Villa, as the token of a dead disciple must be sent back. I asked to keep it." He put it into Yuan's hand and closed Yuan's fingers over it. "It should be with you."
 
-Yuan looked at the token in his hand for a long time. The profound imprint that had once been in it had faded with its owner, and it was only a piece of jade now, warm from Gu Yunting's hand. He bowed to the waist. "Thank you, Elder."
+Yuan looked at the token in his hand for a long time. The Profound Imprint that had once been in it had faded with its owner, and it was only a piece of jade now, warm from Gu Yunting's hand. He bowed to the waist. "Thank you, Elder."
 
-Then the doors opened again, and the ceremony was over. The Villa Mistress went down the steps first, and did not look back.
+Then they came out of the hall again, and the ceremony was over. The Villa Mistress went down the steps first, and did not look back.
 
 Outside, Ling Jie pushed past two elders to reach him.
 
@@ -121,11 +121,11 @@ That night Yuan opened the drawer of his desk, where his letter to Qingyue still
 
 ## Seven Days
 
-Yun Che sat down beside the stream he had found and closed his eyes. After a few breaths his face grew calm and his mind emptied. His hunger and his excitement over his new veins faded, and all his attention went to the new profound veins in his body.
+Yun Che sat down beside the stream he had found and closed his eyes. After a few breaths his face grew calm and his mind emptied. His hunger and his excitement over his new veins faded, and all his attention went to the new Profound Veins in his body.
 
-In two lifetimes he had learned the way of the Profound, and he needed no one to guide him from nothing. A cultivator's first profound strength came from his own vitality. He drew it, a little at a time, into his profound veins, where it slowly turned into thin profound energy. When the veins were full of it, that was the first true step, the first level of the Elementary Profound Realm. A cultivator of ordinary talent needed about half a year for this. A great talent needed three or four months. There was no way to skip it, because until a cultivator had entered the Elementary Profound Realm, his veins could not draw in the vitality of heaven and earth.
+In two lifetimes he had learned the way of the Profound, and he needed no one to guide him from nothing. A cultivator's first Profound Strength came from his own vitality. He drew it, a little at a time, into his Profound Veins, where it slowly turned into thin Profound Energy. When the veins were full of it, that was the first true step, the first level of the Elementary Profound Realm. A cultivator of ordinary talent needed about half a year for this. A great talent needed three or four months. There was no way to skip it, because until a cultivator had entered the Elementary Profound Realm, his veins could not draw in the vitality of heaven and earth.
 
-Thin strands of profound energy began to gather in his veins. All fifty-four of his entrances were open, and his body's vitality flowed in from fifty-four directions at once, so quickly that he could feel it.
+Thin strands of Profound Energy began to gather in his veins. All fifty-four of his entrances were open, and his body's vitality flowed in from fifty-four directions at once, so quickly that he could feel it.
 
 * * *
 
@@ -135,19 +135,19 @@ Seven days of sleep had cleared away the after-effects of her two uses of streng
 
 In the Scarlet Dragon Mountain Range, between two mountains, a great waterfall poured down a cliff two or three hundred metres high and crashed into the pool below. Mist rose over the pool, and the roar of the water carried far through the mountains.
 
-At the edge of the pool, a youth with a bare chest and bare feet was walking step by step toward the falling water. He had released all his profound strength without holding any back, and gathered it over his head and his back. Under that wall of water he looked very small. The waterfall was not especially high, but the force of the water coming down was enough to break a body apart. He walked on toward the great boulder that the falls had been striking for countless years.
+At the edge of the pool, a youth with a bare chest and bare feet was walking step by step toward the falling water. He had released all his Profound Strength without holding any back, and gathered it over his head and his back. Under that wall of water he looked very small. It was not one of the highest waterfalls in the range, but the force of the water coming down was enough to break a body apart. He walked on toward the great boulder that the falls had been striking for countless years.
 
 That was what Jasmine saw when she came out of the Pearl. She looked up at the height of the waterfall, and her fine eyebrows rose a little.
 
 *Boom!*
 
-The water struck Yun Che, smashed his thin layer of profound energy at once and drove him down into the churning pool.
+The water struck Yun Che, smashed his thin layer of Profound Energy at once and drove him down into the churning pool.
 
-His chest and shoulders turned red, and a line of blood ran from the corner of his mouth. There was no fear in his eyes. Gasping, he came up through the churning water and fought the current to the shore with all the strength he had left, and climbed out with difficulty. He did not lie down to rest. He walked unsteadily back toward the boulder under the falls and gathered the last thin strands of his profound energy over his head.
+His chest and shoulders turned red, and a line of blood ran from the corner of his mouth. There was no fear in his eyes. Gasping, he came up through the churning water and fought the current to the shore with all the strength he had left, and climbed out with difficulty. He did not lie down to rest. He walked unsteadily back toward the boulder under the falls and gathered the last thin strands of his Profound Energy over his head.
 
 "The first level of the Elementary Profound Realm already?" Jasmine said. "In seven days?"
 
-She could see it in the faint profound energy he was releasing. Even with every entrance open, a human body needed at least a month to enter the Elementary Profound Realm. And he had used that seven days' strength to walk under a waterfall at the first level, which was as good as asking to die. He had taken one heavy blow, and his profound energy was nearly gone, and he was going back for a second.
+She could see it in the faint Profound Energy he was releasing. Even with every entrance open, a human body needed at least a month to enter the Elementary Profound Realm. And he had used that seven days' strength to walk under a waterfall at the first level, which was as good as asking to die. He had taken one heavy blow, and his Profound Energy was nearly gone, and he was going back for a second.
 
 She flew to the edge of the pool. "Do you want to die?"
 
@@ -155,7 +155,7 @@ Yun Che heard her and stopped for a moment. Then he walked on into the water.
 
 *Boom!*
 
-The last of his profound energy scattered at once. More than a dozen small wounds split open across his back, his sight went black, and he spat out a mouthful of blood and fell into the pool again.
+The last of his Profound Energy scattered at once. More than a dozen small wounds split open across his back, his sight went black, and he spat out a mouthful of blood and fell into the pool again.
 
 "Reckless!" Jasmine frowned and flew after him where the current carried him, ready to throw him onto the shore. When his head came up through the water and she reached down for him, she heard a voice, hoarse and weak and completely determined.
 
@@ -225,7 +225,7 @@ The stroke was clean and fast, and it had no weight at all. Halfway down his arm
 
 He tried again. His energy turned at the elbow. He tried a third time, holding it with all his attention, and it turned at the wrist instead, and the stroke was a little heavier. On the tenth try, he forced it all the way into the sword, and the stroke came down so hard that he stumbled forward a step, because his feet had been placed for a sword that came back.
 
-"Your feet as well," Ling Yuefeng said. "A sword that does not come back needs feet that do not expect it to. You understood the route in one breath. Your body has fourteen years of the other way in it, and it will not forget them because you tell it to. That is the work."
+"Your feet as well," Ling Yuefeng said. "A sword that does not come back needs feet that do not expect it to. You understood the route in one breath. Your body has ten years of the other way in it, and it will not forget them because you tell it to. That is the work."
 
 He went back up the steps to his courtyard, and Yuan was left with Gu Yunting and the stone ground.
 
@@ -247,7 +247,7 @@ Gu Yunting snorted from the wall. Ling Yuefeng looked at his disciple's shaking 
 
 Yun Che's way of cultivating was simple, and it was extreme and frightening.
 
-Under the great force of the waterfall he scattered all his own profound energy and let the water batter his life force. Then, in that nearly spent state, he pushed past the limits of his body and his profound strength and broke them. Breaking a limit meant going one step past it. The smallest lapse in attention during it meant death.
+Under the great force of the waterfall he scattered all his own Profound Energy and let the water batter his life force. Then, in that nearly spent state, he pushed past the limits of his body and his Profound Strength and broke them. Breaking a limit meant going one step past it. The smallest lapse in attention during it meant death.
 
 After that he sank into the medicine made from Demon Skull Vine. The vine held a violent poison and stimulated the body fiercely. Even after he lost consciousness, the skin and flesh of his body went on twitching and tightening and strengthening under it, so that he healed faster and his body was forced one step past its old limit. The poison could do nothing to a man who carried the Sky Poison Pearl.
 
@@ -263,9 +263,9 @@ That was how he had spent the last seven days, cultivating with his life on the 
 
 "If you don't go, I'll be angry." A cold aura full of killing intent came off her at once.
 
-"All right, all right. I'll go when my profound strength has recovered."
+"All right, all right. I'll go when my Profound Strength has recovered."
 
-He settled himself in the pool and calmed his breathing, and felt his empty profound veins slowly begin to fill again. After a while he said, "Jasmine, before you went into the Pearl last time, you didn't answer one of my questions. Where do you really come from? Are you an imperial princess of some empire?"
+He settled himself in the pool and calmed his breathing, and felt his empty Profound Veins slowly begin to fill again. After a while he said, "Jasmine, before you went into the Pearl last time, you didn't answer one of my questions. Where do you really come from? Are you an imperial princess of some empire?"
 
 Jasmine stood up, and her face was flat. "Of course I'm a princess. But not an imperial princess. As for where I come from, it's a place you wouldn't know even if I told you. It's very, very far from here."
 
@@ -313,7 +313,7 @@ He came back to the waterfall with empty hands. In the best clothing shop in Cya
 
 …
 
-All the way back to the waterfall, Jasmine, still in her old white dress, refused to speak to him. Yun Che stripped to the waist at the edge of the pool, gathered his profound energy over his head and his back, and walked into the falling water again.
+All the way back to the waterfall, Jasmine, still in her old white dress, refused to speak to him. Yun Che stripped to the waist at the edge of the pool, gathered his Profound Energy over his head and his back, and walked into the falling water again.
 
 ## Footer
 ### State
@@ -324,7 +324,7 @@ All the way back to the waterfall, Jasmine, still in her old white dress, refuse
 - Heaven's Might Sword Art: begun on day 17 (O078); the route understood on the first pass; the energy turns back by habit one stroke in three by evening; the first layer when it stops turning back by itself ("most of the core disciples need a month")
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held)
 - Hengliu: on his back (O052); Qiu Shouyi has looked at the line near the spine on day 16 ("It holds"); to the forging hall at the end of every month
-- What he holds (O077): the token of the Master's personal disciple with his profound imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with this month's pellets and a hundred Purple Profound Coins; the elders' gifts (an inner vest of profound silk from Ling Wugou; jade bottles of pellets; a Spirit Profound beast core; sword oil; a book of notes on footwork); Ling Yun's jade tablet; the Villa's robes, oils and whetstones; his name in the register of the Master's line
+- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with this month's pellets and a hundred Purple Profound Coins; the elders' gifts (an inner vest of profound silk from Ling Wugou; jade bottles of pellets; a Spirit Profound Beast Core; sword oil; a book of notes on footwork); Ling Yun's jade tablet; the Villa's robes, oils and whetstones; his name in the register of the Master's line
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; "I will never lie to you. But there may be things I cannot tell you"
 - Ling Jie: a second match at dawn on day 18 (the day after tomorrow, from day 16)
 - Virgin Seed: intact (O022)
@@ -354,4 +354,4 @@ SPENT: the ceremony on day 16 with the Villa Mistress beside the Master · the A
 - S6 · focal: Yun Che · source: Ch.48 (the method; "until I've conquered this waterfall"; the clothes; "not an imperial princess"; the taboo poison; the five secret grounds and the Seeds; Cyan Forest Town; the shop)
 SPECTATOR TEST: PASS — hundreds of disciples whisper as a boy in a white robe walks to the steps; a Villa Master names a dead swordsman before the whole Villa and two elders look at each other; a cup of tea held up to a woman who does not want to take it; a worn white-jade token closed into a boy's hand; a youth walks under a waterfall two hundred metres high, is smashed into the pool, and walks back under it; "Don't… help… me…"; a girl of thirteen sniffs a black root and goes pale; an Emperor Profound master's thread of energy runs once through a boy's arm and the boy's face changes; a line of dust pressed flat on stone; "I will never wear purple!"
 PERSONALITY TEST: PASS — kneels to his master and kowtows to the founder at once, and holds the Villa Mistress's eyes over a cup of tea; honest to the bone before the elders ("I will never lie to you. But there may be things I cannot tell you"); never puts a fight off ("Tomorrow, if you like"; "I'll be there at dawn"); cheeky with his master over the art ("Then I'll take less than a month, Master"); quiet with his father's token
-COST TEST: PASS — the name Jiang Yancheng's son is now known to the whole Villa and will travel (B-43); the Villa Mistress has had to drink her husband's Frozen Cloud disciple's tea in front of the elders; Yuan's answer about what he cannot tell his master is said before the elders; fourteen years of Returning Current fight the new art all day, and his arm shakes by evening; Che is smashed into the pool twice and splits open his back, and keeps doing it; Jasmine's clothes cost a trip to town and come to nothing
+COST TEST: PASS — the name Jiang Yancheng's son is now known to the whole Villa and will travel (B-43); the Villa Mistress has had to drink her husband's Frozen Cloud disciple's tea in front of the elders; Yuan's answer about what he cannot tell his master is said before the elders; ten years of the Returning Current fight the new art all day, and his arm shakes by evening; Che is smashed into the pool twice and splits open his back, and keeps doing it; Jasmine's clothes cost a trip to town and come to nothing
