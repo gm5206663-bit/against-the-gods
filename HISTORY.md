@@ -4,6 +4,40 @@
 
 ---
 
+## 85th pass · W-107 · 2026-12-03 · The whole project checked, the Villa first
+
+The author: "check everything completely completely about everything and also about sword sect and it's all things and others". "Sword sect" is his name for Heavenly Sword Villa (W-84); the Xiao Sect's own Sword Sect (Ch.200) is recorded so the two are never confused.
+
+**Read first:** canon Ch.200–203 in full (novelfull), every Villa line in Chapters 01–12, and the Villa records (`canon/study/HEAVENLY_SWORD_VILLA.md`, `characters/VILLA.md`, SWORD_PATH, TECHNIQUES, CAST, POWER_MAP, MARRIAGE, ARC_01/02, facts O056, C041); canon Ch.38 on disk for the direction.
+
+**Mistakes found and fixed (all in draft chapters or records; no accepted chapter touched):**
+1. Chapter 12 S3 put Ling Yuefeng on the page as "a man of about fifty". Canon Ch.202: he is over fifty at the tournament but looks about thirty, face like jade, hands like white jade. Now: nearly fifty, looks no older than thirty, the jade face and the hands.
+2. Chapter 12 S3 put the Villa on "a tall mountain". Canon Ch.200: the whole Heavenly Sword Mountain Range (400 by 450 km) belongs to the Villa; the Villa spans the main peak, "The Sword that Penetrates the Peak of the Sky", and six summits, more than twenty-five kilometres; visitors stop at the main mountain gate and walk five kilometres. Now on the page, with Yuan's one earlier visit at fourteen (SWORD_PATH: Xiao Lie took him to Qiu Shouyi), and Ling Wugou flying over the gate to the Villa's main entrance. "Disciples in white robes" (canon gives no Villa colour) is now "Villa disciples".
+3. The road was written three ways: "north" in Chapter 09 (two lines and a footer), MARRIAGE, VILLA §5b and §6, ARC_01 and O056; north-west then west in Chapter 11. Canon Ch.38: Chu Yueli "headed northwest". All now north-west to the fork, where the Villa's road turns west. The direction was Sara's, not the author's (his words name none); O056's note says so.
+4. Chapter 08: Gu Yunting left the token "two years ago", when Yuan was fourteen, but Gu first met him at about fifteen (O020). Now "last year, when he first came to see Yuan".
+5. `canon/SCENE_COVERAGE_011.md`: Che "gone east by the small roads". He went west, to New Moon City. Fixed.
+6. Chapter 11: Ling Wugou's realm was one "no one there could even feel", with a Sky Profound fairy standing there. Now "no one in the clan".
+7. The study called Ling Jie the "youngest son"; canon Ch.200 says the second son. Ch.200 also prints him once as "Ling Chen": refused, TERMS Variants. The wedding ages are now ranges (Ling Yuefeng 49–50, Ling Yun 18–19, Ling Jie 14–15), since the tournament is about one year and seven months after the wedding.
+8. CAST still said Ling Wugou "arrives before day 5" (he arrives on day 5, O065) and that the three Villa voices were "designed at first appearance"; all three are on the page now. VILLA.md's voices updated the same way.
+9. TERMS: Ling Wugou, "Villa Master" and "Elder Ling" were filed as AU inventions; they are canon (Ch.200, Ch.204). Fourteen rows had the wrong kind ("Heavenly Sword Villa" as an ability, "Profound Entrances" and "Frozen Cloud" as persons, "City Lord" as a place, and others). "Old Xiao" had no reason for coming before canon's Ch.43: it is canon Ch.35's message on the wall, made milder. The last standing term_check WARN is gone.
+10. TECHNIQUES: "Celestial Yang swords" written in lower case once.
+
+**Added:** C042 (the Villa's ground and gate, Ling Yuefeng's history, the Xiao Sect's Sword and Medicine Sects; Ch.200–203); study §1b; VILLA §1 "Where it stands" and the joined Sword Management Terrace anchors; POWER_MAP; B-40 (the Villa Mistress, to whom Chu Yuechan's name is "an enormous taboo", will learn that the Master's disciple is married to Frozen Cloud through Chu Yuechan's sister) and its ARC_02 debt; TERMS rows for the Heavenly Sword Mountain Range and the peak; L64.
+
+**Checked and sound:** the timeline and ages (Ling Yuefeng Emperor Profound at 47, married at 30, Ling Yun born at 31); the Villa techniques, swords and places against the study; the Xiao Sect's family (Kuangyun the youngest son); the scanners on every chapter (no new figure; the PERSONIFY and ABSTRACT hits are the regex catching plain sentences).
+
+**Not changed:** Chapter 12 is now about 5,650 words (LENGTH WARN), because the canon ground of the Villa is on the page.
+
+**Gates:** run_all 0 FAIL · 15 WARN (term_check's "Old Xiao" WARN gone, Chapter 12 LENGTH WARN added); selftest 86 mutations + 2 probes, 0 problems.
+
+---
+
+## 84th pass · W-106 · 2026-12-03 · Drive snapshot and GitHub push
+
+The author: upload everything to GitHub and Drive. Drive: the subfolder "Snapshot W-105 — Chapter 12 (complete)" got the whole project as one zip at c4706ab (both histories, the private files included) and Chapters 01–12 as one file; both md5-checked against the local files; the local copies deleted (the author, 2026-12-01: no zips in the workspace). GitHub: he refused the device sign-in ("Use another method"), pasted a token, and chose the public tree only. The remote held e062713 from another session (an early Chapter 01 publish); Sara kept it in history with a merge that keeps our tree (67350ef) and pushed e062713..67350ef; publish_check 3 PASS, no private file in the public tree, no token in the git config. He asked Sara to keep the token "secretly" for future work: it is stored outside the repository and never written into a record. Sara told him it is a classic token with almost every scope, expiring 2027-01-02, and advised a fine-grained replacement for this repository only (OPEN-06).
+
+---
+
 ## 83rd pass · W-105 · 2026-12-03 · Chapter 12, the opening of arc 2
 
 The author: "Next chapter." The span was settled with the author before writing (O073): both threads, alternating; canon Ch.39–42 for Yun Che, ending on Jasmine's offer; Kuangyun sends Xiao Ba openly, Moshan objects with canon's line and then says nothing more; Ling Yuefeng meets Yuan when he arrives.

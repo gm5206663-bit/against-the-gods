@@ -282,7 +282,7 @@ Xiao Yunhai's lips were trembling. "My son… last night…"
 
 "Fairy Chu has already told you where he was last night." Ling Wugou did not raise his voice at all. "Does the Clan Master doubt her word?"
 
-Nobody in the courtyard spoke. Xiao Yunhai was half mad with grief, but he would not call a Frozen Cloud fairy of the Sky Profound Realm a liar to her face, in front of a Villa elder whose realm no one there could even feel.
+Nobody in the courtyard spoke. Xiao Yunhai was half mad with grief, but he would not call a Frozen Cloud fairy of the Sky Profound Realm a liar to her face, in front of a Villa elder whose realm no one in the clan could even feel.
 
 "Then there is no charge against Jiang Yuan," Ling Wugou said. "Heavenly Sword Villa does not interfere in the affairs of a clan. But the Villa Master will ask after the family that raised his disciple, and I will tell him what I saw in this courtyard today."
 

@@ -8,7 +8,8 @@
 
 - A sect for which swords are a way of life, not tools. CANON (Ch.230)
 - Three famous Sky Profound Swords: the Limitless Sword, the Celestial Yuan Sword and the Celestial Yang Sword; the last two combine. CANON (Ch.230)
-- Sword forms and Sword Intent are distinct in a fight (Ch.218). Ling Jie's Redirection Arts (Ch.218) are his own. Heaven's Might Absolute Sword (seven forms; Final Form: Radiant Sky, Ch.232) is the Villa's art, taught to its core, and so open to the Master's own disciple (corrected W-69; the full list is in the canon study). Dragon Fault and the old heavy-sword department (Ch.241). The Sword Management Terrace, a gathering of swords and sword energy (Ch.278, 293–294). CANON
+- Sword forms and Sword Intent are distinct in a fight (Ch.218). Ling Jie's Redirection Arts (Ch.218) are his own. Heaven's Might Absolute Sword (seven forms; Final Form: Radiant Sky, Ch.232) is the Villa's art, taught to its core, and so open to the Master's own disciple (corrected W-69; the full list is in the canon study). Dragon Fault and the old heavy-sword department (Ch.241). The Sword Management Terrace, thousands of swords, each of which a disciple must subdue to take it (Ch.203, 241, 278, 293–294; the study's and this file's anchors joined W-107, Ch.203 re-read). The Sword Discourse Arena: one main stage and thirty small stages (Ch.203). CANON
+- **Where it stands (CANON, Ch.200, read W-107):** the Heavenly Sword Mountain Range, inside Blue Wind's borders but outside the imperial family's jurisdiction (once the Heavenly Cloud Mountain Range, granted by the imperial family); four hundred kilometres north to south, four hundred and fifty east to west; no one enters without the Villa's permission. The Villa spans the main peak, "The Sword that Penetrates the Peak of the Sky", and six summits over three thousand metres, more than twenty-five kilometres, "a small city". From the main mountain gate it is a five-kilometre walk to the Villa, whose own main entrance is where the Villa Master receives guests (Ch.200–202). Canon gives no compass bearing from Floating Cloud City; ours: the Villa's road turns west from the north-west road at a fork some hours' flight from the city (Chapter 11), and the flight takes a day and a half with a night's rest (Chapter 12)
 - Ling Yuefeng leads (and is Yuan's master, §2a); Ling Yun and Ling Jie, his sons, are its young stars. CANON
 - Has suppressed Frozen Cloud for several hundred years. CANON (C014)
 
@@ -24,18 +25,18 @@
 | Recommendation | reported to the Villa Master, who came to see for himself (§2a); formal acceptance after Yuan turns sixteen and marries, honouring the families' promise and Yancheng's wish that Yuan choose his own path |
 | Now | teaches Yuan on the Master's behalf on his visits to Floating Cloud City; at the wedding he is back at the Villa (WORLD_STATE E08, far), so he is not in the hall (Sara's decision, W-35; O064, delegated by the author W-91). When Ling Wugou arrives (Chapter 08) he can carry Gu Yunting's word |
 | As mentor | forms versus Intent; holding Sword Mind under pressure; understanding without assuming mastery; the Terrace as a place to watch and practise, not to take swords |
-| Voice | Sara designs at first appearance on the page |
+| Voice | on the page from Chapter 12 S3: broad-shouldered, grey-haired, a plain sword at his waist; laughs aloud, grips the boy by both shoulders, says what he sees ("did you feed him pills on the road?") |
 
 ## 2a · Ling Yuefeng, Yuan's master (USER, the author W-69, O053; canon person)
 
 | Field | Record |
 |---|---|
-| Canon | Villa Master; Emperor Profound at forty-seven, youngest in Blue Wind for three hundred years; refined, scholarly, gentle; loved Chu Yuechan and was refused; married Xuanyuan Yufeng; sons Ling Yun and Ling Jie (Ch.200, 202, 235) |
-| At the wedding | about forty-nine; Emperor Profound |
+| Canon | Villa Master; chosen behind closed doors at eighteen; Emperor Profound at forty-seven, youngest in Blue Wind for three hundred years; fifty-one at the tournament but looks thirty; face like jade, hands like white jade that do not look like a swordsman's; refined, scholarly, gentle; met Chu Yuechan at twenty (she was fifteen), went to Frozen Cloud seventy times in ten years and she never once met him; married Xuanyuan Yufeng at thirty, no concubines; sons Ling Yun (born when he was thirty-one) and Ling Jie (Ch.200, 202, 235) |
+| At the wedding | forty-nine or fifty (the tournament is about one year and seven months later); Emperor Profound; looks about thirty (Chapter 12 S3, corrected W-107 from "a man of about fifty") |
 | How he took Yuan | after Gu Yunting's report (Yuan about fifteen) he came to see the boy himself and recognised the sword talent, the Sword Heart Body and Hengliu; he accepted Yuan as his own disciple, personally. The ceremony waits for the marriage (O020's timing stands) (WORKING detail, OPEN-18) |
 | What he gives | the Heaven's Might Sword Art and its forms as the Master teaches his own disciple; an Emperor Profound swordsman's eye on every step; a Master's protection inside the Villa |
 | Live wire | his heart for Chu Yuechan; his wife's hatred of Frozen Cloud; his eldest son, the Villa's pride; his own later weakness (Ch.603). His disciple's wife is Frozen Cloud. Nothing here is forced; it develops in the story |
-| Voice | Sara designs at first appearance on the page, from Ch.202 (gentle, scholarly, a sword master who does not look like one) |
+| Voice | on the page from Chapter 12 S3 (Ch.202's portrait: gentle, scholarly, a sword master who does not look like one, looks thirty): asks after the family first; corrects in one sentence and gives a time ("In three months you will hold it without looking at it"); does not press a disciple to break his word |
 
 ## 3 · Qiu Shouyi (WORKING, archive 28 §6–9, 30 §2)
 
@@ -56,7 +57,7 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 ## 5b · Ling Wugou (凌无垢), the elder who takes him (CANON person; AU role O056)
 
 - **Canon (Ch.204):** a Heavenly Sword Villa elder called "Scarless Sword"; rumoured at the eighth level of the Sky Profound Realm; "looks like any normal elder"; has hosted the Blue Wind Ranking Tournament for several years and is "fair and just. He does not joke around and even within the Heavenly Sword Villa, he is a well respected figure" (Qin Wushang). On the arena in Ch.237.
-- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sword Souls before the Elders, Chapter 06; the route of the word is the jade token, O065), to bring the Master's disciple home in the Villa's name. Reaches the city on day 5 (the token's answer, Chapter 08; O065). Flies north with Chu Yueli's party until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
+- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sword Souls before the Elders, Chapter 06; the route of the word is the jade token, O065), to bring the Master's disciple home in the Villa's name. Reaches the city on day 5 (the token's answer, Chapter 08; O065). Flies north-west with Chu Yueli's party (canon Ch.38: "headed northwest") until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
 - **Voice:** few words, no jokes, exact; a Sky Profound elder beside a Sky Profound Frozen Cloud Fairy, with the two sects' rivalry between them and courtesy on top.
 
 ## 6 · First instruction (WORKING, archive 30 §9; calendar per O055, O056)
@@ -64,7 +65,7 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 | Period | Work |
 |---|---|
 | Days 1–5 | admission recognised; Yuan puts family, the Xiao Sect crisis and Qingyue's treatment first; True 5 on night 4; Ling Wugou arrives to escort him |
-| Day 5 onward | leaves with Qingyue; the paths part on the road north; Ling Wugou takes him to Heavenly Sword Mountain (O056) |
+| Day 5 onward | leaves with Qingyue; the paths part on the road north-west, at the fork where the Villa's road turns west (Chapter 11); Ling Wugou takes him to Heavenly Sword Mountain (O056) |
 | At the Villa, first weeks | the ceremony; the Master's instruction; transitions between forms corrected; Yuan settles True 5 |
 | Then | unfamiliar sequences understood at once, executed only after practice; holding Intent against a foe who will not commit; True 6 (date open, O055) |
 | Throughout | Myriad Swords examined as his own art, not entered in the Villa's manuals |

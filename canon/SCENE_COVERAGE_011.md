@@ -65,7 +65,7 @@
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|
-| Xiao Che / Yun Che | Xiao Ying's grave at first light; then gone east by the small roads before the city wakes, because he heard Kuangyun's plan for his road (O069) | S1; spoken of (S3, S4) |
+| Xiao Che / Yun Che | Xiao Ying's grave at first light; then gone west by the small roads before the city wakes, because he heard Kuangyun's plan for his road (O069) | S1; spoken of (S3, S4) |
 | Xiao Lie | the grave at dawn; home before the Clan Master comes; the city gate is not his place (the clan sees off Kuangyun) | S1, S3 |
 | Xiao Lingxi | home; kept from the grave; packs Che's bundle before dawn; says goodbye to Yuan | S1 (spoken of), S3 |
 | Jiang Yuan | the chamber at dawn; the examination; the gate; the farewell; the city gate; the flight | S2, S3, S5; S4 (seen) |

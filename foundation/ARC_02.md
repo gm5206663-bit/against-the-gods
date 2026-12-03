@@ -31,6 +31,7 @@ Arc 2 opens on the afternoon of day 5, when the two brothers are on different ro
 | Chu Yueli's report and Milady's answer (B-35, B-37) | forward | WORKING |
 | Xiao Ba and Xiao Jiu do not come back (B-38) | the Sect's search and what Moshan reports: forward | WORKING |
 | Qingyue's letters and Spirit 1 (O055, B-14) | forward | USER |
+| The Villa Mistress learns that the Master's disciple is married to Frozen Cloud, through Chu Yuechan's sister (B-40) | the ceremony (day 16) or before | WORKING |
 
 ## 4 · Rule
 

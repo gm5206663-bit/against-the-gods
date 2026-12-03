@@ -8,7 +8,7 @@
 
 ## 1 · Shape
 
-Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli (day 5, four days after the wedding, O055), and Yuan leaves with her; their paths part on the road north and Villa elder Ling Wugou takes him to Heavenly Sword Villa (O056). About five days of story time pass on the page: day 1 the wedding, day 2 the letter, day 3 the Xiao Sect arrives, day 4 the gathering, the expulsion and Chu Yueli, day 5 the departures (C040).
+Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OPEN-10) and closes the afternoon Qingyue leaves with Chu Yueli (day 5, four days after the wedding, O055), and Yuan leaves with her; their paths part on the road north-west and Villa elder Ling Wugou takes him to Heavenly Sword Villa (O056). About five days of story time pass on the page: day 1 the wedding, day 2 the letter, day 3 the Xiao Sect arrives, day 4 the gathering, the expulsion and Chu Yueli, day 5 the departures (C040).
 
 **The spine:** a boy everyone thinks they've measured gets married, watches his brother come back from the dead as someone else, and finishes the five days stronger than anyone guessed, with a wife who chose him and is about to leave.
 

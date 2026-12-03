@@ -100,8 +100,8 @@ Chapter 07, "The Hand That Reached" (canon Ch.17–24, day 3: the grave, Yulong'
 
 ## Links & backups
 
-- Drive: the project folder "Against the Gods — Project (Current)" was created 2026-12-01; the study pictures were moved there (`Sara/study_images/`). The full sync waits for Chapter 10 (OPEN-06).
-- GitHub (public, OPEN-06): https://github.com/gm5206663-bit/against-the-gods. First pushed 2026-12-01 through GitHub's device sign-in, which the author approved in his browser (public-repo scope only). Each push is a deliberate snapshot, never auto-sync, and never carries a credential. The next push waits for Chapter 10 (OPEN-06).
+- Drive: the project folder "Against the Gods — Project (Current)" was created 2026-12-01; the study pictures were moved there (`Sara/study_images/`). **Snapshot W-105 (2026-12-03, W-106):** the subfolder "Snapshot W-105 — Chapter 12 (complete)" holds the whole project as one zip at commit c4706ab (both histories, the private files included) and Chapters 01–12 as one file; both were checked against the local files by md5. No zip or copy is kept in the workspace (the author, 2026-12-01).
+- GitHub (public, OPEN-06): https://github.com/gm5206663-bit/against-the-gods. First pushed 2026-12-01 through GitHub's device sign-in, which the author approved in his browser (public-repo scope only). **Pushed again 2026-12-03 (W-106):** main is 67350ef, Chapter 12 complete. The remote held one commit from another session (e062713, an early Chapter 01 publish); it was kept in history by a merge that keeps our tree, so nothing was overwritten. Only the public tree is pushed; Sara's private files go to Drive only. The author gave a token for this push and asked Sara to keep it for future work: it is stored outside the repository, never in a commit, a record, the git config or a URL. Each push is a deliberate snapshot, never auto-sync.
 - `Sara/` is tracked except her private files (`tools/config.json` `private_paths`, `.gitignore`; W-67), which `tools/publish_check.py` keeps out of every public snapshot.
 
 ## Honesty notes (carried from the house system)

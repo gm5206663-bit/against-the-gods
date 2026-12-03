@@ -264,7 +264,7 @@ Yuan took it. The jade was warm from the old man's body.
 
 "Until tomorrow."
 
-Yuan turned the jade over in his fingers. Che had asked him to guard them, and tomorrow he would be on the road north.
+Yuan turned the jade over in his fingers. Che had asked him to guard them, and tomorrow he would be on the road north-west.
 
 "Then tomorrow," he said, "when Elder Ling walks through that gate, I'll make sure the Clan Master is standing there to see who he bows to first." He grinned at his grandfather, all teeth. "And from the day after, I'll start making my name so great that this clan won't even dare to *think* of harming them."
 
@@ -306,7 +306,7 @@ Chu Yueli looked out over the plain for a long time. When she spoke again, it wa
 
 For a long moment her master said nothing at all. Then the corner of her cold mouth moved again, in what was almost a smile.
 
-"Four years," Chu Yueli said, "and still the same answer." She turned from the parapet. "The Villa sends an elder like Ling Wugou across half the empire for a boy of sixteen. This morning I wondered why. Now I begin to see it." She considered it in silence, and Qingyue could see what she was considering: the Sword Intent on a True Profound boy's finger, the bow, the thirty-six open Profound Entrances she had felt in her disciple on the steps, and the rivalry between her palace and the Villa, which had lasted several hundred years. "We'll go north at the same hour as the Villa's elder, and as far as our roads run together, I will watch him. You will say your farewells on the road, where I can see them." She paused. "And tomorrow, before we go, I will examine all fifty-four of your Profound Entrances."
+"Four years," Chu Yueli said, "and still the same answer." She turned from the parapet. "The Villa sends an elder like Ling Wugou across half the empire for a boy of sixteen. This morning I wondered why. Now I begin to see it." She considered it in silence, and Qingyue could see what she was considering: the Sword Intent on a True Profound boy's finger, the bow, the thirty-six open Profound Entrances she had felt in her disciple on the steps, and the rivalry between her palace and the Villa, which had lasted several hundred years. "We'll fly north-west at the same hour as the Villa's elder, and as far as our roads run together, I will watch him. You will say your farewells on the road, where I can see them." She paused. "And tomorrow, before we go, I will examine all fifty-four of your Profound Entrances."
 
 Qingyue bowed, so that her master would not see her face, and said, "Yes, Master."
 
@@ -354,7 +354,7 @@ The sun went down behind the rear mountain, and Yuan did not light the lantern. 
 - B10 B-30 -> Kuangyun breaks his chair; the Clan Master has lost face to the Fifth Elder's house twice in two days and will wait (Xiao Lie: "until tomorrow")
 - B11 B-27 -> both grandsons leave tomorrow; Yuan plans that the Clan Master sees whom Ling Wugou bows to first, and takes the Villa's jade from Xiao Lie (O065)
 - B12 B-17 -> Lingxi no longer knows what to call Che ("I don't know what I'll say when I see him"); she says it to him alone when he comes over the wall (Chapter 10); Xiao Lie bets he will come tonight
-- B13 O056 -> Chu Yueli will travel north at the same hour as Ling Wugou and watch Yuan as far as the roads run together; the farewells on the road
+- B13 O056 -> Chu Yueli will fly north-west at the same hour as Ling Wugou and watch Yuan as far as the roads run together; the farewells on the road
 ### Wires
 SPENT: Kuangyun's "Now for the thief." (the ruling, then the collapse) · Yulong's one method (the frame, failed in public) · Chu Yueli's watch from the roof (Chapter 08's "Is she here?" answered) · Qingyue's month (paid for Lingxi) · ALIVE: Yunhai's lost face and his waiting ("until tomorrow"); Kuangyun's broken chair and swallowed grudge against the house and against Che; "I will still be close by"; Chu Yueli knows of the thirty-six and will look at all fifty-four tomorrow (the 54, Ch.38); whether she watches night 4 (B-32); eighteen entrances tonight (True 5); Ling Wugou tomorrow, and the jade in Yuan's hand; Che coming over the wall tonight (the re-placed Ch.35–37 visit, B-30); Lingxi's "now I don't know what to call him"
 ### Discoveries

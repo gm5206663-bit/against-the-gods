@@ -450,6 +450,16 @@
    "owner": "characters/VILLA.md",
    "status": "canon",
    "note": "Ch.204 read at inkeast 2026-12-02 (W-73); Ch.284 and 603 from search excerpts of the chapter text, Ch.37 on disk."
+  },
+  {
+   "id": "C042",
+   "claim": "Heavenly Sword Villa's ground and gate (Ch.200–203): the Heavenly Sword Mountain Range lies inside Blue Wind's borders but outside imperial jurisdiction (formerly the Heavenly Cloud Mountain Range, granted by the imperial family); 400 km north to south, 450 km east to west; main peak 'The Sword that Penetrates the Peak of the Sky' and six summits over 3000 m, across which the Villa stretches more than 25 km ('a small city'); no entry without permission; from the main mountain gate (invitation letter and name list checked by Spirit Profound gate disciples, among them Ling Haiya and Zi Mo, who reports by sound transmission) it is a 5 km walk to the Villa, where the Villa Master and Mistress receive guests at the main entrance; guest courtyards of at least eight rooms; the Sword Discourse Arena has one main stage and thirty small stages; the Sword Management Terrace holds thousands of swords a disciple must subdue. Ling Yuefeng: Villa Master chosen at 18; met the 15-year-old Chu Yuechan at 20 and went to Frozen Cloud seventy times in ten years without once meeting her; married at 30; Ling Yun born when he was 31; Emperor Profound at 47; 51 at the tournament but looks about 30, face like jade, hands like white jade; only wife Xuanyuan Yufeng, no concubines; Chu Yuechan's name is an enormous taboo to the Mistress. Ling Yun 20 and the second son Ling Jie 16 at the tournament. The Xiao Sect has a Sword Sect (Chief Elder Xiao Boyun) and a Medicine Sect (Chief Elder Xiao Wuji).",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/study/HEAVENLY_SWORD_VILLA.md",
+   "status": "canon",
+   "note": "Ch.200–203 read in full at novelfull 2026-12-03 (W-107). Ch.200 prints the second son once as 'Ling Chen': a translation slip, refused (TERMS Variants); canon's name is Ling Jie (Ch.202 'Ling Yun and Ling Jie'). Canon gives no compass bearing for the range."
   }
  ],
  "authored_facts": [
@@ -1060,14 +1070,14 @@
   },
   {
    "id": "O056",
-   "claim": "Yuan leaves Floating Cloud City with Qingyue on day 5. They travel together for part of the way, north, Chu Yueli carrying Qingyue and Villa elder Ling Wugou carrying Yuan; where the way to Heavenly Sword Mountain turns from the road to the Snow Region of Extreme Ice, their paths part, and the elder takes him to the Villa.",
+   "claim": "Yuan leaves Floating Cloud City with Qingyue on day 5. They travel together for part of the way, north-west, Chu Yueli carrying Qingyue and Villa elder Ling Wugou carrying Yuan; where the way to Heavenly Sword Mountain turns from the road to the Snow Region of Extreme Ice, their paths part, and the elder takes him to the Villa.",
    "authority": "USER",
    "grade": "verified",
    "status": "ours",
    "owner": "characters/VILLA.md",
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-73: 'Yuan also leave with her to point… then path part and he go (a elder, canon take him)'); the choice of Ling Wugou, the flight and the reason he comes early are Sara's under OPEN-18, revisable; see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
-   "note": "Supersedes O020's 'moves there after month one'. Xiao Che leaves for New Moon City the same day (Ch.37), so Xiao Lie and Lingxi are left in Floating Cloud City (B-27)."
+   "note": "Supersedes O020's 'moves there after month one'. Xiao Che leaves for New Moon City the same day (Ch.37), so Xiao Lie and Lingxi are left in Floating Cloud City (B-27). W-107: the direction is Sara's, not the author's (his words name no direction); 'north' corrected to north-west to match canon Ch.38 (Chu Yueli 'headed northwest') and Chapter 11's fork, where the Villa's road turns west."
   },
   {
    "id": "O057",

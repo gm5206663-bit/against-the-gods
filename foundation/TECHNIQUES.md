@@ -60,6 +60,6 @@ He is Ling Yuefeng's personal disciple (O053) and will learn these after the for
 | Item | Whose | Why it stays out |
 |---|---|---|
 | Sky Poison Pearl / Yun Che's medical 54-opening method | Yun Che | Canon treatment (C013) and his own later opening (C027). Yuan's treatment of Qingyue is his own (O019, O061): he uses silver needles only as roads for his thread, not Yun Che's medicine or the Pearl |
-| Limitless, Celestial Yuan and Celestial Yang swords; Dragon Fault | Heavenly Sword Villa / canon owners | Hengliu is his father's sword |
+| Limitless, Celestial Yuan and Celestial Yang Swords; Dragon Fault | Heavenly Sword Villa / canon owners | Hengliu is his father's sword |
 | Dragon God blood, marrow, soul, or Virgin Seed | canon | His inborn bloodline is the Scarlet Flame True Dragon (O005, C025); what he gains at the Dragon God trials is decided by the trial's rules and causes (W-47, O041, O042) |
 | Phoenix inheritance or trial mechanics | canon | AU ruling (W-47, O041): Yuan takes part in the Phoenix God trials; what he gains follows the trial's rules (C035, O042, OPEN-19) |

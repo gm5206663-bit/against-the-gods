@@ -69,9 +69,9 @@ Realm is not the only weight. Before any person or power acts against someone, a
 
 | Power | Canon standing in Blue Wind | Behind Yuan? |
 |---|---|---|
-| Heavenly Sword Villa | strongest of the Four Great Sects (initial ranking); Sword Saint Ling Tianni the strongest man in the empire; Emperor Profound practitioners | **yes**: Villa Master Ling Yuefeng's personal disciple (O053); the city knows the Villa is taking him |
+| Heavenly Sword Villa | strongest of the Four Great Sects (initial ranking); Sword Saint Ling Tianni the strongest man in the empire; Emperor Profound practitioners; owns the whole Heavenly Sword Mountain Range, outside imperial jurisdiction, and even its gatekeepers are Spirit Profound (Ch.200–202, C042) | **yes**: Villa Master Ling Yuefeng's personal disciple (O053); the city knows the Villa is taking him |
 | Frozen Cloud Immortal Palace | second | behind Qingyue (Chu Yueli) |
-| Xiao Sect | third (Xiao Juetian) | no; it will not cross the Villa for a branch clan (Moshan, Chapter 07) |
+| Xiao Sect | third (Xiao Juetian); inside it a **Sword Sect** (Chief Elder Xiao Boyun) and a **Medicine Sect** (Chief Elder Xiao Wuji) (Ch.200, C042). Not to be confused with the Villa, which the author calls "sword sect" (W-84) | no; it will not cross the Villa for a branch clan (Moshan, Chapter 07) |
 | Burning Heaven Clan | fourth | — |
 | Xiao Clan, Floating Cloud City | a branch the Sect threw away 160 years ago | — |
 

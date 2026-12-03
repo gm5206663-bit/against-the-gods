@@ -116,7 +116,7 @@ Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes in h
 ## 6 · The long-distance marriage
 
 - She leaves with Chu Yueli on the afternoon of day 5, when Kuangyun's party leaves, four days after the wedding (USER, O055); Chu Yueli has found all 54 open and will not leave her outside the sect another day (O025).
-- **He leaves with her (USER, O056).** Villa elder Ling Wugou (canon, Ch.204) has come to escort the Master's disciple. The four fly north together, Chu Yueli carrying Qingyue (Ch.37's Profound Floating) and Ling Wugou carrying Yuan, until the way to Heavenly Sword Mountain turns away from the road to the Snow Region of Extreme Ice; there their paths part, and the elder takes him to the Villa.
+- **He leaves with her (USER, O056).** Villa elder Ling Wugou (canon, Ch.204) has come to escort the Master's disciple. The four fly north-west together (canon Ch.38: Chu Yueli "headed northwest"), Chu Yueli carrying Qingyue (Ch.37's Profound Floating) and Ling Wugou carrying Yuan, until the way to Heavenly Sword Mountain turns away from the road to the Snow Region of Extreme Ice; there their paths part, and the elder takes him to the Villa.
 - Two cultivation lives, two sects, one method. Letters and visits keep the bond and the paired sessions; distance is a strain shown on the page, not erased (WORKING, archive 26 §8, 39).
 - Frozen Cloud does not become Yuan's; the Villa does not become hers. Each sect reads the other's spouse with its own politics (C014).
 

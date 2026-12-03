@@ -39,7 +39,7 @@ Yuan sighed into his wife's neck. Qingyue pushed him away with one warm hand and
 
 Uncle Hong was waiting in the front court with a lantern he had forgotten to put out, and his face was grey. Xiao Lie stood behind him under the old pagoda tree in yesterday's robe, with the red eyes of a man who had spent the whole night on his feet, and in his hand lay a slip of white jade the length of a finger, carved in the shape of a sword.
 
-Yuan knew the token, because Elder Gu had left it with the old man two years ago, for the day of the formal entry.
+Yuan knew the token, because Elder Gu had left it with the old man last year, when he first came to see Yuan, for the day of the formal entry.
 
 "I used it the night of the hall, after Xiao Bo," Xiao Lie said. "You put three Sword Souls in front of the whole council… the Villa had a right to hear it from me before it heard it from people in the street." He turned the token so that the dawn caught it. "The Villa's reply came through it an hour ago: the Villa Master is sending an elder named Ling Wugou to bring you home in the Villa's name, and he will be here tomorrow."
 

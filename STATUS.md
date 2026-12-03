@@ -13,11 +13,11 @@
 | Foundation | **laid, reorganised** | 2026-12-01, Sara. Arc plan (`foundation/ARC_01.md`) and canon cast (`foundation/CAST.md`) added; CRAFT merged into WRITING §7 |
 | Lesson book | **written** | `LESSONS.md`, categories A–L |
 | Problem list | **open** | `PROBLEMS.md`: P-006 open (canon rows past Arc 1, a DEBT); P-002 paid W-94; P-001, P-003, P-004, P-005 closed or paid |
-| canon/facts.json | **partly verified** | W-01…W-07; C001–C041: C003, C007 and C022–C028 provisional (P-006, read before the chapter that leans on them; C021 verified from Ch.25–36, W-94), C002 contested, C001 and C004 withdrawn, the rest verified on the page (C020 from Ch.32, W-90); O001–O071 authored (each with its authority and ruling) |
+| canon/facts.json | **partly verified** | W-01…W-07; C001–C042: C003, C007 and C022–C028 provisional (P-006, read before the chapter that leans on them; C021 verified from Ch.25–36, W-94), C002 contested, C001 and C004 withdrawn, the rest verified on the page (C020 from Ch.32, W-90); O001–O071 authored (each with its authority and ruling) |
 | tools/ | **sixteen-layer suite, red-tested** | `python3 tools/run_all.py --selftest` |
 | chapters/ | **Chapters 01–02 accepted (both awaiting re-acceptance after the W-99, W-100 and W-101 REVISION records); 03–12 drafts** | 01–02 accepted (W-33), rewritten at the author's word (W-46; `REVISION_2026-12-01_CH01-02_W46.md`) and re-accepted (W-49); cadence revision accepted (W-70; `REVISION_2026-12-02_CH01-02_W66_CADENCE.md`); Chapter 01's W-86 fix re-accepted (W-91); 03–11 drafted (canon Ch.4–38, the whole of arc 1), awaiting the author. Chapter 01 re-accepted with the W-86 fix (W-91) |
 | OC | **placed** | Jiang Yuan (江远), from the author's Yuan archive v1.7; appearance O026 |
-| GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; OPEN-06). Point-in-time snapshot, not auto-sync |
+| GitHub mirror | **public, pushed** | https://github.com/gm5206663-bit/against-the-gods (2026-12-01; again 2026-12-03 at 67350ef, W-106; OPEN-06). Point-in-time snapshot, not auto-sync; Drive holds the full snapshot (README, Links) |
 
 ## Chapter ledger
 

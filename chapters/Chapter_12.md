@@ -73,9 +73,9 @@ He lay down under the earth bank with the bundle under his head, and at first li
 
 They reached the Villa on the afternoon of the next day.
 
-It stood on a tall mountain, terrace above terrace, white walls and grey roofs climbing toward the peak. Long before they landed, Yuan felt sword energy in the air, faint and sharp, coming from somewhere high on the mountain where thousands of swords must have been gathered together. His Sword Heart Body felt it at once, and Hengliu shook slightly in its sheath on his back.
+The whole Heavenly Sword Mountain Range belonged to the Villa, and no one could enter it without the Villa's permission. The range was four hundred kilometres from north to south, and the Villa itself was built across its highest peak, the Sword that Penetrates the Peak of the Sky, and six lower summits around it. From one end to the other it stretched more than twenty-five kilometres, so that it was as large as a small city. Long before they landed, Yuan felt sword energy in the air, faint and sharp, coming from all over the seven summits. His Sword Heart Body felt it at once, and Hengliu shook slightly in its sheath on his back.
 
-Ling Wugou set him down in front of the main gate. A broad-shouldered old man with grey hair and a plain sword at his waist was standing there, and as soon as he saw Yuan he laughed aloud and came down the steps.
+He had been here once before, at fourteen, when Grandfather brought Hengliu to the smith Qiu Shouyi to be repaired. That time the disciples at the main mountain gate, at the foot of the range, had stopped them and sent word up to the forging hall by sound transmission, and only when Qiu Shouyi answered had the two of them been allowed to walk the five kilometres up the mountain road to the Villa. An elder of the Villa did not need to stop at the gate. Ling Wugou flew over it and set Yuan down in front of the Villa's main entrance. A broad-shouldered old man with grey hair and a plain sword at his waist was standing there, and as soon as he saw Yuan he laughed aloud and came down the steps.
 
 "Elder Gu." Yuan bowed deeply.
 
@@ -85,9 +85,9 @@ Gu Yunting gripped him by both shoulders, and then his face changed. "The fifth 
 
 "Then the Villa Master will want to hear how."
 
-Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, disciples in white robes stopped to stare at the boy from the east with the old sword on his back.
+Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, Villa disciples stopped to stare at the boy from the east with the old sword on his back.
 
-The Villa Master's courtyard was near the top of the mountain, behind a stand of bamboo. In the study, the Villa Master, Ling Yuefeng, sat writing at a desk covered with books, a man of about fifty in a plain blue robe. He had a gentle, scholarly face, and he looked far more like a teacher of letters than the master of Heavenly Sword Villa.
+The Villa Master's courtyard was near the top of the main peak, behind a stand of bamboo. In the study, the Villa Master, Ling Yuefeng, sat writing at a desk covered with books, in a plain blue robe. He was nearly fifty, but since he had reached the Emperor Profound Realm he looked no older than thirty. His face was as smooth as jade, and his hands were so white and fine that they did not look like the hands of a man who held a sword every day. He had a gentle, scholarly manner, and he looked far more like a teacher of letters than the master of Heavenly Sword Villa.
 
 Yuan knelt on the floor and touched his forehead to it three times. "Disciple Jiang Yuan greets Master."
 
