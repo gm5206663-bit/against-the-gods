@@ -4,6 +4,42 @@
 
 ---
 
+## 91st pass · W-113 · 2026-12-03 · The self-audit continued: Chapters 03–13 read line by line
+
+The author: "Continue more seriously" (recorded in `Sara/AUTHOR_WORDS.md` W-113). In W-112 Chapter 14 was read line by line and the other chapters were only searched. This pass read Chapters 03 to 13 line by line, and Chapters 01 and 02 as well. Every item below is one I found myself.
+
+**Mistakes found and corrected:**
+1. **Hengliu worn in the wrong place.** OC.md (Dress, approved by the author) puts Hengliu at his hip in a plain scabbard. From Chapter 11 on, the chapters put it on his back: Chapter 11 (the flight), Chapter 12 (the Villa terraces), Chapter 13 (the Sword Management Terrace, twice, and the Villa Mistress), Chapter 14 (Gu Yunting straightening "the strap"), and the footers of Chapters 11–14 and STATUS. All of them now put it at his hip.
+2. **Someone else's thoughts inside a panel.** Each panel belongs to one viewer, and several panels told what that viewer could not know.
+   - Chapter 06: Xiao Yunhai's wishes, the First Elder's thought and the Second Elder's understanding inside Yuan's panel; Yulong's breakfast and his cups inside Qingyue's panel; Qingyue's reasons for keeping silent inside Yuan's panel.
+   - Chapter 07: Qingyue's waking and her last thoughts of the night inside Yuan's panels; Xiao Che's thoughts twice inside Yuan's panels, one of them about "the continent I came from", which Yuan cannot know; the Clan Master's certainty at the gate; the Xia house's afternoon and Xiao Lie's private reasoning inside Yulong's panel.
+   - Chapter 09: "Yuan knew how hard it was for her" inside Chu Yueli's panel.
+   Each line now says only what the panel's viewer sees, hears or already knows.
+3. **"For his son's hand" in Chapter 09.** This is the same shorthand fixed in Chapter 12. It now says "because Jiang Yuan had cut off his son's hand".
+4. **Chapter 08: "fed me for sixteen years".** Yuan came to the house at four and is sixteen, so it is twelve years.
+5. **What Xiao Lie saw on the night of the exchange.** Chapter 08 had him remember the sworn brother "laughing in this courtyard" and the night at the gate as if he had been there. Chapter 10 had him remember "a stranger covered in blood" in his courtyard. Chapter 10 itself (canon Ch.36) says Ying met the man on his travels, that Ying alone hid the couple, and that Xiao Lie heard it from Ying afterwards. Both lines now agree with that.
+6. **Chapter 06: stuck "since he was seven and a half".** Chapter 01 says Xiao Che began training at seven and a half and reached the first level at eight, so it is now "since he was eight". This also confirms Chapter 13's new line, "for eight years".
+7. **Chapter 11: "his second morning as a husband".** The tea froze on the morning after the wedding (Chapter 05), so it was his first morning.
+8. **Chapter 10: Xiao Che "felt with a doctor's fingers"** how Yulong's energy was scattered. He never touched Yulong; he watched it at the gate (Chapter 07). He now watched it "with a doctor's eyes".
+9. **Chapter 10: "before we leave tomorrow".** Qingyue said this past midnight, on the night before they leave, so it is now "today".
+10. **Chapter 11: Chu Yueli's heart "the coldest of all".** Canon Ch.31 makes her the fifth of the Seven Fairies, so the line now says "colder than almost anyone's".
+11. **Chapter 11: "With your Spiritual Veins?"** Yuan said the name aloud on the hilltop with Ling Wugou a few paces away, minutes after Chu Yueli promised that no one but the Palace Master would hear it. Yuan would not risk that, so the line now gives his answer without the name.
+12. **Unclear or vague lines.** Chapter 11's "he knew it too" (it meant the Clan Master); Chapter 10's "He was deeply moved" (now says what he understood); Chapter 08's "Their names are beyond me" (now "I do not know their names"); Chapter 13's "On the first day" (it meant the seventh day, and now says so); Chapter 12's "cut Xiao Yulong to pieces" (he was crippled: his tongue and tendons were cut).
+13. **Modern quips and figures.** Chapter 09: "the cheeky devil", "I'd bet my beard on it", "all teeth", "slow and wicked and pleased". Chapter 06: "you wound me". Chapter 04: a jug that grew warm "from the heat of Yuan's anger", though he never touched it. These are removed or said plainly.
+14. **Small facts and forms.** Chapter 09: Qingyue says her master "touched me on the steps", but Chapter 09 shows Chu Yueli probing her Profound Strength without touching her. "In the fourth level of True Profound" is now canon's full form. Chapter 05: Jasmine's torn "skirt" is now her dress, the same correction W-112 made in Chapter 13, and "in both his lives" is now "in either of his lives". Chapter 12: the innkeeper called the Sect's men "young masters" in lowercase as an address. He now says "honoured guests", because the capitalised form would add a term with no TERMS row.
+15. **Chapter 13** (from earlier in this pass): a misplaced ellipsis in Ling Jie's shout, and the vague "He was free of the first level" are both fixed. **Chapter 12:** "for his son's hand" is fixed.
+16. **Chapter 01** (accepted): one "His eyes" could be read as Yuan's. They are Doctor Situ's, and the line now names him. This is recorded in `REVISION_2026-12-03_CH01_W113_CLARITY.md`. The chapter awaits re-acceptance.
+
+**Checked and found right:**
+- **The date records.** The date given to me with the author's messages is 2026-12-01 (Asia/Calcutta). The sandbox clock (`date`) reads 2026-12-03 UTC. The 89th and 90th entries and the W-112 reply say exactly this. One of my own working notes called the first figure "invented" and planned to "correct" it; that note was wrong, and the records stay as they are.
+- **Chapter 13's numbers.** "Eight years" matches Chapter 01. The days agree with each other and with Chapter 12's "in ten days": the Villa Mistress on day 9 says "eight days ago" of the wedding, and Gu says "in seven days" of the ceremony on day 16.
+- **Ling Yun's win at seventeen.** Canon says he took the top seat when Qingyue was fourteen.
+- **Words that look modern.** "Hours", "minutes", "kilos", "eight in the morning" and Lingxi's "Daddy" are all in canon's own translation (95, 42 and 111 hits for the first three; "Daddy" in Ch.24), so they stay.
+- **Narration casing.** "Young Master" is capitalised in narration only before a name.
+- **Chu Yueli's rank.** She is the fifth of the Frozen Cloud Seven Fairies (canon Ch.31).
+
+**Gates:** run_all 0 FAIL · 20 WARN. Chapter 07 is no longer over the length norm. Two ACCEPTED WARNs remain, one each for Chapters 01 and 02, which await re-acceptance.
+
 ## 90th pass · W-112 · 2026-12-03 · A self-audit: the mistakes I found myself and corrected
 
 The author: "Now seriously there too many mistakes, i don't tell single you need find and correct yourself everything" (recorded in `Sara/AUTHOR_WORDS.md` W-112). He named none, so every item below is one I found myself.

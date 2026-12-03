@@ -80,7 +80,7 @@ He walked out from the pillar into the centre of the hall and stopped before the
 
 The hall fell silent.
 
-Xiao Yunhai's face changed slightly. A clan son crouching under the bridal window of the Fifth Elder's house, days before the Xiao Sect arrived to judge their clan… that was a thing he very much wanted nobody to speak of again.
+Xiao Yunhai's face changed slightly. Yuan could see that the Clan Master did not want anyone to speak again of a clan son crouching under the bridal window of the Fifth Elder's house, days before the Xiao Sect arrived to judge their clan.
 
 Xiao Bo's face went from red to purple.
 
@@ -134,7 +134,7 @@ In the whole hall, nobody made a sound.
 
 Every Elder there had cultivated for more than forty years, and none of them had ever heard of such a thing in Floating Cloud City… not even in the stories about the four great sects.
 
-The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed, and he thought, without wanting to, *the old Fifth raised this boy for twelve years, and none of us ever saw what he was.*
+The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed. Then he looked at Xiao Lie, who had raised this boy for twelve years in the same clan, and not one of the Elders had ever seen what he was.
 
 "Sword Souls," the Fourth Elder whispered. "Sword Qi raised into swords inside the body… that's Heavenly Sword Villa's art…"
 
@@ -146,13 +146,13 @@ He closed his hand, and the three Sword Souls dimmed and vanished.
 
 "Enough!" Xiao Yunhai said, a moment too late, and loudly, as a Clan Master must. He looked at the cracked floor, at the blood on the Second Elder's collar, at the Fifth Elder, who was staring at his grandson with his mouth half open… and then at the boy whom Heavenly Sword Villa was waiting to take, while the Xiao Sect would arrive in a few days to judge whether this clan was worth its register.
 
-His decision took no longer than a breath.
+It took him no longer than a breath to decide.
 
 "Xiao Yang crouched under the bridal window of the Fifth Elder's house on the wedding night, and he poisoned the clan's horses," he said. "He was punished for it. This matter ends here. Second Brother, keep your grandson in his bed until our guests have gone, and let me hear no more of it."
 
 The First Elder nodded at once. "The Clan Master is wise."
 
-Xiao Bo stood there with his hand pressed to his throat, and looked around the hall at the Elders who would not meet his eyes, and understood.
+Xiao Bo stood there with his hand pressed to his throat, and looked around the hall at the Elders, and not one of them would meet his eyes.
 
 ## After Your Hundred Years
 
@@ -196,13 +196,13 @@ She had taken a single step toward the gate when it opened.
 
 "Lady Xia."
 
-Xiao Yulong came in alone, in a pale blue robe, with his hair perfectly arranged and a gentle smile on his handsome face. He had seen her neck at breakfast. He had walked away with his steps perfectly even, and gone back to his own courtyard, and swept every cup off his table onto the floor… and then he had come straight here, the moment he knew that Jiang Yuan was standing in the Elders' hall.
+Xiao Yulong came in alone, in a pale blue robe, with his hair perfectly arranged and a gentle smile on his handsome face. He had seen the mark on her neck at breakfast, and Qingyue understood at once that he had chosen the hour when her husband was standing in the Elders' hall.
 
-He saw her under the tree in the morning light, and for a moment he forgot entirely what he had meant to say.
+He saw her under the tree in the morning light, and for a moment he stood still and said nothing.
 
 "Jiang Yuan is not here," Qingyue said.
 
-Her voice was cool and clear, and Yulong came back to himself. He bowed to her, smiling. "Then I'm unlucky… but to see Lady Xia from this close makes the trip worth it."
+Her voice was cool and clear, and Yulong seemed to come back to himself. He bowed to her, smiling. "Then I'm unlucky… but to see Lady Xia from this close makes the trip worth it."
 
 She had been about to answer him politely. He was the Clan Master's son, after all, and he had bowed. Then she saw his eyes.
 
@@ -242,7 +242,7 @@ All around them, the Xiao Clan had changed overnight. The training yards were fu
 
 He did not finish.
 
-Yuan heard it in his voice all the same. Everyone in the clan wanted to go to the Xiao Sect. Only Xiao Lie dared not hope, because the grandson who carried the Xiao name had been stuck at the first level of the Elementary Profound Realm since he was seven and a half years old, and every Elder in that hall had just been reminded of it to his face.
+Yuan heard it in his voice all the same. Everyone in the clan wanted to go to the Xiao Sect. Only Xiao Lie dared not hope, because the grandson who carried the Xiao name had been stuck at the first level of the Elementary Profound Realm since he was eight years old, and every Elder in that hall had just been reminded of it to his face.
 
 Yuan thought of last night: the black ring of poisoned earth on the mountain, half cleaned away, and Che's blistered fingertips at breakfast, and the look in his brother's eyes. *That was not the face of a boy who has given up.*
 
@@ -330,7 +330,7 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "There's nothing," Qingyue said after a while, and she sounded almost displeased. "Not a single tear. The whole courtyard heard that the Second Elder had pressed you with his aura… I thought you'd been hurt."
 
-"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you wound me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was trying to make kneel."
+"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you think too little of me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was trying to make kneel."
 
 "And now they've all seen your Sword Souls."
 
@@ -342,9 +342,7 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "If I'd asked him any harder, the whole city would know my realm by morning."
 
-She did not tell him about the hand that had come for her wrist with Profound Strength gathered in it. The Xiao Sect would arrive within days, and she knew exactly what her husband would do to a man who had reached for his wife… and how many people would have to answer for it afterward.
-
-She was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
+She said nothing more about Xiao Yulong, and she was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
 
 He looked at her, and his teasing faded a little. "Were you coming to the hall?"
 

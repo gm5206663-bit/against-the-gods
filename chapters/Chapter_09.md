@@ -144,7 +144,7 @@ She had been on the clan's eastern roof since before the assembly began, and had
 
 Then one of the Xiao Sect's men had lifted his hand toward Qingyue's shoulder, and Chu Yueli had moved.
 
-But in the instant before her wind struck, she had seen the boy's finger come up, and she had felt what was on it. It was Sword Intent, fine and dense and utterly without hesitation, in a body that was only in the fourth level of True Profound. For one breath she had been certain that the Villa's newest disciple was going to put that finger through a Xiao Sect throat in front of the whole city, and that Heavenly Sword Villa and the Xiao Sect would be at war within the month, with her disciple standing in the middle of it. So she had come down a little faster than she meant to.
+But in the instant before her wind struck, she had seen the boy's finger come up, and she had felt what was on it. It was Sword Intent, fine and dense and utterly without hesitation, in a body that was only at the fourth level of the True Profound Realm. For one breath she had been certain that the Villa's newest disciple was going to put that finger through a Xiao Sect throat in front of the whole city, and that Heavenly Sword Villa and the Xiao Sect would be at war within the month, with her disciple standing in the middle of it. So she had come down a little faster than she meant to.
 
 And when Qingyue bowed beneath her and said *Master*, Chu Yueli had probed her disciple's Profound Strength as she had done every day for four years, out of habit, and stopped.
 
@@ -170,7 +170,7 @@ Qingyue left the boy's side, came to the foot of the steps, and knelt on the sto
 
 In four years Chu Yueli had never seen her disciple kneel to anyone but the Palace Master.
 
-"Master, everything today happened because of me." Qingyue's voice was quiet, and Yuan knew how hard it was for her to say this. "The young master wanted me, and when he could not have me, that one with the empty sleeve gave him Xiao Lingxi instead. Before Xiao Che walked out, he asked my husband to guard his grandfather and his little aunt, and I was standing beside him and heard it. My husband leaves tomorrow… so I am the one who must keep that promise for him today." She lifted her head. "Help her. After this I won't ask for the rest of the month. When the Xiao Sect leaves tomorrow, I'll go with you, and I'll stay in the palace and cultivate behind closed doors for as long as you say. I beg you, Master."
+"Master, everything today happened because of me." Qingyue's voice was quiet, and Chu Yueli knew how hard it was for her to say this. "The young master wanted me, and when he could not have me, that one with the empty sleeve gave him Xiao Lingxi instead. Before Xiao Che walked out, he asked my husband to guard his grandfather and his little aunt, and I was standing beside him and heard it. My husband leaves tomorrow… so I am the one who must keep that promise for him today." She lifted her head. "Help her. After this I won't ask for the rest of the month. When the Xiao Sect leaves tomorrow, I'll go with you, and I'll stay in the palace and cultivate behind closed doors for as long as you say. I beg you, Master."
 
 Behind her, Chu Yueli saw the boy go still.
 
@@ -210,7 +210,7 @@ Among the heads of the great families, a plump man with an honest face let go of
 
 Murmurs ran through the heads of the great families, and more than one of them nodded.
 
-Chu Yueli watched the Clan Master's face, and saw him weighing it. He hated the Fifth Elder's house for his son's hand, and the young master wanted the girl punished, but the young master would leave the city tomorrow. Against that, a fairy of Frozen Cloud was standing on his top step, an elder of Heavenly Sword Villa would arrive at his gate in the morning, the richest family in the city was watching him, and his whole city had heard Xiao Che's questions and heard no one answer them. Last of all he looked at the old man in black behind the high seat, to see whether the Xiao Sect would support him.
+Chu Yueli watched the Clan Master's face, and saw him weighing it. He hated the Fifth Elder's house because Jiang Yuan had cut off his son's hand, and the young master wanted the girl punished, but the young master would leave the city tomorrow. Against that, a fairy of Frozen Cloud was standing on his top step, an elder of Heavenly Sword Villa would arrive at his gate in the morning, the richest family in the city was watching him, and his whole city had heard Xiao Che's questions and heard no one answer them. Last of all he looked at the old man in black behind the high seat, to see whether the Xiao Sect would support him.
 
 Xiao Moshan had closed his eyes again.
 
@@ -266,9 +266,9 @@ Yuan took it. The jade was warm from the old man's body.
 
 Yuan turned the jade over in his fingers. Che had asked him to guard them, and tomorrow he would be on the road north-west.
 
-"Then tomorrow," he said, "when Elder Ling walks through that gate, I'll make sure the Clan Master is standing there to see who he bows to first." He grinned at his grandfather, all teeth. "And from the day after, I'll start making my name so great that this clan won't even dare to *think* of harming them."
+"Then tomorrow," he said, "when Elder Ling walks through that gate, I'll make sure the Clan Master is standing there to see who he bows to first." He grinned at his grandfather. "And from the day after, I'll start making my name so great that this clan won't even dare to *think* of harming them."
 
-The old man looked at him for a long moment, and then he laughed, a short hoarse sound, the first real one since dawn. "Your father would have said exactly that, the cheeky devil." He sobered. "And don't go looking for Che'er today. The whole clan is watching you, and he knows it. But he'll have heard by dark, and he'll come over that wall tonight, I'd bet my beard on it." He looked toward the kitchen, where the pot rang again. "He always comes back for her."
+The old man looked at him for a long moment, and then he laughed, a short hoarse sound, the first real one since dawn. "Your father would have said exactly that." He sobered. "And don't go looking for Che'er today. The whole clan is watching you, and he knows it. But he'll have heard by dark, and he'll come over that wall tonight. I am sure of it." He looked toward the kitchen, where the pot rang again. "He always comes back for her."
 
 ## The East Wall
 
@@ -322,9 +322,9 @@ He did not ask what her master had said. He stood up and looked at her for a lon
 
 "You paid for my promise, Qing Lian," he said quietly.
 
-"Che asked you. I was standing beside you." She let him keep the hand. "Master knows, Yuan. She felt the thirty-six open Profound Entrances when she touched me on the steps. And tomorrow, before we leave, she will examine all fifty-four of my Profound Entrances."
+"Che asked you. I was standing beside you." She let him keep the hand. "Master knows, Yuan. She felt the thirty-six open Profound Entrances when she probed my Profound Strength on the steps. And tomorrow, before we leave, she will examine all fifty-four of my Profound Entrances."
 
-For a heartbeat his face went perfectly still; then his familiar grin came back, slow and wicked and pleased, and he smiled down at her in the last of the sun.
+For a heartbeat his face went perfectly still; then his familiar grin came back, and he smiled down at her in the last of the sun.
 
 "Then tonight I'll open the last eighteen, so that your master finds all fifty-four of your Profound Entrances open," he said.
 

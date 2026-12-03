@@ -235,7 +235,7 @@ Slowly, Situ's face eased into a smile.
 
 *A cold room?* Yuan thought. *Che has slept in that room for sixteen years.*
 
-His eyes went to Yuan in the doorway, mud-splashed riding coat and all, and his whole face brightened.
+Situ's eyes went to Yuan in the doorway, mud-splashed riding coat and all, and his whole face brightened.
 
 "And the groom himself! Young Master Jiang, my congratulations… the first beauty of Floating Cloud City and its first young genius, under one roof! The heavens arranged this one with their own hands. Hohoho!"
 

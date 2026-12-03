@@ -85,7 +85,7 @@ Gu Yunting gripped him by both shoulders, and then his face changed. "The fifth 
 
 "Then the Villa Master will want to hear how."
 
-Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, Villa disciples stopped to stare at the boy from the east with the old sword on his back.
+Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, Villa disciples stopped to stare at the boy from the east with the old sword at his hip.
 
 The Villa Master's courtyard was near the top of the main peak, behind a stand of bamboo. In the study, the Villa Master, Ling Yuefeng, sat writing at a desk covered with books, in a plain blue robe. He was nearly fifty, but since he had reached the Emperor Profound Realm he looked no older than thirty. His face was as smooth as jade, and his hands were so white and fine that they did not look like the hands of a man who held a sword every day. He had a gentle, scholarly manner, and he looked far more like a teacher of letters than the master of Heavenly Sword Villa.
 
@@ -93,7 +93,7 @@ Yuan knelt on the floor and touched his forehead to it three times. "Disciple Ji
 
 Ling Yuefeng put down his brush, came around the desk and raised him by the arms. "Get up. The ceremony is in ten days, when the elders who are away have come back, and you can kowtow to me properly then, in front of everyone. In this room a bow is enough. How is your grandfather? And your family?"
 
-Yuan told him the truth. His brother had been expelled from the Xiao Clan and had left for New Moon City at first light, on foot. The Clan Master hated the Fifth Elder's house for his son's hand, and with both grandsons gone, Grandfather and Little Aunt were alone in that clan.
+Yuan told him the truth. His brother had been expelled from the Xiao Clan and had left for New Moon City at first light, on foot. The Clan Master hated the Fifth Elder's house because of what had been done to his son, and with both grandsons gone, Grandfather and Little Aunt were alone in that clan.
 
 Ling Yuefeng listened to all of it without interrupting. "Ling Wugou left the token with your grandfather. If anyone in that clan moves against them, your grandfather only has to speak into it, and I will hear of it within a day." He held out his hand. "Now give me your wrist."
 
@@ -165,7 +165,7 @@ At noon, under a fierce sun, six armed men came down the main street, and everyo
 
 "Bring out the best food you have!"
 
-"Right away, young masters, right away," the innkeeper said with a forced smile.
+"Right away, honoured guests, right away," the innkeeper said with a forced smile.
 
 They were the Silver Dragon Mercenary Group, the most feared men in Cyan Forest Town. Their leader, Yin Long, was a little over forty and called himself the "Silver Dragon". He had reached the second level of the True Profound Realm, and in a town where the fourth level of the Nascent Profound Realm counted as strong, nobody dared to stand against him.
 
@@ -207,7 +207,7 @@ Kuangyun's eyes narrowed. "The trash who was thrown out of the Xiao Clan…? I h
 
 "Young Master," Moshan said evenly, "the Sect Master has said that you are not to use the Sect's power to oppress people outside the Sect."
 
-"At the city gate you told me a Frozen Cloud fairy and a Heavenly Sword Villa elder were watching." Kuangyun kept his voice low. "Look around, Elder. Who is watching here? An innkeeper and some mercenaries with broken arms. That trash shamed me in front of the whole Xiao Clan when he broke the case against his aunt, and the whole clan says that it was he who cut Xiao Yulong to pieces while I was their guest. The man who married Xia Qingyue belongs to Heavenly Sword Villa now, and I can't touch him. His brother is a cripple with no clan and no name." He turned to Xiao Ba. "After you ruin his face, cut out his tongue as well. He likes to talk so much. Let's see how well he talks after that."
+"At the city gate you told me a Frozen Cloud fairy and a Heavenly Sword Villa elder were watching." Kuangyun kept his voice low. "Look around, Elder. Who is watching here? An innkeeper and some mercenaries with broken arms. That trash shamed me in front of the whole Xiao Clan when he broke the case against his aunt, and the whole clan says that it was he who crippled Xiao Yulong while I was their guest. The man who married Xia Qingyue belongs to Heavenly Sword Villa now, and I can't touch him. His brother is a cripple with no clan and no name." He turned to Xiao Ba. "After you ruin his face, cut out his tongue as well. He likes to talk so much. Let's see how well he talks after that."
 
 Moshan had refused the young master once, at the city gate, with the whole city watching. Here no one would see anything, and the young master was the Sect Master's son. He said nothing more.
 
@@ -371,7 +371,7 @@ Her voice dropped, and her eyes became deep and strange.
 - Entrances open: 54 (held); by canon's count the Heavenly God's Spiritual Veins as well (O047); still known to Qingyue only
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; one shown to the Villa Master on day 6 and corrected: his eyes, not his Sword Intent, hold it)
-- Hengliu: on his back (O052); the Villa Master knows Qiu Shouyi's repair
+- Hengliu: at his hip in its plain scabbard (O052; OC Dress); the Villa Master knows Qiu Shouyi's repair
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; a spatial ring with this month's pellets (Profound Recovering Pellets, Bone Quenching Pellets, two small Heaven Returning Pellets) and a hundred Purple Profound Coins; the monthly issue from the pellet store; the Sword Management Terrace, the training and trial grounds open to him; the herb gardens and beast areas with Gu Yunting's leave; the Ancestral Hall with the Master at the ceremony; the Heaven's Might Sword Art after it
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); back at the Frozen Cloud Immortal Palace with Qingyue (off the page)

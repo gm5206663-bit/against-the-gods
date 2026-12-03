@@ -54,9 +54,9 @@ Yuan made a Sword Soul above his palm and sent it behind him, so that it hung a 
 
 By evening Yuan could hold it for fifteen breaths. His Sword Intent had to hold it in place, because his eyes could not reach it, and every time his attention went to his sword hand, the Sword Soul behind him wavered. By the evening of the ninth day he held it for thirty.
 
-On the first day, while he was still at five breaths, a boy of fourteen or fifteen with a long sword on his back pushed his way to the front of the watching disciples. He had a round, open face, and he looked at Yuan with frank curiosity.
+That same morning of the seventh day, while he was still at five breaths, a boy of fourteen or fifteen with a long sword on his back pushed his way to the front of the watching disciples. He had a round, open face, and he looked at Yuan with frank curiosity.
 
-"Father!" he called up the steps after Ling Yuefeng. "Is this the one you went all the way to Floating Cloud City to see? He's… only at the True Profound Realm!"
+"Father!" he called up the steps after Ling Yuefeng. "Is this the one you went all the way to Floating Cloud City to see? He's only at the True Profound Realm!"
 
 "Jie'er," said Ling Yuefeng without turning around. "Go back to your own practice."
 
@@ -190,11 +190,11 @@ Jasmine's eyes moved slightly at the last words. Then her voice went cold again.
 
 On the morning of the eighth day, after the practice, Ling Yun came for Yuan as he had said he would, and took him across the Villa.
 
-They went first to the Sword Management Terrace, on a broad shoulder of the main peak. Thousands of swords stood there in rows of stone racks, and hundreds more hung in the air above the terrace and moved slowly through it. Every one of them had its own sword energy. When Yuan stepped onto the terrace, the swords in the nearest racks began to ring. The ringing went out across the terrace row after row, and the swords hanging in the air turned their points toward him. Some of the swords in the racks rose a few inches from their stands. On his back, Hengliu shook in its sheath.
+They went first to the Sword Management Terrace, on a broad shoulder of the main peak. Thousands of swords stood there in rows of stone racks, and hundreds more hung in the air above the terrace and moved slowly through it. Every one of them had its own sword energy. When Yuan stepped onto the terrace, the swords in the nearest racks began to ring. The ringing went out across the terrace row after row, and the swords hanging in the air turned their points toward him. Some of the swords in the racks rose a few inches from their stands. At his hip, Hengliu shook in its scabbard.
 
 Ling Yun stopped walking. "I have never seen them do that for a new disciple," he said.
 
-Yuan put his hand on Hengliu's hilt, and the sword on his back went still. The swords on the terrace went on ringing for a while and then settled back one by one.
+Yuan put his hand on Hengliu's hilt, and the sword at his hip went still. The swords on the terrace went on ringing for a while and then settled back one by one.
 
 "A disciple who wants a sword from this terrace has to choose it and subdue it," Ling Yun said. "Father told me you may come and choose one whenever you like."
 
@@ -222,7 +222,7 @@ The first was Ling Jie, carrying two lacquered boxes, one on top of the other. T
 
 "Greetings, Villa Mistress."
 
-Yuan bowed as well, and the Villa Mistress, Xuanyuan Yufeng, looked him over from his face to the old sword on his back.
+Yuan bowed as well, and the Villa Mistress, Xuanyuan Yufeng, looked him over from his face to the old sword at his hip.
 
 "So you are the disciple my husband went all the way to Floating Cloud City to see." Her voice was pleasant. "Jie'er has called you Senior Brother since the day before yesterday and would not stop talking about you, so I came to look for myself." She nodded to her son, and Ling Jie set the boxes on the stone table. "The Villa's gifts for the Master's disciple: robes of the Master's own line, and the oils and whetstones every disciple of his line is given for his sword. Sit. How is your grandfather?"
 
@@ -310,7 +310,7 @@ When half a quarter of an hour had passed, the red lines on his body flashed, an
 
 A person's Profound Veins began growing at birth and finished forming at about fourteen. His new ones finished forming in less than two minutes. Their size and shape were exactly those of a human's Profound Veins, as far as his inner sight could tell, and he quickly found all fifty-four Profound Entrances in their usual places. Eleven were open, and there was no strength in them at all: the zeroth level of the Elementary Profound Realm. There was no trace of any Heretic God's power and no unusual attribute.
 
-He felt only joy, and his blood was racing. These were whole, new Profound Veins without a single crack. He was free of the first level of the Elementary Profound Realm at last.
+He felt only joy, and his blood was racing. These were whole, new Profound Veins without a single crack. The broken veins that had held him at the first level of the Elementary Profound Realm for eight years were gone at last.
 
 *Grandfather, Little Aunt, I'm not useless anymore.* He had promised them at home that within three years he would come back and the clan would bow at their gate, and that promise no longer meant climbing to the sky. *And Brother… I told Grandfather to tell you that I'm the one who will come home first. Now I can keep that.*
 
@@ -397,7 +397,7 @@ He looked out over the Scarlet Dragon Mountain Range, ridge after ridge of fores
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held); one held behind his back where he cannot see it: five breaths on day 7, fifteen that evening, thirty by the evening of day 9; "in three months, the whole sequence" (O076)
 - Five Returning Forms: the turn from Backwash into Divided River corrected by the Master on day 7 (weight forward at the end of Backwash)
-- Hengliu: on his back (O052); the swords of the Sword Management Terrace rang and rose for him on day 8; he may subdue one of them whenever he chooses, and has not
+- Hengliu: at his hip in its plain scabbard (O052; OC Dress); the swords of the Sword Management Terrace rang and rose for him on day 8; he may subdue one of them whenever he chooses, and has not
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; the spatial ring with this month's pellets (one Profound Recovering Pellet used on night 8) and a hundred Purple Profound Coins; Ling Yun's jade tablet of the range's paths; the Villa's gifts from the Villa Mistress (robes of the Master's line; sword oils and whetstones); Ling Yun's wound medicine
 - Ling Jie: lost three exchanges on day 7 (CHARACTER_STATS §5.3) and calls Yuan Senior Brother
 - Virgin Seed: intact (O022)

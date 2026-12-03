@@ -83,7 +83,7 @@ Yulong lay on his back with a foolish smile. "Xiao Sect…" he mumbled. "After t
 
 He could have cut Yulong's throat. Instead he drove the dagger two inches below Yulong's navel, into the place where a Nascent Profound cultivator's Profound Heart had once been.
 
-He knew very well that nothing was left there to destroy. At the clan gate yesterday he had felt with a doctor's fingers how Yuan's Sword Intent had scattered all of Yulong's Profound Energy. This stab was not meant to cripple him.
+He knew very well that nothing was left there to destroy. At the clan gate yesterday he had watched, with a doctor's eyes, Yuan's Sword Intent destroy Yulong's meridians and scatter all of his Profound Energy into the air. This stab was not meant to cripple him.
 
 It was meant to make the whole clan come running.
 
@@ -275,7 +275,7 @@ Xiao Lie looked up at the sky, and then at the boy. "Whatever hid you, how much 
 
 "I have to." He took both of her hands in his, looked into her face, and then looked at Xiao Lie, and spoke each word clearly. "Within three years I will come back. When I do, this clan will bow at that gate, and every man who shouted *thief* at you this morning can say it to your face again if he dares… and not one of them will dare!"
 
-Xiao Lie had seen the look in the boy's eyes only once before in his life: on a stranger covered in blood, holding a baby in this courtyard. It made the hair on his arms stand up. The boy's face showed plainly what he was thinking: the Xiao Clan would regret this day, and Xiao Kuangyun would regret it most of all. Xiao Lie found that he could not bring himself to wish otherwise.
+Xiao Lie had never seen such a look in the boy's eyes before, and it made the hair on his arms stand up. The boy's face showed plainly what he was thinking: the Xiao Clan would regret this day, and Xiao Kuangyun would regret it most of all. Xiao Lie found that he could not bring himself to wish otherwise.
 
 "Go to Ying'er's grave in the morning, before you leave the city," he said roughly. "I'll meet you there."
 
@@ -307,7 +307,7 @@ Then the whole flow of her Profound Energy began to change, every meridian at on
 
 Yuan stopped at once. Four entrances were still sealed. Sweat was running down his jaw, and the heat of his dragon blood surged, eager to go on, but there was nowhere it could safely go. He could feel those four sealed Profound Entrances clearly, and he could not touch them.
 
-Qingyue opened her eyes. "Yuan, before we leave tomorrow, Master will examine all fifty-four of my Profound Entrances."
+Qingyue opened her eyes. "Yuan, before we leave today, Master will examine all fifty-four of my Profound Entrances."
 
 "I know."
 
@@ -363,7 +363,7 @@ When he opened his eyes, Chu Yueli was already standing at the window with one f
 
 "Something happened in your clan tonight," she said, without turning around. "From your roof I heard a man screaming in the north courtyards for a long time. The Clan Master's son, I believe." She paused. "From the hour the bell rang until now, you never left this room, Jiang Yuan. If anyone asks, I will remember that."
 
-Yuan remembered the presence that had appeared on the west side of the courtyard at the very hour the bell began to ring, and the hand that had risen toward his window and stopped. He was deeply moved, but he kept his face completely still.
+Yuan remembered the presence that had appeared on the west side of the courtyard at the very hour the bell began to ring, and the hand that had risen toward his window and stopped. He understood what his brother had done that night, and what Chu Yueli was offering him, and he kept his face completely still.
 
 "Thank you, Senior."
 

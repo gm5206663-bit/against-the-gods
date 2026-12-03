@@ -118,7 +118,7 @@ Qingyue raised her eyes and looked at him across the room. She knew about his ow
 
 "Since the needles," Qingyue said quietly, "it has been like this, Master. Everything runs through without stopping."
 
-Chu Yueli released her shoulders and turned around to face Yuan. As a disciple's Frozen Cloud Arts deepened, her heart grew colder and quieter, until almost nothing could move it; Chu Yueli was one of the Frozen Cloud Seven Fairies, and her heart should have been the coldest of all. It was not cold now. Yuan could see joy in her face, and fear behind it.
+Chu Yueli released her shoulders and turned around to face Yuan. As a disciple's Frozen Cloud Arts deepened, her heart grew colder and quieter, until almost nothing could move it; Chu Yueli was one of the Frozen Cloud Seven Fairies, and her heart should have been colder than almost anyone's. It was not cold now. Yuan could see joy in her face, and fear behind it.
 
 "Jiang Yuan. Do you understand what you have done?"
 
@@ -266,7 +266,7 @@ Ling Wugou looked around the courtyard once: at the Clan Master and his guards, 
 
 "Elder Xiao. I am Ling Wugou, from Heavenly Sword Villa. The Villa Master sends his greetings, and thanks you for raising Jiang Yuan."
 
-Xiao Lie rose and returned the bow. He kept his face steady, but his hands had tightened in his sleeves. He knew what it meant that the Villa's elder had bowed to the Fifth Elder before he had even looked at the Clan Master. And from the way Xiao Yunhai's face changed, he knew it too.
+Xiao Lie rose and returned the bow. He kept his face steady, but his hands had tightened in his sleeves. He knew what it meant that the Villa's elder had bowed to the Fifth Elder before he had even looked at the Clan Master. And from the way Xiao Yunhai's face changed, Xiao Lie could see that the Clan Master knew it too.
 
 Only then did Ling Wugou turn and give the Clan Master a nod. "Clan Master." He turned to Chu Yueli. "Fairy Chu."
 
@@ -374,7 +374,7 @@ Qingyue gave Chu Yueli her hand without hesitating. A cold wind rose around the 
 
 "Hold still," Ling Wugou said to Yuan, and took him by the shoulder. Yuan felt the elder's Profound Energy close around his whole body and hold it, and then his feet left the ground.
 
-He looked down past the hilt of Hengliu on his back. The western gate, the crowd, Xia Hongyi with the reins of two horses still in his hand, the grey roofs of the Xiao Clan, all of it shrank beneath him in a few breaths, until Floating Cloud City was a small grey shape on the plain. The Fifth Elder's courtyard was down there too, where an old man was sitting at a stone table with a jade token in front of him. Somewhere on the small roads, his brother was walking alone with a bundle on his back.
+He looked down past the hilt of Hengliu at his hip. The western gate, the crowd, Xia Hongyi with the reins of two horses still in his hand, the grey roofs of the Xiao Clan, all of it shrank beneath him in a few breaths, until Floating Cloud City was a small grey shape on the plain. The Fifth Elder's courtyard was down there too, where an old man was sitting at a stone table with a jade token in front of him. Somewhere on the small roads, his brother was walking alone with a bundle on his back.
 
 Then the city was behind them, and they were flying north-west.
 
@@ -424,11 +424,11 @@ After a few breaths she drew her hand back.
 
 "Go and cultivate, Yuan," she said. "Don't fall behind me."
 
-"With your Spiritual Veins?" Yuan smiled at her. "I'll do my best."
+"Then I had better not sleep much," Yuan said, smiling at her. "I'll do my best."
 
 Chu Yueli took her disciple's hand again, and the cold wind rose. In an instant the two of them were rising into the sky, and then they were two white trails, growing smaller as they flew toward the north-west.
 
-Yuan stood on the hilltop and watched until he could not see them anymore. Just before they disappeared, a cold voice sounded in his ear alone, as it had on his second morning as a husband, when she froze the tea in his hand.
+Yuan stood on the hilltop and watched until he could not see them anymore. Just before they disappeared, a cold voice sounded in his ear alone, as it had on his first morning as a husband, when she froze the tea in his hand.
 
 *"Her heartbeat has become uneven. She tells me she is only a little homesick."* There was a pause. *"When she reaches the Sky Profound Realm, distance will be a small matter for her. See that you reach it as well, Jiang Yuan."*
 
@@ -446,7 +446,7 @@ Then he turned west, and Ling Wugou took him by the shoulder, and they rose into
 - Entrances open: 54 (held); by canon's count his own fifty-four are the Heavenly God's Spiritual Veins as well (O047); he heard the name today and kept it to himself; Qingyue knows his fifty-four, Chu Yueli does not
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; not drawn)
-- Hengliu: on his back (O052)
+- Hengliu: at his hip in its plain scabbard (O052; OC Dress)
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (19 before; six opened by Yuan on the morning of day 5 with Qingyue's Profound Energy, and the blocked meridians to them cleared, O072); her current settled on the roof within the hour
 - Paired circulation: changed at dawn on day 5, after her fifty-four opened: her Profound Energy passes into him with no loss and keeps its nature in him; the two circulations move together (O051, O072); not yet named or tested further

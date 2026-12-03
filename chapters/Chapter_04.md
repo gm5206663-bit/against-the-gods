@@ -151,7 +151,7 @@ The First Elder's voice followed him, loud enough for three tables to hear: "The
 
 Yuan turned back and bowed with a smile. "Then the clan should have raised a genius of its own, First Elder."
 
-Someone at the next table choked on his wine, and the jug in Uncle Hong's hands had grown warm from the heat of Yuan's anger.
+Someone at the next table choked on his wine.
 
 "Second Elder, please drink."
 

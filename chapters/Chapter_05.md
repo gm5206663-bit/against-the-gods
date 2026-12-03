@@ -50,7 +50,7 @@ A faint green light glowed in the centre of his palm.
 
 It was the Sky Poison Pearl. On the Azure Cloud Continent he had overdrawn it far past its limit and damaged its very source, and what remained could only detoxify, refine, fuse and store. His Profound Veins had been damaged by someone when he was a newborn, not born crippled as the whole clan believed, and to rebuild them he needed three things not one of which could be found in a small place like Floating Cloud City. He closed his hand, and the green light went out.
 
-Across the courtyard, the cold had been building for hours, and he had felt it through the wall: a winter that had no right to exist in this season, and wrapped inside it a heat like a banked forge. Ice and fire, both strong, had collided hard enough to hurt whoever held them, and then begun to circulate together without either destroying the other, a thing he had never heard of in both his lives.
+Across the courtyard, the cold had been building for hours, and he had felt it through the wall: a winter that had no right to exist in this season, and wrapped inside it a heat like a banked forge. Ice and fire, both strong, had collided hard enough to hurt whoever held them, and then begun to circulate together without either destroying the other, a thing he had never heard of in either of his lives.
 
 "Brother," Che murmured to the dark, "just what did you marry?"
 
@@ -106,11 +106,11 @@ She bit his finger, and he felt the blood of his whole body pulled down his arm 
 
 Then the grip loosened, and she lay still, eyes shut, without breath, exactly as he had found her.
 
-A cold wind crossed the slope, and her body scattered into mist and was gone, leaving a torn white skirt, a pair of black shoes and a red butterfly hairpin on the blackened grass.
+A cold wind crossed the slope, and her body scattered into mist and was gone, leaving a torn white dress, a pair of black shoes and a red butterfly hairpin on the blackened grass.
 
 He felt a movement inside the Pearl in his left palm, and he sent his consciousness into the Pearl. Inside its empty green space, which no one but him should have been able to enter, a girl floated with her eyes closed, her red hair drifting around her though there was no wind.
 
-He sent the skirt, the shoes and the pin in after her, and purified the ground as far as the broken Pearl allowed, but a ring of withered grass was left that he could not save.
+He sent the dress, the shoes and the pin in after her, and purified the ground as far as the broken Pearl allowed, but a ring of withered grass was left that he could not save.
 
 *Who poisoned you, who are you, and how do you know that name?*
 

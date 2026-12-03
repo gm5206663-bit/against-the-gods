@@ -235,7 +235,7 @@ Two days ago, at Ying'er's grave, a twig had snapped in the grass behind him, an
 
 He could swear to many things. This one would be a lie, and in fifty-five years he had told none.
 
-He thought of Ying'er laughing in this courtyard at twenty with a brother-in-arms beside him, a stranger who had pulled him out of a Profound Beast's jaws. He thought of the night the two of them had come to the gate, the man and his wife, bloodied, hunted, with a child two months old wrapped in their blanket, and of Ying'er's face as he made his choice. He thought of how Ying'er's own son had been sent away wrapped in the strangers' blanket, while the strangers' son stayed behind, wrapped in Ying'er's.
+He thought of Ying'er at twenty, home from his travels and full of praise for the sworn brother who had saved his life from a powerful Profound Beast. He thought of what Ying'er had told him afterwards, kneeling in this courtyard: how that sworn brother and his wife had come to him covered in blood, hunted, with a child two months old wrapped in their blanket, and how Ying'er had made his choice. He thought of how Ying'er's own son had been sent away wrapped in the strangers' blanket, while the strangers' son stayed behind, wrapped in Ying'er's.
 
 He looked at Che.
 
@@ -271,7 +271,7 @@ Yuan's own blood was Jiang, and the whole city knew it.
 
 He walked out into the open space and stood beside Che, and the shouting faltered.
 
-"Elder Xiao Li," he said, cheerfully. "I've lived in the Fifth Elder's courtyard since I was four years old, and every drop of blood in me is Jiang. The clan has fed me for sixteen years too, and nobody in this courtyard has ever called me a bastard." He tilted his head. "So tell me, does this clan care about a man's blood, or about who stands behind him?"
+"Elder Xiao Li," he said, cheerfully. "I've lived in the Fifth Elder's courtyard since I was four years old, and every drop of blood in me is Jiang. The clan has fed me for twelve years too, and nobody in this courtyard has ever called me a bastard." He tilted his head. "So tell me, does this clan care about a man's blood, or about who stands behind him?"
 
 The First Elder's mouth opened and shut, and Xiao Bo looked away. Every one of them knew the answer, and every one of them knew why none of them would say it aloud: three Sword Souls in the Elders' hall, and Heavenly Sword Villa behind them.
 
@@ -293,7 +293,7 @@ Che barely seemed to hear. He went to Xiao Lie, who stood stiff and grey before 
 
 "Grandfather, who are my parents?"
 
-"Their names are beyond me." The old man's voice cracked. "Che'er… what I know, I'll tell you. Only, not in front of them."
+"I do not know their names." The old man's voice cracked. "Che'er… what I know, I'll tell you. Only, not in front of them."
 
 Che nodded once. Then he knelt on the stone before the whole clan, the Xiao Sect and the heads of the city's great families, and touched his forehead to the ground three times, slowly, with a sound each time that carried to the back wall.
 

@@ -23,7 +23,7 @@ The chapter ends before canon's four months; Chapter 15 opens with them, in both
 
 On the sixteenth day, Yuan woke before dawn and put on the robe the Villa Mistress had brought him, white with a narrow band of blue at the collar and cuffs, the colours of the Master's own line. Over the last two days he had seen sword lights come down out of the sky onto the main peak, one after another, as the elders who had been away returned to the Villa.
 
-Gu Yunting came for him while the sky was still grey. He looked Yuan up and down and straightened the strap that held Hengliu across his back.
+Gu Yunting came for him while the sky was still grey. He looked Yuan up and down and straightened the belt that held Hengliu at his hip.
 
 "Your father never wore these colours," he said. "He was never of the Master's line. If he could see you in them now, he would laugh first, and then he would be very proud."
 
@@ -323,7 +323,7 @@ All the way back to the waterfall, Jasmine, still in her old white dress, refuse
 - Sword Souls: 3 (held); one held behind his back where he cannot see it: forty breaths by the evening of day 17, while striking (O076)
 - Heaven's Might Sword Art: begun on day 17 (O078); the route understood on the first pass; the energy turns back by habit one stroke in three by evening; the first layer when it stops turning back by itself ("most of the core disciples need a month")
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held)
-- Hengliu: on his back (O052); Qiu Shouyi has looked at the line near the spine on day 16 ("It holds"); to the forging hall at the end of every month
+- Hengliu: at his hip in its plain scabbard (O052; OC Dress); Qiu Shouyi has looked at the line near the spine on day 16 ("It holds"); to the forging hall at the end of every month
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with this month's pellets and a hundred Purple Profound Coins; the elders' gifts (an inner vest of profound silk from Ling Wugou; jade bottles of pellets; a Spirit Profound Beast Core; sword oil; a book of notes on footwork); Ling Yun's jade tablet; the Villa's robes, oils and whetstones; his name in the register of the Master's line
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; "I will never lie to you. But there may be things I cannot tell you"
 - Ling Jie: a second match at dawn on day 18 (the day after tomorrow, from day 16)
