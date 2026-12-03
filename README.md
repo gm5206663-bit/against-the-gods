@@ -4,7 +4,7 @@
 
 Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`).
 
-**Status, 2 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapters 01 and 02 accepted by the author (W-33, re-accepted W-49 and W-70; Chapter 01's W-86 fix re-accepted W-91); Chapters 03–07 drafted (canon Ch.4–24) and awaiting the author, at 4–5k words (W-34). Chapter 08 (canon Ch.25–36, donghua ep.4) is next, after the W-86 full audit (`Sara/drafts/AUDIT_TRACKER.md`). Live state: `STATUS.md`. Before drafting, run `python3 tools/brief.py` and re-read everything its §0 lists (W-38, W-65). Only the author accepts a chapter; uploading a file does not accept it.
+**Status, 3 December 2026:** Foundation complete. OC placed from the author's Yuan archive v1.7, rewritten in Sara's words. Chapters 01 and 02 accepted by the author (W-33, re-accepted W-49 and W-70; Chapter 01's W-86 fix re-accepted W-91); Chapters 03–09 drafted (canon Ch.4–32) and awaiting the author, at 4–5k words (W-34); Chapter 09 rewritten W-96 to carry the butterfly effects (`Sara/drafts/AUDIT_W96_BUTTERFLIES.md`). Chapter 10 (canon Ch.33–36 and night 4) is next. Live state: `STATUS.md`. Before drafting, run `python3 tools/brief.py` and re-read everything its §0 lists (W-38, W-65). Only the author accepts a chapter; uploading a file does not accept it.
 
 **Steward:** Sara. All foundation, canon, tooling and chapter bookkeeping below are maintained by Sara unless a file says otherwise. The author decides story and source questions (see `OPEN.md`).
 

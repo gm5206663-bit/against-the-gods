@@ -368,7 +368,8 @@
   },
   "storm_clock_warn": 4,
   "canon_full_streak_warn": 2,
-  "sync_lag_tolerance": 0
+  "sync_lag_tolerance": 0,
+  "bledger_from": 9
  },
  "state_lines_note": "Values follow the chapter footers, not the designed checkpoint in foundation/OC.md. Chapter 01 started them (True Profound 3 / 54 / 3 / 3 / restored / intact); the end of Chapter 07 holds True Profound 4, with True 5 due on night 4 (O055). Realm lines lead with a number when written as e.g. '3 (True Profound)' so the monotone check can read them.",
  "skills_note": "Adaptation Talent is shown through effect, never named in narration as an agent; the probe 'adapt' only checks it is felt on the page. Every skill here must have a foundation/TECHNIQUES.md row (technique_ledger.py).",
@@ -376,6 +377,10 @@
   [
    "Sara/AUTHOR_WORDS.md",
    "the author's newest words (bottom); every standing order is his"
+  ],
+  [
+   "foundation/BUTTERFLY_EFFECTS.md",
+   "every ripple already created and its deadline: carry each one the chapter touches (W-96; divergence_engine B-LEDGER)"
   ],
   [
    "Sara/drafts/AUDIT_W85.md",

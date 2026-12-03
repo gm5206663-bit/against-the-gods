@@ -2,7 +2,7 @@
 
 **Owns: the source-ordered inventory for one chapter's canon span.**
 
-> Filled 2026-12-03 (W-95), **before the chapter was drafted** (L56). Sources: Ch.31–32 in the English translation (W-01), read in full for this chapter (`Sara/study/novel/en/atg_ch31.txt`, `atg_ch32.txt`), with Ch.33 and Ch.35 checked for what follows (the gorge as Ch.35 describes it; Ch.33's "led away by her master", which does not happen today in this story); manhua ch.21–23 viewed page by page (44 pages) and ch.24 pages 1–8 checked for the ruling (W-04; notes in `Sara/study/manhua/VIEWED_CH21-24.md`, private); donghua ep.4 14:08–19:09, the English subtitle track re-read (W-05). The beat notes are Sara's own words. Beat numbers continue from `canon/SCENE_COVERAGE_008.md`.
+> Filled 2026-12-03 (W-95), **before the chapter was drafted** (L56). **Revised W-96** after the author's ruling ("butterfly effects not carried"; O067, D16): beats 193–197 and 201–202 re-made, the gorge removed. Sources: Ch.31–32 in the English translation (W-01), read in full for this chapter (`Sara/study/novel/en/atg_ch31.txt`, `atg_ch32.txt`), with Ch.33 and Ch.35 checked for what follows (the gorge as Ch.35 describes it; Ch.33's "led away by her master", which does not happen today in this story); manhua ch.21–23 viewed page by page (44 pages) and ch.24 pages 1–8 checked for the ruling (W-04; notes in `Sara/study/manhua/VIEWED_CH21-24.md`, private); donghua ep.4 14:08–19:09, the English subtitle track re-read (W-05). The beat notes are Sara's own words. Beat numbers continue from `canon/SCENE_COVERAGE_008.md`.
 
 ---
 
@@ -35,40 +35,40 @@
 | 190. The soft sigh, the wave; Xiao Ba and Xiao Jiu stop | retained | Ch.32 | read | S3, from Chu Yueli's panel |
 | 191. Kuangyun: is she meddling in the Sect's affair?; "is Xiao Lingxi of your Sect?" | retained | Ch.32 | read | S3 |
 | 192. The gift argument: the Powder was given to the clan yesterday, so the theft is the clan's | altered | Ch.32 | read | O066: it now undoes Yunhai's ruling ("the house she robbed" is the clan itself), since Moshan already gave the case to clan law (Chapter 08) |
-| 193. Chu Yueli asks the Clan Master his law; three months lightest, fifteen years in Reflection Gorge heaviest | retained | Ch.32 | read | S3; donghua 18:52 |
-| 194. Kuangyun howls at him to shut her in | retained | Ch.32 | read | S3 |
-| 195. Xiao Lie's gratitude to Chu Yueli; he asks to share the sentence ("I taught her; I deceived the clan") | retained | Ch.32 | read | S3; donghua 19:00 "We should be punished together." Through Chu Yueli's eyes, then Yuan's |
-| 196. Xiao Cheng leads them to the rear mountain without a word | altered | Ch.32 | read | B-27, D13: Yuan walks with them ("then guard them today"), S4 |
-| 197. Qingyue understands this is her master's limit | retained | Ch.32 | read | S3/S5 |
+| 193. Chu Yueli asks the Clan Master his law; three months lightest, fifteen years in Reflection Gorge heaviest | retained | Ch.32 | read | S3; donghua 18:52; he names the range and never chooses (D16, O067) |
+| 194. Kuangyun howls at him to shut her in | retained | Ch.32 | read | S3 ("Fifteen! Shut her in that gorge!"), before the collapse |
+| 195. Xiao Lie's gratitude to Chu Yueli; he asks to share the sentence ("I taught her; I deceived the clan") | altered | Ch.32 | read | D16, O067: the bow of gratitude is kept; there is no sentence to share, so Xiao Lie names Ling Wugou at the gate tomorrow (O065) and asks the Clan Master to judge in a way he can repeat to the Villa elder's face; Hongyi stands witness; Moshan withdraws the Sect's weight; Yunhai closes the case |
+| 196. Xiao Cheng leads them to the rear mountain without a word | altered | Ch.32 | read | D16, O067: no gorge; Yuan walks Xiao Lie and Lingxi home (B-27, B-30), S4 |
+| 197. Qingyue understands this is her master's limit | altered | Ch.32 | read | O067: her master goes past her limit ("the most she had said for a stranger in twenty years"), for the kneeling and for the boy's hands, S3 |
 | 198. "After you leave the city I will still be nearby"; "Qingyue, let us depart" | altered | Ch.32 | read | O055, O056: she does not take Qingyue today; she takes her aside until dusk and comes for her tomorrow, the afternoon the Sect goes |
 | 199. Kuangyun smashes the arm of his chair | retained | Ch.32 | read | S4 opening, heard behind them |
 | 200. The narrator's warning: a disaster on the Xiao Sect | deferred | Ch.32 | read | the novel's foreshadowing of Yun Che; not narrated (our narration does not know the future) |
-| 201. — | — | — | — | **Not canon: the walk to Reflection Gorge.** The gorge as Ch.35 describes it (narrow entrance, dark and damp, caves, stone tables; no one ever held longer than two months); Lingxi and Yuan; Xiao Lie gives Yuan the jade token for Ling Wugou; Yuan names the road out (the case re-opened under clan law when the Villa's name stands in the open; ARC_01 §3) |
-| 202. — | — | — | — | **Not canon: Qingyue with her master on the east wall.** Ling Wugou's news; the seclusion; "I will look at your cultivation tomorrow, before we go" (Ch.38 owed); the frozen heart (manhua ch.23); she goes back to the Fifth Elder's courtyard at dusk with eighteen entrances still to open tonight |
+| 201. — | — | — | — | **Not canon: the way home (W-96).** No gorge (D16, O067): through a clan that will not meet their eyes; Uncle Hong's quilts unpacked; Lingxi: free because of Che's questions, and no word for him now (B-17); Xiao Lie gives Yuan the jade (O065) and warns that Yunhai will wait until both grandsons are gone (B-27, B-30); Yuan plans who the Clan Master sees Ling Wugou bow to; "he'll come over that wall tonight" |
+| 202. — | — | — | — | **Not canon: Qingyue with her master on the east wall.** Chu Yueli already knows (O067: the thirty-six felt on the steps; "You needn't tell me who"; "Tonight?" "Yes"); the seclusion; the frozen heart (manhua ch.23); Ling Wugou (named by Xiao Lie in the courtyard); "all fifty-four" tomorrow; she returns at dusk to a courtyard where Xiao Lie and Lingxi are home, eighteen entrances to open tonight (B-32) |
 
-**Not canon (ours):** Yunhai's ruling that the clan gives a thief to the house she robbed (O066); Xiao Ba sent round Yuan; Qingyue in his path and Yuan's sword-finger; Chu Yueli's cause being her disciple's body, not a certificate; the price of the plea being the rest of the month (O066); Yuan walking them to the gorge and the road out he names; the jade token passed to Yuan; Qingyue and her master on the wall.
+**Not canon (ours):** Yunhai's ruling that the clan gives a thief to the house she robbed (O066); Xiao Ba sent round Yuan; Qingyue in his path and Yuan's sword-finger; Chu Yueli's cause being her disciple's body, not a certificate; the price of the plea being the rest of the month (O066); Yuan walking them to the gorge and the road out he names; the jade token passed to Yuan; Qingyue and her master on the wall. **W-96:** the frame collapses under the changed backing and there is no gorge (D16, O067); Chu Yueli feels the thirty-six on the steps (O067); the way home replaces the walk to the gorge.
 
-**Owed elsewhere:** night 4 (the last eighteen, True 5, O055) and Ch.33–36 (Che's night: the Star Concealing Pill, Yulong, the fires, the gorge visit and the history) → Chapter 10. Ling Wugou's arrival, the Sect's choice of Chengzhi, Chu Yueli's discovery of the 54, Yuanba's veins and the farewells → day 5, Chapter 11 (Ch.37–38).
+**Owed elsewhere:** night 4 (the last eighteen, True 5, O055) and Ch.33–36 (Che's night: the Star Concealing Pill, Yulong, the fires; the gorge visit and the history re-placed to the Fifth Elder's courtyard, since there is no gorge, B-30, D16) → Chapter 10. Ling Wugou's arrival, the Sect's choice of Chengzhi, Chu Yueli's discovery of the 54, Yuanba's veins and the farewells → day 5, Chapter 11 (Ch.37–38).
 
 ## Where everyone is (day 4, from the expulsion to dusk; `tools/ensemble_brief.py`, L51, L54)
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|
-| Jiang Yuan | before Lingxi in the great courtyard; then the walk to the gorge; dusk in the courtyard; wants Lingxi kept from Kuangyun, and his wife | S1, S2, S3 (through Chu Yueli), S4, S5 (at the gate at the end) |
+| Jiang Yuan | before Lingxi in the great courtyard; then the way home (no gorge, D16); dusk in the courtyard; wants Lingxi kept from Kuangyun, and his wife | S1, S2, S3 (through Chu Yueli), S4, S5 (at the gate at the end) |
 | Xia Qingyue | at Yuan's side; steps into Xiao Ba's path; "Master"; the plea; with her master until dusk | S1, S2, S3, S5 |
 | Chu Yueli | in the sky, then on the steps; then on the east wall with her disciple | S1 (the ice), S2, S3, S5 |
-| Xiao Lingxi | accused, then sentenced; walks to the gorge | S1, S2, S3, S4 |
-| Xiao Lie | asks to share; walks to the gorge; gives Yuan the token | S1, S2, S3, S4 |
+| Xiao Lingxi | accused; the frame collapses; home, making soup | S1, S2, S3, S4 |
+| Xiao Lie | bows to Chu Yueli; names Ling Wugou before the clan; home; gives Yuan the token | S1, S2, S3, S4 |
 | Xiao Che | outside the clan, in the city (Ch.33 opens on him that evening) | offstage on purpose (Chapter 10) |
-| Xiao Yunhai | rules; is made to name the sentence | S1, S3 |
+| Xiao Yunhai | rules; names the range; weighs the backing and closes the case | S1, S3 |
 | Xiao Kuangyun, Xiao Moshan, Xiao Ba, Xiao Jiu | the high seat; Xiao Ba frozen; the chair | S1, S2, S3, S4 |
 | Xiao Yulong | at Kuangyun's elbow; the whisper; the cold sweat | S1, S2 |
-| Xiao Li, Xiao Bo, Xiao Cheng | the steps; Xiao Cheng leads to the gorge in silence | S1, S3, S4 |
-| Xia Hongyi | among the city's heads; his face does not change at "Master" | S2 |
+| Xiao Li, Xiao Bo, Xiao Cheng | the steps; they lose face with the Clan Master | S1, S3 |
+| Xia Hongyi | among the city's heads; his face does not change at "Master"; steps out as witness (B-33) | S2, S3 |
 | Xia Yuanba | with his father; not told before; open-mouthed | S2 (one line); his farewell is Ch.38's |
 | Situ Nan, the Yuwen house, the city's heads | witnesses; the news of Frozen Cloud goes into the city with them | S2 |
-| Xia Dongling | at the courtyard; she brings word at dusk that the young madam is coming back | S5 |
-| Uncle Hong | the Fifth Elder's courtyard, alone with the old man's chair | S4 (packs the bedding), S5 |
+| Xia Dongling | at the courtyard; in the kitchen with Lingxi at dusk | S5 |
+| Uncle Hong | packed quilts for the rear mountain; unpacks them | S4, S5 |
 | Ling Wugou | on the way; tomorrow | S4, S5 (spoken of) |
 
 ## Adaptation inventory

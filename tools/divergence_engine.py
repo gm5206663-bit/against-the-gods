@@ -18,6 +18,16 @@ FAIL  a DEAD (break) thread's canon probe re-appearing in later prose as if it h
 WARN  storm clock: an ACTIVE storm unpaid for more than thresholds.storm_clock_warn chapters
       (a smell, not a verdict — pressure proposes)
 
+B-LEDGER (foundation/BUTTERFLY_EFFECTS.md, when it exists; added W-96 after Chapter 09
+replayed canon's sentence over a house whose backing had changed):
+FAIL  the ledger's '<!-- SYNC: Chapter NN -->' marker is behind the newest drafted chapter
+      (the file says "update after every chapter")
+FAIL  a ledger row whose status reads 'owed (Chapter NN' with NN before the newest drafted
+      chapter — a ripple created and never carried (BUTTERFLY_EFFECTS §4)
+FAIL  a ledger row marked 'owed' that names no 'Chapter NN' deadline
+FAIL  a footer butterfly citing a B-row that is not in the ledger
+FAIL  a footer (from thresholds.bledger_from on) that cites no B-row at all
+
 Usage: python3 tools/divergence_engine.py [--quiet]
 """
 import re
@@ -90,8 +100,41 @@ def run():
             lim = C.config().get("thresholds", {}).get("storm_clock_warn", 4)
             if newest - last > lim:
                 rep.warn(f"{r['id']}: storm unpaid {newest - last} chapters — pay it or HOLD it knowingly")
+    bledger(rep, chs, newest)
     rep.ok(f"ledger: {len(rows)} rows · {sum(1 for r in rows if r['status'] == 'ACTIVE')} active · {sum(1 for r in rows if r['status'] == 'HELD')} held · {sum(1 for r in rows if r['status'] == 'DEAD')} dead")
     return rep
+
+
+def bledger(rep, chs, newest):
+    t = C.read("foundation/BUTTERFLY_EFFECTS.md")
+    if not t:
+        return
+    marks = [int(x) for x in re.findall(r"<!--\s*SYNC:\s*Chapter\s*(\d+)", t)]
+    if not marks or max(marks) < newest:
+        rep.bad(f"BUTTERFLY_EFFECTS.md: SYNC marker at Chapter {max(marks) if marks else 0:02d}, newest drafted is Chapter {newest:02d} — update the ripples after every chapter")
+    bids = {}
+    for line in t.splitlines():
+        m = re.match(r"^\|\s*(B-\d+)\s*\|", line)
+        if m:
+            bids[m.group(1)] = [x.strip() for x in line.strip().strip("|").split("|")][-1]
+    for bid, status in bids.items():
+        low = status.lower()
+        if "owed" in low:
+            dl = [int(x) for x in re.findall(r"owed[^;]*?\(Chapter\s*(\d+)", status, re.I)]
+            if not dl:
+                rep.bad(f"{bid}: marked owed with no 'owed (Chapter NN' deadline")
+            elif min(dl) < newest:
+                rep.bad(f"{bid}: owed (Chapter {min(dl):02d}) but Chapter {newest:02d} is drafted — a ripple created and never carried")
+    start = C.config().get("thresholds", {}).get("bledger_from", 9999)
+    for ch in chs:
+        cited = set()
+        for b in ch.butterflies():
+            cited |= set(re.findall(r"\bB-\d+\b", b))
+        for bid in sorted(cited - set(bids)):
+            rep.bad(f"Chapter {ch.num:02d}: butterfly cites {bid}, not in BUTTERFLY_EFFECTS.md")
+        if ch.num >= start and not cited:
+            rep.bad(f"Chapter {ch.num:02d}: footer cites no B-row — carry the ripples by name (BUTTERFLY_EFFECTS §4)")
+    rep.ok(f"B-ledger: {len(bids)} rows")
 
 
 def main():

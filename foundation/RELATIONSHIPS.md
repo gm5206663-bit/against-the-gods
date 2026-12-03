@@ -64,10 +64,13 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 09 moved (draft, 2026-12-03)
 
 - **Yuan and Qingyue:** she stepped into Xiao Ba's road for his little aunt, and paid for his promise to Che with the rest of her month (O066). He saw the price and let it be hers to give; at dusk: "You paid for my promise, Qing Lian." To her master she says he is not a husband in name.
-- **Yuan and Chu Yueli:** she saw his Sword Intent a hand's width from a Xiao Sect throat and came down faster for it; she weighed him in daylight (the bow "precisely as deep as it needed to be"). She will watch him on the road north beside Ling Wugou.
-- **Qingyue and Chu Yueli:** the first kneeling in four years outside the palace; "still the same answer". Her master will look at her cultivation tomorrow.
-- **Yuan and Xiao Lie, Lingxi:** he carried the quilts into Reflection Gorge; Xiao Lie gave him the Villa's jade and told him to make his name big enough. Lingxi does not know what to call Che now.
-- **Yuan and Kuangyun:** "round me is still past me". Kuangyun's hunger for Qingyue is swallowed under Chu Yueli's eyes; he lost face and smashed his chair.
+- **Yuan and Chu Yueli:** she saw his Sword Intent a hand's width from a Xiao Sect throat and came down faster for it; she weighed him in daylight, and owed him "one look" for her disciple's entrances. She will watch him on the road north beside Ling Wugou.
+- **Qingyue and Chu Yueli:** the first kneeling in four years outside the palace; "still the same answer". Her master knows of the thirty-six, asked "Tonight?" and got "Yes", and will look at all fifty-four tomorrow.
+- **Yuan and Xiao Lie, Lingxi:** he walked them home instead of into a gorge (D16); Xiao Lie gave him the Villa's jade and warned that Yunhai will wait until both grandsons are gone. Lingxi knows she is free because of Che's questions, and does not know what to call him now.
+- **Chu Yueli and Yuan (W-96):** she felt the thirty-six on the steps and looked at him; he smiled back. She knows whose hands did it.
+- **Xia Hongyi and the Fifth Elder's house:** he stepped out of the crowd as witness against the Sect's box (B-33).
+- **Yuan and Kuangyun:** "round me is still past me". Kuangyun's hunger for Qingyue is swallowed under Chu Yueli's eyes; his frame collapsed before the city, he smashed his chair, and the grudge turns on the Fifth Elder's house and on Che.
+- **Yuan and Xiao Yunhai:** the Clan Master lost face to this house twice in two days; he swallowed it and will wait (B-30).
 - **The city and the Xia house:** Hongyi's calm at "Master" told the city's heads he had known.
 
 ## What Chapter 08 moved (draft, 2026-12-03)

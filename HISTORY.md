@@ -4,6 +4,20 @@
 
 ---
 
+## 74th pass · W-96 · 2026-12-03 · butterfly effects: Chapter 09 rewritten, the ledger enforced
+
+The author: "This is very serious problem, butterfly effects not carried." He was right. Audit: `Sara/drafts/AUDIT_W96_BUTTERFLIES.md`. Chapter 09 (W-95) had kept canon's fifteen years in Reflection Gorge over a house whose backing had changed. By then that house had the Villa Master's disciple, a Villa elder due the next morning, a Frozen Cloud granddaughter-in-law who had just knelt for Lingxi, the Xia house beside it, and Che's unanswered questions in front of the city. Chu Yueli, at Sky Profound and standing beside a disciple with thirty-six entrances open, noticed nothing until "tomorrow". Behind this, `foundation/BUTTERFLY_EFFECTS.md` had not been read or updated since W-90, and no gate read it.
+
+Asked through three options each, the author ruled: **the frame collapses** (no gorge); **Chu Yueli notices right away, on the steps**; **rewrite Chapter 09**. Recorded as O067 (USER) and D16; O066 revised.
+
+**Chapter 09 rewritten** (about 5.4k words): S1–S2 kept, with Chu Yueli's eyes on Qingyue's hands at "Master". S3 is Chu Yueli's panel: she feels the thirty-six, the plea and its price, the gift, "I will be listening"; Xiao Lie names Ling Wugou at the gate tomorrow; Hongyi stands witness; Moshan withdraws the Sect's weight; Yunhai closes the case. Power decides, not evidence (L41); the questions only give him a way down. S4 is the way home instead of the gorge: the jade, and "until tomorrow". S5: "You needn't tell me who", "Tonight?", all fifty-four tomorrow. Footer cites B-rows by name.
+
+**Gate:** `divergence_engine.py` B-LEDGER FAILs a stale ledger SYNC marker, a row owed past its chapter, an owed row with no `Chapter NN`, a footer citing a ghost B-row, and (from Chapter 09, `thresholds.bledger_from`) a footer with no B-row. Four selftest mutations prove it. The ledger now leads config read_first after AUTHOR_WORDS.
+
+**Mistakes:** (1) W-95 kept canon's outcome after its cause was gone (L57). (2) The B-ledger went unread and unupdated for Chapters 08–09; B-16, B-17 and B-19 were stale (P-007, opened and paid). (3) My first coverage edit marked beat 196 "removed", a type coverage_check does not read, so the row would have been skipped silently; it is now "altered" citing D16. (4) Still open from W-95: O061 (USER, fourteen a night at most) against O055 (USER, the last eighteen on night 4) needs the author before Chapter 10.
+
+Records: BUTTERFLY_EFFECTS (SYNC → Chapter 09, deadlines, B-30–B-33); ADAPTATION_LOG (D16, Chapter 09 holds and payments); facts O066 and O067; SCENE_COVERAGE_009 (beats 193–197, 201–202, the cast table); ARC_01 (Ch.31–32 row and Ch.35–36 re-placed); STATUS, STORY §4, WORLD_STATE, TIMELINE, RELATIONSHIPS, KNOWLEDGE (S-04, S-13); CHU_YUELI, XIAO_LIE, XIAO_LINGXI, XIAO_KUANGYUN; AUDIT_W85; PROBLEMS P-007; LESSONS L57; README, Sara/README. run_all: 0 FAIL.
+
 ## 73rd pass · W-95 · 2026-12-03 · Chapter 09 drafted (canon Ch.31–32)
 
 The author: "Next chapter". Canon Ch.31–32 were read in full in English, Ch.33 and Ch.35 checked for what follows and for Reflection Gorge; manhua ch.21–23 viewed page by page and ch.24 pp.1–8 checked (notes in `Sara/study/manhua/VIEWED_CH21-24.md`, private); donghua ep.4's subtitles re-read from 14:08. This time the ARC_01 row and `canon/SCENE_COVERAGE_009.md` were written before the prose (L56).

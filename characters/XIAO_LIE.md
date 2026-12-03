@@ -8,7 +8,7 @@
 
 - Elder of the Floating Cloud Xiao Clan; Xiao Ying's father; raised Xiao Che as his grandson and Lingxi as his daughter. Fifty-five, Spirit Profound 10 at its peak, white-haired since Xiao Ying died. CANON (Ch.2; C008, C030)
 - Knows Xiao Che is not Xiao Ying's son: Xiao Ying swapped infants with his sworn brother Yun Qinghong to save the fleeing couple's child, then was murdered refusing to tell where they went. CANON (Ch.35–36)
-- Cannot swear on Xiao Ying's honour when Yulong demands it (Ch.30). Goes into Reflection Gorge with Lingxi by choice (Ch.32). CANON
+- Cannot swear on Xiao Ying's honour when Yulong demands it (Ch.30). Goes into Reflection Gorge with Lingxi by choice (Ch.32). CANON — **not in this AU** (D16, O067, Chapter 09): the frame collapses; he names Ling Wugou before the clan to make the Clan Master afraid of tomorrow, and gives Yuan the jade
 
 ## 2 · In this AU
 

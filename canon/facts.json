@@ -1170,14 +1170,25 @@
   },
   {
    "id": "O066",
-   "claim": "Day 4, after the expulsion (canon Ch.31–32 rebuilt): Xiao Yunhai rules under clan law that a thief is given to the house she robbed, so Lingxi goes to the Xiao Sect; Moshan keeps his word only literally (the Sect's hands do not go through Yuan), and Kuangyun sends Xiao Ba round him. Qingyue steps into Xiao Ba's path, Yuan's sword-finger is rising, and Chu Yueli's ice comes down first: her own cause is her disciple. Qingyue's plea for Lingxi is paid with the rest of her month: she leaves with her master on day 5 and goes into seclusion in the palace. Chu Yueli's gift argument undoes Yunhai's ruling, so the clan's own sentence stands (fifteen years in Reflection Gorge), and Xiao Lie shares it.",
+   "claim": "Day 4, after the expulsion (canon Ch.31–32 rebuilt): Xiao Yunhai rules under clan law that a thief is given to the house she robbed, so Lingxi goes to the Xiao Sect; Moshan keeps his word only literally (the Sect's hands do not go through Yuan), and Kuangyun sends Xiao Ba round him. Qingyue steps into Xiao Ba's path, Yuan's sword-finger is rising, and Chu Yueli's ice comes down first: her own cause is her disciple. Qingyue's plea for Lingxi is paid with the rest of her month: she leaves with her master on day 5 and goes into seclusion in the palace. Chu Yueli's gift argument undoes Yunhai's ruling and returns the case to the clan's own law, where it collapses (O067).",
    "authority": "WORKING",
    "grade": "provisional",
    "status": "ours",
    "owner": "characters/CHU_YUELI.md",
-   "ruling": "Sara design (W-95) under OPEN-18 and the standing rebuild of Ch.30–32 (D13, D14; author W-84); revisable",
+   "ruling": "Sara design (W-95) under OPEN-18 and the standing rebuild of Ch.30–32 (D13, D14; author W-84); the gorge half withdrawn by the author's W-96 ruling (O067); revisable",
    "witness": "W-01",
-   "note": "Gives D14's 'Chu Yueli's descent on day 4 needs its own cause' its cause while keeping canon's trigger (Xiao Ba sent at Qingyue) and canon's plea and price (Ch.32: 'after this matter I will immediately follow Master back'). Supplies the day-5 cause in D11 alongside the 54 (Ch.38). Chapter 09."
+   "note": "Gives D14's 'Chu Yueli's descent on day 4 needs its own cause' its cause while keeping canon's trigger (Xiao Ba sent at Qingyue) and canon's plea and price (Ch.32: 'after this matter I will immediately follow Master back'). Supplies the day-5 cause in D11. Chapter 09 (rewritten W-96)."
+  },
+  {
+   "id": "O067",
+   "claim": "Day 4 (Chapter 09): the frame on Lingxi collapses. Once Chu Yueli's gift argument returns the theft to the Xiao Clan's own law, the Clan Master cannot sentence her: Che's questions (the wrong word two noses agreed with; the pillow Xiao Jiu could not describe) stand unanswered before the city's heads; Xiao Lie's oath says she never reached the box; a Heavenly Sword Villa elder (Ling Wugou) reaches the city tomorrow for the Villa Master's disciple of the Fifth Elder's house; the Fifth Elder's granddaughter-in-law has just been revealed as a Frozen Cloud disciple who knelt for Lingxi; and the Xia house stands witness. Yunhai closes the case for want of proof. There is no Reflection Gorge sentence. Kuangyun and the Clan Master lose face; Yulong's one method fails. Chu Yueli senses at once, on the steps, that Qingyue's sealed entrances are being opened (36 of 54) and says nothing in front of the city.",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/ADAPTATION_LOG.md",
+   "ruling": "author: USER-CONFIRMED 2026-12-03 (W-96: chose 'The frame collapses' and 'Right away, on the steps' from Sara's options, after 'butterfly effects not carried'); the staging of the collapse is Sara's working design and the author can overrule",
+   "witness": "W-01",
+   "note": "Supersedes canon Ch.32's fifteen years in Reflection Gorge (C021 stays as the canon fact). Knock-on: canon Ch.33 ('Xiao Lie and Lingxi imprisoned') and Ch.35–37 (Che's visit to the gorge with the Star Concealing Pill, Xiao Lie's account of his parents, Che's vow) must be re-placed: Xiao Lie and Lingxi are at home in the Fifth Elder's courtyard (Chapter 10 design). D16, B-30."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

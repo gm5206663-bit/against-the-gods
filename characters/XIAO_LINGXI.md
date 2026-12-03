@@ -9,7 +9,7 @@
 - Xiao Lie's daughter; Xiao Che's "little aunt" by generation, though at fifteen she is a year younger than him (Elementary 6). Beautiful, bright, stubborn for the people she loves. CANON (Ch.2–3; C030)
 - Cooks Xiao Che's wedding-morning porridge in good faith; the powder was put in after. CANON (Ch.1; Ch.1930)
 - Teases him before the wedding: "marry me" in Ch.3 is play inside a close bond. CANON (Ch.3)
-- Framed for stealing Profound Opening Powder; sentenced to fifteen years in Reflection Gorge; Xiao Lie goes with her. CANON (Ch.32)
+- Framed for stealing Profound Opening Powder; sentenced to fifteen years in Reflection Gorge; Xiao Lie goes with her. CANON (Ch.32) — **not in this AU** (D16, O067, Chapter 09): the frame collapses and she goes home
 - The one-thousandth and final incarnation of the Ancestral God. Her grief at Xiao Che's death woke the Ancestral Will; her current self refused to merge and lose her love for him, and commanded: save Little Che. CANON (Ch.1928–1931)
 
 ## 2 · In this AU
@@ -35,7 +35,7 @@ The author said to write it naturally. The decision:
 2. **Understanding arrives as he walks to the gate.** Not her nephew means the one word between them is gone. She does not say so in front of the clan; it would hand Yulong a second weapon.
 3. **She says it once, at the gate, to him alone.** She calls back the door promise from Chapter 02 in words only he understands. She does not use the title *aunt* again.
 4. **Yuan sees it.** He is her family and Che's brother. He keeps her secret, does not tease her about it, and lets it be theirs. Whether anything more ever grows between Yuan and her stays open (O035).
-5. **The frame-up and the sentence come the same day** (Ch.31–32). The understanding goes into Reflection Gorge with her.
+5. **The frame-up and the sentence come the same day** (Ch.31–32). The understanding goes home with her (no gorge, D16); she says it to Che alone when he comes over the wall (B-17, Chapter 10).
 
 ## 4 · Wants and fears
 
@@ -58,8 +58,8 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 | With | Bond |
 |---|---|
 | Xiao Che / Yun Che | the centre of her heart; after Ch.30, free of the word *aunt* |
-| Jiang Yuan | family since she was small; open (O035); he means to free her from the Gorge |
-| Xiao Lie | adopted father; goes into the Gorge with her |
+| Jiang Yuan | family since she was small; open (O035); he walked her home from the frame (Chapter 09) and leaves tomorrow |
+| Xiao Lie | adopted father; stood for her before the clan (Chapters 08–09) |
 | Xia Qingyue | family by marriage; Qingyue asks Chu Yueli to keep her from the Xiao Sect |
 | Xiao Kuangyun | predator; Yulong set him on her (Chapter 07); wants her taken to the Xiao Sect (Ch.32) |
 | Xiao Yulong | the porridge chain she does not know of; the man who now aims the Sect's young master at her |
@@ -70,4 +70,4 @@ The girl's will, the Ancestral Will, and the Ancestral God are three things (arc
 
 ## 9 · Forward
 
-Reflection Gorge; Yuan's promise to free her and Xiao Lie; the Will awake in a different world from the one it planned.
+Life in a clan that lost face to her house, after both boys leave (B-27, B-30); the Will awake in a different world from the one it planned.
