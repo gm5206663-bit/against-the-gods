@@ -60,7 +60,7 @@ She did it without hurry, her water-blue skirt barely moving, and stood between 
 
 Yuan raised two fingers together as a sword-finger.
 
-He felt the three Sword Souls wake in his meridians and the Sword Intent gather on the tip of his finger, thin and sharp and full of killing intent, and he knew to the hair where it would go: through the wrist that was reaching for his wife, and on through the throat behind it. On the third day he had told the whole city that any man who reached for his wife would lose his hand. He knew, too, that if he killed a man of the Xiao Sect here, Lingxi and Xiao Lie would pay for it, and so would the old man in black whose order Kuangyun had just found a way around, yet he did not slow his finger at all.
+He felt the three Sheath Swords wake in his meridians and the Sword Intent gather on the tip of his finger, thin and sharp and full of killing intent, and he knew to the hair where it would go: through the wrist that was reaching for his wife, and on through the throat behind it. On the third day he had told the whole city that any man who reached for his wife would lose his hand. He knew, too, that if he killed a man of the Xiao Sect here, Lingxi and Xiao Lie would pay for it, and so would the old man in black whose order Kuangyun had just found a way around, yet he did not slow his finger at all.
 
 It was a hand's width from Xiao Ba's throat when a blast of cold came down from the sky.
 
@@ -343,7 +343,7 @@ The sun went down behind the rear mountain, and Yuan did not light the lantern. 
 - Yuan realm: True Profound 4, steady (O057); True 5 on night 4 (O055)
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; not drawn: the Sword Intent on his finger stopped a hand's width from Xiao Ba when the ice came down)
+- Sheath Swords: 3 (held; not drawn: the Sword Intent on his finger stopped a hand's width from Xiao Ba when the ice came down)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
 - Qingyue realm: True Profound 10, hidden (S-07); 36 of 54 entrances open, 18 remain for night 4 (O019, O055); her discipleship now known to the whole city; Chu Yueli has felt the thirty-six (O067); she leaves with her master on day 5 and goes into seclusion (O066)

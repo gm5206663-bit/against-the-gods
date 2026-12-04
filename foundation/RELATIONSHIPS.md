@@ -78,7 +78,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Jiang Yuan – Ling Yuefeng:** the bottles kept and used ("Master gave it to me, so it's mine"); "He asked me for pointers… So I pointed"; "She will not forget that" / "Neither will I, Master. She was the one who said it first"; the ruling to the elders, "what you are is my disciple"; the route of the second layer given early.
 - **Jiang Yuan – Xuanyuan Yufeng:** she says "Frozen Cloud witch" to his face; he answers with Xia Qingyue's name and a promise to bring her up the mountain; her trace of pressure; her broken-off sentence; open enmity (B-40).
-- **Jiang Yuan – Zhuang Kui and his grandson Zhuang Yifan:** "ask for pointers", the elder judging; six Sword Souls; the draw refused; the sword thrown back ("Too light"); an enemy for life (B-42).
+- **Jiang Yuan – Zhuang Kui and his grandson Zhuang Yifan:** "ask for pointers", the elder judging; six Sheath Swords; the draw refused; the sword thrown back ("Too light"); an enemy for life (B-42).
 - **Jiang Yuan – Gu Yunting:** "what a defeat looks like in your eyes."
 - **Jiang Yuan – Qiu Shouyi:** the grade named; "If the Elder's work were worse, I'd have nothing in my hand right now except a handle"; the old man's laugh against his will; the sword still every month.
 - **Jiang Yuan – Ling Jie:** brings food for two; puts his match off a night to find a way past the thunder ("Tomorrow you won't be so lucky!").
@@ -102,7 +102,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Yun Che (apart):** Yuan reads his brother's silence: he cannot send a letter, or he is doing something he does not want Lingxi to know about yet.
 - **Jiang Yuan – Ling Jie:** most mornings; one exchange of three on some mornings in the first weeks, none from the third month, and he still comes; "because Senior Brother beats me" (B-40).
 - **Jiang Yuan – Ling Yuefeng:** "The first layer is yours"; the winter's task; "Ling Jie's stroke couldn't come back. Mine will, Master."
-- **Jiang Yuan – Gu Yunting:** leave for the beast areas; at the eighth level: "Most of our core disciples need more than a year to climb three levels of the True Profound Realm. You did it in three months", and leave for the southern valleys; counts the Sword Soul to the end: "Go and tell him yourself."
+- **Jiang Yuan – Gu Yunting:** leave for the beast areas; at the eighth level: "Most of our core disciples need more than a year to climb three levels of the True Profound Realm. You did it in three months", and leave for the southern valleys; counts the Sheath Sword to the end: "Go and tell him yourself."
 - **Jiang Yuan – the Villa's elders:** "He turns his wrist the way Yancheng did" (B-43).
 - **Yun Che – Jasmine:** he takes the bead against her warning; she stands between him and the dragon, knocks him aside, kills it and collapses; "If you die, this princess dies too"; her body turns transparent under his hand.
 
@@ -126,7 +126,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapter 13 moved (draft, 2026-12-03)
 
-- **Jiang Yuan – Ling Yuefeng:** the Master comes down to the practice ground and fixes in one sentence a fault Yuan has carried since he was fourteen; sets the Sword Soul exercise and leaves Gu Yunting to count; lets his disciple answer his son's challenge, sets three exchanges and watches, and then tells his son the mistake was his own and his disciple that he paid for his gap with his shoulder.
+- **Jiang Yuan – Ling Yuefeng:** the Master comes down to the practice ground and fixes in one sentence a fault Yuan has carried since he was fourteen; sets the Sheath Sword exercise and leaves Gu Yunting to count; lets his disciple answer his son's challenge, sets three exchanges and watches, and then tells his son the mistake was his own and his disciple that he paid for his gap with his shoulder.
 - **Jiang Yuan – Gu Yunting:** "I have been telling you about that change for a whole year"; the warning about the surname Chu; Yuan yields "for you, not for her".
 - **Jiang Yuan – Ling Jie:** frank curiosity; "When you can beat this young master, I'll call you Senior Brother"; "Then why wait? Draw your sword"; three exchanges, the third Yuan's; Ling Jie bows and calls him Senior Brother in front of the practice ground, without sulking, and carries his mother's gift boxes to the courtyard; "My mother isn't usually like that" (O077, W-110; the deferral "Then wait for me" withdrawn).
 - **Jiang Yuan – Ling Yun:** meets him over the cuts from the spar, with the Villa's wound medicine ("I am sorry it had to be you on your first morning" / "I'm not sorry, Senior Brother. He's very good"); shows him the Villa on day 8 at his father's word, sees the swords of the Terrace ring for him, gives him the jade tablet of the range's paths. Senior and junior brother from the start (O077, B-42).
@@ -135,7 +135,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapter 12 moved (draft, 2026-12-03)
 
-- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's Profound Imprint, the spatial ring, the weekly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
+- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's Profound Imprint, the spatial ring, the weekly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sheath Sword; a gentle master who notices everything.
 - **Jiang Yuan – Gu Yunting:** a laugh at the gate and both hands on his shoulders; surprise at True 5.
 - **Jiang Yuan – Ling Wugou:** one question about the frost scars; a dry warning about the Villa's older disciples.
 - **Jiang Yuan – Xia Qingyue:** apart; the circulation will not run without her (B-37); the first letter written and kept in the drawer.
@@ -185,7 +185,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** Yuan stood beside him and asked the Elders a question none of them answered; Che stopped him ("they'll take it out of Little Aunt") and asked him to guard Grandpa and Little Aunt. Yuan leaves tomorrow, so he guards them today.
 - **Yuan and Xiao Lie:** "Step aside, Yuan'er, because this one is mine." The old man took the fight from him so that no blow of the Villa's disciple lands on the clan's law (O063).
 - **Yuan and Xiao Chengzhi (B-29):** Chengzhi's look at Qingyue met Yuan's eyes; Chengzhi looked away first.
-- **The Xiao Clan and the Fifth Elder's house:** the Elders will not touch Yuan (three Sword Souls, the Villa behind them) and turn the weight on Lingxi, Xiao Lie and Che through clan law (D14).
+- **The Xiao Clan and the Fifth Elder's house:** the Elders will not touch Yuan (three Sheath Swords, the Villa behind them) and turn the weight on Lingxi, Xiao Lie and Che through clan law (D14).
 - **Xiao Lie and the Villa:** the jade token answered; Ling Wugou comes tomorrow (O065).
 
 ## What Chapter 07 moved (draft, 2026-12-02)
@@ -206,7 +206,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 06 moved (draft, 2026-12-02)
 
 - **Yuan and Xiao Bo:** open war in front of the council; the Elder pressed him to kneel and took a cut at the throat. The branch's hatred doubles; Xiao Bo now fears him.
-- **Yuan and the Elders:** they have seen the Sword Souls; the First Elder admits to himself that none of them ever saw what the boy was; the Clan Master rules for strength and backing.
+- **Yuan and the Elders:** they have seen the Sheath Swords; the First Elder admits to himself that none of them ever saw what the boy was; the Clan Master rules for strength and backing.
 - **Yuan and Xiao Lie:** "Sit down" in the hall, obeyed; "Che isn't finished"; the old man's slap and red eyes.
 - **Qingyue and Xiao Yulong:** disgust; one held palm, two teeth, over the wall. His jealousy deepens.
 - **Yuan and Qingyue:** she felt Hengliu's thunder and was a step from going to him; he begins the treatment on day 2 with her hands in his.

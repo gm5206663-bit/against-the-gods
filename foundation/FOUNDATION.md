@@ -29,6 +29,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `FAMILY_HISTORY.md` | the Jiang and Shen families, the dragon line, the rescue of Qingyue, Ashen Pine Ravine, who knows it | OC, KNOWLEDGE, `characters/` |
 | `SWORD_PATH.md` | the Returning Current, Hengliu's history, Yuan's sword milestones, inherited versus his own | TECHNIQUES, NATURAL_TALENTS |
 | `TRIBULATIONS.md` | the Sword Tribulations: what one is, how Yuan endures, absorbs and refines it, and everything each one upgrades (the author's law, O082); the fourth in full (O083) | TALENT, NATURAL_TALENTS, SWORD_PATH, TECHNIQUES |
+| `VILLA_THREAD_PLAN.md` | the W-136 rebuild plan for Yuan's Villa thread: his powers in use, reputation ladder, resources and gifts, Ling Jie's and Ling Yun's growth re-based to canon, and the checks (WORKING, awaiting the author) | NATURAL_TALENTS, TECHNIQUES, VILLA, CHARACTER_STATS, RELATIONSHIPS |
 | `FATE.md` | the Ancestral Will, the Artifact, the Chain, how Yuan changes Yun Che's fate, what the Will knows | KNOWLEDGE, XIAO_LINGXI, XIA_QINGYUE |
 | `BUTTERFLY_EFFECTS.md` | every ripple (B-##) downstream of the divergences, and whether the page carried it | each chapter footer; PROBLEMS |
 | `OPENING_MATRIX.md` | canon Ch.1–38 one row each; the wedding-morning order; knowledge across that morning | ARC_01, chapter cards |

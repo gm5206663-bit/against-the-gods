@@ -36,7 +36,7 @@
    "monotone": true
   },
   {
-   "name": "Sword Souls",
+   "name": "Sheath Swords",
    "monotone": true
   },
   "Hengliu",
@@ -157,7 +157,7 @@
    "name": "Myriad Swords Return to Origin",
    "probes": [
     "Myriad Swords",
-    "Sword Soul"
+    "Sheath Sword"
    ],
    "window": 6
   },
@@ -438,8 +438,8 @@
   "Sword Tribulations": [
    "Sword Tribulation"
   ],
-  "Sword Souls": [
-   "Sword Soul"
+  "Sheath Swords": [
+   "Sheath Sword"
   ],
   "Hengliu": [
    "Hengliu"

@@ -43,7 +43,7 @@ Against the Gods — Project (Current)/
 │                        RELATIONSHIPS, TIMELINE, WORLD_STATE, ADAPTATION_MODULE,
 │                        ADAPTATION_LOG, BUTTERFLY_EFFECTS, OPENING_MATRIX, POWER_MAP,
 │                        MARRIAGE, ROMANCE, FAMILY_HISTORY, SWORD_PATH, FATE,
-│                        CHARACTER_STATS, SARA
+│                        CHARACTER_STATS, SARA, VILLA_THREAD_PLAN (the W-136 rebuild plan)
 ├── characters/          one full file per person (README is the index and template)
 ├── canon/               RESEARCH, facts.json, scene coverage,
 │                        SOURCE_ARCHIVE (map of the author's Yuan archive in Drive),

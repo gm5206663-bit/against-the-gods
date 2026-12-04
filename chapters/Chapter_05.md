@@ -419,7 +419,7 @@ Yulong bowed to Xiao Lie, turned, and left, his steps perfectly even all the way
 - Yuan realm: True Profound 4 (stabilising; the breakthrough came at dawn)
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held)
+- Sheath Swords: 3 (held)
 - Hengliu: restored high-grade Spirit Profound Artifact (on the chamber wall; silent, no consciousness yet, O014)
 - Virgin Seed: intact (the wait holds, O022)
 - Qingyue realm: True Profound 10, hidden from the city (S-07)

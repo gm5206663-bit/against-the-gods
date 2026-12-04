@@ -364,7 +364,7 @@ Then he looked down at Xiao Yang, smiled, and held out a hand to help him up out
 - Yuan realm: True Profound 3 (public knowledge, O030)
 - Entrances open: 54 (held; not on the page)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held)
+- Sheath Swords: 3 (held)
 - Hengliu: restored high-grade Spirit Profound Artifact (named; left on the wall for the wedding)
 - Virgin Seed: intact (held)
 - Qingyue realm: True Profound 10, hidden (held; she enters in Chapter 03)

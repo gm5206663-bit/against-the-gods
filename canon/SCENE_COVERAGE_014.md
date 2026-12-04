@@ -48,7 +48,7 @@
 | Jiang Yuan | Heavenly Sword Villa: the square and the Ancestral Hall (day 16), the practice ground below the Master's courtyard (day 17) | S1, S5 |
 | Ling Yuefeng | presides at the ceremony; teaches on day 17 | S1, S5 |
 | Xuanyuan Yufeng | beside her husband at the ceremony, as the Villa Mistress must be; accepts the disciple's tea in front of the Villa | S1 |
-| Gu Yunting | brings Yuan to the square; gives Yancheng's token; counts the Sword Soul on day 17 | S1, S5 |
+| Gu Yunting | brings Yuan to the square; gives Yancheng's token; counts the Sheath Sword on day 17 | S1, S5 |
 | Ling Wugou | back from his escort duty; among the elders | S1 |
 | Qiu Shouyi | the forging hall's senior smith; would come to see the sword he forged | S1 |
 | The elders who were away | returned for the ceremony (Chapter 12: "when the elders who are away have come back") | S1 (seen; unnamed) |

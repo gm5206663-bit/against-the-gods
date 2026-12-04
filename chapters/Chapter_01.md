@@ -328,7 +328,7 @@ Then he went to change into his wedding clothes.
 - Yuan realm: True Profound 3 (public knowledge, O030; named in Xiao Che's memory)
 - Entrances open: 54 (held; not on the page)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held)
+- Sheath Swords: 3 (held)
 - Hengliu: restored high-grade Spirit Profound Artifact (held; not on the page)
 - Virgin Seed: intact (held)
 - Qingyue realm: True Profound 10, hidden (held; heard behind the Xia screen, not seen; she enters in Chapter 03)

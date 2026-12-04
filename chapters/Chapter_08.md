@@ -41,7 +41,7 @@ Uncle Hong was waiting in the front court with a lantern he had forgotten to put
 
 Yuan knew the token, because Elder Gu had left it with the old man last year, when he first came to see Yuan, for the day of the formal entry.
 
-"I used it the night of the hall, after Xiao Bo," Xiao Lie said. "You put three Sword Souls in front of the whole council… the Villa had a right to hear it from me before it heard it from people in the street." He turned the token so that the dawn caught it. "The Villa's reply came through it an hour ago: the Villa Master is sending an elder named Ling Wugou to bring you home in the Villa's name, and he will be here tomorrow."
+"I used it the night of the hall, after Xiao Bo," Xiao Lie said. "You put three Sheath Swords in front of the whole council… the Villa had a right to hear it from me before it heard it from people in the street." He turned the token so that the dawn caught it. "The Villa's reply came through it an hour ago: the Villa Master is sending an elder named Ling Wugou to bring you home in the Villa's name, and he will be here tomorrow."
 
 The Villa's elder would arrive tomorrow. At the bridal-chamber window her master had granted Qingyue a month, and Yuan had meant to spend every day of it beside her; now he would have to leave with the Villa's elder on the fifth day of their marriage.
 
@@ -273,7 +273,7 @@ He walked out into the open space and stood beside Che, and the shouting faltere
 
 "Elder Xiao Li," he said, cheerfully. "I've lived in the Fifth Elder's courtyard since I was four years old, and every drop of blood in me is Jiang. The clan has fed me for twelve years too, and nobody in this courtyard has ever called me a bastard." He tilted his head. "So tell me, does this clan care about a man's blood, or about who stands behind him?"
 
-The First Elder's mouth opened and shut, and Xiao Bo looked away. Every one of them knew the answer, and every one of them knew why none of them would say it aloud: three Sword Souls in the Elders' hall, and Heavenly Sword Villa behind them.
+The First Elder's mouth opened and shut, and Xiao Bo looked away. Every one of them knew the answer, and every one of them knew why none of them would say it aloud: three Sheath Swords in the Elders' hall, and Heavenly Sword Villa behind them.
 
 "Jiang Yuan is a guest of this clan," Xiao Yunhai said coldly, after a moment. "He never stole a name, and Xiao Che did."
 
@@ -330,7 +330,7 @@ On the high seat, Kuangyun stretched out his legs and smiled down at Lingxi's wh
 - Yuan realm: True Profound 4, steady (O057); True 5 on night 4 (O055)
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; not drawn: he stands before Lingxi with empty hands)
+- Sheath Swords: 3 (held; not drawn: he stands before Lingxi with empty hands)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
 - Qingyue realm: True Profound 10, hidden (S-07); 36 of 54 entrances open, 18 remain for night 4 (O019, O055); her hands warm at dawn for the first time

@@ -21,7 +21,7 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 7 | Frozen Cloud Immortal Palace | her sect identity | she stays a disciple; abstinence, not a ban on marriage | kept | 04 | read |
 | 8 | The Wedding Night | the newlyweds' night | Yuan and Qingyue; non-explicit; first paired circulation; True 4 (MARRIAGE §2) | re-caused | 04 | read |
 | 9–13 | the night after the wedding: the Pearl, the Star Concealing Grass, Jasmine, Lingxi on the hill | Yun Che's household and his secret | Yun Che's own; Yuan finds the hill at dawn and covers them with his robe; Qingyue's blanket is dead | kept | 05 | read |
-| 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy; Xiao Bo presses Yuan in the hall and meets the Sword Souls (W-85: stays) | kept + new | 06 | read |
+| 14 | Letter From the Xiao Sect | the visit announced | kept: its cause is Xiao Zheng's legacy; Xiao Bo presses Yuan in the hall and meets the Sheath Swords (W-85: stays) | kept + new | 06 | read |
 | 15 | Xiao Yulong's Probing | Yulong probes with wine and the bridal night | dead (D04, W-50): the mark already told him | removed | 06 | read |
 | 16 | Young Master Xiao, Looking for Death | Yulong's "pointers", the palm, the two teeth | kept: Yuan is in the hall; Qingyue answers for herself and throws him over the wall | kept | 06 | read |
 | 17–21 | the infirmary; the cold; the needles; the grave | Yun Che treats Qingyue; Yulong overhears at Xiao Ying's grave | **Yuan** treats her on nights 2–4 by his own method and his mother's needles (O019, O055, O061, O062); Che is at the infirmary for himself; the grave kept | re-caused | 06–07 | read |

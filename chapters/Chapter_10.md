@@ -396,7 +396,7 @@ Qingyue raised her warm hand and laid it on the back of his head. Outside in the
 - Yuan realm: True Profound 5 at first light on day 5 (O055, D09), broken through in the paired circulation after the fifty-four
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; not drawn)
+- Sheath Swords: 3 (held; not drawn)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
 - Qingyue realm: True Profound 10, hidden (S-07); all 54 entrances open and the 21 purified (O055, D08; canon's name for it, the Heavenly God's Spiritual Veins, is not on the page yet: Chu Yueli says it first, in Chapter 11, as in canon Ch.37), before the dawn of day 5; Chu Yueli watched the last four and will examine all fifty-four today (O068); Spirit 1 after she leaves (O055); she leaves with her master this afternoon and goes into seclusion (O066)

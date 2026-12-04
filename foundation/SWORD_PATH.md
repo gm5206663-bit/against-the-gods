@@ -84,9 +84,9 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 | childhood | the thirty-entrance threshold: open sheaths start carrying the Sword Qi; the constant self-cutting ends | |
 | 14 | all five forms linked in practice; Hengliu restored | entrances keep opening |
 | ~15 | Sword Mind becomes distinct; Gu Yunting's test; Ling Yuefeng comes to see him and takes him as his own disciple | O053 |
-| by 16 | the Severing with real Intent against a foe who commits; three Sword Souls | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
-| 16, the wedding and after | Body as the Blade at the gate: two fingers, one sweep, Yulong's wrist (Chapter 07); the three Sword Souls before the Elder council (Chapter 06) | True 4 on the wedding night (Chapter 04); True 5 on night 4 (Chapter 10, O055) |
-| 16, at the Villa (Chapters 12–16) | the turn from Backwash into Divided River corrected (day 7); Ling Jie beaten on day 7 and day 18; the Heaven's Might Sword Art, first layer on day 29, and the winter's task of joining it to the Returning Current; the whole Five Returning Forms with a Sword Soul behind him, held without looking | True 6 on day 33 → **True 10 at the first snow** (O081); the fifty-four sheaths ring for the **fourth Tribulation**, which comes when he steps into the Spirit Profound Realm: the design and everything it upgrades are in `TRIBULATIONS.md` (O082, O083) |
+| by 16 | the Severing with real Intent against a foe who commits; three Sheath Swords | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
+| 16, the wedding and after | Body as the Blade at the gate: two fingers, one sweep, Yulong's wrist (Chapter 07); the three Sheath Swords before the Elder council (Chapter 06) | True 4 on the wedding night (Chapter 04); True 5 on night 4 (Chapter 10, O055) |
+| 16, at the Villa (Chapters 12–16) | the turn from Backwash into Divided River corrected (day 7); Ling Jie beaten on day 7 and day 18; the Heaven's Might Sword Art, first layer on day 29, and the winter's task of joining it to the Returning Current; the whole Five Returning Forms with a Sheath Sword behind him, held without looking | True 6 on day 33 → **True 10 at the first snow** (O081); the fifty-four sheaths ring for the **fourth Tribulation**, which comes when he steps into the Spirit Profound Realm: the design and everything it upgrades are in `TRIBULATIONS.md` (O082, O083) |
 | 16, the fourth Tribulation (Chapter 17) | nine strokes taken through Hengliu; the Terrace's swords come to him (O084); the first joined stroke: the Heaven's Might Sword Art out, the Returning Current back; Hengliu's line gone | **Spirit 1, fourth Tribulation** (O082, O083) |
 
 The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.
@@ -94,7 +94,7 @@ The pain was real: fever-heat, trembling, lost sleep, a sword hand that would no
 ## 4 · What is Yancheng's and what is Yuan's
 
 - **Inherited:** the Returning Current art, Intent and forms; Hengliu; the notes.
-- **Yuan's own:** the Nine-Tribulation Sword Heart Body (O004); **Myriad Swords Return to Origin (万剑归源)**: the 54 entrances are sheaths; the art releases all 54 sheath-mouths at once; 54 autonomous Sword Souls can each take a target or merge into one strike; at its far end, through the Space affinity (O033), the strike cuts spatial barriers. At sixteen: three Sword Souls, simple assigned lines, or merged into one short strike (USER, O010). Not a sixth form of his father's method; not a Villa secret.
+- **Yuan's own:** the Nine-Tribulation Sword Heart Body (O004); **Myriad Swords Return to Origin (万剑归源)**: the 54 entrances are sheaths; the art releases all 54 sheath-mouths at once; 54 autonomous Sheath Swords can each take a target or merge into one strike; at its far end, through the Space affinity (O033), the strike cuts spatial barriers. At sixteen: three Sheath Swords, simple assigned lines, or merged into one short strike (USER, O010). Not a sixth form of his father's method; not a Villa secret.
 - His father's method is where he began, not his limit. He may change its order or build new principles from it.
 
 ## 5 · Writing a sword exchange

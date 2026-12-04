@@ -4,6 +4,20 @@
 
 ---
 
+## 112th pass · W-136 · 2026-12-04 · Sheath Swords; the Villa thread's missing half found and planned
+
+The author (W-136, verbatim): approved rewriting the Sword Souls' first appearance; asked what a sword soul is in canon and told Sara to give a different name; and asked why Yuan never uses his dragon powers, Space and other talents. He also raised reputation, Ling Jie's growth, the resources Yuan receives ("He doesn't even receive single pill"), and the lack of checking and planning.
+
+**He is right on every point, and I counted to be sure.** Across Chapters 03–20, not one of the seven dragon manifestations is used in a fight. Body as the Blade appears once (Ch07). The created-talent ledger stops at Ch07. Ling Jie starts at canon's Ch.161 realm (15, Spirit 3, about a year after the wedding by canon's own time words) and never grows. Ling Yun's realm is never stated.
+
+**Done:**
+- **Name.** Canon's sword soul (剑魂, Ch.316–317) is the spirit inside a sword. Yuan's art is renamed **Sheath Swords (鞘剑)** in 52 files, including TERMS, config and STATUS. `REVISION_2026-12-04_CH01-02_W136_NAME.md` covers the Ch01–02 footer lines.
+- **Ch06.** The first appearance is rewritten plainly, and the Fourth Elder no longer knows the name.
+- **Plan.** `foundation/VILLA_THREAD_PLAN.md` holds the count; a power-by-power plan per chapter; a reputation ladder; the receipts as events, with canon pill names; Ling Jie re-based (True 10 at 14 on day 7, Spirit 1 about day 75, Spirit 3 about day 330 against canon's about 390); Ling Yun at Earth 1; a Growth block for every footer and a new gate; and the order of work.
+- **Records.** PROBLEMS P-017.
+
+**Waiting:** the author's word on the plan's new designs before Chapters 12–20 are rewritten.
+
 ## 111th pass · W-134 · 2026-12-04 · Long chapters split into two parts
 
 The author answered the length question with "Split into two parts" (W-134, verbatim with the question in `Sara/AUTHOR_WORDS.md`).

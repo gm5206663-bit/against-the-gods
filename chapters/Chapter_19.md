@@ -5,14 +5,14 @@ STATUS: draft
 CANON BASE: Ch.56 — the weakness gone; the four pieces; an Emperor Profound Beast and a true dragon; the Burning Heaven Clan's five for a Sky Profound core; the Xiao Clan dagger bends; Jasmine thirteen or fourteen; the core at the end of the neck, a third of his palm; refining it would burst him; the corpse into the Sky Poison Pearl; a month in the range, five Common beasts of the ninth rank or one Nascent Profound beast of the first rank a day, no breakthrough; Star God's Broken Shadow: a movement skill, the first stage cheap, two of the same level, three to five levels at its peak, her only one; three months or never; she returns to the Pearl; he does not know what "Star God" means; one month later, the grey wolf through his afterimage, one fist; "a waste of your comprehension"; she expected three months
 EVIDENCE: I
 WITNESS: W-01 (Ch.56 read in full in the English translation and again in the Chinese original 第56章, 黄金屋 mirror), W-04 (manhua ch.49 viewed page by page), W-05 (donghua season 1 ep.7 "斩灭炎龙", English subtitle track, the rows for this span; ep.8 "新月玄府" subtitle track read in full and found to begin at New Moon City; recorded in canon/SCENE_COVERAGE_019.md)
-STAGING: O085 (WORKING: the hook-nosed elder's grandson at the seventh level of the Spirit Profound Realm asks for pointers and the elder judges; six Sword Souls; Gu Yunting refuses the draw; the sword thrown back; the Villa Mistress says it to his face and is answered; the Master's ruling and the route of the second layer; the dragon abilities in the cultivation room) · O083 (WORKING: the Talent's Tier 2 learning of a higher realm's weight) · O084 (WORKING: six Sword Souls on separate lines, one changing its line in flight; the dragon abilities at minor mastery) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins, in the State); O077 (his standing, the issue, the courtyard and cultivation room); O078 (the Heaven's Might Sword Art)
-OC PRESENT: yes — accepts a challenge six levels up on the spot and lets the challenger's grandfather judge it ("It would be a pity if his grandson's sword didn't get a second look at me too"); is driven back, learns the weight in three exchanges, numbs the arm and ends it with six Sword Souls; throws the beaten man's sword back ("Too light. I don't want it"); answers the Villa Mistress's "Frozen Cloud witch" to her face with his wife's name and a promise, under her pressure, without letting the smile slip; tells his master he will keep winning until the elder tires of thinking; tries the second layer forty times; thinks of Qingyue's neck and of five more tribulations, all his
+STAGING: O085 (WORKING: the hook-nosed elder's grandson at the seventh level of the Spirit Profound Realm asks for pointers and the elder judges; six Sheath Swords; Gu Yunting refuses the draw; the sword thrown back; the Villa Mistress says it to his face and is answered; the Master's ruling and the route of the second layer; the dragon abilities in the cultivation room) · O083 (WORKING: the Talent's Tier 2 learning of a higher realm's weight) · O084 (WORKING: six Sheath Swords on separate lines, one changing its line in flight; the dragon abilities at minor mastery) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins, in the State); O077 (his standing, the issue, the courtyard and cultivation room); O078 (the Heaven's Might Sword Art)
+OC PRESENT: yes — accepts a challenge six levels up on the spot and lets the challenger's grandfather judge it ("It would be a pity if his grandson's sword didn't get a second look at me too"); is driven back, learns the weight in three exchanges, numbs the arm and ends it with six Sheath Swords; throws the beaten man's sword back ("Too light. I don't want it"); answers the Villa Mistress's "Frozen Cloud witch" to her face with his wife's name and a promise, under her pressure, without letting the smile slip; tells his master he will keep winning until the elder tires of thinking; tries the second layer forty times; thinks of Qingyue's neck and of five more tribulations, all his
 ```
 
 <!--
 Draft for the author's acceptance. Canon Ch.56 and the results of Yuan's fourth Sword Tribulation tested; both threads alternate (W-105, O073).
 Split W-129 (decided W-128): these sections were the second half of Chapter 18 (about 8,100 words against the 4–5k rule, W-34), moved here unchanged at canon's chapter line; nothing was cut.
-The author's law (W-117, W-118, O082; W-119 "Okay"): six Sword Souls; everything grows. W-122: his real personality, the world's natural reactions, no forced peace, canon style. Sara's design: O085, O084, foundation/TRIBULATIONS.md §4.4, §6.
+The author's law (W-117, W-118, O082; W-119 "Okay"): six Sheath Swords; everything grows. W-122: his real personality, the world's natural reactions, no forced peace, canon style. Sara's design: O085, O084, foundation/TRIBULATIONS.md §4.4, §6.
 Coverage: canon/SCENE_COVERAGE_019.md (L56); plan: foundation/ARC_02.md.
 Butterflies first (W-96): B-42 (the hook-nosed elder and his grandson); B-40 (the Villa Mistress says it to his face); B-46 (what the Villa says about the swords; the Master's ruling); B-47 (Star God's Broken Shadow and his brother).
 -->
@@ -63,13 +63,13 @@ The tribulation thunder that Yuan had refined was in his Profound Energy now, an
 
 A single breath was enough.
 
-Six points of light appeared in the air around Yuan, one after another, in the time it takes to blink. They were Sword Souls, Sword Qi raised from his sheaths and made into swords, and four months ago he could raise only three of them. Each of the six went on its own line. One struck Zhuang Yifan's sword wrist and another his right knee. A third and a fourth cut across the front of his left shoulder and his right, and a fifth turned in the air halfway to his waist when he twisted away, and followed him, and struck him there. The sixth stopped against his throat. Hengliu's point stopped against his chest a hair's breadth from the cloth.
+Six points of light appeared in the air around Yuan, one after another, in the time it takes to blink. They were Sheath Swords, Sword Qi raised from his sheaths and made into swords, and four months ago he could raise only three of them. Each of the six went on its own line. One struck Zhuang Yifan's sword wrist and another his right knee. A third and a fourth cut across the front of his left shoulder and his right, and a fifth turned in the air halfway to his waist when he twisted away, and followed him, and struck him there. The sixth stopped against his throat. Hengliu's point stopped against his chest a hair's breadth from the cloth.
 
 Zhuang Yifan's sword fell from his numb hand, rang on the stone, and slid across the square until it lay at Yuan's feet.
 
 The whole square went silent.
 
-"Six…" someone whispered at last. "Six Sword Souls…!"
+"Six…" someone whispered at last. "Six Sheath Swords…!"
 
 "Hiss…!"
 
@@ -85,7 +85,7 @@ Gu Yunting stood among the disciples on the north side with his hands in his sle
 
 Zhuang Kui's mouth opened and closed, and he said nothing.
 
-Yuan let the Sword Souls go. They faded and vanished, and he lowered Hengliu. Then he bent down, picked up Zhuang Yifan's sword from the ground at his feet, turned it once in the light and weighed it in his hand. The whole square watched him do it.
+Yuan let the Sheath Swords go. They faded and vanished, and he lowered Hengliu. Then he bent down, picked up Zhuang Yifan's sword from the ground at his feet, turned it once in the light and weighed it in his hand. The whole square watched him do it.
 
 "Too light," he said. "I don't want it."
 
@@ -99,7 +99,7 @@ Ling Jie let out his breath. "Senior Brother… you've made an enemy for life of
 
 "He was my enemy the moment his sword left his hand on the summit," Yuan said. "Today he just told everyone." He put Hengliu away and stretched his arms, and his right arm still ached from those first strokes. "Now, didn't you say I owed you a match? Draw your sword."
 
-Ling Jie looked at the place where six Sword Souls had hung in the air, and was quiet for a while. Then he puffed out his chest. "Tomorrow!" he said. "This young master needs one night to think of a way past that thunder of yours. Tomorrow you won't be so lucky!"
+Ling Jie looked at the place where six Sheath Swords had hung in the air, and was quiet for a while. Then he puffed out his chest. "Tomorrow!" he said. "This young master needs one night to think of a way past that thunder of yours. Tomorrow you won't be so lucky!"
 
 * * *
 
@@ -256,7 +256,7 @@ Yun Che only laughed, and walked on deeper into the mountains, looking for the n
 - Yuan realm: Spirit Profound 1 (since the fourth Sword Tribulation, about day 143; O083); far denser than an ordinary first level; the drained energy refilled with one high-grade Profound Recovering Pellet on waking (O085)
 - Entrances open: 54 (held); tempered by the thunder: larger and fuller (O083)
 - Sword Tribulations: 4 (held)
-- Sword Souls: 6 (first shown on day 148 in the match on the inner disciples' square; each on its own line, one changing its line in flight; O084, O085)
+- Sheath Swords: 6 (first shown on day 148 in the match on the inner disciples' square; each on its own line, one changing its line in flight; O084, O085)
 - Heaven's Might Sword Art: the first layer (day 29); the winter's task done once (O083); the route of the second layer given once by the Master on the evening of day 148; it turns back halfway down the arm (forty tries that night; O085)
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the second level of the Spirit Profound Realm a finger's width (day 18)
 - Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147, before the forging hall; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; to the forging hall at the end of every month, as before
@@ -272,16 +272,16 @@ Yun Che only laughed, and walked on deeper into the mountains, looking for the n
 - Location: Yuan in the cultivation room under his courtyard at the dawn of day 149; Yun Che in the Scarlet Dragon Mountain Range one month after the Seed, walking on; Jasmine in the Sky Poison Pearl; Xiao Lie and Lingxi at home with the Villa's token and Uncle Hong, no word from Che; Xiao Yulong still bedridden
 - Wounds: Yuan: healed; his right arm ached after the first strokes of the match (day 148) · Yun Che: healed, the blood loss gone · Jasmine: cannot use any Profound Energy for three months (one has passed)
 ### Butterflies shown
-- B1 B-42/O085 -> at dawn the hook-nosed elder brings his grandson (Spirit 7, whose sword flew to the summit) to "ask for pointers" and judges it himself; six Sword Souls; the elder calls a draw; Gu Yunting: "what a defeat looks like in your eyes"; the sword thrown back ("Too light. I don't want it"); the elder leaves with nothing hidden in his look; some disciples' awe, some colder
+- B1 B-42/O085 -> at dawn the hook-nosed elder brings his grandson (Spirit 7, whose sword flew to the summit) to "ask for pointers" and judges it himself; six Sheath Swords; the elder calls a draw; Gu Yunting: "what a defeat looks like in your eyes"; the sword thrown back ("Too light. I don't want it"); the elder leaves with nothing hidden in his look; some disciples' awe, some colder
 - B2 B-40/O085 -> the Villa Mistress in the Master's courtyard says it to his face ("ties himself for life to a Frozen Cloud witch"); Yuan: "my wife's name is Xia Qingyue… I'll bring her up this one myself. Then the Villa Mistress can call her a witch to her face"; her trace of Sky Profound pressure; "Your master's taste in disciples is as good as his taste in…", broken off; she leaves; the Master: "She will not forget that"
 - B3 B-46/O085 -> the elders met: "a thing the heavens strike is a thing the heavens hate"; whose swords the Terrace's are; what he is; the Master's ruling: it stays inside the Villa, speaking of it outside answers to Villa law, the Terrace's swords stay the Terrace's until subdued, "what you are is my disciple"
 - B4 B-47 -> Che reads Star God's Broken Shadow as the way to close the distance between him and his brother; Yuan, the same night, means to write home and ask again whether Che has sent any word: nearly five months, not one letter
 ### Wires
-SPENT: the Sword Souls in the tempered sheaths (six) · the Villa Mistress's pity and his answer (now said to her face) · what the Villa says about the swords (the Master's ruling) · the dragon abilities (tried) · the Flame Dragon's corpse (in the Pearl) · Jasmine's month of five beasts a day (done) · ALIVE: the hook-nosed elder's grudge and his grandson ("he can come to my courtyard any time"); the inner disciples' envy; the Villa Mistress's broken-off sentence and the look on the Master's face; the route of the second layer; the medium-grade Heaven Returning Pellet kept "for the day I really need it"; Ling Jie's match the next morning; the Flame Dragon's Profound Core (death if refined now); "Star God" (he does not know what it means); a forbidden box opened ("countless people… want to kill you"); three months without Profound Energy for Jasmine (two left); the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
+SPENT: the Sheath Swords in the tempered sheaths (six) · the Villa Mistress's pity and his answer (now said to her face) · what the Villa says about the swords (the Master's ruling) · the dragon abilities (tried) · the Flame Dragon's corpse (in the Pearl) · Jasmine's month of five beasts a day (done) · ALIVE: the hook-nosed elder's grudge and his grandson ("he can come to my courtyard any time"); the inner disciples' envy; the Villa Mistress's broken-off sentence and the look on the Master's face; the route of the second layer; the medium-grade Heaven Returning Pellet kept "for the day I really need it"; Ling Jie's match the next morning; the Flame Dragon's Profound Core (death if refined now); "Star God" (he does not know what it means); a forbidden box opened ("countless people… want to kill you"); three months without Profound Energy for Jasmine (two left); the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
 ### Discoveries
-- S-16 the Sword Tribulations -> the elders meet and ask what he is; the Master tells them only that it stays inside the Villa and that he is his disciple; the inner disciples see six Sword Souls, not what made them (S1, S3)
+- S-16 the Sword Tribulations -> the elders meet and ask what he is; the Master tells them only that it stays inside the Villa and that he is his disciple; the inner disciples see six Sheath Swords, not what made them (S1, S3)
 ### Panels
-- S1 · focal: Jiang Yuan · source: AU O085, O084; the square at dawn; the hook-nosed elder and his grandson; the line's rule; driven back, three exchanges, the numbed arm, six Sword Souls; the draw refused by Gu Yunting; the sword thrown back; Ling Jie puts off his match
+- S1 · focal: Jiang Yuan · source: AU O085, O084; the square at dawn; the hook-nosed elder and his grandson; the line's rule; driven back, three exchanges, the numbed arm, six Sheath Swords; the draw refused by Gu Yunting; the sword thrown back; Ling Jie puts off his match
 - S2 · focal: Yun Che · source: Ch.56 (the weakness gone; the four pieces; an Emperor Profound Beast and a true dragon; the dagger bends; the core from the end of the neck; the corpse into the Pearl; the month's rule; Star God's Broken Shadow; three months or never; "Star God")
 - S3 · focal: Jiang Yuan · source: AU O085; the Master's courtyard; the Villa Mistress to his face and his answer; the elders' meeting and the Master's ruling; the route of the second layer; the night in the cultivation room
 - S4 · focal: Yun Che · source: Ch.56 (one month later; the grey wolf through the afterimage; one fist; "a waste of your comprehension"; she expected three months) and the donghua's brag and answer

@@ -40,7 +40,7 @@
 
 **Moved forward from Ch.17 (W-78):** the infirmary: Xiao Gu, Yulong's "I fell", and Xiao Che there to hear it (S7), because the infirmary is where Che naturally is on day 2 (his bitten fingers, his own herbs) and Xiao Yang lies there with the foot Yuan broke (Chapter 05, S-08). Recorded as beat 112 in `canon/SCENE_COVERAGE_007.md`.
 
-**Not canon (ours):** Xiao Che presses Xiao Yang about the porridge and reads Yulong in his eyes (S-08); the frost palm print seen by Xiao Gu and Che; Yuan in the Elders' hall; Xiao Bo raises the foot; his full Spirit Profound 1 aura (O054), which does not move Yuan (O039, O057; rewritten W-75); Yuan's three steps and the three Sword Souls (O045, O046–O049); the Clan Master's ruling for strength (POWER_SYSTEM §6.4); the "wasted treasures" barb answered by Yuan; Hengliu's thunder on the wall (O052); the walk with Xiao Lie and "Che isn't finished"; the night: the 33 entrances mapped and the first opened by her own current along his thread, the needles only roads (O019, O061, O062); Qingyue keeps Yulong's reach from Yuan that night (O058, W-77; told on day 3).
+**Not canon (ours):** Xiao Che presses Xiao Yang about the porridge and reads Yulong in his eyes (S-08); the frost palm print seen by Xiao Gu and Che; Yuan in the Elders' hall; Xiao Bo raises the foot; his full Spirit Profound 1 aura (O054), which does not move Yuan (O039, O057; rewritten W-75); Yuan's three steps and the three Sheath Swords (O045, O046–O049); the Clan Master's ruling for strength (POWER_SYSTEM §6.4); the "wasted treasures" barb answered by Yuan; Hengliu's thunder on the wall (O052); the walk with Xiao Lie and "Che isn't finished"; the night: the 33 entrances mapped and the first opened by her own current along his thread, the needles only roads (O019, O061, O062); Qingyue keeps Yulong's reach from Yuan that night (O058, W-77; told on day 3).
 
 ## Adaptation inventory
 
@@ -53,7 +53,7 @@
 ## Authored (ours)
 
 - The Second Elder's realm: **O054** (WORKING), OPEN-18.
-- The hall, the three steps and the Sword Souls: **O057** (USER, W-75: the aura does not move him), **O039** (USER: the Innate Sword Heart), **O045** (USER), **O046–O049** (USER), canon/study/POWER_SYSTEM.md §6.
+- The hall, the three steps and the Sheath Swords: **O057** (USER, W-75: the aura does not move him), **O039** (USER: the Innate Sword Heart), **O045** (USER), **O046–O049** (USER), canon/study/POWER_SYSTEM.md §6.
 - Hengliu's thunder: **O052** (USER).
 - The 33 entrances on day 2: **O019** (USER), foundation/MARRIAGE.md §4.
 - The needles are Shen Ruyan's (**O062**, W-83, Sara's choice); the method is **O061** (USER, W-82).

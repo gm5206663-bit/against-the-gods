@@ -414,7 +414,7 @@ The red candles burned on. In his own room, with Hengliu on the wall, his wife k
 - Yuan realm: True Profound 3, at the edge of the fourth (the breakthrough begins at the chapter's end; completed in Chapter 04, O017)
 - Entrances open: 54 (held; not on the page)
 - Sword Tribulations: 3 (the first and third remembered on the page)
-- Sword Souls: 3 (held)
+- Sheath Swords: 3 (held)
 - Hengliu: restored high-grade Spirit Profound Artifact (on the wall of the bridal chamber, red ribbon on the hilt)
 - Virgin Seed: intact (held)
 - Qingyue realm: True Profound 10, hidden (felt by Yuan as far above Elementary 10; not yet named)

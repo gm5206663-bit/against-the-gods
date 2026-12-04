@@ -446,7 +446,7 @@ Yuan's eyes narrowed, and a red-gold light flickered in their depths, and then, 
 - Yuan realm: True Profound 4 (dawn after the wedding, the first paired circulation, O017)
 - Entrances open: 54 (shown: the fifty-four sheaths ring at the breakthrough)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held)
+- Sheath Swords: 3 (held)
 - Hengliu: restored high-grade Spirit Profound Artifact (on the chamber wall; silent, no consciousness yet, O014)
 - Virgin Seed: intact (the wait promised on the page, O022)
 - Qingyue realm: True Profound 10, hidden from the city (told to Yuan on the page; S-07 now known to him)

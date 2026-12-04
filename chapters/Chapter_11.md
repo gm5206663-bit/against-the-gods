@@ -457,7 +457,7 @@ Then he turned west, and Ling Wugou took him by the shoulder, and they rose into
 - Yuan realm: True Profound 5 (held; broken through at first light on day 5, O055, D09)
 - Entrances open: 54 (held); by canon's count his own fifty-four are the Heavenly God's Spiritual Veins as well (O047); he heard the name today and kept it to himself; Qingyue knows his fifty-four, Chu Yueli does not
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; not drawn)
+- Sheath Swords: 3 (held; not drawn)
 - Hengliu: at his hip in its plain scabbard (O052; OC Dress)
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (19 before; six opened by Yuan on the morning of day 5 with Qingyue's Profound Energy, and the blocked meridians to them cleared, O072); her current settled on the roof within the hour

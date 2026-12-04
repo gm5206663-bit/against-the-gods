@@ -41,7 +41,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 ### 2.2 Sword talent
 
 - **Source:** Nine-Tribulation Sword Heart Body (O004).
-- **At sixteen:** natural Sword Qi; strong Sword Intent; a stable but developing Sword Mind (O024). Three Sword Tribulations passed. Myriad Swords Return to Origin with three Sword Souls (O010). The Returning Current art and its forms (O016).
+- **At sixteen:** natural Sword Qi; strong Sword Intent; a stable but developing Sword Mind (O024). Three Sword Tribulations passed. Myriad Swords Return to Origin with three Sheath Swords (O010). The Returning Current art and its forms (O016).
 - **Body as the Blade (USER, O039):** his Profound Energy cuts. A bare hand can carry a Sword Qi edge; with no sword at hand he condenses a temporary profound blade. Its sharpness is his realm, his Intent and his open entrances, nothing more.
 - **Absolute Sword Comprehension (USER, O039):** he sees a sword technique's flaw after witnessing it once. Four stages stay separate: *perception* (the flaw), *comprehension* (the principle and Intent), *execution* (the energy, body and inheritance to do it), *mastery* (practice). The body makes the first two fast; the last two still cost time.
 - **The childhood cost (archive 04 §8; O040):** until thirty entrances were open (about eight), his own Sword Qi cut his meridians, worst at each tribulation. Medicines eased it (Xiao Lie paid; Situ Yun supplied). So did Qingyue's cold hands. At the Third Tribulation (~13) she pressed Frozen Cloud ice into his meridians in secret.

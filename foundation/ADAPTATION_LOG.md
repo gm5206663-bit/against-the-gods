@@ -70,9 +70,9 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Deferred:** canon Ch.59 (the imperial city branch, Sikong Han, the Smoky Red Fairy Dress, the gift, the bravado explained, the New Moon Profound Palace gate and Xia Yuanba) to Chapter 21; a draft carried it and ran to about 7,800 words (W-34).
 - **Adaptation material:** manhua ch.50–51 viewed page by page (W-130; images in /tmp only); donghua ep.8 English subtitle track read in full; Chinese 第57–59章 read and the numbers checked. Refused: "mystic", "Si Tu Han", "Xinyue", "Chamber of Commerce", "Fire Spirit Herbs", "green coins".
 
-## Holds and payments — Chapters 18–19 (draft, 2026-12-04; split W-129 at canon's chapter line: Ch.55 and Hengliu's grade in Chapter 18; Ch.56, the six Sword Souls, the Villa Mistress and the ruling in Chapter 19)
+## Holds and payments — Chapters 18–19 (draft, 2026-12-04; split W-129 at canon's chapter line: Ch.55 and Hengliu's grade in Chapter 18; Ch.56, the six Sheath Swords, the Villa Mistress and the ruling in Chapter 19)
 
-- **Paid:** what Hengliu is now (low-grade Earth Profound Artifact); the six Sword Souls; the thunder in his Profound Energy; the Master's bottles; the Villa Mistress's pity, answered to her face; what the Villa says about the swords; canon Ch.55–56 (deferred from Chapter 17).
+- **Paid:** what Hengliu is now (low-grade Earth Profound Artifact); the six Sheath Swords; the thunder in his Profound Energy; the Master's bottles; the Villa Mistress's pity, answered to her face; what the Villa says about the swords; canon Ch.55–56 (deferred from Chapter 17).
 - **New:** O085 (WORKING, OPEN-18).
 - **Kept as canon:** the flames tens of metres high and the melting stone; the crimson veins and entrances; the fourth level to the tenth in minutes and the tongue bitten three times; Xia Qingyue's three and a half years; "lightning ought to strike you"; the first level of the Nascent Profound Realm; the fingertip flame; command and immunity; "a strength that opposes the heavens"; "even this princess would want to kill you"; the dragon's four pieces, the bent dagger, the core at the end of the neck, the corpse into the Pearl; the month's rule; Star God's Broken Shadow and its numbers; the grey wolf; "a waste of your comprehension".
 - **Changed:** "Seeds of the Evil God" is "the Heretic God's Seeds"; canon's "Five Secret Grounds" is said plainly; 潘多拉魔盒 is "a forbidden box"; casing follows WRITING §8 (Profound Energy, Profound Strength, Profound Skill).
@@ -91,7 +91,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 
 ## Holds and payments — Chapter 16 (draft, 2026-12-04)
 
-- **Paid:** the first layer of the Heaven's Might Sword Art on day 29 ("less than a month"); the Sword Soul behind the back through the whole sequence of the Five Returning Forms ("in three months", O076); the letter in the drawer, sent; Qingyue's first letter; True 6 to True 10, and the fourth Sword Tribulation waiting (O055, O081); canon Ch.51–52: the ember and the dive, the Fire Spirit Grass, the bead, the five flee, Jasmine's strike and collapse.
+- **Paid:** the first layer of the Heaven's Might Sword Art on day 29 ("less than a month"); the Sheath Sword behind the back through the whole sequence of the Five Returning Forms ("in three months", O076); the letter in the drawer, sent; Qingyue's first letter; True 6 to True 10, and the fourth Sword Tribulation waiting (O055, O081); canon Ch.51–52: the ember and the dive, the Fire Spirit Grass, the bead, the five flee, Jasmine's strike and collapse.
 - **New:** O080 (WORKING, OPEN-18); B-44, B-45.
 - **Kept as canon:** the scarlet soil; "it is keeping the fight away from its den"; the ember, the boulder, the flare and the dive; fifty Fire Spirit Grass, one refined; the clean den; the bead and the imprint; the bead feels like his own; the five flee burned; "You have no right to know this princess's name"; "your gaze is cold and ruthless"; Star God's Brilliant Annihilating Slash; four pieces; the poison erupts.
 - **Changed:** nothing in Che's thread beyond the butterflies (B-44: the dragon dies as in canon).
@@ -118,7 +118,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 
 ## Holds and payments — Chapter 13 (draft, 2026-12-03)
 
-- **Paid:** Jasmine's offer (Chapter 12 wire); B-40 on the page (the Villa Mistress learns, from Yuan himself, day 9); the Sword Soul correction begun ("in three months"); C027 verified (Ch.45–46).
+- **Paid:** Jasmine's offer (Chapter 12 wire); B-40 on the page (the Villa Mistress learns, from Yuan himself, day 9); the Sheath Sword correction begun ("in three months"); C027 verified (Ch.45–46).
 - **New:** O076 (WORKING, OPEN-18); C043 (canon Ch.43–46).
 - **Kept as canon:** the three conditions and what Che knows of each; "Thirteen"; the kowtow refused and the forced kneel; the shoulder; what he saw (said once); "Jasmine"; his promise; the Indestructible Blood of the Heretic God and its story; what it really does; the devouring borne in silence; her punishment and her shock; eleven entrances; "all fifty-four"; "Sky Poison… Purification!"; "Purifying Medicine"; the Seven Gates, Berserk and the five realms; three days in the Pearl; into the range.
 - **Changed:** canon's memory of opening Qingyue's entrances with silver needles is dropped (D04, O061); the vow is the one made at home (D16, Chapter 10), with the message to his brother; the coarse joke is said once and plainly (O076).

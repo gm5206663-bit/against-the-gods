@@ -175,7 +175,7 @@ Yuan had not turned around. He had never needed to see where the people around h
 
 "The Xiao Sect can see exactly what he is," Yuan said, and now he turned, and looked at the Clan Master with his hands still empty at his sides. "A man who puts his hand out for another man's wife, the day after her wedding, while her husband's back is turned. Let them choose him, if they want him. He has one hand left for bowing."
 
-Yunhai's whole body shook. He looked at the boy in front of him, who had put three Sword Souls at the Second Elder's throat in front of the whole council yesterday, and at the old man behind him, whose aura still lay over the gate, and at his son kneeling in his own blood… and slowly, his palm came down.
+Yunhai's whole body shook. He looked at the boy in front of him, who had put three Sheath Swords at the Second Elder's throat in front of the whole council yesterday, and at the old man behind him, whose aura still lay over the gate, and at his son kneeling in his own blood… and slowly, his palm came down.
 
 "Physician!" he screamed toward the rows, and then, lower, without taking his eyes from Yuan: "This doesn't end here. When the noble guests arrive, they'll hear everything… and they will judge you."
 
@@ -241,7 +241,7 @@ Xiao Yunhai's hands closed on the box until the wood creaked. "Young Master… S
 
 It was the first thing he had said since his own name, and Yunhai stopped breathing.
 
-"The whole street was telling it at your gate," the old man went on. "A boy of sixteen who put three Sword Souls before your council, whom Heavenly Sword Villa is taking. The Xiao Sect does not sit in judgment over the Villa's disciple for a branch clan's quarrel. It will not hear this again."
+"The whole street was telling it at your gate," the old man went on. "A boy of sixteen who put three Sheath Swords before your council, whom Heavenly Sword Villa is taking. The Xiao Sect does not sit in judgment over the Villa's disciple for a branch clan's quarrel. It will not hear this again."
 
 Kuangyun's eyes opened at the Villa's name, then closed. "You heard him."
 
@@ -372,7 +372,7 @@ Then Xiao Moshan turned his head and looked down at him, without any expression,
 - Yuan realm: True Profound 4, steady (O057); True 5 on night 4 (O055)
 - Entrances open: 54 (held)
 - Sword Tribulations: 3 (held)
-- Sword Souls: 3 (held; not drawn: the cut at the gate was a bare sword-finger, Body as the Blade)
+- Sheath Swords: 3 (held; not drawn: the cut at the gate was a bare sword-finger, Body as the Blade)
 - Hengliu: on the chamber wall (O052)
 - Virgin Seed: intact (O022)
 - Qingyue realm: True Profound 10, hidden (S-07); 21 entrances open at birth plus 15 of the 33 opened (36 open), 18 remain for night 4 (O019, O055); the hour-of-the-tiger cold no longer reaches her hands
@@ -391,7 +391,7 @@ Then Xiao Moshan turned his head and looked down at him, without any expression,
 - B10 W-78/S-08 -> Xiao Che, who learned in the infirmary (Chapter 06) that Yulong paid for the powder, follows Yuan to the gate, judges the burst meridians with a physician's eye ("no medicine on this continent, or on the one I came from"), and hears from Yuan that making Yulong pay for the poisoned porridge is still his to do; canon's Ch.33–34 retaliation keeps its owner and loses its target's dantian as the only prize (B-28)
 - B11 D01/O001 -> at the grave Xiao Lie speaks of the AU's wedding-morning collapse (Chapter 01: "that was no faint") and of a Che who now weighs people; canon's "Che'er is married now" is dead (Yuan is the groom, O011, D04; W-78)
 ### Wires
-SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; making Yulong pay for the porridge is Xiao Che's to do ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sword Souls known to the council; the bride's return: Xia Hongyi received his daughter and son-in-law and sent the Sect no gift (the Xia house openly on the Fifth Elder's side); Yuanba asking after Che; Yuan's sense of where people stand, which found the Clan Master's palm behind him
+SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal (the Xiao Sect will not judge or touch the Villa's disciple, W-84), so Yunhai's hatred has only the clan's own law left; Xiao Yunhai's hatred, now a father's (expulsion powers, Ch.30); Yulong crippled and sworn to Kuangyun, with one whispered method, for Lingxi (no Villa behind her; the Qingyue idea died at Moshan's word) and Che's parentage overheard at the grave; Kuangyun's eyes on Qingyue (forbidden by Moshan; Qingyue has called her master anyway) and on Lingxi; Moshan's attention on Yuan; the Profound Opening Powder in Yunhai's robe and Xiao Lie's promise to fight for it; Lingxi's guilt; making Yulong pay for the porridge is Xiao Che's to do ("you've left me the hardest part"); Che told Lingxi the Powder cannot help him and she did not believe him; Chu Yueli summoned by the transmitter; 18 entrances left for night 4; Xiao Bo's branch; the Sheath Swords known to the council; the bride's return: Xia Hongyi received his daughter and son-in-law and sent the Sect no gift (the Xia house openly on the Fifth Elder's side); Yuanba asking after Che; Yuan's sense of where people stand, which found the Clan Master's palm behind him
 ### Discoveries
 - S-10 Xiao Yulong -> overhears Xiao Lie at Xiao Ying's grave: "He isn't your real child, Ying'er" (S1)
 ### Panels
