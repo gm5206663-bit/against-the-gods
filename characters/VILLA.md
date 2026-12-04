@@ -68,6 +68,12 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 - **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sword Souls before the Elders, Chapter 06; the route of the word is the jade token, O065), to bring the Master's disciple home in the Villa's name. Reaches the city on day 5 (the token's answer, Chapter 08; O065). Flies north-west with Chu Yueli's party (canon Ch.38: "headed northwest") until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
 - **Voice:** few words, no jokes, exact; a Sky Profound elder beside a Sky Profound Frozen Cloud Fairy, with the two sects' rivalry between them and courtesy on top.
 
+## 5c · The elders of the Villa in Yuan's story (AU people; WORKING, named W-132 under WRITING §11)
+
+- **Zhuang Kui**, the hook-nosed elder (WORKING): a hundred and twenty; middle levels of the Earth Profound Realm; his line has trained more inner disciples than any other elder's. *Want:* that the Master's line take no one below the Spirit Profound Realm, and his line's place at the top of the inner court. *Record:* refused his gift at the ceremony (Chapter 14, O078); "nonsense" at the fourth Sword Tribulation and his hooked-guard sword flew to Yuan (Chapter 17); judged his grandson's match and called a "draw", which Gu Yunting refused (Chapter 19, O085). Shao Kuan and Fang Lie train under his line (Chapter 20).
+- **Zhuang Yifan**, Zhuang Kui's grandson (WORKING): twenty-two; seventh level of the Spirit Profound Realm; one of the three strongest inner disciples; fifteen years with the sword. *Want:* to take back the face he lost when his sword flew to the summit. *Record:* lost to Yuan in four exchanges on day 148, his arm numbed by the thunder, his sword thrown back at his feet (Chapter 19).
+- **Han Song**, the white-bearded elder (WORKING): more than a hundred and forty; late levels of the Earth Profound Realm; taught the sword in the outer court when Jiang Yancheng came up. *Want:* to see Yancheng's line stand again. *Record:* nodded at the founder's hall and gave pellets (Chapter 14); said aloud that Yuan turns his wrist as Yancheng did (Chapter 16); "I never saw the Terrace move for anyone" (Chapter 17).
+
 ## 6 · First instruction (WORKING, archive 30 §9; calendar per O055, O056)
 
 | Period | Work |

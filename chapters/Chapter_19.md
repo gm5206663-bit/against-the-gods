@@ -27,45 +27,45 @@ By the time the two of them reached the square, more than a hundred inner discip
 
 "Then let them stare," Yuan said. "Looking costs me nothing. From their faces, it seems to cost them a great deal."
 
-Before Ling Jie could answer, the crowd on the east side of the square parted, and the hook-nosed elder walked through it. A tall young man of about twenty-two followed a step behind him, with a long sword at his waist and an aura that made the disciples nearest him draw back without thinking. Yuan's eyes passed over him once and measured him at once: the seventh level of the Spirit Profound Realm.
+Before Ling Jie could answer, the crowd on the east side of the square parted, and Elder Zhuang Kui walked through it. A tall young man followed a step behind him, with a long sword at his waist and an aura that made the disciples nearest him draw back without thinking. Yuan's eyes passed over him once and measured him at once: the seventh level of the Spirit Profound Realm.
 
-"That's the elder's grandson," Ling Jie said under his breath, and his face had become serious. "He's one of the three strongest of the inner disciples. His sword was one of the ones that flew to the summit, Senior Brother. I saw it go."
+"That's Zhuang Yifan, Elder Zhuang's grandson," Ling Jie said under his breath, and his face had become serious. "He's twenty-two, and he's one of the three strongest of the inner disciples. His sword was one of the ones that flew to the summit, Senior Brother. I saw it go."
 
-The hook-nosed elder stopped in the middle of the square, and his eyes went over Yuan slowly from head to foot. "So the Master's disciple is awake. Good. Very good. The whole Villa has heard how remarkable you are, so remarkable that even swords run to you of their own accord." He smiled thinly. "My grandson has been practising the sword for fifteen years, and he has never had the good fortune to see such a thing. He would like to ask the Master's disciple for a few pointers. Of course… if the Master's disciple has only just woken and is still weak, and is afraid, then say so. Nobody here will laugh at you."
+Zhuang Kui stopped in the middle of the square, and his eyes went over Yuan slowly from head to foot. "So the Master's disciple is awake. Good. Very good. The whole Villa has heard how remarkable you are, so remarkable that even swords run to you of their own accord." He smiled thinly. "My grandson has been practising the sword for fifteen years, and he has never had the good fortune to see such a thing. He would like to ask the Master's disciple for a few pointers. Of course… if the Master's disciple has only just woken and is still weak, and is afraid, then say so. Nobody here will laugh at you."
 
 All around the square, the inner disciples looked at each other. The seventh level of the Spirit Profound Realm against the first! Six whole levels! Whoever had heard of such a challenge? It was not asking for pointers. It was a beating in front of the whole Villa, under a polite name, for the morning the old man had lost his sword.
 
 "Elder, that's not fair!" Ling Jie burst out. "He's at the seventh level, and Senior Brother only broke through three days ago…"
 
-"The rules of the Master's line," the hook-nosed elder said, without looking at him. "No sword on a fellow disciple except in a match that an elder judges, before witnesses. There are a hundred witnesses here, and I am an elder. I will judge it."
+"The rules of the Master's line," Zhuang Kui said, without looking at him. "No sword on a fellow disciple except in a match that an elder judges, before witnesses. There are a hundred witnesses here, and I am an elder. I will judge it. Real swords, no killing strokes. Whoever loses his sword, steps off the square or concedes has lost."
 
 "You'll judge your own grandson's match?!"
 
-"Ling Jie." Yuan put a hand on his shoulder and pushed him gently aside. Then he looked at the hook-nosed elder, and he was smiling, a bright and pleasant smile that showed his teeth.
+"Ling Jie." Yuan put a hand on his shoulder and pushed him gently aside. Then he looked at Zhuang Kui, and he was smiling, a bright and pleasant smile that showed his teeth.
 
 "Let the elder judge," he said. "It's only fair. The elder's sword liked me so much three days ago that it flew all the way up the mountain to see me. It would be a pity if his grandson's sword didn't get a second look at me too." He drew Hengliu. "Senior Brother, please."
 
-A few of the disciples at the edge of the square choked, and turned the sound into coughs. The hook-nosed elder's face darkened, and his grandson's eyes turned cold.
+A few of the disciples at the edge of the square choked, and turned the sound into coughs. Zhuang Kui's face darkened, and his grandson's eyes turned cold.
 
-"Then don't blame me for not holding back," the young man said, and his sword came out of its sheath.
+"Three days ago my sword left my hand in front of the whole Villa and flew to you," Zhuang Yifan said coldly. "Today I will take back that face. Don't blame me for not holding back." His sword came out of its sheath.
 
-His first stroke came with the full weight of the seventh level of the Spirit Profound Realm behind it, fast and straight, a Villa sword art that every inner disciple knew, and he had practised it for so long that there was not one wasted movement in it. Yuan met it with Hengliu and was driven back three full steps. His arm shook to the shoulder, and the soles of his boots scraped long marks across the stone of the square.
+His first stroke came with the full weight of the seventh level of the Spirit Profound Realm behind it, fast and straight, a Villa sword art that every inner disciple knew, and he had practised it for so long that there was not one wasted movement in it. He meant to end the match with that one stroke. Yuan met it with Hengliu and was driven back three full steps. His arm shook to the shoulder, and the soles of his boots scraped long marks across the stone of the square.
 
 "Ha…!" Someone in the crowd let out a breath. "Six levels is six levels after all…"
 
 Yuan did not even hear him. He stood where the stroke had pushed him and turned his wrist once, and in his eyes there was a gleam of something that looked very much like greed. *So that's how heavy the seventh level is. Good. Let me feel it again.*
 
-The young man pressed forward and struck a second time, and a third. Yuan gave ground at the second stroke, but only one step. At the third he gave none at all. Every exchange with someone above him had always taught his body how to answer that weight, and since the fourth Sword Tribulation the lesson came faster than ever. Within three exchanges, the strength of the seventh level of the Spirit Profound Realm was no longer a strength he did not know.
+Zhuang Yifan pressed forward and struck a second time. Yuan gave ground, but only one step. Zhuang Yifan's eyes narrowed; he had expected the boy to fall. He changed his sword at once, and his third stroke came short and fast, so that there would be no time to read it. At the third Yuan gave no ground at all. Every exchange with someone above him had always taught his body how to answer that weight, and since the fourth Sword Tribulation the lesson came faster than ever. Within three exchanges, the strength of the seventh level of the Spirit Profound Realm was no longer a strength he did not know.
 
-At the fourth exchange, Hengliu met the young man's blade squarely, and the young man's face changed.
+At the fourth exchange, Hengliu met Zhuang Yifan's blade squarely, and his face changed.
 
-The tribulation thunder that Yuan had refined was in his Profound Energy now, and it was in his Sword Qi, and his Sword Qi went into the other sword and up the arm that held it. The young man's right arm went numb from the fingers to the shoulder in an instant. His grip slackened, and for the space of a single breath his sword hung in a hand that could not feel it.
+The tribulation thunder that Yuan had refined was in his Profound Energy now, and it was in his Sword Qi, and his Sword Qi went into the other sword and up the arm that held it. Zhuang Yifan's right arm went numb from the fingers to the shoulder in an instant. His grip slackened, and for the space of a single breath his sword hung in a hand that could not feel it.
 
 A single breath was enough.
 
-Six points of light appeared in the air around Yuan, one after another, in the time it takes to blink. They were Sword Souls, Sword Qi raised from his sheaths and made into swords, and four months ago he could raise only three of them. Each of the six went on its own line. One struck the young man's sword wrist and another his right knee. A third and a fourth cut across the front of his left shoulder and his right, and a fifth turned in the air halfway to his waist when he twisted away, and followed him, and struck him there. The sixth stopped against his throat. Hengliu's point stopped against his chest a hair's breadth from the cloth.
+Six points of light appeared in the air around Yuan, one after another, in the time it takes to blink. They were Sword Souls, Sword Qi raised from his sheaths and made into swords, and four months ago he could raise only three of them. Each of the six went on its own line. One struck Zhuang Yifan's sword wrist and another his right knee. A third and a fourth cut across the front of his left shoulder and his right, and a fifth turned in the air halfway to his waist when he twisted away, and followed him, and struck him there. The sixth stopped against his throat. Hengliu's point stopped against his chest a hair's breadth from the cloth.
 
-The young man's sword fell from his numb hand, rang on the stone, and slid across the square until it lay at Yuan's feet.
+Zhuang Yifan's sword fell from his numb hand, rang on the stone, and slid across the square until it lay at Yuan's feet.
 
 The whole square went silent.
 
@@ -77,29 +77,29 @@ The whole square went silent.
 
 "The first level of the Spirit Profound Realm… beat the seventh level?!"
 
-The hook-nosed elder's face had gone from purple to grey. He took one step forward. "Enough! Your sword drove him back three paces at the start, and you used an art outside the Villa's forms! I call it a draw…"
+Zhuang Kui's face had gone from purple to grey. He took one step forward. "Enough! Your sword drove him back three paces at the start, and you used an art outside the Villa's forms! I call it a draw…"
 
 "A draw?" said a dry voice from the edge of the square.
 
 Gu Yunting stood among the disciples on the north side with his hands in his sleeves. Nobody knew how long he had been there. "Elder, my eyes are old," he said mildly, "but they are not that old. There are six swords at your grandson's body, one at his throat, and his own sword is lying at the boy's feet. If that is a draw, then I would like to know what a defeat looks like in your eyes."
 
-The hook-nosed elder's mouth opened and closed, and he said nothing.
+Zhuang Kui's mouth opened and closed, and he said nothing.
 
-Yuan let the Sword Souls go. They faded and vanished, and he lowered Hengliu. Then he bent down, picked up the young man's sword from the ground at his feet, turned it once in the light and weighed it in his hand. The whole square watched him do it.
+Yuan let the Sword Souls go. They faded and vanished, and he lowered Hengliu. Then he bent down, picked up Zhuang Yifan's sword from the ground at his feet, turned it once in the light and weighed it in his hand. The whole square watched him do it.
 
 "Too light," he said. "I don't want it."
 
-He tossed it back. It landed with a clang at the young man's feet, and the young man's face went from white to red to white again, and he stood there with his right arm still hanging numb at his side and could not even bend down to pick it up.
+He tossed it back. It landed with a clang at Zhuang Yifan's feet, and his face went from white to red to white again, and he stood there with his right arm still hanging numb at his side and could not even bend down to pick it up.
 
-"Elder," Yuan said, turning to the hook-nosed elder with the same bright smile, "thank you for the pointers. On the day of my ceremony you said you would give me your gift when I was worth one. I'm at the Spirit Profound Realm now, so by your own measure the day has come… but don't trouble yourself. Your grandson's sword was too light, and I don't suppose your gift would be any heavier. If your grandson wants to ask for more, he can come to my courtyard any time. I never turn anyone away."
+"Elder," Yuan said, turning to Zhuang Kui with the same bright smile, "thank you for the pointers. On the day of my ceremony you said you would give me your gift when I was worth one. I'm at the Spirit Profound Realm now, so by your own measure the day has come… but don't trouble yourself. Your grandson's sword was too light, and I don't suppose your gift would be any heavier. If your grandson wants to ask for more, he can come to my courtyard any time. I never turn anyone away."
 
-The hook-nosed elder looked at him for a long moment, and there was no longer anything hidden in that look. Then he turned with a flick of his sleeve and walked out of the square without a word, and his grandson picked up his sword with his left hand and followed him. Around the square, the inner disciples looked back at Yuan, and the looks in their eyes were not all the same. Some were full of awe. Some were full of something much colder. *The first level of the Spirit Profound Realm beat the seventh… then what are the rest of us, who have trained here ten years?*
+Zhuang Kui looked at him for a long moment, and there was no longer anything hidden in that look. Then he turned with a flick of his sleeve and walked out of the square without a word, and his grandson picked up his sword with his left hand and followed him. Around the square, the inner disciples looked back at Yuan, and the looks in their eyes were not all the same. Some were full of awe. Some were full of something much colder. *The first level of the Spirit Profound Realm beat the seventh… then what are the rest of us, who have trained here ten years?*
 
 Ling Jie let out his breath. "Senior Brother… you've made an enemy for life of that old man."
 
 "He was my enemy the moment his sword left his hand on the summit," Yuan said. "Today he just told everyone." He put Hengliu away and stretched his arms, and his right arm still ached from those first strokes. "Now, didn't you say I owed you a match? Draw your sword."
 
-Ling Jie looked at the place where six Sword Souls had hung in the air, and was quiet for a while. "Tomorrow," he said in the end. "You'd beat me today, and you'd enjoy it far too much."
+Ling Jie looked at the place where six Sword Souls had hung in the air, and was quiet for a while. Then he puffed out his chest. "Tomorrow!" he said. "This young master needs one night to think of a way past that thunder of yours. Tomorrow you won't be so lucky!"
 
 * * *
 
@@ -159,7 +159,7 @@ Ling Yuefeng was in the courtyard behind his study, sitting under the pavilion w
 
 Yuan bowed to his master and then to her, exactly as the rules of the line required, not a fraction deeper. "Master. Villa Mistress."
 
-"So this is the boy the heavens send their lightning after." Xuanyuan Yufeng looked him over from head to foot, slowly, the way the hook-nosed elder had that morning, but with much less effort to hide it. "I hear you threw an elder's grandson's sword back at his feet in front of a hundred disciples today."
+"So this is the boy the heavens send their lightning after." Xuanyuan Yufeng looked him over from head to foot, slowly, the way Zhuang Kui had that morning, but with much less effort to hide it. "I hear you threw an elder's grandson's sword back at his feet in front of a hundred disciples today."
 
 "He asked me for pointers, Villa Mistress," Yuan said. "So I pointed."
 
@@ -171,7 +171,7 @@ The pavilion went quiet. Ling Yuefeng put down his cup. "Yufeng."
 
 Yuan smiled.
 
-It was the same smile he had given the hook-nosed elder that morning, bright and pleasant and full of teeth. "Villa Mistress," he said, "my wife's name is Xia Qingyue. She is in the Frozen Cloud Immortal Palace now, and in a few years she will come down from that mountain, and when she does, I'll bring her up this one myself. Then the Villa Mistress can call her a witch to her face." He paused, and the smile did not change at all. "I only hope the Villa Mistress finds it as easy to say then as she does now."
+It was the same smile he had given Zhuang Kui that morning, bright and pleasant and full of teeth. "Villa Mistress," he said, "my wife's name is Xia Qingyue. She is in the Frozen Cloud Immortal Palace now, and in a few years she will come down from that mountain, and when she does, I'll bring her up this one myself. Then the Villa Mistress can call her a witch to her face." He paused, and the smile did not change at all. "I only hope the Villa Mistress finds it as easy to say then as she does now."
 
 Xuanyuan Yufeng's face did not move, but a trace of pressure came down on Yuan from where she sat. She was a woman in the Sky Profound Realm. It was only a trace, and it was gone almost before it came, and Yuan stood under it without moving and without letting the smile slip by a hair.
 
@@ -263,7 +263,7 @@ Yun Che only laughed, and walked on deeper into the mountains, looking for the n
 - Dragon abilities: at minor mastery, tried in the cultivation room on the night of day 148: the breath narrowed to a finger at will; all five dragon-shaped flames at once, each sent its own way; the hardened body turns his own thunder; his Sword Qi no longer cuts his meridians (O084, O085)
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his letter to Qingyue with the news; his name in the register of the Master's line; the Master's two jade bottles, opened on waking (O085): one medium-grade Heaven Returning Pellet, kept in the spatial ring; nine high-grade Profound Recovering Pellets of ten (W-110)
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46); on day 148 he beat the hook-nosed elder's grandson (the seventh level of the Spirit Profound Realm) before about a hundred inner disciples, the elder judging and calling a draw, Gu Yunting refusing it; the elder's grudge is open; that evening the Villa Mistress said "Frozen Cloud witch" to his face in the Master's courtyard and was answered; the Master's ruling to the elders: what happened stays inside the Villa (O085)
-- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days; on day 148 put his match off to the next morning ("You'd beat me today, and you'd enjoy it far too much")
+- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days; on day 148 put his match off to the next morning ("This young master needs one night to think of a way past that thunder of yours")
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); took Qingyue to the Palace Master on the day they arrived (B-35; off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); with her, four days gave two levels; at the Villa, four months gave five

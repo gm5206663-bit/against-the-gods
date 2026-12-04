@@ -4,6 +4,27 @@
 
 ---
 
+## 109th pass · W-132 · 2026-12-04 · Every author word re-checked; people named, facts corrected
+
+The author (W-132, verbatim in `Sara/AUTHOR_WORDS.md`): "Note it. You don't fully what i said you, check everything i said from start now do fully." **He is right.** In W-131 I fixed one scene and left the same faults standing in others. I also left a fact in Chapter 20 contradicting Chapter 19, and a stale realm in CHARACTER_STATS.
+
+**Audit.** I read the whole AUTHOR_WORDS log (W-01 to W-132) and checked each standing instruction against the files. The table is in the private `Sara/provenance/AUDIT_W132.md`.
+
+**Fixed:**
+- Ling Jie's voice in Ch20 S2: he boasts, bets, and says "A man keeps his word!" In Ch19 he says "Tomorrow you won't be so lucky!".
+- Ch19 S1 under WRITING §11:
+  - the cause and terms are said aloud;
+  - Zhuang Yifan plans one stroke, is surprised, and adjusts.
+- Three unnamed recurring people are named and entered in TERMS and VILLA §5c:
+  - **Zhuang Kui**, the hook-nosed elder (Ch14, 17, 19, 20);
+  - **Zhuang Yifan**, his grandson (Ch19, 20);
+  - **Han Song**, the white-bearded elder (Ch14, 16, 17).
+- The second-layer route in Ch20 S4 and O086 now follows the Master's transmission in Ch19 (out from the heart, down the arm, back by a different way). It replaces the "dantian and legs" this log's 108th pass recorded, which was wrong.
+- CHARACTER_STATS Yuan's realm row: Spirit 2 (day 172), not True 10.
+- The W-130 caveats are closed by re-reading the sources: the zh titles and all ten figures were found verbatim, and the EP8 refused words are all in the 394 cues.
+
+**Still owed (P-016):** scene-by-scene §11 rewrites of the other original sections, from Ch18 S2 back to Ch01–02 (with a REVISION record).
+
 ## 108th pass · W-131 · 2026-12-04 · Original scenes in canon's method; Chapter 20's Yuan sections rewritten
 
 The author (W-131, verbatim in `Sara/AUTHOR_WORDS.md`) quoted Ling Jie's "Use the six. Use the thunder…" and said it is not canon style, that the problem is in everything Sara creates herself (fights, dialogue, relationships, events), and that the originals are not clean, clear, systematic, organized and synergic like canon.

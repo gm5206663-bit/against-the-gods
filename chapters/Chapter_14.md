@@ -53,7 +53,7 @@ The square fell silent when the Villa Master raised his hand.
 
 "Twelve years ago," Ling Yuefeng said, and his voice carried to the back of the square without his raising it, "a swordsman of this Villa named Jiang Yancheng died on the road. Some of the elders here trained beside him. His son grew up in Floating Cloud City with his father's sword and his father's forms, and when Elder Gu found him he already had Sword Intent of his own. I went to see him myself. I made him my personal disciple a year ago, and today I bring him into the Villa before all of you." He looked down the steps. "Jiang Yuan. Come up."
 
-At the name Jiang Yancheng, two of the elders turned to look at each other, and an old elder with a white beard nodded slowly. A murmur went through the rows of disciples and died again under the Master's eyes.
+At the name Jiang Yancheng, two of the elders turned to look at each other, and an old elder with a white beard nodded slowly. He was Elder Han Song, more than a hundred and forty years old and at the late levels of the Earth Profound Realm, and he had taught the sword in the outer court when Jiang Yancheng first came up the mountain. A murmur went through the rows of disciples and died again under the Master's eyes.
 
 Yuan climbed the steps. Ling Yuefeng waved his sleeve, and the doors of the Ancestral Hall swung open inward. The Master and the Villa Mistress went in first, with Yuan behind them, and the elders, Ling Yun and Ling Jie followed. The disciples stayed in the square.
 
@@ -89,11 +89,11 @@ The elders looked at each other. Gu Yunting closed his eyes. Ling Yuefeng looked
 
 Yuan stood up.
 
-The elders came forward one at a time. The old elder with the white beard gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized Beast Core, taken in the southern valleys from a Profound Beast at the Spirit Profound Realm. Others gave pellets, a box of sword oil, a book of notes on footwork. Not every elder came forward. The hook-nosed elder stayed where he was with his hands in his sleeves, and when the elder beside him glanced at him, he said, loudly enough for the whole hall to hear, "In my day the Master's line took no one below the Spirit Profound Realm. I will give my gift when the boy is worth one."
+The elders came forward one at a time. Han Song gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized Beast Core, taken in the southern valleys from a Profound Beast at the Spirit Profound Realm. Others gave pellets, a box of sword oil, a book of notes on footwork. Not every elder came forward. The hook-nosed elder, Zhuang Kui, stayed where he was with his hands in his sleeves. He was a hundred and twenty years old, at the middle levels of the Earth Profound Realm, and his line had trained more of the Villa's inner disciples than any other elder's. When the elder beside him glanced at him, he said, loudly enough for the whole hall to hear, "In my day the Master's line took no one below the Spirit Profound Realm. I will give my gift when the boy is worth one."
 
 Yuan turned toward him and bowed, and he was smiling. "Then Elder had better keep it somewhere close at hand. You won't have to wait long."
 
-The hall was silent. Ling Yuefeng said nothing at all, and the hook-nosed elder's face turned dark.
+The hall was silent. Ling Yuefeng said nothing at all, and Zhuang Kui's face turned dark.
 
 Ling Wugou came forward with a folded garment of thin grey silk.
 

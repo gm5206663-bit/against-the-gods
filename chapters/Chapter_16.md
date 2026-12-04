@@ -55,7 +55,7 @@ In the second month Gu Yunting gave him leave to enter the beast areas on the fa
 
 When Gu Yunting heard about the eighth level, he looked at Yuan for a long time. "You came to this Villa at the fifth level," he said. "Most of our core disciples need more than a year to climb three levels of the True Profound Realm. You did it in three months." He went up the steps to tell the Master, and the next day he gave Yuan leave to enter the southern valleys, where some of the beasts were of the Spirit Profound Realm.
 
-Twice in those months, elders who had trained beside his father came down to the practice ground in the morning and watched him without a word. The second time, the old white-bearded elder who had given him pellets at the ceremony said to Gu Yunting, loudly enough for Yuan to hear, "He turns his wrist the way Yancheng did," and went away again.
+Twice in those months, elders who had trained beside his father came down to the practice ground in the morning and watched him without a word. The second time, Elder Han Song, who had given him pellets at the ceremony, said to Gu Yunting, loudly enough for Yuan to hear, "He turns his wrist the way Yancheng did," and went away again.
 
 A few days short of the three months the Master had set, Yuan ran the whole sequence of the Five Returning Forms with a Sword Soul behind his back, from Backwash to the last form and back again. The Sword Soul stayed where it was, although he did not look at it once. Gu Yunting counted it to the end.
 

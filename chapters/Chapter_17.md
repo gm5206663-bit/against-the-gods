@@ -263,7 +263,7 @@ He started in shock. Then he realised something stranger still. He could not fee
 
 The trial ground on the bare summit north of the main peak was a wide field of grey stone, swept clean of snow by the wind. At dawn Yuan walked out to the middle of it with Hengliu at his hip and the cold wind tugging at his sleeves.
 
-At the edge of the summit, sixty paces away, the people who had come stood in a line. Ling Yuefeng stood at the front with his hands behind his back. Gu Yunting stood at his right and Ling Wugou at his left. Behind them stood Ling Yun, Ling Jie, the old white-bearded elder who had said that Yuan turned his wrist the way Yancheng did, and three more elders who had trained beside his father. One more elder had come whom no one had asked: a thin man with a hooked nose. He had heard that the Master's new disciple meant to put on a show on the trial ground, and he had come up to see it for himself. Behind the elders, as far back as the Master allowed, a crowd of inner disciples had climbed up the path and stood packed together in the wind.
+At the edge of the summit, sixty paces away, the people who had come stood in a line. Ling Yuefeng stood at the front with his hands behind his back. Gu Yunting stood at his right and Ling Wugou at his left. Behind them stood Ling Yun, Ling Jie, Elder Han Song, who had said that Yuan turned his wrist the way Yancheng did, and three more elders who had trained beside his father. One more elder had come whom no one had asked: a thin man with a hooked nose. He had heard that the Master's new disciple meant to put on a show on the trial ground, and he had come up to see it for himself. Behind the elders, as far back as the Master allowed, a crowd of inner disciples had climbed up the path and stood packed together in the wind.
 
 Yuan drew Hengliu, sat down cross-legged on the stone with the sword across his knees, and drove all his Profound Energy against the barrier above the tenth level.
 
@@ -309,7 +309,7 @@ Yuan looked at them, and in the middle of all that pain he threw back his head a
 
 Gu Yunting had both hands clamped on the hilt of his own sword, and it was still dragging toward the summit with a force that made his wrists ache.
 
-Just before the first stroke, the hook-nosed elder had snorted beside him. "A junior of the True Profound Realm calls down a tribulation from the heavens? Villa Master, I have lived a hundred and twenty years and never heard such nonsense. If the boy wants the whole Villa to look at him, he could at least have chosen a warmer morning."
+Just before the first stroke, Elder Zhuang Kui, the hook-nosed elder who had refused his gift at the ceremony, had snorted beside him. "A junior of the True Profound Realm calls down a tribulation from the heavens? Villa Master, I have lived a hundred and twenty years and never heard such nonsense. If the boy wants the whole Villa to look at him, he could at least have chosen a warmer morning."
 
 No one had answered him.
 
@@ -329,7 +329,7 @@ Ling Yuefeng did not answer. His own sword trembled in its sheath at his waist. 
 
 Behind them Ling Jie gave a shout. His long sword had come half out of the sheath on his back and was dragging his whole arm toward the middle of the summit. Ling Yun clamped his hand over his brother's on the hilt and held it there, while his own sword shook in his other hand. The elders gripped theirs with both hands. Ling Wugou, who never joked and seldom spoke, stood with his knuckles white on his hilt and said nothing at all.
 
-"In my whole life," the white-bearded elder said, "I never saw the Terrace move for anyone. Yancheng never had this."
+"In my whole life," Han Song said, "I never saw the Terrace move for anyone. Yancheng never had this."
 
 The fourth stroke came down, and the fifth. Between them a short, broad old man with burn scars on both forearms came up onto the summit at a run and stopped at the edge beside them, breathing hard. Qiu Shouyi had seen the swords leave the racks of his forging hall. His eyes went to Hengliu and stayed there.
 
@@ -365,7 +365,7 @@ Yuan looked at the swords for a long while, and there was open greed in his eyes
 
 The swords of the Terrace rose first, in the same long stream, and flew back across the gap to the main peak and down into their racks. Then the disciples' swords went back down the mountain one after another to the hands they had left. A few of them hung in the air beside him and would not go. He laughed and flicked the nearest of them on its flat with one finger, and it went, and the others followed it.
 
-The last sword to leave was a long, narrow blade with a hooked guard. Yuan watched it fly back to the edge of the summit and into the hand of the hook-nosed elder, who caught it with a face like iron.
+The last sword to leave was a long, narrow blade with a hooked guard. Yuan watched it fly back to the edge of the summit and into the hand of Zhuang Kui, who caught it with a face like iron.
 
 Yuan stood up. "Elder," he called across the stone, cheerfully, "your sword came all this way just to see me. You should hold on to it more tightly next time!"
 
