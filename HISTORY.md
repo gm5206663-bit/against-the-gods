@@ -4,6 +4,36 @@
 
 ---
 
+## 113th pass · W-137 · 2026-12-04 · Sara's own audit, before any rewrite
+
+The author (W-137, verbatim in AUTHOR_WORDS): do not start rewriting yet; understand more, find problems and mistakes, and collect good things "and others many things" yourself. When asked whether anything else was missing, he answered: "That' you need to find yourself."
+
+**What I did.**
+- Counted every Villa scene of Chapters 12–20 in the prose itself.
+- Compared every ledger against STATUS, the O-rows and TRIBULATIONS §4.4.
+- Re-read canon for this span: Ch.134–135, 161–165, 171–190, 200–203, and Ch.230–241 fetched again for the tournament realms.
+- Read five archive files for their methods.
+
+**What I found (`foundation/STORY_AUDIT.md`).**
+- Sixteen chapter problems beyond P-017 (A1–A16). One is a plain continuity error: Dongling teasing Qingyue at Frozen Cloud while she lives in Floating Cloud City.
+- Nine record mistakes (F1–F9). The worst: Hengliu was still Spirit grade in four files after the fourth tribulation made it Earth grade, and the Heaven's Might Sword Art had no ledger row at all.
+- A tool gap: sync_audit never read TECHNIQUES or KNOWLEDGE.
+- The world has not moved since the ceremony.
+- Canon's tournament realms (Qingyue Earth 3 at 17, Ling Yun Earth 3, Ling Jie Spirit 6, fought at the Villa) give the forward curve that had never been planned.
+
+**Done:**
+- **Records:** F1–F9 fixed.
+- **Rules:** WRITING §11 rules 8–9; the RULES §6 Growth block (from Chapter 21; presence_audit GROWTH).
+- **Tools:**
+  - presence_audit POWERS: twelve powers, reported as WARN until the rebuild;
+  - sync_audit now reads TECHNIQUES and KNOWLEDGE;
+  - selftest gains 2 mutations and 1 warn probe (90 + 3, 0 problems).
+- **Lessons:** LESSONS L79.
+- **Problems:** PROBLEMS P-018.
+- **Cleanup:** AUDIT_TRACKER rename.
+
+**Waiting:** the author's word on the rebuild (VILLA_THREAD_PLAN §7 with STORY_AUDIT §7) and on my OPEN-18 decisions in STORY_AUDIT §6.
+
 ## 112th pass · W-136 · 2026-12-04 · Sheath Swords; the Villa thread's missing half found and planned
 
 The author (W-136, verbatim): approved rewriting the Sword Souls' first appearance; asked what a sword soul is in canon and told Sara to give a different name; and asked why Yuan never uses his dragon powers, Space and other talents. He also raised reputation, Ling Jie's growth, the resources Yuan receives ("He doesn't even receive single pill"), and the lack of checking and planning.

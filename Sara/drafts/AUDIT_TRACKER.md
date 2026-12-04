@@ -64,7 +64,7 @@ chapters → characters → foundation → canon → root files → Sara → too
 | foundation/RELATIONSHIPS.md | 1931 | **done** (W-89): 'junior disciple' superseded by O053; Kuangyun rows under W-84; enemy and sworn rows; misfiled Ch04 bullet moved to Ch05 |
 | foundation/ROMANCE.md | 1062 | **done** (W-89): consistent with O043, O044, O059, O060; no change |
 | foundation/SARA.md | 4036 | **done** (W-89): 'Ten layers' → sixteen; ledger stopped at the 60th pass: 61st–67th entry added |
-| foundation/SWORD_PATH.md | 1575 | **done** (W-89): Hengliu's thunder in Chapter 06 added to its history; the wedding-days milestone row (Body as the Blade, Sword Souls, True 4/5) |
+| foundation/SWORD_PATH.md | 1575 | **done** (W-89): Hengliu's thunder in Chapter 06 added to its history; the wedding-days milestone row (Body as the Blade, Sheath Swords, True 4/5) |
 | foundation/TALENT.md | 3176 | **done** (W-89): checkpoint 'wedding morning' → end of day 3; §9.1 heading; 'pressure from one realm higher: heavy' split under W-75/O039 (aura does not take hold; strength in exchange is real); Firmness; growth row nights 2–3 |
 | foundation/TECHNIQUES.md | 1986 | **done** (W-89): SYNC stuck at Chapter 04; Returning Current 'at True Profound 6' → 4; 'first month' → four days; three O039 constitution traits used on the page had no rows (Body as the Blade, Innate Sword Heart, Absolute Sword Comprehension) |
 | foundation/TIMELINE.md | 1195 | **done** (W-89): T10 status written (Chapters 06–07); T11 under W-84/D14; T12 night 4; footer sentence now includes Chapter 07 |

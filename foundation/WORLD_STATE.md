@@ -48,6 +48,24 @@
 
 **Chapter 06 moved (supersedes the rows below where they differ):** Yuan: True 4, steady (Xiao Bo's full Spirit 1 aura did not move him, O039, O057); his three Sheath Swords seen by the whole Elder council; in their chamber at night, mapping Qingyue's 33 entrances (the first touched). Qingyue: threw Yulong over the wall with a held palm (two front teeth); felt Hengliu's thunder. Xiao Lie: humiliated by the "wasted treasures" barb, defended by Yuan; hides his disappointment about Che and the Sect. Xiao Bo (Spirit 1, O054): cut at the throat, shamed, overruled by the Clan Master. Yulong: toothless, at the physician's. Xiao Clan: the letter read (Xiao Zheng's will; the Sect Master's youngest son leads the party, within days); the young disciples training and rehearsing flattery.
 
+### Rows as of Chapter 20 (current; added in the W-137 audit so the present world can be read without stacking the paragraphs above)
+
+| Entity | Location | State | Source |
+|---|---|---|---|
+| Jiang Yuan | Heavenly Sword Villa: his courtyard on the terrace below the Master's, and the cultivation room beneath it | Spirit Profound 2 (day 172); the Master's personal disciple before the whole Villa since day 16, named Jiang Yancheng's son; four Sword Tribulations; six Sheath Swords; the Heaven's Might Sword Art to its second layer; Hengliu a low-grade Earth Profound Artifact; Zhuang Kui and his grandson openly hostile since day 148; Ling Jie at his door most mornings; about day 178 | O077–O086, B-43, B-46 |
+| Xia Qingyue | Frozen Cloud Asgard | Spirit Profound 2 (her second letter, written before his news reached her); all 54 entrances open, the Heavenly God's Spiritual Veins; the Palace Master examined her on the day she arrived and has still said nothing; writes through her father's house | O055, O070, O086, B-35, B-45 |
+| Xiao Che / Yun Che | New Moon City, the Black Moon Merchant Guild (about day 205; his thread runs about four weeks ahead) | first level of the Nascent Profound Realm; fire Profound Veins from the Heretic God's Seed; Star God's Broken Shadow; Jasmine in the Pearl; selling Fire Spirit Pills in disguise; three hundred Purple Profound Coins; has written to no one | C028, Chapter 20 |
+| Xiao Lie, Xiao Lingxi | Floating Cloud City, the Fifth Elder's courtyard | well; the clan leaves them alone; no word from Che; their letters go by Uncle Hong to the Xia house and the Xia caravans | B-45, Chapters 16, 20 |
+| Xiao Yulong | Floating Cloud City, his father's house | still cannot leave his bed (tongue, left hand, both legs, O069) | Chapters 16, 20 |
+| Xiao Clan (Floating Cloud branch) | Floating Cloud City | quiet toward Xiao Lie's house; **has not yet been shown hearing of the ceremony on day 16** (STORY_AUDIT A7) | Chapters 16, 20 |
+| Xia Yuanba | Floating Cloud City, the Xia house | fifteen; fourth level of the Elementary Profound Realm; his New Moon City path was discussed on day 5 (canon Ch.59 brings him there); **silent since Chapter 11** (STORY_AUDIT A8) | T13, Chapter 11 |
+| Xia house | Floating Cloud City | supplies the Villa's stores by caravan and carries the letters both ways; Dongling lives there and passes the letters on | B-45 |
+| Chu Yueli | Frozen Cloud Asgard | Sky Profound 7; six more of her sealed entrances open (B-37), so she cultivates faster; reported the Heavenly God's Spiritual Veins and their maker to the Palace Master | B-35, B-37 |
+| Heavenly Sword Villa | Heavenly Sword Mountain Range | the Master's ruling: what happened on the summit stays inside the Villa, and speaking of it outside answers to Villa law; the elders divided (Han Song and the elders who knew Yancheng for him; Zhuang Kui against); the Villa Mistress hostile to his Frozen Cloud marriage | B-40, B-46, Chapter 19 |
+| Xiao Sect | the Sect; branches in New Moon City | lost Xiao Ba and Xiao Jiu on the Cyan Forest road (B-38); Kuangyun took Chengzhi home | B-38 |
+| Shen Bloodline Steward faction | off-stage, far | believes Yuan dead; the public naming of "Jiang Yancheng's son" (B-43) is a slow trace, held (STORY_AUDIT §6 Q4) | O015, S-03 |
+| The Ancestral Will | off-stage, beyond the story's reach | its work (Layer B) is done; it is not watching | O021 |
+
 ### Rows as of Chapter 05 (breakfast on the first morning)
 
 | Entity | Location | State | Source |
@@ -83,8 +101,8 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 | E06 | Xiao Sect (Kuangyun) | due | Xiao Sect / Kuangyun | assert authority; choose one disciple; Kuangyun wants Qingyue and is forbidden her, so Yulong points him at Lingxi | the assembly on day 4; the Powder frame on Lingxi through clan law (Ch.32); **spent, Chapter 09**: the frame collapsed (D16), Kuangyun shamed by Chu Yueli; his grudge and departure on day 5 remain; **departed, Chapter 11**, with Chengzhi; Moshan refused the chase after Che (O071); **Chapter 12**: Xiao Ba sent after Che at Cyan Forest Town over Moshan's second objection; Xiao Ba and Xiao Jiu killed by Jasmine; the party waits at the inn (B-38) |
 | E07 | The poison investigation | object | porridge / poison / Xiao Yang | the trace has surfaced (footprints Ch.04, Yang at the stable Ch.05, Yang's eyes Ch.06); the debt is Che's ("still yours", Ch.07) | Che's own answer, re-caused around a crippled Yulong (D15) |
 | E08 | Heavenly Sword Villa | far | Ling Yuefeng / Gu Yunting / Ling Wugou | bring the Master's disciple in after the marriage | **spent, Chapter 11**: Ling Wugou arrived on day 5 (O056, O071), bowed to Xiao Lie first, left the token with the family; next: the road west and the formal ceremony; **Chapter 12**: Yuan received at the Villa on day 6 by Gu Yunting and Ling Yuefeng; ceremony day 16 (O074, B-39); **Chapter 13**: the Master's instruction begins (day 7); the Villa Mistress learns of the Frozen Cloud marriage from Yuan (day 9, B-40) |
-| E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc) |
-| E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a faint inner response; no consciousness yet |
+| E09 | Shen Bloodline Steward faction | far | Shen family / Bloodline Steward | control the Scarlet Flame line | a trace reaches them (forward arc). Possible trace now: "Jiang Yancheng's son" named before the whole Villa on day 16 (B-43). Held: it moves only if a cause on the page carries the name north (STORY_AUDIT §6 Q4) |
+| E10 | Hengliu Sword | object | Hengliu | (an artifact: none) — growth owed | a low-grade Earth Profound Artifact since the fourth Sword Tribulation (Chapter 18); it begins to stir; no consciousness yet |
 
 ## Off-screen pressure (prose notes)
 

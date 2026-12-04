@@ -152,6 +152,10 @@
    "note": "W-93: the Sect elder beside Kuangyun; refuses to judge the Villa's disciple (W-84)"
   }
  ],
+ "powers": [{"name": "Dragon Claw", "probes": ["Dragon Claw"], "window": 4}, {"name": "Dragon Flame Breath", "probes": ["Dragon Flame Breath", "breath of dragon flame"], "window": 4}, {"name": "Five Dragon-Shaped Flames", "probes": ["dragon-shaped flame"], "window": 4}, {"name": "Dragon Flame Eruption", "probes": ["Dragon Flame Eruption"], "window": 4}, {"name": "Dragon Roar", "probes": ["Dragon Roar"], "window": 4}, {"name": "Dragon-Scale Defence", "probes": ["Dragon-Scale Defence", "Dragon-Scale"], "window": 4}, {"name": "Scarlet Flame Sword", "probes": ["Scarlet Flame Sword"], "window": 4}, {"name": "dragon presence", "probes": ["dragon presence", "Dragon Aura"], "window": 4}, {"name": "Space affinity", "probes": ["Space affinity", "knew where", "sense of distance", "sense of position"], "window": 4}, {"name": "Sword Intent", "probes": ["Sword Intent"], "window": 3}, {"name": "Absolute Sword Comprehension", "probes": ["Absolute Sword Comprehension", "flaw", "weak step"], "window": 4}, {"name": "Body as the Blade", "probes": ["Body as the Blade", "bare hand", "bare-handed"], "window": 4}],
+ "powers_note": "W-136/W-137: his bloodline, affinity and sword talents, checked by presence_audit POWERS across OC chapters from thresholds.powers_from. Mode warn until the Villa rebuild (VILLA_THREAD_PLAN, STORY_AUDIT); set thresholds.powers_mode to fail when Chapters 12-20 are rebuilt. A held-back power needs its reason on the page.",
+ "sync_docs": ["STATUS.md", "STORY.md", "foundation/WORLD_STATE.md", "foundation/TIMELINE.md", "foundation/RELATIONSHIPS.md", "foundation/ADAPTATION_LOG.md", "foundation/TECHNIQUES.md", "foundation/KNOWLEDGE.md"],
+ "sync_docs_note": "W-137 audit: TECHNIQUES and KNOWLEDGE drifted thirteen and three chapters behind while every gate passed, because sync_audit read only its six default documents. CHARACTER_STATS and NATURAL_TALENTS carry no SYNC marker and stay a hand check every chapter (LESSONS L79).",
  "skills": [
   {
    "name": "Myriad Swords Return to Origin",
@@ -365,6 +369,9 @@
   ]
  },
  "thresholds": {
+  "powers_from": 12,
+  "powers_mode": "warn",
+  "growth_from": 21,
   "world": {
    "near": 8,
    "object": 10,

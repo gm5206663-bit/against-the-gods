@@ -32,7 +32,7 @@ Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa, his master
 
 | Field | Record |
 |---|---|
-| Grade | high-grade Spirit Profound Artifact, forged and restored; not Earth grade |
+| Grade | low-grade Earth Profound Artifact since the fourth Sword Tribulation (the thunder closed the mended line and reforged the inner pattern; Qiu Shouyi, day 147, Chapter 18; O083, O085); before it a high-grade Spirit Profound Artifact, forged and restored |
 | Maker | Qiu Shouyi, senior smith of the Villa's forging hall |
 | Why forged | Yancheng's old sword kept breaking its edge at the end of the Severing; Qiu studied his wrist, forearm and energy and forged Hengliu to hold balance through the return stroke |
 | Paid with | Yancheng's Villa contribution and years of service |

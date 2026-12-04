@@ -145,6 +145,12 @@ OC PRESENT: yes | no — <the cause, shown as a scene>
 SPENT: … · ALIVE: … · RESTED: …
 ### Discoveries
 - S-NN <who> -> <how>   (or: none)
+### Growth   (required from Chapter 21, and in every rebuilt Villa chapter; presence_audit GROWTH, thresholds.growth_from)
+- Realm: <Yuan's realm and what moved it>
+- Powers used: <each power by name, and what it did; or held back: <power> — <the reason on the page>>
+- Received: <what he was given or earned, from whom, by what rule; or none>
+- Reputation: <whose view of him changed, and why>
+- Others: <Qingyue, Ling Jie, Ling Yun, Che and anyone else whose growth or position moved>
 ### Panels
 - S1 · focal: <name> · source: Ch.N … / AU O###
 SPECTATOR TEST: PASS — …

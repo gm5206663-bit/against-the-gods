@@ -46,7 +46,7 @@ Canon's sword soul (剑魂, Ch.316–317) is the spirit that lives inside a swor
 
 ## 2 · His abilities in use (the rule and the plan)
 
-**Rule (WRITING §11 rule 9, new):** every Yuan scene with danger or a test answers one question: *which of his powers does this call for, and is it on the page?* A power held back is held back for a reason the page gives, for example:
+**Rule (WRITING §11 rule 8, added W-137):** every Yuan scene with danger or a test answers one question: *which of his powers does this call for, and is it on the page?* A power held back is held back for a reason the page gives, for example:
 - the Master's ruling that the tribulation stays inside the Villa;
 - not showing Frozen Cloud cold before the Villa Mistress;
 - a match rule ("no killing intent").

@@ -127,7 +127,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Sword Tribulations | 4 passed (Elementary, Nascent, True; Spirit in Chapter 17, O083) | USER (rule; timing approved) | O004, O024, O082 |
 | Sword Intent / Mind | Intent strong, not perfected; Mind stable, developing | USER (approved) | O024 |
 | Myriad Swords | first incomplete manifestation — 3 Sheath Swords | USER (approved) | O024 |
-| Hengliu Sword | restored high-grade Spirit Profound Artifact; part of him, joined to his body and sword path; carries tribulation thunder; a break costs him heavily; no consciousness yet; upgrades at every Sword Tribulation (USER, W-117), to low-grade Earth Profound at the fourth (WORKING, O083) | USER | O014, O016, O052, O082 |
+| Hengliu Sword | low-grade Earth Profound Artifact since the fourth Sword Tribulation (Chapter 18, O083, O085; restored high-grade Spirit Profound before it); part of him, joined to his body and sword path; carries tribulation thunder; a break costs him heavily; no consciousness yet, though it begins to stir; upgrades at every Sword Tribulation (USER, W-117), to low-grade Earth Profound at the fourth (WORKING, O083) | USER | O014, O016, O052, O082 |
 | Virgin Seed | intact | USER | O022 |
 | Standing | **Ling Yuefeng's personal disciple**, Heavenly Sword Villa (the Villa Master took him himself); formal entry after the marriage; moves after Qingyue leaves | USER | O020, O053 |
 | Qingyue | all 54 open (his treatment) on night 4, before the dawn of day 5; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |

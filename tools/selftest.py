@@ -218,6 +218,8 @@ WATCHER_PROSE = "\n".join(["Lan Ye watched the elders.", "Lan Ye listened to the
 # Report-only layers never FAIL by design, so they are proven by a WARN instead (H2 applies to them too).
 # (name, layer, mutation, expected substring in a WARN)
 WARN_PROBES = [
+    ("power silence in warn mode is reported, not red (W-137)", "presence_audit",
+     jset("tools/config.json", lambda d: d.setdefault("powers", []).append({"name": "Frost Breath", "probes": ["Frost Breath"], "window": 0})), "POWERS"),
     ("spectator chapter is reported", "voice_check", sub(CH, "Night came down", WATCHER_PROSE + "\nNight came down"), "watcher verbs outnumber"),
     ("OC loses the home viewpoint", "pov_check",
      chain(sub(CH, "- S1 · focal: Lan Ye · source: Ch.1", "- S1 · focal: Yun Che · source: Ch.1"),
@@ -283,6 +285,10 @@ MUTATIONS = [
     ("debt hidden in a comment does not count", "presence_audit",
      chain(extra_chapters(2, 4, NO_FROST), sub("PROBLEMS.md", "|---|---|---|---|---|---|\n", "|---|---|---|---|---|---|\n<!--\n| P-001 | DEBT | 2026-12-01 | skill Frost Step silent | Sara | open |\n-->\n")),
      "Frost Step", True),
+    ("growth block missing (W-136)", "presence_audit",
+     jset("tools/config.json", lambda d: d["thresholds"].update(growth_from=1)), "GROWTH", True),
+    ("power never on the page, fail mode (W-136)", "presence_audit",
+     jset("tools/config.json", lambda d: (d.setdefault("powers", []).append({"name": "Frost Breath", "probes": ["Frost Breath"], "window": 0}), d["thresholds"].update(powers_mode="fail"))), "POWERS", True),
     ("no butterfly shown", "divergence_engine", sub(CH, "- B1 Lan Ye argues for dawn (D01) -> the duel moves from noon to dawn\n", ""), "no butterfly", True),
     ("ripple owed past its chapter (W-96)", "divergence_engine",
      write("foundation/BUTTERFLY_EFFECTS.md", "# B\n**Owns: fixture.**\n<!-- SYNC: Chapter 01 -->\n\n| # | Cause | Ripple | Reaches | Kind | Status |\n|---|---|---|---|---|---|\n| B-01 | D01 | the duel moves | Yun Che | new | owed (Chapter 00) |\n"), "never carried", True),

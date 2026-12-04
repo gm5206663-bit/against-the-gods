@@ -15,10 +15,17 @@ Per drafted chapter (card field 'OC PRESENT: yes' or 'OC PRESENT: no — <cause>
   SPECTATOR  footer must carry 'SPECTATOR TEST: PASS|FAIL'; a PASS that the
              watcher/active proxy contradicts is a false footer claim      FAIL
   FENCES     every fence (a scene excused from presence) has a real reason FAIL
+  GROWTH     from thresholds.growth_from on, the footer carries a '### Growth'
+             block: realm, powers used, received, reputation, others' growth
+             (W-136, RULES §6)                                             FAIL
 Across chapters (since the OC's first chapter):
   WINDOWS    every config skill / ensemble member / appearance line is on the
              page within its window — or an open DEBT row in PROBLEMS.md names
              it (then WARN, the debt is visible)                           FAIL
+  POWERS     every config 'powers' entry (his bloodline, affinity and sword
+             talents) is on the page within its window from powers_from on;
+             thresholds.powers_mode 'warn' reports it, 'fail' blocks it
+             (W-136, W-137: abilities designed and never used)        WARN|FAIL
 
 Usage: python3 tools/presence_audit.py [--quiet]
 """
@@ -74,6 +81,9 @@ def run():
             floor = oc.get("scene_presence_floor_pct", 0)
             if pct < floor:
                 rep.bad(f"{tag} SCENES: OC carries {pct:.0f}% of unfenced scenes (< {floor}%) (E10)")
+        gfrom = cfg.get("thresholds", {}).get("growth_from", 0)
+        if gfrom and ch.num >= gfrom and not re.search(r"^### Growth\b", ch.footer, re.M):
+            rep.bad(f"{tag} GROWTH: footer lacks a '### Growth' block (realm, powers used, received, reputation, others' growth; W-136, RULES §6)")
         sm = re.search(r"SPECTATOR TEST:\s*(PASS|FAIL)", ch.footer)
         if not sm:
             rep.bad(f"{tag} SPECTATOR: footer lacks 'SPECTATOR TEST: PASS|FAIL' (E8)")
@@ -102,6 +112,24 @@ def run():
                 rep.warn(f"WINDOWS: {kind} '{nm}' silent {age} ch (window {win}) — debt recorded in PROBLEMS.md")
             else:
                 rep.bad(f"WINDOWS: {kind} '{nm}' silent {age} ch (window {win}) and no open DEBT row — named things may not go quiet (E11)")
+    th = cfg.get("thresholds", {})
+    pfrom = th.get("powers_from", first)
+    pmode = th.get("powers_mode", "warn")
+    pchs = [ch for ch in chs if ch.num >= pfrom and ch.card.get("OC PRESENT", "").lower().startswith("yes")]
+    for item in cfg.get("powers", []):
+        if not pchs:
+            break
+        nm = item["name"]
+        seen = [ch.num for ch in pchs if C.mentions(ch.prose, item.get("probes", [nm]))]
+        idx = max((i for i, ch in enumerate(pchs) if ch.num in seen), default=-1)
+        age = len(pchs) - 1 - idx
+        win = item.get("window", 4)
+        if age > win:
+            msg = f"POWERS: '{nm}' not on the page in the last {age} OC chapter(s) (window {win}) — which of his powers did those scenes call for? (W-136)"
+            if pmode == "fail" and not any(nm.lower() in d for d in debts):
+                rep.bad(msg)
+            else:
+                rep.warn(msg)
     if not rep.fails:
         rep.ok(f"presence holds across {len(chs)} drafted chapter(s); {len(groups)} windowed lines tracked")
     return rep
