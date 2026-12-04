@@ -96,7 +96,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 
 ## Latest chapter
 
-Chapter 19, "Star God's Broken Shadow" (canon Ch.56 and the Villa on day 148: the hook-nosed elder's grandson asks for pointers; six Sword Souls; Star God's Broken Shadow; the Villa Mistress says it to his face; the grey wolf): the second half of the W-123 draft of Chapter 18, split at canon's chapter line in W-129; drafted 2026-12-04, awaiting the author. Chapters 01–02 accepted; 03–19 drafts.
+Chapter 20, "False Bravado" (canon Ch.57–58 and the Villa, days 149 to about 178: Che carries three hundred and thirty kilograms of pig iron seven hundred kilometres to New Moon City and sells three tenth-rank Fire Spirit Pills at the Black Moon Merchant Guild, then frightens Pu He with the Emperor Profound dragon core; Yuan beats Ling Jie in two exchanges, answers "Frozen Cloud's son-in-law" to their faces, takes the second layer of the Heaven's Might Sword Art and reaches the second level of the Spirit Profound Realm; Qingyue's second letter): drafted 2026-12-04, awaiting the author. Canon Ch.59 opens Chapter 21. Chapters 01–02 accepted; 03–20 drafts.
 
 ## Links & backups
 

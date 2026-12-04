@@ -4,6 +4,28 @@
 
 ---
 
+## 107th pass · W-130 · 2026-12-04 · Chapter 20 (canon Ch.57–58); Ch.59 moved to Chapter 21
+
+The author: "Next chapter" (W-130, verbatim). The owed work was Chapter 20: Che's canon Ch.57 onward (New Moon City, the Black Moon Merchant Guild) alternating with Yuan's Villa thread from day 149.
+
+**Research before writing (L76).** Canon Ch.57, 58 and 59 read in full in English; the Chinese 第57–59章 fetched from the 黃金屋 mirror and every figure checked, with 第39章 as a test of the translation; manhua ch.50 (16 pages) and ch.51 (12 pages) viewed page by page; donghua season 1 ep.8 English subtitle track read cue by cue (all 394; the last 136 only after the draft, see below). Private notes: `Sara/study/manhua/VIEWED_CH50-51.md`, `Sara/study/donghua/EP08_CH57-59.md`, `Sara/study/novel/zh/RAW_CH57-59_CHECK.md`.
+
+**What the research changed.** The English translation gives Cyan Forest Town to New Moon City as "three hundred fifty kilometers"; the Chinese has 七百公里, seven hundred. Its Ch.39 renders 不到兩百公里 correctly, so this is an error, not a unit habit. The chapter uses seven hundred. The W-123 manhua note had called the 350 km "the manhua's own"; it is the English novel's own error as well, and the note for ch.50–51 says so.
+
+**Mistakes found and fixed in this pass.**
+1. The first draft ran on to the end of Ch.59's Guild scene and came to 7,841 words against W-34's 4–5k. Ch.59 (1,473 words of draft) was moved out to the private carry file `Sara/provenance/CH21_CARRY_W130.md`, ungated, for Chapter 21; the rest was cut line by line to about 5,100.
+2. When the draft was written, the donghua subtitle track had been read only to cue 258. Cues 259–394 (the new Palace Master's banquet, Xiao Luocheng, Xuan Yu beating Yuanba) were read before the coverage file was allowed to say "read in full". None of it is in this chapter's span.
+3. The gates found three canon-copy runs of twelve words or more in the narration (the pig iron sentence, the directions, the card thought); all three rewritten.
+4. Four footer quotes did not match the prose exactly (they joined two spoken pieces into one); fixed after grepping every quote.
+5. Read-through: "the grin went out of his face" (figurative) → "he stopped smiling"; "Use everything you used on him" and "faster than he did" (who?) → "the elder's grandson"; "since the fourth month" (of what?) → "in the autumn"; a garbled taunt ("All of it eaten by the Villa, and all of it sent back north") rewritten plainly; Pu He's "corpse-like face" now has the pale disguise set up for it.
+6. The card WITNESS line cited a pass id (W-123) instead of a source; corrected.
+
+**Chapter 20, "False Bravado"** (draft, about 5,100 words, four sections alternating): S1 Che, seven hundred kilometres with three hundred and thirty kilograms of pig iron (bought with the last of Chapter 12's eighteen hundred Yellow Profound Coins), the sixteen-metre leap, the first gate as a last resort, and his thought of his brother (B-47). S2 Yuan, day 149: Ling Jie's deferred match, asked for at full strength and lost in two exchanges ("Until I don't"); the muttering about the storehouse; the Villa Mistress's "witch" added to his letter to Qingyue. S3 Che, canon Ch.57–58 at the Black Moon Merchant Guild up to Pu He's "not a fifth". S4 Yuan, days 150 to about 178: the second layer night by night; "Frozen Cloud's son-in-law" at the pellet store, answered with her name and the offer of the square; the second layer through on day 165; Spirit 2 on day 172; Qingyue's second letter at Spirit 2 and Xiao Lie's with no word from Che. Sara's design: O086 (WORKING).
+
+**Records.** `canon/SCENE_COVERAGE_020.md` (beats 487–519); facts O086; TERMS: Blue Wind Imperial Family, Imperial Profound Government, Black Moon Merchant Guild, Divine Phoenix Empire, Fire Spirit Pill(s), Purple Profound Coin (singular), Profound Currency Card, Emperor Profound, Elder Pu, Pu He (first on page Chapter 20); STATUS row 20 and current state; STORY, WORLD_STATE, TIMELINE T19, RELATIONSHIPS, ADAPTATION_LOG, BUTTERFLY_EFFECTS (B-35, B-40, B-42, B-45, B-47) synced; ARC_02 rows Ch.55–56 → "18–19 written", Ch.57–58 → 20 written, Ch.59 → 21 planned; TALENT current tier and growth log; CHARACTER_STATS match row; CANON.md row 020; README "Latest chapter". PROBLEMS: P-013 (Xia Yuanba, pay by Chapter 21), P-014/P-015 (Xiao Kuangyun, Xiao Moshan: nothing in this span brings them in naturally).
+
+**Gates:** run_all 0 FAIL / 30 WARN (Chapter 20: NEGATION 15.4, as Chapters 17–19; the three ensemble debts recorded).
+
 ## 106th pass · W-129 · 2026-12-04 · Chapter 18 split at canon's chapter line; Chapter 19
 
 The author: "Next" (W-129, verbatim). The owed work was the Chapter 18 split decided in W-128.

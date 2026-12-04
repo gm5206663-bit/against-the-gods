@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 19 (split 2026-12-04, W-129: Chapter 18 cut at canon's chapter line for length (W-34); its day-148 sections and canon Ch.56 moved unchanged into Chapter 19; Chapter 18 is now canon Ch.55 and day 147); Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 20 (drafted 2026-12-04, W-130: canon Ch.57–58, New Moon City and the Black Moon Merchant Guild up to Pu He's "not a fifth"; Ch.59 moved to Chapter 21 for length (W-34); Yuan days 149–about 178, O086); Chapter 19 (split 2026-12-04, W-129: Chapter 18 cut at canon's chapter line for length (W-34); its day-148 sections and canon Ch.56 moved unchanged into Chapter 19; Chapter 18 is now canon Ch.55 and day 147); Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,18 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 20 moved (draft, 2026-12-04)
+
+- **Jiang Yuan – Ling Jie:** the deferred match taken at dawn on day 149, Ling Jie's demand that he hold nothing back; two exchanges, the third declined; "Until I don't" / "Don't be late, Young Master"; "you look like a ghost" / "And you lost to a ghost. Again." He goes to the training ground, not to his mother (O086).
+- **Jiang Yuan – Ling Yuefeng:** the second layer shown before dawn ("I said the spring" / "The spring came early, Master"); the next task; "Then for once my son is right."
+- **Jiang Yuan – the inner disciples:** "a Frozen Cloud outsider"; "Frozen Cloud's son-in-law" at the pellet store from two of the grandson's circle; "My wife's name is Xia Qingyue. Use it"; the square offered, refused; the whispering continues (B-42).
+- **Jiang Yuan – Xia Qingyue:** the Villa Mistress's "witch" and his promise go north in his letter ("So get strong, Qing Lian. I promised her"); her second letter at Spirit 2 ("Don't fall behind me"); "Exactly beside you. And next time I'll be ahead"; one line folded small.
+- **Jiang Yuan – Xiao Lie, Lingxi:** "tell him from me that I'm already in the Spirit Profound Realm and he had better hurry"; their letter: no word from Che (B-47).
+- **Jiang Yuan – Qiu Shouyi:** "Still in one piece. Next month."
+- **Yun Che – Jasmine:** "fight people… begin with this New Moon City"; the first gate allowed only as a last resort; the disguise ("For a doctor of miracles"); her chirp at "pretty clothes for girls"; her alarm at the core.
+- **Yun Che – Pu He:** a disguised stranger with an Emperor Profound core and a killing intent he has never felt; a cold sweat and an apology; "not a fifth".
+- **Yun Che – Jiang Yuan (B-47):** "I'll have something to tell him too"; "He'd say I stole it."
 
 ## What Chapters 18–19 moved (draft, 2026-12-04; split W-129: Qiu Shouyi and the path in Chapter 18; the Master, the Villa Mistress, the hook-nosed elder, Gu Yunting in Chapter 19)
 
