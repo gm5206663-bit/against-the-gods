@@ -75,4 +75,4 @@
 | Adaptation | Span | Status | Used | Notes |
 |---|---|---|---|---|
 | manhua | ch.35 pp.12–14, ch.36–38 (= Ch.43–46) | viewed | adopted: the stamp and the cracked shoulder; the drop raised on her fingertip; her shock that he makes no sound | refused: the coarse joke and the beating after it; her offer to lessen the pain for a scream; "twenty years"; "Evil God", "Mystic Meridians", "Heavenly Poison Bead", and the manhua's names for the five realms. Matches the novel's order of beats throughout |
-| donghua | season 1, the episodes after ep.4 | unavailable | nothing adopted | no transcript or subtitle track found in earlier passes (Errors: ep.3, ep.5; SCENE_COVERAGE_012). The novel governs |
+| donghua | season 1 ep.5 end and ep.6 start (official iQIYI Animation upload, English subtitle tracks read in full, 2026-12-04 UTC, W-120; text only) | viewed | nothing adopted; confirms the conditions, the kowtow, the skirt, the drop of blood, the test on him, the seven realms | refused: "three hundred conditions" (donghua line), "Evil God" in prose; the earlier "unavailable" corrected (L72). Notes: `Sara/study/donghua/EP05-06_CH30-51.md` |

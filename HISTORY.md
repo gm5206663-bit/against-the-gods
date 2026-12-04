@@ -4,6 +4,29 @@
 
 ---
 
+## 97th pass · W-120 · 2026-12-04 · Every source for Chapter 17, and the donghua paid back for Chapters 11–16
+
+The author: "But i said you to use everything possible manuha donghua and others All things / I said many things check them" (W-120, verbatim in `Sara/AUTHOR_WORDS.md`).
+
+**What I had done wrong:** Chapter 17 used the novel in English and the manhua only. Its card and ADAPTATION_LOG said "Donghua unavailable", and my reply did not mention the donghua at all. The same "unavailable" stood for Chapters 11–16, after web searches only.
+
+**What I did:**
+- **Donghua.** iq.com and iqiyi.com refused (`Q00505`: logged-out users may not watch; ep.3, which worked on 2026-12-02, now refuses too). Baidu Baike has no episode synopses; the Fandom wiki returns 403. The official iQIYI channels on YouTube have the episodes with subtitle tracks. I fetched the English tracks as text only (no video, no pictures; /tmp, deleted) for season 1 ep.5, ep.6 and ep.7 and read them in full. Notes: `Sara/study/donghua/EP07_CH52-56.md`, `EP05-06_CH30-51.md`.
+- **Chinese original.** 第53章 and 第54章 read in full against Chapter 17.
+- **Chapter 17 changed (draft):**
+  - S1: "driven to his death" (被逼死); "a girl who should have been an angel… a cold and cruel demon"; "apart from the times he dragged himself back to her covered in wounds"; her eyes and voice as a pain he never forgot; from the donghua, "Have you forgotten that I'm a physician?" and "Drink as much as you need".
+  - "Jasmine's Tears" split into four units. S3 (Jasmine): she wakes first. S4 (Che): the talk to "let me carry them with you". **S5 (Jasmine): the missed beat restored**: she cannot understand his gentleness, his face becomes her brother's, she breaks her vow never to cry; then the tears, the scolding, three months, the bead, her face, the Pearl. S6 (Che): a girl's mood; he knew her heart; seven million seven hundred thousand; the bead; the flame. The W-119 opening had told her waking inside Che's unit while he was unconscious.
+  - S2: his letter opens "Qing Lian" (W-80).
+  - S10: two jade bottles under the Master's seal by his bed (W-110; contents in Chapter 18). "Checked every month since" corrected: Qiu Shouyi has looked at Hengliu monthly since Yuan came to the Villa (Ch14), not for two years.
+  - One "his father's art" changed to the art's name. Panels S1–S10; Discoveries scene numbers; card CANON BASE and WITNESS.
+- **Chapters 11–16:** the donghua rows changed from "unavailable" to "viewed", with what was confirmed and refused. Nothing in their prose had to change: every beat the donghua shares, they already follow the novel. Refused: the movement art before the cave, the shortened months, Che knowing her name, "fairy", "three hundred conditions", "Dalarnite", "Mystic".
+- **Open:** the donghua and the print edition (南方出版社, title of Ch.52: 星神煌灭斩) name Jasmine's strike. The web novel's Chinese for Ch.52 timed out; it is to be checked before Chapter 16 changes.
+- **The author's words re-checked (W-120):** W-44/W-64 (nothing forced toward peace in Ch17); W-45 (his voice and choices hold in S2, S7, S9, S10); W-50/W-63/W-80/W-81 (Qingyue is not at the Villa in Ch17; the letter now uses "Qing Lian"; the rest applies when they are together); W-53/W-56/W-59 (no scene with her in this span); W-75 (the Innate Sword Heart is in TRIBULATIONS §4.4 and shows in Chapter 18); W-110 (the Master's bottles; Chapter 18 opens what the Villa gives); W-117/W-118 (TRIBULATIONS §4.4; the results in Chapter 18); W-19 (text only, no pictures).
+- **Dates, checked again:** the date given with the author's messages is 2026-12-01 (Asia/Calcutta); the sandbox clock reads 2026-12-04 UTC. My working note said the 2026-12-01 records were false and should be rewritten. That note was wrong again, as in W-113 and W-119; nothing was rewritten.
+- **Lesson:** L72.
+
+**Gates:** see the commit.
+
 ## 96th pass · W-119 · 2026-12-04 · Chapter 17: the fourth Sword Tribulation
 
 The author answered the four questions of the 95th pass with "Okay" (W-119, recorded verbatim in `Sara/AUTHOR_WORDS.md`). I read it as approval of all four: Hengliu to low-grade Earth Profound, six Sword Souls, the swords going back, and Chapter 17 on the plan. The message is short, so the reading is recorded here and in the reply.

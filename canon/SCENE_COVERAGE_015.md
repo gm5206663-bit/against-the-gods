@@ -72,4 +72,4 @@
 | Adaptation | Span | Status | Used | Notes |
 |---|---|---|---|---|
 | manhua | ch.40 end – ch.42 (= Ch.48 end – Ch.50) | viewed | the order of the five, the signs, the dragon and the battle | refused: "Mo Li", "Mystic", "Burning Heaven Sect", "Emperor Mystic Beast" (canon's names govern). Otherwise matches the novel's order |
-| donghua | season 1, the episodes after ep.4 | unavailable | nothing adopted | no transcript or subtitle track found in earlier passes (SCENE_COVERAGE_012, _013, _014); not tried again. The novel governs |
+| donghua | season 1 ep.6 (official iQIYI Animation upload, English subtitle track read in full, 2026-12-04 UTC, W-120; text only) | viewed | nothing adopted; confirms the summons, the Star Concealing pill, the Burning Heaven men's motive | refused: the Thorn-Tooth Beasts and Star God's Broken Shadow taught before the cave; the fourth level in three months (the novel: four); the named sword art; the earlier "unavailable" corrected (L72). Notes: `Sara/study/donghua/EP05-06_CH30-51.md` |

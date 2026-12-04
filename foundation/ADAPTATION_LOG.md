@@ -67,7 +67,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Kept as canon:** the three warnings; "I don't want to die… mother and brother"; "this princess" and "I"; hatred; "Didn't we make a deal?"; the drop of blood; the cuts and the mouthfuls; a fifth, a third, a half; the girl's last words; "Why did you save me?"; "I was saving myself"; "a very beautiful girl"; the 1.3 million and the name; her tears; "You can't bully your master like that"; three months; "don't touch my face"; his seven million seven hundred thousand; the bead; the crimson flame.
 - **Changed:** the bead is "one of the Heretic God's five Seeds" (the translation's "Seed of the Evil God" is refused; the page has used "Heretic God" since Chapter 13); the epithet is written "Blood-soaked Jasmine"; the paragraph from Jasmine's mind (her brother's face) is left out of Che's unit; the translator's note is not carried.
 - **Deferred:** Ch.55–56 (the fire Profound Veins; the Star God's Broken Shadow) to Chapter 18, with Yuan's results.
-- **Adaptation material:** manhua ch.46–47 viewed (Sara/study/manhua/VIEWED_CH46-47.md); refused: "Mo Li", "The Bloodied Mo Li", the "half an hour later" caption. Donghua unavailable.
+- **Adaptation material:** manhua ch.46–47 viewed (Sara/study/manhua/VIEWED_CH46-47.md); refused: "Mo Li", "The Bloodied Mo Li", the "half an hour later" caption. Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.7 viewed as its official English subtitle track** (`Sara/study/donghua/EP07_CH52-56.md`). Adopted: "Have you forgotten that I'm a physician?" and "Drink as much as you need" (S1). Refused: "fairy" for angel; Che already knowing her name; the cut tears. Chinese original 第53–54章 read: S1 wording corrected ("driven to his death", the angel made a demon, "apart from the times he dragged himself back", her eyes and voice); the missed beat of her brother's face and her vow never to cry restored as Jasmine-focal units S3 and S5. Open: the name of Jasmine's strike (星神煌灭斩, print edition and donghua).
 
 ## Holds and payments — Chapter 16 (draft, 2026-12-04)
 
@@ -76,7 +76,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Kept as canon:** the scarlet soil; "it is keeping the fight away from its den"; the ember, the boulder, the flare and the dive; fifty Fire Spirit Grass, one refined; the clean den; the bead and the imprint; the bead feels like his own; the five flee burned; "You have no right to know this princess's name"; "your gaze is cold and ruthless"; Star God's Brilliant Annihilating Slash; four pieces; the poison erupts.
 - **Changed:** nothing in Che's thread beyond the butterflies (B-44: the dragon dies as in canon).
 - **Deferred:** Ch.53 onward (the blood, the tears, the bead swallowed) to Chapter 17.
-- **Adaptation material:** manhua ch.43–45 viewed (Sara/study/manhua/VIEWED_CH43-45.md); refused: "steamed hams", "come to your dad babies", "Emperor Mystic Beast", "fire herbs", "summoning spell". Donghua unavailable.
+- **Adaptation material:** manhua ch.43–45 viewed (Sara/study/manhua/VIEWED_CH43-45.md); refused: "steamed hams", "come to your dad babies", "Emperor Mystic Beast", "fire herbs", "summoning spell". Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.6–7 viewed as its official English subtitle track** (`Sara/study/donghua/EP05-06_CH30-51.md, EP07_CH52-56.md`); nothing in the prose changed; refused: nothing new; open: the name of Jasmine's strike (星神煌灭斩).
 
 ## Holds and payments — Chapter 15 (draft, 2026-12-04)
 
@@ -85,7 +85,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Kept as canon:** twenty-three seconds; the Iron Sand Vine pellets; the levels at one month, two and a half months and ten days before; "Someone is coming"; the five warning signs; the Burning Heaven Clan's talk; the call in his heart and his Profound Veins; the last Star Concealing Grass; the cave, the blade and the crater; the dragon's speeches; the four forms of the Burning Heaven Blade; Jasmine: a true dragon, not a Flood Dragon; "A coward will never climb to the summit".
 - **Changed:** his brother, with a master, a sect and its stores, is among Che's reasons for going toward the cave (D16, B-27); Jasmine says "petty" where the translation has "wuss"; the four elders are not called brothers on the page.
 - **Deferred:** Ch.51 onward to Chapter 16. W-114 split the first draft (Ch.48–52 with Yuan's whole four months, about 10,000 words) into Chapters 15 and 16 (WRITING §2).
-- **Adaptation material:** manhua ch.40–42 viewed in W-111 (Sara/study/manhua/VIEWED_CH39-42.md). Donghua unavailable.
+- **Adaptation material:** manhua ch.40–42 viewed in W-111 (Sara/study/manhua/VIEWED_CH39-42.md). Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.6 viewed as its official English subtitle track** (`Sara/study/donghua/EP05-06_CH30-51.md`); nothing in the prose changed; refused: the Thorn-Tooth Beasts, the movement art before the cave, three months for four levels.
 
 ## Holds and payments — Chapter 14 (draft, 2026-12-03)
 
@@ -94,7 +94,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Kept as canon:** Elementary 1 in seven days through all fifty-four entrances; Jasmine's seven days; the waterfall, the two blows, "Don't… help… me…", her skirt (once), the vine pool and the herbs; "More or less"; "I won't let myself die"; the boulder; the method; "until I've conquered this waterfall"; the clothes; "not an imperial princess"; the taboo poison; the five secret grounds and the Seeds; the shop in Cyan Forest Town, in canon's order and before the four months.
 - **Changed:** his family's humiliation is the Fifth Elder's house at its gate, and his brother is among his reasons (D16, B-27); the town talk says why Kuangyun left (O075, B-38).
 - **Deferred:** the four months into winter and everything after (Ch.48 end onward) to Chapter 15 (paid in Chapters 15 and 16, W-114, to the end of Ch.52).
-- **Adaptation material:** manhua ch.39–42 viewed (Sara/study/manhua/VIEWED_CH39-42.md); refused: "Mo Li", "Mystic", "Heavenly Poison Bead", "Evil God", "Burning Heaven Sect", the "breeze" joke, the shop moved after the four months. Donghua unavailable.
+- **Adaptation material:** manhua ch.39–42 viewed (Sara/study/manhua/VIEWED_CH39-42.md); refused: "Mo Li", "Mystic", "Heavenly Poison Bead", "Evil God", "Burning Heaven Sect", the "breeze" joke, the shop moved after the four months. Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.6 viewed as its official English subtitle track** (`Sara/study/donghua/EP05-06_CH30-51.md`); nothing in the prose changed; refused: the second level in half a month.
 
 ## Holds and payments — Chapter 13 (draft, 2026-12-03)
 
@@ -103,7 +103,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Kept as canon:** the three conditions and what Che knows of each; "Thirteen"; the kowtow refused and the forced kneel; the shoulder; what he saw (said once); "Jasmine"; his promise; the Indestructible Blood of the Heretic God and its story; what it really does; the devouring borne in silence; her punishment and her shock; eleven entrances; "all fifty-four"; "Sky Poison… Purification!"; "Purifying Medicine"; the Seven Gates, Berserk and the five realms; three days in the Pearl; into the range.
 - **Changed:** canon's memory of opening Qingyue's entrances with silver needles is dropped (D04, O061); the vow is the one made at home (D16, Chapter 10), with the message to his brother; the coarse joke is said once and plainly (O076).
 - **Dropped:** the narration's aside on profound arts (Ch.46).
-- **Adaptation material:** manhua ch.35 pp.12–14 and ch.36–38 viewed (Sara/study/manhua/VIEWED_CH35-38.md); refused: the coarse joke and the beating, her offer to ease the pain for a scream, "twenty years", the manhua's names. Donghua unavailable.
+- **Adaptation material:** manhua ch.35 pp.12–14 and ch.36–38 viewed (Sara/study/manhua/VIEWED_CH35-38.md); refused: the coarse joke and the beating, her offer to ease the pain for a scream, "twenty years", the manhua's names. Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.5–6 viewed as its official English subtitle track** (`Sara/study/donghua/EP05-06_CH30-51.md`); nothing in the prose changed; refused: "three hundred conditions".
 - **HOLD E06, Xiao Sect (Kuangyun):** still at the inn; Che cannot go back to the town (B-38).
 
 ## Holds and payments — Chapter 12 (draft, 2026-12-03)
@@ -112,7 +112,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **New:** O073 (USER, W-105); O074 and O075 (WORKING, OPEN-18); B-38 and B-39.
 - **Kept as canon:** Cyan Forest Town and its distance; the Silver Dragon Mercenary Group and Yin Long; the machete, the clothes and "Strip!"; Xiao Ba breaks them; Che at the door; "ruin his face" and "cut out his tongue"; the pharmacy and the two herbs; the Scarlet Dragon Mountain Range and its legend; the powder; "My name is Yun Che"; the thrown blade; Jasmine's kill, her rebound, her name, the leaf, her questions about the Pearl, the throat, "if I die, you die", the Emperor Profound Realm, Xiao Jiu's death, the wolf, the bite, her verdict on his veins and the offer.
 - **Changed:** Kuangyun's reasons (canon's jealousy over Che's marriage is gone, D04): the frame Che broke, Yulong, "no one watching here" (O075); Moshan's objection is the second, after the gate (O071); canon's comparison of Jasmine with Qingyue is dropped (D04); Che's money is the eighteen hundred coins of Chapter 10.
-- **Adaptation material:** manhua ch.30–35 viewed (Sara/study/manhua/VIEWED_CH30-35.md); refused: Yin Long grey-haired; Che calling for wine in the inn. Donghua unavailable (searched; no transcript).
+- **Adaptation material:** manhua ch.30–35 viewed (Sara/study/manhua/VIEWED_CH30-35.md); refused: Yin Long grey-haired; Che calling for wine in the inn. Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.5 viewed as its official English subtitle track** (`Sara/study/donghua/EP05-06_CH30-51.md`); nothing in the prose changed; refused: "Dalarnite", "Mystic".
 - **HOLD E06, Xiao Sect (Kuangyun):** waits at the inn for two dead guards; what Moshan reports (B-38, arc 2).
 
 ## Holds and payments — Chapter 10 (draft, 2026-12-03)

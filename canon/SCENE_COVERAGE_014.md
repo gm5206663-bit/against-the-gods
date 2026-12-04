@@ -65,4 +65,4 @@
 | Adaptation | Span | Status | Used | Notes |
 |---|---|---|---|---|
 | manhua | ch.39–42 (= Ch.47–50) | viewed | adopted: her hand reaching for him in the water before "don't help me"; "more or less" as a flat answer | refused: "Mo Li", "Mystic", "Heavenly Poison Bead", "Evil God", "Mystic Void Flight", "Burning Heaven Sect"; the "breeze" joke; the shop moved after the four months (the novel puts it before). Otherwise matches the novel's order |
-| donghua | season 1, the episodes after ep.4 | unavailable | nothing adopted | no transcript or subtitle track found in earlier passes (SCENE_COVERAGE_012, _013). The novel governs |
+| donghua | season 1 ep.6 (official iQIYI Animation upload, English subtitle track read in full, 2026-12-04 UTC, W-120; text only) | viewed | nothing adopted | refused: the second level in half a month (the novel: a month); the earlier "unavailable" corrected (L72). Notes: `Sara/study/donghua/EP05-06_CH30-51.md` |

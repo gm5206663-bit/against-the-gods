@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — ninety-seventh pass: every source
+
+- **W-120:** the author had told me many times to use everything: novel, manhua, donghua "and others All things". For Chapter 17 I used two of them and let "donghua unavailable" stand without saying so. The official uploads had subtitle tracks all along. I read ep.5–7 and the Chinese original, restored the beat I had dropped (her brother's face, her vow), took two donghua lines, and corrected the "unavailable" rows back to Chapter 11.
+- **What I nearly got wrong:** my working note again told me the 2026-12-01 date was false. The date given with the author's messages is 2026-12-01 (Asia/Calcutta), and `date` reads 2026-12-04 UTC. I left the records as they were.
+
 ### 2026-12-04 — ninety-sixth pass: nine strokes
 
 - **W-119:** he said "Okay", and I wrote Chapter 17. Che bleeds for Jasmine and she cries for the first time. Yuan tells his master the truth, sends him back to the edge, and takes all nine strokes into himself while the Villa's swords come to him.
