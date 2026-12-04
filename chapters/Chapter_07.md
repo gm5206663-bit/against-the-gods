@@ -93,7 +93,7 @@ Yuan set the spoon down in the bowl, carefully, so that it made no sound against
 
 "Brother." Xiao Che half rose. "The Xiao Sect arrives today. The whole clan is at the gate…"
 
-"Good," Yuan said. "Then the whole clan can watch."
+"Good!" Yuan said. "Then the whole clan can watch."
 
 "Little Yuan!" Lingxi was on her feet, scolding by reflex, the way she had scolded him for skipped meals since she was old enough to talk. "Your soup…!"
 
@@ -147,11 +147,11 @@ Yuan raised two fingers together, and swept them down once.
 
 There was almost no sound, only a thin line of Sword Qi light that ran from his fingertips through the air and arrived exactly where he aimed it, through Yulong's wrist and not a hair into the sleeve beyond, and out the other side, and then Yulong's right hand dropped onto the flagstones of the gate and lay there, palm up, with the fingers still curled.
 
-For a moment nobody understood what they were looking at, Yulong least of all. At the back of the rows, Xiao Che had arrived in time to see the hand fall, and his eyes went at once to the clean line across the wrist, as a physician's would. Yulong looked down at the end of his own arm, and his mouth opened, and the scream that came out of him rose until it cracked.
+For a moment nobody understood what they were looking at, Yulong least of all. At the back of the rows, Xiao Che had arrived in time to see the hand fall, and his eyes went at once to the clean line across the wrist, as a physician's would. The whole front court sucked in a cold breath at once. *His hand… Yulong's hand!* Yulong looked down at the end of his own arm, and his mouth opened, and the scream that came out of him rose until it cracked.
 
 Yuan stepped in, took the arm at the elbow before Yulong could pull it back, and laid two fingers against the inside of it.
 
-A single thread of Sword Intent went into the arm and ran up it, along every meridian from the elbow to the shoulder to the chest, and wherever it passed, the meridians burst. Yulong's whole body convulsed. The Nascent Profound Energy he had spent fourteen years gathering poured out of him through the broken meridians in a pale rush, and was gone into the morning air, and he folded onto his knees beside his own hand.
+A single thread of Sword Intent went into the arm and ran up it, along every meridian from the elbow to the shoulder to the chest, and wherever it passed, the meridians burst. Yulong's whole body convulsed. The Nascent Profound Energy he had spent fourteen years gathering poured out of him through the broken meridians in a pale rush, and was gone into the morning air, and he folded onto his knees beside his own hand. Crippled! The Clan Master's son, the young man the whole clan had been sure the Xiao Sect would choose that very day, had been crippled by two fingers in front of the clan gate!
 
 Yuan let go of the arm.
 
@@ -169,7 +169,7 @@ Yuan had not turned around. He had never needed to see where the people around h
 
 "Clan Master," Xiao Lie said, "before you lift your hand to my grandson, ask your son what he lifted his hand to first."
 
-"He is *my son!*" Yunhai's eyes had gone red, and spittle flew from his lips. "Whatever he did… the Xiao Sect arrives *today!* He was going to be chosen! Do you understand what that boy has destroyed?"
+"He is *my son!*" Yunhai's eyes had gone red, and spittle flew from his lips. "Whatever he did… the Xiao Sect arrives *today!* He was going to be chosen! Do you understand what that boy has destroyed?!"
 
 "The Xiao Sect can see exactly what he is," Yuan said, and now he turned, and looked at the Clan Master with his hands still empty at his sides. "A man who puts his hand out for another man's wife, the day after her wedding, while her husband's back is turned. Let them choose him, if they want him. He has one hand left for bowing."
 
@@ -177,7 +177,7 @@ Yunhai's whole body shook. He looked at the boy in front of him, who had put thr
 
 "Physician!" he screamed toward the rows, and then, lower, without taking his eyes from Yuan: "This doesn't end here. When the noble guests arrive, they'll hear everything… and they will judge you."
 
-"Good," Yuan said. "Let them."
+"Good!" Yuan said. "Let them!"
 
 He turned and walked back up the long gap between the disciples, and nobody in either row looked at his face as he passed… except his brother, who stood at the very end of it with his hands in his sleeves.
 
@@ -187,7 +187,7 @@ Yuan stopped beside him. "Don't look at me like that. I only took the hand he re
 
 "Making them pay for the porridge is still yours to do." Yuan's eyes did not move from the road ahead. "I told the whole stable yard that it was my brother who ate it, so it's yours to settle."
 
-Che looked past him at the man kneeling in his own blood, and for a moment the cold look of a man who had already lived one whole life showed on his young face, then disappeared. "Brother," he said, and grinned, "you've left me the hardest part."
+Che looked past him at the man kneeling in his own blood, and for a moment the cold look of a man who had already lived one whole life showed on his young face, then disappeared. "Brother," he said, and grinned, "you've left me the hardest part!"
 
 Yuan walked on. Behind him, Yulong had begun to scream again, and under it the Second Elder was saying something to the First Elder in a voice that shook, and somewhere near the back a younger disciple was being quietly sick against a pillar.
 
@@ -199,7 +199,7 @@ Xiao Lie let his aura go and followed him, and for a long time neither of them s
 
 Xiao Lie walked a few more steps in silence. Then he let out a long breath that was almost a laugh.
 
-"Your father would have taken the head," he said.
+"Your father would have taken the head!" he said.
 
 When Yuan came back into the courtyard, the soup was still warm.
 
@@ -297,7 +297,7 @@ Yuan looked at the icicle, then at her, and slowly smiled. He had been about to 
 
 "Master still hasn't forgiven you for the mark on my neck."
 
-"Your master can forgive me after Kuangyun has gone." His smile faded. "Grandfather heard the old one at the gate: the Sect won't touch the Villa's boy, or his wife. But a fool spoiled beyond reason doesn't always listen to his old men… and Yulong was walking at his side, whispering."
+"Your master can forgive me after Kuangyun has gone. Or not at all. The mark stays either way." His smile faded. "Grandfather heard the old one at the gate: the Sect won't touch the Villa's boy, or his wife. But a fool spoiled beyond reason doesn't always listen to his old men… and Yulong was walking at his side, whispering."
 
 "Lingxi told you," she said.
 
@@ -307,7 +307,7 @@ Yuan looked at the icicle, then at her, and slowly smiled. He had been about to 
 
 "Yes."
 
-"On the day the Xiao Sect arrived. With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, but he could hear how hurt she was underneath it. "I threw him over a wall. I had already answered him."
+"On the day the Xiao Sect arrived. With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, but he could hear how hurt she was underneath it. "I threw him over a wall! I had already answered him."
 
 "You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. If a man reaches for my wife, he loses that hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and he lowered his voice. "And the next time someone reaches for you, tell me the same day."
 
@@ -398,5 +398,5 @@ SPENT: Qingyue's silence about the reach (Chapter 06) · ALIVE: Moshan's refusal
 - S5 · focal: Jiang Yuan · source: Ch.24 ("he is exactly like his name", the four sons, "did he see you", "your master is near", the icicle transmitter); AU O019, O055 (fourteen entrances)
 - S6 · focal: Xiao Lie · source: Ch.24 (Lingxi in black at three in the morning, Xiao Lie at her gate, "who will take care of Che'er", the black clothes taken); AU (Lingxi's guilt; Moshan on the roof)
 SPECTATOR TEST: PASS — a girl at breakfast says one sentence and Yuan sets down his spoon without a sound; he passes his wife in a blue dress with "keep the soup warm"; at the gate, before the whole clan waiting for the Xiao Sect, two fingers and a line of light take off the Clan Master's son's hand and a thread of Sword Intent scatters fourteen years of cultivation into the morning air; the Clan Master's palm stops a foot from his head under Xiao Lie's aura and he never turns around; the crippled heir kowtows to Kuangyun with one hand; Xiao Che reads the burst meridians with a physician's eye and is told the porridge is still his; a man nobody can feel watches Yuan's window from the roof
-PERSONALITY TEST: PASS — playful ("Keep the soup warm, Qing Lian… I'll be back before it cools"; "Brother Yulong", pleasantly); possessive and cruel when what is his is touched, without a second thought ("If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached"; "He has one hand left for bowing"); intelligent (does it at the gate so the clan and the Sect see the price; "This way, you only had to choose whether to stand behind me"; reads Chu Yueli's nearness and Kuangyun's danger); bold ("Good. Let them."); tender ("tell me the same day"; the kiss on the wrist)
+PERSONALITY TEST: PASS — playful ("Keep the soup warm, Qing Lian… I'll be back before it cools"; "Brother Yulong", pleasantly); possessive and cruel when what is his is touched, without a second thought ("If he had touched her, I'd have taken his head. He only reached, so I took the hand that reached"; "He has one hand left for bowing"); intelligent (does it at the gate so the clan and the Sect see the price; "This way, you only had to choose whether to stand behind me"; reads Chu Yueli's nearness and Kuangyun's danger); bold ("Good. Let them."); tender ("tell me the same day"; the kiss on the wrist) W-126 pass: canon register (the court's cold breath, the narrator's "Crippled!"); "Or not at all. The mark stays either way."
 COST TEST: PASS — the price falls outward: Xiao Lie has to raise his aura over the Clan Master before the whole clan, and Yunhai's hatred is now a father's, and the Xiao Sect refuses to judge Yuan, so it turns on the clan's own people; Yulong, crippled, has nothing left to lose and binds himself to Kuangyun with a method aimed at Lingxi, the one Yuan loves whom no Villa covers; Moshan has marked Yuan's window; Lingxi carries the guilt of having told; Qingyue's silence is broken in front of everyone, and she has to promise him the same day; Yuan spends a second night of his breakthrough on her entrances and leaves his own fourth level unsettled

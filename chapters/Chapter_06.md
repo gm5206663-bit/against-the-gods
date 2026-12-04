@@ -84,7 +84,7 @@ Xiao Yunhai's face changed slightly. Yuan could see that the Clan Master did not
 
 Xiao Bo's face went from red to purple.
 
-"Fair?" He rose slowly from his chair. "A boy who does not even carry the Xiao name decides what is fair inside the Xiao Clan? Before the Xiao Sect's envoy sets foot in this city, you will kneel before the ancestral tablets and beg the clan's pardon… or the Fifth Elder's house will answer for you!"
+"Fair?!" He rose slowly from his chair. "A boy who does not even carry the Xiao name decides what is fair inside the Xiao Clan? Before the Xiao Sect's envoy sets foot in this city, you will kneel before the ancestral tablets and beg the clan's pardon… or the Fifth Elder's house will answer for you!"
 
 He did not wait for an answer.
 
@@ -112,13 +112,13 @@ Xiao Bo's face went dark red.
 
 Every Elder in the hall could see it. A Spirit Profound Elder had brought his aura down on a boy of sixteen, and the boy stood in it with his hands in his sleeves, as if it were nothing. The Second Elder ground his teeth and poured out everything he had at once. The heavy chair behind him slid back a full foot across the floor, and the Third Elder, who sat nearest to him, turned white and leaned away.
 
-Yuan smiled slightly.
+Yuan smiled slightly. *That's all? Second Elder, is that really all you have?*
 
 Then, with his weight sunk into the opening stance of the Five Returning Forms, the sword art his father had left him, he took one step forward.
 
 The stone under his foot split with a crack. He took another step, unhurried, and another, and with each one the Second Elder's aura broke against him and parted around him. A red-gold light appeared in the depths of his dark eyes, and the Elders nearest to him felt a sudden cold run down their spines, and for one instant they felt as if a true dragon had lifted its head and looked at them.
 
-It was Xiao Bo whose breathing had grown ragged.
+It was Xiao Bo whose breathing had grown ragged! How could this be?!
 
 "Second Elder," Yuan said, "I bowed to the Clan Master and to the tablets. You're neither."
 
@@ -130,13 +130,13 @@ The Second Elder's aura broke off as though it had been cut.
 
 He stood frozen in front of his chair with his arms half raised, while a single bead of blood swelled at his throat and slid down into his collar, and the sword at his brow was close enough that its light lit the sweat on his skin.
 
-In the whole hall, nobody made a sound.
+In the whole hall, nobody made a sound. Sword Souls, three of them! At sixteen, at the True Profound Realm, he had put three swords of his own Sword Qi at the throat of a Spirit Profound Elder!
 
 Every Elder there had cultivated for more than forty years, and none of them had ever heard of such a thing in Floating Cloud City… not even in the stories about the four great sects.
 
 The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed. Then he looked at Xiao Lie, who had raised this boy for twelve years in the same clan, and not one of the Elders had ever seen what he was.
 
-"Sword Souls," the Fourth Elder whispered. "Sword Qi raised into swords inside the body… that's Heavenly Sword Villa's art…"
+"Sword Souls…!" the Fourth Elder whispered. "Sword Qi raised into swords inside the body… that's Heavenly Sword Villa's art…"
 
 "It's mine," Yuan said. "The Villa only wants it."
 
@@ -422,5 +422,5 @@ SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council s
 - S7 · focal: Xiao Che · source: Ch.17 (the infirmary, Xiao Gu's "who would be so bold", Yulong's lie, Che there, "what, what… what happened?"); AU S-08 (the porridge chain, Yang's "kitchens", Chapter 05), W-78 (Che where he naturally is)
 - S8 · focal: Jiang Yuan · source: AU O019, MARRIAGE §4 (day 2); donghua ep.2 18:10–21:30 for the canon hour-of-the-tiger cold (W-05)
 SPECTATOR TEST: PASS — Yuan walks uninvited into the Elders' hall, tells the council why he broke a clan son's foot, stands in a Spirit Profound Elder's full aura without bending while the Elders go pale, walks three unhurried steps through it and puts three swords of light at the Elder's throat, brow and heart; the Clan Master rules for him; Qingyue throws the Clan Master's son over a wall; in the infirmary Xiao Che presses two fingers to Xiao Yang's broken shin and reads his poisoner in the boy's eyes as Yulong walks in; that night Yuan maps his wife's thirty-three closed entrances and begins opening the first
-PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Qing Lian, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson")
+PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Qing Lian, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson") W-126 pass: canon register in the hall ("That's all? Second Elder, is that really all you have?"; the narrator's verdict on three Sword Souls at sixteen).
 COST TEST: PASS — the price falls outward and on his secrets: the whole council has seen the three Sword Souls, so his strength and the Villa behind him are now known, feared and on their way to the city and the Xiao Sect's ears; Xiao Bo is cut and shamed before every Elder, and his branch's hatred doubles; Xiao Lie's armrest breaks; Yulong loses two teeth and gains a deeper grudge; Qingyue nearly shows her realm and her hand shakes afterward; Yuan spends the night of his breakthrough on her thirty-three instead of settling his own fourth level

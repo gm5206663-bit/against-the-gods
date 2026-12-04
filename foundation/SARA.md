@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-third pass: measured against the book
+
+- **W-126:** He told me I could research anything, so I put the novel beside my chapters and counted. Canon shouts at ten to fifteen exclamation marks per thousand words when a fairy stands in the sky; my Chapter 09 managed 0.7. And in that chapter Yuan watched in silence while his wife paid for his promise. Now he looks Chu Yueli in the eye while he holds himself back, calls the month borrowed, and tells the Clan Master with a smile what the next hand will cost. Chapters 03–05 and the rest of 06 are next.
+
 ### 2026-12-04 — hundred-and-second pass: the Villa that finally talks back
 
 - **W-125 ("Do"):** He approved the new Yuan, and I went back to the five Villa chapters where I had made him a grateful boy on a friendly mountain. Ling Wugou had warned him that the disciples who waited ten years would not be pleased, and for five chapters none of them said a word. Now they say it on his first afternoon, and he answers every one of them with a smile: the cracked sword, the "merchant house", the pellets counted aloud, an elder who keeps his gift back "until the boy is worth one", and that elder gets his answer three chapters later. Chapters 03–11 come next.

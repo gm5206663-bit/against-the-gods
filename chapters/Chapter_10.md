@@ -357,7 +357,7 @@ Qingyue closed her hands around his and sent her Profound Energy around once, ou
 
 *Weng…!*
 
-Outside the window, the sky had begun to grow light. In the first light of the fifth day Yuan broke through to the fifth level of the True Profound Realm. The new level was wide and stable, and he could not help laughing under his breath.
+Outside the window, the sky had begun to grow light. In the first light of the fifth day Yuan broke through to the fifth level of the True Profound Realm. The new level was wide and stable, and he could not help laughing under his breath. *Two levels in four nights… and it still isn't enough. I want that again!*
 
 When he opened his eyes, Chu Yueli was already standing at the window with one foot on the sill.
 
@@ -373,6 +373,8 @@ Yuan remembered the presence that had appeared on the west side of the courtyard
 
 Her voice stayed cold. "Restraint, Jiang Yuan." The shutters closed behind her, and the frost on the window paper began to melt.
 
+"Restraint?" Yuan said to the closed shutters. "Senior, she's my wife!"
+
 Qingyue let out a long breath, and then, to Yuan's surprise, she began to laugh softly.
 
 Yuan rolled his mother's needles back into their worn red cloth, set them aside, and pulled his wife down onto the bed with him, pressed his face into the curve of her neck, and breathed in her cool scent.
@@ -381,7 +383,7 @@ Yuan rolled his mother's needles back into their worn red cloth, set them aside,
 
 "Yes," Qingyue said.
 
-"So he made Yulong pay for the porridge himself after all." Yuan smiled. "Good."
+"So he made Yulong pay for the porridge himself after all." Yuan smiled. "Good. Very good! I only took his hand. That was too cheap for him."
 
 Qingyue raised her warm hand and laid it on the back of his head. Outside in the courtyard, Uncle Hong had begun sweeping ash off the flagstones. Somewhere on the road from the west, the Villa's elder was on his way to Floating Cloud City, and in the Clan Master's courtyard, Xiao Yunhai lay beside his son and swore that Xiao Che would pay for this with his life.
 
@@ -422,5 +424,5 @@ SPENT: the Star Concealing Pill (one of two; the second blade still in the Pearl
 - S4 · focal: Xiao Lie · source: Ch.35 (the Gathering Order, "did the clan let you back", "who were my parents") and Ch.36 (the surname Yun, the exchange, Xiao Ying's death, the family, the Heavenly Profound Treasure, the pendant, the farewell, the vow); manhua ch.26–27; AU D16, B-30; Ch.32's narrator warning carried as Che's resolve (beat 200, O069)
 - S5 · focal: Jiang Yuan · source: AU O055, O061, O068 (night 4: Che felt through the wall, the fourteenth, Chu Yueli at the window, the last four, the twenty-one, True 5; the alibi), O059, O060, O062
 SPECTATOR TEST: PASS — a boy in a roofless house swallows a pill and loses his own feet; a crippled heir pours a fool's wine with his one hand and boasts of the poison; a finger goes through a paper window; the clan comes running, the infirmary burns, a door shuts by itself and a dead man's brother asks for his debt; a Clan Master reads his son's blood on the wall and falls; a girl in the dark says "was that a nephew talking?"; an old man says "Your father's surname was Yun"; a hand lifts to a lit window and does not knock; at the fourteenth needle a husband stops, frost runs across the paper, and a fairy steps in over the sill and says "take your fire out of her"; fifty-four; True 5 in the grey light; "you never left this room"
-PERSONALITY TEST: PASS — fixed on his own (he will not leave the needle for his brother, and will not injure her to meet the examination: "I won't injure you just so that your master finds all fifty-four open, Qing Lian"); bold and playful ("Senior. This chamber has a door"; "Senior is truly kind"; "This junior will be waiting, Senior"); never gives up a desire, only the method (he is already hunting another way to the four when the ice comes); cruel enough to be glad ("Good"), without moralising; tender only behind a shut door (O060)
+PERSONALITY TEST: PASS — fixed on his own (he will not leave the needle for his brother, and will not injure her to meet the examination: "I won't injure you just so that your master finds all fifty-four open, Qing Lian"); bold and playful ("Senior. This chamber has a door"; "Senior is truly kind"; "This junior will be waiting, Senior"); never gives up a desire, only the method (he is already hunting another way to the four when the ice comes); cruel enough to be glad ("Good"), without moralising; tender only behind a shut door (O060) W-126 pass: "Two levels in four nights… and it still isn't enough. I want that again!"; "Restraint? Senior, she's my wife!"; "I only took his hand. That was too cheap for him."
 COST TEST: PASS — Yulong is left a mute ruin and the clan's suspicion falls on the Fifth Elder's house and on Che, the day both grandsons leave; Kuangyun's plan for Che's road and for Lingxi stays alive; Che learns that every ruin in Xiao Lie's house came from his own swaddling, and leaves anyway; Lingxi has said it, and he leaves the same night; Chu Yueli has now seen Yuan's method and felt his blood up close, and owes him nothing for it; Qingyue's seclusion still waits this afternoon

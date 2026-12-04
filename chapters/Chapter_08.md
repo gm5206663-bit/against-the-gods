@@ -145,11 +145,11 @@ Yuan was already standing in front of Lingxi, and the people nearest him would s
 
 Yuan felt their two auras gather and come on, and then the two men stopped a pace short of him, both at once, and neither looked at Yuan; both looked at the old man in black.
 
-"What are you waiting for?" Kuangyun shouted at them.
+"What are you waiting for?!" Kuangyun shouted at them.
 
 "Young Master." Xiao Moshan's voice was flat, and the whole courtyard went silent when he spoke. "The Sect's men will not fight Heavenly Sword Villa's disciple to seize a girl of a branch clan. The theft is from the branch's own infirmary. Let the branch judge its thief by its own law, in front of you. That is face enough for the Sect."
 
-Kuangyun clenched his jaw. For a moment he hesitated between his temper and his fear of his father, then he flung himself back in the high seat. "Fine, Clan Master, judge her, and do it now."
+Kuangyun clenched his jaw. For a moment he hesitated between his temper and his fear of his father, then he flung himself back in the high seat. "Fine! Clan Master, judge her, and do it now!"
 
 Yuan understood that it was a trap. The clan would judge her by its own law, and in a clan's judgment of its own member, the Villa had no right to interfere. He looked up the steps and met Xiao Yunhai's eyes, and saw in them the hatred of a father who had at last found a way to take revenge for his son.
 
@@ -171,7 +171,7 @@ A ripple went through the rows, and Yunhai's face darkened. "The Powder's streng
 
 "Of course the Clan Master needn't." Che smiled. "Then it lay all night in a room full of herbs, and Black Profound Ebony absorbs every scent around it. The box must still smell of the infirmary. Everyone who's been in there knows that smell, sweet and fishy, from all the vein-mending herbs Xiao Gu keeps. Young Master, would you smell it and settle my doubt?"
 
-Kuangyun snatched the box from Xiao Jiu and sniffed it, scowling. "Sweet and fishy, and so?"
+Kuangyun snatched the box from Xiao Jiu and sniffed it, scowling. "Sweet and fishy! And so?"
 
 The First Elder took it next, and sniffed, and nodded. "Sweet and fishy, exactly so."
 
@@ -187,7 +187,7 @@ Xiao Jiu's face did not change, and he said nothing.
 
 "Insolence!" Kuangyun was on his feet, red to the hair. "You dare slander the Xiao Sect? Whatever the trash says, her crime is judged!"
 
-"Seize them both," Xiao Li roared, "the thief, and the trash who slanders our guests!"
+"Seize them both!" Xiao Li roared, "the thief, and the trash who slanders our guests!"
 
 "Fourth Elder Xiao Cheng," Xiao Yunhai said, and his voice was steady again, "the clan's law is yours, so take them."
 
@@ -283,7 +283,11 @@ A hand caught his sleeve.
 
 "Big Brother." Che kept his voice low. "Leave it. Every word you say for me today, they'll make Little Aunt pay for." His grip tightened. "They want you to, so look at Yulong's face."
 
-Yuan looked at Yulong. Yulong was watching him with bright, eager eyes, waiting for Yuan to lose his temper and attack the Clan Master in front of the Xiao Sect. Yuan stood very still, and did not give him the chance.
+Yuan looked at Yulong. Yulong was watching him with bright, eager eyes, waiting for Yuan to lose his temper and attack the Clan Master in front of the Xiao Sect. Yuan stood very still, and did not give him the chance. Instead he smiled at Yulong, warmly, the way one smiles at an old friend.
+
+"Brother Yulong," he said, "your sleeve is coming loose. Be careful. You don't have a hand to pin it up again."
+
+The eagerness went out of Yulong's eyes at once, and his face turned the colour of ash. Somewhere in the younger generation's rows somebody made a strangled sound and turned it into a cough.
 
 Che let go of his sleeve and turned to the steps. "Clan Master, you needn't trouble to pronounce it. I'll walk out on my own feet."
 
@@ -313,7 +317,7 @@ He saw Che understand it: the Villa's elder was coming, and the brother who had 
 
 "Then guard them today," Che said, "while you're still here."
 
-"Today, I will guard them," Yuan said.
+"Today, I will guard them," Yuan said. "And anyone who reaches for them today will lose more than a hand."
 
 Che nodded, turned his back on the high seat, and walked toward the gate with his hands empty and his head up, while a hundred people of the Xiao Clan watched him go and not one of them said his name.
 
@@ -321,7 +325,7 @@ Yuan went back to Lingxi and stood in front of her again, exactly where he had s
 
 On the high seat, Kuangyun stretched out his legs and smiled down at Lingxi's white face.
 
-"Good," he said. "The trash is gone. Now for the thief."
+"Good!" he said. "The trash is gone. Now for the thief."
 
 ## Footer
 ### State
@@ -360,5 +364,5 @@ SPENT: Lingxi's attempt on the Powder (Chapter 07; now Xiao Lie's sworn alibi) �
 - S4 · focal: Xiao Lie · source: Ch.29 (Xiao Lie's aura on Xiao Cheng, "do you mean to rebel", the all-night alibi and the oath on heaven and earth, "I have never told a lie", Yulong's dare on Xiao Ying's name); Ch.30 (the grave words repeated, the silence, the admission, "bastard", Kuangyun's laughter); Ch.36 (the history behind his silence, as he remembers it); AU O058 (the empty sleeve)
 - S5 · focal: Jiang Yuan · source: Ch.30 (the expulsion ordered by Kuangyun and pronounced by Yunhai, "who are my parents", the three kowtows, "I'll always be your grandson", the request to keep his grandfather and aunt safe); Ch.32 (Kuangyun turning back to Lingxi); AU D13, O056, O063
 SPECTATOR TEST: PASS — a bride wakes with warm hands for the first time in four years; the Villa's reply comes through a white-jade sword token in the night: its elder arrives tomorrow; a youth looks at Yuan's wife and Yuan steps between them ("you saw what happened to his hand"); Xiao Ba and Xiao Jiu walk toward a girl and stop a pace short of an empty-handed boy; a box sniffed by two noses that agree with a wrong word; the strongest man in the city knocks the law Elder onto the stairs and swears his daughter went out in black and never did it; a crippled heir with one sleeve asks him to swear on his dead son, and he cannot; three kowtows on the stone; "I leave tomorrow, Che…" "Then guard them today, while you're still here."
-PERSONALITY TEST: PASS — playful ("Your hands are warm, Qing Lian"; laughs out loud at "control yourself"); possessive (steps into Chengzhi's look; "Yesterday a man reached for my wife, and you saw what happened to his hand"); bold and intelligent (stands before Lingxi with empty hands and lets the Sect choose; asks the Elders whether the clan counts blood or backing, knowing none can answer); fixed on his own (Che is his brother "when they were four and fighting over the last fried dough stick"); cruel only held back by love (takes one step toward the Clan Master; stopped by Che, not by fear); honest when it costs ("I leave tomorrow, Che")
+PERSONALITY TEST: PASS — playful ("Your hands are warm, Qing Lian"; laughs out loud at "control yourself"); possessive (steps into Chengzhi's look; "Yesterday a man reached for my wife, and you saw what happened to his hand"); bold and intelligent (stands before Lingxi with empty hands and lets the Sect choose; asks the Elders whether the clan counts blood or backing, knowing none can answer); fixed on his own (Che is his brother "when they were four and fighting over the last fried dough stick"); cruel only held back by love (takes one step toward the Clan Master; stopped by Che, not by fear); honest when it costs ("I leave tomorrow, Che") W-126 pass: to Yulong, smiling ("your sleeve is coming loose… You don't have a hand to pin it up again"); "anyone who reaches for them today will lose more than a hand."
 COST TEST: PASS — the price falls on the unbacked, as the backing decides: because the Sect will not pass through Yuan, the theft goes to the clan's law, where he has no voice and the Clan Master's hatred has a road; Xiao Lie's alibi costs him the one secret he kept for sixteen years and his name for honesty with it; Che loses his clan, his name and his register in one morning and walks out; Lingxi learns Che is not her nephew in front of everyone and is still accused; Yuan has to stand still while his brother is thrown out, and tell him he cannot stay past tomorrow

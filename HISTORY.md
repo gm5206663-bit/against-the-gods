@@ -4,6 +4,24 @@
 
 ---
 
+## 103rd pass · W-126 · 2026-12-04 · Yuan's real personality: Chapters 06–11, with the canon measured
+
+The author: "You can reserch and others All things" (W-126, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: for the rewrite, use research and every source, not only my own files. Canon was my measure: the novel's Ch.31, 32, 37 and 38 (the spans of Chapters 09 and 11) run 15.1, 9.7, 10.6 and 8.4 exclamation marks per 1000 words, with crowd cries ("It's the Profound Floating Technique!!"), the narrator's verdicts ("That's right!") and rhetorical questions. Chapter 09 ran at 0.7 and Chapter 11 at 1.5.
+
+**Read line by line and rewritten:**
+- Chapter 09 (all five scenes): crowd and narrator in canon's register at Chu Yueli's descent; Yuan stings Kuangyun twice ("how many hands your Sect can spare"; "take his dog home with him"); teases Lingxi in the middle of the shock; in Chu Yueli's panel he holds himself back with his eyes on hers, and she reads that it is his choice (OC.md: "when he holds back, it is his choice"); laughs at the broken chair; threatens the Clan Master with a smile; calls the lost month "borrowed… with interest".
+- Chapter 11 (Yuan's scenes and the canon register in Che's and Chu Yueli's lines): cheek with Chu Yueli; greed for what a Sky Profound master's meridians can teach him; "There are twenty-nine more, Senior"; the shut-door habit from O060; the Chapter 09 plan paid when Ling Wugou bows to Xiao Lie first (Yuan grins at the Clan Master) and a parting line to the Clan Master; possessive to Yuanba; bold at the hilltop.
+- Chapter 10 (Yuan's scene): greed at the breakthrough; "Restraint? Senior, she's my wife!"; Yulong's cut tongue called fair.
+- Chapter 08 (all Yuan scenes): he answers Yulong's waiting with a smile and a cruel line instead of silence; "more than a hand".
+- Chapter 07 (Yuan's scenes): the personality was already there; the register was not. The court's cold breath and the narrator's verdict at the hand.
+- Chapter 06: only the hall scene ("Kneel") read in full this pass; register and one inner taunt added.
+
+**Gates and measures:** EXCLAIM no longer warns for Chapters 06–09 and 11.
+
+**Found and fixed before the gates:** one replacement in Chapter 11 joined two sentences ("He walked out of the gate On the street"), fixed; a threat in Chapter 09 that named "his other son", a son the Clan Master is not shown to have, rewritten.
+
+**Owed, and not hidden:** Chapters 03, 04 and 05 in full, and Chapter 06's other seven scenes, have not been read line by line in this rewrite. They come next. Chapters 09 and 11 grew longer (LENGTH WARN).
+
 ## 102nd pass · W-125 · 2026-12-04 · Yuan's real personality: Chapters 12–16 rewritten
 
 The author: "The Yuan rewrite: rewriting Chapters 03–16 with Yuan's real personality is waiting for your approval of the new Yuan / Do" (W-125, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: the new Yuan of Chapters 17–18 is approved; rewrite Chapters 03–16 to match. I began where W-122 found the fault worst, the Villa chapters 12–16, and read every Yuan scene in them line by line.
