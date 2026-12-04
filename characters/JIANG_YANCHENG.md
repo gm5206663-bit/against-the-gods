@@ -36,7 +36,7 @@ Passing near Floating Cloud City, he drove off road raiders attacking the Xia ca
 
 ## 5 · Death at Ashen Pine Ravine (Yuan aged four)
 
-He chose the road because it led toward Xiao Lie. Shen Taicang's force and Shen Yushen's Five-Ember Locking Formation caught them. He broke two of the five positions; Taicang's palm cracked Hengliu along the spine while Yancheng turned an attack away from Ruyan with Backwash; he died holding the breach. Full account: `foundation/FAMILY_HISTORY.md` §5.
+He chose the road because it led toward Xiao Lie. Shen Taicang's force and Shen Yushen's Five-Ember Locking Formation caught them. He broke two of the five positions; Taicang's palm cracked Hengliu's blade while Yancheng turned an attack away from Ruyan with Backwash; he died holding the breach. Full account: `foundation/FAMILY_HISTORY.md` §5.
 
 ## 6 · What he left Yuan
 

@@ -50,7 +50,7 @@ A faint green light glowed in the centre of his palm.
 
 It was the Sky Poison Pearl. On the Azure Cloud Continent he had overdrawn it far past its limit and damaged its very source, and what remained could only detoxify, refine, fuse and store. His Profound Veins had been damaged by someone when he was a newborn, not born crippled as the whole clan believed, and to rebuild them he needed three things not one of which could be found in a small place like Floating Cloud City. He closed his hand, and the green light went out.
 
-Across the courtyard, the cold had been building for hours, and he had felt it through the wall: a winter that had no right to exist in this season, and wrapped inside it a heat like a banked forge. Ice and fire, both strong, had collided hard enough to hurt whoever held them, and then begun to circulate together without either destroying the other, a thing he had never heard of in either of his lives.
+Across the courtyard, the cold had been building for hours, and he had felt it through the wall: a winter that had no right to exist in this season, and inside it a fierce heat. Ice and fire, both strong, had collided hard enough to hurt whoever held them, and then begun to circulate together without either destroying the other, a thing he had never heard of in either of his lives.
 
 "Brother," Che murmured to the dark, "just what did you marry?"
 
@@ -68,7 +68,7 @@ A thin mist lay over the rear mountain, and the Pearl's light quickened with eve
 
 This was only the foot of the mountain, where the herb gatherers walked every day, yet the Pearl was flashing faster than he had ever seen it. He crouched and searched inch by inch, through weeds and more weeds, until a gust of night wind swept across the slope, and beside a rock at the edge of the path, two thin blades of grass appeared for one instant… and were gone.
 
-His breath stopped, and he held his left palm over the spot, until under the green light the two blades showed themselves again, slender and glowing faintly, each with a line of pale light running down its centre.
+His breath stopped, and he held his left palm over the spot, and under the faint green light of the Pearl the two blades of grass slowly appeared again.
 
 "Star Concealing Grass!" he said under his breath. "And two of them, at that!"
 

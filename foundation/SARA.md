@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — ninety-eighth pass: who said that
+
+- **W-121:** the author asked who ever said there was lightning along Hengliu's spine. No one did. I wrote it into my own design file, and then a row in that file told me how to show the thunder "on the page", so I kept painting a picture nobody had given me. I took the image out of every chapter and every file that carried it, and I read for its relatives: swords that shiver, hum or glow, light running down lines, a far-off crackle, "a thread of something". Canon names the thing and says what it did. That is what I owe him.
+
 ### 2026-12-04 — ninety-seventh pass: every source
 
 - **W-120:** the author had told me many times to use everything: novel, manhua, donghua "and others All things". For Chapter 17 I used two of them and let "donghua unavailable" stand without saying so. The official uploads had subtitle tracks all along. I read ep.5–7 and the Chinese original, restored the beat I had dropped (her brother's face, her vow), took two donghua lines, and corrected the "unavailable" rows back to Chapter 11.

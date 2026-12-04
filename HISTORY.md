@@ -4,6 +4,35 @@
 
 ---
 
+## 98th pass · W-121 · 2026-12-04 · Invented images removed: "lightning along its spine" and its whole class
+
+The author, quoting Chapter 17 S2 ("That's why there is lightning along its spine."): "What the hell even this method of writing, lighting along spine?, who even said that', what this is canon style". He said this type of mistake is everywhere (W-121, verbatim in `Sara/AUTHOR_WORDS.md`).
+
+**What I had done wrong:** nobody said it. The author's O052 says only that Hengliu is part of Yuan and carries thunder, the tribulation thunder of his Sword Tribulations. I invented the image myself in `foundation/SWORD_PATH.md`: the Look row ("a faint dark line along the spine seen only in side light"), Chapter 06's row ("it shivers with thunder along its spine"), and an "On the page" row that told me to show the thunder as "light along the dark spine line". TRIBULATIONS, facts.json, STATUS and POWER_MAP then repeated it, and the chapters wrote it as fact. Canon never says "spine" for a sword. It says "sword body" and states the effect plainly ("the armor disintegrated").
+
+**What I fixed (prose):**
+- Ch17 S2: "My father's sword was in my hand every time, and it took part of the thunder each time." Also gone from Ch17: sheaths "ringing" and "rang aloud" (now the Sword Qi in them is restless, or surges); "thin straight lines of lightning moved… without a sound"; Gu Yunting watching "a thread of white light" along the spine (now Qiu Shouyi says plainly that he mended the sword two years ago and fears the repair will break into Yuan); the line that "glowed white" (now Yuan feels the mended place straining); "a thread of something sharp" in his energy (now the refined tribulation thunder is mixed into it); "Hengliu hummed once on the table" (cut, together with its footer, coverage and STATUS entries). Ling Yuefeng's sword now "trembled", and the swords on the mountain "began to tremble" (canon: "the plain undecorated sword trembled").
+- Ch06: Hengliu "shivered"; "a thread of white light ran down the dark line along the sword's spine"; "a faint, sharp crackle, the sound of thunder heard from very far away"; "whose lightning still ran along its spine"; Qingyue's "thunder along its spine". Now: Hengliu trembled on the wall and knocked once against it, and she knows what the sword is to him. Also "a red-gold light woke and began to burn" → "appeared"; "as if he were waiting for the rain to stop" → "as if it were nothing"; "as clearly as if he were reading a map" → "clearly".
+- Ch16: the sheaths "rang together" → the Sword Qi in them stirred. "The line near the spine" → "the mended line on the blade" (Ch12, 14, 15, 16 prose and footers).
+- Ch12: also "the hilt above Yuan's shoulder" → "at Yuan's hip" (his own footer says hip; a repeat of the Hengliu-off-his-hip mistake).
+- Ch05: the Star Concealing Grass "glowing faintly, each with a line of pale light running down its centre" was not canon (canon Ch.10: under the faint green light the two blades slowly appeared again). Ch05 also lost "a heat like a banked forge".
+- Ch04: the entrances giving "one clear sound, like a sword ringing" while Hengliu "hung silent" → the Sword Qi in all fifty-four stirred at once.
+- Ch03: Uncle Hong's blade "hummed faintly" → trembled and turned its point toward Yuan.
+
+**What I fixed (the files that seeded it):** SWORD_PATH (Look, crack, repair, Chapter 06, Thunder, and the "On the page" row, which now forbids invented sensory images and asks for the effect stated plainly); TRIBULATIONS §1, §4.2, §4.4; JIANG_YANCHENG; VILLA; FAMILY_HISTORY; RELATIONSHIPS; POWER_MAP; TALENT; STATUS; facts.json (three rows); SCENE_COVERAGE_014, 017.
+
+**Kept, with the reason:** canon-sourced light and sound (the Sky Poison Pearl's green light, Fire Spirit Grass glowing, the bead's red light, the crimson flame, Jasmine flickering, the dual cultivation glow); the Sword Management Terrace's swords ringing and turning toward him (a plot event, said plainly, that sets up O084); "a chill ran down their spines" (canon English: "they still felt a chill run down their spines"); "thread of Profound Energy" (canon's own phrase).
+
+**Tools:** lint_prose IMAGE (narration and speech; FAIL on a draft) for this class, with a selftest mutation using the exact line. `_common.scenes()` now splits on "* * *": it did not, so Chapter 17's ten scenes read as four and term_check matched S7–S10 against Che's S4 panel.
+
+**Owed from W-120, done now:** the strike name. The web novel's Chinese for Ch.52 (hjwzw 35394,8592623) reads 「死吧……星神煌滅斬！」, the same as the print title, and Chapter 16's "Star God's Brilliant Annihilating Slash" matches it. `W120_CH53-56` has no remaining references. `Sara/study/novel/zh/RAW_CH52-54_CHECK.md` records the Chinese checks.
+
+**Dates:** the date given with the author's messages is 2026-12-01 (Asia/Calcutta); `date -u` reads 2026-12-04. A working note doubted this again; the 97th entry is right and stays.
+
+**Lesson:** L73.
+
+**Gates:** see the commit.
+
 ## 97th pass · W-120 · 2026-12-04 · Every source for Chapter 17, and the donghua paid back for Chapters 11–16
 
 The author: "But i said you to use everything possible manuha donghua and others All things / I said many things check them" (W-120, verbatim in `Sara/AUTHOR_WORDS.md`).

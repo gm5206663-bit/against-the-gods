@@ -110,13 +110,13 @@ Xiao Lie stared at the back of his grandson's head… then at the boy's steady s
 
 Xiao Bo's face went dark red.
 
-Every Elder in the hall could see it. A Spirit Profound Elder had brought his aura down on a boy of sixteen, and the boy was standing in it with his hands in his sleeves as if he were waiting for the rain to stop. The Second Elder ground his teeth and poured out everything he had at once. The heavy chair behind him slid back a full foot across the floor, and the Third Elder, who sat nearest to him, turned white and leaned away.
+Every Elder in the hall could see it. A Spirit Profound Elder had brought his aura down on a boy of sixteen, and the boy stood in it with his hands in his sleeves, as if it were nothing. The Second Elder ground his teeth and poured out everything he had at once. The heavy chair behind him slid back a full foot across the floor, and the Third Elder, who sat nearest to him, turned white and leaned away.
 
 Yuan smiled slightly.
 
 Then, with his weight sunk into the opening stance of the Five Returning Forms, the sword art his father had left him, he took one step forward.
 
-The stone under his foot split with a crack. He took another step, unhurried, and another, and with each one the Second Elder's aura broke against him and parted around him. In the depths of his dark eyes a red-gold light woke and began to burn, and the Elders nearest to him felt a sudden cold run down their spines, and for one instant they felt as if a true dragon had lifted its head and looked at them.
+The stone under his foot split with a crack. He took another step, unhurried, and another, and with each one the Second Elder's aura broke against him and parted around him. A red-gold light appeared in the depths of his dark eyes, and the Elders nearest to him felt a sudden cold run down their spines, and for one instant they felt as if a true dragon had lifted its head and looked at them.
 
 It was Xiao Bo whose breathing had grown ragged.
 
@@ -184,13 +184,11 @@ He walked out of the hall and down the steps into the morning sun, and behind hi
 
 At that same moment, Xia Qingyue stood under the pomegranate tree in the centre of their courtyard with her arms raised and her eyes half closed, letting the Frozen Cloud Arts run slowly through her meridians.
 
-Through the open door behind her, on the chamber wall, Hengliu shivered.
+Through the open door behind her, Hengliu trembled on the chamber wall, and then it knocked once against the wall on its own.
 
-She opened her eyes. A thread of white light ran down the dark line along the sword's spine, and with it came a faint, sharp crackle, the sound of thunder heard from very far away. Then the light ran down the spine again, harder, and the sword knocked once against the wall, all on its own.
+She opened her eyes, and her heart tightened.
 
-Qingyue's heart tightened.
-
-She knew what that sword was to him: it was his father's sword, he kept it beside him even when he slept, and it had been with him through every one of his Sword Tribulations, whose lightning still ran along its spine. If it was shaking like this, then somewhere in the clan his Sword Intent had risen to its full height, and someone had made him angry enough to draw it.
+She knew what that sword was to him. It was his father's sword, he kept it beside him even when he slept, and it was joined to him more closely than any sword she had ever heard of was joined to its owner. If it was shaking like this, then somewhere in the clan his Sword Intent had risen to its full height, and someone had made him angry enough to draw it.
 
 She had taken a single step toward the gate when it opened.
 
@@ -342,7 +340,7 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "If I'd asked him any harder, the whole city would know my realm by morning."
 
-She said nothing more about Xiao Yulong, and she was silent for a moment. "Hengliu shook on the wall, and there was thunder along its spine. That's how I knew."
+She said nothing more about Xiao Yulong, and she was silent for a moment. "Hengliu shook on the wall. That's how I knew."
 
 He looked at her, and his teasing faded a little. "Were you coming to the hall?"
 
@@ -364,7 +362,7 @@ She let him stay there.
 
 She looked at him for a long moment. Then she sat down in front of him, crossed her legs, and laid both her hands in his.
 
-He closed his eyes and sent a single thread of perception into her, as fine as a hair and with no force behind it at all, and he could feel the whole structure of her body, as clearly as if he were reading a map.
+He closed his eyes and sent a single thread of perception into her, as fine as a hair and with no force behind it at all, and he could feel the whole structure of her body clearly.
 
 Twenty-one opened Profound Entrances shone in her, cool and bright, scattered through her body, and around them her meridians ran clear and cold with the Frozen Cloud Arts. Between them lay her other thirty-three Profound Entrances, dark and sealed, the ice of her own art gathered thick around each one. He went slowly from one to the next. The same sense that told him where every man in a hall was standing told him exactly where each sealed Profound Entrance lay in her, and how deep, and how thick the ice was around it, until he could have drawn every one of them from memory.
 
@@ -396,7 +394,7 @@ Outside, the night was still deep, and the hour of the tiger was still far away.
 - Entrances open: 54 (held; all three Sword Souls released once and recalled)
 - Sword Tribulations: 3 (held)
 - Sword Souls: 3 (held; first shown on the page)
-- Hengliu: on the chamber wall; shivered with thunder along its spine while he was pressed (O052)
+- Hengliu: on the chamber wall; trembled and knocked against the wall while he was pressed (O052)
 - Virgin Seed: intact (O022)
 - Qingyue realm: True Profound 10, hidden (S-07); 21 entrances open, 33 mapped, the first touched (O019, day 2)
 - Location: Yuan and Qingyue's chamber in the Fifth Elder's courtyard, the night of the second day

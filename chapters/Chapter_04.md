@@ -381,9 +381,7 @@ The barrier of the fourth level of the True Profound Realm shattered, and all th
 
 A wave of heat burst out from his body, and for an instant the frost nearest the bed turned to beads of water.
 
-*Weng——*
-
-Inside him, all fifty-four of his Profound Entrances resonated at once. In a Sword Heart Body every opened Profound Entrance was also a sheath for Sword Qi, and together the fifty-four of them gave out one clear sound, like a sword ringing, that only he could hear, while on the wall above the table, Hengliu hung silent in its scabbard.
+Inside him, the Sword Qi in all fifty-four of his Profound Entrances stirred at once, for in a Sword Heart Body every opened Profound Entrance was also a sheath for Sword Qi.
 
 *The fourth level of the True Profound Realm!*
 

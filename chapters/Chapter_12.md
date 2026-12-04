@@ -127,7 +127,7 @@ Yuan looked up at his master, and the point of the Sword Soul drifted a little t
 
 Yuan closed his hand, and the Sword Soul vanished. "Yes, Master."
 
-Ling Yuefeng's eyes went to the hilt above Yuan's shoulder. "Is that your father's sword? Qiu Shouyi's work. He still talks about the line he left near the spine when he repaired it."
+Ling Yuefeng's eyes went to the hilt at Yuan's hip. "Is that your father's sword? Qiu Shouyi's work. He still talks about the fine line he had to leave on the blade when he repaired it."
 
 He opened a drawer of the desk and took out two things: a token of white jade the length of a finger, with a sword carved on its face, and a plain silver ring.
 

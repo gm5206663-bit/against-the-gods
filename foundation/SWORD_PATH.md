@@ -37,7 +37,7 @@ Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa, his master
 | Why forged | Yancheng's old sword kept breaking its edge at the end of the Severing; Qiu studied his wrist, forearm and energy and forged Hengliu to hold balance through the return stroke |
 | Paid with | Yancheng's Villa contribution and years of service |
 | Form | one-handed straight double-edged jian; slightly narrow through the middle, broadening toward the last third for a strong thrusting point; simple guard curved slightly toward the blade; dark wood grip in black cord; plain dark lacquered scabbard with one metal fitting at the mouth |
-| Look | muted silver-grey; a faint dark line along the spine seen only in side light; no engravings, no gems |
+| Look | muted silver-grey; a fine line on the blade where Qiu Shouyi mended the crack (WORKING); no engravings, no gems |
 | Inside | refined Profound Iron and compatible high-grade Spirit metal, tuned to the Returning Current art; ores not given invented names |
 | Not | a sacred Villa sword; Dragon Fault; home to a sealed soul or divine legacy |
 
@@ -45,12 +45,12 @@ Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa, his master
 
 | When | What happened |
 |---|---|
-| Ashen Pine Ravine | Taicang's palm: spine crack from the middle toward the guard, chip near the tip, inner pattern ruptured; one piece, unsafe for Return to the Deep |
+| Ashen Pine Ravine | Taicang's palm: a long crack down the blade from the middle toward the guard, chip near the tip, inner pattern ruptured; one piece, unsafe for Return to the Deep |
 | Yuan 4–7 | wrapped and stored; Yuan learns its weight under supervision; edge cared for, crack untouched |
 | Yuan 8 | a local smith stabilises the chip and secures the guard; preservation only |
-| Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays near the spine |
+| Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays on the blade |
 | Yuan 16 | restored to full original performance; closely attuned to Yuan and **directly connected to him**: he releases more power through it than through any other sword, and in his hands it performs above its grade (USER, O049); **part of him**, carrying tribulation thunder (USER, O052, §2a); no consciousness yet |
-| Yuan 16, day 2 | on the chamber wall while Xiao Bo presses Yuan in the hall, it shivers with thunder along its spine; Qingyue feels it and knows (Chapter 06, O052). The body-and-path resonance of §2a, not a mind |
+| Yuan 16, day 2 | on the chamber wall while Xiao Bo presses Yuan in the hall, it trembles on the wall and knocks against it; Qingyue sees it and knows (Chapter 06, O052). The body-and-path resonance of §2a, not a mind |
 | Forward | a gradual inner awakening toward an immature consciousness (USER, O014) |
 
 Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 54 sheaths inside Yuan; any consciousness the sword grows later.
@@ -63,8 +63,8 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 |---|---|
 | Part of him | it answers his body and his path as his own arm does; it is not a tool he picks up. Without consciousness (O014): what joins them is the body and the path, not a mind in the blade |
 | **If it breaks** | **Yuan pays a very heavy price**: the break goes into his Sword Heart Body and his sword path. Never written as a lost weapon he replaces. A scene that puts Hengliu in danger puts Yuan in danger |
-| **Thunder** | Hengliu carries thunder power, and tribulation: the tribulation thunder of his Sword Tribulations. Each tribulation of the Nine-Tribulation body came down on him, and the sword that is part of him took its share and kept it. Six tribulations are still ahead. At each one he endures the thunder, absorbs it and refines it, and the sword takes its share and upgrades with him (the author, W-117, O082). At the fourth, on his step into the Spirit Profound Realm, the line near the spine is fused and Hengliu rises to a low-grade Earth Profound Artifact (WORKING, O083; `TRIBULATIONS.md` §4) |
-| On the page | thunder shows in what the sword does: a crack of sound on the stroke, light along the dark spine line, numbness in what it cuts. Results first, never a lecture (WRITING §10) |
+| **Thunder** | Hengliu carries thunder power, and tribulation: the tribulation thunder of his Sword Tribulations. Each tribulation of the Nine-Tribulation body came down on him, and the sword that is part of him took its share and kept it. Six tribulations are still ahead. At each one he endures the thunder, absorbs it and refines it, and the sword takes its share and upgrades with him (the author, W-117, O082). At the fourth, on his step into the Spirit Profound Realm, the fine line on the blade is gone and Hengliu rises to a low-grade Earth Profound Artifact (WORKING, O083; `TRIBULATIONS.md` §4) |
+| On the page | state what the thunder does in plain words, the way canon states an effect ("the beast's body went numb"); no invented sensory images of the sword itself (no light running along it, no glowing lines, no crackles nobody established). An effect appears only when the author or the plot has set it up (W-121, L73) |
 | A resonance is allowed | Hengliu may ring or shiver with his breakthrough or his tribulation: that is the body and path it is joined to, not consciousness. (The W-38 correction moved Ch.04's ring to the sheaths; under O052 a ring from the sword itself is also allowed, and Ch.04 does not need changing.) |
 | The Villa's thunder | the Villa's own instantaneous finisher, Extreme Lightning, is a thunder sword (Ch.229, 237; `canon/study/HEAVENLY_SWORD_VILLA.md` §3). His sword and his master's art suit each other; what grows from that is open |
 | Grade | still high-grade Spirit on paper (TECHNIQUES rule 6); what it does in his hands is above that (O049) |
@@ -87,7 +87,7 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 | by 16 | the Severing with real Intent against a foe who commits; three Sword Souls | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
 | 16, the wedding and after | Body as the Blade at the gate: two fingers, one sweep, Yulong's wrist (Chapter 07); the three Sword Souls before the Elder council (Chapter 06) | True 4 on the wedding night (Chapter 04); True 5 on night 4 (Chapter 10, O055) |
 | 16, at the Villa (Chapters 12–16) | the turn from Backwash into Divided River corrected (day 7); Ling Jie beaten on day 7 and day 18; the Heaven's Might Sword Art, first layer on day 29, and the winter's task of joining it to the Returning Current; the whole Five Returning Forms with a Sword Soul behind him, held without looking | True 6 on day 33 → **True 10 at the first snow** (O081); the fifty-four sheaths ring for the **fourth Tribulation**, which comes when he steps into the Spirit Profound Realm: the design and everything it upgrades are in `TRIBULATIONS.md` (O082, O083) |
-| 16, the fourth Tribulation (Chapter 17) | nine strokes taken through Hengliu; the Terrace's swords come to him (O084); the first joined stroke: the Heaven's Might Sword Art out, the Returning Current back; Hengliu's line gone, and it hums | **Spirit 1, fourth Tribulation** (O082, O083) |
+| 16, the fourth Tribulation (Chapter 17) | nine strokes taken through Hengliu; the Terrace's swords come to him (O084); the first joined stroke: the Heaven's Might Sword Art out, the Returning Current back; Hengliu's line gone | **Spirit 1, fourth Tribulation** (O082, O083) |
 
 The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.
 

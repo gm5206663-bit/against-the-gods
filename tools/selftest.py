@@ -259,6 +259,7 @@ MUTATIONS = [
     ("figurative draft prose: vague something (W-101)", "lint_prose", sub(CH, "Night came down", "Something moved in her cold eyes. Night came down"), "FIGURE", True),
     ("compressed shorthand in speech (W-104)", "lint_prose", sub(CH, "Night came down", '"We have a fairy\'s word on the Clan Master\'s ear," he said. Night came down'), "SHORTHAND", True),
     ("person called by an emblem (W-104)", "lint_prose", sub(CH, "Night came down", "The second eagle stepped off the stairs. Night came down"), "SHORTHAND", True),
+    ("invented sword image in speech (W-121)", "lint_prose", sub(CH, "Night came down", '"That is why there is lightning along its spine," he said. Night came down'), "IMAGE", True),
     ("term registry missing (W-99)", "term_check", lambda d: (d / "foundation/TERMS.md").unlink(), "REGISTRY", True),
     ("variant name on the page (W-99)", "term_check", sub(CH, "Night came down", "Frost Stride flared. Night came down"), "VARIANT", True),
     ("held term before its chapter (W-99)", "term_check", sub(CH, "Night came down", "The Hidden Ice Vein woke. Night came down"), "HELD", True),

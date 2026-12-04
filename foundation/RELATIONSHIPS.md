@@ -94,7 +94,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Ling Yuefeng:** before the whole Villa the Master names him Jiang Yancheng's son and his personal disciple; incense to the founder, tea, the register, three rules; "I will never lie to you. But there may be things I cannot tell you" / "That is not the same thing. I know the difference"; the first lesson in the Heaven's Might Sword Art, one thread of the Master's energy along the route; "Then I'll take less than a month, Master."
 - **Jiang Yuan – Xuanyuan Yufeng:** she must take his tea before the elders; one mouthful; "Serve your master well" / "I will, Mistress"; she leaves the hall first and does not look back.
 - **Jiang Yuan – Gu Yunting:** "Your father never wore these colours" (Yancheng was never of the Master's line); Yancheng's disciple token, kept twelve years and given back to his son.
-- **Jiang Yuan – Qiu Shouyi:** the smith who forged Hengliu looks at its spine before the elders: "It holds"; every month at the forging hall.
+- **Jiang Yuan – Qiu Shouyi:** the smith who forged Hengliu looks at the mended line on its blade before the elders: "It holds"; every month at the forging hall.
 - **Jiang Yuan – Ling Wugou:** an inner vest of profound silk, "I heard about your shoulder".
 - **Jiang Yuan – Ling Jie:** "The day after tomorrow" / "Tomorrow, if you like"; dawn on day 18.
 - **Jiang Yuan – the Villa's elders:** two look at each other at Yancheng's name; an old elder remembers Yancheng breaking his old sword three times in a year.

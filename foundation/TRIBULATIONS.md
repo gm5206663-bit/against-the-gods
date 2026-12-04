@@ -26,8 +26,8 @@ A tribulation is the biggest single change in his growth at each realm. A chapte
 
 - **When:** at the moment each of the nine mortal realms is first established, from the Elementary Profound Realm to the Sovereign Profound Realm. There are nine in all (O004).
 - **From inside:** the Sword Qi in all fifty-four sheaths rises at once and turns on his own meridians. This is the childhood pain multiplied many times over. On the night of his Third Tribulation at thirteen, "the Sword Qi went wild again, far worse than ever before" (Chapter 03).
-- **The thunder:** every tribulation has carried tribulation thunder. The sword that is part of him took its share each time, and "whose lightning still ran along its spine" (Chapter 06; O052).
-- **How it grows:** the first three (at six, nine and thirteen) came in the small realms. They stayed inside his body and the sword in his hand: a night of pain in his room, and lightning along Hengliu's spine. From the fourth on, the realm is large enough that the tribulation reaches outside him. A tribulation cloud gathers over the place where he stands, and the thunder comes down from the sky to meet the Sword Qi rising inside him. Each later tribulation is heavier than the one before.
+- **The thunder:** every tribulation has carried tribulation thunder. The sword that is part of him took its share each time (O052). How that shows is stated plainly when a scene needs it; no invented image (W-121).
+- **How it grows:** the first three (at six, nine and thirteen) came in the small realms. They stayed inside his body and the sword in his hand: a night of pain in his room, and part of the thunder taken into Hengliu each time (O052). From the fourth on, the realm is large enough that the tribulation reaches outside him. A tribulation cloud gathers over the place where he stands, and the thunder comes down from the sky to meet the Sword Qi rising inside him. Each later tribulation is heavier than the one before.
 - **Help:** someone else can ease the inner storm. Qingyue's cold did this at thirteen (O040). But help takes away part of what he would absorb. From the fourth on he wants all of it, so he refuses help.
 - **The danger is real.** A tribulation can tear his meridians and burn his body. If Hengliu broke under it, the break would go into him (O052). The Talent and his foundations carry him through, but the cost is always paid on the page.
 
@@ -79,7 +79,7 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 - Burns along both arms and across his chest.
 - Meridians torn and rebuilt.
 - Hengliu white-hot in his hand, and his palm burned on the grip.
-- The line near Hengliu's spine glows through the fifth to the ninth strokes, and for those strokes he does not know whether it will open (O052).
+- From the fifth to the ninth strokes he feels the place Qiu Shouyi mended in Hengliu straining under the thunder, and he does not know whether it will hold (O052).
 - A day and a night of refining, three days of sleep, the fever and the hunger.
 - The whole Villa has seen a thing no one in Blue Wind has a name for (§6).
 
@@ -100,7 +100,7 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 | **Inherited arts** | Returning Current minor; Five Returning Forms minor to great; Heaven's Might first layer | the Returning Current has carried thunder round nine times and is deeper for it; the Five Returning Forms are faster and heavier in the tempered body; the Heaven's Might first layer is firmer, and the second layer is closer |
 | **Natural talents** (NATURAL_TALENTS §2) | Tier 1 | each one rises with the Talent: **Metal**: the edge holds harder; **Space**: his sense of position reaches from a room to a whole arena; **weapon resonance**: Hengliu answers sooner, and every sword on the mountain answered him (§4.2a); **Fire**: as the bloodline; **comprehension**: Tier 2 copying; **Innate Sword Heart**: firmer under pressure |
 | **Created natural talents** | paired circulation; treating Profound Veins (stage 1) | new: **thunder**, made by the Talent from four tribulations' thunder taken in and refined (stage 2 · Skill). The others keep growing with use |
-| **Hengliu** | high-grade Spirit Profound Artifact; a fine line near the spine; no consciousness (O014) | **upgraded.** The thunder fuses the line near the spine and reforges the inner pattern, and the grade rises to a **low-grade Earth Profound Artifact**. Qiu Shouyi confirms it in Chapter 18. In canon an Earth Profound Artifact is rare in Blue Wind, a branch sect's greatest treasure (Ch.109, 117). Thunder now shows along the dark spine line when Yuan wills it. It **begins to stir** (Tier 2, TALENT §4.3): it hums with his Intent before he draws it. It is still not a mind (O014) |
+| **Hengliu** | high-grade Spirit Profound Artifact; a fine mended line on the blade; no consciousness (O014) | **upgraded.** The thunder closes the mended line on the blade and reforges the inner pattern, and the grade rises to a **low-grade Earth Profound Artifact**. Qiu Shouyi confirms it in Chapter 18. In canon an Earth Profound Artifact is rare in Blue Wind, a branch sect's greatest treasure (Ch.109, 117). When Yuan wills it, the sword's cuts carry the tribulation thunder (what that does is stated plainly by its effect). It **begins to stir** (Tier 2, TALENT §4.3): it answers his Intent more quickly. It is still not a mind (O014) |
 | **Soul** | steady | **steadier**; the Talent's firmness rises |
 | **Resistances** | fire (broad); his own Sword Qi | **thunder (new, broad); fire deeper**; his own Sword Qi can no longer cut him |
 

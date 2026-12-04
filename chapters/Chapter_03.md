@@ -73,7 +73,7 @@ It was a zhengtu, one of the humped, horned beasts of the ore haulers, famous fo
 
 "Aaah!"
 
-The crowd screamed and scattered in every direction. Uncle Hong's saber came half out of its sheath… and the blade hummed faintly, turning toward Yuan instead of toward the beast. Blades had always done that near him whenever his blood stirred.
+The crowd screamed and scattered in every direction. Uncle Hong's saber came half out of its sheath… and the blade trembled and turned its point toward Yuan instead of toward the beast. Blades had always done that near him whenever his blood stirred.
 
 Yuan turned the white horse directly across the beast's path.
 

@@ -119,9 +119,11 @@ class Chapter:
         return self.status == "skeleton"
 
     def scenes(self):
-        """Split prose into scenes on '---' lines or '## ' headings."""
-        parts = re.split(r"(?m)^\s*(?:---\s*|## [^\n]*)$", self.prose)
-        heads = re.findall(r"(?m)^\s*(?:---\s*|## ([^\n]*))$", self.prose)
+        """Split prose into scenes on '---' lines, '* * *' breaks or '## ' headings.
+        W-121: '* * *' was not a break, so Chapter 17's ten scenes read as four and the
+        term check matched S7-S10 against S4's panel."""
+        parts = re.split(r"(?m)^\s*(?:---\s*|\* \* \*\s*|## [^\n]*)$", self.prose)
+        heads = re.findall(r"(?m)^\s*(?:---\s*|\* \* \*\s*|## ([^\n]*))$", self.prose)
         out = []
         for i, part in enumerate(parts):
             if part.strip():

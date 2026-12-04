@@ -52,6 +52,11 @@ Profound terms 1.6–9.5 per 1000 words)
                and listed image metaphors, in narration — FAIL on a draft, WARN on an accepted
                chapter. Canon Ch.4–36 on disk: 0 hits. W-100: the line-by-line read found these
                inside long sentences, where CLARITY's length count cannot see them.
+  IMAGE        invented sensory images of a sword or a body that nobody established
+               ("lightning along its spine", a sword that shivers, hums or glows, light
+               running down a line, "a faint, sharp crackle", sheaths that ring, "a thread
+               of something"), in narration AND speech — FAIL on a draft, WARN on an
+               accepted chapter. W-121: "lighting along spine?, who even said that".
   SHORTHAND    compressed, metonymic shorthand that stands for a person, an event or a
                fact instead of saying it ("a fairy's word on the Clan Master's ear", "the
                eagles" for Xiao Ba and Xiao Jiu, "the porridge debt is yours to collect",
@@ -156,6 +161,31 @@ SHORTHAND = [
     ("place for people", re.compile(r"(?<!\bon )(?<!\bat )\bthe (?:balcony|table|stable|gate) (?:shrieked|laughed|gasped|went quiet)\b|\bthe city's heads\b", re.I)),
     ("abstract exchange", re.compile(r"\bcirculations answer each other\b|\bwhose silver\b|\bwas not my bowl\b|\bit wasn't my bowl\b", re.I)),
 ]
+
+
+# IMAGE (W-121): invented sensory images of a weapon or a body that nobody established ("lightning along
+# its spine", a sword that shivers or glows, light running down a line, a faint crackle of far thunder,
+# sheaths that ring, "a thread of something"). Canon names the thing and states its effect. Narration AND speech.
+IMAGE = [
+    ("image on a sword", re.compile(r"\b(?:light|lightning|thunder)\s+(?:still\s+)?(?:ran|runs|running|moved|moving|showed|shows)\s+(?:down|along)\b", re.I)),
+    ("image on a sword", re.compile(r"\balong (?:its|the sword's|the|Hengliu's|the blade's) (?:dark )?spine\b|\bspine line\b|\bnear (?:the|its) spine\b", re.I)),
+    ("image on a sword", re.compile(r"\b(?:Hengliu|the sword|the blade|sheaths?)\s+(?:shivered|shivers|glowed|glows|hummed|hums|sang|sings)\b", re.I)),
+    ("image on a sword", re.compile(r"\bsheaths\s+(?:had\s+)?(?:\w+\s+)?(?:rang|ringing|ring)\b", re.I)),
+    ("vague image", re.compile(r"\bthread of (?:white |pale )?light\b|\bthread of something\b|\bfaint, sharp crackle\b|\bthunder heard from (?:very )?far away\b", re.I)),
+]
+
+
+def image_hits(prose):
+    """W-121: invented imagery nobody established, in narration and in speech."""
+    hits = []
+    for para in prose.split("\n"):
+        para = para.strip()
+        if not para or para.startswith(("#", "|", ">", "<!--")):
+            continue
+        for kind, rx in IMAGE:
+            for m in rx.finditer(para):
+                hits.append((kind, para[max(0, m.start() - 30):m.end() + 30].strip()))
+    return hits
 
 
 def shorthand_hits(prose):
@@ -311,6 +341,13 @@ def run():
             eg = "; ".join(f"{k}: '{t}'" for k, t in sh[:6])
             msg = (f"{tag} SHORTHAND: {len(sh)} compressed line(s) (canon: 0) — say plainly what happened and who did it "
                    f"(W-104, WRITING §8.2), e.g. {eg}")
+            rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # IMAGE (W-121): invented images of a sword or body that no one established
+        im = image_hits(p)
+        if im:
+            eg = "; ".join(f"{k}: '{t}'" for k, t in im[:6])
+            msg = (f"{tag} IMAGE: {len(im)} invented image(s) (canon: 0) — state plainly what happened and what it did, "
+                   f"the way canon states an effect; no image nobody established (W-121, L73), e.g. {eg}")
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
         har = len(HARMONY.findall(p)) * 1000 / nw
         if har > style.get("harmony_per_1000", 3.0):
