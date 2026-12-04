@@ -4,6 +4,51 @@
 
 ---
 
+## 104th pass · W-127 · 2026-12-04 · Serious research first, then ten fixes from what it found
+
+The author: "I think you need serious research" (W-127, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: W-126's pass was shallow (counting exclamation marks and editing lines), so research first, across every source, then rewrite only from what it finds. The full note is private: `Sara/provenance/RESEARCH_W127.md`.
+
+**Research done:**
+- **Novel:** canon Ch.5, 6 and 8 read in full; the Villa passages of Ch.161–162, 200–204 and 230 checked against VILLA.md and Chapter 13 (consistent).
+- **Donghua:** EP20 and EP25 subtitles.
+- **Manhua:** ch.4, 5 and 6, all 40 pages.
+- **The author's Drive archive:** files 38, 39 and 40 (ATG) and the prose reassessment he wrote for another project. Five files turned out to belong to that other project and were only identified.
+- **Web:** one search on Yun Che's character (reviews, not canon).
+
+**What it found:**
+- **The brothers must not share a mode.** Canon's Che is the mask: a harmless public smile, then "You guys will… be sorry" in private. Our Yuan's feelings go straight onto the page. Yet in Chapters 03, 04, 06 and 08 his hostility was dressed five times as a friendly smile ("as if greeting an old friend"), which is Che's mode, repeated without change.
+- **The author's own diagnosis** of polished balanced closing lines, and of a narrator who explains a correction, found three more lines.
+- **Chapter 08:** Che asks him to say nothing because every word will be charged to Lingxi, and Yuan taunted Yulong anyway.
+- **Chapter 10:** "too cheap for him" repeated Che's "too generous with his enemies" in the same chapter.
+
+**Fixed (ten):**
+- **Chapter 03:**
+  - he calls out the sour man to his face;
+  - he claims her to her father ("she chose me herself, and from today she is mine");
+  - "Then watch over him, gently, and don't press him for answers yet."
+- **Chapter 04:**
+  - his eyes show it at Xiao Yang;
+  - the grudge is narrated as his nature ("Yuan had never been a forgiving person"), not as "not because it was righteous".
+- **Chapter 05:** the weather simile cut.
+- **Chapter 06:**
+  - no smile for Xiao Bo;
+  - Che's infirmary voice is the meek mask, no longer Yuan's tag.
+- **Chapter 08:** he obeys Che and says nothing, but his eyes go to the empty sleeve and only then does he smile.
+- **Chapter 10:** "I wanted to make him pay for that porridge myself… but Che was the one who drank it, so he had the first right."
+
+**Added:** the manhua's translator notes that canon's couple never drink the cross-cup wedding wine. Ours chose each other, so in Chapter 03 they drink it (B10; B-04).
+
+**Kept, because the research supports them as they are:**
+- the Chapter 03 hall retort and the cracked cup;
+- the Chapter 04 table burns;
+- the Chapter 05 stable and the crushed foot;
+- the Chapter 06 Kneel scene;
+- Chapter 04's Five Steps, which is non-explicit as the author's file 39 sets it at sixteen.
+
+The research did not support rewriting whole scenes that already work, so the earlier plan to rewrite Chapters 03–05 "in full" is withdrawn.
+
+**Gates:** run_all 0 FAIL / 24 WARN.
+
 ## 103rd pass · W-126 · 2026-12-04 · Yuan's real personality: Chapters 06–11, with the canon measured
 
 The author: "You can reserch and others All things" (W-126, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: for the rewrite, use research and every source, not only my own files. Canon was my measure: the novel's Ch.31, 32, 37 and 38 (the spans of Chapters 09 and 11) run 15.1, 9.7, 10.6 and 8.4 exclamation marks per 1000 words, with crowd cries ("It's the Profound Floating Technique!!"), the narrator's verdicts ("That's right!") and rhetorical questions. Chapter 09 ran at 0.7 and Chapter 11 at 1.5.

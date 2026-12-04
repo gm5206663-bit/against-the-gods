@@ -37,7 +37,7 @@ Yuan rode at the head of the procession on a white horse, and every word reached
 
 "The heavens? He's at the third level of the True Profound Realm at sixteen! What have *you* ever handed to anyone?"
 
-The people around them burst into laughter. Yuan's eyes swept over the crowd and quickly found the sour voice, a thin man in a merchant's cap, and he gave him a bright smile and a friendly wave, as if greeting an old friend. The man's face turned red, and he hurriedly ducked behind his neighbour.
+The people around them burst into laughter. Yuan's eyes swept over the crowd and quickly found the sour voice, a thin man in a merchant's cap, and he looked straight at him and called out over the drums: "Uncle, if the heavens owe you something, go and take it yourself! Don't stand in the street waiting for them to hand it over!" The man's face turned red, and he hurriedly ducked behind his neighbour.
 
 It was true that the heavens had given him a great deal… but they had taken his parents first. Long ago Yuan had decided that whatever else he wanted in this life, he would take with his own hands.
 
@@ -147,9 +147,9 @@ Yuan straightened up. "Father-in-law."
 
 Yuan thought of the voice behind the lattice window this morning. She had said yes at twelve, and yes again last spring.
 
-"Father-in-law," he said, "if anyone thinks she married beneath her, I will prove them wrong. And if anyone thinks she married only to obey you, she will prove that wrong herself."
+"Father-in-law," he said, "she chose me herself, and from today she is mine. Anyone in this city who wags his tongue at her will answer to me, and I won't wait for her to ask." He grinned. "Though she'll probably freeze him before I get there."
 
-Xia Hongyi stared at him for a moment, then broke into a wide grin. "She will, too. Heaven help them!"
+Xia Hongyi stared at him for a moment, then broke into a wide grin. "Hah! She would, too!"
 
 Then his eyes moved past Yuan's shoulder and stayed there.
 
@@ -347,6 +347,14 @@ Her eyes were clear and deep. Beneath the red lamps her skin was as white as fre
 
 This girl was his wife.
 
+On the table below Hengliu the Xia maids had left a small jar of wine and two cups tied together with a red thread, for the wedding cup that a bride and groom drink with their arms linked.
+
+He filled both cups, sat down beside her on the edge of the bed and held one out to her. "Qing Lian. The wedding cup."
+
+She took it without a word. Their arms crossed, the red thread pulled tight between the two cups, and they drank at the same moment, so close that he could feel the cold of her sleeve against his wrist.
+
+"Half this clan is waiting to hear that you won't let me near you tonight," he said, and set the empty cup down on the table. "They can wait for the rest of their lives."
+
 "The first beauty of Floating Cloud City," he murmured. "Those words are far too small for you."
 
 "And you are exactly as sweet-tongued as the city says." She rose from the bed. "That has always been your problem."
@@ -375,7 +383,7 @@ For a moment neither of them moved.
 
 "This morning he woke up from something that should have killed him," Yuan said, frowning, "and on the road he read a groom's liver from his eyes."
 
-"Then watch him," said Xia Qingyue. "Gently."
+"Then watch over him," said Xia Qingyue, "gently, and don't press him for answers yet."
 
 She studied his face a while longer.
 
@@ -413,11 +421,12 @@ The red candles burned on. In his own room, with Hengliu on the wall, his wife k
 - B2 O038/O029 -> the donghua's zhengtu on the road meets the dragon line: it stops, bows and backs away; Yuan aims his practised dragon presence at the beast; a crowded street feels the edge of it, and he lets it (W-44)
 - B3 B-10 -> Xiao Che reads the groom's liver from his eyes; Yuan, Xia Hongyi and Qingyue each notice the change in him, and Qingyue tells Yuan to watch him gently
 - B4 D04 -> Yuanba's "brother-in-law" was always Yuan's; his hug (the donghua's lift of man and horse) lands on the groom, and his anger lands on whoever put Che on the mule; the brothers' "after the wedding" heard from both
-- B5 O034 -> Xia Hongyi's speech is to Yancheng's son; Yuan's vow gives Qingyue's choice its own voice ("she will prove that wrong herself"); canon's "sleeping dragon" vow is dead with the cripple-groom
+- B5 O034 -> Xia Hongyi's speech is to Yancheng's son; Yuan's vow names Qingyue's choice and his claim ("she chose me herself, and from today she is mine"); canon's "sleeping dragon" vow is dead with the cripple-groom
 - B6 O040 -> the cold hand is a greeting with a history: her cold hands eased his Sword Qi at seven; Frozen Cloud ice at his Third Tribulation; today his dragon blood attacks her cold, hers strikes back, and he forces his own blood down without letting go (W-44)
 - B7 O036/B-12 -> Situ Xuan in the governor's party: a question for an insult, aimed at the bride; the Lantern Festival refusal named from Yuan's side
 - B8 B-16/D04 -> Yuan answers Xiao Bo's mule barb with a joke that turns the laugh onto the stable story, then gives the second answer in front of the hall (Xiao Yang at nineteen against True Profound at thirteen); Xiao Bo's cup cracks; her cold through the sash backs him instead of stopping him; Xiao Lie does not ask for an apology; the Second Elder's branch becomes his open enemy (W-44); the Elders' barbs cannot call the groom trash: they hit Xiao Lie through Yuan's outside name, the Villa that will take him, and Xiao Che's mule; the Third Elder's brag becomes "Not the True Profound Realm, of course. But he is a Xiao"
 - B9 O022/O017 -> the two-finger touch reads Yuan, not a crippled vein: he is at the edge of True 4 since dawn; the night's breakthrough is set up (Chapter 04)
+- B10 O034 -> the cross-cup wedding wine that canon's cold bride never drinks (manhua ch.5, translator's note) is drunk: Yuan pours it, she takes it without a word, and his answer to the clan's wait is "They can wait for the rest of their lives"
 ### Wires
 SPENT: the two grooms with the breath (road) · ALIVE: the Second Elder's branch as Yuan's open enemy; Young Master Yuwen shamed on the canal bank; Situ Xuan answered to her face (W-45); the poison and who carried it (S-08); the mule and the stable lie; Xiao Yang's eyes on Che in the hall; Xiao Che's changed manner and his medicine (S-06; Yuan now watching "gently"); Qingyue's true realm (S-07: Yuan no longer wants to keep their arrangement); the fourth level opening; the month Chu Yueli gave her; Situ Xuan's resentment; Xiao Bo's barb and Xiao Lie's white knuckles; the dragon presence used once in public · RESTED: Hengliu's growth; the Villa; the Shen faction
 ### Panels
@@ -428,5 +437,5 @@ SPENT: the two grooms with the breath (road) · ALIVE: the Second Elder's branch
 - S5 · focal: Jiang Yuan · source: Ch.5-6; AU O036, O039
 - S6 · focal: Jiang Yuan · source: Ch.6; AU O040, O017
 SPECTATOR TEST: PASS — Yuan clears a road with his blood and lets the city feel it, answers his father-in-law with his bride's freedom, forces his own blood down rather than let go of her hand, shames the Second Elder in front of the clan with his wife backing him, and lets her loosen the bottleneck he held down all day
-PERSONALITY TEST: PASS — playful (waves at the sour voice; "a groom, not a flying horse"; teases Qingyue about her hidden strength); bold (calls out Young Master Yuwen on the bank; answers Situ Xuan; shames the Second Elder); intelligent (reads her cold as far above Elementary 10); free-spirited (enjoys the city's fear); desire, not labels ("whatever else he wanted, he would take himself"; "Get used to it"; "With my wife")
+PERSONALITY TEST: PASS — playful (waves at the sour voice; "a groom, not a flying horse"; teases Qingyue about her hidden strength); bold (calls out Young Master Yuwen on the bank; answers Situ Xuan; shames the Second Elder); intelligent (reads her cold as far above Elementary 10); free-spirited (enjoys the city's fear); desire, not labels ("whatever else he wanted, he would take himself"; "Get used to it"; "With my wife") W-127 pass: says it to the sour man's face ("if the heavens owe you something, go and take it yourself!"); claims her to her father ("she chose me herself, and from today she is mine"); pours the wedding cup ("They can wait for the rest of their lives").
 COST TEST: PASS — the sedan clash nearly hurts one of them; the hall answer makes the Second Elder's branch an open enemy and is not smoothed over; Xiao Lie's humiliation by the Third Elder stands unanswered

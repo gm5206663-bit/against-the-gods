@@ -170,9 +170,9 @@ The armrest under Xiao Lie's hand snapped off, and his aura went up, blazing.
 
 "He won't need to," Yuan said.
 
-He brushed a fleck of stone dust from his sleeve and smiled at Xiao Bo, cheerfully, the way he might have smiled at a friend across a wine table.
+He brushed a fleck of stone dust from his sleeve and looked straight at Xiao Bo, and this time he did not bother to smile.
 
-"Second Elder, you're worried about who will feed Xiao Che after Grandfather's hundred years. That's very kind of you, so let me put your heart at ease. It'll be me." His smile turned slightly colder. "And by then I won't need to walk three steps to reach your throat."
+"Second Elder, you're worried about who will feed Xiao Che after Grandfather's hundred years. That's very kind of you, so let me put your heart at ease. It'll be me." His voice turned colder. "And by then I won't need to walk three steps to reach your throat."
 
 He bowed once more to the Clan Master and to the tablets.
 
@@ -280,7 +280,7 @@ In the bed beside him, with his left foot bound between two splints, lay Xiao Ya
 
 Che set the mortar down. Then he reached over and laid two fingers on Yang's shin, just above the splint, quite gently, and Yang's whole body went rigid and the sweat sprang out on his forehead.
 
-"My brother broke this very cleanly. He's always neat." Che's voice stayed light and pleasant. "If someone pressed here, just a little, the ends would slip apart, and you'd never stand on this foot again. But I'm not my brother… I've never been neat."
+"My brother broke this very cleanly. He's always neat." Che's voice stayed soft and meek, the voice the whole clan knew. "If someone pressed here, just a little, the ends would slip apart, and you'd never stand on this foot again. But I'm not my brother… I've never been neat."
 
 "You… you wouldn't dare…"
 
@@ -422,5 +422,5 @@ SPENT: Xiao Bo will shout in the hall (Chapter 05) · ALIVE: the whole council s
 - S7 · focal: Xiao Che · source: Ch.17 (the infirmary, Xiao Gu's "who would be so bold", Yulong's lie, Che there, "what, what… what happened?"); AU S-08 (the porridge chain, Yang's "kitchens", Chapter 05), W-78 (Che where he naturally is)
 - S8 · focal: Jiang Yuan · source: AU O019, MARRIAGE §4 (day 2); donghua ep.2 18:10–21:30 for the canon hour-of-the-tiger cold (W-05)
 SPECTATOR TEST: PASS — Yuan walks uninvited into the Elders' hall, tells the council why he broke a clan son's foot, stands in a Spirit Profound Elder's full aura without bending while the Elders go pale, walks three unhurried steps through it and puts three swords of light at the Elder's throat, brow and heart; the Clan Master rules for him; Qingyue throws the Clan Master's son over a wall; in the infirmary Xiao Che presses two fingers to Xiao Yang's broken shin and reads his poisoner in the boy's eyes as Yulong walks in; that night Yuan maps his wife's thirty-three closed entrances and begins opening the first
-PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Qing Lian, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson") W-126 pass: canon register in the hall ("That's all? Second Elder, is that really all you have?"; the narrator's verdict on three Sword Souls at sixteen).
+PERSONALITY TEST: PASS — playful ("I'm right here, Second Elder, so there's no need to shout"; "Qing Lian, remind me never to talk too much"); intelligent (states the window and the croton before the council because he knows what Yunhai fears; refuses Xiao Lie's rescue because the clan should see he needs none); bold and possessive ("You're neither"; his hand on her cheek); philosophy ("Don't let an old dog like Xiao Bo tell you what's impossible"; "my knees don't bend for anyone's aura"); cruelty in his voice ("Your grandson is alive because I chose it"; "by then I won't need to walk three steps to reach your throat"; "unlike your grandson") W-126 pass: canon register in the hall ("That's all? Second Elder, is that really all you have?"; the narrator's verdict on three Sword Souls at sixteen). W-127 pass: no smile for Xiao Bo; Che keeps the meek voice as his mask, so the brothers no longer share a tag.
 COST TEST: PASS — the price falls outward and on his secrets: the whole council has seen the three Sword Souls, so his strength and the Villa behind him are now known, feared and on their way to the city and the Xiao Sect's ears; Xiao Bo is cut and shamed before every Elder, and his branch's hatred doubles; Xiao Lie's armrest breaks; Yulong loses two teeth and gains a deeper grudge; Qingyue nearly shows her realm and her hand shakes afterward; Yuan spends the night of his breakthrough on her thirty-three instead of settling his own fourth level

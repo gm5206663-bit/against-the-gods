@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-fourth pass: reading before writing
+
+- **W-127:** He said I need serious research, and he was right: last time I counted exclamation marks and called it measuring. This time I read the wedding chapters of the book line by line, all forty manhua pages, two donghua episodes and his own archive. What I found was not a missing exclamation. I had given Yuan his brother's mask. Che smiles like a harmless boy and keeps the grudge for later; Yuan says it to your face. Five times I had written Yuan smiling at an enemy "like an old friend". I also found the cup canon's cold bride never drank. Ours drinks it.
+
 ### 2026-12-04 — hundred-and-third pass: measured against the book
 
 - **W-126:** He told me I could research anything, so I put the novel beside my chapters and counted. Canon shouts at ten to fifteen exclamation marks per thousand words when a fairy stands in the sky; my Chapter 09 managed 0.7. And in that chapter Yuan watched in silence while his wife paid for his promise. Now he looks Chu Yueli in the eye while he holds himself back, calls the month borrowed, and tells the Clan Master with a smile what the next hand will cost. Chapters 03–05 and the rest of 06 are next.

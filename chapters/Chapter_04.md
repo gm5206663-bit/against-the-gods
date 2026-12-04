@@ -167,7 +167,7 @@ A thread of Scarlet Flame Profound Energy left Yuan's fingertips and entered the
 
 The wine began to steam, then to bubble, and the skin of Xiao Yang's fingertips pressed against the porcelain turned red, then white, and when he tried to pull away, Yuan's fingers held the cup where it was.
 
-"Your hand's shaking, Brother Yang," Yuan said, so quietly that only the two of them heard it, and smiled at him like his oldest friend. "Is it the wine, or the mule? Every horse in the stables sick on one morning, and only you knew where to find a mule, so you must be a very lucky man." His fingers did not move. "Let's see how long your luck lasts."
+"Your hand's shaking, Brother Yang," Yuan said, so quietly that only the two of them heard it, and he did not trouble to hide what was in his eyes. "Is it the wine, or the mule? Every horse in the stables sick on one morning, and only you knew where to find a mule, so you must be a very lucky man." His fingers did not move. "Let's see how long your luck lasts."
 
 He let go, and Xiao Yang tipped the boiling wine down his throat to hide it and scalded his mouth until his eyes watered, while blisters rose on three of his fingertips.
 
@@ -217,7 +217,9 @@ Once, whoever offended the Fifth Elder paid tenfold; then his son died, his gran
 
 The voice came from beside him, low and clear, where Che stood at his elbow, steady now, also watching Grandfather go up the steps. His fists were clenched so hard the knuckles had gone white, and the corner of his mouth was lifted in a cold smile that Yuan had never seen on his face.
 
-"They will," Yuan said. He did not say it because it was righteous, but because they had done this to his grandfather, and he wanted them to pay.
+"They will," Yuan said.
+
+He had not forgotten a single face at those tables tonight, nor a single word that had been said about his grandfather behind his back. Yuan had never been a forgiving person, and he did not intend to forget any of them.
 
 Che turned his head, and for a moment the brothers looked at each other without either of them pretending to be drunk or joking, before Che put on his usual face again: flushed, mild and tired.
 
@@ -470,5 +472,5 @@ SPENT: the night's door (True 4) · ALIVE: the footprints and the wet print past
 - S5 · focal: Jiang Yuan · source: Ch.8 (the candles); Ch.9 (the footsteps); AU O017 (archive 39 §4: the paired circulation)
 - S6 · focal: Jiang Yuan · source: AU O017
 SPECTATOR TEST: PASS — Yuan learns his wife is seven levels above him and laughs for joy, promises to wait and says plainly what it costs him, burns a man for a joke about her, threatens Xiao Yang over a boiling cup, takes his brother's vow as his own, bleeds through the first circulation rather than stop, and breaks through at dawn to find the footprints in her frost
-PERSONALITY TEST: PASS — intelligent (guesses Frozen Cloud Immortal Palace and that her realm is high True Profound before she says it); "impossible only means nobody has done it yet" (the circulation is his idea, against every book and her master); stronger than yesterday ("Mine changes tonight"; thinking of the fifth level before the laugh ends; "And again tonight"… "Then they will adapt faster"); strong-willed (he decides not to break the circulation and not to let the blood decide; he holds at the intruder by choice); playful cruelty (Xiao Yang's "lucky man", the cousin's "say it again, louder"); desire, not labels ("not because it was righteous"); playful with her ("this law of yours can't be kept"; "complain about it every single night"; "Thank you, Qing Lian")
+PERSONALITY TEST: PASS — intelligent (guesses Frozen Cloud Immortal Palace and that her realm is high True Profound before she says it); "impossible only means nobody has done it yet" (the circulation is his idea, against every book and her master); stronger than yesterday ("Mine changes tonight"; thinking of the fifth level before the laugh ends; "And again tonight"… "Then they will adapt faster"); strong-willed (he decides not to break the circulation and not to let the blood decide; he holds at the intruder by choice); playful cruelty (Xiao Yang's "lucky man", the cousin's "say it again, louder"); desire, not labels (the grudge as his nature: "Yuan had never been a forgiving person"); playful with her ("this law of yours can't be kept"; "complain about it every single night"; "Thank you, Qing Lian") W-127 pass: no friendly mask at Xiao Yang; the hostility shows in his eyes.
 COST TEST: PASS — the first circulation wounds both of them; two new grudges (the burned cousin, Xiao Yang's fingers) join the Second Elder's; the watcher is not caught; Chu Yueli is only "nearly" wrong
