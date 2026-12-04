@@ -122,7 +122,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 |---|---|---|---|
 | Realm | True Profound 5 (night 4); at the Villa True 6 on day 33 and True 10 at the first snow (Chapter 16) | USER; the Villa path WORKING | O017, O055, O081 |
 | Entrances | all 54 permanently open (sword-sheaths stable) | USER | O009 |
-| Sword Tribulations | 3 passed (Elementary, Nascent, True) | USER (rule; timing approved) | O004, O024 |
+| Sword Tribulations | 4 passed (Elementary, Nascent, True; Spirit in Chapter 17, O083) | USER (rule; timing approved) | O004, O024, O082 |
 | Sword Intent / Mind | Intent strong, not perfected; Mind stable, developing | USER (approved) | O024 |
 | Myriad Swords | first incomplete manifestation — 3 Sword Souls | USER (approved) | O024 |
 | Hengliu Sword | restored high-grade Spirit Profound Artifact; part of him, joined to his body and sword path; carries tribulation thunder; a break costs him heavily; no consciousness yet; upgrades at every Sword Tribulation (USER, W-117), to low-grade Earth Profound at the fourth (WORKING, O083) | USER | O014, O016, O052, O082 |

@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -59,6 +59,15 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - Chapter 07 re-checked against every card (L52, `tools/ensemble_brief.py`): Lingxi's theft scene made fierce rather than tearful (XIAO_LINGXI voice); Lingxi's scolding at breakfast added; Qingyue signals her master herself before Yuan asks (XIA_QINGYUE wants/fears); Che speaks once to Qingyue on the way to the gate (B-11); Xiao Gu named at the stump (Chapter 06 wire paid); Xia Hongyi placed (absent since the wedding; day 3, the bride's return to the Xia house, W-85); Yuan's Space affinity (O033) shown in the cut and in knowing where the palm behind him was.
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
+
+## Holds and payments — Chapter 17 (draft, 2026-12-04)
+
+- **Paid:** the fourth Sword Tribulation (Chapter 16 wire; O082–O084); "by her next letter he would be standing in the Spirit Profound Realm beside her"; the Master's winter task, done once; canon Ch.53–54: the blood, the faint, the girl's last words, the tears, the bead swallowed, the crimson flame.
+- **New:** O082 (USER, W-117/W-118), O083, O084 (WORKING, OPEN-18, approved W-119); B-46; S-16.
+- **Kept as canon:** the three warnings; "I don't want to die… mother and brother"; "this princess" and "I"; hatred; "Didn't we make a deal?"; the drop of blood; the cuts and the mouthfuls; a fifth, a third, a half; the girl's last words; "Why did you save me?"; "I was saving myself"; "a very beautiful girl"; the 1.3 million and the name; her tears; "You can't bully your master like that"; three months; "don't touch my face"; his seven million seven hundred thousand; the bead; the crimson flame.
+- **Changed:** the bead is "one of the Heretic God's five Seeds" (the translation's "Seed of the Evil God" is refused; the page has used "Heretic God" since Chapter 13); the epithet is written "Blood-soaked Jasmine"; the paragraph from Jasmine's mind (her brother's face) is left out of Che's unit; the translator's note is not carried.
+- **Deferred:** Ch.55–56 (the fire Profound Veins; the Star God's Broken Shadow) to Chapter 18, with Yuan's results.
+- **Adaptation material:** manhua ch.46–47 viewed (Sara/study/manhua/VIEWED_CH46-47.md); refused: "Mo Li", "The Bloodied Mo Li", the "half an hour later" caption. Donghua unavailable.
 
 ## Holds and payments — Chapter 16 (draft, 2026-12-04)
 

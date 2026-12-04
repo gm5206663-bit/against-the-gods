@@ -10,7 +10,7 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
 |---|---|---|---|---|---|---|---|---|
-| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow (§4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
+| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow; Spirit 1 under the fourth Sword Tribulation (Chapter 17, O083; §4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
 | **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 soon after) | 21 natural → 54 open (night 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
 | **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | his own path (canon) | *to read* | crippled veins; Sky Poison Pearl after waking | Azure Cloud medicine and poison knowledge | none | CANON Ch.1 |
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |

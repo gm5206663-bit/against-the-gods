@@ -141,7 +141,7 @@ The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rise
 
 | Talent | Tier 1 (now) | Tier 2 | Tier 3 | Tier 4 |
 |---|---|---|---|---|
-| Cultivation | 54 entrances open; True 3 → 4 (True 5 on night 4; True 10 at the first snow, O081) | Spirit–Sky | Emperor–Sovereign | Divine realms |
+| Cultivation | 54 entrances open; True 3 → 4 (True 5 on night 4; True 10 at the first snow, O081) | Spirit–Sky (**now**: Spirit 1 since the fourth Sword Tribulation, Chapter 17, O083) | Emperor–Sovereign | Divine realms |
 | Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
 | Metal and Space | both active: Metal in the edge, Space in distance and position (O033) | both deepen with use | Both at Intent | Both at law |
 | Weapon resonance | all weapons answer; Hengliu used | many blades | command of many blades | weapons answer his will |

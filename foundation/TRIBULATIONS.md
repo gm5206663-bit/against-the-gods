@@ -129,5 +129,5 @@ Each one: he endures it, absorbs it and refines it, and afterwards everything in
 | Chapter | What |
 |---|---|
 | 16 | the sign: True 10, the sheaths ring (written) |
-| 17 | the fourth Sword Tribulation, alternating with canon Ch.53–54 (the blood, Jasmine's tears, the Seed) |
+| 17 | the fourth Sword Tribulation, alternating with canon Ch.53–54 (the blood, Jasmine's tears, the Seed): **written** (W-119). The results not yet shown on the page: the six Sword Souls, the dragon abilities, the techniques he made, the created talent of thunder, Hengliu's grade (Chapter 18) |
 | 18 | the results tested and seen (Qiu Shouyi on Hengliu; six Sword Souls; the Villa's answer), alternating with canon Ch.55–56 (A Strength That Opposes the Heavens; Star God's Broken Shadow) |

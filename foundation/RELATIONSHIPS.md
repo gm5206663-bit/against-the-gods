@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,16 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 17 moved (draft, 2026-12-04)
+
+- **Jiang Yuan – Ling Yuefeng:** "At my ceremony I promised I would never lie to you": the Sword Tribulations told; the Master chooses the summit, offers to take a part and is refused ("It's mine, Master. I want all of it"); "If I judge that it will kill you, I will not ask your leave"; he takes one step forward before the ninth stroke.
+- **Jiang Yuan – Gu Yunting:** "Your grandfather sat up with you every one of those nights, didn't he?"; "Then tomorrow you're not alone either"; at the edge: "they're going into him."
+- **Jiang Yuan – Ling Jie:** food the night before ("I'll stand behind Father"); his sword drags his arm toward the summit and Ling Yun holds it; he sits by Yuan's door for three days and tells him that his mother came.
+- **Jiang Yuan – the Villa Mistress:** she stood beside her husband half a morning looking at his disciple among the Villa's swords and said nothing (B-40, told).
+- **Jiang Yuan – Qiu Shouyi:** comes at a run when his hall's swords leave; "If that opens, it goes into him"; comes every day for three days and looks at the sword.
+- **Jiang Yuan – Xia Qingyue (apart):** the letter he began on the night of the first snow ends: "I told you I wouldn't fall behind."
+- **Yun Che – Jasmine:** his blood mouth to mouth; "Why did you save me?"; the 1.3 million; "let me carry them with you"; her tears; "You can't bully your master like that"; "you're not allowed to touch my face without my permission."
 
 ## What Chapter 16 moved (draft, 2026-12-04)
 

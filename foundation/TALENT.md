@@ -4,7 +4,7 @@
 
 Holder: Jiang Yuan · Checkpoint: the first snow, about day 138, age sixteen (end of Chapter 16; the ledger is §9.1)
 
-**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · Perfected · True Profound 10
+**Current tier:** Tier 2 · Profound (Spirit–Sky) · Nascent · Spirit Profound 1
 
 Basis: the author's rulings (facts.json O003–O005, O009, O013, O017, O019, O022, O024); the novel's realm ladder (C006); the author's Adaptation Talent framework (Drive, SOURCE_ARCHIVE row 16), adapted to this world. Rows marked *design* are Sara's and can be revised.
 
@@ -231,16 +231,16 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 ## 9 · Ledger
 
-### 9.1 Now (about day 138, the first snow, end of Chapter 16)
+### 9.1 Now (about day 147, three days after the fourth Sword Tribulation, end of Chapter 17)
 
 | | State |
 |---|---|
-| Tier | **Tier 1 · Mortal Foundation, Perfected** (True Profound 10 since the first snow, about day 138, at the Villa, Chapter 16, O080, O081: the top of the tier's realms, with the fourth Sword Tribulation at the gate of the Spirit Profound Realm. Path: True 5 at the first light of day 5, Chapter 10, settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. Unmoved by a Spirit 1 aura on day 2) |
+| Tier | **Tier 2 · Profound, Nascent** (Spirit Profound 1 since the fourth Sword Tribulation, about day 143, on the trial ground north of the main peak, Chapter 17, O082, O083: nine strokes endured, absorbed and refined; everything rose with it, `TRIBULATIONS.md` §4.4; shown in Chapter 18). Before it: Tier 1 Perfected at True Profound 10 since the first snow, about day 138, at the Villa, Chapter 16, O080, O081: the top of the tier's realms, with the fourth Sword Tribulation at the gate of the Spirit Profound Realm. Path: True 5 at the first light of day 5, Chapter 10, settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. Unmoved by a Spirit 1 aura on day 2) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed; five levels in four months at the Villa, each settled in about two days |
 | Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); untested against far stronger cultivators in a real exchange; to be shown in scenes, not assumed |
-| Next stage | the fourth Sword Tribulation as he steps into the Spirit Profound Realm → **Tier 2 · Profound, Nascent**. He endures, absorbs and refines it, and the Talent carries the change into everything: veins, body, bloodline, natural talents, sword, Hengliu (the author, W-117, O082; the full table: `TRIBULATIONS.md` §4.4, O083). Planned for Chapter 17 |
+| Next stage | Tier 2 Developing, by the scene's causes; the fifth Sword Tribulation at the first level of the Earth Profound Realm (TRIBULATIONS §5) |
 
 ### 9.2 Gains
 
@@ -260,6 +260,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | night 4, first light of day 5 | 10 | True Profound 4 → 5 (no tier change) | after the fifty-fourth entrance and the purification of the twenty-one, Qingyue ran her new current through him on the paired cycle; it swept every channel and met the dragon blood without fighting it (O055, D09, O068) | a whole night holding the thread and his blood's heat down; Chu Yueli has now seen the method | Chapter 10 S5 |
 | day 18 | 15 | no realm change; one day of failing to stop his own energy from turning back teaches him where the Heaven's Might Sword Art is weak, and he turns a full stroke of it from the second level of the Spirit Profound Realm a finger's width; his arm adapts to Ling Jie's speed within three strokes | the first lesson's failures (O078) met in a match (O079) | loses the first exchange to a tired arm; both palms split at the thumbs | Chapter 15 S1 |
 | day 19 to the first snow (about day 138) | 16 | **True Profound 5 → 10** (True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month; True 10 at the first snow) and Tier 1 Perfected; the first layer of the Heaven's Might Sword Art in twelve days; the whole Five Returning Forms with a Sword Soul behind him, held without looking, a few days short of three months; a kind of beast met a second time finds him already moving | the Villa's environment (the cultivation room where the range's Profound Energy gathers, as canon's Profound Gathering Tower, Ch.134), resources (canon's Inner Palace issue every seven days, Ch.135, 141; Beast Cores traded; the elder's Spirit Profound Beast Core refined into four pellets), teaching (the Master's lessons; the Heaven's Might stroke driving his energy to the ends of his meridians), fights above his level (the beast areas, then the southern valleys' Spirit Profound beasts; canon Ch.190), on top of his fifty-four stronger than another's (O047), the Talent and the blood (O081) | cuts from every hunt; driven back twice across a valley by a Spirit 1 beast; the paired circulation idle without her (B-37); the fourth Sword Tribulation now waits at the next realm's gate | Chapter 16 S1 |
+| about day 143 | 17 | **True Profound 10 → Spirit Profound 1; Tier 1 Perfected → Tier 2 Nascent**; the fourth Sword Tribulation endured, absorbed and refined; meridians widened and the childhood scars gone; the sheaths larger and full; a thread of thunder in his Profound Energy; the first joined stroke (the Heaven's Might Sword Art out, the Returning Current back); Hengliu's line gone, and it hums once (TRIBULATIONS §4.4: the full list, shown in Chapter 18) | the tribulation (O082, O083, O084): nine strokes taken through Hengliu and his body, carried round by the Returning Current, burned by the dragon blood, shared by the sheaths; each stroke met sooner than the last | blood in his mouth from the first instant; both arms and the chest burned, the left palm to the bone; a day and a night of refining; three days unconscious; fever and hunger | Chapter 17 S4–S7 |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

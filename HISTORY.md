@@ -4,6 +4,17 @@
 
 ---
 
+## 96th pass · W-119 · 2026-12-04 · Chapter 17: the fourth Sword Tribulation
+
+The author answered the four questions of the 95th pass with "Okay" (W-119, recorded verbatim in `Sara/AUTHOR_WORDS.md`). I read it as approval of all four: Hengliu to low-grade Earth Profound, six Sword Souls, the swords going back, and Chapter 17 on the plan. The message is short, so the reading is recorded here and in the reply.
+
+**Done:**
+- **Chapter 17, "The Fourth Sword Tribulation"** (draft, about 6,000 words; canon Ch.53–54 read in full, Ch.55–56 opened to fix the stop; manhua ch.46–47 viewed). S1 Che (Ch.53: the blood mouth to mouth, the faint, the girl's last words); S2 Yuan (the tenth level settled in three days; the Master told; the trial ground north of the main peak; help refused; Gu Yunting; Ling Jie; the letter); S3 Che (Ch.54: the tears; the bead; the crimson flame); S4 Yuan (Spirit 1; the Sword Qi of the fifty-four; the cloud; three strokes taken in; the swords come); S5 Gu Yunting at the edge (the held swords; "Yancheng never had this"; Qiu Shouyi and the glowing line); S6 Yuan (strokes five to nine; the ninth met with the Heaven's Might Sword Art and brought back with his father's art; a day and a night of refining; the swords let go); S7 Yuan (three days later; Ling Jie; the Villa Mistress came, told; the body changed; Hengliu's line gone; it hums).
+- **Records:** SCENE_COVERAGE_017 (beats 438–461) and its CANON.md row; STATUS (ledger row; Current state copied from the footer); STORY; WORLD_STATE; TIMELINE (T18 written, T18b for Chapter 18); RELATIONSHIPS; ADAPTATION_LOG; BUTTERFLY_EFFECTS (B-46 carried); KNOWLEDGE (S-16 new); TALENT (Tier 2 Nascent, Spirit 1; growth-log row); POWER_MAP; SWORD_PATH §3; CHARACTER_STATS; NATURAL_TALENTS; OC; ARC_02; TRIBULATIONS §7; VILLA (the trial ground); TERMS ("Blood-soaked Jasmine"); the manhua note.
+- **Mistakes caught before the gate passed:** the translation's "Seed of the Evil God" (refused; the page says the Heretic God's Seeds, as since Chapter 13); short names the Ledger does not hold ("the Returning Current" alone, "Elder Qiu", "Big Brother Yun Che", "Master Jasmine"); a first draft of the tribulation that let Yuan, sixty paces off in the thunder, hear what was said at the edge (now Gu Yunting's own unit, S5); "hunted to her death" for Yun Che's master, a gender the canon passage does not give; Qiu Shouyi first written as a gaunt man in an apron (Chapter 14: short, broad, burn scars on both forearms).
+
+**Shown in Chapter 18, not yet on the page:** the six Sword Souls, the dragon abilities at minor mastery, the techniques he made, the created talent of thunder, Hengliu's grade from Qiu Shouyi (TRIBULATIONS §4.4).
+
 ## 95th pass · W-118 · 2026-12-04 · The tribulation: foundation, phenomena, his own techniques, dragon abilities
 
 The author: "His foundation also become stronger and others things, phenomena is big that' even swords came from there place to him, and others things, also he also upgrade his own self created teacniques and his dragon bloodline abilities" (W-118, recorded in `Sara/AUTHOR_WORDS.md` this turn).

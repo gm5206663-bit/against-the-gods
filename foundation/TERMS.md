@@ -288,6 +288,7 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Ancient Era | place | canon Ch.44 (Jasmine's account of the ruin; an era, kind kept with the place-like names) | Chapter 13 | …"Three hundred years ago, someone exploring a ruin from the Ancient Era found an old book. It said that in the Primordia… |
 | Primordial Era | place | canon Ch.44 (an era) | Chapter 13 | …from the Ancient Era found an old book. It said that in the Primordial Era there was a True God called the Heretic God. … |
 | True God | person | canon Ch.44 (a rank of being in Jasmine's account) | Chapter 13 | …an old book. It said that in the Primordial Era there was a True God called the Heretic God. He was the last god left af… |
+| Blood-soaked Jasmine | person | canon Ch.54 (the name others gave her; the translation capitalises it "Blood-Soaked"; "dyed red with blood", Ch.41) | Chapter 17 | …Even my name… they gave me… 'Blood-soaked Jasmine'… |
 | Heretic God | person | canon Ch.44 | Chapter 13 | …ed River until it was too dark to see.  ## The Blood of the Heretic God  "Take me somewhere no one will come," Jasmine s… |
 | Era of the Gods | place | canon Ch.44 (an era) | Chapter 13 | … called the Heretic God. He was the last god left after the Era of the Gods fell, and when he died, the Era of the Gods … |
 | Indestructible Blood of the Heretic God | object | canon Ch.44 | Chapter 13 | … the Heretic God fell. Countless people went there, and the Indestructible Blood of the Heretic God was found, and they … |
