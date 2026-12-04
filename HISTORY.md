@@ -4,6 +4,25 @@
 
 ---
 
+## 108th pass · W-131 · 2026-12-04 · Original scenes in canon's method; Chapter 20's Yuan sections rewritten
+
+The author (W-131, verbatim in `Sara/AUTHOR_WORDS.md`) quoted Ling Jie's "Use the six. Use the thunder…" and said it is not canon style, that the problem is in everything Sara creates herself (fights, dialogue, relationships, events), and that the originals are not clean, clear, systematic, organized and synergic like canon.
+
+**He is right, and I had not seen it.** My gates check words (figures, shorthand, copying, terms); none of them checks how a scene is built. I put my own notes into a character's mouth ("the six", "the thunder"), wrote Ling Jie in my voice instead of canon's, and left people unnamed, rules unstated and fights unmeasured.
+
+**Research.** Canon Ch.162 "Three Strikes" (a spar canon itself invents between Yun Che and Ling Jie) and Ch.62 (a walk through a sect) read beside my Chapter 20 S2/S4 and the originals in Chapters 13, 15, 16 and 19. What canon does every time: a cause and spoken terms before a fight (form, rule, bet, stakes); the narrator measures (age, realm against an institution, percentages of strength, steps and metres); tactics that change mid-fight; every speaker in a full canon voice (Ling Jie naive, proud, loud, quick to bet: "my name will be read backwards"); every new person given name, age, realm and position; institutions explained with rules and history, set up and then paid off. Note: `Sara/provenance/RESEARCH_W131.md`.
+
+**Written into the rules.** WRITING §11 "Original scenes in canon's method" and LESSONS L77.
+
+**Chapter 20 S2 and S4 rewritten** under §11:
+- S2: Ling Jie is at the gate before dawn in his canon voice, gives his reason (two levels above, he will not be "let win") and makes a bet (breakfast for a month against being taught the thunder). Ling Yun judges under the Villa's rule. Yuan's plan comes from four months of mornings. Exchange one: seven parts of his strength head-on and the thunder, seven steps to two. Exchange two: Elegant Upheaval broken at its three crossing points by three Sword Souls, all six stopping. Ling Jie keeps his word. Ling Yun thanks Yuan for not holding back.
+- S4: what the second layer is and why it turns back (it gathers about twice the energy, from the dantian and legs as well as the back, and the arm's meridians cannot yet carry it; consistent with Chapter 14's first-layer route); Ling Jie's breakfasts; the pellet store's rule; Shao Kuan (twenty-one, Spirit 4) and Fang Lie (nineteen, Spirit 3) of the hook-nosed elder's line, named; the steward sends the quarrel to the square; the offer against both, refused before the door; the Master explains why the next task matters; the breakthrough to Spirit 2 described in canon's terms.
+- The chapter is now about 6,500 words, over the 4–5k norm, recorded and not cut (precedent Chapters 09–17).
+
+**Records.** O086 rewritten; footer, card, State and STATUS mirror; RELATIONSHIPS (Ling Jie, Ling Yun, the inner disciples); CHARACTER_STATS match row; SCENE_COVERAGE_020 (non-canon row, who is where); TERMS (Shao Kuan, Fang Lie, Senior Brother Ling, Elder Qiu). PROBLEMS P-016 (DEFECT, open): the same rebuild owed for Chapter 19, 18, 17, 16, 15 and 13, 14, 12, then Chapters 03–11, each read beside canon Ch.162/Ch.62, accepted chapters by REVISION record.
+
+**Gates:** run_all 0 FAIL / 31 WARN (Chapter 20 LENGTH 6,487 and NEGATION 14.6).
+
 ## 107th pass · W-130 · 2026-12-04 · Chapter 20 (canon Ch.57–58); Ch.59 moved to Chapter 21
 
 The author: "Next chapter" (W-130, verbatim). The owed work was Chapter 20: Che's canon Ch.57 onward (New Moon City, the Black Moon Merchant Guild) alternating with Yuan's Villa thread from day 149.

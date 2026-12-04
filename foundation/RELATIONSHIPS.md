@@ -63,9 +63,10 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapter 20 moved (draft, 2026-12-04)
 
-- **Jiang Yuan – Ling Jie:** the deferred match taken at dawn on day 149, Ling Jie's demand that he hold nothing back; two exchanges, the third declined; "Until I don't" / "Don't be late, Young Master"; "you look like a ghost" / "And you lost to a ghost. Again." He goes to the training ground, not to his mother (O086).
+- **Jiang Yuan – Ling Jie:** the deferred match taken at dawn on day 149; Ling Jie asks him to hold nothing back and bets breakfast for a month against being taught the thunder; two exchanges, Ling Yun judging; "A man keeps his word!"; "until I win" / "Then bring two bowls tomorrow. Beating you makes me hungry"; breakfast every morning after; "you look like a ghost" / "And you lost to a ghost. Again." He goes to the training ground, not to his mother (O086).
+- **Jiang Yuan – Ling Yun:** judges the match under the Villa's rule; "Thank you for not holding back. If you had let him win, he would have known" / "That's why I didn't."
 - **Jiang Yuan – Ling Yuefeng:** the second layer shown before dawn ("I said the spring" / "The spring came early, Master"); the next task; "Then for once my son is right."
-- **Jiang Yuan – the inner disciples:** "a Frozen Cloud outsider"; "Frozen Cloud's son-in-law" at the pellet store from two of the grandson's circle; "My wife's name is Xia Qingyue. Use it"; the square offered, refused; the whispering continues (B-42).
+- **Jiang Yuan – the inner disciples:** "a Frozen Cloud outsider"; Shao Kuan (Spirit 4) and Fang Lie (Spirit 3) of the hook-nosed elder's line at the pellet store: "Frozen Cloud's son-in-law"; "My wife's name is Xia Qingyue. Use it"; the store's steward sends it to the square; three exchanges against both offered, refused before the door ("They didn't dare"); the whispering continues (B-42).
 - **Jiang Yuan – Xia Qingyue:** the Villa Mistress's "witch" and his promise go north in his letter ("So get strong, Qing Lian. I promised her"); her second letter at Spirit 2 ("Don't fall behind me"); "Exactly beside you. And next time I'll be ahead"; one line folded small.
 - **Jiang Yuan – Xiao Lie, Lingxi:** "tell him from me that I'm already in the Spirit Profound Realm and he had better hurry"; their letter: no word from Che (B-47).
 - **Jiang Yuan – Qiu Shouyi:** "Still in one piece. Next month."

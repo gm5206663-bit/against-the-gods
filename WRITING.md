@@ -243,3 +243,17 @@ The author: "Yuan personality completely almost eraced, go check his personality
 
 **Footer:** every draft carries `PERSONALITY TEST:` after the COST TEST, naming where his traits and his philosophy show. `tools/lint_prose.py` FAILs a draft without it (WARN on an accepted chapter).
 
+## 11 · Original scenes in canon's method (USER, W-131)
+
+The author, W-131: "saying use thunder, use the sixs, it's completely not canon style of writing… this is problem in only things you created original… they are not perfectly degine canon style, clean, clear systematic and organized and systematic and synergic… Even in fight, dialogue, relationship, event's and others All things." Research: `Sara/provenance/RESEARCH_W131.md` (canon Ch.162, Ch.62).
+
+Every scene canon does not supply is built the way canon builds its own invented scenes:
+
+1. **Cause and stakes first.** Why this happens now, what each side wants, what is risked. A challenge states its terms aloud (form, number of exchanges, rule, judge, any bet and its stakes).
+2. **People as system entries.** A new person on the page gets name, age, realm, position and want, said by the narrator or by someone who would know. No "two young men", no "an elder" past the first line.
+3. **Institutions with rules and history.** The Villa's sparring rules, the pellet store, the issue, the Terrace, the caravans: what the rule is, who keeps it, what happened before. Setup now pays off later (synergy); payoff now names its setup.
+4. **Fights measured and reasoned.** The realm gap and what it means; each side's plan; the technique by its full name and what it does (mechanism, numbers); the strength used; the result in steps, metres, wounds; the reasoning that changes mid-fight; what the watchers understand and say.
+5. **Dialogue in each person's canon voice.** Full sentences a person of that world would say, with the forms of address of that world (Senior Brother, Elder, this young master). Never notes-shorthand in a mouth ("use the six", "the thunder"); never modern melodrama. Canon voices: Ling Jie naive, proud, loud, quick to bet and keep his word; Ling Yuefeng gentle, scholarly, exact; the provokers shameless; Yun Che cheeky behind a mask; Yuan says it to your face.
+6. **Relationships move by events with causes**, shown in what people do and say, and recorded in RELATIONSHIPS.
+7. **Read against canon.** After drafting, each original scene is read beside canon Ch.162 (a spar) or Ch.62 (a sect walk) and fails if a reader could tell which one Sara made up.
+

@@ -50,7 +50,7 @@
 | 516. "Since when does the Guild ask names?"; the killing intent; ten thousand, a hundred thousand, a million; the Asura; the first cold sweat in New Moon City; the apology | retained | Ch.58 | read | S3 |
 | 517. Why sell? "It's useless to me!"; Pu He: the whole branch pledged would not reach a fifth | retained | Ch.58 | read | S3 end; Chapter 20 ends here |
 | 518. Ch.59: the imperial city branch; Sikong Han; the Smoky Red Fairy Dress, "Daughter"; the gift; Pu He and the clerk; "we are truly alike"; the New Moon Profound Palace; "Brother-in-law!?" | deferred | Ch.59 | read | Chapter 21. Read in full this pass to fix the stop; Yuanba's "brother-in-law" belongs to Yuan in this world (D04; RELATIONSHIPS: Yuan is brother-in-law of Xia Yuanba), so the Ch.59–60 meeting is a butterfly to re-derive there |
-| 519. — | — | — | — | **Not canon (ours, O086; W-44, W-45, W-110, W-115/116, W-122):** S2, Ling Jie's deferred match (two exchanges), the muttering, the letters; S4, the second layer night by night, "Frozen Cloud's son-in-law" at the pellet store and the offer of the square, the second layer through on day 165, the Master before dawn, Spirit 2 on day 172, the forging hall, Qingyue's second letter (Spirit 2; the Palace Master silent) and Xiao Lie's, his answer |
+| 519. — | — | — | — | **Not canon (ours, O086; W-44, W-45, W-110, W-115/116, W-122; rewritten W-131 under WRITING §11 on the model of canon Ch.162 and Ch.62):** S2, Ling Jie's deferred match (the bet, Ling Yun judging, two exchanges), the muttering, the letters; S4, the second layer night by night (what it gathers and why it turns back), Ling Jie's breakfasts, "Frozen Cloud's son-in-law" from Shao Kuan and Fang Lie at the pellet store, the store's rule and the offer of the square, the second layer through on day 165, the Master before dawn, Spirit 2 on day 172, the forging hall, Qingyue's second letter (Spirit 2; the Palace Master silent) and Xiao Lie's, his answer |
 
 ## Where everyone is (L51, L54)
 
@@ -58,12 +58,14 @@
 |---|---|---|
 | Jiang Yuan | the square; his courtyard and cultivation room; the pellet store; the Master's courtyard; the forging hall | S2, S4 |
 | Ling Jie | the square every dawn; the training ground | S2, S4 |
+| Ling Yun | the square on day 149; judges | S2 |
+| Shao Kuan, Fang Lie; the pellet store's steward | the pellet store on the main peak, day 154 | S4 |
 | Ling Yuefeng | his courtyard before dawn on day 165 | S4 |
 | Qiu Shouyi | the forging hall, end of the month | S4 |
 | The inner disciples | the square (more than thirty); the pellet store; two of the grandson's circle | S2, S4 |
 | The hook-nosed elder and his grandson | off the page; named in the offer at the store | named (S4) |
 | Xuanyuan Yufeng | off the page; her "witch" in his letter | named (S2) |
-| Gu Yunting, Ling Yun | the Villa; nothing in these days needs them | not on the page |
+| Gu Yunting | the Villa; nothing in these days needs him | not on the page |
 | The Xia steward, the gate disciple | the foot of the mountain; the caravan; the packet | S2, S4 |
 | Xia Qingyue | the Frozen Cloud Immortal Palace; her second letter | her letter (S4) |
 | Xiao Lie, Xiao Lingxi | the Fifth Elder's courtyard; their letter | their letter (S4) |
