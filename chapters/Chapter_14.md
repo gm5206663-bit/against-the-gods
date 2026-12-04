@@ -39,9 +39,13 @@ The square in front of the Heavenly Sword Ancestral Hall was already full. The d
 
 "I've been here six years, and the Master has never looked at me twice."
 
-Yuan heard all of it and walked on without turning his head.
+Yuan heard all of it. At the last voice he turned his head, found the disciple who had spoken, a man in his twenties near the front, and smiled at him.
 
-Ling Yuefeng stood at the top of the steps before the closed doors of the hall, in a robe of plain dark blue. The Villa Mistress stood beside him in red and gold, as she had to stand on such a day, and her face showed nothing at all. To the left of the steps stood the Villa's elders, more than ten of them, Ling Wugou among them. Yuan did not know the others. Their eyes went over him one by one, measuring. Ling Yun and Ling Jie stood together at the end of the elders' line. Ling Jie gave him a broad grin. Ling Yun nodded once.
+"Six years? Senior Brother, Ling Jie is fourteen, and he's on the practice ground every morning," he said. "Take one exchange from him, and I'm sure the Master will look at you twice."
+
+The man's face went purple. Someone behind him laughed and stopped at once. Gu Yunting, walking ahead, did not turn round, but his shoulders shook once.
+
+Ling Yuefeng stood at the top of the steps before the closed doors of the hall, in a robe of plain dark blue. The Villa Mistress stood beside him in red and gold, as she had to stand on such a day, and her face showed nothing at all. To the left of the steps stood the Villa's elders, more than ten of them, Ling Wugou among them. Yuan did not know the others. Their eyes went over him one by one, measuring. One of them, a thin old man with a hooked nose, looked at him for only a moment and then looked away, as though there were nothing there worth looking at. Ling Yun and Ling Jie stood together at the end of the elders' line. Ling Jie gave him a broad grin. Ling Yun nodded once.
 
 Gu Yunting left him at the foot of the steps and went up to take his own place among the elders.
 
@@ -85,7 +89,13 @@ The elders looked at each other. Gu Yunting closed his eyes. Ling Yuefeng looked
 
 Yuan stood up.
 
-The elders came forward one at a time. The old elder with the white beard gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized Beast Core, taken in the southern valleys from a Profound Beast at the Spirit Profound Realm. Others gave pellets, a box of sword oil, a book of notes on footwork. Ling Wugou came forward with a folded garment of thin grey silk.
+The elders came forward one at a time. The old elder with the white beard gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized Beast Core, taken in the southern valleys from a Profound Beast at the Spirit Profound Realm. Others gave pellets, a box of sword oil, a book of notes on footwork. Not every elder came forward. The hook-nosed elder stayed where he was with his hands in his sleeves, and when the elder beside him glanced at him, he said, loudly enough for the whole hall to hear, "In my day the Master's line took no one below the Spirit Profound Realm. I will give my gift when the boy is worth one."
+
+Yuan turned toward him and bowed, and he was smiling. "Then Elder had better keep it somewhere close at hand. You won't have to wait long."
+
+The hall was silent. Ling Yuefeng said nothing at all, and the hook-nosed elder's face turned dark.
+
+Ling Wugou came forward with a folded garment of thin grey silk.
 
 "An inner vest of profound silk," he said. "It will turn a blade of the Spirit Profound Realm. I heard about your shoulder." He went back to his place without another word.
 
@@ -145,7 +155,7 @@ The water struck Yun Che, smashed his thin layer of Profound Energy at once and 
 
 His chest and shoulders turned red, and a line of blood ran from the corner of his mouth. There was no fear in his eyes. Gasping, he came up through the churning water and fought the current to the shore with all the strength he had left, and climbed out with difficulty. He did not lie down to rest. He walked unsteadily back toward the boulder under the falls and gathered the last thin strands of his Profound Energy over his head.
 
-"The first level of the Elementary Profound Realm already?" Jasmine said. "In seven days?"
+"The first level of the Elementary Profound Realm already?!" Jasmine said. "In seven days?!"
 
 She could see it in the faint Profound Energy he was releasing. Even with every entrance open, a human body needed at least a month to enter the Elementary Profound Realm. And he had used that seven days' strength to walk under a waterfall at the first level, which was as good as asking to die. He had taken one heavy blow, and his Profound Energy was nearly gone, and he was going back for a second.
 
@@ -237,7 +247,7 @@ Ling Yuefeng had come down the steps again without a sound and stood watching. H
 
 "The first layer is yours when it stops turning back by itself, and you no longer have to hold it," he said. "Most of the core disciples need a month for that."
 
-"Then I'll take less than a month, Master."
+"Then I'll take less than a month, Master!"
 
 Gu Yunting snorted from the wall. Ling Yuefeng looked at his disciple's shaking arm, and then at the line of flattened dust, and smiled slightly.
 
@@ -255,13 +265,13 @@ That was how he had spent the last seven days, cultivating with his life on the 
 
 "Hmph. If you're this desperate, I won't stop you," Jasmine said haughtily. "How long do you mean to stay here?"
 
-"Until I've conquered this waterfall." His eyes were set. "If I can't conquer a waterfall, how can I ever reach what I'm aiming at?"
+"Until I've conquered this waterfall!" His eyes were set. "If I can't conquer a waterfall, how can I ever reach what I'm aiming at?"
 
 "Fine. Then this princess will watch and see how long it takes you. But first…" Jasmine turned her face to one side, and her cheeks turned faintly pink. "Go and buy this princess new clothes. Now. Underclothes, a dress, shoes and hair ribbons!"
 
 "…Is that really necessary? I think what you're wearing looks very nice." Yun Che looked her over from head to foot with a perfectly serious face.
 
-"If you don't go, I'll be angry." A cold aura full of killing intent came off her at once.
+"If you don't go, I'll be angry!" A cold aura full of killing intent came off her at once.
 
 "All right, all right. I'll go when my Profound Strength has recovered."
 
@@ -297,7 +307,7 @@ He came back to the waterfall with empty hands. In the best clothing shop in Cya
 
 "Then this one…"
 
-"How can the clothes in this place be so crude? How can this princess wear something so coarse?"
+"How can the clothes in this place be so crude?! How can this princess wear something so coarse?!"
 
 "…It's a remote town, and this is the most expensive shop in it. Just put up with it for now…"
 
@@ -353,5 +363,5 @@ SPENT: the ceremony on day 16 with the Villa Mistress beside the Master · the A
 - S5 · focal: Jiang Yuan · source: AU O078; canon Ch.200, 602 (the Heaven's Might Sword Art from the Mighty Heavenly Sword Region); the first lesson; the route; the elbow; forty breaths; one in three
 - S6 · focal: Yun Che · source: Ch.48 (the method; "until I've conquered this waterfall"; the clothes; "not an imperial princess"; the taboo poison; the five secret grounds and the Seeds; Cyan Forest Town; the shop)
 SPECTATOR TEST: PASS — hundreds of disciples whisper as a boy in a white robe walks to the steps; a Villa Master names a dead swordsman before the whole Villa and two elders look at each other; a cup of tea held up to a woman who does not want to take it; a worn white-jade token closed into a boy's hand; a youth walks under a waterfall two hundred metres high, is smashed into the pool, and walks back under it; "Don't… help… me…"; a girl of thirteen sniffs a black root and goes pale; an Emperor Profound master's thread of energy runs once through a boy's arm and the boy's face changes; a line of dust pressed flat on stone; "I will never wear purple!"
-PERSONALITY TEST: PASS — kneels to his master and kowtows to the founder at once, and holds the Villa Mistress's eyes over a cup of tea; honest to the bone before the elders ("I will never lie to you. But there may be things I cannot tell you"); never puts a fight off ("Tomorrow, if you like"; "I'll be there at dawn"); cheeky with his master over the art ("Then I'll take less than a month, Master"); quiet with his father's token
+PERSONALITY TEST: PASS — kneels to his master and kowtows to the founder at once, and holds the Villa Mistress's eyes over a cup of tea; honest to the bone before the elders ("I will never lie to you. But there may be things I cannot tell you"); never puts a fight off ("Tomorrow, if you like"; "I'll be there at dawn"); cheeky with his master over the art ("Then I'll take less than a month, Master"); quiet with his father's token W-125 rewrite: answers the six-year disciple in the square ("Take one exchange from him, and I'm sure the Master will look at you twice"); answers the hook-nosed elder who withholds his gift ("Then Elder had better keep it somewhere close at hand. You won't have to wait long"), paid in Chapter 18.
 COST TEST: PASS — the name Jiang Yancheng's son is now known to the whole Villa and will travel (B-43); the Villa Mistress has had to drink her husband's Frozen Cloud disciple's tea in front of the elders; Yuan's answer about what he cannot tell his master is said before the elders; ten years of the Returning Current fight the new art all day, and his arm shakes by evening; Che is smashed into the pool twice and splits open his back, and keeps doing it; Jasmine's clothes cost a trip to town and come to nothing

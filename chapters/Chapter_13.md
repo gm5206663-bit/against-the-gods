@@ -24,7 +24,13 @@ On the morning of the seventh day, Gu Yunting took Yuan to a stone practice grou
 
 "From the first form to the fifth," he said. "Slowly. I want to see every change."
 
-Yuan drew Hengliu and went through his father's Five Returning Forms: Opening Current, Backwash, Divided River, Cut the Shoal and Return to the Deep. He went through them ten times, and then ten times more. At the edge of the ground a dozen Villa disciples had stopped to watch, and some of them were whispering.
+Yuan drew Hengliu and went through his father's Five Returning Forms: Opening Current, Backwash, Divided River, Cut the Shoal and Return to the Deep. He went through them ten times, and then ten times more. At the edge of the ground a dozen Villa disciples had stopped to watch, and some of them were whispering, without taking much trouble to keep their voices down.
+
+"Backwash, Divided River… some small family's sword forms. The Master went all the way east for this?"
+
+"If that old sword hit anything harder than a practice post, it would break in two."
+
+Yuan heard them, and went on into the next form without breaking its rhythm. *Talk all you like, Senior Brothers. You'll be talking more quietly soon.*
 
 Gu Yunting watched with his arms folded and kept silent until the twentieth time. "The forms are right. Each of them is right. The changes are where you lose time, and the change from Backwash to Divided River is the worst."
 
@@ -44,7 +50,7 @@ Yuan tried it at once. The first time his guard opened at the end of Backwash, b
 
 "A whole year…" Gu Yunting said. "I have been telling you about that change for a whole year."
 
-"You told me it was slow, Elder. Master told me why." Yuan grinned, and then he bowed to Ling Yuefeng. "Thank you, Master."
+"You told me it was slow, Elder. Master told me why." Yuan grinned, and then he bowed to Ling Yuefeng. "Master, if you have more of those, I'll take every one of them."
 
 "Now the Sword Soul," Ling Yuefeng said. "Make one, and send it behind your back, where you cannot see it. Then go through the forms. When it fades, make another and start again."
 
@@ -104,7 +110,7 @@ Ling Jie's face had gone red. He did not look at the young man in white. "Third 
 
 This time Yuan moved before the wave had finished forming. He had seen this form once, and his body already knew where its three crossing points would be. He did not wait to meet the wave; he went into it. The three Sword Souls struck the crossing points at the moment the silhouettes reached them, and the gap opened, narrower than before. Yuan went through it. The silhouettes at the edges of the gap cut through his robe and opened his left shoulder and his left forearm. Then Ling Jie's real sword came out of the wave at his chest. Backwash turned it past his ribs, his weight was already forward, and with Return to the Deep he brought Hengliu's edge to the side of Ling Jie's throat and stopped it there.
 
-The sword silhouettes faded. No one on the practice ground spoke.
+The sword silhouettes faded. No one on the practice ground spoke. The disciples who had laughed at a small family's sword forms an hour before stood with their mouths half open, and one of them sucked in a breath. "Hiss… He broke Elegant Upheaval… twice?!"
 
 "Enough," Gu Yunting said. "The third exchange is Jiang Yuan's."
 
@@ -116,7 +122,7 @@ Ling Jie looked at the old sword against his neck, and then at the blood running
 
 Ling Jie put his sword back on his back, put his fist into his palm, and bowed. "Senior Brother." He said it clearly, in front of every disciple on the ground, and he did not sulk.
 
-Yuan laughed and returned the bow. "Your second stroke drove me back five steps, and my arms are still shaking. You will make me work for this."
+Yuan laughed and returned the bow. "Your second stroke drove me back five steps, and my arms are still shaking. Good! Come again, Junior Brother, and next time bring something I haven't seen."
 
 "Jie'er," Ling Yuefeng said from the steps. "You used the same form twice against a swordsman who had already seen it once. That was your own mistake, not his luck." His eyes moved to Yuan's shoulder. "And you paid for that gap with your shoulder. Next time, make the gap wider before you go through it." Then he went up the steps to his courtyard.
 
@@ -124,7 +130,9 @@ The young man in white came over. He was eighteen or nineteen, tall, with a hand
 
 "The Villa's wound medicine. Put it on before the blood dries." He smiled a little. "I am Ling Yun. My brother has wanted to fight someone new for months, and I am sorry it had to be you on your first morning."
 
-"I'm not sorry, Senior Brother," Yuan said, taking the bottle. "He's very good."
+"Sorry?! Senior Brother, I've been here one day, and I've already seen the Heaven's Might Sword Formation twice with my own eyes," Yuan said, taking the bottle. He glanced at the disciples along the edge of the ground and grinned. "Some people stood here for an hour and saw only a small family's forms. I'd say I had the better morning."
+
+The disciples who had whispered found that they had urgent practice of their own somewhere else.
 
 "He is. He also used Elegant Upheaval twice, and he will hear about that from Father tonight." Ling Yun looked at Ling Jie, who had gone red again. "Father told me this morning that I am to show you the Villa. I will come for you tomorrow, after the morning practice."
 
@@ -154,11 +162,11 @@ Yun Che stared at her for a moment. "May I ask how old you are?"
 
 "…Thirteen."
 
-"I'm sixteen." He folded his arms. "I'll take you as my master, if the veins are real. But I won't kowtow to you."
+"I'm sixteen." He folded his arms. "I'll take you as my master, if the veins are real. But I won't kowtow to you!"
 
 Jasmine wasted no words. She raised one finger, and a weight came down on his shoulders that he could not resist. His knees hit the ground, and when he tried to straighten, she stepped forward and set her bare foot on his left shoulder and pushed down. There was a crack, and his shoulder came out of its joint.
 
-"Without strength, pride is a joke…" she said. "Remember that."
+"Without strength, pride is a joke!" she said. "Remember that."
 
 Yun Che knelt there with his teeth clenched, and after a moment he began to laugh, and he was laughing at himself. She was right, and he had known it since the day his veins were broken: in this world, a man without strength did not even get to choose whether he knelt.
 
@@ -182,7 +190,7 @@ The corner of her mouth twitched. "You may call me Jasmine. But never forget tha
 
 Jasmine's eyes moved slightly at the last words. Then her voice went cold again. "And you will not do anything disrespectful to this princess, or…"
 
-"Of course not. What happened just now was an accid—"
+"Of course not! What happened just now was an accid—"
 
 "Be quiet!" Her face went red again, and she turned her back on him.
 
@@ -198,7 +206,11 @@ Yuan put his hand on Hengliu's hilt, and the sword at his hip went still. The sw
 
 "A disciple who wants a sword from this terrace has to choose it and subdue it," Ling Yun said. "Father told me you may come and choose one whenever you like."
 
-"I have my sword, Senior Brother," Yuan said. "But I will come here to practise."
+Yuan looked over the rows of swords for a long time, and he did not hide what was in his eyes. "I have my sword, Senior Brother," he said at last. "But so many of them… If I could make them all follow me one day, would the Villa let me keep them?"
+
+Ling Yun stared at him, and then he laughed. "No one has ever asked that."
+
+"Then I'll be the first to ask!" Yuan said. "Until then I'll come here to practise, so they get used to me."
 
 They went on to the Sword Discourse Arena, a great stone ground with one main stage in the centre and thirty smaller stages around it. Ling Yun told him that the Blue Wind Ranking Tournament was held there, and that the young disciples of sects from across the empire fought on the small stages first, and the last thirty-two on the main stage. He did not say that he had won the last tournament there at seventeen. Yuan already knew it, because everyone in Blue Wind knew it.
 
@@ -212,7 +224,7 @@ Yuan sent a thread of Profound Energy into the tablet, and the paths of the whol
 
 "Thank me by letting your arm heal before Jie'er comes for a second match," Ling Yun said. "He will."
 
-"Then I'll be ready for him, Senior Brother."
+"He can come tomorrow, Senior Brother. My arm heals faster when someone gives it a reason to."
 
 That night Yuan took one Profound Recovering Pellet and went down into the room beneath his courtyard. The range's Profound Energy gathered there, and the pellet's power spread through his meridians. His meridians had borne the pressure of three exchanges with Ling Jie the day before, and now they carried his Profound Energy more steadily than before. Before midnight the fifth level of the True Profound Realm settled, and stayed settled.
 
@@ -234,9 +246,9 @@ Yuan thanked her and bowed again before he sat. He answered her questions about 
 
 "Xia Hongyi's daughter, Xia Qingyue."
 
-"Is she pretty?" Ling Jie asked at once.
+"Is she pretty?!" Ling Jie asked at once.
 
-"She is the most beautiful girl in Blue Wind," Yuan said, as if he were stating a fact.
+"She is the most beautiful girl in Blue Wind!" Yuan said, as if he were stating a fact.
 
 Ling Jie looked very much as though he wanted to argue about that, and his mother smiled. "Then why is she not here with you?"
 
@@ -260,13 +272,13 @@ Gu Yunting let out a long breath. "Never say the surname Chu in front of the Vil
 
 "Why, Elder?"
 
-"Don't ask me… Ask the Villa Master one day, if you dare."
+"Don't ask me! Ask the Villa Master one day, if you dare."
 
-"I said the name of my wife's master," Yuan said. "I am not going to hide whose disciple my wife is, from her or from anyone."
+"I said the name of my wife's master," Yuan said. "I am not going to hide whose disciple my wife is, from her or from anyone!"
 
 "I told you not to say it to her. That is a different thing from hiding it." Gu Yunting looked at him hard. "Your wife is Frozen Cloud. That is no secret, and in seven days the whole Villa will see you kowtow to the Master. The Villa Mistress will be standing beside him. That is all I am going to say."
 
-Yuan was silent for a moment. "Then I won't say it to her, Elder. For you, not for her."
+Yuan was silent for a moment. "Then I won't be the first to say it, Elder. For you, not for her." He glanced at the two lacquered boxes the Villa Mistress had left on the stone table, and grinned. "But if she says anything about my wife to my face again, I will answer her. And I'm keeping the robes."
 
 Gu Yunting shook his head and laughed in spite of himself, and the two of them went back to the turn from Backwash to Divided River until it was too dark to see.
 
@@ -340,7 +352,7 @@ For a long time Jasmine was silent. When he looked up, Jasmine's eyes were wide 
 
 ## The Seven Gates
 
-"The Sky Poison Pearl… can do that?" Jasmine said at last, staring at his left hand.
+"The Sky Poison Pearl… can do that?!" Jasmine said at last, staring at his left hand.
 
 "Not only the Pearl." Yun Che looked very pleased with himself. "Even without it, if I had Purifying Medicine, I could find a way to open all my entrances. It would only take much more time and effort. I told you I'm an exceptionally skilled doctor. I know the body inside and out, and I've opened thousands of Profound Entrances, maybe tens of thousands. Until my master died three years ago, I never once failed to open one. No medicine compares with the Pearl's purification, so opening my own was a small matter."
 
@@ -352,7 +364,7 @@ He said it so lightly that even pride was absent from it, and Jasmine stared at 
 
 He closed his eyes and looked inward. All fifty-four entrances were open, and the empty veins were perfectly clean. Then something felt wrong, and his attention went to the centre of his veins. Profound Veins were like a tree, with entrances on every branch and none on the trunk, the base of everything. But there on the trunk, where there should have been nothing, were seven marks shaped like Profound Entrances, dull in colour, set out in the shape of the seven stars of the Big Dipper.
 
-"There are seven more entrances…?" he said, opening his eyes.
+"There are seven more entrances…?!" he said, opening his eyes.
 
 "They are not entrances," Jasmine said. "They are the Seven Gates of the Heretic God Arts. In everything else, the veins the blood gave you are no different from ordinary ones. The difference is the Heretic God's own Profound Art, which they carry. It does not need to be cultivated. It is part of your veins. Each time a gate opens, the Heretic God Arts rise by one realm, and each realm has its own Heretic God's Profound Skill."
 
@@ -366,7 +378,7 @@ Jasmine smiled, and it was a very strange smile. "That's simple. A thousand time
 
 Yun Che looked at that smile and believed none of it. "It's… that simple?"
 
-"It's that simple. And you will die. Your body will burst from the inside the moment they open." Her voice dropped. "The attribute of the Heretic God Arts is Berserk. The first realm is Heretic Soul. The second, Burning Heart. The third, Purgatory. The fourth, Rumbling Heaven. The fifth, Hell Monarch."
+"It's that simple. And you will die! Your body will burst from the inside the moment they open." Her voice dropped. "The attribute of the Heretic God Arts is Berserk. The first realm is Heretic Soul. The second, Burning Heart. The third, Purgatory. The fourth, Rumbling Heaven. The fifth, Hell Monarch."
 
 "And the sixth and seventh…?"
 
@@ -425,5 +437,5 @@ SPENT: Ling Jie's "when you can beat me, I'll call you Senior Brother" (day 7) �
 - S4 · focal: Yun Che · source: Ch.44 (a place no one comes; the Indestructible Blood of the Heretic God; what it really does; the drop in his chest) and Ch.45 (the devouring; her smile and her shock; the new veins; eleven; the vow; "all fifty-four"; the Pearl's purification; her stare)
 - S5 · focal: Yun Che · source: Ch.46 ("Purifying Medicine"; the Seven Gates; the Heretic God Arts; Berserk and the five realms; death beyond the body's limit; three days in the Pearl; away from Cyan Forest Town into the range)
 SPECTATOR TEST: PASS — a scholar in a blue robe fixes in one sentence a fault Yuan has carried since he was fourteen; a Sword Soul hangs behind a boy's back and fades on the fifth breath; "Then why wait? Draw your sword"; hundreds of sword silhouettes split open by three small swords of light; an old sword stopped at the throat of the Villa Master's son, and the son bows and says "Senior Brother"; thousands of swords ring when a boy steps onto their terrace; a woman in red and gold stops smiling at the surname Chu; a girl of thirteen stamps a boy's shoulder out of joint; a drop of red light pierces his chest and he makes no sound for half a quarter of an hour; "Sky Poison… Purification!"; seven marks in the shape of the Big Dipper
-PERSONALITY TEST: PASS — cheeky with his elder ("You told me it was slow, Elder. Master told me why"); never backs from a fight and grins into it ("Then why wait? Draw your sword"); generous to the boy he beat ("Your second stroke drove me back five steps… You will make me work for this"); keeps his father's sword on the Terrace ("I have my sword, Senior Brother"); possessive and bold for his wife to the Villa Mistress's face ("If she had wanted me to forget where I belong, she would have kept me"); stubborn with Gu Yunting, then yielding only for him ("For you, not for her")
+PERSONALITY TEST: PASS — cheeky with his elder ("You told me it was slow, Elder. Master told me why"); never backs from a fight and grins into it ("Then why wait? Draw your sword"); generous to the boy he beat ("Your second stroke drove me back five steps… You will make me work for this"); keeps his father's sword on the Terrace ("I have my sword, Senior Brother"); possessive and bold for his wife to the Villa Mistress's face ("If she had wanted me to forget where I belong, she would have kept me"); stubborn with Gu Yunting, then yielding only for him ("For you, not for her") W-125 rewrite: "Master, if you have more of those, I'll take every one of them"; to the whisperers ("Some people stood here for an hour and saw only a small family's forms"); greed at the Sword Management Terrace ("If I could make them all follow me one day, would the Villa let me keep them?"); "if she says anything about my wife to my face again, I will answer her. And I'm keeping the robes."
 COST TEST: PASS — the spar costs Yuan four steps, five steps, numb arms and two cuts, and the Master tells him he paid for his gap with his shoulder; it shames the Villa Master's son in front of the disciples who have waited years; Yuan's answer to the Villa Mistress gives her jealousy a target inside the Villa seven days before she stands beside his master at the ceremony; without Qingyue his cultivation is slower; Che's shoulder is forced out of its joint and he kneels; the blood's pain is the worst he has borne, given as punishment; his veins hold no strength at all, and he cannot go back to the town for food; Jasmine's two uses of her power cost her three days in the Pearl

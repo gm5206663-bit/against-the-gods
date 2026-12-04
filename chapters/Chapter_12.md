@@ -51,11 +51,15 @@ Yuan laughed. "Elder, do you ever ask a second question?"
 
 Ling Wugou looked at him without smiling. "That is exactly what the Villa Master would say. Do not say it to their faces in your first month."
 
+"And if they say something to mine first, Elder?"
+
+Ling Wugou picked up his chopsticks again. "Then you will do as you like," he said, "and I will hear about it."
+
 That night Yuan sat cross-legged on the narrow bed to settle the fifth level of the True Profound Realm. He sent his Profound Energy through all fifty-four of his Profound Entrances, and it moved as it always had, but it moved more slowly than it had in the last four nights. For four nights Qingyue's ice and his fire had gone round as one circulation, and since that morning her Profound Energy had passed into him with nothing lost. Tonight there was only his own. He understood plainly that what the two of them had built together worked only when she was beside him. He kept going alone until midnight.
 
 Then he lay down and looked at his right hand, the hand she had held on the hilltop.
 
-*Qing Lian… tonight you are flying north-west with your master, and I am lying in a small inn next to an elder who never laughs.* When she came out of seclusion she would be at the Spirit Profound Realm. Yuan decided that when that day came, she would not find her husband still at the fifth level of True Profound.
+*Qing Lian… tonight you are flying north-west with your master, and I am lying in a small inn next to an elder who never laughs.* He closed the hand. He wanted that circulation back, and he wanted her back with it, and he had no intention of waiting quietly for either. When she came out of seclusion she would be at the Spirit Profound Realm. *Then I'll be standing there before her. My wife is not going to look down at her husband from a whole realm above him… not for one day!*
 
 ## The Small Roads
 
@@ -85,7 +89,23 @@ Gu Yunting gripped him by both shoulders, and then his face changed. "The fifth 
 
 "Then the Villa Master will want to hear how."
 
-Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, Villa disciples stopped to stare at the boy from the east with the old sword at his hip.
+Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, Villa disciples stopped to stare at the boy from the east with the old sword at his hip, and their voices carried farther than they meant them to.
+
+"That's the one the Master went east for? He's only at the True Profound Realm!"
+
+"Some small city out in the east… I heard he married into a merchant house."
+
+"Look at that sword. There's a crack in it. Is the Villa short of swords now?"
+
+Gu Yunting's face darkened, and he turned toward them. Yuan was quicker. He stopped, smiled up at the three disciples on the terrace, and patted Hengliu's hilt.
+
+"Senior Brothers, this sword has a crack in it, and it still cut off the hand of the last man who reached for my wife," he said cheerfully. "If you'd like to know how, I'm told my courtyard is somewhere near the top. Come and ask me any time."
+
+The three disciples' faces went red and then white, and not one of them answered. Gu Yunting looked at Yuan sideways as they walked on. "Ling Wugou warned you, didn't he?"
+
+"He told me not to say it to their faces in my first month, Elder. He didn't say what to do when they said it to mine first."
+
+Gu Yunting snorted, and then laughed in spite of himself.
 
 The Villa Master's courtyard was near the top of the main peak, behind a stand of bamboo. In the study, the Villa Master, Ling Yuefeng, sat writing at a desk covered with books, in a plain blue robe. He was nearly fifty, but since he had reached the Emperor Profound Realm he looked no older than thirty. His face was as smooth as jade, and his hands were so white and fine that they did not look like the hands of a man who held a sword every day. He had a gentle, scholarly manner, and he looked far more like a teacher of letters than the master of Heavenly Sword Villa.
 
@@ -141,9 +161,9 @@ He put the ring into Yuan's hand. "This is a spatial ring. Inside it are this we
 
 Yuan looked at the ring for a moment. Spatial rings were so costly that no one in the Fifth Elder's house had ever owned one. He put it on, sent a thread of Profound Energy into it, and saw the jade bottles and the coins lying inside in a space a few metres across. Then he knelt again and touched his forehead to the floor.
 
-"Thank you, Master."
+"Thank you, Master!" He raised his head, and his eyes were bright. "Master… one week's issue. If I use all of it in three days, may I draw the next one early?"
 
-"Get up. I said a bow was enough." Ling Yuefeng picked up his brush again. "Go with Elder Gu and rest. Tomorrow you start with your father's Five Returning Forms. Elder Gu says your changes from one form to the next are still rough."
+Ling Yuefeng looked at him for a moment. "If you can use all of that in three days without bursting your meridians, come and tell me, and we will talk about it. Get up. I said a bow was enough." He picked up his brush again. "Go with Elder Gu and rest. Tomorrow you start with your father's Five Returning Forms. Elder Gu says your changes from one form to the next are still rough."
 
 Gu Yunting took him down to the terrace below the Master's, to a courtyard behind a white wall. It had eight rooms around a stone yard, with trees, a pavilion, a small pond and a weapon rack holding a dozen kinds of weapons, and beyond the pond was a practice ground of its own. Behind the main room a stair went down into the rock to a stone door with no lock and no handle. When Yuan held up his token, the door opened.
 
@@ -151,9 +171,13 @@ The room behind it was bare except for a cushion on the floor, but as soon as Yu
 
 "The Villa built its courtyards over the places where the range's Profound Energy gathers," Gu Yunting said. "This one is better than most. The Master chose it for you himself. There are disciples who have been at the Villa for ten years and have never had a cultivation room of their own."
 
-"Then I will use it every night, Elder."
+Yuan breathed it in, and he grinned. "Elder, is there a better one than this anywhere on the mountain?"
 
-"See that you do."
+Gu Yunting stared at him. "…The Master's own."
+
+"Then this one will do," Yuan said. "For now."
+
+"You greedy brat!" Gu Yunting shook his head. "Use it every night, or the Master will give it to someone who will."
 
 That evening Yuan sat at the desk in the main room and wrote his first letter to his wife. Then he folded the letter and put it into the drawer, because she had told him to wait until she wrote to him first, and he did not yet know whether a letter from a Villa disciple would reach her inside Frozen Cloud Immortal Palace. Afterwards he went down into the cultivation room and cultivated until dawn.
 
@@ -193,7 +217,7 @@ Yin Long jumped back a step, and his face went white. "Spirit… Spirit Profound
 
 Nobody in Cyan Forest Town had ever seen a cultivator of the Spirit Profound Realm. Xiao Ba swung his palm once more, and the last two mercenaries flew more than ten metres and lay still. Yin Long fell to his knees and beat his forehead on the floor. "My eyes failed me! I deserve to die!"
 
-"Get rid of him," Kuangyun said.
+"Get rid of him!" Kuangyun said.
 
 Xiao Ba brought his hand down and broke both of Yin Long's arms.
 
@@ -261,13 +285,13 @@ Yun Che forced himself to breathe and took two careful steps toward her. "Little
 
 The girl stopped shaking. She stood up slowly and turned around. Her face was small and very delicate, the face of a girl of twelve or thirteen, and so beautiful that Yun Che could not look away from it, even now. Her black eyes held a pride that had nothing in common with Kuangyun's arrogance.
 
-"Unbelievable," she said, in a young voice as cold as ice. "The Sky Poison Pearl chose a useless common person like you as its master? Has the spirit of this Heavenly Profound Treasure gone wrong?"
+"Unbelievable!" she said, in a young voice as cold as ice. "The Sky Poison Pearl chose a useless common person like you as its master? Has the spirit of this Heavenly Profound Treasure gone wrong?!"
 
 ## The Inn
 
 At the inn, every dish had been brought to the table, and Xiao Ba had still not come back.
 
-"All this time… for one piece of trash?" Kuangyun put down his chopsticks with a frown. "He's probably got himself lost in this strange place. Xiao Jiu, go and look for him."
+"All this time… for one piece of trash?!" Kuangyun put down his chopsticks with a frown. "He's probably got himself lost in this strange place. Xiao Jiu, go and look for him."
 
 "Yes, Young Master." Xiao Jiu got up at once and went out in the direction Xiao Ba had taken.
 
@@ -297,7 +321,7 @@ She looked into his eyes for three breaths. "The Sky Poison Pearl, fifth of the 
 
 A blast of cold wind threw Yun Che backwards into a tree trunk. Before he understood what had happened, her face was a foot from his, and her small left hand was locked around his throat.
 
-"I'll give you two choices," Jasmine said. "Give this princess the Sky Poison Pearl, or this princess kills you now."
+"I'll give you two choices," Jasmine said. "Give this princess the Sky Poison Pearl, or this princess kills you now!"
 
 Yun Che's face went white from the pain, but he showed no fear. "If you could kill me… you would have done it already."
 
@@ -357,7 +381,7 @@ Yun Che looked at the bite on his finger. "Are you related to a dog? You bite me
 
 Yun Che's face went stiff, and his hands closed into fists. She had said aloud the truth he had been avoiding in his own heart. Far to the west, his brother would be at Heavenly Sword Villa by now. *I sent him word that I would be the one to come home first…*
 
-"I will find a way," he said through his teeth.
+"I will find a way!" he said through his teeth.
 
 "With the Sky Poison Pearl you meant to refine herbs into medicine to make yourself stronger. With your ability, how would you ever get the high-grade herbs? You'll only get yourself killed and drag this princess down with you." Jasmine raised her face, and Yun Che could see from her eyes that she had made up her mind. "Keep your foolish plans to yourself. You saved this princess's life, so this princess will repay you. Promise this princess three conditions, and this princess will give you at once a new set of Profound Veins…"
 
@@ -404,5 +428,5 @@ SPENT: Ling Yuefeng on the page (O053) · the Villa Master hears about True 5 fr
 - S6 · focal: Xiao Moshan · source: Ch.40 (the dishes served; Xiao Jiu sent)
 - S7 · focal: Yun Che · source: Ch.41 (the phrases; "Jasmine", "dyed red with blood"; the body nothing can touch; the Pearl's rank; the choke; "if I die, you die"; "Emperor Profound Realm? What's that?"; Xiao Jiu arrives) and Ch.42 (Xiao Jiu destroyed; the wolf; the Pearl's power; the bite; the veins; the offer)
 SPECTATOR TEST: PASS — an elder who asks one question and no second; a scholar in a blue robe feels Frozen Cloud ice in a boy's arms and is told no to his face; a Sword Soul drifts when its owner looks away; a token of white jade takes a boy's Profound Imprint, and a stone door with no handle opens for it; a man in silver armour kneels to a Sect guard; a boy turns at an inn door; a red shadow leaves his body and a Spirit Profound guard falls apart in the wind; "a Jasmine dyed red with blood"; "Emperor Profound Realm? What's that?"; "Profound Veins with the strength of a god"
-PERSONALITY TEST: PASS — playful with the elder who never laughs ("Elder, do you ever ask a second question?"); fixed on what he wants ("she would not find her husband still at the fifth level"); bold with his master to his face, keeping his word to Frozen Cloud ("I gave Senior Chu my word that I would not speak of it, and I mean to keep it"); "Then they will have to train harder, Elder"
+PERSONALITY TEST: PASS — playful with the elder who never laughs ("Elder, do you ever ask a second question?"); fixed on what he wants ("she would not find her husband still at the fifth level"); bold with his master to his face, keeping his word to Frozen Cloud ("I gave Senior Chu my word that I would not speak of it, and I mean to keep it"); "Then they will have to train harder, Elder" W-125 rewrite: answers the terrace disciples who mock his cracked sword on his first afternoon ("it still cut off the hand of the last man who reached for my wife… Come and ask me any time"), after Ling Wugou's warning ("He didn't say what to do when they said it to mine first"); greedy for the weekly issue ("If I use all of it in three days, may I draw the next one early?") and for the room ("Then this one will do. For now"); possessive in thought ("My wife is not going to look down at her husband from a whole realm above him").
 COST TEST: PASS — the circulation Yuan built with his wife will not run without her, so the Villa's first nights are slower than the last four; he refuses his own master on his first day and the Master is left with a question about Frozen Cloud; the letter stays in the drawer; Che's blistered feet bring him to the inn the same noon as the Sect; Xiao Ba and Xiao Jiu die, which the Sect will answer for; Jasmine's two uses of her power drive the poison deeper and cost Che his blood; she tells him the truth he has been avoiding: three entrances at most, never the Nascent Profound Realm

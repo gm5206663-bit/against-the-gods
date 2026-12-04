@@ -232,7 +232,7 @@ Yuan let the Sword Souls go. They faded and vanished, and he lowered Hengliu. Th
 
 He tossed it back. It landed with a clang at the young man's feet, and the young man's face went from white to red to white again, and he stood there with his right arm still hanging numb at his side and could not even bend down to pick it up.
 
-"Elder," Yuan said, turning to the hook-nosed elder with the same bright smile, "thank you for the pointers. If your grandson wants to ask for more, he can come to my courtyard any time. I never turn anyone away."
+"Elder," Yuan said, turning to the hook-nosed elder with the same bright smile, "thank you for the pointers. On the day of my ceremony you said you would give me your gift when I was worth one. I'm at the Spirit Profound Realm now, so by your own measure the day has come… but don't trouble yourself. Your grandson's sword was too light, and I don't suppose your gift would be any heavier. If your grandson wants to ask for more, he can come to my courtyard any time. I never turn anyone away."
 
 The hook-nosed elder looked at him for a long moment, and there was no longer anything hidden in that look. Then he turned with a flick of his sleeve and walked out of the square without a word, and his grandson picked up his sword with his left hand and followed him. Around the square, the inner disciples looked back at Yuan, and the looks in their eyes were not all the same. Some were full of awe. Some were full of something much colder. *The first level of the Spirit Profound Realm beat the seventh… then what are the rest of us, who have trained here ten years?*
 

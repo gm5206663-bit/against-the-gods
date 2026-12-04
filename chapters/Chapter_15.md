@@ -35,7 +35,13 @@ Ling Jie came in at once. He used no form at all, only plain strokes, one after 
 
 "First exchange," Gu Yunting said. "Ling Jie."
 
-A murmur ran along the edge of the ground. Ling Jie stepped back, and he could not keep the delight off his face.
+A murmur ran along the edge of the ground, and someone among the watching disciples laughed aloud.
+
+"So the Master's new disciple loses the first exchange after all!"
+
+"His first match was luck. Ling Jie went easy on him that day."
+
+Ling Jie stepped back, and he could not keep the delight off his face.
 
 Yuan rolled his right shoulder and laughed. "Good! You should have fought me like that the first time. Again!"
 
@@ -59,7 +65,7 @@ Yuan did not block it. At the last moment he laid Hengliu against the side of Li
 
 The stone split in a line two metres long. In the same instant, before Ling Jie's Profound Energy could come back out of his sword, Yuan stepped in with Return to the Deep, and Hengliu's point came to rest in the hollow below Ling Jie's collarbone.
 
-No one on the practice ground made a sound.
+No one on the practice ground made a sound. The disciple who had laughed after the first exchange had stopped laughing some time ago, and now he stared at the two-metre crack in the stone, and his face was white.
 
 "Third exchange," Gu Yunting said slowly. "Jiang Yuan."
 
@@ -338,5 +344,5 @@ SPENT: Ling Jie's second match at dawn on day 18 · four months into winter · "
 - S2 · focal: Yun Che · source: Ch.48 (four months into winter; the waterfall; the Iron Sand Vine pellets; twenty-three seconds; the levels; profound techniques after the Nascent Profound Realm; "Someone is coming")
 - S3 · focal: Yun Che · source: Ch.49 (the five fly over; the warning signs; the Burning Heaven Clan; the call; the last Star Concealing Grass; the cave; the blade), Ch.50 (the roar; the dragon; the battle; Jasmine: a true dragon; the fight drifts south; he goes round)
 SPECTATOR TEST: PASS — a boy lets a fourteen-year-old take the first exchange and laughs; a full stroke of the Heaven's Might Sword Art is turned a finger's width and splits the stone; blood runs down an old sword's hilt; a youth stands bare-backed under a winter waterfall; five black dots in a winter sky; a warning sign carved in blood-red; a hundred-foot scarlet dragon speaks; four burning blades from four directions; an invisible youth circles toward a dragon's cave
-PERSONALITY TEST: PASS — never puts a fight off ("Draw your sword, Ling Jie"; "Then come tomorrow"); laughs at losing an exchange and wins the next two by thinking; works out from his own failure where the Villa's art cannot turn; wants a stroke no one has shown him and decides he will have it
+PERSONALITY TEST: PASS — never puts a fight off ("Draw your sword, Ling Jie"; "Then come tomorrow"); laughs at losing an exchange and wins the next two by thinking; works out from his own failure where the Villa's art cannot turn; wants a stroke no one has shown him and decides he will have it W-125 rewrite: the crowd laughs at his lost first exchange, and the laugh is paid by the third.
 COST TEST: PASS — Yuan loses an exchange to a tired arm and splits both palms turning a single stroke; Che spends his last Star Concealing Grass and walks into a fight between a dragon and five Sky Profound practitioners, against Jasmine's warning

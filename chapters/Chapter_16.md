@@ -29,7 +29,7 @@ Ling Jie came back the next morning, as Yuan had told him to, and on most mornin
 
 "That it's because Senior Brother beats me." Ling Jie frowned at his sword. "She didn't say anything after that."
 
-Yuan said nothing either, and they began.
+"Then tell her that if she wants it to stop, you only have to beat me," Yuan said, and grinned. "Draw."
 
 On the twenty-ninth day, twelve days after his first lesson, Yuan's Profound Energy stopped turning back by itself. Ling Yuefeng came down the steps and watched twenty strokes, and not one of them came back.
 
@@ -39,7 +39,11 @@ On the twenty-ninth day, twelve days after his first lesson, Yuan's Profound Ene
 
 Ling Yuefeng smiled slightly and went back up the steps.
 
-Every seventh day Yuan took his token to the pellet store on the main peak and drew the next week's pellets: ten medium Profound Recovering Pellets, three Bone Quenching Pellets, three Profound Quenching Pellets and two small Heaven Returning Pellets. The Heaven Returning Pellets were for wounds, and he kept them. He used all the rest. Every night he went down into the cultivation room beneath his courtyard, where the range's Profound Energy gathered many times thicker than anywhere in Floating Cloud City, and all fifty-four of his Profound Entrances drew it in at once. In Floating Cloud City the Xiao Clan had never had pellets to give him in such numbers, and when he was small, Xiao Lie's money had gone on the medicines that eased the Sword Qi in his meridians. Here no one counted what he used.
+Every seventh day Yuan took his token to the pellet store on the main peak and drew the next week's pellets: ten medium Profound Recovering Pellets, three Bone Quenching Pellets, three Profound Quenching Pellets and two small Heaven Returning Pellets. The Heaven Returning Pellets were for wounds, and he kept them. He used all the rest. Every night he went down into the cultivation room beneath his courtyard, where the range's Profound Energy gathered many times thicker than anywhere in Floating Cloud City, and all fifty-four of his Profound Entrances drew it in at once. In Floating Cloud City the Xiao Clan had never had pellets to give him in such numbers, and when he was small, Xiao Lie's money had gone on the medicines that eased the Sword Qi in his meridians. Here no one counted what he used, except the disciples standing behind him in the line at the pellet store, who counted every bottle aloud.
+
+"He gets ten Profound Recovering Pellets, three Bone Quenching Pellets, three Profound Quenching Pellets… and Heaven Returning Pellets on top of that! I've been here eight years, and I draw three Profound Recovering Pellets a week!"
+
+The first time, Yuan turned round, shook the bottles at them so that they rattled, and said, "Then work harder, Senior Brothers. In another eight years you might get four." After that they still counted, but more quietly, and none of them would stand next to him in the line.
 
 In the first month he also took the fist-sized Beast Core that an elder had given him at the ceremony to the pellet hall, and the elder in charge there refined it into four pellets for him.
 
@@ -79,7 +83,7 @@ There were two letters inside. The first was in small, straight characters that 
 
 Yuan read it twice. *So Senior Chu made her report the day they arrived, as she said she would, and the Palace Master wanted to see all fifty-four with her own eyes.* On the morning they parted, Senior Chu had also said that once her disciple's entrances were seen, Qingyue would be taken as a personal disciple. Qingyue did not write that it had happened. What the Palace Master meant to do, Qingyue did not know yet, and neither did he.
 
-Then he read the last line again and laughed out loud in the empty room.
+Then he read the last line again and laughed out loud in the empty room. He read the line before it three times. *I sleep alone now, and I do not like it.* "Good," he said to the letter, grinning. "Then don't get used to it, Qing Lian. Your husband is the only one who will ever sleep beside you."
 
 The second letter was in Lingxi's hand.
 
@@ -113,7 +117,7 @@ The bottleneck gave way. His Profound Energy rushed through it, his meridians wi
 
 Then the Sword Qi in all fifty-four sword sheaths in his body stirred at once, very slightly. Yuan knew that feeling. He had felt it three times before, each time at the gate of a new realm, and the last time had been at thirteen, at the gate of the True Profound Realm. Above the tenth level lay the Spirit Profound Realm, and when he stepped into it, the fourth Sword Tribulation would come down on him.
 
-Yuan laughed. In four days beside Qingyue he had climbed two levels. In four months at the Villa he had climbed five, and the Villa had given him everything that Floating Cloud City never could.
+Yuan laughed aloud. In four days beside Qingyue he had climbed two levels. In four months at the Villa he had climbed five, with everything that Floating Cloud City had never been able to give him. *And it still isn't enough… not nearly enough!* He wanted the Spirit Profound Realm, and the Earth Profound Realm after it, and he wanted the tribulation that stood in his way as well. Everything the last three had done to him, at six, at nine and at thirteen, his body had taken and made its own.
 
 He went up the steps into the snow, still in his practice robe, and the snow melted on his shoulders as it fell. Then he went back inside, sat down at his desk and began next month's letter to Qingyue with the news.
 
@@ -345,5 +349,5 @@ SPENT: the first layer of the Heaven's Might Sword Art ("less than a month": twe
 - S4 · focal: Fen Moli · source: Ch.52 (the dragon's roar; the five forced toward death; the fireball; the dragon turns back; they flee burned; the man who gave the intelligence)
 - S5 · focal: Yun Che · source: Ch.52 (the dragon in the cave; Jasmine's pressure; "your gaze is cold and ruthless"; the fireball; Star God's Brilliant Annihilating Slash; four pieces; the poison erupts)
 SPECTATOR TEST: PASS — twenty strokes and not one comes back; a letter in small straight characters, "Don't fall behind me"; a youth walking back down a mountain with a dead beast's core before he lets himself break through; snow melting on a youth's shoulders; a youth with his shirt on fire behind a boulder; fifty glowing plants swept into nothing; a marble of red light under a rock; a girl of thirteen orders an Emperor Profound dragon out of its own cave and it laughs at her; a cross of blood, four equal pieces; a girl turning transparent under a boy's hand
-PERSONALITY TEST: PASS — meets Ling Jie most mornings and never turns him away; cheeky with his master ("Mine will, Master"); reads his brother's silence and guesses why; laughs at the sound of his own coming tribulation
+PERSONALITY TEST: PASS — meets Ling Jie most mornings and never turns him away; cheeky with his master ("Mine will, Master"); reads his brother's silence and guesses why; laughs at the sound of his own coming tribulation W-125 rewrite: "Then tell her that if she wants it to stop, you only have to beat me"; to the disciples counting his pellets ("Then work harder, Senior Brothers. In another eight years you might get four"); possessive over her letter ("Your husband is the only one who will ever sleep beside you"); greedy at the tenth level ("And it still isn't enough… not nearly enough!").
 COST TEST: PASS — cuts from every hunt; a Spirit Profound beast drives him back across a valley twice; the fourth Sword Tribulation now waits at the gate of the next realm; the Palace Master now knows what Chu Yueli knows (B-35); Che's shirt catches fire and his concealment is gone; Che strikes his head on a rock; Jasmine's four months of purification are destroyed in a moment, and she is dying because he took the risk she warned him against

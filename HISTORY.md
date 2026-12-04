@@ -4,6 +4,25 @@
 
 ---
 
+## 102nd pass · W-125 · 2026-12-04 · Yuan's real personality: Chapters 12–16 rewritten
+
+The author: "The Yuan rewrite: rewriting Chapters 03–16 with Yuan's real personality is waiting for your approval of the new Yuan / Do" (W-125, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: the new Yuan of Chapters 17–18 is approved; rewrite Chapters 03–16 to match. I began where W-122 found the fault worst, the Villa chapters 12–16, and read every Yuan scene in them line by line.
+
+**What I found (L74 applied as a list of every warm or grateful exchange):** in five chapters at the Villa nobody resented him except the Villa Mistress, although Ling Wugou warned on day 5 that disciples who had waited ten years "will not be pleased". Yuan thanked everyone, "heard all of it and walked on without turning his head", told Gu Yunting "Then I will use it every night", and said "I'm not sorry… He's very good". His greed showed once (Chapter 15's last line). Chapters 12–14 ran 1.6–2.7 exclamation marks per 1000 words, against canon's 7.
+
+**What I did:**
+- Chapter 12: Ling Wugou's warning gets Yuan's answer ("And if they say something to mine first?"); the terrace disciples mock him on arrival and he answers them with a smile; greed for the weekly issue and for a better room ("For now"); a possessive, greedy last thought about Qingyue at the Spirit Profound Realm.
+- Chapter 13: the whisperers mock his father's forms and lose face ("Hiss… He broke Elegant Upheaval… twice?!"); "Master, if you have more of those, I'll take every one of them"; open greed at the Sword Management Terrace ("would the Villa let me keep them?"), which Chapter 17 answers; after the Villa Mistress he promises to answer her if she speaks of his wife again, and keeps the robes.
+- Chapter 14: he answers a disciple in the square; the hook-nosed elder of Chapters 17–18 is introduced at the ceremony, withholds his gift "until the boy is worth one", and Yuan answers him. Chapter 18 now pays it: "by your own measure the day has come… I don't suppose your gift would be any heavier."
+- Chapter 15: the crowd laughs at his lost first exchange, and the laugh stops by the third.
+- Chapter 16: Ling Jie's mother answered ("you only have to beat me"); disciples count his pellets aloud ("In another eight years you might get four"); a possessive answer to her letter; greed at the tenth level ("it still isn't enough").
+- Canon register in Che's and Jasmine's lines too, where canon's people shout: 24 lines given their exclamation marks. EXCLAIM no longer warns for Chapters 12–14.
+- Records: footers' PERSONALITY TEST lines; BUTTERFLY B-42; TERMS (Senior Brothers, Junior Brother).
+
+**Found and fixed before the gates:** a possessive line in Chapter 16 that repeated Chapter 17's letter ("Keep it that way"), replaced; a closing thought in Chapter 16 that repeated Chapter 17's "This time I'm going to eat you", cut; one exclamation I put on Jasmine's quiet "…Thirteen.", reverted; four unregistered capitalised phrases, fixed.
+
+**Open, and not hidden:** Chapters 03–11 are not yet rewritten (next passes, in order 11 → 03 or 03 → 11, Chapter 09 and 11 first by EXCLAIM 0.7 and 1.5); Chapter 16 now runs over 5k words (LENGTH WARN), and Chapters 12 and 13 run longer than before.
+
 ## 101st pass · W-124 · 2026-12-04 · The butterflies in Che's thread: his brother is the city's first genius
 
 The author quoted Chapter 18's breakthrough passage ("Xia Qingyue had needed three and a half years… the first genius of the whole city!… less than five minutes!!") and said: "Not writing about yuan here is show your problem and mistake that you don't carring caringbutterfly effects and natural butterfly effects" (W-124, verbatim in `Sara/AUTHOR_WORDS.md`). He is right.
