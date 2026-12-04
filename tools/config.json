@@ -358,6 +358,10 @@
   "chapter_words": [
    3500,
    5500
+  ],
+  "part_words": [
+   1800,
+   5000
   ]
  },
  "thresholds": {

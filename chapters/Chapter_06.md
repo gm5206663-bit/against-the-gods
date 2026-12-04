@@ -16,6 +16,8 @@ is the one who broke his own grandson's foot (Chapter 05). Canon style (WRITING 
 his personality (§10), POWER_SYSTEM §6 and §7, CHARACTER_STATS §6, O039 and O057 (the hall rewritten W-75: the aura does not move him). Ends on an ongoing process (the brief's cliff rotation).
 -->
 
+# Part One
+
 ## The Eagle Seal
 
 The sky had barely begun to brighten when Xiao Yunhai, master of the Xiao Clan, was woken by urgent knocking on his door.
@@ -179,6 +181,8 @@ He bowed once more to the Clan Master and to the tablets.
 "As for the Xiao Sect, please don't worry about me either. I'm a Jiang, so their envoy won't be choosing me." He turned toward the door. "I already have a sect, Second Elder… unlike your grandson."
 
 He walked out of the hall and down the steps into the morning sun, and behind him the hall stayed silent.
+
+# Part Two
 
 ## The Pomegranate Tree
 

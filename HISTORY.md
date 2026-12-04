@@ -4,6 +4,43 @@
 
 ---
 
+## 111th pass · W-134 · 2026-12-04 · Long chapters split into two parts
+
+The author answered the length question with "Split into two parts" (W-134, verbatim with the question in `Sara/AUTHOR_WORDS.md`).
+
+**Done:**
+- **The split.** Every chapter over 5,000 words is now in **Part One** and **Part Two**, divided at the titled scene nearest the middle. Nothing was cut and nothing was renumbered. Prose is unchanged except for the two marker lines.
+- **Where each split falls** (words before / after):
+
+| Ch | Part One | Part Two | Part Two opens with |
+|---|---|---|---|
+| 03 | 2,790 | 2,496 | Three Bows |
+| 04 | 2,699 | 2,416 | Five Steps |
+| 05 | 2,437 | 2,676 | Still Tonight |
+| 06 | 2,438 | 3,091 | The Pomegranate Tree |
+| 07 | 2,817 | 2,625 | Five in the Afternoon |
+| 09 | 2,193 | 3,793 | A Gift Already Given |
+| 10 | 2,858 | 3,097 | The Name Yun |
+| 11 | 3,814 | 3,300 | The Villa's Elder |
+| 12 | 3,050 | 3,569 | Cyan Forest Town |
+| 13 | 2,963 | 4,082 | The Villa Mistress |
+| 14 | 3,349 | 1,893 | Heaven's Might |
+| 15 | 2,153 | 3,299 | The Scarlet Dragon Prohibited Region |
+| 16 | 2,978 | 2,746 | The Bead |
+| 17 | 2,919 | 4,554 | Jasmine's Tears |
+| 20 | 2,559 | 3,922 | The Black Moon Merchant Guild |
+
+- **Written into the system:**
+  - RULES §6 and WRITING §2 ("Two parts");
+  - `_common.py` reads the markers as structure (`Chapter.parts`) and keeps them out of the prose;
+  - lint_prose measures each part (1,800–5,000, `style.part_words`) and FAILs PARTS unless a split chapter has exactly two parts;
+  - a selftest mutation proves the PARTS check;
+  - LESSONS L78;
+  - STATUS marks the fifteen chapters.
+- **Gates:** run_all 0 FAIL / 21 WARN; the LENGTH warnings are gone.
+
+**Open:** Chapter 18 is 3,521 words, under 4k. The author's answer was about long chapters. Padding a short one would break §2 ("never with summary"), so I am raising it.
+
 ## 110th pass · W-133 · 2026-12-04 · The P-016 list finished
 
 The author (W-133, verbatim): "Not done yet? So done everything." **Right.** I had stopped at Ch19 and listed the rest as owed, when the order was to do it all.

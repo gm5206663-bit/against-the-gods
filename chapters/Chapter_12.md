@@ -19,6 +19,8 @@ feels Frozen Cloud energy in his disciple's arms and is refused the rest (B-39).
 First chapter of arc 2. Ends short and stark on Jasmine's offer (Chapter 11 ended quietly on the road).
 -->
 
+# Part One
+
 ## The Road West
 
 They flew west until the sun was low, over hills and then forested ridges. Ling Wugou said nothing the whole way, and the Profound Energy with which he held Yuan's body never once weakened.
@@ -180,6 +182,8 @@ Gu Yunting stared at him. "…The Master's own."
 "You greedy brat!" Gu Yunting shook his head. "Use it every night, or the Master will give it to someone who will."
 
 That evening Yuan sat at the desk in the main room and wrote his first letter to his wife. Then he folded the letter and put it into the drawer, because she had told him to wait until she wrote to him first, and he did not yet know whether a letter from a Villa disciple would reach her inside Frozen Cloud Immortal Palace. Afterwards he went down into the cultivation room and cultivated until dawn.
+
+# Part Two
 
 ## Cyan Forest Town
 

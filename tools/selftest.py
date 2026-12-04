@@ -247,6 +247,7 @@ MUTATIONS = [
     ("STATUS disagrees with footer", "sync_audit", sub("STATUS.md", "- Stage: 3", "- Stage: 2"), "two copies disagree", True),
     ("banned cliff", "lint_prose", sub(CH, "Night came down", "Little did they know it. Night came down"), "LOCK", True),
     ("duplicate paragraph", "lint_prose", sub(CH, "\n---\n\nThe elders", "\nLan Ye crossed the courtyard before the bell, sleeves tied back, and set his palm against the cold training post. Frost Step answered him; the flagstones under his heel whitened in a thin ring.\n\n---\n\nThe elders"), "DUPLICATE", True),
+    ("split chapter with three parts (W-134)", "lint_prose", sub(CH, "Night came down", "\n# Part One\n\n# Part Two\n\n# Part Two\n\nNight came down"), "PARTS", True),
     ("sentient talent", "lint_prose", sub(CH, "Night came down", "The talent whispered a warning. Night came down"), "SENTIENT", True),
     ("canon copied into narration", "lint_prose", sub(CH, "Night came down", CANON_LINE + " Night came down"), "CANON COPY", True),
     ("canon text gone: the copy check must not pass blind (W-93)", "lint_prose", lambda d: (d / "canon/text/source_001.txt").unlink(), "no canon text", True),

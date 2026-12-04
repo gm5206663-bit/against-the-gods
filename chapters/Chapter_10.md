@@ -19,6 +19,8 @@ Night 4: the author skipped the W-97 question; Sara's choice (O068, revisable) k
 Ends quiet and early-morning (Chapter 09 ended long-lyrical at sunset).
 -->
 
+# Part One
+
 ## Star Concealing
 
 On the western outskirts of Floating Cloud City stood an abandoned house without a roof. Xiao Che sat in its corner with his back against the cold wall, and he had not moved for many hours.
@@ -208,6 +210,8 @@ Xiao Che looked at her for a long time.
 She leaned her forehead against his and closed her eyes.
 
 "Are you two finished?" Grandfather's voice asked from the doorway.
+
+# Part Two
 
 ## The Name Yun
 

@@ -16,6 +16,8 @@ from Xiao Che's side (Jasmine, the grass, Lingxi), then Yuan's dawn and morning.
 Coverage: canon/SCENE_COVERAGE_005.md. Canon style (WRITING §8), no forced peace (§9), his personality (§10).
 -->
 
+# Part One
+
 ## Not Locked Out
 
 Xiao Yulong could not sleep, and an hour ago he had stopped trying, so he stood at his window with his hands clasped behind his back, gazing through the darkness toward the Fifth Elder's courtyard.
@@ -205,6 +207,8 @@ Yuan stood there until his pounding heart slowly calmed.
 *Aunt.* Lingxi was Che's aunt only by her place in the family tree, a title other people had given them, and the whole clan treated it as an unbreakable law, but Yuan had never once let other people decide what he was allowed to want. Whether those two could be together was for the two of them to decide, and no one else.
 
 He took off the red wedding robe and laid it over them both, then went back down the hill, for he still had a promise about the horses to keep.
+
+# Part Two
 
 ## Still Tonight
 

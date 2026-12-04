@@ -18,6 +18,8 @@ the Clan Master's suspicion (B-34) meets the alibi and Ling Wugou; the family le
 Last chapter of arc 1 (ARC_01). Ends on the road west, quiet, at the fork (Chapter 10 ended at dawn in the chamber).
 -->
 
+# Part One
+
 ## The Grave
 
 The Xiao Clan cemetery lay on the slope behind the clan's eastern wall, and at first light there was nobody on it but a boy kneeling in the wet grass.
@@ -225,6 +227,8 @@ Qingyue opened her eyes. Her hands were cold again for the first time in two day
 "I felt it." She rested her head against his shoulder again. "We will find out what it is when I come back."
 
 Yuan turned his head and pressed his face into the side of her neck, and breathed her in, slowly, as he did whenever the door was shut. "No," he said against her skin. "We'll find out the day I come for you. I'm not going to wait for you to come back to me, Qing Lian."
+
+# Part Two
 
 ## The Villa's Elder
 

@@ -15,6 +15,8 @@ Rewritten in canon style on 2026-12-01 (W-43): plain narration, Profound terms, 
 Coverage: canon/SCENE_COVERAGE_004.md. The night is non-explicit (O022): both are sixteen.
 -->
 
+# Part One
+
 ## The Second Person
 
 Xia Qingyue's two fingers stayed on his chest, and a thread of cool Profound Energy went on flowing into him and moving through his meridians, until the bottleneck of the fourth level of the True Profound Realm, which Yuan had been forcibly holding back since dawn, began to loosen.
@@ -232,6 +234,8 @@ Yuan was nearly at his own steps when two maids came round the corner of the gal
 The maids fled, shrieking, while Yuan stayed in the dark of the gallery until Che staggered in at his own door and shut it.
 
 The night breeze came across the yard from the wall, and it smelled exactly like a wine cellar.
+
+# Part Two
 
 ## Five Steps
 

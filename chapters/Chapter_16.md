@@ -19,6 +19,8 @@ The Flame Dragon, of the same kind as Yuan's own bloodline, dies as it dies in c
 The chapter ends on Jasmine's collapse; Chapter 17 opens with Ch.53.
 -->
 
+# Part One
+
 ## Four Months
 
 At Heavenly Sword Villa, four months went by after Ling Jie's second match, and winter came to the six summits.
@@ -152,6 +154,8 @@ He shot out from behind the boulder like an arrow leaving a bow and ran for the 
 Those few dozen metres meant life or death. Out of the side of his eye he could see the flare beginning to fade. He set his teeth and drove his legs as hard as they would go. In that danger time seemed to slow, and the cave mouth came toward him very slowly. At the last stretch he drew in a breath, kicked off from the ground with both feet and threw himself headlong at the entrance.
 
 The moment he was inside, the flare vanished completely, and the battle between the Flame Dragon and the five practitioners of the Sky Profound Realm was clear to every eye again.
+
+# Part Two
 
 ## The Bead
 

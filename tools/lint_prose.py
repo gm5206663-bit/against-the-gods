@@ -359,10 +359,20 @@ def run():
         if har > style.get("harmony_per_1000", 3.0):
             rep.warn(f"{tag} HARMONY: {har:.1f} peace/calm/balance words per 1000 — is a conflict being smoothed over? (W-44, WRITING §9)")
         lo, hi = style.get("chapter_words", [3500, 5500])
+        parts = getattr(ch, "parts", [])
+        if parts and len(parts) != 2:
+            rep.bad(f"{tag} PARTS: {len(parts)} part marker(s) — a split chapter has exactly Part One and Part Two (W-134)")
         if nw < 900:
             rep.warn(f"{tag} THIN: {nw} words — check for the summary disease (F3)")
+        elif parts:
+            # W-134: a chapter over 5k is split into two parts; each part is measured by itself
+            plo, phi = style.get("part_words", [1800, 5000])
+            for title, body in parts:
+                pw = len(C.words(body))
+                if not plo <= pw <= phi:
+                    rep.warn(f"{tag} LENGTH: {title} is {pw} words — a part runs {plo}–{phi} (WRITING §2, W-34, W-134)")
         elif not lo <= nw <= hi:
-            rep.warn(f"{tag} LENGTH: {nw} words — the chapter norm is 4–5k (WRITING §2, W-34)")
+            rep.warn(f"{tag} LENGTH: {nw} words — the chapter norm is 4–5k; over 5k it is split in two parts (WRITING §2, W-34, W-134)")
     if chs and not cgrams:
         rep.bad(f"CANON COPY: no canon text found in {', '.join(CANON_TEXT_DIRS)}; the 12-word check would pass blind (C14, W-93)")
     rep.ok(f"{len(chs)} drafted chapter(s) linted; canon text on disk: {'yes' if cgrams else 'NONE'}")

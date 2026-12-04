@@ -17,6 +17,8 @@ his personality (§10); POWER_SYSTEM §6–7 and O057 (no one in this clan below
 aura on Yulong at the grave is the honest case (Spirit 10 on Nascent 3). Ends on Xiao Moshan watching (cliff rotation).
 -->
 
+# Part One
+
 ## The Grave
 
 On the afternoon of the second day, while the whole clan shouted in its training yards, Xiao Lie climbed the rear mountain alone.
@@ -202,6 +204,8 @@ Xiao Lie walked a few more steps in silence. Then he let out a long breath that 
 "Your father would have taken the head!" he said.
 
 When Yuan came back into the courtyard, the soup was still warm.
+
+# Part Two
 
 ## Five in the Afternoon
 

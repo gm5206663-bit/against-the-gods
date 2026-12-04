@@ -135,6 +135,7 @@ STAGING: <authored material with O### rows, or none>
 OC PRESENT: yes | no — <the cause, shown as a scene>
 ```
 <prose; scenes separated by a line '---' or a '## ' heading>
+<a chapter over 5,000 words is in two parts (W-134): a line '# Part One' before its first titled scene and '# Part Two' before the titled scene nearest the middle; the markers are not prose>
 ## Footer
 ### State
 - <Line>: <value>

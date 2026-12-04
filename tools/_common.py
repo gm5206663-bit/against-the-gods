@@ -113,6 +113,16 @@ class Chapter:
         # strip title line and HTML comments from prose
         self.prose = re.sub(r"<!--.*?-->", "", self.prose, flags=re.S)
         self.prose = re.sub(r"\A\s*# Chapter[^\n]*\n", "", self.prose)
+        # W-134: a long chapter is split into two parts ("# Part One" / "# Part Two" lines before a
+        # titled scene). The markers are structure, not prose: they are cut from the prose and kept
+        # as the list self.parts (title, prose) so that length can be measured part by part.
+        part_re = r"(?m)^# Part (One|Two)[^\n]*\n"
+        pieces = re.split(part_re, self.prose)
+        self.parts = []
+        if len(pieces) > 1:
+            for i in range(1, len(pieces), 2):
+                self.parts.append(("Part " + pieces[i], pieces[i + 1]))
+        self.prose = re.sub(part_re, "", self.prose)
 
     @property
     def is_skeleton(self):

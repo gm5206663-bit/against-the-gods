@@ -20,6 +20,8 @@ weight; the questions are only his way down with face (O067, D16). Chu Yueli fee
 Ends long-lyrical (Chapter 08 ended short-stark).
 -->
 
+# Part One
+
 ## Round Him
 
 Xiao Yulong bent to the young master's ear before anyone else could move, and whispered, and the young master's smile widened as he listened.
@@ -139,6 +141,8 @@ Kuangyun's face twitched. Several of the younger generation on the left side of 
 Yuan bent his head close to his wife's ear as she came back to his side. "So she *was* here," he murmured.
 
 The corner of Qingyue's mouth moved. "Master is always close by, even when I don't know she is there."
+
+# Part Two
 
 ## A Gift Already Given
 

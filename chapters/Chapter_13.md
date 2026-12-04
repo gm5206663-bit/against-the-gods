@@ -18,6 +18,8 @@ home (Chapter 10). W-110: Yuan answers Ling Jie's challenge on the spot (the def
 Villa gives its Master's disciple what such a disciple has: places, resources, gifts (O077). Chapter 12 ended short and stark; this one ends on an ongoing process, Che walking into the range.
 -->
 
+# Part One
+
 ## The Practice Ground
 
 On the morning of the seventh day, Gu Yunting took Yuan to a stone practice ground on the terrace below the Villa Master's courtyard.
@@ -193,6 +195,8 @@ Jasmine's eyes moved slightly at the last words. Then her voice went cold again.
 "Of course not! What happened just now was an accid—"
 
 "Be quiet!" Her face went red again, and she turned her back on him.
+
+# Part Two
 
 ## The Villa Mistress
 

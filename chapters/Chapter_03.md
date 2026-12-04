@@ -15,6 +15,8 @@ Draft for the author's acceptance. Canon Ch.4–6, at the 4–5k length the auth
 Rewritten in canon style on 2026-12-01 (W-43): plain narration, Profound terms, visible phenomena.
 -->
 
+# Part One
+
 ## Ten Li of Red
 
 Floating Cloud City was the smallest city in the Blue Wind Empire, so small and remote that travellers called it a town, yet on this day the whole of it had poured out into its streets.
@@ -228,6 +230,8 @@ She knew exactly when he had begun to suppress it. It had been before dawn, at t
 At twelve, Xia Qingyue had told her master that the Frozen Cloud rule, that a disciple's heart must stay as cold and still as a frozen cloud, would never apply where Jiang Yuan was concerned. Chu Yueli had looked at her for a long time, and when the wedding day was set, she had allowed her one month in her husband's house before she must return to the sect.
 
 Beneath the beads, alone in the swaying sedan, she smiled.
+
+# Part Two
 
 ## Three Bows
 

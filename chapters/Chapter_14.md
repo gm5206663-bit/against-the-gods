@@ -19,6 +19,8 @@ house (D16). Che's thirty years with Jasmine and Yuan's first day with the Heave
 The chapter ends before canon's four months; Chapter 15 opens with them, in both threads.
 -->
 
+# Part One
+
 ## The Ancestral Hall
 
 On the sixteenth day, Yuan woke before dawn and put on the robe the Villa Mistress had brought him, white with a narrow band of blue at the collar and cuffs, the colours of the Master's own line. Over the last two days he had seen sword lights come down out of the sky onto the main peak, one after another, as the elders who had been away returned to the Villa.
@@ -212,6 +214,8 @@ Two hours later Yun Che woke to find Jasmine floating beside the pool. Her small
 Jasmine gave a scornful little laugh. "You think too much of yourself. Do you think only water comes down that waterfall? If one boulder came down with it and hit you, it would break you in two. Tell me why you're this desperate."
 
 "Because I need strength." Yun Che leaned back in the pool and looked up. "If I'd had enough strength, my master wouldn't have been driven to his death, and my family wouldn't have been humiliated at our own gate. My veins were crippled, so I had no right to chase strength. Now the heavens… no, Jasmine gave me new veins, so I have no excuse to be lazy anymore. And my brother has gone to his Villa. I sent him word that I would be the one to come home first." He looked at her. "And you, my little master Jasmine. The first thing you asked of me was to reach, in thirty years, a realm no one in the whole Blue Wind Empire has ever reached. For your sake, how could I not be desperate?"
+
+# Part Two
 
 ## Heaven's Might
 

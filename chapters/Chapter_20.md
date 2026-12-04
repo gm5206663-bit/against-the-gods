@@ -19,6 +19,8 @@ Coverage: canon/SCENE_COVERAGE_020.md (L56); plan: foundation/ARC_02.md.
 Butterflies first (W-96): B-47 (Che measures New Moon City and his three hundred coins against his brother; Lingxi: "he will write when he has something he can boast about"); B-42 (the inner disciples' envy, "Frozen Cloud's son-in-law", the grandson's circle); B-40 (the Villa Mistress's "witch" carried in Yuan's letter); B-45 (the Xia caravans both ways); B-35 (the Palace Master still silent).
 -->
 
+# Part One
+
 ## Seven Hundred Kilometres
 
 New Moon City lay in the central east of the Blue Wind Empire, and it was more than ten times the size of Floating Cloud City. Sects and clans large and small crowded the city, the Blue Wind Imperial Family kept an Imperial Profound Government here, and even the Xiao Sect and the Burning Heaven Clan had branch sects in it. So every year countless young profound practitioners poured in from every direction, hoping that a great sect would take them in.
@@ -158,6 +160,8 @@ He went back to his courtyard and took out the letter to Qingyue that still lay 
 To Grandfather and Little Aunt he wrote that he had broken through to the Spirit Profound Realm, that Elder Qiu had named his sword a low-grade Earth Profound Artifact, and that he still had heard nothing from Che. *If he writes to you first, tell him from me that I'm already in the Spirit Profound Realm and he had better hurry.*
 
 A Xia caravan had come up to the foot of the mountain with goods for the Villa's stores, and its steward would carry letters east when it left at midday. By midday both letters were in the steward's hands, and the caravan had turned east.
+
+# Part Two
 
 ## The Black Moon Merchant Guild
 

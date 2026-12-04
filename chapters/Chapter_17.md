@@ -17,6 +17,8 @@ Butterflies first (W-96): B-46 (the cloud over the Villa; the swords come); B-42
 The results are seen and tested in Chapter 18 (Qiu Shouyi on Hengliu; the Sword Souls). Chapter 17 ends with Che in the crimson flame and Yuan waking.
 -->
 
+# Part One
+
 ## The Sixth Cut
 
 "Jasmine… Jasmine…"
@@ -156,6 +158,8 @@ That night Yuan sat in his courtyard with Hengliu across his knees and finished 
 *Qing Lian,* he wrote to Qingyue, *by the time this reaches you, I will be standing in the Spirit Profound Realm right beside you. I told you I wouldn't fall behind. I hear no man may set foot in Frozen Cloud. Good. Keep it that way until I come for you.*
 
 He read it over once, grinned at the last line and left it exactly as it was. Then he went to bed and slept soundly until the hour before dawn.
+
+# Part Two
 
 ## Jasmine's Tears
 

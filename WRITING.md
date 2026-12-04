@@ -27,6 +27,8 @@ A chapter outside the band fails RULES gate 10. Choose the levels by chapter typ
 
 **Length (USER, W-34).** A chapter is **4,000–5,000 words** of prose, the length of the accepted Chapters 01 and 02 (about 3.8k and 4.4k when first accepted; about 4.1k and 4.8k after the W-46 rewrite). The length is filled with scenes, never with summary: more beats walked, more reaction in the room, more of the people in it. `tools/lint_prose.py` warns outside 3,500–5,500 (`config.json` `style.chapter_words`).
 
+**Two parts (USER, W-134: "Split into two parts").** When the source beats a chapter must walk (L54) need more than 5,000 words, the chapter is not cut and not renumbered. It is split into **Part One** and **Part Two** at the titled scene nearest its middle (`# Part One` / `# Part Two` lines, RULES §6). Each part is measured by itself (1,800–5,000, `style.part_words`); a split chapter has exactly two parts (lint PARTS fails otherwise). Fifteen chapters were split on 2026-12-04: 03, 04, 05, 06, 07, 09, 10, 11, 12, 13, 14, 15, 16, 17, 20.
+
 ---
 
 ## 3 · Dialogue share

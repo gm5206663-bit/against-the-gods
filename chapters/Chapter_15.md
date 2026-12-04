@@ -17,6 +17,8 @@ W-114 split the first draft in two (it ran to 10,000 words): this chapter ends w
 Chapter 16 holds Yuan's four months and canon Ch.51–52.
 -->
 
+# Part One
+
 ## The Second Match
 
 Yuan woke before dawn on the eighteenth day and closed his right hand. The shaking had gone out of the arm in the night, but the muscles from the elbow to the shoulder were still stiff from a whole day of the Heaven's Might Sword Art, and when he made a fist, the forearm ached. He tied up his sleeves, hung Hengliu at his hip and went down to the practice ground below the Master's courtyard.
@@ -124,6 +126,8 @@ As she said it, the look in her eyes changed, and her voice dropped. "Someone is
 "Don't people come here all the time?" Yun Che said carelessly.
 
 "Five people. Every one of them is at the Sky Profound Realm." Jasmine's brows drew together slightly, and her voice grew tense. "And one of them is already half a step into the Emperor Profound Realm!"
+
+# Part Two
 
 ## The Scarlet Dragon Prohibited Region
 
