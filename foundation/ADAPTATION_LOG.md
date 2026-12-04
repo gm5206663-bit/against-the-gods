@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 19 (split 2026-12-04, W-129: Chapter 18 cut at canon's chapter line for length (W-34); its day-148 sections and canon Ch.56 moved unchanged into Chapter 19; Chapter 18 is now canon Ch.55 and day 147); Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -60,7 +60,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
 
-## Holds and payments — Chapter 18 (draft, 2026-12-04)
+## Holds and payments — Chapters 18–19 (draft, 2026-12-04; split W-129 at canon's chapter line: Ch.55 and Hengliu's grade in Chapter 18; Ch.56, the six Sword Souls, the Villa Mistress and the ruling in Chapter 19)
 
 - **Paid:** what Hengliu is now (low-grade Earth Profound Artifact); the six Sword Souls; the thunder in his Profound Energy; the Master's bottles; the Villa Mistress's pity, answered to her face; what the Villa says about the swords; canon Ch.55–56 (deferred from Chapter 17).
 - **New:** O085 (WORKING, OPEN-18).

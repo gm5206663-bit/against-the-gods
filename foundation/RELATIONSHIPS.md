@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 19 (split 2026-12-04, W-129: Chapter 18 cut at canon's chapter line for length (W-34); its day-148 sections and canon Ch.56 moved unchanged into Chapter 19; Chapter 18 is now canon Ch.55 and day 147); Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -61,7 +61,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
 
-## What Chapter 18 moved (draft, 2026-12-04)
+## What Chapters 18–19 moved (draft, 2026-12-04; split W-129: Qiu Shouyi and the path in Chapter 18; the Master, the Villa Mistress, the hook-nosed elder, Gu Yunting in Chapter 19)
 
 - **Jiang Yuan – Ling Yuefeng:** the bottles kept and used ("Master gave it to me, so it's mine"); "He asked me for pointers… So I pointed"; "She will not forget that" / "Neither will I, Master. She was the one who said it first"; the ruling to the elders, "what you are is my disciple"; the route of the second layer given early.
 - **Jiang Yuan – Xuanyuan Yufeng:** she says "Frozen Cloud witch" to his face; he answers with Xia Qingyue's name and a promise to bring her up the mountain; her trace of pressure; her broken-off sentence; open enmity (B-40).

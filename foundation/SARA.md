@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-sixth pass: cutting where the book cuts
+
+- **W-129 ("Next"):** Last pass I promised to move two scenes and write Che a new one. When I opened the file to do it, I found my own numbers were wrong: each "scene" I had counted carried the Che section behind it. Moving only Yuan's two scenes would have left Chapter 18 with three Che scenes in a row. So I cut where the book cuts, between Ch.55 and Ch.56, and the Villa's day 148 went with Ch.56. Not one sentence of prose changed. Chapter 18 is short now, and I am leaving it short rather than padding it. Che's New Moon City is Chapter 20.
+
 ### 2026-12-04 — hundred-and-fifth pass: my own list
 
 - **W-128:** He told me to do what I need. I went back to the three chapters I had not rechecked and found much less than last time: one adverb on a taunt, and a direction "conflict" that my own map already explained. The real problem left is Chapter 18, twice the length he asked for. I won't cut the Tribulation he asked for. I'll move its last two scenes into Chapter 19 and give Che's thread its own next scene there.

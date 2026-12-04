@@ -144,4 +144,5 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/SCENE_COVERAGE_015.md` | the same for Chapter 15 (beats 387–416, canon Ch.48 from the four months to Ch.50; manhua ch.40–42 viewed in W-111; donghua unavailable) |
 | `canon/SCENE_COVERAGE_016.md` | the same for Chapter 16 (beats 415–437, canon Ch.51–52; manhua ch.43–45 viewed; donghua unavailable) |
 | `canon/SCENE_COVERAGE_017.md` | the same for Chapter 17 (beats 438–461, canon Ch.53–54; manhua ch.46–47 viewed; donghua ep.7 viewed as subtitles (W-120)) |
-| `canon/SCENE_COVERAGE_018.md` | the same for Chapter 18 (beats 462–486, canon Ch.55–56; manhua ch.48–49 viewed; donghua ep.7 rows and ep.8 read) |
+| `canon/SCENE_COVERAGE_018.md` | the same for Chapter 18 (beats 462–475 and 486, canon Ch.55; manhua ch.48 viewed; donghua ep.7 rows; split W-129) |
+| `canon/SCENE_COVERAGE_019.md` | the same for Chapter 19 (beats 476–485b, canon Ch.56; moved from 018 in the W-129 split; manhua ch.48 end–49 viewed; donghua ep.7 rows and ep.8 read) |

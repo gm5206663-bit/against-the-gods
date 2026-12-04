@@ -96,7 +96,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 
 ## Latest chapter
 
-Chapter 07, "The Hand That Reached" (canon Ch.17–24, day 3: the grave, Yulong's hand at the gate, the bride's return, the Xiao Sect's arrival, Moshan's refusal, the Powder, fourteen entrances): drafted 2026-12-02, awaiting the author.
+Chapter 19, "Star God's Broken Shadow" (canon Ch.56 and the Villa on day 148: the hook-nosed elder's grandson asks for pointers; six Sword Souls; Star God's Broken Shadow; the Villa Mistress says it to his face; the grey wolf): the second half of the W-123 draft of Chapter 18, split at canon's chapter line in W-129; drafted 2026-12-04, awaiting the author. Chapters 01–02 accepted; 03–19 drafts.
 
 ## Links & backups
 

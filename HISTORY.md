@@ -4,6 +4,23 @@
 
 ---
 
+## 106th pass · W-129 · 2026-12-04 · Chapter 18 split at canon's chapter line; Chapter 19
+
+The author: "Next" (W-129, verbatim). The owed work was the Chapter 18 split decided in W-128.
+
+**A correction to W-128 first.** The W-128 entry gave Chapter 18's four scenes as 1,035 / 2,448 / 2,910 / 1,787 words. Those counts ran from one `##` heading to the next, so the two later figures each included the Che section (`* * *`) that follows: Asking for Pointers is 1,689 and Che's Ch.56 section after it 1,215; The Villa Mistress is 1,366 and Che's "one month later" 415. The plan built on those counts (move the two Yuan scenes, add canon Ch.57 for Che) would have left Chapter 18 as Che–Yuan–Che–Che–Che, with no alternation (W-105), and Chapter 19 over 5k once Ch.57 was added.
+
+**What I did instead:** cut at canon's own chapter line.
+- **Chapter 18 — A Strength That Opposes the Heavens:** canon Ch.55 and Yuan's day 147 (The Crimson Profound Veins; The Forging Hall; Che's breakthrough). About 3,480 words: LENGTH WARN, accepted and recorded; nothing invented to pad it.
+- **Chapter 19 — Star God's Broken Shadow** (canon Ch.56's own title): Asking for Pointers; Che's corpse, month and movement skill; The Villa Mistress; one month later, the grey wolf. About 4,690 words. Yuan and Che alternate. **No prose was changed in the move**; only the cards, notes and footers were divided.
+- **Footers rebuilt for both:** Chapter 18's State rolled back to day 147 (three Sword Souls held and the tempered sheaths not yet tried; dragon abilities not yet tried; the day-148 standing removed; the unsent letter removed, since it first appears in Chapter 19); its butterflies are B-42 on the path, B-43 in Qiu Shouyi, B-47 in Che's comparison; tests re-checked against quotes that are on its page. Chapter 19 carries the W-123 State, B-42 in the match, B-40, B-46, and B-47 (Star God's Broken Shadow read as closing the distance to his brother; Yuan's letter home asking again for word from Che, nearly five months and not one letter). Every test quote was checked against the prose.
+- **Coverage:** `canon/SCENE_COVERAGE_019.md` holds beats 476–485a, moved unchanged, and 485b (the non-canon S1/S3); `SCENE_COVERAGE_018.md` now holds Ch.55 and its row 486 the forging hall only. Panels renumbered (old S4–S7 are Chapter 19's S1–S4).
+- **Records:** SYNC markers on STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, ADAPTATION_LOG, BUTTERFLY_EFFECTS (B-40, B-42, B-46, B-47 rows now cite Chapter 19 where the beat moved; B-43 stays in Chapter 18); STATUS ledger rows 18 and 19; ARC_02, POWER_MAP, TRIBULATIONS, CANON, facts.json O085; TERMS first-on-page moved to Chapter 19 for Blue Wind Continent, Star God's Broken Shadow, Star God, Profound Movement Skill, Profound Skill and Six Sword Souls (term_check FIRST).
+- **Found stale and fixed:** README's "Latest chapter" still named Chapter 07 (drafted 2026-12-02); it now names Chapter 19.
+- **Research for what comes next (not used in this pass):** canon Ch.57 read in full. Manhua ch.49 and donghua ep.8 reach Ch.57 (already recorded in W-123). Ch.57 opens Chapter 20.
+
+**Gates:** run_all 0 FAIL / 25 WARN (the new one: Chapter 19 NEGATION 14.9, prose that was Chapter 18's; Chapter 18 LENGTH 3,480 replaces its 8,100); selftest 87 mutations + 2 probes, 0 problems.
+
 ## 105th pass · W-128 · 2026-12-04 · The W-127 recheck of Chapters 07, 09 and 11, and a decision on Chapter 18's length
 
 The author: "Do whom you need" (W-128, verbatim). Read as "do what you need": carry on with the open list myself (W-35, OPEN-18).
