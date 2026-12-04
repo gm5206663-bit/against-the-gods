@@ -63,12 +63,12 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapter 16 moved (draft, 2026-12-04)
 
-- **Jiang Yuan – Xia Qingyue:** her first letter, through her father: the Palace Master examined her; Spirit 1; "I sleep alone now, and I do not like it"; "Don't fall behind me"; he laughs aloud, answers that by her next letter he will not be at the fifth level, and sends the old letter from his drawer with the new one (B-45).
+- **Jiang Yuan – Xia Qingyue:** her first letter, through her father: the Palace Master examined her; Spirit 1; "I sleep alone now, and I do not like it"; "Don't fall behind me"; he laughs aloud, answers that he is at the eighth level and will be in the Spirit Profound Realm beside her by her next letter, and sends the old letter from his drawer with the new one (B-45).
 - **Jiang Yuan – Xiao Lie, Lingxi:** a letter in Lingxi's hand; no word from Che; "if Che writes to you before he writes to me, I will never forgive either of you"; he promises to send word the moment he hears.
 - **Jiang Yuan – Yun Che (apart):** Yuan reads his brother's silence: he cannot send a letter, or he is doing something he does not want Lingxi to know about yet.
-- **Jiang Yuan – Ling Jie:** most mornings; once Ling Jie takes two of three; "because Senior Brother beats me" (B-40).
+- **Jiang Yuan – Ling Jie:** most mornings; one exchange of three on some mornings in the first weeks, none from the third month, and he still comes; "because Senior Brother beats me" (B-40).
 - **Jiang Yuan – Ling Yuefeng:** "The first layer is yours"; the winter's task; "Ling Jie's stroke couldn't come back. Mine will, Master."
-- **Jiang Yuan – Gu Yunting:** leave for the beast areas; counts the Sword Soul to the end: "Go and tell him yourself."
+- **Jiang Yuan – Gu Yunting:** leave for the beast areas; at the eighth level: "Most of our core disciples need more than a year to climb three levels of the True Profound Realm. You did it in three months", and leave for the southern valleys; counts the Sword Soul to the end: "Go and tell him yourself."
 - **Jiang Yuan – the Villa's elders:** "He turns his wrist the way Yancheng did" (B-43).
 - **Yun Che – Jasmine:** he takes the bead against her warning; she stands between him and the dragon, knocks him aside, kills it and collapses; "If you die, this princess dies too"; her body turns transparent under his hand.
 
@@ -101,7 +101,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapter 12 moved (draft, 2026-12-03)
 
-- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's Profound Imprint, the spatial ring, the monthly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
+- **Jiang Yuan – Ling Yuefeng:** three kowtows in the study; "In this room a bow is enough"; the token of his personal disciple with Yuan's Profound Imprint, the spatial ring, the weekly issue, the places of the range and the courtyard he chose himself (O077); the Master asks after the family first, measures him, hears Chu Yueli's name in silence and lets him keep his word to Frozen Cloud (O074, B-39); corrects the Sword Soul; a gentle master who notices everything.
 - **Jiang Yuan – Gu Yunting:** a laugh at the gate and both hands on his shoulders; surprise at True 5.
 - **Jiang Yuan – Ling Wugou:** one question about the frost scars; a dry warning about the Villa's older disciples.
 - **Jiang Yuan – Xia Qingyue:** apart; the circulation will not run without her (B-37); the first letter written and kept in the drawer.

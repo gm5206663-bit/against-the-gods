@@ -258,6 +258,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — ninety-third pass: I held him down
+
+- **W-115, W-116:** the author saw "True Profound 5" and asked what was going on. Then he told me to correct everything by how strong all of Yuan's foundations are. He was right. I had given Yuan one level in four months at the richest sect in the empire. That is slower than canon lets Yun Che grow with nothing but his veins and beasts to fight (Ch.190).
+- **Why it happened:** "True 6 later" was my own note, and I treated it as the goal. Then I wrote a theme on top of it, that he grows slowly without her. And I made the Villa's issue monthly when canon's is weekly. Every one of those choices pushed him down, and none of them came from the text.
+- **What changed:** O081 sets canon's measure as the floor. Chapter 16 now takes him to True 10 with the fourth Sword Tribulation at the door. Every file that holds his realm says so, and POWER_MAP is current again.
+- **I also missed** recording W-115 in the turn it came. It is recorded now.
+
 ### 2026-12-04 — ninety-second pass: two chapters where I planned one
 
 - **W-114:** "Continue." I wrote the second match, the four months and the Flame Dragon. The first draft came out at 10,000 words, twice the norm, so I split it where canon Ch.50 ends. Chapter 15 ends on Che choosing the cave, and Chapter 16 holds Yuan's winter and the dragon's death.

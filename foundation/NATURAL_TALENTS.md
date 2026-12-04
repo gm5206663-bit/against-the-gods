@@ -32,7 +32,8 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 ### 2.1 Cultivation talent
 
 - **Source:** Profound Veins of exceptional quality; 54 Profound Entrances.
-- **At sixteen:** all 54 entrances permanently open (O009). He reached True Profound at thirteen. True Profound 3 on the wedding morning, a full realm above Xiao Yulong (O030). True Profound 4 on the wedding night (Chapter 04), True 5 on night 4, True 6 later under the Villa (O017 as superseded by O055).
+- **At sixteen:** all 54 entrances permanently open (O009). He reached True Profound at thirteen. True Profound 3 on the wedding morning, a full realm above Xiao Yulong (O030). True Profound 4 on the wedding night (Chapter 04), True 5 on night 4; at the Villa, True 6 on day 33 and True 10 at the first snow, about day 138 (Chapter 16, O081).
+- **Why sixteen years gave three levels of the True Profound Realm and four months at the Villa gave five (O081):** the approved past (O017) was paid for by the place he grew in. Floating Cloud City's Profound Energy is thin; the Xiao Clan's stores are small; until about eight Xiao Lie's money went on the medicines that eased his Sword Qi (O040); his entrances opened one by one through childhood (O009), and three Sword Tribulations each took their time. At the Villa every brake but the tribulations is gone: the cultivation room gathers the range's Profound Energy (canon's Profound Gathering Tower, Ch.134), the issue comes every seven days (Ch.135), the beast areas give him fights above his level every few days (Ch.190), and the Master teaches him himself. Canon's own measure for fifty-four open veins (Ch.37: more entrances, faster cultivation; Ch.190: True 4 to True 8 in five months by fights alone) is the floor for his pace, never the ceiling.
 - **In a scene:** Profound Strength that is dense and steady for his realm; breakthroughs that come early and clean. Elders who test him see it at once.
 - **Stronger than another's 54 (USER, O047):** the sheaths, the True Dragon blood (canon C037: dragon blood expands and toughens the veins) and the Talent make his 54 carry more, flow faster and recover quicker than any other 54-open cultivator of his realm.
 - **Grows into:** faster realm breakthroughs at every stage; Profound Strength that stays denser than others of the same realm.
@@ -140,7 +141,7 @@ The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rise
 
 | Talent | Tier 1 (now) | Tier 2 | Tier 3 | Tier 4 |
 |---|---|---|---|---|
-| Cultivation | 54 entrances open; True 3 → 4 (True 5 on night 4) | Spirit–Sky | Emperor–Sovereign | Divine realms |
+| Cultivation | 54 entrances open; True 3 → 4 (True 5 on night 4; True 10 at the first snow, O081) | Spirit–Sky | Emperor–Sovereign | Divine realms |
 | Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 | Domain; tribulations 7–9 | Sword laws |
 | Metal and Space | both active: Metal in the edge, Space in distance and position (O033) | both deepen with use | Both at Intent | Both at law |
 | Weapon resonance | all weapons answer; Hengliu used | many blades | command of many blades | weapons answer his will |

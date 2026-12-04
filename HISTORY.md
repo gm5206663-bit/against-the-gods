@@ -4,6 +4,26 @@
 
 ---
 
+## 93rd pass · W-115, W-116 · 2026-12-04 · Yuan's realm measured by everything he has
+
+The author, after reading Chapter 15's footer: "Even after everything he still Yuan realm: True Profound 5. What you think what going on" (W-115). He then wrote: "Please correct everything understand properly everything accordingly completely everything. How strong adaption telent, his natural telents, bloodline, fifty-four veins(stronger than normal) resources, environment, sword body, sword and others All things" (W-116). Both are recorded in `Sara/AUTHOR_WORDS.md`. W-115 was not recorded in the turn it arrived, and that was my mistake; it is recorded now.
+
+**What was wrong:**
+1. **The pace.** The first Chapter 16 gave Yuan one level in four months at the Villa (True 5 → 6), with "more than twenty days at the bottleneck". That is below canon's own measure for fifty-four open veins. Canon Ch.37: more open entrances mean faster cultivation (twenty about twice ten). Ch.190: with all fifty-four open and fights above his level, five months could take Yun Che from True 4 to True 8. Ch.196: he crossed eight levels of the True Profound Realm in six months. Ch.134: a gathering room makes cultivation far faster. Yuan has all of that and more: fifty-four stronger than another's (O047), the Adaptation Talent, True Dragon blood (Ch.192), the Sword Heart Body, the Villa's cultivation room, its issue, its beasts and its Master.
+2. **Why I did it.** I read O055's "True 6 later, under the Villa" as a target when it was a floor. No growth plan went past True 6, so the story stalled there. I also let a theme decide his growth ("alone, four months gave one level… he did not like it"). That underestimated him, which W-110 forbids.
+3. **The resources were only for show.** The issue was monthly; canon's Inner Palace issue comes every seven days (Ch.135). The elder's Spirit Profound beast core and the Beast Cores from his hunts were never used.
+4. **A canon item used wrongly.** The first draft broke his bottleneck with a small Heaven Returning Pellet. Canon makes it a healing panacea (Ch.103, 116). It is now kept for wounds.
+5. **Stale records.** OC.md, CHARACTER_STATS, NATURAL_TALENTS and POWER_MAP still said True 5 after Chapter 16, and POWER_MAP had not moved past Chapter 07. The gates compare only STATUS and TALENT.
+
+**What was corrected:**
+- **O081 (WORKING, the author's direction W-115/W-116):** canon's measure is the floor for his pace, and his multipliers and brakes are listed. The approved past stays (O017, USER: True 3 at the wedding). It is explained by where he grew up: Floating Cloud City's thin Profound Energy, the Xiao Clan's small stores, Xiao Lie's money spent on the Sword Qi medicines, his entrances opening one by one through childhood, and three tribulations.
+- **Chapter 16 S1 rewritten.** The issue now comes every seven days, and he cultivates in the room every night. The beast core is refined into four pellets. True 6 on day 33, after the first layer. He works through the beast areas: a kind of beast met twice finds him already moving. He walks back from the mountain before he lets a breakthrough come (Ch.190), and reaches True 7 near the end of the second month and True 8 twenty days later. Gu Yunting: "Most of our core disciples need more than a year to climb three levels." Then the southern valleys, where a Spirit 1 beast drives him back twice before he kills it. True 9 comes in the middle of the fourth month, and **True 10 at the first snow**, when his fifty-four sheaths ring for the fourth Sword Tribulation. His reply to Qingyue: in the Spirit Profound Realm beside her by her next letter. Ling Jie no longer takes two of three; from the third month he takes none.
+- **The weekly issue** in Chapters 12–15 (the Master's words, the footers), VILLA.md, facts O077 and O080, TERMS (the snippets; a new row for Profound Quenching Pellets, Ch.141), and the other files that said "monthly".
+- **Records:** STATUS, STORY, WORLD_STATE, RELATIONSHIPS, TALENT §9 (True 10; Tier 1 Perfected), NATURAL_TALENTS §2.1 (the pace and why), CHARACTER_STATS §1, §4 (a "Now" column), §5.1 and §5.3, OC.md, POWER_MAP (brought from Chapter 07 to Chapter 16), SWORD_PATH, MARRIAGE, TIMELINE, ARC_02, ADAPTATION_LOG, SCENE_COVERAGE_016.
+- **Left as they are:** Chapter 15 keeps True 5 on day 18, because it is ten days after the level settled and canon's pace allows that. Qingyue's Spirit 1 in her letter is the level she had when she came out of seclusion.
+
+**Open for the author:** the pace in O081 (True 10 at the first snow, with the fourth Sword Tribulation in Chapter 17 alongside Che's Ch.55 "A Strength That Opposes the Heavens"); whether the approved past (True 3 at sixteen) should itself be raised, which would change the accepted Chapters 01–02.
+
 ## 92nd pass · W-114 · 2026-12-04 · Chapters 15 and 16: the second match, the four months and the Flame Dragon
 
 The author: "Continue" (recorded in `Sara/AUTHOR_WORDS.md` W-114). The next owed work was the chapter after Chapter 14: Ling Jie's second match at dawn on day 18, canon's four months into winter (Ch.48 end) and the Flame Dragon (Ch.49–52), with Yuan's thread at the Villa.

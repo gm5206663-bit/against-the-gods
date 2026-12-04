@@ -10,7 +10,7 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
 |---|---|---|---|---|---|---|---|---|
-| **Jiang Yuan** | 16 | True 3 | True 5 (night 4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
+| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow (§4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sword Souls); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
 | **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 soon after) | 21 natural → 54 open (night 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
 | **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | his own path (canon) | *to read* | crippled veins; Sky Poison Pearl after waking | Azure Cloud medicine and poison knowledge | none | CANON Ch.1 |
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
@@ -50,18 +50,18 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 ## 4 · Yuan's separate tracks (never merge)
 
-| Track | At the wedding | When she leaves |
-|---|---|---|
-| Profound realm | True 3 | True 5 |
-| Entrances | 54 | 54 |
-| Sword Tribulations | 3 of 9 | 3 of 9 |
-| Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit |
-| Sword Souls | 3 | 3 |
-| Bloodline | complete and pure; development open (O032); future Dragon-Phoenix God bloodline (O041) | the same |
-| Virgin Seed | intact | intact |
-| Twin Circulation | none | practised |
-| Hengliu | restored; no consciousness | the same |
-| Talent tier | 1 | 1 |
+| Track | At the wedding | When she leaves | Now (the first snow, end of Chapter 16) |
+|---|---|---|---|
+| Profound realm | True 3 | True 5 | **True 10** (True 6 day 33 → True 10 about day 138; O081) |
+| Entrances | 54 | 54 | 54 |
+| Sword Tribulations | 3 of 9 | 3 of 9 | 3 of 9; the fourth rings in his sheaths at the gate of the Spirit Profound Realm |
+| Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit | a Sword Soul held behind him through the whole Five Returning Forms without looking |
+| Sword Souls | 3 | 3 | 3 |
+| Bloodline | complete and pure; development open (O032); future Dragon-Phoenix God bloodline (O041) | the same | the same |
+| Virgin Seed | intact | intact | intact |
+| Twin Circulation | none | practised | does not run without her (B-37) |
+| Hengliu | restored; no consciousness | the same | the same; "It holds" each month (Qiu Shouyi) |
+| Talent tier | 1 | 1 | 1, Perfected |
 
 ## 5 · Yuan's battle power (assessed by the author's protocol)
 
@@ -74,11 +74,11 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equivalences as unsupported precision. Sara's W-39 and W-40 tables repeated that error. They are withdrawn here (L32).
 
-### 5.1 The ten conclusions (written at True 4, end of day 3; now True 5, day 18: the rows below stand, and §5.3 logs each fight since)
+### 5.1 The ten conclusions (written at True 4, end of day 3; now True 10, the first snow, end of Chapter 16: the rows below stand, and §5.3 logs each fight since)
 
 | # | Axis | Conclusion | Shown so far |
 |---|---|---|---|
-| 1 | Profound Realm | **True Profound 5** since the first light of day 5 (Chapter 10; was True 4, not yet settled); a Spirit Profound 1 aura did not move it on day 2 (Chapter 06, O057); True 5 on night 4; True 6 later, under the Villa (O017, O055). A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
+| 1 | Profound Realm | **True Profound 10** since the first snow, about day 138 (Chapter 16, O081); the path: True 5 at the first light of day 5 (Chapter 10), settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. A Spirit Profound 1 aura did not move him on day 2 (Chapter 06, O057). The fourth Sword Tribulation waits at the gate of the Spirit Profound Realm. A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
 | 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by three Sword Tribulations and carried by complete True Dragon blood. Not yet tested on the page | — |
 | 3 | Body with blood and Profound Energy | 54 permanently open entrances, and stronger than another man's 54 (sheaths, True Dragon blood, the Talent; O047), give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
 | 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (initial), and quick, clean recovery. Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |
@@ -109,6 +109,7 @@ File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equiv
 | 07 | Xiao Yunhai's palm at the back of his head | he knew where it was to the inch without turning (Space affinity, O033) and knew the weak step in that palm art from one sight four years ago (Absolute Sword Comprehension reading a palm art's timing); Xiao Lie's aura stopped it first, so the exchange was never tested | none |
 | 13 | Ling Jie, Spirit 2 at fourteen, three exchanges with no killing intent, judged by Gu Yunting, the Master watching (O077, W-110) | **1:** a plain stroke under half Ling Jie's strength: Backwash turns it, the raw force still drives Yuan back four steps (the seven-level gap in Profound Energy, axis 1/3), and Divided River out of it cuts Ling Jie's sleeve without skin (axis 7, the morning's correction). **2:** Heaven's Might Sword Formation, Elegant Upheaval (canon Ch.163): Ling Jie's Sword Intent finds nothing to press on (Innate Sword Heart); he reads the three crossing points of the silhouettes on first sight (Absolute Sword Comprehension: perception); three Sword Souls strike them and Cut the Shoal goes through; Yuan back five steps with numb arms, Ling Jie back three; two breaths refill the meridians (axis 3, the fifty-four). **3:** Elegant Upheaval again at full strength: Yuan is moving before it forms (axis 9, the Talent, never named), enters the wave, Backwash turns the real sword, Return to the Deep stops Hengliu at the throat (axis 8). Result: the third exchange and the match to Yuan | two shallow cuts (left shoulder, left forearm); arms numb after the second exchange; the Master: "you paid for that gap with your shoulder". Comparison allowed from this: in raw Profound Energy a Spirit 2 sword genius still drives him back; in sword reading, Intent and adaptation he took the match. Not a rank |
 | 15 | Ling Jie, Spirit 2, the second match at dawn on day 18, three exchanges with no killing intent, judged by Gu Yunting, Ling Yun and disciples watching (O079) | **1:** Ling Jie uses no formation, only plain strokes at his full Spirit Profound strength; Yuan's arm, stiff from a day of the Heaven's Might Sword Art, is a fraction slow on the third stroke: **Ling Jie's**. **2:** the same plan; Yuan has met it once, moves before each stroke, and the Returning Current Profound Art turns nine strokes past him while Ling Jie spends his strength; Divided River stops at the wrist: **Yuan's**. **3:** Ling Jie's full stroke of the Heaven's Might Sword Art; Yuan knows from his own body that its energy cannot turn back until the stroke ends, turns it a finger's width with Backwash (the stone splits two metres), and Return to the Deep stops under the collarbone: **Yuan's**. Two exchanges to one, a whole realm below (True 5 against Spirit 2) | the first exchange lost; both palms split at the base of the thumbs |
+| 16 | the beast areas and the southern valleys, days ~48 to ~138 (O080, O081) | Profound Beasts up to the tenth level of the True Profound Realm: a kind met a second time finds him already moving (axis 9); one at True 10 killed with Divided River near the end of the second month (axis 7). His first Spirit Profound beast, at the first level: it drives him back across the valley floor twice (raw strength, axis 1/3), then Hengliu goes into its throat (axis 7, 8); each later visit it drives him back less | cuts on his arms from every hunt, healed clean |
 
 ## 6 · Why he stands above his realm (USER, the author W-68; O046–O051)
 

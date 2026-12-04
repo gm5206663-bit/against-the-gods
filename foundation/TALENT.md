@@ -4,7 +4,7 @@
 
 Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07)
 
-**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 6
+**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · Perfected · True Profound 10
 
 Basis: the author's rulings (facts.json O003–O005, O009, O013, O017, O019, O022, O024); the novel's realm ladder (C006); the author's Adaptation Talent framework (Drive, SOURCE_ARCHIVE row 16), adapted to this world. Rows marked *design* are Sara's and can be revised.
 
@@ -235,12 +235,12 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 | | State |
 |---|---|
-| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 6 since the first snow, about day 138, alone at the Villa, Chapter 16, O055, O080; True 5 since the first light of day 5, Chapter 10; unmoved by a Spirit 1 aura on day 2) |
+| Tier | **Tier 1 · Mortal Foundation, Perfected** (True Profound 10 since the first snow, about day 138, at the Villa, Chapter 16, O080, O081: the top of the tier's realms, with the fourth Sword Tribulation at the gate of the Spirit Profound Realm. Path: True 5 at the first light of day 5, Chapter 10, settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. Unmoved by a Spirit 1 aura on day 2) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
-| Scale | High for his age; three Sword Tribulations passed |
+| Scale | High for his age; three Sword Tribulations passed; five levels in four months at the Villa, each settled in about two days |
 | Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); untested against far stronger cultivators in a real exchange; to be shown in scenes, not assumed |
-| Next stage | Spirit Profound and the fourth Sword Tribulation → Tier 2 |
+| Next stage | the fourth Sword Tribulation as he steps into the Spirit Profound Realm → Tier 2 (Chapter 17 or after, by the scene's causes) |
 
 ### 9.2 Gains
 
@@ -259,7 +259,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | nights 2–3 | 06–07 | no realm change; the Scarlet Flame thread takes on her cold and runs beside her current "without asking the way"; needles set at depth without searching (created talent begun: vein treatment, NATURAL_TALENTS §3.3) | opening her entrances (O019, O061) | sweat, a tired spirit, the dragon blood straining after the thread; his own fourth level left unsettled | Chapter 06 "The Thirty-Three"; Chapter 07 "Like His Name" |
 | night 4, first light of day 5 | 10 | True Profound 4 → 5 (no tier change) | after the fifty-fourth entrance and the purification of the twenty-one, Qingyue ran her new current through him on the paired cycle; it swept every channel and met the dragon blood without fighting it (O055, D09, O068) | a whole night holding the thread and his blood's heat down; Chu Yueli has now seen the method | Chapter 10 S5 |
 | day 18 | 15 | no realm change; one day of failing to stop his own energy from turning back teaches him where the Heaven's Might Sword Art is weak, and he turns a full stroke of it from the second level of the Spirit Profound Realm a finger's width; his arm adapts to Ling Jie's speed within three strokes | the first lesson's failures (O078) met in a match (O079) | loses the first exchange to a tired arm; both palms split at the thumbs | Chapter 15 S1 |
-| day 29 to the first snow (about day 138) | 16 | the first layer of the Heaven's Might Sword Art in twelve days, where most core disciples need a month; the whole Five Returning Forms with a Sword Soul behind him, held without looking, a few days short of three months; True Profound 5 → 6 at the first snow (no tier change) | the Master's lessons, the Villa's monthly issue, one small Heaven Returning Pellet after more than twenty days at the bottleneck (O080) | four months alone for one level, where four days of paired circulation gave two (B-37) | Chapter 16 S1 |
+| day 19 to the first snow (about day 138) | 16 | **True Profound 5 → 10** (True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month; True 10 at the first snow) and Tier 1 Perfected; the first layer of the Heaven's Might Sword Art in twelve days; the whole Five Returning Forms with a Sword Soul behind him, held without looking, a few days short of three months; a kind of beast met a second time finds him already moving | the Villa's environment (the cultivation room where the range's Profound Energy gathers, as canon's Profound Gathering Tower, Ch.134), resources (canon's Inner Palace issue every seven days, Ch.135, 141; Beast Cores traded; the elder's Spirit Profound Beast Core refined into four pellets), teaching (the Master's lessons; the Heaven's Might stroke driving his energy to the ends of his meridians), fights above his level (the beast areas, then the southern valleys' Spirit Profound beasts; canon Ch.190), on top of his fifty-four stronger than another's (O047), the Talent and the blood (O081) | cuts from every hunt; driven back twice across a valley by a Spirit 1 beast; the paired circulation idle without her (B-37); the fourth Sword Tribulation now waits at the next realm's gate | Chapter 16 S1 |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

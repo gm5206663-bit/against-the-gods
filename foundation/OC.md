@@ -120,7 +120,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 
 | Line | Value | Label | Row |
 |---|---|---|---|
-| Realm | True Profound 5 (night 4); True 6 later, under the Villa | USER | O017, O055 |
+| Realm | True Profound 5 (night 4); at the Villa True 6 on day 33 and True 10 at the first snow (Chapter 16) | USER; the Villa path WORKING | O017, O055, O081 |
 | Entrances | all 54 permanently open (sword-sheaths stable) | USER | O009 |
 | Sword Tribulations | 3 passed (Elementary, Nascent, True) | USER (rule; timing approved) | O004, O024 |
 | Sword Intent / Mind | Intent strong, not perfected; Mind stable, developing | USER (approved) | O024 |
@@ -131,7 +131,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Qingyue | all 54 open (his treatment) on night 4, before the dawn of day 5; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |
 | Family wound | canon's fifteen-year Reflection Gorge confinement does not happen: the frame collapsed in public (Chapter 09; the author's W-96 ruling, D16, O067). The wound that stands is Che's expulsion and the clan's hatred for the Fifth Elder's house, which Yuan leaves behind him on day 5 | CANON beat (C021) changed by USER (W-96) | C021, O067 |
 
-These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–10 are drafted (newest footer: True Profound 5, first light of day 5); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
+These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–16 are drafted (newest footer: True Profound 10, the first snow, about day 138, Chapter 16, O081); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
 
 ## Placed OCs
 

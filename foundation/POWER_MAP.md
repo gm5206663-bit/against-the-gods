@@ -1,10 +1,10 @@
-# POWER_MAP: what everyone can do, and what everyone knows, as of the end of Chapter 07
+# POWER_MAP: what everyone can do, and what everyone knows, as of the end of Chapter 16
 
 **Owns: one page that brings together every power record, as it stands at the newest drafted chapter. It decides nothing new. Each line points to the file that owns the detail; if they disagree, the owning file wins and this page is wrong.**
 
 Read this before drafting any chapter. Update it in the same pass whenever a chapter changes a realm, an art, a body or a secret (W-38).
 
-Checkpoint: **three in the morning after day 3, end of Chapter 07.** (Brought forward from Chapter 04 in the W-89 audit; it had not been updated for Chapters 05–07.)
+Checkpoint: **the night of the first snow, about day 138, end of Chapter 16.** (Brought forward from Chapter 07 in W-116; it had not been updated for Chapters 08–16.)
 
 ---
 
@@ -18,19 +18,21 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 | Track | Now | What the page has shown | Owner |
 |---|---|---|---|
-| Realm | **True Profound 4**, reached before dawn of day 2, still unsettled (he spends nights 2–3 on her entrances). Unmoved by a Spirit Profound 1 aura on day 2 (Chapter 06, O057); True 5 on the last night before she leaves (night 4); True 6 later, under the Villa (O017, O055) | the door held shut since dawn (Ch.03); the breakthrough in paired circulation; hunger at dawn (Ch.04); Xiao Bo's full aura cracks the floor and does not move him (Ch.06) | `STATUS.md`, `TALENT.md` §9 |
-| **Adaptation Talent** (O003) | Tier 1 Mortal Foundation, late Mature | **never named, even in narration** (TALENT §8, §10). Written only as results: he took her current in and made it his own (Ch.04) | `TALENT.md` |
-| **Nine-Tribulation Sword Heart Body** (O004) | 3 of 9 Tribulations; 54 entrances, each a sword sheath; Sword, Metal and Space active (O033); Innate Sword Heart (O039) | knives in his channels at seven, which quieted under her hands; the Third Tribulation at thirteen (Ch.03); the fifty-four sheaths ring at True 4 (Ch.04) | `OC.md`, `SWORD_PATH.md`, `BODIES` |
-| **Space sense** | the inborn sense of distance and position (O033) | follows Xiao Yang's hidden late-Elementary aura step by step without hearing it (Ch.04); places all 54 of her entrances and sets each needle without searching (Ch.06–07); knows the Clan Master's palm behind his head to the inch without turning (Ch.07) | `NATURAL_TALENTS.md` |
-| **Scarlet Flame True Dragon blood** (O005) | complete and pure; seven manifestations at initial mastery (O023); yang heat; Seed intact (O022) | heat rising off him when angered (Ch.02–03); dragon presence **aimed on purpose**, practised in the hills, which bows a zhengtu while a crowded street feels the edge of it (Ch.03); wine burned off (Ch.04); a cup set steaming (Ch.04); aimed aura drops Xiao Yang to his knees and breaks his foot (Ch.05); one thread of Scarlet Flame, adapted to her cold, opens her entrances (Ch.06–07) | `DRAGONS`, `TECHNIQUES.md` |
-| Sword | Returning Current art (minor); Five Returning Forms; Sword Intent since ~11; Sword Mind since ~15; Myriad Swords Return to Origin (initial, 3 Sword Souls, O010) | the lantern cut into four at the canal (Ch.03, told by the crowd); three Sword Souls at Xiao Bo's throat, brow and heart (Ch.06); two fingers and a line of Sword Intent through Yulong's wrist, a thread of it up the arm bursting every meridian (Ch.07) | `SWORD_PATH.md` |
-| **Twin Circulation** (Adapted Yin-Yang Harmonizing Circulation) | first practised on the wedding night; non-sexual; ice and fire run side by side and are never fused; his foundations take more from it than an ordinary partner's would, and it has only begun to develop (O051) | Ch.04, "Five Steps" and "Frost Under the Window" | `TECHNIQUES.md`, `DUAL_CULTIVATION` |
-| Created natural talent | harmony in paired circulation, and perceiving and treating Profound Veins, both stage 1 · Practice (WORKING, OPEN-18) | Ch.03 sedan; Ch.04 night; Ch.06–07 the treatment | `NATURAL_TALENTS.md` §3.3 |
-| **Hengliu** | high-grade Spirit Profound Artifact, restored; **part of him**, joined to his body and sword path; more power through it, above its grade in his hands (O049); carries tribulation thunder; if it breaks he pays heavily (O052); **no consciousness** until it begins to stir at Tier 2 (O014) | hangs on the chamber wall, **silent** (Ch.03–07); he went to the gate empty-handed (Ch.07) | `SWORD_PATH.md` |
+| Realm | **True Profound 10**, since the first snow (about day 138). The fourth Sword Tribulation waits at the gate of the Spirit Profound Realm. Path: True 3 at the wedding; 4 on the wedding night; 5 on night 4 (paired circulation, after all 54 of hers); settled night 8; 6 on day 33; 7 near the end of the second month; 8 twenty days later; 9 in the middle of the fourth month; 10 at the first snow (O017, O055, O081) | hunger at dawn (Ch.04); the dawn of day 5 (Ch.10); the cultivation room and the weekly issue; walking back from the mountain before he lets a breakthrough come; the sheaths ring at the tenth level (Ch.16) | `STATUS.md`, `TALENT.md` §9 |
+| Why the pace | canon's measure for fifty-four open veins is the floor (Ch.37, 134, 190, 196); his multipliers: fifty-four stronger than another's (O047), the Talent, True Dragon blood, the Sword Heart Body; at the Villa: the cultivation room, the issue every seven days, Beast Cores, the Master's teaching and the beast areas. The brakes are real: tribulations, settling, no paired circulation without her (B-37), no breakthrough in danger (O081) | Gu Yunting: "Most of our core disciples need more than a year to climb three levels" (Ch.16) | `NATURAL_TALENTS.md` §2.1, facts O081 |
+| **Adaptation Talent** (O003) | Tier 1 Mortal Foundation, Perfected (the top of the tier's realms) | **never named, even in narration** (TALENT §8, §10). Results only: her current made his own (Ch.04); Ling Jie's speed met within three strokes (Ch.15); a kind of beast met twice finds him already moving (Ch.16) | `TALENT.md` |
+| **Nine-Tribulation Sword Heart Body** (O004) | 3 of 9 Tribulations; the fourth at the gate of the Spirit Profound Realm; 54 entrances, each a sword sheath; Sword, Metal and Space active (O033); Innate Sword Heart (O039) | the sheaths ring at True 4 (Ch.04) and at True 10 (Ch.16); Ling Jie's Sword Intent finds nothing to press (Ch.13) | `OC.md`, `SWORD_PATH.md` |
+| **Space sense** | the inborn sense of distance and position (O033) | Xiao Yang's hidden aura (Ch.04); all 54 of her entrances (Ch.06–07); the Clan Master's palm (Ch.07); where everyone on the practice ground stood (Ch.15) | `NATURAL_TALENTS.md` |
+| **Scarlet Flame True Dragon blood** (O005) | complete and pure; seven manifestations at initial mastery (O023); yang heat; Seed intact (O022) | the zhengtu (Ch.03); wine and the cup (Ch.04); Xiao Yang to his knees (Ch.05); one thread of Scarlet Flame opening her entrances (Ch.06–10) | `DRAGONS`, `TECHNIQUES.md` |
+| Sword | Returning Current art; Five Returning Forms (the turn from Backwash into Divided River corrected, Ch.13; the whole sequence with a Sword Soul behind him, Ch.16); **Heaven's Might Sword Art, first layer** (day 29), the winter's task of bringing its energy back with his father's art; Sword Intent; Sword Mind developing; Myriad Swords (3 Sword Souls) | Ling Jie beaten 3–0 on day 7 (Ch.13) and 2–1 on day 18, a full Heaven's Might stroke turned a finger's width (Ch.15); a True 10 beast killed with Divided River; a Spirit 1 beast killed with Hengliu (Ch.16) | `SWORD_PATH.md`, `TECHNIQUES.md` |
+| **Twin Circulation** | does not run without Qingyue beside him (B-37); with her it gave two levels in four days | Ch.04, Ch.07, Ch.10; Ch.12 on the road | `TECHNIQUES.md` |
+| Created natural talents | harmony in paired circulation; perceiving and treating Profound Veins (opened all 54 of hers and six of Chu Yueli's, O072) | Ch.06–11 | `NATURAL_TALENTS.md` §3.3 |
+| **Hengliu** | high-grade Spirit Profound Artifact, restored; part of him (O049, O052); no consciousness; at his hip | "It holds" from Qiu Shouyi every month (Ch.14–16) | `SWORD_PATH.md` |
+| Standing and resources | the Villa Master's personal disciple, named Jiang Yancheng's son before the whole Villa (O078, B-43); token, spatial ring, the weekly issue (canon's Inner Palace issue, Ch.135, 141), the courtyard and cultivation room, the Terrace, the beast areas and the southern valleys (O077, O080) | Ch.12–16 | `characters/VILLA.md` |
 
 **Battle power** (`CHARACTER_STATS.md` §5, the author's protocol from archive 38 §9):
 - His power is ten separate conclusions, **never one "combat level"**, and the realm gap is never an automatic verdict.
-- The one general statement allowed (the author, W-68, O048): **at the same realm he is almost invincible.** Why: CHARACTER_STATS §6 (the Talent-shaped foundation, 54 stronger than another's 54, sword cultivator, the Sword Heart Body, Hengliu, his arts and master, paired cultivation).
+- The one general statement allowed (the author, W-68, O048): **at the same realm he is almost invincible.** Why: CHARACTER_STATS §6.
 - Every fight is decided by the scene's demonstrated causes and then logged in §5.3.
 
 **Real vulnerabilities, not ceilings:**
@@ -39,29 +41,32 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 - Every gain costs Profound Strength, food, rest or pain.
 - "Nothing is absolute", and nothing is self-limited.
 
-**Never his:** the Sky Poison Pearl and Yun Che's Pearl-driven silver-needle opening (Yuan may use needles to guide his own method, D08), an inborn Dragon God bloodline, and the Villa's three swords. Dragon God and phoenix power are not "never": he gains them later at the Phoenix God and Dragon God trials and makes a Dragon-Phoenix God bloodline (W-47, O041, O042).
+**Never his:** the Sky Poison Pearl and Yun Che's Pearl-driven silver-needle opening (D08), an inborn Dragon God bloodline, and the Villa's three swords. Dragon God and phoenix power come later at the trials (W-47, O041, O042).
 
-## 3 · Everyone else in arc 1
+## 3 · Everyone else
 
-| Person | Realm now | Body, arts and gear | Shown on the page | Owner |
+| Person | Realm now | Body, arts and gear | Latest on the page | Owner |
 |---|---|---|---|---|
-| **Xia Qingyue** | True 10, hidden; presents as Elementary 10. Spirit 1 soon after she leaves (O055) | Ice; Frozen Cloud Arts; 21 natural entrances; one more opened on night 2, fourteen on night 3 (36 of 54 open), the last eighteen on night 4 (O019, O061); Nine Profound Exquisite Body, whose energy turns in nine (S-12); Heart of Snow Glazed Glass ("never wrong about a person") | her cold eased his Sword Qi at seven; she pressed Frozen Cloud ice into him at thirteen; she reads his realm with two fingers (Ch.03); ice crystal and frost; Twin Circulation; candles put out with one wave (Ch.04); throws Yulong over a wall and leaves a frost palm on his stomach (Ch.06); hands wake warm (Ch.07) | `characters/XIA_QINGYUE.md`, `XIA_QINGYUE_LIFE` |
-| **Xiao Che** | Elementary 1; vein broken from outside at birth | the Pearl, which is broken but can detoxify, refine, fuse and store; Azure Cloud medicine; he needs Seven Profound Gem Grass, a Purple Veined Heaven Crystal and an Earth beast core | reads a groom's liver (Ch.03); twenty cups, then the wine poured out of his hand (Ch.04); Jasmine and the Star Concealing Grass (Ch.05); reads Yang's eyes at the infirmary (Ch.06) and Yulong's burst channels as beyond any medicine (Ch.07) | `characters/XIAO_CHE.md` |
-| **Xiao Lie** | Spirit 10 peak, for five years; the city's strongest | not stated | white knuckles; smiles and endures (Ch.03–04); his full aura on Yulong at the grave (Ch.07); his aura over the whole gate stops the Clan Master's palm (Ch.07); cannot feel Moshan at all (Ch.07) | `characters/XIAO_LIE.md` |
-| **Xiao Lingxi** | early Elementary 6 | not stated | sets out in black to steal the Powder (Ch.07) | `characters/XIAO_LINGXI.md` |
-| **Xia Yuanba** | Elementary 4; fights on par with the sixth | 9 natural entrances; veins twice normal thickness | lifts horse and rider (Ch.03) | `characters/XIA_YUANBA.md` |
-| **Xiao Yulong** | Nascent 3 → **no cultivation** (day 3) | right hand gone; arm meridians burst (O058) | slaps; the pointers; the palm and the wall (Ch.06); the gate (Ch.07) | `characters/XIAO_YULONG.md` |
-| **Xiao Yang** | Elementary 9 | — | his aura held down in the frost-covered yard (Ch.04); left foot broken, limps for life (Ch.05) | `CHARACTER_STATS.md` |
-| **Chu Yueli** | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31) | mist entrance and exit; watched from the roof (Ch.04); voice sent into Yuan's ear alone; his tea frozen in his hand (Ch.05) | `characters/CHU_YUELI.md` |
-| **Situ Xuan** / **Situ Nan** | Elementary 8 / True 10 (O036) | Xuan was weak at birth and raised on medicine | — | `characters/SITU_XUAN.md` |
-| Xiao Yunhai | not stated through Ch.38; "preeminent in the Xiao Clan" (Ch.27) | a palm art with a weak step where the wrist turns late (Yuan, Ch.07) | his palm stopped a foot short under Xiao Lie's aura (Ch.07) | `CHARACTER_STATS.md` |
-| Xiao Kuangyun | not stated through Ch.38; "average among the Xiao Sect's young" (Ch.22), yet far above Yulong (Ch.35) | — | arrives at five on day 3 (Ch.07) | `CHARACTER_STATS.md` |
-| **Xiao Moshan** | unreadable to Xiao Yunhai and to Xiao Lie (Ch.22; Ch.07) | — | one sentence stops Kuangyun; on the roof at three in the morning, felt by no one (Ch.07) | `characters/XIAO_KUANGYUN.md` §3a |
-| **Xiao Bo** | Spirit 1 (O054) | — | full aura on Yuan in the hall; three Sword Souls at his throat (Ch.06) | `characters/MINOR_CAST.md` |
+| **Xia Qingyue** | **Spirit 1**, reached in seclusion at the Frozen Cloud Immortal Palace (her letter, end of the third month; O055) | Ice; Frozen Cloud Arts; all 54 entrances open (his treatment, O019, O061), by canon's count the Heavenly God's Spiritual Veins (O070); Nine Profound Exquisite Body (S-12); Heart of Snow Glazed Glass | examined by the Palace Master herself on the day she arrived, who has not yet decided (B-35); writes through her father (B-45): "Don't fall behind me" (Ch.16) | `characters/XIA_QINGYUE.md` |
+| **Yun Che** | Elementary 4 (canon Ch.48); 54 of 54 entrances opened by the Pearl (Ch.13) | the Sky Poison Pearl; Azure Cloud medicine; Jasmine in the Pearl; the Demon Skull Vine; fifty Fire Spirit Grass; the red bead | the cave; Jasmine collapses (Ch.16) | `characters/XIAO_CHE.md` |
+| **Jasmine** | far above the empire (canon); poisoned in her soul | Star God's Brilliant Annihilating Slash | kills the Emperor Profound Flame Dragon with one strike; the poison erupts (Ch.16) | canon |
+| **Xiao Lie** | Spirit 10 peak | — | at home with the Villa's token; letters by Lingxi's hand (Ch.16) | `characters/XIAO_LIE.md` |
+| **Xiao Lingxi** | early Elementary 6 (not restated since) | — | writes his letter; "if Che writes to you before he writes to me…" (Ch.16) | `characters/XIAO_LINGXI.md` |
+| **Xiao Yulong** | no cultivation | right hand gone, arm meridians burst (Ch.07); tongue, left hand and both legs cut (Ch.10, O069) | still bedridden (Ch.16 letter) | `characters/XIAO_YULONG.md` |
+| **Chu Yueli** | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); 25 of 54 entrances (O072) | took Qingyue to the Palace Master on the day they arrived (B-35) | `characters/CHU_YUELI.md` |
+| **Ling Yuefeng** | Emperor (since 47) | the Heaven's Might Sword Art | "The first layer is yours" (Ch.16) | `characters/VILLA.md` |
+| **Ling Jie** | Spirit 2 (fourteen to fifteen; canon: Spirit 3 at fifteen, Ch.161) | the Heaven's Might Sword Art and Formation | spars with Yuan most mornings; none of three from the third month (Ch.16) | `characters/VILLA.md` |
+| **Ling Yun** | not stated on the page; canon: Spirit 9 when he took the top seat at seventeen (Ch.164), Earth by the next tournament (Ch.168) | — | at the practice ground on day 18 (Ch.15) | `characters/VILLA.md` |
+| **Gu Yunting** | Sky (level open) | — | counted the Sword Soul to the end; leave for the beast areas and the southern valleys (Ch.16) | `characters/VILLA.md` |
+| **Ling Wugou** | Sky 8 (rumoured, canon Ch.204) | — | the inner vest at the ceremony (Ch.14) | `characters/VILLA.md` §5b |
+| **Fen Moli** | Sky 10 | First Elder of the Burning Heaven Clan | fled burned with four elders (Ch.16) | canon Ch.52 |
+| **Xiao Kuangyun / Xiao Moshan** | as before; Moshan unreadable | — | gone east from Cyan Forest Town on day 18 (B-38); took Xiao Chengzhi away | `characters/XIAO_KUANGYUN.md` |
+| **Xiao Bo** | Spirit 1 (O054) | — | (rested) | `characters/MINOR_CAST.md` |
 
-**Arithmetic:**
-- Qingyue True 10 against Yuan True 3 was **seven levels** at the reveal; it is **six** since dawn of day 2.
-- Xiao Lie, at Spirit 10, stands one realm and six levels above Yuan's True 4.
+**Arithmetic (now):**
+- Qingyue at Spirit 1 stands one level above Yuan's True 10, across a realm boundary.
+- Ling Jie at Spirit 2 stands two levels above him; on day 7 the gap was seven.
+- Xiao Lie, at Spirit 10, stands ten levels above him.
 
 ## 3b · Backing: who stands behind whom (W-84, O063)
 
@@ -82,13 +87,13 @@ Realm is not the only weight. Before any person or power acts against someone, a
 | Secret | Who knows it now |
 |---|---|
 | S-01 the Adaptation Talent | nobody, Yuan included |
-| S-02 a complete, pure dragon line | Yuan (the basic truth). Qingyue suspects more after the wedding night and the thread in her channels |
-| S-04 the 54 entrances | Yuan and Qingyue; under way (fifteen of 33 by night 3), finished on night 4. Chu Yueli does not know yet |
-| S-06 Che's Pearl and past life | Che only. Yuan has seen the liver reading and the wine; Qingyue has seen the bow |
-| S-10 Che is not Xiao Ying's son | Xiao Lie; Yulong since the grave (Ch.07). Che, Yuan and Lingxi do not know yet |
-| S-07 Qingyue's True 10 | Qingyue, Chu Yueli, Yuan (since Ch.04). Her father knows only that she is a Frozen Cloud disciple, not her realm (Ch.04: "the only person who knows is my father" is said of the sect) |
-| S-08 Yulong and Yang behind the poison | Yulong and Yang. Che suspects poison; Yuan has the footprints and Yang's own words under pressure (Yulong for the window; "kitchens" unasked); he has left the porridge to Che ("still yours", Ch.07). Che knows Yulong paid, from Yang's eyes (Ch.06). Power settles this, not proof (canon/study/POWER_SYSTEM.md §2) |
-| Che's three treasures | Che only; he asks Qingyue in canon Ch.10 |
+| S-02 a complete, pure dragon line | Yuan (the basic truth); Qingyue suspects more |
+| S-04 the 54 entrances | Yuan, Qingyue, Chu Yueli (Chapter 10) and, through her report, the Palace Master (Chapter 16, B-35) |
+| S-06 Che's Pearl and past life | Che; Jasmine (the Pearl) |
+| S-07 Qingyue's true cultivation | the city knows she is Chu Yueli's disciple since Chapter 09 |
+| S-10 Che is not Xiao Ying's son | Xiao Lie, Yulong, Che and Lingxi (Chapter 10) |
+| S-13 the Master's personal disciple | the whole Villa since the ceremony (day 16) |
+| S-14 the entrances he can open through her energy | Yuan, Qingyue, Chu Yueli; Ling Yuefeng felt Frozen Cloud energy and was refused the rest |
 
 ## 5 · Corrections made by this audit (W-38)
 
@@ -103,3 +108,11 @@ Realm is not the only weight. Before any person or power acts against someone, a
    - TECHNIQUES SYNC
    - CHARACTER_STATS "to read" cells now carry what canon states, or say that canon is silent
    - `tools/coherence_check.py` LEVEL now fails if TALENT.md's level and STATUS's level disagree
+
+## 6 · Corrections made in W-116
+
+1. This page was still at Chapter 07. It now stands at Chapter 16.
+2. Yuan's realm: the first Chapter 16 gave him one level in four months at the Villa (True 6), below canon's own measure for fifty-four open veins (Ch.190). It is now True 10, by the path in §2 (O081).
+3. The Villa's issue was monthly; canon's Inner Palace issue comes every seven days (Ch.135). The Master's disciple now draws it weekly.
+4. The first Chapter 16 broke his bottleneck with a small Heaven Returning Pellet. Canon makes that pellet a healing panacea (Ch.103, 116). It is now kept for wounds.
+

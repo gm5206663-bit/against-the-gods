@@ -111,7 +111,7 @@ She stays with him four days (the author, W-72). Day 1 is the wedding; she leave
 | night 4 · the last night | the last eighteen and the purifying of the 21; then **True 5** through the 54, the blood, the sword body and the paired session | before the dawn of day 5: **all 54**, Heavenly God's Spiritual Veins (the name is held off the page until Chu Yueli says it in Chapter 11, as in canon Ch.37; foundation/TERMS.md Held, W-99); learning the new circulation |
 | day 5 · afternoon | leaves with her and Ling Wugou; the parting comes on the road (O056) | leaves with Chu Yueli; **Spirit 1** after she leaves, through her own cultivation on the new Veins |
 
-Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes in his first weeks under the Villa (date open). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
+Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes on day 33 under the Villa, and True 10 at the first snow (O081: the Villa's environment, resources and beasts on top of his foundations, measured against canon's own pace for fifty-four veins). (O017 and O025 are superseded in part by O055.) Every breakthrough is shown through accumulation, practice and time, never as a reward for affection.
 
 ## 6 · The long-distance marriage
 
