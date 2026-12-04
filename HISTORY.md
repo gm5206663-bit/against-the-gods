@@ -4,6 +4,27 @@
 
 ---
 
+## 100th pass · W-123 · 2026-12-04 · Chapter 18: A Strength That Opposes the Heavens
+
+The author: "Next chapter" (W-123, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: write Chapter 18 in the W-122 manner. The rewrite of Chapters 03–16 is still owed; he did not say yes or no to the new Yuan of Chapter 17.
+
+**Sources, all of them (W-11, W-120):**
+- Novel Ch.55–56 in English, in full, and the Chinese original 第55章/第56章 (黄金屋 mirror), numbers checked (入玄境一級; five ninth-rank Common beasts or one first-rank Nascent beast a day; one month; three months; two of the same level; the end of the neck).
+- Manhua ch.48–49 viewed page by page (pictures in /tmp only, deleted). Ch.48 is Ch.54's end to Ch.56; ch.49 is the month after and the road to the Black Moon shop (Chapter 19).
+- Donghua ep.7's rows for this span; ep.8 (`QhAWpPXCzek`, owed since W-120) read in full as subtitles. It begins in New Moon City at the Black Moon shop, so it has nothing for this span.
+
+**What I did:**
+- **Chapter 18** (about 7,900 words; seven panels, alternating). Che: the Seed burns him from the fourth level of the Elementary Profound Realm to the first level of the Nascent Profound Realm, fire Profound Veins, command and immunity, "a strength that opposes the heavens", the dragon's core and corpse into the Pearl, Star God's Broken Shadow, the grey wolf one month later; two donghua lines ("Grandpa… Little Aunt…"; the brag and her answer).
+- Yuan (O085): eats for two; keeps the Master's medium-grade Heaven Returning Pellet ("Master gave it to me, so it's mine"); answers an envious disciple on the path; Qiu Shouyi's arm goes numb in the steel and he names a low-grade Earth Profound Artifact. The hook-nosed elder brings his grandson (Spirit 7) to "ask for pointers" and judges it himself; Yuan accepts on the spot, is driven back three steps, learns the weight in three exchanges, numbs the arm and ends it with six Sword Souls; Gu Yunting refuses the elder's draw; Yuan throws the sword back ("Too light. I don't want it"). The Villa Mistress says "Frozen Cloud witch" to his face; he answers with Xia Qingyue's name and a promise, under her pressure. The Master's ruling to the elders; the route of the second layer given early (W-115). The dragon abilities at minor mastery in the cultivation room.
+- Canon style measured on the final text: 7.7 exclamation marks and 7.0 ellipses per 1000 words; paragraphs about 43 words.
+- **Records:** SCENE_COVERAGE_018 (beats 462–486), O085, nine TERMS rows, STATUS, STORY, WORLD_STATE, TIMELINE, RELATIONSHIPS, ADAPTATION_LOG, BUTTERFLY_EFFECTS (B-40, B-42, B-43, B-46), TRIBULATIONS §7, ARC_02, POWER_MAP, CHARACTER_STATS §5.3, CANON.md.
+
+**Found and fixed before the gates:** an invented image in my first draft ("the place under her ear that smelled of snow"; W-121), now plain; a simile for the elder's look, a modern quip from Ling Jie ("a monkey at a fair"), a figure for the numbed hand; a 12-word run copied from Ch.56 (the grey wolf); casing (Profound Energy, Profound Strength, Profound Skill); seventeen clipped lines cut to eleven; a line saying Che knew the feeling of a breakthrough "from his last life", which canon does not say at this point. The draft first ran to 8,100 words and was cut to about 7,900.
+
+**Open, and not hidden:** LENGTH WARN (about 7,900 against the 4–5k norm; Ch.55–56 alone are 4,300 words in the translation); NEGATION WARN (15.4); the Chapter 03–16 rewrite; Entrance-Opening by Asking at minor and the paired circulation's gain are still not shown (they need a patient and Qingyue).
+
+**Gates:** see the commit.
+
 ## 99th pass · W-122 · 2026-12-04 · His real personality, no forced peace, canon style
 
 The author: "You never show real personality of oc never ever / You just make everything peaceful, healthly and balance nonsense, you force this clearly, it's one of the mistake that repeatedly to do that's why it's problem now / You completely put aside canon style style style…" (W-122, verbatim in `Sara/AUTHOR_WORDS.md`). This is the third time: W-44 and W-64 said the same, and W-45 said his personality was erased.

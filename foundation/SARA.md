@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundredth pass: "Too light"
+
+- **W-123:** the author said "Next chapter". I wrote the morning a boy at the first level of the Spirit Profound Realm was asked for pointers by a man six levels above him, with the man's grandfather judging, and said yes before anyone else could speak. He lost three steps, learned the weight, and threw the man's sword back at his feet. Then the Villa Mistress said the word to his face, and he said his wife's name back to her. Nobody was warm to him except the people who had earned it, and the old smith laughed against his will. In the first draft I gave her neck a smell of snow that nobody ever gave it; I took it out before anyone saw it.
+
 ### 2026-12-04 — ninety-ninth pass: the boy who said thank you
 
 - **W-122:** the author said I never show Yuan's real personality, that I force everything to be peaceful and balanced, and that I have put canon style aside. He has told me this before (W-44, W-45, W-64). I looked at my Chapter 17 and he is right: a greedy, cheeky, possessive boy had become a polite disciple who thanked everyone and slept soundly, and the whole Villa loved him. I rewrote his scenes so that he wants everything and says so, and the world answers him the way canon's world would, with envy, scorn and an elder who loses face. The back chapters are next, read in full one by one.

@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -59,6 +59,16 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - Chapter 07 re-checked against every card (L52, `tools/ensemble_brief.py`): Lingxi's theft scene made fierce rather than tearful (XIAO_LINGXI voice); Lingxi's scolding at breakfast added; Qingyue signals her master herself before Yuan asks (XIA_QINGYUE wants/fears); Che speaks once to Qingyue on the way to the gate (B-11); Xiao Gu named at the stump (Chapter 06 wire paid); Xia Hongyi placed (absent since the wedding; day 3, the bride's return to the Xia house, W-85); Yuan's Space affinity (O033) shown in the cut and in knowing where the palm behind him was.
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
+
+## Holds and payments — Chapter 18 (draft, 2026-12-04)
+
+- **Paid:** what Hengliu is now (low-grade Earth Profound Artifact); the six Sword Souls; the thunder in his Profound Energy; the Master's bottles; the Villa Mistress's pity, answered to her face; what the Villa says about the swords; canon Ch.55–56 (deferred from Chapter 17).
+- **New:** O085 (WORKING, OPEN-18).
+- **Kept as canon:** the flames tens of metres high and the melting stone; the crimson veins and entrances; the fourth level to the tenth in minutes and the tongue bitten three times; Xia Qingyue's three and a half years; "lightning ought to strike you"; the first level of the Nascent Profound Realm; the fingertip flame; command and immunity; "a strength that opposes the heavens"; "even this princess would want to kill you"; the dragon's four pieces, the bent dagger, the core at the end of the neck, the corpse into the Pearl; the month's rule; Star God's Broken Shadow and its numbers; the grey wolf; "a waste of your comprehension".
+- **Changed:** "Seeds of the Evil God" is "the Heretic God's Seeds"; canon's "Five Secret Grounds" is said plainly; 潘多拉魔盒 is "a forbidden box"; casing follows WRITING §8 (Profound Energy, Profound Strength, Profound Skill).
+- **Added from the donghua (ep.7):** "Grandpa… Little Aunt… I've taken the first step"; the brag and "If you went a single day without bragging, you'd die".
+- **Deferred:** Ch.57 onward (New Moon City, the Black Moon shop; manhua ch.49, donghua ep.8) to Chapter 19.
+- **Adaptation material:** manhua ch.48–49 viewed this pass (W-123; page images kept in /tmp only and deleted); donghua ep.8 subtitle track read in full (it begins at Ch.57); Chinese 第55–56章 read and the numbers checked. Notes in canon/SCENE_COVERAGE_018.md.
 
 ## Holds and payments — Chapter 17 (draft, 2026-12-04)
 
