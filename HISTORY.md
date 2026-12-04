@@ -4,6 +4,24 @@
 
 ---
 
+## 110th pass · W-133 · 2026-12-04 · The P-016 list finished
+
+The author (W-133, verbatim): "Not done yet? So done everything." **Right.** I had stopped at Ch19 and listed the rest as owed, when the order was to do it all.
+
+**Done.** I read every original section from Ch18 S2 back to Ch01 S2 against WRITING §11 (table in AUDIT_W132 §W-133). Fixes:
+- **Names.** Shao Kuan is named at his first appearance (Ch14, by Gu Yunting) and is now the sneerer on the path (Ch18), so the pellet store (Ch20) pays that setup off.
+- **Canon's voice.** Ling Jie uses "this young master" in Ch13, 16 and 17.
+- **Melodrama.** Lingxi's "never forgive" (Ch16) is replaced.
+- **A broken line.** Ling Yun's "He is." (Ch13) is fixed.
+- **A false fact.** In Ch12 Hengliu "cut off the hand"; Ch07 has Sword Qi from the fingertips. The line now agrees with Ch07.
+- **Clarity.**
+  - The kneeling line in Ch06 is clear now.
+  - In Ch10 Xiao Yunhai now "sat by his son's bed".
+- **Syncs.** All synced in TERMS, VILLA §5c, RELATIONSHIPS, STATUS and the Ch20 footer.
+- **Ch01–02.** Not changed, so no REVISION record is needed.
+
+**Open:** chapter length against W-34. Fifteen chapters run over 5k and Ch18 is under 4k. I am asking the author to choose between cutting and splitting.
+
 ## 109th pass · W-132 · 2026-12-04 · Every author word re-checked; people named, facts corrected
 
 The author (W-132, verbatim in `Sara/AUTHOR_WORDS.md`): "Note it. You don't fully what i said you, check everything i said from start now do fully." **He is right.** In W-131 I fixed one scene and left the same faults standing in others. I also left a fact in Chapter 20 contradicting Chapter 19, and a stale realm in CHARACTER_STATS.

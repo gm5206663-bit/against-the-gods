@@ -140,7 +140,7 @@ The First Elder Xiao Li stared at those three points of light, and his mouth ope
 
 "It's mine," Yuan said. "The Villa only wants it."
 
-He looked at Xiao Bo across the length of the hall. "Second Elder, your grandson is alive because I chose it. In this city, nobody below the Fifth Elder can make me kneel, and today you've made very sure that the whole clan knows it."
+He looked at Xiao Bo across the length of the hall. "Second Elder, your grandson is alive because I chose it. In this hall I kneel to my grandfather, to the Clan Master's seat and to the tablets. Nobody else makes me kneel, and today you've made very sure that the whole clan knows it."
 
 He closed his hand, and the three Sword Souls dimmed and vanished.
 

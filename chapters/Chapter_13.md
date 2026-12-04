@@ -66,7 +66,7 @@ That same morning of the seventh day, while he was still at five breaths, a boy 
 
 "Jie'er," said Ling Yuefeng without turning around. "Go back to your own practice."
 
-The boy stayed where he was for a moment, then came across the ground and stopped in front of Yuan. "I'm Ling Jie. When you can beat me, I'll call you Senior Brother."
+The boy stayed where he was for a moment, then came across the ground and stopped in front of Yuan. "I'm Ling Jie. When you can beat this young master, I'll call you Senior Brother."
 
 "Elder Gu, what is he at?" Yuan asked.
 
@@ -134,7 +134,7 @@ The young man in white came over. He was eighteen or nineteen, tall, with a hand
 
 The disciples who had whispered found that they had urgent practice of their own somewhere else.
 
-"He is. He also used Elegant Upheaval twice, and he will hear about that from Father tonight." Ling Yun looked at Ling Jie, who had gone red again. "Father told me this morning that I am to show you the Villa. I will come for you tomorrow, after the morning practice."
+"Then my brother had the worse one," Ling Yun said. "He used Elegant Upheaval twice against a True Profound junior, and he will hear about that from Father tonight." Ling Yun looked at Ling Jie, who had gone red again. "Father told me this morning that I am to show you the Villa. I will come for you tomorrow, after the morning practice."
 
 That night Yuan cultivated alone in the room beneath his courtyard. With Qingyue gone, the circulation went more slowly than it had in the four nights with her, but the Profound Energy of the range gathered there and was drawn into his meridians without his having to draw it, and he kept at it until midnight.
 

@@ -145,7 +145,7 @@ Ling Jie heard it from Gu Yunting. He came over before dark, stood in the courty
 
 "That's right."
 
-"…You still owe me a match." Ling Jie's round face went red. "I've lost to you twice! If you get struck to death before I win one back, I'll never be able to lift my head in front of the disciples again! So you'd better come down from that summit alive, do you hear me?"
+"…You still owe me a match." Ling Jie's round face went red. "I've lost to you twice! If you get struck to death before this young master wins one back, I'll never be able to lift my head in front of the disciples again! So you'd better come down from that summit alive, do you hear me?"
 
 Yuan laughed. "Then come and watch closely. Watch me take it, and see how far behind me you are."
 

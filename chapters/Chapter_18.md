@@ -85,11 +85,11 @@ The path to the forging hall went past the inner disciples' practice grounds. Th
 
 "Hmph. If the Master favoured any of us like that, we'd be in the Spirit Profound Realm too. A sixteen-year-old brat from some small city, and the whole Villa has to look at him…"
 
-The last voice was low, but Yuan's ears had always been good, and since the tribulation they were better. He stopped on the path, turned his head and looked straight at the disciple who had spoken, a man in his twenties with a long sword on his back. Then he smiled very brightly and raised the half-eaten bun in greeting.
+The last voice was low, but Yuan's ears had always been good, and since the tribulation they were better. He stopped on the path, turned his head and looked straight at the disciple who had spoken. Yuan knew him: Shao Kuan, twenty-one, at the fourth level of the Spirit Profound Realm, the disciple who had complained of his six years on the morning of the ceremony. He trained under Elder Zhuang Kui's line and walked a step behind Zhuang Kui's grandson wherever he went. Then he smiled very brightly and raised the half-eaten bun in greeting.
 
 "Senior Brother, if you want to know why your sword likes me better, you can always come and ask me yourself."
 
-The man's face went from red to white, and in the end he turned his face away and said nothing at all. Yuan went on along the path with the bun in his mouth, in very good spirits.
+Shao Kuan's face went from red to white, and in the end he turned his face away and said nothing at all. Yuan went on along the path with the bun in his mouth, in very good spirits.
 
 In the forging hall a dozen hammers were ringing on steel. Qiu Shouyi was at the back of the hall, bent over an anvil with a half-shaped blade on it, and when he raised his head and saw who had come in, he put down his hammer in the middle of a stroke.
 

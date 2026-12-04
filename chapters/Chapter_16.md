@@ -27,7 +27,7 @@ Ling Jie came back the next morning, as Yuan had told him to, and on most mornin
 
 "What did you tell her?" Yuan asked.
 
-"That it's because Senior Brother beats me." Ling Jie frowned at his sword. "She didn't say anything after that."
+"I told her it's because Senior Brother beats me, and this young master is going to keep coming until he beats Senior Brother back." Ling Jie raised his chin. "She didn't say anything after that."
 
 "Then tell her that if she wants it to stop, you only have to beat me," Yuan said, and grinned. "Draw."
 
@@ -99,7 +99,7 @@ The second letter was in Lingxi's hand.
 
 *Your grandfather*
 
-Below it, in the same hand but written much faster, was one more line. *Yuan, if Che writes to you before he writes to me, I will never forgive either of you. Lingxi.*
+Below it, in the same hand but written much faster, was one more line. *Yuan, if Che writes to you before he writes to me, I'll pull both your ears the day you come home. Lingxi.*
 
 Yuan put the two letters side by side on the desk. Che had left for New Moon City on the same day that he had left for the Villa, more than three months ago. By now Che would long since have reached New Moon City, and in all that time he had not written to Little Aunt once. *Either he can't send a letter from where he is, or he's doing something he doesn't want her to know about yet.* Yuan knew his brother, and he thought the second was more likely.
 

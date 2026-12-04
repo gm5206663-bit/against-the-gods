@@ -43,7 +43,9 @@ Yuan heard all of it. At the last voice he turned his head, found the disciple w
 
 "Six years? Senior Brother, Ling Jie is fourteen, and he's on the practice ground every morning," he said. "Take one exchange from him, and I'm sure the Master will look at you twice."
 
-The man's face went purple. Someone behind him laughed and stopped at once. Gu Yunting, walking ahead, did not turn round, but his shoulders shook once.
+The man's face went purple. Someone behind him laughed and stopped at once. Gu Yunting, walking ahead, did not turn round, but his shoulders shook once. "Shao Kuan," he said quietly, so that only Yuan heard. "Twenty-one, the fourth level of the Spirit Profound Realm. He trains under the line of the hook-nosed elder you will see on the steps, and he has wanted the Master's eye since the day he came up the mountain. Now he will want your head as well."
+
+"Then he can come and ask for it, Elder," Yuan said.
 
 Ling Yuefeng stood at the top of the steps before the closed doors of the hall, in a robe of plain dark blue. The Villa Mistress stood beside him in red and gold, as she had to stand on such a day, and her face showed nothing at all. To the left of the steps stood the Villa's elders, more than ten of them, Ling Wugou among them. Yuan did not know the others. Their eyes went over him one by one, measuring. One of them, a thin old man with a hooked nose, looked at him for only a moment and then looked away, as though there were nothing there worth looking at. Ling Yun and Ling Jie stood together at the end of the elders' line. Ling Jie gave him a broad grin. Ling Yun nodded once.
 

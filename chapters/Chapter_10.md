@@ -385,7 +385,7 @@ Yuan rolled his mother's needles back into their worn red cloth, set them aside,
 
 "So he made Yulong pay for the porridge himself after all." Yuan laughed against her neck. "Good! Very good!" Then he was quiet for a moment. "I wanted to make him pay for that porridge myself… but Che was the one who drank it, so he had the first right."
 
-Qingyue raised her warm hand and laid it on the back of his head. Outside in the courtyard, Uncle Hong had begun sweeping ash off the flagstones. Somewhere on the road from the west, the Villa's elder was on his way to Floating Cloud City, and in the Clan Master's courtyard, Xiao Yunhai lay beside his son and swore that Xiao Che would pay for this with his life.
+Qingyue raised her warm hand and laid it on the back of his head. Outside in the courtyard, Uncle Hong had begun sweeping ash off the flagstones. Somewhere on the road from the west, the Villa's elder was on his way to Floating Cloud City, and in the Clan Master's courtyard, Xiao Yunhai sat by his son's bed and swore that Xiao Che would pay for this with his life.
 
 ## Footer
 ### State
