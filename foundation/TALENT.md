@@ -2,7 +2,7 @@
 
 **Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.** His natural talents themselves are in `NATURAL_TALENTS.md`.
 
-Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07)
+Holder: Jiang Yuan · Checkpoint: the first snow, about day 138, age sixteen (end of Chapter 16; the ledger is §9.1)
 
 **Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · Perfected · True Profound 10
 
@@ -240,7 +240,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed; five levels in four months at the Villa, each settled in about two days |
 | Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); untested against far stronger cultivators in a real exchange; to be shown in scenes, not assumed |
-| Next stage | the fourth Sword Tribulation as he steps into the Spirit Profound Realm → Tier 2 (Chapter 17 or after, by the scene's causes) |
+| Next stage | the fourth Sword Tribulation as he steps into the Spirit Profound Realm → **Tier 2 · Profound, Nascent**. He endures, absorbs and refines it, and the Talent carries the change into everything: veins, body, bloodline, natural talents, sword, Hengliu (the author, W-117, O082; the full table: `TRIBULATIONS.md` §4.4, O083). Planned for Chapter 17 |
 
 ### 9.2 Gains
 

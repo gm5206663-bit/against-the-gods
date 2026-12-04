@@ -41,6 +41,8 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 - Every gain costs Profound Strength, food, rest or pain.
 - "Nothing is absolute", and nothing is self-limited.
 
+**Next (planned, Chapter 17):** the fourth Sword Tribulation. The author's law (W-117, O082): he endures it, absorbs it and refines it, and everything in him grows, upgrades or evolves. Sara's design (O083, `TRIBULATIONS.md` §4.4): Spirit 1 denser than ordinary; Talent Tier 2 Nascent; sheaths and meridians tempered; body tempered, thunder resistance; dragon manifestations to minor; six Sword Souls; every natural talent up; a created talent of thunder; Hengliu to low-grade Earth Profound. This table changes when the chapter is written.
+
 **Never his:** the Sky Poison Pearl and Yun Che's Pearl-driven silver-needle opening (D08), an inborn Dragon God bloodline, and the Villa's three swords. Dragon God and phoenix power come later at the trials (W-47, O041, O042).
 
 ## 3 · Everyone else

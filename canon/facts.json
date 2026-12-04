@@ -658,7 +658,7 @@
    "owner": "foundation/OC.md",
    "ruling": "author-delegated working design (archive file 26, 29, 39); checkpoint moved from month-end to the departure by OPEN-08 (Sara, delegated, 2026-12-01); revisable — OPEN-11 · USER-CONFIRMED 2026-12-01 (OPEN-11: the author approved Sara's and the archive's working designs, 'okay')",
    "witness": "W-07",
-   "note": "Superseded in part by O055 (2026-12-02, W-72): she stays four days, so True 5 comes on night 4 (the last night), True 6 later under the Villa, and Qingyue reaches Spirit 1 after she leaves."
+   "note": "Superseded in part by O055 (2026-12-02, W-72): she stays four days, so True 5 comes on night 4 (the last night), True 6 later under the Villa, and Qingyue reaches Spirit 1 after she leaves. (W-116: 'True 6 later' was a floor, not a goal; superseded by O081: True 6 on day 33 and True 10 at the first snow.)"
   },
   {
    "id": "O018",
@@ -1076,7 +1076,7 @@
    "owner": "foundation/MARRIAGE.md",
    "ruling": "author: USER-CONFIRMED 2026-12-02 (W-72: 'Xia Qingyue stayed with yuan for 4 days'); the day-by-day placement and the realm consequences are Sara's under OPEN-18, revisable; see Sara/AUTHOR_WORDS.md",
    "witness": "W-06",
-   "note": "Supersedes the 'third week' of O025 and the week-2/week-3 realm checkpoints of O017. Canon's own count is close (C040)."
+   "note": "Supersedes the 'third week' of O025 and the week-2/week-3 realm checkpoints of O017. Canon's own count is close (C040). (W-116: 'True 6 later' was a floor, not a goal; superseded by O081: True 6 on day 33 and True 10 at the first snow.)"
   },
   {
    "id": "O056",
@@ -1363,6 +1363,28 @@
    "ruling": "the author, W-115 ('Even after everything he still Yuan realm: True Profound 5') and W-116 ('correct everything … How strong adaption telent, his natural telents, bloodline, fifty-four veins(stronger than normal) resources, environment, sword body, sword and others All things'): the direction is his; the numbers are Sara's under OPEN-18, revisable",
    "witness": "W-01",
    "note": "Replaces the first Chapter 16's True 6 at the first snow (one level in four months), which was below canon's own measure for fifty-four open veins. O055's 'True 6 later, under the Villa' is read as a floor, not a target."
+  },
+  {
+   "id": "O082",
+   "claim": "Every Sword Tribulation is the biggest change in Yuan's growth at its realm: he endures it, absorbs it and refines it, and afterwards everything in him grows, upgrades or evolves: his weapon (Hengliu) upgrades; the Adaptation Talent, and through it everything; his Profound Veins and entrances are stronger; his body is stronger; his bloodline is stronger; his natural talents rise; and all other things (sword, soul, Profound Energy, resistances).",
+   "authority": "USER",
+   "grade": "verified",
+   "status": "ours",
+   "owner": "foundation/TRIBULATIONS.md",
+   "ruling": "the author, W-117 (2026-12-04): 'Tribulation, after this this Big change you need to understand this, his everything grow, upgrade or evolve … of course he endure it and absorb and refine … his weapon upgrade, his adaption telent because of adaption telent everything, his vains more stronger and body more, bloodline more, natural telents also and others All things'; see Sara/AUTHOR_WORDS.md",
+   "witness": "W-06",
+   "note": "Applies to all nine tribulations (O004). The form of each tribulation and the size of each gain are Sara's under OPEN-18 (O083 for the fourth)."
+  },
+  {
+   "id": "O083",
+   "claim": "The fourth Sword Tribulation (TRIBULATIONS.md §4): at the step from True 10 into Spirit 1, after he tells the Master; on the trial grounds of a bare summit; the inner storm of the fifty-four sheaths and, for the first time, a tribulation cloud over him; nine strokes of tribulation thunder, each heavier, taken through Hengliu and his body without blocking, carried round by the Returning Current, burned clean by the dragon blood, shared by the sheaths, the Talent adapting between strokes; he strikes up into the ninth with the Heaven's Might Sword Art and brings the energy back with the Returning Current (the two arts share one arm for the first time); help refused; a day and a night refining, three days' sleep, fever. Results: Spirit 1, far denser than ordinary; the Talent to Tier 2 (Nascent); sheaths and meridians tempered, childhood scars gone; Profound Energy denser, purer, with thunder in his Sword Qi; body tempered, thunder resistance; bloodline roused, seven manifestations initial to minor; Sword Intent with thunder, Sword Mind steadier, six Sword Souls; each natural talent rises; a created talent of thunder (stage 2); Hengliu's spine line fused and its grade raised to a low-grade Earth Profound Artifact (canon Ch.109, 117: rare in Blue Wind), thunder at will along its spine, the first stir (still no mind, O014); soul steadier.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/TRIBULATIONS.md",
+   "ruling": "Sara's design under OPEN-18 inside the author's law (O082, W-117) and his earlier rows (O004, O014, O024, O039, O040, O052, W-110); revisable",
+   "witness": "W-01",
+   "note": "Built from the page's own facts: Chapter 03 (the Third Tribulation's wild Sword Qi at night), Chapter 06 (the lightning along Hengliu's spine; entrances opened under tribulations). Planned for Chapter 17 (the tribulation) and Chapter 18 (the results seen)."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

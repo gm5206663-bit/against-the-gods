@@ -371,7 +371,7 @@
   "sync_lag_tolerance": 0,
   "bledger_from": 9
  },
- "state_lines_note": "Values follow the chapter footers, not the designed checkpoint in foundation/OC.md. Chapter 01 started them (True Profound 3 / 54 / 3 / 3 / restored / intact); the end of Chapter 07 holds True Profound 4, with True 5 due on night 4 (O055). Realm lines lead with a number when written as e.g. '3 (True Profound)' so the monotone check can read them.",
+ "state_lines_note": "Values follow the chapter footers, not the designed checkpoint in foundation/OC.md. Chapter 01 started them (True Profound 3 / 54 / 3 / 3 / restored / intact); the end of Chapter 07 holds True Profound 4, with True 5 due on night 4 (O055); the end of Chapter 16 holds True Profound 10 (O081). Realm lines lead with a number when written as e.g. '3 (True Profound)' so the monotone check can read them.",
  "skills_note": "Adaptation Talent is shown through effect, never named in narration as an agent; the probe 'adapt' only checks it is felt on the page. Every skill here must have a foundation/TECHNIQUES.md row (technique_ledger.py).",
  "read_first": [
   [

@@ -28,6 +28,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `ROMANCE.md` | love, desire and possessiveness; the intimacy line by age (on the page / off it); the harem's fixed points (O043 Qingyue first; O044 Shui Yingyue) with the rest left to the story; dual cultivation on the page | MARRIAGE, OC; every private scene |
 | `FAMILY_HISTORY.md` | the Jiang and Shen families, the dragon line, the rescue of Qingyue, Ashen Pine Ravine, who knows it | OC, KNOWLEDGE, `characters/` |
 | `SWORD_PATH.md` | the Returning Current, Hengliu's history, Yuan's sword milestones, inherited versus his own | TECHNIQUES, NATURAL_TALENTS |
+| `TRIBULATIONS.md` | the Sword Tribulations: what one is, how Yuan endures, absorbs and refines it, and everything each one upgrades (the author's law, O082); the fourth in full (O083) | TALENT, NATURAL_TALENTS, SWORD_PATH, TECHNIQUES |
 | `FATE.md` | the Ancestral Will, the Artifact, the Chain, how Yuan changes Yun Che's fate, what the Will knows | KNOWLEDGE, XIAO_LINGXI, XIA_QINGYUE |
 | `BUTTERFLY_EFFECTS.md` | every ripple (B-##) downstream of the divergences, and whether the page carried it | each chapter footer; PROBLEMS |
 | `OPENING_MATRIX.md` | canon Ch.1–38 one row each; the wedding-morning order; knowledge across that morning | ARC_01, chapter cards |

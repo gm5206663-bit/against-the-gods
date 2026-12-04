@@ -2,7 +2,7 @@
 
 **Owns: Yuan's natural talents — what each one is, where it comes from, where it stands now, how it grows — and every natural talent the Adaptation Talent creates.**
 
-Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07); §2 "At sixteen" describes the wedding morning unless a chapter is cited
+Holder: Jiang Yuan · Checkpoint: the first snow, about day 138, age sixteen (end of Chapter 16); §2 "At sixteen" describes the wedding morning unless a chapter is cited
 
 Basis: the author's rulings (facts.json O004, O005, O009, O013, O014, O016, O017, O019, O022–O024); the novel's realm ladder (C006). Points marked *approved* are Sara's designs the author approved on 2026-12-01.
 
@@ -137,7 +137,7 @@ When Yuan does something again and again with genuine desire, the Adaptation Tal
 
 ## 4 · Growth by tier
 
-The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them. The table shows the likely direction. Opportunities, change and fusion can alter any of it (O032).
+The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them. Each Sword Tribulation raises every one of them at once, because he absorbs and refines the tribulation and the Talent carries it into everything (the author, W-117, O082). The fourth (Tier 1 → 2) is set out talent by talent in `TRIBULATIONS.md` §4.4, with a new created talent of thunder (O083). The table shows the likely direction. Opportunities, change and fusion can alter any of it (O032).
 
 | Talent | Tier 1 (now) | Tier 2 | Tier 3 | Tier 4 |
 |---|---|---|---|---|

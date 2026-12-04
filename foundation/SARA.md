@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — ninety-fourth pass: a tribulation changes everything
+
+- **W-117:** the author told me a Sword Tribulation is a big change: he endures it, absorbs it and refines it, and everything in him grows. I had one line about it, and that line was only about the sword.
+- **What I did:** `TRIBULATIONS.md` now holds his law and my design for the fourth: what comes down, how Yuan takes it, what it costs, and a table of everything it raises. Hengliu goes up to low-grade Earth Profound. The other files point there.
+- **What I nearly got wrong:** a note told me to rewrite the 2026-12-01 date as false. It is the date supplied with his messages. I checked and left it.
+
 ### 2026-12-04 — ninety-third pass: I held him down
 
 - **W-115, W-116:** the author saw "True Profound 5" and asked what was going on. Then he told me to correct everything by how strong all of Yuan's foundations are. He was right. I had given Yuan one level in four months at the richest sect in the empire. That is slower than canon lets Yun Che grow with nothing but his veins and beasts to fight (Ch.190).

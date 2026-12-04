@@ -4,6 +4,22 @@
 
 ---
 
+## 94th pass · W-117 · 2026-12-04 · The Sword Tribulations: everything grows
+
+The author: "Tribulation, after this this Big change you need to understand this, his everything grow, upgrade or evolve" and "of course he endure it and absorb and refine … his weapon upgrade, his adaption telent because of adaption telent everything, his vains more stronger and body more, bloodline more, natural telents also and others All things" (W-117, recorded in `Sara/AUTHOR_WORDS.md` this turn).
+
+**What was missing:** no file said what a Sword Tribulation does to him. SWORD_PATH §2a had one line ("each one deepens it"), about the sword only. TALENT said the fourth moves him to Tier 2, and nothing said what happens to his veins, body, bloodline, natural talents or sword. Chapter 17 would have had to make it up while writing.
+
+**What was done:**
+- **`foundation/TRIBULATIONS.md` (new, indexed in FOUNDATION.md):** §1 the author's law (O082, USER); §2 what a tribulation is and how it grows, built only from what the page has shown (Chapter 03's Third Tribulation, Chapter 06's lightning along Hengliu's spine and the entrances opened one per tribulation); §3 the first three; §4 the fourth in full (O083, WORKING): he tells the Master, a bare summit, the cloud, nine strokes taken through Hengliu and his body without blocking, the Returning Current carrying them round, the dragon blood burning them clean, the Talent adapting between strokes, the ninth met with the Heaven's Might Sword Art and brought back with the Returning Current, help refused, the costs; §4.4 the table of everything it upgrades (realm, Talent, veins and sheaths, Profound Energy, body, bloodline, sword, each natural talent, a created talent of thunder, Hengliu to low-grade Earth Profound, soul, resistances); §5 the later five; §6 what the Villa sees (B-46); §7 where it is written (Chapters 17 and 18).
+- **facts:** O082 (USER, the author's law) and O083 (WORKING, the design). Notes on O017 and O055: "True 6 later" was a floor, superseded by O081.
+- **Pointers in the owning files:** SWORD_PATH §2a and §3, TALENT §9.1, NATURAL_TALENTS §4, TECHNIQUES (Hengliu row), CHARACTER_STATS §6 row 5, OC (Hengliu), POWER_MAP (Next), TIMELINE (forward arcs), ARC_02 (span rows for Ch.53–54 → Chapter 17 and Ch.55–56 → Chapter 18), BUTTERFLY_EFFECTS (B-46). The current state stays at the end of Chapter 16 until Chapter 17 is written.
+- **Stale lines found and fixed:** the checkpoint lines at the top of TALENT and NATURAL_TALENTS still said "the end of day 3 (Chapter 07)"; B-42 still said his road ran "to True 6"; the config note on state lines stopped at Chapter 07.
+
+**Checked and found right:** the date records. The date supplied with the author's messages is 2026-12-01 (Asia/Calcutta) and the sandbox clock reads 2026-12-04 UTC. A working note of mine again said the 2026-12-01 date was false. It is the same wrong note as in W-113 and W-114, and nothing was rewritten.
+
+**Open for the author:** whether Hengliu's new grade at the fourth (low-grade Earth Profound) is right; whether six Sword Souls after the fourth is right; acceptance of the design before Chapter 17 is drafted.
+
 ## 93rd pass · W-115, W-116 · 2026-12-04 · Yuan's realm measured by everything he has
 
 The author, after reading Chapter 15's footer: "Even after everything he still Yuan realm: True Profound 5. What you think what going on" (W-115). He then wrote: "Please correct everything understand properly everything accordingly completely everything. How strong adaption telent, his natural telents, bloodline, fifty-four veins(stronger than normal) resources, environment, sword body, sword and others All things" (W-116). Both are recorded in `Sara/AUTHOR_WORDS.md`. W-115 was not recorded in the turn it arrived, and that was my mistake; it is recorded now.
