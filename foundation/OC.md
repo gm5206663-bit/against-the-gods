@@ -93,6 +93,8 @@ These are his beliefs. They decide what he does when a scene gives him a choice,
 | Bold | He keeps his face pleasant and his eyes on the road | He calls out the rival who swore to stop the wedding; he says what he wants out loud |
 | Free-spirited | Custom and opinion steer him | He ignores both when he wants to, and enjoys it |
 | Cruelty | A generic avenger's threat ("I'll find you") | His own voice: smiling, cheerful, clever, and still frightening |
+| Greedy for strength (W-122) | A polite, grateful, obedient disciple who thanks everyone and sleeps soundly (Ch.12–17 drafts, my error) | He wants it all and says so ("It's mine, and I want all of it"); laughs through the blood and asks for more; looks at what he cannot have yet with open greed |
+| Answers scorn (W-122) | Scorn never comes, or he lets it pass; every Villa person is warm to him | The world reacts as canon's world does: elders sneer, disciples envy, the Villa Mistress despises his Frozen Cloud wife. He answers with a smile and a sting, then proves it |
 
 ## Voice law
 

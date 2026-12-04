@@ -4,6 +4,25 @@
 
 ---
 
+## 99th pass · W-122 · 2026-12-04 · His real personality, no forced peace, canon style
+
+The author: "You never show real personality of oc never ever / You just make everything peaceful, healthly and balance nonsense, you force this clearly, it's one of the mistake that repeatedly to do that's why it's problem now / You completely put aside canon style style style…" (W-122, verbatim in `Sara/AUTHOR_WORDS.md`). This is the third time: W-44 and W-64 said the same, and W-45 said his personality was erased.
+
+**What I had done wrong (found in Chapter 17, and the same pattern runs through the drafts):**
+- **His personality was missing.** Chapter 17's Yuan thanked his master, let Gu Yunting comfort him ("Then tomorrow you're not alone either"), ate the food Ling Jie brought him, "slept soundly", thanked the swords and sent them "home". OC.md says greedy for strength, bold, cheeky, possessive, cruel with a smile. None of that was on the page except one line.
+- **Forced peace.** Every person at the Villa was warm to him. In Chapter 12 Ling Wugou warned that disciples who trained for ten years "will not be pleased", and in five chapters no one was. The Villa Mistress hates Frozen Cloud in canon (Ch.201, 235: "sluts and witches"), and at the summit she "said nothing to anyone". A disciple from a small eastern clan who takes the Master's eye, a courtyard and the Terrace's swords in four months gets envy and scorn in canon's world. I wrote none.
+- **Canon style dropped.** Canon Ch.1–60 averages 7 exclamation marks and 8 ellipses per 1000 words. It gives inner thoughts with cheek, crowd reactions ("Hiss…"), people who sneer and then lose face, and narration that states power plainly. Chapters 09, 11, 12 and 13 run 0.7–2.4 exclamation marks per 1000: flat, subdued and polite.
+
+**What I did:**
+- **Chapter 17, Yuan's scenes rewritten (S2, S7–S10):** his thought on the tribulation ("This time I'm going to eat you"); "I'm greedy, Master. It's mine, and I want all of it"; "Then Master is going to stand there all morning for nothing"; Gu Yunting's "You little monster!… So don't die"; Ling Jie demanding he come back alive because "You still owe me a match", and Yuan's taunt; the letter's possessive line ("Keep it that way until I come for you"); laughing through the blood and shouting "Again!" at the cloud; the inner disciples at the edge losing their swords ("Two years… and it flew to him by itself!"); a hook-nosed elder who came to see a show and lost his sword, mocked by Yuan when it came back; greed for the swords, sent back only because he has not subdued them; the Villa Mistress: "A talent like this, and he went and married a Frozen Cloud witch", and Yuan: "That witch is my wife, and she always will be. If the Villa Mistress wants to call her that again, she can say it to my face"; waking ravenous and shaking the Master's bottles. Footer, STATUS, OC PRESENT and the tests updated.
+- **OC.md:** two rows added to "Personality on the page" (greedy for strength; answers scorn).
+- **Tool:** lint_prose EXCLAIM (WARN under 3.5 per 1000; canon median 7.0). It now flags Chapters 06–09 and 11–14.
+- **Open, and not hidden:** Chapters 03–16 carry the same fault. Each is to be re-read in full and rewritten in canon style with his real personality and the reactions the world would naturally have, starting with the Villa chapters (12–16), where the forced peace is worst. Chapters 01–02 need a REVISION record and the author's re-acceptance.
+
+**Lesson:** L74.
+
+**Gates:** see the commit.
+
 ## 98th pass · W-121 · 2026-12-04 · Invented images removed: "lightning along its spine" and its whole class
 
 The author, quoting Chapter 17 S2 ("That's why there is lightning along its spine."): "What the hell even this method of writing, lighting along spine?, who even said that', what this is canon style". He said this type of mistake is everywhere (W-121, verbatim in `Sara/AUTHOR_WORDS.md`).

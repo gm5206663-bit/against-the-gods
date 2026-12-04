@@ -6,7 +6,7 @@ CANON BASE: Ch.53 · Ch.54 — his remorse; she warned him three times; "I don't
 EVIDENCE: I
 WITNESS: W-01 (Ch.53–54 read in full in the English translation and again in the Chinese original 第53章/第54章; Ch.55–56 read to fix the stop), W-04 (manhua ch.46–47 viewed page by page), W-05 (donghua season 1 ep.7 "斩灭炎龙", the official iQIYI upload, its English subtitle track read in full; notes in Sara/study/donghua/EP07_CH52-56.md; recorded in canon/SCENE_COVERAGE_017.md)
 STAGING: O083 (WORKING: the fourth Sword Tribulation: the tenth level settled over three days; the Master told first; the trial ground on a bare summit; the cloud; nine strokes taken through Hengliu and his body without blocking, carried round by the Returning Current Profound Art, the dragon blood burning them, the sheaths sharing them, each stroke costing less than the last; the ninth met with a full stroke of the Heaven's Might Sword Art and the energy brought back with his father's art; help refused; a day and a night of refining; three days of sleep and fever; the first level of the Spirit Profound Realm) · O084 (WORKING: the phenomena: at the third stroke every sword on the mountain rings; the swords of the Sword Management Terrace and the disciples' swords not held fast fly to the summit and circle him; the Master's sword and his sons' swords shake and stay in their hands; the swords stand round him while he refines and go back when he lets them go) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins, in the State); O077 (his standing, the issue, the courtyard and cultivation room); O078 (his ceremony, the Heaven's Might Sword Art's first layer and the winter's task)
-OC PRESENT: yes — settles the tenth level in three days and goes straight to his master; says "It's mine, Master. I want all of it" and sends even his master back to the edge; takes nine strokes of tribulation thunder without blocking one; does not wait for the ninth and strikes up into it with the Villa's art, then brings the energy home with his father's; lets the Villa's swords go one by one and laughs at the ones that will not leave; wakes ravenous after three days and asks for food before anything else
+OC PRESENT: yes — settles the tenth level in three days and grins at the coming tribulation in his own thought ("This time I'm going to eat you"); tells his master the truth and refuses his help to his face ("It's mine, and I want all of it"; "Then Master is going to stand there all morning for nothing"); taunts Ling Jie; writes his wife a possessive line; laughs through the blood and shouts at the cloud for more; does not wait for the ninth and strikes up into it with the Villa's art, then brings the energy home with his father's; looks at the swords with open greed and sends them back because he has not subdued them; mocks the hook-nosed elder who came to see him fail; answers the Villa Mistress's pity for his Frozen Cloud marriage with a smile that chills Ling Jie; wakes ravenous and shakes the Master's bottles
 ```
 
 <!--
@@ -101,47 +101,61 @@ Then, one day, she had died in his arms. The look in her eyes and the sound of h
 
 ## The Gate of the Spirit Profound Realm
 
-For three days after the first snow, Yuan did not leave his courtyard except to draw the week's pellets. He sat in the cultivation room beneath it and let the tenth level of the True Profound Realm settle. His Profound Energy filled the widened meridians, ran through all fifty-four of his Profound Entrances and came back, and on the third night he could no longer find any place where it was thin. At the top of his meridians, where the Spirit Profound Realm began, the barrier was thin enough that he could have broken it before morning.
+For three days after the first snow, Yuan stayed in the cultivation room under his courtyard and came up only to draw the week's pellets. The tenth level of the True Profound Realm had to be made firm, and he made it firm. His Profound Energy filled the widened meridians, ran through all fifty-four of his Profound Entrances and came back, again and again, until on the third night he could find no place in his meridians where it was thin. Above the tenth level, the barrier of the Spirit Profound Realm had grown so thin that one push would break it.
 
-Since the first snow, the Sword Qi in the fifty-four sword sheaths in his body had not been still. Each day it grew more restless.
+He held back from that push on purpose.
 
-On the morning of the fourth day he went up the steps to the Master's study on the main peak.
+The Sword Qi in his fifty-four sword sheaths had been restless since the first snow, and every day it was worse. Yuan knew exactly what that meant. He had felt it before he was six, before he was nine and before he was thirteen, and each of those three times it had ended with him on the floor of his room with blood in his mouth and Grandfather's hands on his back.
 
-Ling Yuefeng was writing when he came in. He laid down his brush and looked at his disciple's face. "You came to tell me something you have not told me before," he said.
+*So you're coming again.* He opened his eyes in the dark of the cultivation room, and the corners of his mouth rose. *Good. The first three times, all I could do was live through you. This time I'm going to eat you.*
 
-"Yes, Master. At my ceremony I promised I would never lie to you." Yuan stood straight in front of the desk. "Master knows that I was born with the Sword Heart Body. What I haven't told anyone at the Villa is that every time my body enters a new realm, a Sword Tribulation comes down on me. Nine in all, one at the first level of each of the nine realms. The first came when I entered the Elementary Profound Realm at six. The second came at nine, when I entered the Nascent Profound Realm, and the third came at thirteen, at the True Profound Realm. The Sword Qi in all my sheaths turns on my own meridians at once, and there is thunder. My father's sword was in my hand every time, and it took part of the thunder each time."
+On the morning of the fourth day he climbed the steps to the Master's study on the main peak.
 
-Ling Yuefeng's gentle face did not change, but he was silent for a long moment. "And now you stand at the tenth level of the True Profound Realm."
+Ling Yuefeng was writing. He set down his brush and looked at his disciple's face for a moment. "You have come to tell me something you have not told me before."
 
-"I could break through tonight. When I do, the fourth will come." Yuan put a hand flat against his chest. "The first three stayed inside my body. This one won't. The Sword Qi in my sheaths has been restless for four days, more every day, and it was never like this before the first three. When it comes, I think it will come down out of the sky."
+"Master really sees everything." Yuan grinned, then put the grin away and stood straight in front of the desk. "At my ceremony I promised I would never lie to you, so I'll say it plainly. Master knows I was born with the Sword Heart Body. What I haven't told anyone at the Villa is that every time my body enters a new realm, a Sword Tribulation comes down on me. Nine of them, one at the first level of each of the nine realms. The first came at six, when I entered the Elementary Profound Realm. The second came at nine, and the third at thirteen. Each time, the Sword Qi in all my sheaths turns on my own meridians at once, and there is thunder. My father's sword was in my hand every time, and it took part of the thunder each time."
 
-"Then it will not come down in your courtyard," Ling Yuefeng said. He rose and went to the window, which looked out over the six summits. "The trial ground on the bare summit north of this peak. There is nothing built there, and no one goes up there in winter except to be tested." He was quiet again for a while. "In fifty years I have never heard of a body that calls down a tribulation of its own. Gu Yunting told me that your childhood was hard. He did not know why."
+Ling Yuefeng's jade-like face stayed as it was, but he was silent for a long time. "…And now you stand at the tenth level of the True Profound Realm."
+
+"I could break through tonight. When I do, the fourth one comes." Yuan laid his hand flat on his chest. "The first three stayed inside my body. This one won't. The Sword Qi in my sheaths has been restless for four days, worse every day, and it was never like this before the first three. This time it will come down out of the sky."
+
+Ling Yuefeng rose and went to the window, which looked out over the six summits. "The trial ground on the bare summit north of this peak. Nothing is built there, and in winter no one goes up except to be tested." He was quiet for a while. "In fifty years I have never heard of a body that calls down a tribulation of its own… Gu Yunting told me your childhood was hard, and he did not know why."
 
 "Now Master knows."
 
-"Now I know." Ling Yuefeng turned from the window. "I will stand beside you. Whatever comes down on that summit, I can take a part of it."
+"Now I know." Ling Yuefeng turned around. "I will stand beside you. Whatever comes down on that summit, I can take part of it from you."
 
-Yuan smiled. "Thank you, Master. But it's mine. The first three, I only lived through. This time I want to take all of it into myself and keep it. If Master takes a part, that part is gone."
+"Master, that won't do." Yuan's grin came back, and this time there was nothing modest in it. "The first three, I only lived through, and each one made me stronger anyway. This time I want to take all of it into myself and keep every bit of it. If Master takes a part, that's part of my meal Master is eating. I'm greedy, Master. It's mine, and I want all of it."
 
-Ling Yuefeng looked at him for a long moment. Then a faint smile appeared on his face, and he did not argue. "Then I will stand at the edge of the summit and keep everyone else back. If I judge that it will kill you, I will not ask your leave."
+For a moment the study was completely silent. Then Ling Yuefeng laughed softly. "Your father said things like that when he was young. He was never as greedy as you." He shook his head. "Then I will stand at the edge of the summit and keep everyone else back. But if I judge that it is going to kill you, I will step in without asking your leave."
 
-"It won't kill me, Master."
+"Then Master is going to stand there all morning for nothing."
 
 "Tomorrow at dawn," Ling Yuefeng said. "Tell Gu Yunting. I will tell the elders who should know."
 
-Gu Yunting heard it in Yuan's courtyard an hour later. He did not laugh this time. He gripped Yuan by both shoulders and said, "Your grandfather sat up with you every one of those nights, didn't he?"
+Gu Yunting heard it in Yuan's courtyard an hour later. He stared at the boy for a long moment, and then his big hand came down on Yuan's shoulder hard enough to knock him half a step sideways.
 
-"Every one."
+"You little monster! I've been teaching you for a whole year, and you kept this from me?!" He glared, but he could hold the glare for only a moment before he burst out laughing. "A body that calls down its own tribulation… Heavens! No wonder that old Xiao Lie looked at me like that every time I asked about your childhood!" His laughter stopped all at once, and he pointed at Yuan's nose. "Listen to me. If you get yourself killed up there, I'm the one who has to go to Floating Cloud City and tell your grandfather, and that old man will break both my legs. So don't die."
 
-"Then tomorrow you're not alone either." Gu Yunting let go of him. "Eat well tonight. That's an order from your senior."
+"Elder Gu can keep his legs," Yuan said.
 
-Ling Jie heard it from Gu Yunting, and he came to the courtyard before dark with a box of food from the kitchens that was much too large for one person and sat on the step while Yuan ate it. "Senior Brother," he said, "Elder Gu says there will be thunder. Real thunder?"
+Ling Jie heard it from Gu Yunting. He came over before dark, stood in the courtyard gate with his arms folded and looked at Yuan the way a man looks at a lunatic.
 
-"Real thunder."
+"Senior Brother, Elder Gu says you're going to let thunder hit you on purpose tomorrow."
 
-Ling Jie thought about this for some time. "I'll stand behind Father, then."
+"That's right."
 
-That night Yuan did not go down to the cultivation room. He sat in his courtyard with Hengliu across his knees and wrote the end of the letter he had begun on the night of the first snow. *Qing Lian,* he wrote to Qingyue, *by the time this reaches you, I will be standing in the Spirit Profound Realm beside you. I told you I wouldn't fall behind.* Then he went to sleep, and he slept soundly.
+"…You still owe me a match." Ling Jie's round face went red. "I've lost to you twice! If you get struck to death before I win one back, I'll never be able to lift my head in front of the disciples again! So you'd better come down from that summit alive, do you hear me?"
+
+Yuan laughed. "Then come and watch closely. Watch me take it, and see how far behind me you are."
+
+Ling Jie choked, glared at him and stamped off. Halfway down the path he shouted back over his shoulder, "I'm going to stand right at the front!"
+
+That night Yuan sat in his courtyard with Hengliu across his knees and finished the letter he had begun on the night of the first snow.
+
+*Qing Lian,* he wrote to Qingyue, *by the time this reaches you, I will be standing in the Spirit Profound Realm right beside you. I told you I wouldn't fall behind. I hear no man may set foot in Frozen Cloud. Good. Keep it that way until I come for you.*
+
+He read it over once, grinned at the last line and left it exactly as it was. Then he went to bed and slept soundly until the hour before dawn.
 
 ## Jasmine's Tears
 
@@ -247,105 +261,149 @@ He started in shock. Then he realised something stranger still. He could not fee
 
 ## Nine Strokes
 
-The trial ground on the bare summit north of the main peak was a wide field of grey stone, swept clean of snow by the wind. Yuan walked out to the middle of it at dawn with Hengliu at his hip and the cold wind pulling at his sleeves.
+The trial ground on the bare summit north of the main peak was a wide field of grey stone, swept clean of snow by the wind. At dawn Yuan walked out to the middle of it with Hengliu at his hip and the cold wind tugging at his sleeves.
 
-At the edge of the summit, sixty paces away, the people who had come stood in a line. Ling Yuefeng stood in front with his hands behind his back. Gu Yunting stood at his right and Ling Wugou at his left. Behind them were Ling Yun, Ling Jie, and the old white-bearded elder who had said that Yuan turned his wrist the way Yancheng did, with three more elders who had trained beside his father.
+At the edge of the summit, sixty paces away, the people who had come stood in a line. Ling Yuefeng stood at the front with his hands behind his back. Gu Yunting stood at his right and Ling Wugou at his left. Behind them stood Ling Yun, Ling Jie, the old white-bearded elder who had said that Yuan turned his wrist the way Yancheng did, and three more elders who had trained beside his father. One more elder had come whom no one had asked: a thin man with a hooked nose. He had heard that the Master's new disciple meant to put on a show on the trial ground, and he had come up to see it for himself. Behind the elders, as far back as the Master allowed, a crowd of inner disciples had climbed up the path and stood packed together in the wind.
 
-Yuan drew Hengliu, sat down cross-legged on the stone with the sword across his knees, and drove his Profound Energy against the barrier at the top of the tenth level.
+Yuan drew Hengliu, sat down cross-legged on the stone with the sword across his knees, and drove all his Profound Energy against the barrier above the tenth level.
 
 *Ka.*
 
-The barrier broke. His Profound Energy poured through it, his dantian opened wider than it had ever been, and he stood at the first level of the Spirit Profound Realm.
+The barrier shattered. His Profound Energy poured through it, his dantian opened wider than it had ever been, and in that instant he stood at the first level of the Spirit Profound Realm!
 
-At that instant the Sword Qi in all fifty-four of his sheaths rose at once and turned on his meridians.
+In that same instant the Sword Qi in all fifty-four of his sheaths rose together and turned on his meridians.
 
-He had known the pain at six, at nine and at thirteen. This was the same pain, many times greater. Fifty-four streams of Sword Qi cut through his meridians from fifty-four directions at once. His body jerked, and blood came up into his mouth. He held still and swallowed it.
+He had known this pain at six, at nine and at thirteen. This was the same pain, many times over. Fifty-four streams of Sword Qi cut into his meridians from fifty-four directions at once, as if his body were being cut apart from the inside. His whole body jerked, and blood rushed up into his mouth… He clenched his teeth, swallowed it, and laughed through the blood.
+
+*Come on!*
 
 Then the sky went dark.
 
-A cloud gathered over the summit, low, black and heavy, and it gathered over that summit alone. Beyond its edge the morning sun still shone on the snow of the main peak. Lightning flickered inside the cloud, but there was no sound.
+A cloud gathered over the summit, low, black and heavy, and it gathered over that summit alone. Beyond its edge the morning sun still shone on the snow of the main peak. Lightning flickered inside the cloud without any sound, and a pressure came down from it that pressed the dust flat against the stone.
 
-Yuan stood up and raised Hengliu above his head.
+Yuan stood up and raised Hengliu above his head, its point straight at the cloud.
 
-The first stroke came down.
+"I've waited three years for you," he said to it, smiling. "Don't disappoint me."
 
-The thunder struck the tip of the sword, ran down the blade into his hand and through his arm into his body. He did not block it. He took it in. His father's Returning Current Profound Art caught it in his meridians and carried it round, out along his arm to the sword and back again, around and around. Each time it went round, the dragon blood in his veins burned through it, and a part of its wildness burned away. What remained, he sent down into his sheaths, and each of the fifty-four took its share.
+The first stroke came down!
 
-It cost him. When it was over, his right sleeve had burned away to the shoulder, and the skin of his arm was black and split. He was still standing.
+The thunder struck the point of the sword, ran down the blade into his hands and through his arms into his body. He did not block it. He took it in! His father's Returning Current Profound Art caught it in his meridians and carried it round, out along his arm to the sword and back again, around and around. Each time it went round, the dragon blood in his veins burned through it, and part of its wildness burned away. What remained, he drove down into his sheaths, and each of the fifty-four took its share.
+
+It cost him. When it was over, his right sleeve had burned away to the shoulder, and the skin of his arm was black and split open. Smoke rose from his hair. He was still standing, and he was still grinning.
 
 The second stroke was heavier than the first, and it cost him less. His meridians had already met the first, and they were ready for the second before it reached them.
 
-The third stroke came down, and as it struck, the Sword Qi in his fifty-four sheaths surged out through his body. Then, all over the mountain, swords began to tremble.
+*Heh… So that's how it is.* His eyes lit up. *Every stroke you give me, my body learns you. The more you hit me, the less you can hurt me!*
 
-He turned his head. On the shoulder of the main peak, the thousands of swords of the Sword Management Terrace had risen out of their stone racks. They did not wait for anyone to subdue them. In a long, shining stream they crossed the gap between the main peak and the bare summit, and they came down around him and began to circle him, ring outside ring, every point turned outward, with the thunder falling through the middle. More swords came up over the snow from the practice grounds below and joined the rings.
+"Is that all you have?" he shouted up at the cloud. "Again!"
 
-Yuan looked at them, and in the middle of the pain he laughed.
+The third stroke came down, and as it struck, the Sword Qi in his fifty-four sheaths surged out through his whole body. Then, all over the mountain, swords began to tremble.
+
+He turned his head. On the shoulder of the main peak, the thousands of swords of the Sword Management Terrace had risen out of their stone racks. They did not wait for anyone to subdue them. In one long, shining stream they crossed the gap between the main peak and the bare summit, and they came down around him and began to circle him, ring outside ring, every point turned outward, with the thunder falling through the middle. More swords came up over the snow from the practice grounds below and joined the rings.
+
+Yuan looked at them, and in the middle of all that pain he threw back his head and laughed aloud.
+
+"Hahaha! Good! Good! Come, all of you!"
 
 * * *
 
-Gu Yunting had both hands on the hilt of his own sword, and it was still pulling toward the summit.
+Gu Yunting had both hands clamped on the hilt of his own sword, and it was still dragging toward the summit with a force that made his wrists ache.
 
-He had seen the first three strokes go into the boy. He had watched each one strike the raised sword, and he had waited for it to come out again, into the stone or the air, and it had not. "Master," he said, "he isn't blocking them. They're going into him."
+Just before the first stroke, the hook-nosed elder had snorted beside him. "A junior of the True Profound Realm calls down a tribulation from the heavens? Villa Master, I have lived a hundred and twenty years and never heard such nonsense. If the boy wants the whole Villa to look at him, he could at least have chosen a warmer morning."
 
-Ling Yuefeng did not answer. His own sword trembled in its sheath at his waist. He laid his hand on it, and it was still.
+No one had answered him.
 
-Behind them Ling Jie gave a shout. His long sword had come half out of its sheath on his back and was dragging his whole arm toward the middle of the summit. Ling Yun put his hand over his brother's on the hilt and held it there, and his own sword shook in his other hand. The elders gripped theirs with both hands. Ling Wugou, who never joked and seldom spoke, stood with his knuckles white on his hilt and said nothing at all.
+Now that same elder's sword had torn itself out of its sheath with a shriek of metal, ripped free of his grip and flown sixty paces across the stone to join the rings around the boy. The elder stood there with his empty hand still raised, his face turning from red to white and from white back to red, and he did not say another word.
+
+Behind the elders, the crowd of inner disciples had gone completely silent. Half of them were hugging their sheaths to their chests with both arms. The other half had already lost their swords, and they stood with their mouths hanging open, watching their own blades circle the Master's new disciple.
+
+"Hiss…"
+
+"My sword… my sword went to him…!"
+
+"Two years!" a tall disciple said in a shaking voice. "I spent two years on the Terrace subduing that sword, and it has never once come when I called it… And it flew to him by itself!" No one laughed at him. Every disciple there had trained for years in the hope that the Master would look at them once, and every one of them was thinking the same thing.
+
+Gu Yunting had watched the first three strokes go into the boy. He had watched each one strike the raised sword and had waited for it to come out again, into the stone or the air, and it had not. "Villa Master," he said hoarsely, "he isn't blocking them at all. They're going into him!"
+
+Ling Yuefeng did not answer. His own sword trembled in its sheath at his waist. He laid his hand on it, and it went still.
+
+Behind them Ling Jie gave a shout. His long sword had come half out of the sheath on his back and was dragging his whole arm toward the middle of the summit. Ling Yun clamped his hand over his brother's on the hilt and held it there, while his own sword shook in his other hand. The elders gripped theirs with both hands. Ling Wugou, who never joked and seldom spoke, stood with his knuckles white on his hilt and said nothing at all.
 
 "In my whole life," the white-bearded elder said, "I never saw the Terrace move for anyone. Yancheng never had this."
 
-No one answered him.
-
 The fourth stroke came down, and the fifth. Between them a short, broad old man with burn scars on both forearms came up onto the summit at a run and stopped at the edge beside them, breathing hard. Qiu Shouyi had seen the swords leave the racks of his forging hall. His eyes went to Hengliu and stayed there.
 
-"The old repair," Qiu Shouyi said, very low. "I mended that sword two years ago. If the mended place breaks under this, the break goes into him."
+"The old repair," he said, very low. "I mended that sword two years ago. If the mended place breaks under this, the break goes into him."
 
 * * *
 
-From the fifth stroke on, Yuan could feel the place where Qiu Shouyi had mended Hengliu straining under the thunder, more with every stroke, and he did not know whether it would hold. He did not lower the sword. *We've been through three of these together. You'll get through this one too.*
+From the fifth stroke on, Yuan could feel the place where Qiu Shouyi had mended Hengliu straining under the thunder, more with every stroke, and he had no way to know whether it would hold. He kept the sword up. *We've been through three of these together. You'll get through this one too… and if you crack, then we crack together!*
 
-At the sixth stroke the skin of his chest split. At the seventh his left hand, on the grip below his right, burned to the bone of the palm. Each stroke was heavier than the one before, and after each one his body met the next one sooner, so that each cost him a little less than its weight. All the while the Returning Current Profound Art carried the thunder round and round, and his blood burned it, and his sheaths took it in.
+At the sixth stroke the skin of his chest split. At the seventh his left hand, on the grip below his right, burned to the bone of the palm. Each stroke was heavier than the one before, and after each one his body met the next one sooner, so that each cost him a little less than its weight. All the while the Returning Current Profound Art carried the thunder round and round, his blood burned it, and his sheaths swallowed it.
 
 The eighth stroke came down. When it had passed, Yuan was on one knee, and Hengliu was white-hot in his hands.
 
-Above him the cloud drew together. All the lightning that had moved inside it gathered in one place, directly over his head, and its light turned the summit white. The ninth stroke was gathering, and it was as heavy as all the eight before it together. At the edge of the summit, he saw his master take one step forward.
+Above him the cloud drew together. All the lightning in it gathered in one place, directly over his head, and its light turned the summit white. The ninth stroke was gathering, and it was as heavy as all eight before it together. At the edge of the summit, he saw his master take one step forward.
 
-Yuan did not wait for the ninth stroke to come down to him. He stood up and struck up into it.
+*Master, stay there. This one is mine most of all.*
+
+Yuan did not wait for the ninth stroke to come down to him. He stood up and struck up into it!
 
 It was a full stroke of the Heaven's Might Sword Art. All his Profound Energy went out into Hengliu and stayed there, so that his whole body stood behind the blade, and the stroke went up into the gathered lightning before it could fall. Sword and thunder met over his head with a crack that shook the stone under his feet. In the instant the stroke ended, before its force could tear his arm apart, he brought his energy back with his father's art, and all the thunder of the ninth stroke came down the sword with it and into him.
 
-For the first time, his father's art and the Villa's art had shared one arm.
+For the first time, his father's art and the Villa's art had shared one arm!
 
 The cloud broke apart. The morning sun came through onto the summit, onto the scorched and cracked stone and the rings of swords standing still in the air. Yuan stood in the middle of them with half his clothes burned off him and a smoking sword in his hand. The mended place in Hengliu had held.
 
 He sat down where he stood, laid Hengliu across his knees, closed his eyes and began to refine what he had taken in.
 
-He refined it all that day and all the following night. When he opened his eyes, it was dawn again, and the first thing he saw was the swords. Thousands of them still stood in the air around him, ring outside ring, silent, with the light of the sunrise on every blade. Beyond them, at the edge of the summit, the line of people had grown much longer than it had been.
+He refined it all that day and all the following night. When he opened his eyes, it was dawn again, and the first thing he saw was the swords. Thousands of them still stood in the air around him, ring outside ring, with the light of the sunrise on every blade. Beyond them, at the edge of the summit, the crowd had grown several times larger.
 
-He looked at the swords for a while, and then he laughed. "Thank you," he said. "Go home now."
+Yuan looked at the swords for a long while, and there was open greed in his eyes. Every one of them had left its rack and come to him of its own accord. *If I could, I'd keep every last one of you…* But a sword of the Terrace belonged to a man only when he had subdued it, and he had subdued none of these. A sword that came to him for one morning was still someone else's.
 
-He let them go. The swords of the Terrace rose first, in the same long stream, and flew back across the gap to the main peak and down into their racks. Then the disciples' swords went back down the mountain one after another. A few of them hung in the air beside him and did not go. He laughed again and flicked the nearest of them on its flat with one finger, and it went, and the others followed it.
+"Go back," he said, and grinned. "One day I'll come to the Terrace and take whichever of you I like, properly."
 
-He stood up. He meant to walk to the edge of the summit and tell his master that it had not killed him, as he had said it would not. He took three steps, and the stone came up to meet him.
+The swords of the Terrace rose first, in the same long stream, and flew back across the gap to the main peak and down into their racks. Then the disciples' swords went back down the mountain one after another to the hands they had left. A few of them hung in the air beside him and would not go. He laughed and flicked the nearest of them on its flat with one finger, and it went, and the others followed it.
 
-He did not feel himself fall.
+The last sword to leave was a long, narrow blade with a hooked guard. Yuan watched it fly back to the edge of the summit and into the hand of the hook-nosed elder, who caught it with a face like iron.
+
+Yuan stood up. "Elder," he called across the stone, cheerfully, "your sword came all this way just to see me. You should hold on to it more tightly next time!"
+
+The elder's face went purple. At the edge of the summit Gu Yunting made a sound like a man choking on his own laughter and turned his face away.
+
+Yuan meant to walk over to his master and tell him that it had not killed him, exactly as he had said. He took three steps, and the stone came up to meet him.
+
+He did not even feel himself fall.
 
 * * *
 
 He woke in his own bed in his courtyard, starving.
 
-The room was dark and warm, and his body was burning with fever, but his first clear thought was of food. He turned his head. Ling Jie was asleep on a stool beside the door, with his head against the wall and his mouth open.
+The room was dark and warm, and his body burned with fever, but his first clear thought was of food. He turned his head. Ling Jie was asleep on a stool beside the door, with his head against the wall and his mouth open.
 
 "Ling Jie," Yuan said. His voice came out hoarse. "Is there anything to eat?"
 
-Ling Jie jerked awake, stared at him and leapt up so fast that the stool fell over. "Senior Brother! You've been asleep for three days! Father said not to wake you, Elder Gu said not to wake you, the old smith from the forging hall came every day and looked at your sword and said not to wake you…" He was already at the door, and then he turned back. "Mother came up to the summit too, while you were sitting there. She stood beside Father half the morning and looked at you, and she didn't say anything to anyone, and then she went back down." He stopped, as if he did not know what to make of it himself. "I'll bring food! Don't move!"
+Ling Jie jerked awake, stared at him and leapt up so fast that the stool fell over. "Senior Brother! You've been asleep for three days! Father said not to wake you, Elder Gu said not to wake you, the old smith from the forging hall came every day and looked at your sword and said not to wake you…" He was already at the door when he turned back, and his face became awkward. "And Mother came up to the summit too, while you were sitting there refining. She stood beside Father half the morning and looked at you. Then she said… she said, 'What a pity. A talent like this, and he went and married a Frozen Cloud witch.' And then she went back down."
+
+Yuan's eyes narrowed slightly. Then he smiled, and the smile was bright and pleasant, and Ling Jie, looking at it, felt a chill on his back for no reason he could name.
+
+"Then the Villa Mistress will have to pity me for a very long time," Yuan said. "That witch is my wife, and she always will be. If the Villa Mistress wants to call her that again, she can say it to my face."
+
+Ling Jie opened his mouth, shut it again, and decided that he had heard nothing at all. "I'll bring food! Don't move!"
 
 He ran out. Yuan lay still and listened to his own body.
 
-The burns on his arms and chest were gone, and where they had been, the skin was new and smooth. The bones of his left palm were whole. His meridians were wider and stronger than they had ever been, and the old scars that his own Sword Qi had cut into them when he was small were gone. He had carried those scars his whole life and had long since stopped noticing them, and he noticed now that they were not there. His Profound Energy ran through his meridians dense and heavy, and the tribulation thunder he had refined was mixed into it. The Sword Qi in his fifty-four sheaths was quiet now, and each sheath felt larger and fuller than before.
+The burns on his arms and chest were gone, and where they had been, the skin was new and smooth. The bones of his left palm were whole. His meridians were wider and tougher than they had ever been, and the old scars that his own Sword Qi had cut into them when he was small were gone. He had carried those scars all his life and had long since stopped noticing them, and he noticed now that they were not there. His Profound Energy ran through his meridians dense and heavy, and the tribulation thunder he had refined was mixed into it. The Sword Qi in his fifty-four sheaths was quiet now, and each sheath felt larger and fuller than before.
 
-Hengliu lay on the table beside the bed. Yuan looked at it, and then he looked again. The fine line on its blade, which Qiu Shouyi had left there when he restored the sword two years before, and had looked at on the last day of every month since Yuan came to the Villa, was gone.
+*The first level of the Spirit Profound Realm…* He clenched his fist, felt the power in it, and the corners of his mouth curved up. *And that was only the fourth. Five more are waiting for me.*
+
+Hengliu lay on the table beside the bed. Yuan looked at it, and then he looked again. The fine line on its blade, which Qiu Shouyi had left there when he restored the sword two years before and had looked at on the last day of every month since Yuan came to the Villa, was gone.
 
 Beside it stood two small jade bottles that had not been there before, each stoppered and sealed with the Master's seal.
+
+Yuan picked one up, shook it beside his ear and heard something roll inside. His grin grew wider. *Master, Master… you didn't say a word, and you left me presents anyway.*
+
+He was still turning the bottle in his fingers when the smell of meat came through the door ahead of Ling Jie, and he forgot about it at once.
 
 ## Footer
 ### State
@@ -357,8 +415,8 @@ Beside it stood two small jade bottles that had not been there before, each stop
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the second level of the Spirit Profound Realm a finger's width (day 18)
 - Hengliu: on the table beside his bed; the fine line on the blade gone (O083, O084; Qiu Shouyi has come every day and not yet said what it is now: Chapter 18)
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his letter to Qingyue with the news; his name in the register of the Master's line; two small jade bottles sealed with the Master's seal, left by his bed during the three days (what is in them: Chapter 18; W-110)
-- Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined (told by Ling Jie); the swords of the Terrace and of the practice grounds flew to him (B-46)
-- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; brought his food the night before; sat by his door through the three days
+- Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46)
+- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); took Qingyue to the Palace Master on the day they arrived (B-35; off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); with her, four days gave two levels; at the Villa, four months gave five
@@ -370,10 +428,10 @@ Beside it stood two small jade bottles that had not been there before, each stop
 - B1 B-46/O083 -> the fourth Sword Tribulation comes down on the bare summit north of the main peak, a black cloud over that summit alone; the Master, told first, keeps everyone at the edge and is refused when he offers to take a part of it
 - B2 B-46/O084 -> at the third stroke the thousands of swords of the Sword Management Terrace fly to the summit without being subdued and circle him; swords from the practice grounds follow; the Master's sword and his sons' swords pull and are held
 - B3 B-43/O083 -> the elders who trained beside Jiang Yancheng watch from the edge; "Yancheng never had this"
-- B4 B-40/O083 -> the Villa Mistress came up to the summit's edge while he refined, stood beside her husband half the morning looking at his disciple in the middle of the Villa's swords, said nothing to anyone and went back down (told by Ling Jie)
-- B5 B-42/O084 -> the swords of the practice grounds, where the disciples who waited years for the Master's eye train, fly to the Master's disciple
+- B4 B-40/O083 -> the Villa Mistress came up to the summit's edge while he refined, stood beside her husband half the morning, said "What a pity. A talent like this, and he went and married a Frozen Cloud witch" (canon's word for Frozen Cloud women in her mouth, Ch.235) and went back down (told by Ling Jie); Yuan: "That witch is my wife, and she always will be. If the Villa Mistress wants to call her that again, she can say it to my face"
+- B5 B-42/O084 -> the inner disciples who waited years for the Master's eye climb to the summit's edge; half of them lose their swords to the rings ("Two years… and it flew to him by itself!"); a hook-nosed elder who came to see a show loses his sword too, and is mocked by Yuan when it comes back (the resentment Ling Wugou foretold in Chapter 12)
 ### Wires
-SPENT: "by her next letter he would be standing in the Spirit Profound Realm beside her" (done; the letter goes with the news) · the fourth Sword Tribulation (endured, absorbed and refined) · the Master's task for the winter (done once) · Jasmine's collapse (saved by his blood) · the red bead (swallowed) · "Then you're not alone either" · ALIVE: what Hengliu is now (Qiu Shouyi has not said; Chapter 18); the Sword Souls in the tempered sheaths (Chapter 18); the thread of something sharp in his Profound Energy; the swords that were slow to leave him; what the Villa says about the swords; the Villa Mistress's silence; the crimson flame (Ch.55); three months without Profound Energy for Jasmine; the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
+SPENT: "by her next letter he would be standing in the Spirit Profound Realm beside her" (done; the letter goes with the news) · the fourth Sword Tribulation (endured, absorbed and refined) · the Master's task for the winter (done once) · Jasmine's collapse (saved by his blood) · the red bead (swallowed) · "So don't die" (Gu Yunting) · "You still owe me a match" (answered: he came down alive) · ALIVE: what Hengliu is now (Qiu Shouyi has not said; Chapter 18); the Sword Souls in the tempered sheaths (Chapter 18); the refined tribulation thunder in his Profound Energy (Chapter 18); the hook-nosed elder's grudge; the inner disciples' envy; the swords that were slow to leave him; what the Villa says about the swords; the Villa Mistress's pity for his Frozen Cloud marriage and his answer; the crimson flame (Ch.55); three months without Profound Energy for Jasmine; the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
 ### Discoveries
 - S-06 Jasmine -> tells Yun Che that on her twelfth birthday she killed more than one million three hundred thousand people in one day, and that she was named "Blood-soaked Jasmine"; she cries in front of him (S4–S5)
 - S-16 the Sword Tribulations -> Yuan tells the Master in his study on the fourth day after the first snow; Gu Yunting, Ling Jie and the elders who should know are told; the watchers on the summit see the fourth (S2, S7–S9)
@@ -389,5 +447,5 @@ SPENT: "by her next letter he would be standing in the Spirit Profound Realm bes
 - S9 · focal: Jiang Yuan · source: AU O083, O084; the fifth to the eighth strokes; the ninth met with the Heaven's Might Sword Art and brought back with the Returning Current Profound Art; the cloud breaks; a day and a night of refining; the swords let go; he falls
 - S10 · focal: Jiang Yuan · source: AU O083, O077; three days later: the fever and the hunger; Ling Jie by the door; the Villa Mistress came to the summit (told); the body healed and changed; the line on Hengliu gone; the Master's sealed bottles
 SPECTATOR TEST: PASS — a boy cutting his own arm six times to feed a dying girl his blood mouth to mouth; a girl of thirteen crying and scolding him for it; a youth sitting inside crimson fire that does not burn his clothes; a black cloud over one summit while the sun shines on the next; thunder going into a raised sword and not out of it; thousands of swords flying across a mountain on their own and circling one youth; a boy's sword dragging his whole arm and his brother holding it; a youth striking up into the lightning before it falls; swords that will not leave until he flicks them
-PERSONALITY TEST: PASS — tells his master the truth the moment it matters; refuses his master's help with a smile ("It's mine, Master. I want all of it"); does not wait for the ninth stroke; laughs at the swords and thanks them; asks for food first
+PERSONALITY TEST: PASS — greedy for the tribulation ("This time I'm going to eat you"; "I'm greedy, Master. It's mine"); cheeky to his master and to Ling Jie; laughs through blood and shouts "Again!" at the cloud; possessive in his letter ("Keep it that way until I come for you"); wants every sword and lets them go only because he has not subdued them; mocks the elder who came to see him fail; meets the Villa Mistress's pity with a smile that frightens her son; food first, then the Master's bottles
 COST TEST: PASS — blood in his mouth from the first instant; a burned arm, a split chest, a palm burned to the bone; the old repair in Hengliu straining and the fear that it would break; a day and a night of refining, three days unconscious and a fever; the whole Villa has seen what he is; Che loses so much blood he cannot stand; Jasmine cannot use any Profound Energy for three months

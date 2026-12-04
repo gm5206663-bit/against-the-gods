@@ -35,6 +35,7 @@ Profound terms 1.6–9.5 per 1000 words)
   CADENCE      words per sentence under style.sentence_words_floor (11.5; canon Ch.4–13
                11.5–17.9 by the same count) — WARN (W-55: "don't put modern style put canon style")
   ELLIPSIS     '…' per 1000 under style.ellipsis_per_1000_floor (3) — WARN
+  EXCLAIM      '!' per 1000 under style.exclaim_per_1000_floor (3.5; canon Ch.1-60 median 7.0) — WARN (W-122)
   MODERN       modern idioms (okay, guys, stuff, "that's the point"…) — FAIL on a draft
   PROOF        court logic ("no proof", "can't prove it", "see whose side the clan
                takes") — FAIL on a draft: in ATG power decides truth, not evidence
@@ -310,6 +311,11 @@ def run():
         if sl < style.get("sentence_words_floor", 11.5):
             rep.warn(f"{tag} CADENCE: {sl:.1f} words per sentence by this count (canon Ch.4-13: 11.5-17.9, median ~15) — join clipped narration beats (W-55, WRITING §8)")
         ell = p.count("\u2026") * 1000 / nw
+        # EXCLAIM (W-122): canon Ch.1-60 on disk runs 0.4-27 '!' per 1000 words, median 7.0; a flat,
+        # subdued chapter with no exclamation is not canon style ("You completely put aside canon style")
+        exc = p.count("!") * 1000 / nw
+        if exc < style.get("exclaim_per_1000_floor", 3.5):
+            rep.warn(f"{tag} EXCLAIM: {exc:.1f} '!' per 1000 (canon median ~7) — canon's people shout, gasp and boast; a subdued chapter is not canon style (W-122, L74)")
         if ell < style.get("ellipsis_per_1000_floor", 3.0):
             rep.warn(f"{tag} ELLIPSIS: {ell:.1f} per 1000 (canon median ~7) — canon trails speech and thought with '…' (W-55, WRITING §8)")
         mods = [m.group(0) for m in MODERN.finditer(p)]
