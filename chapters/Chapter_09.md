@@ -46,7 +46,7 @@ Moshan said nothing more, and from his silence Yuan understood exactly how far t
 
 Xiao Ba came down the steps at an easy walk, swinging wide to Yuan's left, where the space between him and the rows of the younger generation was widest.
 
-"Young Master," Yuan said pleasantly, without turning his head, "going round me to reach her is still going past me… Think carefully about how many hands your Sect can spare."
+"Young Master," Yuan said, without even turning his head, "going round me to reach her is still going past me… Think carefully about how many hands your Sect can spare."
 
 Kuangyun only laughed. "Hahaha! Listen to him! Xiao Ba, go!"
 

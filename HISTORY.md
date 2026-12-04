@@ -4,6 +4,24 @@
 
 ---
 
+## 105th pass · W-128 · 2026-12-04 · The W-127 recheck of Chapters 07, 09 and 11, and a decision on Chapter 18's length
+
+The author: "Do whom you need" (W-128, verbatim). Read as "do what you need": carry on with the open list myself (W-35, OPEN-18).
+
+**Recheck of Chapters 07, 09 and 11** against the W-127 findings:
+- **Correction-explaining narration:** a search of Chapters 07–18 found none.
+- **Neat closing lines:** every scene ending in the three chapters read; none of the W-127 kind.
+- **The suspected direction conflict:** Chapter 09 has Yuan on the road "north-west"; Chapter 11 has the sister going north-west and Yuan west. Not a conflict: MARRIAGE.md and VILLA.md have all four fly north-west together and part at the fork where the Villa's road turns west.
+- **Fixed:** the adverb "pleasantly" on Yuan's open insolence to Kuangyun in Chapter 09. His mockery is open; it needs no tag.
+
+**Chapter 18's length (about 8,100 words against the 4–5k rule, W-34), decided:**
+- The chapter has four scenes: The Crimson Profound Veins (Che, canon Ch.55–56) 1,035 words; The Forging Hall 2,448; Asking for Pointers 2,910; The Villa Mistress 1,787.
+- Cutting would remove the Tribulation's results that W-117/W-118 require, so I will not cut.
+- Asking for Pointers and The Villa Mistress move to Chapter 19. That chapter adds Che's canon Ch.57 (New Moon City), so both threads still alternate (W-105).
+- This is the next chapter's work and is not done in this pass. Chapters 09, 11, 12, 13 and 16 run 5.7–7.9k and stay as they are, recorded as over.
+
+**Gates:** run_all 0 FAIL.
+
 ## 104th pass · W-127 · 2026-12-04 · Serious research first, then ten fixes from what it found
 
 The author: "I think you need serious research" (W-127, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: W-126's pass was shallow (counting exclamation marks and editing lines), so research first, across every source, then rewrite only from what it finds. The full note is private: `Sara/provenance/RESEARCH_W127.md`.

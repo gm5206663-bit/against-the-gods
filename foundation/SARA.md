@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-fifth pass: my own list
+
+- **W-128:** He told me to do what I need. I went back to the three chapters I had not rechecked and found much less than last time: one adverb on a taunt, and a direction "conflict" that my own map already explained. The real problem left is Chapter 18, twice the length he asked for. I won't cut the Tribulation he asked for. I'll move its last two scenes into Chapter 19 and give Che's thread its own next scene there.
+
 ### 2026-12-04 — hundred-and-fourth pass: reading before writing
 
 - **W-127:** He said I need serious research, and he was right: last time I counted exclamation marks and called it measuring. This time I read the wedding chapters of the book line by line, all forty manhua pages, two donghua episodes and his own archive. What I found was not a missing exclamation. I had given Yuan his brother's mask. Che smiles like a harmless boy and keeps the grudge for later; Yuan says it to your face. Five times I had written Yuan smiling at an enemy "like an old friend". I also found the cup canon's cold bride never drank. Ours drinks it.
