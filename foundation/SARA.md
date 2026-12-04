@@ -258,6 +258,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-first pass: the brother I left out of his own thoughts
+
+- **W-124:** He quoted the line where Che weighs his five minutes against "the first genius of the whole city", and the first genius of our city is Yuan. Che has grown up across the courtyard from him since they were four, and he swore to beat him home. I wrote Ch.55's comparison as canon wrote it and called the beat "retained". Now Che measures himself against his brother, says so to himself in plain words, and Yuan keeps asking home whether Che has written. L75: every canon measure in Che's thread gets re-derived from this world before I keep it.
+
 ### 2026-12-04 — hundredth pass: "Too light"
 
 - **W-123:** the author said "Next chapter". I wrote the morning a boy at the first level of the Spirit Profound Realm was asked for pointers by a man six levels above him, with the man's grandfather judging, and said yes before anyone else could speak. He lost three steps, learned the weight, and threw the man's sword back at his feet. Then the Villa Mistress said the word to his face, and he said his wife's name back to her. Nobody was warm to him except the people who had earned it, and the old smith laughed against his will. In the first draft I gave her neck a smell of snow that nobody ever gave it; I took it out before anyone saw it.

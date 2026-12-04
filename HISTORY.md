@@ -4,6 +4,23 @@
 
 ---
 
+## 101st pass · W-124 · 2026-12-04 · The butterflies in Che's thread: his brother is the city's first genius
+
+The author quoted Chapter 18's breakthrough passage ("Xia Qingyue had needed three and a half years… the first genius of the whole city!… less than five minutes!!") and said: "Not writing about yuan here is show your problem and mistake that you don't carring caringbutterfly effects and natural butterfly effects" (W-124, verbatim in `Sara/AUTHOR_WORDS.md`). He is right.
+
+**What I had done wrong:** I kept canon's measure as it stands in Ch.55. In this world the city's first genius is Yuan (Chapter 01: "the city's first beauty, and its first genius" are two people), Che's brother since he was four, and the one Che sent word to that he would come home first (Chapters 12–15). Canon's comparison should have been re-derived from that, and I copied its logic with Yuan left out. I also marked the beat "retained" in SCENE_COVERAGE_018, which hid the change from the D3 check. The same pass's coverage header claimed it was filled "before the chapter was drafted (L56)", which I cannot show; that claim is withdrawn.
+
+**What I did:**
+- Chapter 18 S1: the comparison now runs sect genius → Qingyue's three and a half years only "as far as anyone in Floating Cloud City knew", without the title of first genius → his brother, the city's first genius, with Grandfather beside him every day, Elementary 1 at six and Nascent 1 at nine (SWORD_PATH), three years for ten levels → Che, under five minutes.
+- S3: after Jasmine's "rather ordinary", he thinks of his brother at the True Profound Realm at thirteen and now under the Villa Master with the Villa's stores: "Brother, I told Grandfather that I would be the one to come home first. You had better not slow down." The donghua line becomes "Grandfather… Little Aunt… Brother…"; only those three never laughed at him.
+- S5: Star God's Broken Shadow is also, to him, the way to close the distance to his brother.
+- S6: Yuan will write to Grandfather and Little Aunt and ask again whether Che has written; nearly five months, no letter from Che to anyone (Chapter 16).
+- Records: BUTTERFLY_EFFECTS B-47 (new); SCENE_COVERAGE_018 beat 467 "altered" with O001/B-47, beat 470a, the header corrected; Chapter 18 footer "Butterflies shown" B5; LESSONS L75.
+
+**Audit of Chapters 10–17 (Che's scenes):** Chapter 12 l.68, Chapter 13 l.315, Chapter 14 l.201 and Chapter 15 l.294 already measure Che against his brother and carry the vow. I searched every Che scene in Chapters 10–17 for canon's measures and verdicts (genius, talent, Qingyue, wife, clan, Profound Palace) and found no other canon comparison left unconverted. Chapters 16 and 17's Che scenes do not mention Yuan; they are the dragon, the Seed's cave and Jasmine's poison, and I did not add him by force.
+
+**Gates:** listed in the reply and the commit message.
+
 ## 100th pass · W-123 · 2026-12-04 · Chapter 18: A Strength That Opposes the Heavens
 
 The author: "Next chapter" (W-123, verbatim in `Sara/AUTHOR_WORDS.md`). Read as: write Chapter 18 in the W-122 manner. The rewrite of Chapters 03–16 is still owed; he did not say yes or no to the new Yuan of Chapter 17.
