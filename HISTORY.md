@@ -4,6 +4,27 @@
 
 ---
 
+## 114th pass · W-138 · 2026-12-04 · Chapters 12–20 rebuilt (Villa thread)
+
+The author (W-138, verbatim in AUTHOR_WORDS) approved the six decisions, the §5 curve and the §7 order: "Okay do".
+
+**Done, in the STORY_AUDIT §7 / VILLA_THREAD_PLAN §7 order.**
+- **Ch13, Ch15:** Ling Jie re-based to True 10 at fourteen; Space, the flaw and Sword Intent on the page; a master's correction after the win (M7).
+- **Ch16:** the four months rebuilt as scenes: Ling Jie's shoulder read; the Sword Manual Pavilion and the Sword-Following Steps; young Ironback Blue Wolves (Five Dragon-shaped Flames, Dragon Claw, the Dragon Roar and the Master's ban); Han Song's pellets; Ling Jie's Spirit 1; the Terrace refused before Zhuang Kui ("Hengliu is enough"); the inquiry for Che; a fire core for Qingyue; the grown wolf, the vest, Dragon-scale Defence, Dragon Flame Eruption, the bare hand, the Scarlet Flame Sword.
+- **Ch17:** the scales pushed down at the sixth stroke; Sword Intent in the ninth; the Master's bottles given the day before; "a whole year" corrected to four months and more.
+- **Ch18:** Shao Kuan meets dragon presence and steps back; Ling Yun gives his father's word and asks to cross swords; every blade in the forging hall rings; Qiu Shouyi feels fire in Hengliu's pattern.
+- **Ch19:** the Six Summits Sword Art and its flaw; Space behind his back; the form copied after one sight; Ling Yun states the inner court's rule and Yuan takes Zhuang Yifan's place among the first three; Gu Yunting's correction; the first three's issue and the chamber; Dragon Flame Breath named.
+- **Ch20:** Ling Jie at Spirit 1, the same level; Elegant Upheaval broken on its flaw; Ling Yun's invitation answered the same afternoon at full Earth Profound strength (three strokes, one touch); dragon presence at the pellet store and the steward who feels it; the chamber; Elegant Upheaval given as the next form; Qiu Shouyi re-lays Hengliu; Qingyue's letter (Dongling at the Xia house, A16); Lingxi's letter (the city heard: Q2); Yuanba's letter from the New Moon Profound Palace (no Che found).
+- **Ch12, Ch14:** the token seen on the path and the envy begun; three medium pellets the first night; the Jewel of Icy Song in the Ancestral Hall, its meaning held.
+
+**Records.** Growth blocks in Ch12–20; footers, STATUS current state (from the Chapter 20 footer), TERMS (16 new rows, several FIRST corrections), TECHNIQUES (Sword-Following Steps), BUTTERFLY_EFFECTS (B-42, B-43, B-47, B-48), facts.json addenda (O077, O078, O080, O085, O086; Ling Jie re-based in O077 and O086), CHARACTER_STATS (Ling Jie re-based; §5.3 Ling Yun; §5.4 benchmark by mode and the Space range), POWER_MAP, TALENT, WORLD_STATE, STORY.
+
+**Tools.** presence_audit POWERS switched from warn to fail; all twelve powers are now on the page inside their windows.
+
+**Gates.** run_all 0 FAIL · 20 WARN (from 30). The remaining WARNs are Ch01–02 re-acceptance, NEGATION density in Ch17–20, Ch13 EXCLAIM, two recorded ensemble debts, the owed Ch.59 beat (Chapter 21) and panel-share notes.
+
+**Mistakes found in my own work this pass.** I first named the inner court's art the "Nine Peaks" Sword Art while the range has six summits; renamed. The Ch18 butterflies were out of order after an insert; reordered. Ch20 still had Qingyue quoting Dongling at Frozen Cloud; replaced with Chu Yueli. Ling Yun's invitation in Ch18 had no answer; answered in Ch20 the same day (Yuan never defers).
+
 ## 113th pass · W-137 · 2026-12-04 · Sara's own audit, before any rewrite
 
 The author (W-137, verbatim in AUTHOR_WORDS): do not start rewriting yet; understand more, find problems and mistakes, and collect good things "and others many things" yourself. When asked whether anything else was missing, he answered: "That' you need to find yourself."

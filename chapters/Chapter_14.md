@@ -93,6 +93,12 @@ The elders looked at each other. Gu Yunting closed his eyes. Ling Yuefeng looked
 
 Yuan stood up.
 
+As he rose, he saw what he had not seen on his knees. To the right of the altar, on a small stand of its own under a cover of clear crystal, lay a jewel the size of a pigeon's egg, pale blue and clear, and even from ten steps away a thread of cold came from it that had nothing to do with the cool of the hall. He knew that cold. It was the cold of the Frozen Cloud Arts in Qingyue's hand.
+
+Ling Jie, at the end of the elders' line, saw where he was looking. "The Jewel of Icy Song," he said under his breath. "Frozen Cloud's founder gave it to our founder. Father says it is the oldest promise the Villa keeps." His eyes went to his mother and back. "Mother never looks at it."
+
+Yuan looked at the jewel a moment longer, and then at the Villa Mistress, who was looking at the founder's tablet and nowhere else.
+
 The elders came forward one at a time. Han Song gave him a jade bottle of pellets and told him he had seen Jiang Yancheng break his old sword three times in a single year. Another gave him a fist-sized Beast Core, taken in the southern valleys from a Profound Beast at the Spirit Profound Realm. Others gave pellets, a box of sword oil, a book of notes on footwork. Not every elder came forward. The hook-nosed elder, Zhuang Kui, stayed where he was with his hands in his sleeves. He was a hundred and twenty years old, at the middle levels of the Earth Profound Realm, and his line had trained more of the Villa's inner disciples than any other elder's. When the elder beside him glanced at him, he said, loudly enough for the whole hall to hear, "In my day the Master's line took no one below the Spirit Profound Realm. I will give my gift when the boy is worth one."
 
 Yuan turned toward him and bowed, and he was smiling. "Then Elder had better keep it somewhere close at hand. You won't have to wait long."
@@ -353,7 +359,7 @@ All the way back to the waterfall, Jasmine, still in her old white dress, refuse
 ### Butterflies shown
 - B1 B-43/O078 -> the Master names Yuan Jiang Yancheng's son before the whole Villa and writes it in the register of his line; elders who knew Yancheng look at each other; the name leaves Floating Cloud City
 - B2 B-40/O076 -> the Villa Mistress, who knows the name Chu since day 9, must take the tea of her husband's disciple in front of the elders; she drinks one mouthful and says only "Serve your master well"
-- B3 B-42/O077 -> the disciples who waited years whisper in the square ("six years, and the Master has never looked at me twice"); the elders give the Master's disciple his gifts in front of them
+- B3 B-42/O077 -> (and the Jewel of Icy Song, Frozen Cloud's founder's gift, in the Ancestral Hall: Ling Jie names it; the Villa Mistress never looks at it; canon Ch.602; its meaning held)  the disciples who waited years whisper in the square ("six years, and the Master has never looked at me twice"); the elders give the Master's disciple his gifts in front of them
 - B4 B-39/O074 -> before the elders Yuan tells his master he will never lie to him and that there may be things he cannot tell him; the Master answers that he knows the difference
 - B5 B-38 -> Kuangyun's party searched two days for Xiao Ba and Xiao Jiu and left Cyan Forest Town for the east; Che hears it as town talk
 - B6 D16/B-27 -> Che's reasons at the waterfall are the Fifth Elder's house humiliated at its gate and the brother who went to his Villa
@@ -361,6 +367,12 @@ All the way back to the waterfall, Jasmine, still in her old white dress, refuse
 SPENT: the ceremony on day 16 with the Villa Mistress beside the Master · the Ancestral Hall on day 16 · the Heaven's Might Sword Art after the ceremony (begun) · "are you a princess?" (answered: not an imperial one) · Kuangyun and Moshan at the inn (gone) · ALIVE: what the Villa Mistress does with the name Chu; Gu Yunting's "ask the Villa Master one day, if you dare"; the Master's silence at Chu Yueli's name; "there may be things I cannot tell you"; the first layer of the Heaven's Might Sword Art ("less than a month"); Ling Jie's second match at dawn on day 18; Qiu Shouyi and the mended line on Hengliu's blade, every month; his father's token in the drawer beside the letter; the elders who knew Yancheng; who outside the Villa hears the name Jiang Yancheng's son (B-43); the swords of the Terrace and the one he may choose; the weekly issue from the pellet store; the herb gardens and beast areas (with Elder Gu's leave); the Sheath Sword behind the back ("in three months"); the letter in the drawer; what Moshan reports about two dead guards; the Seven Gates and the Berserk attribute; the three items and the Sovereign Profound Realm in thirty years; the Heretic God's five secret grounds and the Seeds, one in eastern Blue Wind; New Moon City after the waterfall, and Jasmine's clothes; the great dragon at the range's centre; Che's "I'm the one who will come home first"; the Heavenly Profound Treasure and Che's parents; Chu Yueli's report to Milady (B-35, B-37); letters every month · RESTED: Yuanba; Sikong Han and the tablet; the Clan Master's hatred of the house
 ### Discoveries
 - S-06 Jasmine -> learns that Yun Che entered the Elementary Profound Realm in seven days by the waterfall and the Demon Skull Vine; wonders whether he has "been through hell"; still knows nothing of his past life (S3)
+### Growth
+- Realm: True Profound 5 (settled, held)
+- Powers used: Absolute Sword Comprehension (the route of the Heaven's Might Sword Art understood on the Master's first pass, why it turns at the shoulder); the Adaptation Talent (one stroke in three by evening against ten years of habit). Held back: his bloodline before the elders — a ceremony, nothing to answer
+- Received: Han Song's jade bottle of pellets; a Beast Core of a Spirit Profound beast; pellets, sword oil, a book of footwork notes; Ling Wugou's profound silk inner vest (turns a Spirit Profound blade); Qiu Shouyi's monthly look at Hengliu; his name in the register of the Master's line; the first lesson of the Heaven's Might Sword Art
+- Reputation: named Jiang Yancheng's son before the whole Villa; Zhuang Kui withholds his gift; Shao Kuan's grudge begins at the square
+- Others: the Jewel of Icy Song seen; Che at the waterfall
 ### Panels
 - S1 · focal: Jiang Yuan · source: AU O078, O077, O076, O074, O064, O056; canon Ch.200, 203, 602 (the square of the Heavenly Sword Ancestral Hall; the Master's announcement; the founder's tablet; tea to the Master and the Villa Mistress; the register; the three rules; the elders' gifts; Ling Jie's second match)
 - S2 · focal: Yun Che · source: Ch.47 (vitality drawn into the new veins through all fifty-four entrances)

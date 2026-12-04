@@ -167,7 +167,15 @@ Yuan looked at the ring for a moment. Spatial rings were so costly that no one i
 
 Ling Yuefeng looked at him for a moment. "If you can use all of that in three days without bursting your meridians, come and tell me, and we will talk about it. Get up. I said a bow was enough." He picked up his brush again. "Go with Elder Gu and rest. Tomorrow you start with your father's Five Returning Forms. Elder Gu says your changes from one form to the next are still rough."
 
-Gu Yunting took him down to the terrace below the Master's, to a courtyard behind a white wall. It had eight rooms around a stone yard, with trees, a pavilion, a small pond and a weapon rack holding a dozen kinds of weapons, and beyond the pond was a practice ground of its own. Behind the main room a stair went down into the rock to a stone door with no lock and no handle. When Yuan held up his token, the door opened.
+Gu Yunting took him down to the terrace below the Master's. On the path, two disciples in the grey of the inner court stepped aside for the elder and bowed, and then their eyes went to the white jade token at Yuan's belt and stayed there.
+
+"The Master's personal token," one of them said, low, when they thought he had gone past. "On a True Profound boy nobody has ever heard of."
+
+"The Master hasn't taken a personal disciple outside his own family in thirty years. I've been asking Elder Zhuang's line to put my name forward for four."
+
+Yuan heard both of them. He did not turn round, but the corner of his mouth went up.
+
+Gu Yunting stopped at a courtyard behind a white wall. It had eight rooms around a stone yard, with trees, a pavilion, a small pond and a weapon rack holding a dozen kinds of weapons, and beyond the pond was a practice ground of its own. Behind the main room a stair went down into the rock to a stone door with no lock and no handle. When Yuan held up his token, the door opened.
 
 The room behind it was bare except for a cushion on the floor, but as soon as Yuan stepped inside he felt the difference. The Profound Energy in the air was so thick that it pressed on his skin, and it was drawn toward his body by itself without his having to draw it.
 
@@ -181,7 +189,11 @@ Gu Yunting stared at him. "…The Master's own."
 
 "You greedy brat!" Gu Yunting shook his head. "Use it every night, or the Master will give it to someone who will."
 
-That evening Yuan sat at the desk in the main room and wrote his first letter to his wife. Then he folded the letter and put it into the drawer, because she had told him to wait until she wrote to him first, and he did not yet know whether a letter from a Villa disciple would reach her inside Frozen Cloud Immortal Palace. Afterwards he went down into the cultivation room and cultivated until dawn.
+That evening Yuan sat at the desk in the main room and wrote his first letter to his wife. Then he folded the letter and put it into the drawer, because she had told him to wait until she wrote to him first, and he did not yet know whether a letter from a Villa disciple would reach her inside Frozen Cloud Immortal Palace. Afterwards he went down into the cultivation room, took out one of the medium Profound Recovering Pellets and swallowed it.
+
+In the Fifth Elder's house a medium-grade Profound Recovering Pellet had been a thing to keep for a wound. Here it melted on his tongue, and a warm current went down into his Profound Veins and filled what the long road had emptied in the time it takes to drink a cup of tea. He ran the Returning Current Profound Art until his Profound Energy was empty again in the thick air of the room, took a second, and ran it again. By dawn he had taken three, the fifth level of the True Profound Realm that he had reached on the road sat in his veins a good deal firmer than it had at dusk, and he laughed aloud in the empty room.
+
+*Ten a week,* he thought. *Master, you are going to have to talk to me about that early issue.*
 
 # Part Two
 
@@ -395,12 +407,12 @@ Her voice dropped, and her eyes became deep and strange.
 
 ## Footer
 ### State
-- Yuan realm: True Profound 5 (held; a little more settled on the night of day 5; the Villa Master: "nearly settled")
+- Yuan realm: True Profound 5 (held; a little more settled on the night of day 5; the Villa Master: "nearly settled"; firmer after three medium Profound Recovering Pellets in the cultivation room on the night of day 6)
 - Entrances open: 54 (held); by canon's count the Heavenly God's Spiritual Veins as well (O047); still known to Qingyue only
 - Sword Tribulations: 3 (held)
 - Sheath Swords: 3 (held; one shown to the Villa Master on day 6 and corrected: his eyes, not his Sword Intent, hold it)
 - Hengliu: at his hip in its plain scabbard (O052; OC Dress); the Villa Master knows Qiu Shouyi's repair
-- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; a spatial ring with this week's pellets (ten medium Profound Recovering Pellets, three Bone Quenching Pellets, three Profound Quenching Pellets, two small Heaven Returning Pellets) and a hundred Purple Profound Coins; the weekly issue from the pellet store; the Sword Management Terrace, the training and trial grounds open to him; the herb gardens and beast areas with Gu Yunting's leave; the Ancestral Hall with the Master at the ceremony; the Heaven's Might Sword Art after it
+- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; a spatial ring with this week's pellets (ten medium Profound Recovering Pellets (three taken on the night of day 6), three Bone Quenching Pellets, three Profound Quenching Pellets, two small Heaven Returning Pellets) and a hundred Purple Profound Coins; the weekly issue from the pellet store; the Sword Management Terrace, the training and trial grounds open to him; the herb gardens and beast areas with Gu Yunting's leave; the Ancestral Hall with the Master at the ceremony; the Heaven's Might Sword Art after it
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); back at the Frozen Cloud Immortal Palace with Qingyue (off the page)
 - Paired circulation: grown on day 5 (O051, O072); does not run when Qingyue is not beside him (found on the night of day 5, B-37)
@@ -417,12 +429,18 @@ Her voice dropped, and her eyes became deep and strange.
 - B7 B-27 -> the Villa Master says the token is for Xiao Lie to use if the clan moves against the house
 - B8 S-07/D04 -> canon's comparison of Jasmine with Qingyue is dropped; Che compares nothing with his brother's wife
 - B9 B-14 -> Gu Yunting and the Villa Master both measure True 5; the Master hears it from Yuan, as Ling Wugou said he would
-- B10 B-42/O077 -> the Master gives his disciple a courtyard over a gathering of the range's Profound Energy that disciples of ten years have never had
+- B10 B-42/O077 -> the Master gives his disciple a courtyard over a gathering of the range's Profound Energy that disciples of ten years have never had; two inner disciples on the path see the token ("The Master hasn't taken a personal disciple outside his own family in thirty years"; one has waited four years on Elder Zhuang's line): the envy starts on day 6 (W-138 rebuild, VILLA_THREAD_PLAN §7.6)
 ### Wires
 SPENT: Ling Yuefeng on the page (O053) · the Villa Master hears about True 5 from Yuan (Chapter 11) · Kuangyun's plan for Che's road (Ch.39–42: Xiao Ba and Xiao Jiu dead) · Jasmine asleep in the Pearl (Chapter 05) · ALIVE: the ceremony on day 16 and the disciples who have waited for years; the Master's silence at Chu Yueli's name; the Villa Master's question about the Frozen Cloud energy ("its people will come to the Villa and tell me themselves"); the Sheath Sword held by the eyes ("in three months"); the disciples who have never had a cultivation room of their own; the letter in the drawer; Kuangyun and Moshan waiting at the inn; what Moshan will report about two dead guards; Jasmine's three conditions and the veins "with the strength of a god"; the Heavenly Profound Treasure and Che's parents; the Great Flame Dragon in the mountains; Che's "I'm the one who will come home first"; Chu Yueli's report to Milady (B-35, B-37); letters every month · RESTED: Yuanba and New Moon City next month; Sikong Han and the tablet; the Clan Master's hatred of the house
 ### Discoveries
 - S-14 Ling Yuefeng -> suspects: Frozen Cloud Profound Energy went through both of Yuan's arms a day or two before, and Yuan says the rest belongs to Frozen Cloud; he does not know what it was (S3)
 - S-06 Jasmine -> knows Yun Che is the Pearl's master and lives in it through his blood (canon); Che tells her only that his master passed it to him (S7)
+### Growth
+- Realm: True Profound 5 (held; firmer on the night of day 6)
+- Powers used: Sheath Sword (one, for the Master); the Returning Current Profound Art in the thick air of the cultivation room
+- Received: the token of the Master's personal disciple; a spatial ring; the weekly issue (ten medium Profound Recovering, three Bone Quenching, three Profound Quenching, two small Heaven Returning, a hundred Purple Profound Coins); the courtyard and its cultivation room; the Terrace, training and trial grounds
+- Reputation: two inner disciples on the path see the Master's token on a True Profound stranger; the envy begins
+- Others: Che in Cyan Forest Town and the Scarlet Dragon Mountain Range; Kuangyun's party at the inn
 ### Panels
 - S1 · focal: Jiang Yuan · source: AU O074, B-37 (the road west; the inn; the scars; the circulation alone)
 - S2 · focal: Yun Che · source: Ch.39 (no horse, the slow walk toward New Moon City, the coins); AU O075, O069 (the plan for his road; Lingxi's bundle)

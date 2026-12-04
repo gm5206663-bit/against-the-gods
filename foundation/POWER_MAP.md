@@ -57,7 +57,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 | **Xiao Yulong** | no cultivation | right hand gone, arm meridians burst (Ch.07); tongue, left hand and both legs cut (Ch.10, O069) | still bedridden (Ch.16 letter) | `characters/XIAO_YULONG.md` |
 | **Chu Yueli** | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); 25 of 54 entrances (O072) | took Qingyue to the Palace Master on the day they arrived (B-35) | `characters/CHU_YUELI.md` |
 | **Ling Yuefeng** | Emperor (since 47) | the Heaven's Might Sword Art | "The first layer is yours" (Ch.16) | `characters/VILLA.md` |
-| **Ling Jie** | Spirit 2 (fourteen to fifteen; canon: Spirit 3 at fifteen, Ch.161) | the Heaven's Might Sword Art and Formation | spars with Yuan most mornings; none of three from the third month (Ch.16) | `characters/VILLA.md` |
+| **Ling Jie** | True 10 at fourteen (day 7); Spirit 1 early in the third month (B-48); Spirit 1 at fifteen on day 149 (re-based; canon: Spirit 3 at fifteen, Ch.161) | the Heaven's Might Sword Art and Formation; the seed of a redirection of his own | spars with Yuan most mornings; one exchange taken once after his breakthrough (Ch.16, Ch.20) | `characters/VILLA.md` |
 | **Ling Yun** | not stated on the page; canon: Spirit 9 when he took the top seat at seventeen (Ch.164), Earth by the next tournament (Ch.168) | — | at the practice ground on day 18 (Ch.15) | `characters/VILLA.md` |
 | **Gu Yunting** | Sky (level open) | — | counted the Sheath Sword to the end; leave for the beast areas and the southern valleys (Ch.16) | `characters/VILLA.md` |
 | **Ling Wugou** | Sky 8 (rumoured, canon Ch.204) | — | the inner vest at the ceremony (Ch.14) | `characters/VILLA.md` §5b |
@@ -67,7 +67,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 **Arithmetic (now):**
 - Qingyue at Spirit 1 stands one level above Yuan's True 10, across a realm boundary.
-- Ling Jie at Spirit 2 stands two levels above him; on day 7 the gap was seven.
+- Ling Jie at Spirit 1 stands at the same level as him on day 149; on day 7 he stood five levels above (True 10 against True 5).
 - Xiao Lie, at Spirit 10, stands ten levels above him.
 
 ## 3b · Backing: who stands behind whom (W-84, O063)

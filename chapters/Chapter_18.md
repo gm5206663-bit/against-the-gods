@@ -5,7 +5,7 @@ STATUS: draft
 CANON BASE: Ch.55 — "Jasmine, what is this?"; she does not answer and guesses aloud that it was one of the Heretic God's five Seeds and that the cave is one of the places he left them; the flames tens of metres high, the walls and the stone melting, no harm and no discomfort; inner vision: the Profound Veins and all fifty-four Profound Entrances crimson; energy from an unknown source; the fourth level to the fifth, to the sixth in under half a minute; the tongue bitten three times; seventh to tenth; three years for a sect genius, three and a half for Xia Qingyue, under five minutes for him; joy and fear; Jasmine irritated ("lightning ought to strike you"); the Seed carries a part of the Heretic God's power; "changed to the fire attribute"; the last barrier, the flames go out; the first level of the Nascent Profound Realm, "a true profound practitioner", "rather ordinary at sixteen"; the flame on his fingertip; sixteen years given back in one day; crimson in his meridians and blood; never burned again; command of the element and unconditional immunity; why she did not use the blood on herself; "a strength that opposes the heavens"; a forbidden box; "even this princess would want to kill you"; he pulls in his neck; even the Flame Dragon fears a stronger fire; "go and deal with the Flame Dragon's body"; concern
 EVIDENCE: I
 WITNESS: W-01 (Ch.55 read in full in the English translation and again in the Chinese original 第55章, 黄金屋 mirror), W-04 (manhua ch.48 viewed page by page), W-05 (donghua season 1 ep.7 "斩灭炎龙", English subtitle track, the rows for this span; recorded in canon/SCENE_COVERAGE_018.md)
-STAGING: O085 (WORKING: the results of the fourth Sword Tribulation seen and tested, and the Villa's answer: the Master's bottles, a medium-grade Heaven Returning Pellet kept and ten high-grade Profound Recovering Pellets; Qiu Shouyi names Hengliu a low-grade Earth Profound Artifact; the disciples' envy on the path) · O083 (WORKING: Hengliu's grade, the thunder in his Profound Energy and Sword Qi) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins, in the State); O077 (his standing, the issue, the courtyard); O078 (the Heaven's Might Sword Art)
+STAGING: O038 (WORKING, carried: the dragon presence of his True Dragon blood, aimed at one target; Chapter 03's beast in the street) · O085 (WORKING: the results of the fourth Sword Tribulation seen and tested, and the Villa's answer: the Master's bottles, a medium-grade Heaven Returning Pellet kept and ten high-grade Profound Recovering Pellets; Qiu Shouyi names Hengliu a low-grade Earth Profound Artifact; the disciples' envy on the path) · O083 (WORKING: Hengliu's grade, the thunder in his Profound Energy and Sword Qi) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins, in the State); O077 (his standing, the issue, the courtyard); O078 (the Heaven's Might Sword Art)
 OC PRESENT: yes — eats for two and asks for more; keeps the Master's panacea because "Master gave it to me, so it's mine"; answers a sneering inner disciple on the path with a grin and an invitation; tells Qiu Shouyi his work is the reason the sword survived
 ```
 
@@ -69,9 +69,9 @@ Yuan ate three bowls of rice, a whole plate of braised meat, a steamed fish and 
 
 "More."
 
-Ling Jie stared at the empty plates. "Senior Brother, that was meant for two people!" But he went off for more, muttering, and Yuan picked up the first of the Master's two jade bottles and broke the seal with his thumbnail. A single pellet rolled out onto his palm, round and pale, with a faint medicinal fragrance that filled the whole room the moment the stopper came out. He knew it at once from the pellet store's lists, though he had never held one. It was a medium-grade Heaven Returning Pellet, the healing panacea that the Villa issued to its disciples only in the small grade, and the medium grade was surpassed only by the high grade! The Master had left it by his bed in case the fever turned bad.
+Ling Jie stared at the empty plates. "Senior Brother, that was meant for two people!" But he went off for more, muttering, and Yuan picked up the first of the Master's two jade bottles and broke the seal with his thumbnail. A single pellet rolled out onto his palm, round and pale, with a faint medicinal fragrance that filled the whole room the moment the stopper came out. He knew it at once from the pellet store's lists, though he had never held one. It was a medium-grade Heaven Returning Pellet, the healing panacea that the Villa issued to its disciples only in the small grade, and the medium grade was surpassed only by the high grade! The Master had put it in his hand the day before the tribulation, for a wound the small ones could not close.
 
-The fever had not turned bad. His body had healed itself before the Master's pellet was needed. Yuan looked at it for a moment, and then he put it back in the bottle, sealed it again and dropped it into his spatial ring, and the corners of his mouth curled up. *Master, Master… you gave it to me, so it's mine. I'll keep it for the day I really need it, and you can be angry at me then.*
+No such wound had come. His body had healed itself before the Master's pellet was needed, and Ling Jie said the Master had stood by the bed on the second night, looked at the burns closing by themselves, and gone away again without opening the bottle. Yuan looked at it for a moment, and then he put it back in the bottle, sealed it again and dropped it into his spatial ring, and the corners of his mouth curled up. *Master, Master… you gave it to me, so it's mine. I'll keep it for the day I really need it, and you can be angry at me then.*
 
 The second bottle held ten high-grade Profound Recovering Pellets. These were not for wounds. They were for refilling Profound Energy that had been drained to the bottom and for settling a realm that was still new. He swallowed one at once and refined it sitting on the bed, and the Profound Energy in his meridians, still thin after a day and a night of refining and three days of sleep, grew full again in less than an hour. When Ling Jie came back with the second tray, Yuan took a steamed bun from it, buckled Hengliu at his waist and went out to the forging hall with the bun in his hand. The old smith had come every day to look at his sword; he would save him the walk.
 
@@ -89,11 +89,31 @@ The last voice was low, but Yuan's ears had always been good, and since the trib
 
 "Senior Brother, if you want to know why your sword likes me better, you can always come and ask me yourself."
 
-Shao Kuan's face went from red to white, and in the end he turned his face away and said nothing at all. Yuan went on along the path with the bun in his mouth, in very good spirits.
+Shao Kuan's face went red. He stepped out onto the path, and the Profound Energy of the fourth level of the Spirit Profound Realm came off him and pressed toward Yuan. "Brat, you've been in the Spirit Profound Realm for three days. Do you know who you're talking to?"
+
+Yuan did not raise his Profound Energy to meet it. He looked at Shao Kuan, and let a little of what was in his blood out through his eyes, at Shao Kuan and at no one else. It was the dragon presence he had once turned on a beast in the streets of Floating Cloud City, and since the tribulation it was heavier. Shao Kuan's pressure stopped where it was. A weight came down on him alone, hot and heavy, and he took a step back on the path before he knew he had moved. The disciples standing beside him felt nothing at all, and they stared at him.
+
+"I know who I'm talking to, Senior Brother," Yuan said pleasantly. "Do you?"
+
+"Shao Kuan."
+
+Ling Yun was coming down the path from the upper terrace, in white, with his sword at his back. He did not raise his voice. "The Master's disciple is going to the forging hall. Let him pass."
+
+Shao Kuan's face went from red to white. He stepped off the path, turned his face away and said nothing more. Ling Yun fell into step beside Yuan, and for a while the two of them walked without speaking, until the practice ground was behind them.
+
+"What did you do to him?" Ling Yun asked at last.
+
+"I looked at him, Senior Brother."
+
+Ling Yun was silent for a few steps. "Father says that in the hundred years since the Villa wrote its records down, it has not taken in a talent like yours. He has not said it to you, and he will not, so I am saying it." He glanced at the bun in Yuan's hand. "When your realm has settled, come up to my courtyard and cross swords with me. I don't need to win. I want to see what the thunder did."
+
+"Senior Brother will regret asking," Yuan said, and grinned. "I'll come."
+
+Ling Yun laughed and turned back up toward the main peak. Yuan went on along the path with the bun in his mouth, in very good spirits.
 
 In the forging hall a dozen hammers were ringing on steel. Qiu Shouyi was at the back of the hall, bent over an anvil with a half-shaped blade on it, and when he raised his head and saw who had come in, he put down his hammer in the middle of a stroke.
 
-The other hammers stopped one after another. The apprentices at the forges looked at Yuan, and then at the old man, and nobody spoke.
+The other hammers stopped one after another. In the silence the blades on the racks along the walls began to ring, the finished swords and the half-forged blanks together, one rack after another, and a half-shaped blade on the nearest anvil turned on the iron until its point faced the door. The apprentices at the forges looked at the blades, and then at Yuan, and then at the old man, and nobody spoke.
 
 "Elder," Yuan said, and drew Hengliu and laid it across his hands. "Ling Jie says you came to my courtyard every day and wouldn't tell anyone what you saw. I thought you might like to look properly."
 
@@ -103,7 +123,11 @@ The next moment his whole arm jerked, and he snatched his hand away from the bla
 
 "Elder?" an apprentice cried.
 
-"It's nothing." Qiu Shouyi shook his hand. The arm hung at his side, and he could not close his fingers for several breaths. Then he looked at the sword again with a very strange expression. "The thunder is in the steel. It went into my arm and my arm went numb up to the elbow… Good. Good…"
+"It's nothing." Qiu Shouyi shook his hand. The arm hung at his side, and he could not close his fingers for several breaths. Then he looked at the sword again with a very strange expression. "The thunder is in the steel. It went into my arm and my arm went numb up to the elbow… Good. Good…" He frowned. "And there is heat under the thunder. Fire, in the inner pattern. I never put fire into this sword, and neither did your father."
+
+"In the southern valleys I sent my own fire along its edge, Elder," Yuan said. "Into a wolf's jaw."
+
+Qiu Shouyi looked at him for a long moment and did not ask where a swordsman got fire of his own. "Then the steel remembers it," he said. "Steel that has held fire takes it more easily the second time."
 
 He laid his fingers on the blade again, more carefully this time, and stood without moving for a long while. The forging hall was so quiet that the crackle of the coals in the forges could be heard. At last the old smith let out a long breath and opened his eyes.
 
@@ -119,7 +143,9 @@ The sound came from every forge in the hall at once. One of the apprentices drop
 
 Qiu Shouyi glared at him, and then, against his will, he laughed. It was a short, hoarse laugh, and he cut it off at once and thrust Hengliu back at him. "Bring it to me at the end of every month, the same as before. An Earth Profound Artifact needs looking after more than a Spirit Profound one, not less. And if you ever crack it again, don't bother bringing it to me."
 
-"I never will," Yuan said, and slid Hengliu back into its sheath.
+"I never will," Yuan said, and slid Hengliu back into its sheath. "And the tenth day, Elder? The bellows?"
+
+"The tenth day," Qiu Shouyi said, and picked up his hammer. "The bellows."
 
 * * *
 
@@ -166,12 +192,14 @@ Her voice was as cold and indifferent as ever, with no feeling in it at all. But
 - Sword Tribulations: 4 (held)
 - Sheath Swords: 3 (held); the tempered sheaths not yet tried (Chapter 19)
 - Heaven's Might Sword Art: the first layer (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
+- Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held)
 - Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147, before the forging hall; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; to the forging hall at the end of every month, as before
-- Dragon abilities: at minor mastery since the fourth Sword Tribulation (Chapter 17); not yet tried (Chapter 19)
+- Dragon abilities: at minor mastery since the fourth Sword Tribulation (Chapter 17); dragon presence used on day 147 (Shao Kuan steps back; heavier since the tribulation); the rest not yet tried at the new mastery (Chapter 19)
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his name in the register of the Master's line; the Master's two jade bottles, opened on waking (O085): one medium-grade Heaven Returning Pellet, kept in the spatial ring; nine high-grade Profound Recovering Pellets of ten (W-110)
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46)
-- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days
+- Ling Jie: fourteen; Spirit Profound 1 since early in the third month (B-48); loses to Yuan most mornings and tries to turn strokes aside with his own wrist; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days
+- Ling Yun: nineteen, Earth Profound 1 (stepped in this spring; said on the page early in the third month); won the last tournament at Spirit 9 at seventeen; on day 147 sends Shao Kuan off the path, tells Yuan what his father says of him (no talent like his in the hundred years of the Villa's records), and asks him to cross swords when his realm settles
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); took Qingyue to the Palace Master on the day they arrived (B-35; off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); with her, four days gave two levels; at the Villa, four months gave five
@@ -183,11 +211,18 @@ Her voice was as cold and indifferent as ever, with no feeling in it at all. But
 - B1 B-42/O085 -> the inner disciples on the path: "A sixteen-year-old brat from some small city, and the whole Villa has to look at him"; Yuan: "if you want to know why your sword likes me better, you can always come and ask me yourself"
 - B2 B-43/O085 -> Qiu Shouyi on the sword he forged for Yancheng: proud of it for more than twenty years; nine strokes closed the line he could not close and took it up a grade
 - B3 B-47 -> Che measures his five minutes against the city's first genius, his brother (three years for the ten Elementary levels), not against Qingyue; "Brother, I told Grandfather that I would be the one to come home first. You had better not slow down"; "Grandfather… Little Aunt… Brother… I've taken the first step"
+- B4 B-42/O085 -> Shao Kuan presses his Spirit 4 energy on Yuan on the path; Yuan's dragon presence, aimed at him alone, puts him a step back; Ling Yun sends him off the path and walks with Yuan (A9)
 ### Wires
-SPENT: what Hengliu is now (a low-grade Earth Profound Artifact) · the refined tribulation thunder in his Profound Energy (it numbs whoever reads Hengliu's pattern) · the Master's two bottles (opened) · the crimson flame (Ch.55) · ALIVE: the Sheath Swords in the tempered sheaths (not yet tried); the dragon abilities (not yet tried); the hook-nosed elder's grudge; the inner disciples' envy (on the path); the Villa Mistress's pity (told by Ling Jie); what the Villa says about the swords; the medium-grade Heaven Returning Pellet kept "for the day I really need it"; Ling Jie's match; the Flame Dragon's body and Profound Core; a forbidden box opened ("countless people… want to kill you"); three months without Profound Energy for Jasmine; the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
+SPENT: what Hengliu is now (a low-grade Earth Profound Artifact) · the refined tribulation thunder in his Profound Energy (it numbs whoever reads Hengliu's pattern) · the Master's two bottles (opened) · the crimson flame (Ch.55) · ALIVE: the Sheath Swords in the tempered sheaths (not yet tried); the dragon abilities at the new mastery (presence used on Shao Kuan; the rest not yet tried); Ling Yun's wish to cross swords once Yuan's realm settles; Qiu Shouyi's fire in Hengliu's pattern; the hook-nosed elder's grudge; the inner disciples' envy (on the path); the Villa Mistress's pity (told by Ling Jie); what the Villa says about the swords; the medium-grade Heaven Returning Pellet kept "for the day I really need it"; Ling Jie's match; the Flame Dragon's body and Profound Core; a forbidden box opened ("countless people… want to kill you"); three months without Profound Energy for Jasmine; the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
+### Growth
+- Realm: Spirit Profound 1 (held); the drained energy refilled with one of the Master's high-grade Profound Recovering Pellets
+- Powers used: dragon presence (aimed at Shao Kuan alone; he steps back, the others feel nothing); dragon recovery (healed before the medium-grade Heaven Returning Pellet was needed; the Master saw it); weapon resonance (every blade in the forging hall rings, an anvil's blade turns to the door); the Scarlet Flame Sword's trace (Qiu Shouyi feels the fire in the steel); the tribulation thunder in his energy (it numbs Qiu Shouyi's arm). Held back: the rest of the dragon abilities and the Sheath Swords — not yet tried at the new mastery (Chapter 19)
+- Received: Hengliu named a low-grade Earth Profound Artifact; the forge every tenth day kept
+- Reputation: the inner disciples on the path; the forging hall's apprentices (the Earth grade, the blades ringing); Ling Yun gives his father's word: no talent like his in the hundred years of the Villa's records
+- Others: Ling Yun asks for a crossing of swords; Ling Jie Spirit 1; Shao Kuan's grudge; Che at Nascent 1, immune to fire
 ### Panels
 - S1 · focal: Yun Che · source: Ch.55 (the flames tens of metres high; Jasmine's guess; the stone melting; the crimson Profound Veins and fifty-four entrances; the fourth level to the tenth in minutes; the tongue bitten three times; Xia Qingyue's three and a half years as the city knew it, and his brother, the city's first genius, three years from the first level of the Elementary Profound Realm at six to the Nascent Profound Realm at nine (SWORD_PATH; W-124); "lightning ought to strike you"; the fire attribute)
-- S2 · focal: Jiang Yuan · source: AU O085, O083; the meal; the Master's bottles; the envy on the path; Qiu Shouyi reads the pattern and names a low-grade Earth Profound Artifact
+- S2 · focal: Jiang Yuan · source: AU O085, O083, O038 (dragon presence); the meal; the Master's bottles; the envy on the path; Shao Kuan and Ling Yun (A9); Qiu Shouyi reads the pattern and names a low-grade Earth Profound Artifact
 - S3 · focal: Yun Che · source: Ch.55 (the last barrier; the first level of the Nascent Profound Realm; the flame on the fingertip; "Grandfather… Little Aunt… Brother… I've taken the first step" from the donghua, with his brother added (W-124); Jasmine's "rather ordinary" against his brother's True Profound Realm at thirteen and the race home (Chapter 12–13); command and immunity; "a strength that opposes the heavens"; the forbidden box; the shrunk neck; the dragon's body; concern)
 SPECTATOR TEST: PASS — a youth standing in fire tens of metres high while the stone melts into a pool under his feet; a flame on a fingertip that does not burn; an old smith snatching his hand back from a sword and naming its grade while an apprentice drops his tongs
 PERSONALITY TEST: PASS — greedy (eats for two; keeps the panacea: "Master gave it to me, so it's mine"); cheeky to a sneering disciple ("you can always come and ask me yourself") and to the smith ("If the Elder's work were worse, I'd have nothing in my hand right now except a handle")

@@ -5,8 +5,8 @@ STATUS: draft
 CANON BASE: Ch.57 · Ch.58 — New Moon City in the central east of the Blue Wind Empire, more than ten times Floating Cloud City, an Imperial Profound Government, branch sects of the Xiao Sect and the Burning Heaven Clan; a youth in black at the eastern gate; Cyan Forest Town to New Moon City seven hundred kilometres (七百公里) in over a month; Jasmine asked for more than two hundred kilograms, he bought three hundred and thirty kilograms of pig iron with all his Yellow Profound Coins; no profound horse; four hundred steps the first day; dried rations, his own low-level Profound Recovering Pellets, water from the Scarlet Dragon waterfall; never put the iron down, even bleeding; his Profound Energy thicker; a breakthrough held down half a month ago; Jasmine: fight people, starting here; the iron dropped, a deep dent; a sixteen-metre leap; the flame lit and put out at will; the first of the Heretic God's Seven Gates, barely, as a last resort, not before the seventh level of the Nascent Profound Realm; "a slightly large town"; the good-natured man's directions and warning; the black waning moon; "just as Grandfather described"; the Divine Phoenix Empire, the largest chain, the four great sects never rash there, fair, high grade only; the disguise; "a doctor of miracles"; "pretty clothes for girls", the chirp; the passers-by's awe; the silent shelves · "Buying or selling?"; three Fire Spirit Pills, tenth rank; the ranks of pills; three hundred Purple Profound Coins; his silence; three million Yellow Profound Coins, a century's income; his master never charged; "Done!"; the Profound Currency Card; his savings; Little Aunt would be shocked; the core, Jasmine's alarm, "only to frighten them"; the dragon core, Emperor Profound; Elder Pu He down the stairs; his scolding and his louder cry; "A mere Emperor Profound core"; the name asked; the killing intent; his cold sweat; his apology; "It's useless to me"; not a fifth of its worth
 EVIDENCE: I
 WITNESS: W-01 (Ch.57–58 read in full in the English translation, and again in the Chinese original 第57章 新月城、黑月商會 and 第58章 虛張聲勢, 黃金屋 mirror; Ch.59 read in full to fix the stop), W-04 (manhua ch.49 viewed for Chapter 18; ch.50 and ch.51 viewed page by page this pass), W-05 (donghua season 1 ep.8 "新月玄府", English subtitle track read in full this pass; recorded in canon/SCENE_COVERAGE_020.md)
-STAGING: O085 (WORKING, carried: the Master's route of the second layer; the grandson's match and the elder's grudge; the Villa Mistress's "witch"; the medium-grade Heaven Returning Pellet kept) · O086 (WORKING: Ling Jie's deferred match on day 149, two exchanges; the letters to the Xia steward with the Villa Mistress line; the second layer of the Heaven's Might Sword Art night by night, through on day 165; "Frozen Cloud's son-in-law" at the pellet store on day 154, answered to their faces; the Master's next task; Spirit 2 on day 172; Hengliu at the forging hall; Qingyue's second letter at Spirit 2 and Xiao Lie's) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins); O077 (his standing, the weekly issue, the courtyard and cultivation room); O078 (the Heaven's Might Sword Art); O083 (the refined thunder through his Sword Qi; the ground the nine strokes laid); O084 (six Sheath Swords on separate lines)
-OC PRESENT: yes — teases Ling Jie at his gate before dawn ("Does 'today' mean the middle of the night at your house?") and takes his bet at once ("Done."); does not underestimate a third level two levels above him, plans the first exchange from four months of mornings and lets him feel the thunder; ends it with six Sheath Swords; "Beating you makes me hungry"; to Ling Yun, "That's why I didn't"; adds to his wife's letter that the Villa Mistress called her a witch and that she had better get strong, because he promised; tells Shao Kuan and Fang Lie to use his wife's name and offers them the square, two weeks of his pellets against her name said properly; tries the second layer more than a hundred times a night; knocks on his master's gate before dawn to show one stroke ("The spring came early, Master." … "What's next?"); laughs aloud at Spirit 2; laughs aloud at "I am at the second level now" ("Exactly beside you. And next time I'll be ahead"); tells her to tell Dongling to mind her own business; folds one line small
+STAGING: W-138 rebuild (STORY_AUDIT §7, A8, A16, Q2; VILLA_THREAD_PLAN §2–5: Ling Jie at Spirit 1 for the same-level match; dragon presence at the pellet store, the steward feels it; the first three's issue and the chamber under the main peak; Elegant Upheaval as the next form; Qiu Shouyi re-lays Hengliu's pattern for the thunder; Qingyue's letter: the fire core kept, Chu Yueli's remark; Lingxi's letter: the city heard of the ceremony by the caravan, the Clan Master's gate shut, three Elders at the gate; Yuanba's letter from the New Moon Profound Palace, no Che found) · O085 (WORKING, carried: the Master's route of the second layer; the grandson's match and the elder's grudge; the Villa Mistress's "witch"; the medium-grade Heaven Returning Pellet kept) · O086 (WORKING: Ling Jie's deferred match on day 149, two exchanges; the letters to the Xia steward with the Villa Mistress line; the second layer of the Heaven's Might Sword Art night by night, through on day 165; "Frozen Cloud's son-in-law" at the pellet store on day 154, answered to their faces; the Master's next task; Spirit 2 on day 172; Hengliu at the forging hall; Qingyue's second letter at Spirit 2 and Xiao Lie's) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins); O077 (his standing, the weekly issue, the courtyard and cultivation room); O078 (the Heaven's Might Sword Art); O083 (the refined thunder through his Sword Qi; the ground the nine strokes laid); O084 (six Sheath Swords on separate lines)
+OC PRESENT: yes — teases Ling Jie at his gate before dawn ("Does 'today' mean the middle of the night at your house?") and takes his bet at once ("Done."); does not underestimate a boy of his own level settled seventy days longer, plans the first exchange from four months of mornings and lets him feel the thunder; ends it with six Sheath Swords on the flaw he saw on day 7; turns a dragon presence on Shao Kuan and Fang Lie at the pellet store door, and Fang Lie's knees bend; "Beating you makes me hungry"; goes to Ling Yun's courtyard the same afternoon and refuses to let him hold back ("I want to know how heavy it is"), spits blood and says "Again"; to Ling Yun, "That's why I didn't"; adds to his wife's letter that the Villa Mistress called her a witch and that she had better get strong, because he promised; tells Shao Kuan and Fang Lie to use his wife's name and offers them the square, two weeks of his pellets against her name said properly; tries the second layer more than a hundred times a night; knocks on his master's gate before dawn to show one stroke ("The spring came early, Master." … "What's next?"); laughs aloud at Spirit 2; laughs aloud at "I am at the second level now" ("Exactly beside you. And next time I'll be ahead"); tells her to give Senior Chu her husband's respects and read his letters as often as she likes; tells Yuanba he believes him and to keep asking; works the bellows two days while Qiu Shouyi re-lays Hengliu's pattern for the thunder; folds one line small
 ```
 
 <!--
@@ -69,7 +69,7 @@ The high, thick wall of New Moon City rose in front of him, and people streamed 
 
 ## Ling Jie's Match
 
-Since day 18, Ling Jie had come to spar with Yuan on most mornings. In the first weeks he had sometimes taken one exchange of the three, and on those days he had gone back up the steps so happy that the disciples on the practice ground laughed at him. From the third month on, he had not taken a single exchange. Yet every time he lost, he came back the next morning with his sword under his arm, as if the loss had never happened.
+Since day 18, Ling Jie had come to spar with Yuan on most mornings. In the first weeks he had sometimes taken one exchange of the three, and on those days he had gone back up the steps so happy that the disciples on the practice ground laughed at him. Since he broke through to the Spirit Profound Realm in the third month, he had taken one exchange, once, on the morning he came to boast of it. Yet every time he lost, he came back the next morning with his sword under his arm, as if the loss had never happened.
 
 Yesterday, after the six Sheath Swords, he had put his match off by one day. On the morning of day 149 he was at Yuan's gate before the sky was light.
 
@@ -77,7 +77,7 @@ Yesterday, after the six Sheath Swords, he had put his match off by one day. On 
 
 Yuan came up out of the cultivation room with his hair still loose. "The sun isn't even up yet. Does 'today' mean the middle of the night at your house?"
 
-"It means as early as possible!" Ling Jie said, perfectly sure of himself. Then he puffed out his chest. "Senior Brother, today you're going to lose! This young master broke through to the third level of the Spirit Profound Realm in the autumn, and for a whole month I've been practising a way to get past your Backwash. Yesterday you beat Zhuang Yifan. So if I beat you today, that means I'm stronger than him too! Hahaha!"
+"It means as early as possible!" Ling Jie said, perfectly sure of himself. Then he puffed out his chest. "Senior Brother, today you're going to lose! This young master has been at the first level of the Spirit Profound Realm for seventy days, and now you're at the first level too, so it's not five levels any more! And for a whole month I've been practising a way to get past your Backwash. Yesterday you beat Zhuang Yifan. So if I beat you today, that means I'm stronger than him too! Hahaha!"
 
 "And if you lose again?"
 
@@ -89,7 +89,7 @@ Yuan came up out of the cultivation room with his hair still loose. "The sun isn
 
 Yuan laughed. "Done."
 
-By the time the two of them reached the inner disciples' square, more than thirty disciples were already standing around its edge. Word had gone round the summits overnight that the Villa Master's son meant to fight the Master's disciple the morning after Elder Zhuang's grandson, Zhuang Yifan, had lost to him. Ling Jie was fifteen, at the third level of the Spirit Profound Realm, and everyone in the Villa called him its youngest genius. The disciples who had watched yesterday's match wanted to see whether he could do what a seventh level had not.
+By the time the two of them reached the inner disciples' square, more than thirty disciples were already standing around its edge. Word had gone round the summits overnight that the Villa Master's son meant to fight the Master's disciple the morning after Elder Zhuang's grandson, Zhuang Yifan, had lost to him. Ling Jie had turned fifteen, he stood at the first level of the Spirit Profound Realm, the same level as the Master's disciple for the first time, and everyone in the Villa called him its youngest genius. The disciples who had watched yesterday's match wanted to see whether he could do what a seventh level had not.
 
 Ling Yun was there too. He was the Villa Master's elder son, and he had watched his younger brother lose to Yuan many times. When he saw the two of them arrive, he shook his head with a smile.
 
@@ -101,7 +101,7 @@ Ling Yun was there too. He was the Villa Master's elder son, and he had watched 
 
 The two of them took their places ten metres apart.
 
-Yuan did not underestimate him. In raw Profound Energy, a third level of the Spirit Profound Realm held a great deal more than a first level, and Ling Jie's swordsmanship was far above his realm. But after the fourth Sword Tribulation, Yuan's own Profound Energy was much denser than that of an ordinary first level, and the thunder he had refined from the nine strokes now ran through his Sword Qi. And in four months of mornings he had learned Ling Jie's habit: he always opened with the first layer of the Heaven's Might Sword Art at his full strength. Ling Jie had never once felt the thunder. Yuan meant to meet his first stroke head-on and let him feel it.
+Yuan did not underestimate him. Ling Jie had settled his first level for seventy days, and Yuan for six, and Ling Jie's swordsmanship was far above his realm. But after the fourth Sword Tribulation, Yuan's own Profound Energy was much denser than that of an ordinary first level, and the thunder he had refined from the nine strokes now ran through his Sword Qi. And in four months of mornings he had learned Ling Jie's habit: he always opened with the first layer of the Heaven's Might Sword Art at his full strength. Ling Jie had never once felt the thunder. Yuan meant to meet his first stroke head-on and let him feel it.
 
 "Begin!" said Ling Yun.
 
@@ -117,7 +117,7 @@ The two swords struck with a crack. The thunder in Yuan's Sword Qi went through 
 
 Around the square the disciples broke into noise.
 
-"Seven steps! He's two levels lower, and he drove the young master back seven steps?"
+"Seven steps! The same level, and he drove the young master back seven steps?"
 
 "That's the lightning from his tribulation. I heard that Elder Qiu's arm went numb just from reading the pattern in that sword…"
 
@@ -127,7 +127,7 @@ Ling Jie stopped shaking his arm. He gripped his sword in both hands, and his fa
 
 His sword split into silhouettes that came at Yuan from three sides at once, and the whole square drew in its breath. None of the inner disciples watching could have taken it.
 
-But Yuan had seen this form once before, on day 7, and he had seen where it broke. The three silhouettes crossed at three points, and at those three points the formation was weakest.
+But Yuan had seen this form twice before, on day 7, and he had seen its flaw then. Every silhouette came from the one sword, so they crossed at three points, and at those three points the formation was weakest. He did not need to look for them. He knew where every silhouette on all three sides of him was, and his Sword Intent was already on the three points before the silhouettes reached them.
 
 Six points of light left the sheaths in his body together. Three of them struck the three crossing points at the same instant, and the silhouettes of Elegant Upheaval scattered. The other three went on along their own lines, and one of them changed its line in the air. Then all six stopped. One hung a finger's width from Ling Jie's throat, one at his heart, and one at each wrist and each knee. Not one of them trembled, and Yuan had set all six without measuring.
 
@@ -147,11 +147,33 @@ The six Sheath Swords went back into Yuan's body. Ling Jie sheathed his sword wi
 
 Ling Yun walked over to Yuan and spoke in a voice the others could not hear. "Except for you, Little Jie has never lost like that to anyone of his own age. Thank you for not holding back. If you had let him win, he would have known, and he would never have forgiven you."
 
-"I know, Senior Brother Ling," Yuan said. "That's why I didn't."
+"I know, Senior Brother Ling," Yuan said. "That's why I didn't." He looked at Ling Yun with his head a little on one side. "At the forging hall you said to come to your courtyard when my realm had settled. I've fought twice on it in two days. It has settled. This afternoon?"
+
+Ling Yun laughed. "This afternoon."
+
+Ling Yun's courtyard stood on the main peak below his father's, with a bare stone yard behind it that had been cut for nothing but the sword. Ling Yun took off his outer robe and drew his sword. "I'll hold my Profound Energy to the Spirit Profound Realm," he said, "so that we only see swords."
+
+"Don't," Yuan said. "I've felt the seventh level of the Spirit Profound Realm. I haven't felt the Earth Profound Realm. I want to know how heavy it is."
+
+Ling Yun looked at him for a moment, and then he nodded and did not hold back.
+
+His first stroke came with the weight of the first level of the Earth Profound Realm behind it, and it was the first layer of the Heaven's Might Sword Art, struck by a man who had practised it since he was six. Yuan met it with Backwash, and Backwash turned it a finger's width, no more. The rest of it threw him across the yard. He rolled once, came up on his feet against the wall, and spat out a mouthful of blood.
+
+"Again," he said, and he was smiling.
+
+The second stroke he did not meet at all. Ling Yun moved the way a man of the Earth Profound Realm moves, and Yuan could not follow it with his eyes, so he did not use his eyes. He knew where Ling Yun was in the yard as he knew where his own hands were, and he went with the Sword-Following Steps along the line of the stroke instead of across it. The stroke went past him by the width of his sleeve and cut the sleeve off at the shoulder.
+
+At the third, Ling Yun's sword came in where Yuan's weight had been, and Yuan was no longer there. Six Sheath Swords came at Ling Yun from six sides. Ling Yun's Profound Energy broke five of them in the air with one turn of his blade. The sixth had changed its line halfway, and it went past his guard and touched the cloth over his heart and vanished.
+
+The yard was quiet. Ling Yun looked down at the small cut in his robe.
+
+"The Earth Profound Realm is heavy, Senior Brother Ling," Yuan said, wiping the blood from his chin with the sleeve he had left. "I'll remember how heavy."
+
+"You lost the match," Ling Yun said. "Three strokes, and you are bleeding and I am not." He touched the cut again. "And at the first level of the Spirit Profound Realm you reached my heart once against the Earth Profound Realm. I won the tournament at seventeen at the ninth level of the Spirit Profound Realm, and I could not have done that." He sheathed his sword. "Come again when you are at the fifth level. I will not need to hold back then either, and it will be harder for me."
 
 Not everyone at the edge of the square was as pleased. A few of the inner disciples who had been in the Villa for many years did not hide their faces. The Master's personal disciple drew medium-grade pellets from the Master's own storehouse every seventh day, and the whole Villa knew it. They also knew that his wife was a Frozen Cloud disciple, and that the Villa Mistress could not bear the name of Frozen Cloud.
 
-"Two exchanges against the young master… Hmph. The Master's whole storehouse goes into one outsider, and a Frozen Cloud outsider at that. Of course he wins…"
+"Two exchanges against the young master… Hmph. Now he has Zhuang Yifan's place among the first three as well, and the first three's issue. The Master's whole storehouse goes into one outsider, and a Frozen Cloud outsider at that. Of course he wins…"
 
 Yuan heard it, and he did not bother to turn his head.
 
@@ -305,25 +327,25 @@ Ling Jie kept his word. Every morning he came to the square with two bowls of ri
 
 "You…!" Ling Jie glared at him and ran off to the training ground.
 
-On day 154 the next week's pellets were due, and Yuan took his token to the pellet store on the main peak, as he did every seventh day. The store kept the Villa's pellets for all six summits. Its rule was the Villa's rule: no fighting inside it or on the paths around it, and any quarrel between disciples went to the square under the three-exchange rule with a judge.
+On day 154 the next week's pellets were due, the first issue of the inner court's first three, and Yuan took his token to the pellet store on the main peak, as he did every seventh day. The store kept the Villa's pellets for all six summits. Its rule was the Villa's rule: no fighting inside it or on the paths around it, and any quarrel between disciples went to the square under the three-exchange rule with a judge.
 
 A group of inner disciples was standing outside the door. Two of them had stood behind Zhuang Yifan on the square on day 148. The taller was Shao Kuan, who had sneered at him on the path to the forging hall on day 147, twenty-one years old and at the fourth level of the Spirit Profound Realm; the other was Fang Lie, nineteen, at the third level. Both had trained under Zhuang Kui's line for years, and both had watched their senior brother lose. When they saw Yuan coming, they did not move out of his way.
 
-"The Master's storehouse really is generous," Shao Kuan said, loudly enough for everyone at the door to hear. "Ten medium-grade Profound Recovering Pellets every week, and an Earth Profound Artifact for a sword. It must be nice. The Villa pays for all of it, and all he thinks about is his Frozen Cloud wife up north."
+"The Master's storehouse really is generous," Shao Kuan said, loudly enough for everyone at the door to hear. "Profound Recovering Pellets, fifteen every week now, the first three's issue that Zhuang Yifan drew until six days ago, and an Earth Profound Artifact for a sword. It must be nice. The Villa pays for all of it, and all he thinks about is his Frozen Cloud wife up north."
 
 Fang Lie laughed. "Frozen Cloud's son-in-law. Our Villa raises him, and the witches up north get the use of him."
 
 The people around the door went quiet.
 
-Yuan stopped in front of the two of them. He did not smile.
+Yuan stopped in front of the two of them. He did not smile. He let the dragon presence in his blood out through his eyes, at the two of them and no one else, and this time he did not hold it to a little. Fang Lie's knees bent. Shao Kuan stood, but sweat broke out on his forehead in the cold.
 
-"Say it again," he said. "My wife's name is Xia Qingyue. Use it."
+"Say it again," Yuan said. "My wife's name is Xia Qingyue. Use it."
 
 Shao Kuan had seen the six Sheath Swords stop around his senior brother's body from a few metres away. His face went red and then pale, but in front of so many people he could not take his words back.
 
 "What I said is what everyone—"
 
-The steward of the store came to the door. He was an old outer elder, and he had kept the store for thirty years. "No quarrels at my door," he said flatly. "You know the rule. If you have something to settle, settle it on the square."
+The steward of the store came to the door. He was an old outer elder at the Earth Profound Realm, and he had kept the store for thirty years. Inside, behind a stone wall, he had felt something come off the boy at his door that he had felt only once before in his life, from a beast in the southern valleys forty years ago, and he did not let his face show it. "No quarrels at my door," he said flatly. "You know the rule. If you have something to settle, settle it on the square."
 
 "Then we'll settle it on the square," Yuan said at once. He looked at Shao Kuan. "Three exchanges, no killing intent, the steward or any elder you like to judge, any morning you choose. The two of you together, if you want. If either of you wins, you can have this week's pellets and next week's too. If you lose, you bow at this door and say her name properly, in front of everyone who heard you just now."
 
@@ -337,7 +359,7 @@ Shao Kuan opened his mouth and closed it again. Fang Lie looked at the ground.
 
 Yuan went in, drew his pellets, and came out again, and nobody stood in his way. Behind him the whispering began again as soon as he was out of earshot. He did not care.
 
-On the night of day 165, the seventeenth night since the Master had shown him the route, the energy did not turn back.
+On day 164 he spent his first day and night in the cultivation chamber under the main peak, where the Profound Energy of the whole range gathered so thick that a disciple of the True Profound Realm could not sit in it for an hour. Yuan sat in it for twelve, and ran the route of the second layer the whole time. On the night of day 165, the seventeenth night since the Master had shown him the route, the energy did not turn back.
 
 It ran out from the heart, down the whole length of the arm by the longer road and out through Hengliu in a single stroke. Only when the stroke had ended did it come back to him, by the different way the route laid down. The stroke drove a groove into the stone wall of the cultivation room more than twice as deep as any stroke of the first layer had ever made.
 
@@ -361,11 +383,15 @@ Seven days later, on day 172, Yuan broke through to the second level of the Spir
 
 It came in the middle of the night, after the hundredth stroke of the second layer had come back to him by the Returning Current Profound Art. The Profound Energy in his veins, which had been growing denser for a month, suddenly surged. He felt the barrier of the first level break inside his body, and the energy poured on into a wider space and settled there, on the ground the nine strokes of the tribulation had laid. When it was over, Yuan sat in the dark and felt how much more his Profound Veins held than they had a moment before. Then he laughed aloud.
 
-At the end of the month he took Hengliu down to the forging hall, as Qiu Shouyi had ordered. The old smith read its pattern with his own Profound Energy, snatched his hand back from the thunder again, and said, "Hmph. Still in one piece. Next month."
+The next morning the Master came down to the practice ground and watched him strike ten strokes of the second layer, and bring every one of them back. "The second level," Ling Yuefeng said. "Good. Now Elegant Upheaval." He drew his own sword for the first time in front of his disciple and made the form once, slowly, so that every silhouette came from the one blade where Yuan could see it. "You broke it twice on your first morning here. Now learn to make it, and make it without the flaw you broke it by. Until the tournament, that is your work."
+
+At the end of the month he took Hengliu down to the forging hall, as Qiu Shouyi had ordered. The old smith read its pattern with his own Profound Energy, snatched his hand back from the thunder again, and this time he did not say "next month".
+
+"The thunder is fighting the old pattern," he said. "I laid that pattern for a Spirit Profound sword. Bellows." For two days Yuan worked the bellows while Qiu Shouyi opened the inner pattern of the blade a line at a time with his own Profound Energy and laid it again for a sword that carries thunder as well as Sword Qi. On the evening of the second day Yuan sent his Sword Qi into Hengliu, and it went through the sword to the point with no resistance at all, faster than it ever had. "Now it is your sword," the old smith said, "and not only your father's."
 
 That same afternoon, a disciple from the mountain gate came up to Yuan's courtyard with a packet wrapped in oilcloth. Another Xia caravan had come up with goods for the Villa's stores, he said, and the steward had brought letters for the Master's disciple again.
 
-There were two letters inside. Yuan opened the one in small, straight characters first.
+There were three letters inside. Yuan opened the one in small, straight characters first.
 
 *Yuan,*
 
@@ -375,7 +401,9 @@ There were two letters inside. Yuan opened the one in small, straight characters
 
 *The Palace Master has still said nothing. Master says I must keep waiting, so I wait, and I cultivate.*
 
-*Dongling tells me that I read your letter too often. I told her to see to her own duties.*
+*The core you sent is under my pillow. Master says a disciple of Frozen Cloud should not need such a thing. I did not give it back.*
+
+*Master also tells me that I read your letter too often. I did not answer her.*
 
 *Don't fall behind me.*
 
@@ -387,11 +415,37 @@ She had written it more than a month ago, before the tribulation, when she was a
 
 "Beside you, then, Qing Lian," he said to the letter. "Exactly beside you. And next time I'll be ahead."
 
-The second letter was in Lingxi's hand again. The house was well, and the clan still left them alone. Uncle Hong's knee ached in the cold, and Xiao Yulong still could not leave his bed. Che had sent no word. *Your grandfather says Che is stubborn,* Lingxi had written below it, faster, *and that he will write when he has something he can boast about, and not one day before.*
+The second letter was in Lingxi's hand again, and it was longer than the first.
 
-*That's Che, all right,* Yuan thought. Then he stopped smiling. More than five months had passed. Che could be anywhere. He had better be alive.
+*Yuan'er,*
 
-That night he wrote back to Qingyue before he went down to the cultivation room. He wrote that the tribulation had come and gone, that he was at the second level of the Spirit Profound Realm and had the second layer of his master's sword art besides, and that she should tell Dongling to mind her own business, because her husband's letters were meant to be read as many times as she liked.
+*The Xia steward came back from the Villa in the autumn and told the whole city that you knelt to the Villa Master in front of the whole Villa as his own disciple, and that he named your father before them all. Within three days every house in Floating Cloud City had heard it. The Clan Master's gate has been shut ever since, and no one has seen him in the street. Three of the clan's Elders came to our gate with gifts in the first week. I saw two of them and sent the third away. Your father-in-law sent a whole cart of winter charcoal, and he never did that before. Dongling brought it herself from the Xia house, and asked whether you had written to her young lady this month.*
+
+*The clan has remembered whose grandson you are. Don't let it go to your head.*
+
+*Uncle Hong's knee aches in the cold, and Xiao Yulong still cannot leave his bed. Che has sent no word.*
+
+*Your grandfather*
+
+*Your grandfather says Che is stubborn,* Lingxi had written below it, faster, *and that he will write when he has something he can boast about, and not one day before.*
+
+The third letter was in large, crooked characters that ran uphill across the paper.
+
+*Brother-in-law!*
+
+*Father said I could put a letter in with the caravan's. I got into the New Moon Profound Palace! I've been here since the second month. Everyone here has heard that the Villa Master took a personal disciple from Floating Cloud City, and when I told them he's my brother-in-law, nobody believed me, so you have to come to New Moon City one day and let them see you.*
+
+*Little Aunt asked me to look for Brother Che here. I asked at the gate and in the outer court and at the inns. Nobody has seen him. I'll keep asking.*
+
+*Brother-in-law, I'm practising every day. Sister said I'm too fat to fight. I'm going to prove her wrong too.*
+
+*Yuanba*
+
+Yuan laughed at the last line, and then he read the middle of the letter again and stopped laughing. The Villa's steward had found no one in New Moon City in the autumn, and now Yuanba, inside the Palace itself, had found no one either.
+
+*That's Che, all right,* Yuan thought. More than five months had passed. Che had not gone to New Moon City, or he had gone somewhere first. *Wherever you are, you had better be alive.*
+
+That night he wrote to Yuanba first: that he believed him, that he should keep asking, and that if anyone at the Palace doubted whose brother-in-law he was, Yuanba could tell them that Jiang Yuan said so and would come and say it himself. Then he wrote back to Qingyue before he went down to the cultivation room. He wrote that the tribulation had come and gone, that he was at the second level of the Spirit Profound Realm and had the second layer of his master's sword art besides, and that she should tell Senior Chu, with her husband's respects, that his letters were meant to be read as many times as his wife liked.
 
 At the bottom he wrote one more line, and then he folded the letter small, because he did not want the Xia steward or anyone else to see it before she did.
 
@@ -402,33 +456,43 @@ At the bottom he wrote one more line, and then he folded the letter small, becau
 - Sword Tribulations: 4 (held)
 - Sheath Swords: 6 (first shown on day 148 in the match on the inner disciples' square; each on its own line, one changing its line in flight; O084, O085)
 - Heaven's Might Sword Art: the first layer (day 29); the winter's task done once (O083); **the second layer** on the night of day 165, seventeen nights after the Master gave the route (the energy turned back a little further down the arm each night; ten strokes in ten; a groove in the stone wall more than twice as deep as a first-layer stroke; O086); the second layer gathers about twice the energy of the first; the next task: strike with the second layer and bring the energy back with the Returning Current Profound Art, a hundred times without stopping
-- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the second level of the Spirit Profound Realm a finger's width (day 18)
-- Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; to the forging hall at the end of the month (about day 178): "Still in one piece. Next month"
+- Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
+- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the tenth level of the True Profound Realm a finger's width (day 18)
+- Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147; O083, O085); at the end of the month (about day 178) Qiu Shouyi re-lays its inner pattern over two days, with Yuan at the bellows, so that the thunder runs along it ("Now it is your sword, and not only your father's")
 - Dragon abilities: at minor mastery, tried in the cultivation room on the night of day 148: the breath narrowed to a finger at will; all five dragon-shaped flames at once, each sent its own way; the hardened body turns his own thunder; his Sword Qi no longer cuts his meridians (O084, O085)
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first and second letters and his grandfather's two letters in Lingxi's hand; his name in the register of the Master's line; the Master's two jade bottles, opened on waking (O085): one medium-grade Heaven Returning Pellet, kept in the spatial ring; nine high-grade Profound Recovering Pellets of ten (W-110)
-- Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); the hook-nosed elder Zhuang Kui, who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46); on day 148 he beat Zhuang Yifan, Zhuang Kui's grandson (the seventh level of the Spirit Profound Realm) before about a hundred inner disciples, the elder judging and calling a draw, Gu Yunting refusing it; the elder's grudge is open; that evening the Villa Mistress said "Frozen Cloud witch" to his face in the Master's courtyard and was answered; the Master's ruling to the elders: what happened stays inside the Villa (O085); on day 149 he beat Ling Jie in two exchanges before more than thirty disciples; on day 154 at the pellet store Shao Kuan (Spirit 4) and Fang Lie (Spirit 3), of Zhuang Kui's line, called him "Frozen Cloud's son-in-law"; the store's steward sent the quarrel to the square; Yuan offered three exchanges against both, two weeks of his pellets against her name said properly; they walked away before the whole door (O086). The disciples whisper about the Master's storehouse and his Frozen Cloud wife
-- Ling Jie: fifteen; the third level of the Spirit Profound Realm since the autumn (O086); lost the second match two exchanges to one on day 18; spars with Yuan most mornings since (no exchange taken from the third month); came to the gate before the tribulation and sat by his door through the three days; on day 149 took his deferred match, boasted that he would win and bet breakfast for a month against being taught the thunder; Ling Yun judged; lost in two exchanges (Elegant Upheaval broken by three Sheath Swords) and paid; comes every dawn with breakfast ("until I win")
+- Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); the hook-nosed elder Zhuang Kui, who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46); on day 148 he beat Zhuang Yifan, Zhuang Kui's grandson (the seventh level of the Spirit Profound Realm) before about a hundred inner disciples, the elder judging and calling a draw, Gu Yunting refusing it; the elder's grudge is open; that evening the Villa Mistress said "Frozen Cloud witch" to his face in the Master's courtyard and was answered; the Master's ruling to the elders: what happened stays inside the Villa (O085); on day 149 he beat Ling Jie in two exchanges before more than thirty disciples; on day 154 at the pellet store Shao Kuan (Spirit 4) and Fang Lie (Spirit 3), of Zhuang Kui's line, called him "Frozen Cloud's son-in-law"; his dragon presence bent Fang Lie's knees and the store's steward (Earth Profound) felt it through the wall; the steward sent the quarrel to the square; Yuan offered three exchanges against both, two weeks of his pellets against her name said properly; they walked away before the whole door (O086). The disciples whisper about the Master's storehouse and his Frozen Cloud wife. Among the inner court's first three since day 148; Floating Cloud City heard of the ceremony by the Xia caravan in the autumn (the Clan Master's gate shut; three Elders at Xiao Lie's gate; Xia Hongyi's charcoal); the New Moon Profound Palace has heard of the Villa Master's personal disciple (Yuanba's letter)
+- Ling Jie: fifteen; Spirit Profound 1 since early in the third month (B-48; re-based W-138; canon Spirit 3 at fifteen, Ch.161); the same level as Yuan for the first time on day 149; came to the gate before the tribulation and sat by his door through the three days; on day 149 took his deferred match, boasted that he would win and bet breakfast for a month against being taught the thunder; Ling Yun judged; lost in two exchanges (Elegant Upheaval broken by three Sheath Swords on its flaw) and paid; comes every dawn with breakfast ("until I win")
+- Ling Yun: nineteen, Earth Profound 1 (stepped in this spring; said on the page early in the third month); won the last tournament at Spirit 9 at seventeen; judged Ling Jie's match on day 149; that afternoon crossed swords with Yuan in his courtyard at his full Earth Profound strength at Yuan's asking (three strokes: Yuan thrown across the yard, a sleeve cut off, the sixth Sheath Sword at his heart); "Come again when you are at the fifth level"
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); took Qingyue to the Palace Master on the day they arrived (B-35; off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); with her, four days gave two levels; at the Villa, four months gave five
-- Qingyue realm: Spirit Profound 2 (her second letter, written before his news reached her; O086); all 54 entrances open, the Heavenly God's Spiritual Veins (O070), examined by the Palace Master herself, who has still said nothing (B-35); Dongling at the Xia house passes the letters; writes through her father (B-45)
+- Qingyue realm: Spirit Profound 2 (her second letter, written before his news reached her; O086); all 54 entrances open, the Heavenly God's Spiritual Veins (O070), examined by the Palace Master herself, who has still said nothing (B-35); keeps his fire core under her pillow against Chu Yueli's remark; Dongling, sent back to the Xia house by Lingxi, passes the letters (A16); writes through her father (B-45)
 - Yun Che: the first level of the Nascent Profound Realm, a breakthrough held down by force half a month before New Moon City; Profound Veins and all fifty-four entrances crimson, the fire attribute; commands fire and is immune to it; Star God's Broken Shadow, first stage perfected; can just barely bear the first of the Seven Gates of the Heretic God Arts, not to be used before the seventh level of the Nascent Profound Realm; carried 330 kilograms of pig iron seven hundred kilometres from Cyan Forest Town (spent his last Yellow Profound Coins on it); sold three tenth-rank Fire Spirit Pills to the Black Moon Merchant Guild for three hundred Purple Profound Coins on a Profound Currency Card; the Flame Dragon's Emperor Profound core shown and kept; the corpse and the rest of the Fire Spirit Grass in the Sky Poison Pearl; in disguise as a middle-aged man with a bamboo hat
 - Location: Yuan at Heavenly Sword Villa at the end of the month (about day 178), his answer to Qingyue written; Yun Che in New Moon City (about day 205) at the counter of the Black Moon Merchant Guild with Pu He; Jasmine in the Sky Poison Pearl; Xiao Lie and Lingxi at home, no word from Che; Xiao Yulong still bedridden
-- Wounds: Yuan: none; tired from the nights of the second layer ("you look like a ghost") · Yun Che: his back bled under the iron on the road; healed · Jasmine: cannot use any Profound Energy for three months (two have passed)
+- Wounds: Yuan: a mouthful of blood from Ling Yun's first stroke on day 149 (healed); tired from the nights of the second layer ("you look like a ghost") · Yun Che: his back bled under the iron on the road; healed · Jasmine: cannot use any Profound Energy for three months (two have passed)
 ### Butterflies shown
 - B1 B-47 -> at the gate Che measures New Moon City against his brother at Heavenly Sword Villa ("A city like this is probably nothing to him by now." … "I'll have something to tell him too"); at the counter, three hundred Purple Profound Coins: "And Brother would never believe it. He'd say I stole it"; his savings are the eighteen hundred Yellow Profound Coins he carried out of Floating Cloud City (Chapter 12), not canon's "a little more than a thousand"
 - B2 B-42/O086 -> the envy after Ling Jie's match ("The Master's whole storehouse goes into one outsider, and a Frozen Cloud outsider at that"); at the pellet store on day 154 Shao Kuan and Fang Lie of Zhuang Kui's line call him "Frozen Cloud's son-in-law"; answered to their faces and offered the square; "They didn't dare"
 - B3 B-40/O086 -> the Villa Mistress's "witch" goes north in Yuan's letter to Qingyue with his promise ("So get strong, Qing Lian. I promised her")
-- B4 B-45 -> the Xia caravans carry his letters east on day 149 and bring Qingyue's second letter and Xiao Lie's at the end of the month; Dongling at the Xia house
+- B4 B-45 -> the Xia caravans carry his letters east on day 149 and bring Qingyue's second letter, Xiao Lie's and Yuanba's at the end of the month; Dongling, sent back to the Xia house by Lingxi, handles them (A16)
 - B5 B-35 -> Qingyue: "The Palace Master has still said nothing. Master says I must keep waiting"
 - B6 B-47 -> Lingxi's letter: no word from Che; Xiao Lie: "he will write when he has something he can boast about"; Yuan: "That's Che, all right"; more than five months; "He had better be alive"
+- B7 B-43 -> Floating Cloud City hears by the caravan that the Villa Master named Yancheng's son his own disciple before the whole Villa: the Clan Master's gate shut; three Elders at Xiao Lie's gate with gifts, one sent away; Xia Hongyi sends charcoal (Q2)
+- B8 B-47 -> Yuanba, at the New Moon Profound Palace since the second month, has asked for Che at the gate, the outer court and the inns, and found no one; the Villa's steward found no one either (canon Ch.60: Yuanba searched for him for many days)
 ### Wires
 SPENT: Ling Jie's deferred match (two exchanges) · the letter with the news (sent, with the Villa Mistress line) · the route of the second layer (through on day 165) · Spirit 2 · Qingyue's second letter (read and answered) · the pig iron (dropped at the gate) · the three Fire Spirit Pills (sold) · the disguise (on) · ALIVE: Ling Jie every dawn with breakfast for a month ("until I win"); Shao Kuan and Fang Lie and Zhuang Kui's grudge; "Frozen Cloud's son-in-law" in the disciples' mouths; the second layer with the Returning Current Profound Art (the Master's next task); the line Yuan folded small; the Palace Master's silence (B-35); Che's silence (more than five months); Pu He's question and the Emperor Profound core on the counter (Ch.59: the imperial city branch, Sikong Han, the Smoky Red Fairy Dress); the first of the Seven Gates (not before the seventh level of the Nascent Profound Realm); Jasmine's three months (one left); the Netherworld Udumbara Flower and the Purple Veined God Crystal; Sikong Han and the New Moon Profound Palace; the medium-grade Heaven Returning Pellet kept
+### Growth
+- Realm: Spirit Profound 1 to Spirit Profound 2 (day 172, after the hundredth stroke of the second layer; the chamber under the main peak on day 164)
+- Powers used: Space affinity (every silhouette of Elegant Upheaval placed on three sides); Absolute Sword Comprehension (Elegant Upheaval's flaw, seen on day 7); Sword Intent (on the three crossing points); the thunder in his Sword Qi (Ling Jie's arm numbed); six Sheath Swords; dragon presence (Shao Kuan and Fang Lie; the steward feels it through a wall); the Adaptation Talent (the forearm's meridians widen to the second layer's road, a finger further each night). Held back: every other dragon manifestation — the Master's ban on the Villa's peaks; a same-level match with no killing intent
+- Received: the weight of the Earth Profound Realm felt in three strokes (Ling Yun); the inner court's first three's issue (first drawn day 154); one day and night in the cultivation chamber under the main peak (day 164); Elegant Upheaval from the Master as his next form; Hengliu's inner pattern re-laid for the thunder by Qiu Shouyi
+- Reputation: beats the Villa Master's son at the same level in two exchanges; loses three strokes to Ling Yun at the Earth Profound Realm and touches his heart once (Ling Yun: "I could not have done that"); two of Zhuang Kui's line will not meet him on the square; the store's steward marks him; Floating Cloud City changes toward Xiao Lie's house (the Clan Master's gate shut); the New Moon Profound Palace has heard of him
+- Others: Ling Jie Spirit 1, the same level, pays his bet and keeps coming; Ling Yun Earth 1 judges; Qingyue Spirit 2; Yuanba at the New Moon Profound Palace since the second month; Che at New Moon City, Nascent 1 held down
 ### Panels
 - S1 · focal: Yun Che · source: Ch.57 (New Moon City; the youth at the eastern gate; seven hundred kilometres from Cyan Forest Town with three hundred and thirty kilograms of pig iron; four hundred steps; the breakthrough held down; Jasmine's "fight people"; the iron dropped, the sixteen-metre leap, the flame at will; the first gate; "a slightly larger town"); AU B-47 (his brother at the Villa)
-- S2 · focal: Jiang Yuan · source: AU O086, O084, O083, O077; canon Ch.162 (the method of a Ling Jie spar: a bet with stakes, Ling Yun as the reasonable elder brother, the realm gap measured); Ling Jie's deferred match at dawn on day 149, two exchanges; the muttering; the letters to the Xia steward
+- S2 · focal: Jiang Yuan · source: Ling Yun's invitation from Chapter 18 answered the same day (W-110: Yuan never defers); AU O086, O084, O083, O077, B-48 (Ling Jie at Spirit 1, the same level); canon Ch.162 (the method of a Ling Jie spar: a bet with stakes, Ling Yun as the reasonable elder brother); Ling Jie's deferred match at dawn on day 149, two exchanges; the muttering; the letters to the Xia steward
 - S3 · focal: Yun Che · source: Ch.57 (the directions; the black waning moon; "just as Grandfather described"; the Divine Phoenix Empire; the disguise; "a doctor of miracles"; "pretty clothes for girls"; the passers-by; the shelves) and Ch.58 (the clerk; three tenth-rank Fire Spirit Pills; the ranks; three hundred Purple Profound Coins; "Done!"; the Profound Currency Card; the core; Jasmine's alarm; the Emperor Profound dragon core; Pu He; the name; the killing intent; "It's useless to me"; not a fifth); AU B-47 (his savings; "He'd say I stole it")
-- S4 · focal: Jiang Yuan · source: AU O086, O085, O077, B-42, B-45, B-35; the second layer night by night; the pellet store on day 154; through on day 165; the Master before dawn; Spirit 2 on day 172; the forging hall; Qingyue's second letter and Xiao Lie's; his answer
+- S4 · focal: Jiang Yuan · source: AU O086, O085, O077, B-42, B-45, B-35, B-43 (Q2), B-47 (Yuanba's letter; canon Ch.60: at the Palace six months, searched for Che); the chamber; Elegant Upheaval given; Hengliu re-laid; the second layer night by night; the pellet store on day 154; through on day 165; the Master before dawn; Spirit 2 on day 172; the forging hall; Qingyue's second letter and Xiao Lie's; his answer
 SPECTATOR TEST: PASS — a youth drops three hundred and thirty kilograms of iron into the road and leaps sixteen metres; six Sheath Swords stop at a boy's throat, heart, wrists and knees in front of thirty people; a disguised man sets three tenth-rank pills on a counter and a clerk's voice cracks; an old manager cries out louder than the clerk he scolded, then breaks into a cold sweat at one look; a groove in a stone wall twice as deep as before
 PERSONALITY TEST: PASS — cheeky ("Does 'today' mean the middle of the night at your house?"; "Beating you makes me hungry"; "And you lost to a ghost" … "Again."; "The spring came early, Master." … "What's next?"); says it to their faces ("My wife's name is Xia Qingyue. Use it"), never backs away and offers the square; greedy for growth (more than a hundred tries a night; laughs at the wall at Spirit 2); possessive and competitive with his wife ("Exactly beside you. And next time I'll be ahead"; her letters are hers to read as often as she likes; one line folded small); his worry for Che shown, not explained ("He had better be alive")
 COST TEST: PASS — an enemy circle made open at the pellet store, and the whispering goes on behind him; "Frozen Cloud's son-in-law" is now what part of the Villa calls him; seventeen nights with little sleep before the second layer goes through; Che's back bleeds under the iron for seven hundred kilometres and he spends his last coin on it; the Emperor Profound core shown to the Black Moon Merchant Guild, a risk with Jasmine unable to use any Profound Energy; no word from Che for more than five months

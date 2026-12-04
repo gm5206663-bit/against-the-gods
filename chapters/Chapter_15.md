@@ -33,7 +33,7 @@ Ling Jie's round face lit up, and he pulled the long sword from his back. "Then 
 
 "Three exchanges, the same as before," Gu Yunting said from the wall. "No killing intent. Begin."
 
-Ling Jie came in at once. He used no form at all, only plain strokes, one after another, fast and close, and every one of them carried the full Profound Energy of the second level of the Spirit Profound Realm. Yuan turned the first with Backwash, and its force went past his left shoulder. He turned the second the same way, and his right arm went numb to the elbow. The third came before the numbness had passed. His stiff arm was a fraction slow, the stroke drove Hengliu down and aside, and the flat of Ling Jie's blade came to rest against the side of Yuan's neck.
+Ling Jie came in at once. He used no form at all, only plain strokes, one after another, fast and close, and every one of them carried the full Profound Energy of the tenth level of the True Profound Realm, five levels more than Yuan had behind his own sword. Yuan turned the first with Backwash, and its force went past his left shoulder. He turned the second the same way, and his right arm went numb to the elbow. The third came before the numbness had passed. His stiff arm was a fraction slow, the stroke drove Hengliu down and aside, and the flat of Ling Jie's blade came to rest against the side of Yuan's neck.
 
 "First exchange," Gu Yunting said. "Ling Jie."
 
@@ -55,9 +55,9 @@ Ling Jie looked down at the sword on his wrist, and his face went red. He steppe
 
 *The Heaven's Might Sword Art!*
 
-Before the blade had moved, its pressure came down on Yuan's whole body, exactly as the Master had said it would. The disciples nearest the ground stepped back. Yuan knew without looking where the people around him stood: Ling Yun at the edge of the ground behind his brother, Gu Yunting on the wall to his left, the disciples along the edge, all of them far enough away. Gu Yunting unfolded his arms.
+Before the blade had moved, its pressure came down on Yuan's whole body, exactly as the Master had said it would. The disciples nearest the ground stepped back. Yuan's Sword Intent rose to meet it, and the pressure found nothing in him to bend; his knees stayed straight and his eyes stayed on the blade. Yuan knew without looking where the people around him stood: Ling Yun at the edge of the ground behind his brother, Gu Yunting on the wall to his left, the disciples along the edge, all of them far enough away. Gu Yunting unfolded his arms.
 
-Yuan knew that if he met this stroke head-on at the fifth level of the True Profound Realm, it would break his arms, or break Hengliu. He also knew something about it that Ling Jie did not know he knew. Yesterday he had spent a whole day trying to stop his own energy from coming back, and he had learned with his own body what that meant: once this stroke began, its energy could not turn back until the stroke was over. Ling Jie had put his whole strength behind this blade, and for one instant after it struck, Ling Jie would not be able to move it anywhere else.
+Yuan knew that if he met this stroke head-on at the fifth level of the True Profound Realm, it would break his arms, or break Hengliu. He also saw the flaw in it, and it was something Ling Jie did not know he knew. Yesterday he had spent a whole day trying to stop his own energy from coming back, and he had learned with his own body what that meant: once this stroke began, its energy could not turn back until the stroke was over. Ling Jie had put his whole strength behind this blade, and for one instant after it struck, Ling Jie would not be able to move it anywhere else.
 
 The stroke came down.
 
@@ -86,6 +86,12 @@ Gu Yunting climbed down from the wall, looked at the crack, and then looked at Y
 "The Heaven's Might Sword Art is strong because its energy does not come back," he said. "That is also where it is weak. You found the weak place because you have been standing in it yourself for a day. Remember that when you are the one striking."
 
 "Yes, Elder."
+
+"One more thing." Gu Yunting pointed at Yuan's right foot. "In the first exchange your arm was slow, and you let it make your feet slow too. A stiff arm is no reason for a dead foot. If you had stepped out of the third stroke instead of blocking it, he would not have had your neck."
+
+Yuan looked down at his foot, and then laughed. "I won the match, Elder, and you still found the step I lost!"
+
+"That is what an elder is for."
 
 Yuan looked at the blood on his palms and flexed his fingers. *A stroke with my whole body behind it, that can still turn the moment it ends…* No one had told him such a stroke existed. He wanted it anyway, and while Ling Jie poured the medicine over his hands, he decided that he would have both.
 
@@ -326,11 +332,11 @@ But Yun Che was no longer listening. Keeping his body and his smell hidden, he w
 - Sword Tribulations: 3 (held)
 - Sheath Swords: 3 (held); one held behind his back where he cannot see it (O076; the whole sequence still owed, "in three months")
 - Heaven's Might Sword Art: begun on day 17 (O078); on day 18 he learns where it is weak by turning a full stroke of Ling Jie's (O079); the first layer when his energy stops turning back by itself ("less than a month")
-- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the second level of the Spirit Profound Realm a finger's width (day 18)
+- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the tenth level of the True Profound Realm a finger's width (day 18)
 - Hengliu: at his hip in its plain scabbard (O052; OC Dress); Qiu Shouyi has looked at the fine line on the blade on day 16 ("It holds"); to the forging hall at the end of every month
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with this week's pellets (two small Heaven Returning Pellets among them) and a hundred Purple Profound Coins; the elders' gifts; Ling Yun's jade tablet; the Villa's robes, oils and whetstones; the letter to Qingyue in his drawer; his name in the register of the Master's line
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; he beats the Master's younger son two exchanges to one before the disciples on day 18
-- Ling Jie: lost the second match two exchanges to one on day 18 after taking the first; "Next time I'll take two"; told to come tomorrow
+- Ling Jie: fourteen, True Profound 10 (re-based W-138); lost the second match two exchanges to one on day 18 after taking the first; "Next time I'll take two"; told to come tomorrow
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); at the Frozen Cloud Immortal Palace with Qingyue (off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); Yuan cultivates alone at the Villa
@@ -343,6 +349,12 @@ But Yun Che was no longer listening. Keeping his body and his smell hidden, he w
 - B2 B-27 -> his brother has a master, a great sect and all the sect's stores behind him, and Che has only what he takes with his own hands, so he decides to go into the dragon's cave
 ### Wires
 SPENT: Ling Jie's second match at dawn on day 18 · four months into winter · "Someone is coming" (the five) · ALIVE: the first layer of the Heaven's Might Sword Art ("less than a month"); a stroke that keeps all its weight and can still turn; Gu Yunting's "strong where it is weak"; "Then come tomorrow"; the Sheath Sword behind the back through the whole sequence ("in three months"); the letter in the drawer; the Flame Dragon's cave and the call from the south; Jasmine: a true dragon hiding the Emperor Profound Realm; the Burning Heaven Clan's young master and the next tournament; profound techniques after the Nascent Profound Realm; what the Villa Mistress does with the name Chu (B-40); Gu Yunting's "ask the Villa Master one day, if you dare"; the Master's silence at Chu Yueli's name; Qiu Shouyi and the mended line on Hengliu's blade; New Moon City and Jasmine's clothes; the three items and the Sovereign Profound Realm in thirty years; what Moshan reports about two dead guards; Che's "I'm the one who will come home first" · RESTED: Yuanba; Sikong Han and the tablet; the Clan Master's hatred of the house
+### Growth
+- Realm: True Profound 5 (held)
+- Powers used: Sword Intent (the Heaven's Might pressure finds nothing to bend); the Adaptation Talent (the second exchange: he has met the plain strokes once and his arm adapts to their speed by the third); Space affinity (where everyone on the ground stands, without looking); Absolute Sword Comprehension (the flaw in the Heaven's Might Sword Art: its energy cannot turn back until the stroke ends); the Returning Current Profound Art. Held back: every dragon manifestation — a match with no killing intent, judged by an elder
+- Received: Gu Yunting's two corrections (strong where it is weak; a stiff arm is no reason for a dead foot); the Villa's wound medicine
+- Reputation: the disciple who called the first match luck stops laughing; Ling Yun takes word of what was done with his father's art to the Master
+- Others: Ling Jie True 10, takes one exchange with plain strokes and wants two; Ling Yun watches; Che at the fourth level of the Elementary Profound Realm, four months on
 ### Panels
 - S1 · focal: Jiang Yuan · source: AU O079, O078, O077, O064; canon Ch.163 (Ling Jie and the Heaven's Might Sword Formation); the second match, three exchanges, the split stone
 - S2 · focal: Yun Che · source: Ch.48 (four months into winter; the waterfall; the Iron Sand Vine pellets; twenty-three seconds; the levels; profound techniques after the Nascent Profound Realm; "Someone is coming")

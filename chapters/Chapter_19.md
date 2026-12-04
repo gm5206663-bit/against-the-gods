@@ -17,6 +17,8 @@ Coverage: canon/SCENE_COVERAGE_019.md (L56); plan: foundation/ARC_02.md.
 Butterflies first (W-96): B-42 (the hook-nosed elder and his grandson); B-40 (the Villa Mistress says it to his face); B-46 (what the Villa says about the swords; the Master's ruling); B-47 (Star God's Broken Shadow and his brother).
 -->
 
+# Part One
+
 ## Asking for Pointers
 
 The next morning, Yuan went down to the inner disciples' main practice square at dawn, because Ling Jie had come to his door before it was light and announced that he was still owed a match, tribulation or no tribulation.
@@ -49,7 +51,7 @@ A few of the disciples at the edge of the square choked, and turned the sound in
 
 "Three days ago my sword left my hand in front of the whole Villa and flew to you," Zhuang Yifan said coldly. "Today I will take back that face. Don't blame me for not holding back." His sword came out of its sheath.
 
-His first stroke came with the full weight of the seventh level of the Spirit Profound Realm behind it, fast and straight, a Villa sword art that every inner disciple knew, and he had practised it for so long that there was not one wasted movement in it. He meant to end the match with that one stroke. Yuan met it with Hengliu and was driven back three full steps. His arm shook to the shoulder, and the soles of his boots scraped long marks across the stone of the square.
+His first stroke came with the full weight of the seventh level of the Spirit Profound Realm behind it, fast and straight. It was the first form of the Six Summits Sword Art, the art every inner disciple of the Villa learned in his first year and spent the rest of his years perfecting, and Zhuang Yifan had practised it for so long that there was not one wasted movement in it. He meant to end the match with that one stroke. Yuan met it with Hengliu and was driven back three full steps. His arm shook to the shoulder, and the soles of his boots scraped long marks across the stone of the square.
 
 "Ha…!" Someone in the crowd let out a breath. "Six levels is six levels after all…"
 
@@ -57,13 +59,15 @@ Yuan did not even hear him. He stood where the stroke had pushed him and turned 
 
 Zhuang Yifan pressed forward and struck a second time. Yuan gave ground, but only one step. Zhuang Yifan's eyes narrowed; he had expected the boy to fall. He changed his sword at once, and his third stroke came short and fast, so that there would be no time to read it. At the third Yuan gave no ground at all. Every exchange with someone above him had always taught his body how to answer that weight, and since the fourth Sword Tribulation the lesson came faster than ever. Within three exchanges, the strength of the seventh level of the Spirit Profound Realm was no longer a strength he did not know.
 
-At the fourth exchange, Hengliu met Zhuang Yifan's blade squarely, and his face changed.
+And in those three exchanges he had seen three forms of the Six Summits Sword Art, and he had seen its flaw. At the end of every form Zhuang Yifan's weight came down onto his left foot before the next form could begin, and for that moment his sword arm was fixed. It was the fault the Master had taken out of his own Backwash on his first morning at the Villa.
+
+At the fourth exchange, Yuan did not wait for the stroke. He struck as the third form ended, as Zhuang Yifan's weight came down onto his left foot, and Hengliu met Zhuang Yifan's blade squarely while his arm was fixed. Zhuang Yifan's face changed.
 
 The tribulation thunder that Yuan had refined was in his Profound Energy now, and it was in his Sword Qi, and his Sword Qi went into the other sword and up the arm that held it. Zhuang Yifan's right arm went numb from the fingers to the shoulder in an instant. His grip slackened, and for the space of a single breath his sword hung in a hand that could not feel it.
 
 A single breath was enough.
 
-Six points of light appeared in the air around Yuan, one after another, in the time it takes to blink. They were Sheath Swords, Sword Qi raised from his sheaths and made into swords, and four months ago he could raise only three of them. Each of the six went on its own line. One struck Zhuang Yifan's sword wrist and another his right knee. A third and a fourth cut across the front of his left shoulder and his right, and a fifth turned in the air halfway to his waist when he twisted away, and followed him, and struck him there. The sixth stopped against his throat. Hengliu's point stopped against his chest a hair's breadth from the cloth.
+Six points of light appeared in the air around Yuan, one after another, in the time it takes to blink. They were Sheath Swords, Sword Qi raised from his sheaths and made into swords, and four months ago he could raise only three of them. Each of the six went on its own line. One struck Zhuang Yifan's sword wrist and another his right knee. A third and a fourth cut across the front of his left shoulder and his right. Zhuang Yifan twisted away behind Yuan's back, out of his sight, and Yuan did not turn his head. Since the tribulation he knew where every person on the square stood, all hundred of them, as clearly as he knew where his own hands were, and he knew where Zhuang Yifan's waist would be before Zhuang Yifan reached it. The fifth Sheath Sword turned in the air halfway, followed him, and struck him there. The sixth stopped against his throat. Hengliu's point stopped against his chest a hair's breadth from the cloth.
 
 Zhuang Yifan's sword fell from his numb hand, rang on the stone, and slid across the square until it lay at Yuan's feet.
 
@@ -81,19 +85,29 @@ Zhuang Kui's face had gone from purple to grey. He took one step forward. "Enoug
 
 "A draw?" said a dry voice from the edge of the square.
 
-Gu Yunting stood among the disciples on the north side with his hands in his sleeves. Nobody knew how long he had been there. "Elder, my eyes are old," he said mildly, "but they are not that old. There are six swords at your grandson's body, one at his throat, and his own sword is lying at the boy's feet. If that is a draw, then I would like to know what a defeat looks like in your eyes."
+Gu Yunting stood among the disciples on the north side with his hands in his sleeves, and Ling Yun stood beside him. Nobody knew how long they had been there. "Elder, my eyes are old," he said mildly, "but they are not that old. There are six swords at your grandson's body, one at his throat, and his own sword is lying at the boy's feet. If that is a draw, then I would like to know what a defeat looks like in your eyes."
 
 Zhuang Kui's mouth opened and closed, and he said nothing.
+
+"And by the inner court's rule," Ling Yun said into the silence, "a disciple who defeats one of the inner court's first three in a match judged by an elder, before witnesses, takes his place on the list. Elder Zhuang judged it. There are a hundred witnesses." He looked at Zhuang Yifan, without any unkindness. "Zhuang Yifan is fourth now."
 
 Yuan let the Sheath Swords go. They faded and vanished, and he lowered Hengliu. Then he bent down, picked up Zhuang Yifan's sword from the ground at his feet, turned it once in the light and weighed it in his hand. The whole square watched him do it.
 
 "Too light," he said. "I don't want it."
 
-He tossed it back. It landed with a clang at Zhuang Yifan's feet, and his face went from white to red to white again, and he stood there with his right arm still hanging numb at his side and could not even bend down to pick it up.
+He tossed it back. Then, before it had stopped sliding, he raised Hengliu and went through the first form of the Six Summits Sword Art once in the empty air, step for step and stroke for stroke as Zhuang Yifan had struck it, except that at the end of the form his weight was already forward. A disciple at the edge of the square made a strangled sound. They had all learned that form in their first year, and he had seen it once.
+
+Zhuang Yifan's sword lay at his feet where it had landed, and his face went from white to red to white again, and he stood there with his right arm still hanging numb at his side and could not even bend down to pick it up.
 
 "Elder," Yuan said, turning to Zhuang Kui with the same bright smile, "thank you for the pointers. On the day of my ceremony you said you would give me your gift when I was worth one. I'm at the Spirit Profound Realm now, so by your own measure the day has come… but don't trouble yourself. Your grandson's sword was too light, and I don't suppose your gift would be any heavier. If your grandson wants to ask for more, he can come to my courtyard any time. I never turn anyone away."
 
 Zhuang Kui looked at him for a long moment, and there was no longer anything hidden in that look. Then he turned with a flick of his sleeve and walked out of the square without a word, and his grandson picked up his sword with his left hand and followed him. Around the square, the inner disciples looked back at Yuan, and the looks in their eyes were not all the same. Some were full of awe. Some were full of something much colder. *The first level of the Spirit Profound Realm beat the seventh… then what are the rest of us, who have trained here ten years?*
+
+When they had gone, Gu Yunting came across the square to Yuan. "The first stroke drove you back three steps," he said, "because you met it with your arm before you had read it. You read everything after that. Read the first one too."
+
+"Elder, I won!"
+
+"You won with three steps you did not need to give." Gu Yunting turned away. "The Master will say the same thing in fewer words."
 
 Ling Jie let out his breath. "Senior Brother… you've made an enemy for life of that old man."
 
@@ -151,6 +165,8 @@ Jasmine did not refuse. "If your comprehension is high enough, you can learn Sta
 
 Star God's Broken Shadow… it was the first Profound Skill Yun Che would learn in this world. Only, he had no idea at all what the two words "Star God" truly meant.
 
+# Part Two
+
 ## The Villa Mistress
 
 That evening, a servant came to Yuan's courtyard and said that the Master wanted to see him.
@@ -187,7 +203,7 @@ Ling Yuefeng looked at him for a long time, and in the end he only sighed and po
 
 Yuan sat down across from him.
 
-"The elders met this afternoon," the Master said. "One of them said that a thing the heavens strike is a thing the heavens hate, and that the Villa would be wiser not to keep it." He did not say which elder, and he did not need to. "Another said that if the swords of the Sword Management Terrace fly to you once, they may fly to you again, and asked whose swords they are. And many of them asked what you are." He turned his cup slowly on the table. "What happened on the summit stays inside this Villa. Anyone who speaks of it outside the Villa answers to the Villa's law. The swords of the Terrace belong to the Terrace until a disciple subdues one, and that includes you. And what you are is my disciple. That is all the answer the elders have had from me, and it is all they will have."
+"The elders met this afternoon," the Master said. "One of them said that a thing the heavens strike is a thing the heavens hate, and that the Villa would be wiser not to keep it." He did not say which elder, and he did not need to. "Another said that if the swords of the Sword Management Terrace fly to you once, they may fly to you again, and asked whose swords they are. And many of them asked what you are." He turned his cup slowly on the table. "What happened on the summit stays inside this Villa. Anyone who speaks of it outside the Villa answers to the Villa's law. The swords of the Terrace belong to the Terrace until a disciple subdues one, and that includes you. Elder Han Song reminded them that in the autumn you refused those swords to Elder Zhuang's face, and that ended the question. And what you are is my disciple. That is all the answer the elders have had from me, and it is all they will have."
 
 "And the elder who said the heavens hate me?"
 
@@ -195,7 +211,11 @@ Yuan sat down across from him.
 
 "Then I'll keep winning, Master," Yuan said, "until he gets tired of thinking."
 
-Ling Yuefeng did not answer that. He reached across the table instead and laid two fingers on Yuan's wrist, and Yuan felt the Master's Profound Energy enter his meridians and run along a route he had never taken before, out from the heart and down the arm and back by a different way, longer and heavier than the route of the first layer. It ran once, from beginning to end, and withdrew.
+Ling Yuefeng did not answer that. "Ling Yun told you the inner court's rule this morning. From the next seventh day the pellet store will give you the issue of the inner court's first three: fifteen medium Profound Recovering Pellets, five Bone Quenching Pellets, five Profound Quenching Pellets, three small Heaven Returning Pellets and two hundred Purple Profound Coins. And one day and one night each month in the cultivation chamber under the main peak, where the range's Profound Energy gathers thickest. Zhuang Yifan had that day until this morning."
+
+"Then his grandfather will be even happier with me, Master."
+
+The Master did not answer that either. He reached across the table instead and laid two fingers on Yuan's wrist, and Yuan felt the Master's Profound Energy enter his meridians and run along a route he had never taken before, out from the heart and down the arm and back by a different way, longer and heavier than the route of the first layer. It ran once, from beginning to end, and withdrew.
 
 "The second layer of the Heaven's Might Sword Art," Ling Yuefeng said. "I meant to give it to you in the spring. You have the route now. Whether you have the layer is another matter."
 
@@ -211,7 +231,7 @@ That night Yuan did not sleep. He went down into the cultivation room beneath hi
 
 The route of the second layer would not go through yet; his Profound Energy turned back halfway down the arm, as the first layer's once had at the elbow. He laughed at it and tried forty times before he let it rest.
 
-The dragon flame he breathed was longer and hotter than before, and when he wanted it to, he could make it as narrow as a finger. When he called up the five dragon-shaped flames that his bloodline gave him, all five came at once, and he could send each of them a different way, which until now he had never managed with more than two. When he hardened his body against the heat of his own fire, it hardened further than it had before the tribulation, and when he sent a thread of the thunder he had refined against his own skin, his skin turned it as easily as it turned heat. Even the Sword Qi in his fifty-four sheaths, which had cut his own meridians when he was a child, slid through them now without leaving a mark.
+The Dragon Flame Breath he breathed out was longer and hotter than before, and when he wanted it to, he could make it as narrow as a finger. When he called up the five dragon-shaped flames that his bloodline gave him, all five came at once, and he could send each of them a different way, which until now he had never managed with more than two. When he hardened his body against the heat of his own fire, it hardened further than it had before the tribulation, and when he sent a thread of the thunder he had refined against his own skin, his skin turned it as easily as it turned heat. Even the Sword Qi in his fifty-four sheaths, which had cut his own meridians when he was a child, slid through them now without leaving a mark.
 
 At dawn he looked at his hands for a long while, and the corners of his mouth went up.
 
@@ -258,12 +278,14 @@ Yun Che only laughed, and walked on deeper into the mountains, looking for the n
 - Sword Tribulations: 4 (held)
 - Sheath Swords: 6 (first shown on day 148 in the match on the inner disciples' square; each on its own line, one changing its line in flight; O084, O085)
 - Heaven's Might Sword Art: the first layer (day 29); the winter's task done once (O083); the route of the second layer given once by the Master on the evening of day 148; it turns back halfway down the arm (forty tries that night; O085)
-- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the second level of the Spirit Profound Realm a finger's width (day 18)
+- Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
+- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the tenth level of the True Profound Realm a finger's width (day 18)
 - Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147, before the forging hall; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; to the forging hall at the end of every month, as before
 - Dragon abilities: at minor mastery, tried in the cultivation room on the night of day 148: the breath narrowed to a finger at will; all five dragon-shaped flames at once, each sent its own way; the hardened body turns his own thunder; his Sword Qi no longer cuts his meridians (O084, O085)
-- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his letter to Qingyue with the news; his name in the register of the Master's line; the Master's two jade bottles, opened on waking (O085): one medium-grade Heaven Returning Pellet, kept in the spatial ring; nine high-grade Profound Recovering Pellets of ten (W-110)
-- Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46); on day 148 he beat the hook-nosed elder's grandson (the seventh level of the Spirit Profound Realm) before about a hundred inner disciples, the elder judging and calling a draw, Gu Yunting refusing it; the elder's grudge is open; that evening the Villa Mistress said "Frozen Cloud witch" to his face in the Master's courtyard and was answered; the Master's ruling to the elders: what happened stays inside the Villa (O085)
-- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days; on day 148 put his match off to the next morning ("This young master needs one night to think of a way past that thunder of yours")
+- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his letter to Qingyue with the news; his name in the register of the Master's line; the Master's two jade bottles, opened on waking (O085): one medium-grade Heaven Returning Pellet, kept in the spatial ring; nine high-grade Profound Recovering Pellets of ten (W-110); from the next seventh day the issue of the inner court's first three (fifteen medium Profound Recovering, five Bone Quenching, five Profound Quenching, three small Heaven Returning, two hundred Purple Profound Coins) and one day and night a month in the cultivation chamber under the main peak
+- Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46); on day 148 he beat the hook-nosed elder's grandson (the seventh level of the Spirit Profound Realm) before about a hundred inner disciples, the elder judging and calling a draw, Gu Yunting refusing it; the elder's grudge is open; that evening the Villa Mistress said "Frozen Cloud witch" to his face in the Master's courtyard and was answered; the Master's ruling to the elders: what happened stays inside the Villa (O085); by the inner court's rule he takes Zhuang Yifan's place among the inner court's first three (stated by Ling Yun before a hundred witnesses); he copied the first form of the Six Summits Sword Art after seeing it once, before the square
+- Ling Jie: fourteen; Spirit Profound 1 since early in the third month (B-48); loses to Yuan most mornings and tries to turn strokes aside with his own wrist; sat by his door through the three days; on day 148 put his match off to the next morning ("This young master needs one night to think of a way past that thunder of yours")
+- Ling Yun: nineteen, Earth Profound 1 (stepped in this spring; said on the page early in the third month); won the last tournament at Spirit 9 at seventeen; on day 148 stood with Gu Yunting at the square and stated the inner court's rule (Zhuang Yifan is fourth now)
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); took Qingyue to the Palace Master on the day they arrived (B-35; off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); with her, four days gave two levels; at the Villa, four months gave five
@@ -280,8 +302,14 @@ Yun Che only laughed, and walked on deeper into the mountains, looking for the n
 SPENT: the Sheath Swords in the tempered sheaths (six) · the Villa Mistress's pity and his answer (now said to her face) · what the Villa says about the swords (the Master's ruling) · the dragon abilities (tried) · the Flame Dragon's corpse (in the Pearl) · Jasmine's month of five beasts a day (done) · ALIVE: the hook-nosed elder's grudge and his grandson ("he can come to my courtyard any time"); the inner disciples' envy; the Villa Mistress's broken-off sentence and the look on the Master's face; the route of the second layer; the medium-grade Heaven Returning Pellet kept "for the day I really need it"; Ling Jie's match the next morning; the Flame Dragon's Profound Core (death if refined now); "Star God" (he does not know what it means); a forbidden box opened ("countless people… want to kill you"); three months without Profound Energy for Jasmine (two left); the Palace Master's silence after examining Qingyue (B-35); Qingyue's letters every month through the Xia house (B-45); Che's silence to Lingxi
 ### Discoveries
 - S-16 the Sword Tribulations -> the elders meet and ask what he is; the Master tells them only that it stays inside the Villa and that he is his disciple; the inner disciples see six Sheath Swords, not what made them (S1, S3)
+### Growth
+- Realm: Spirit Profound 1 (held)
+- Powers used: the Adaptation Talent at its tribulation pace (a higher realm's weight learned in three exchanges); Absolute Sword Comprehension (the Six Summits Sword Art's flaw: the weight comes down on the left foot at the end of each form); the copy (the first form of the Six Summits Sword Art struck in the air after seeing it once); Space affinity across the whole square (Zhuang Yifan behind his back, a hundred people placed); the thunder in his Sword Qi (Zhuang Yifan's arm numbed); six Sheath Swords; in the cultivation room: Dragon Flame Breath narrowed to a finger, Five Dragon-Shaped Flames each its own way, the hardened body against fire and thunder. Held back: every dragon manifestation on the square — the Master's ban on the Villa's peaks (Chapter 16)
+- Received: the route of the second layer of the Heaven's Might Sword Art; the issue of the inner court's first three from the next seventh day; one day and night a month in the cultivation chamber under the main peak
+- Reputation: beats a Spirit 7 of the inner court's first three at Spirit 1 before a hundred disciples and takes his place; the elders' council asks what he is; the Villa Mistress calls him a talent the Villa has not seen in a hundred years; his Terrace refusal ends the elders' question of the swords
+- Others: Ling Yun states the rule; Ling Jie Spirit 1 asks a night; Zhuang Kui's grudge open; Che masters the first stage of Star God's Broken Shadow in a month
 ### Panels
-- S1 · focal: Jiang Yuan · source: AU O085, O084; the square at dawn; the hook-nosed elder and his grandson; the line's rule; driven back, three exchanges, the numbed arm, six Sheath Swords; the draw refused by Gu Yunting; the sword thrown back; Ling Jie puts off his match
+- S1 · focal: Jiang Yuan · source: AU O085, O084; TRIBULATIONS §4.4 (the tier-two gains); the Six Summits Sword Art and its flaw; the inner court's rule (canon grammar Ch.81, 132–133); the square at dawn; the hook-nosed elder and his grandson; the line's rule; driven back, three exchanges, the numbed arm, six Sheath Swords; the draw refused by Gu Yunting; the sword thrown back; Ling Jie puts off his match
 - S2 · focal: Yun Che · source: Ch.56 (the weakness gone; the four pieces; an Emperor Profound Beast and a true dragon; the dagger bends; the core from the end of the neck; the corpse into the Pearl; the month's rule; Star God's Broken Shadow; three months or never; "Star God")
 - S3 · focal: Jiang Yuan · source: AU O085; the Master's courtyard; the Villa Mistress to his face and his answer; the elders' meeting and the Master's ruling; the route of the second layer; the night in the cultivation room
 - S4 · focal: Yun Che · source: Ch.56 (one month later; the grey wolf through the afterimage; one fist; "a waste of your comprehension"; she expected three months) and the donghua's brag and answer

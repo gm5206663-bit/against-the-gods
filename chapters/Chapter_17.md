@@ -133,11 +133,15 @@ For a moment the study was completely silent. Then Ling Yuefeng laughed softly. 
 
 "Then Master is going to stand there all morning for nothing."
 
-"Tomorrow at dawn," Ling Yuefeng said. "Tell Gu Yunting. I will tell the elders who should know."
+"Tomorrow at dawn," Ling Yuefeng said. He opened a drawer of the desk, took out two jade bottles and set them in front of Yuan. "A medium-grade Heaven Returning Pellet, and ten high-grade Profound Recovering Pellets. The first is for a wound that the small ones cannot close. The second is for an empty dantian and a new realm that will not settle. A disciple of the Villa draws the small Heaven Returning Pellet and is glad of it; there are elders here who have never held the medium grade. Take both up the summit with you."
+
+Yuan looked at the two bottles, and then he bowed and took them, and this time he did not make a joke of it. "Thank you, Master."
+
+"Tell Gu Yunting," Ling Yuefeng said. "I will tell the elders who should know."
 
 Gu Yunting heard it in Yuan's courtyard an hour later. He stared at the boy for a long moment, and then his big hand came down on Yuan's shoulder hard enough to knock him half a step sideways.
 
-"You little monster! I've been teaching you for a whole year, and you kept this from me?!" He glared, but he could hold the glare for only a moment before he burst out laughing. "A body that calls down its own tribulation… Heavens! No wonder that old Xiao Lie looked at me like that every time I asked about your childhood!" His laughter stopped all at once, and he pointed at Yuan's nose. "Listen to me. If you get yourself killed up there, I'm the one who has to go to Floating Cloud City and tell your grandfather, and that old man will break both my legs. So don't die."
+"You little monster! I've been teaching you every morning for four months and more, and you kept this from me?!" He glared, but he could hold the glare for only a moment before he burst out laughing. "A body that calls down its own tribulation… Heavens! No wonder that old Xiao Lie looked at me like that every time I asked about your childhood!" His laughter stopped all at once, and he pointed at Yuan's nose. "Listen to me. If you get yourself killed up there, I'm the one who has to go to Floating Cloud City and tell your grandfather, and that old man will break both my legs. So don't die."
 
 "Elder Gu can keep his legs," Yuan said.
 
@@ -147,7 +151,7 @@ Ling Jie heard it from Gu Yunting. He came over before dark, stood in the courty
 
 "That's right."
 
-"…You still owe me a match." Ling Jie's round face went red. "I've lost to you twice! If you get struck to death before this young master wins one back, I'll never be able to lift my head in front of the disciples again! So you'd better come down from that summit alive, do you hear me?"
+"…You still owe me a match." Ling Jie's round face went red. "I've lost to you every morning for four months! If you get struck to death before this young master wins one back, I'll never be able to lift my head in front of the disciples again! So you'd better come down from that summit alive, do you hear me?"
 
 Yuan laughed. "Then come and watch closely. Watch me take it, and see how far behind me you are."
 
@@ -343,7 +347,7 @@ The fourth stroke came down, and the fifth. Between them a short, broad old man 
 
 From the fifth stroke on, Yuan could feel the place where Qiu Shouyi had mended Hengliu straining under the thunder, more with every stroke, and he had no way to know whether it would hold. He kept the sword up. *We've been through three of these together. You'll get through this one too… and if you crack, then we crack together!*
 
-At the sixth stroke the skin of his chest split. At the seventh his left hand, on the grip below his right, burned to the bone of the palm. Each stroke was heavier than the one before, and after each one his body met the next one sooner, so that each cost him a little less than its weight. All the while the Returning Current Profound Art carried the thunder round and round, his blood burned it, and his sheaths swallowed it.
+At the sixth stroke the skin of his chest split. When the skin split, scarlet scales began to rise along his forearms by themselves, as they had risen against the wolf's teeth in the southern valleys. Yuan pushed them back down. *No. If the scales take it, my body learns nothing.* At the seventh stroke his left hand, on the grip below his right, burned to the bone of the palm. Each stroke was heavier than the one before, and after each one his body met the next one sooner, so that each cost him a little less than its weight. All the while the Returning Current Profound Art carried the thunder round and round, his blood burned it, and his sheaths swallowed it.
 
 The eighth stroke came down. When it had passed, Yuan was on one knee, and Hengliu was white-hot in his hands.
 
@@ -353,7 +357,7 @@ Above him the cloud drew together. All the lightning in it gathered in one place
 
 Yuan did not wait for the ninth stroke to come down to him. He stood up and struck up into it!
 
-It was a full stroke of the Heaven's Might Sword Art. All his Profound Energy went out into Hengliu and stayed there, so that his whole body stood behind the blade, and the stroke went up into the gathered lightning before it could fall. Sword and thunder met over his head with a crack that shook the stone under his feet. In the instant the stroke ended, before its force could tear his arm apart, he brought his energy back with his father's art, and all the thunder of the ninth stroke came down the sword with it and into him.
+It was a full stroke of the Heaven's Might Sword Art, with all his Sword Intent behind it. All his Profound Energy went out into Hengliu and stayed there, so that his whole body stood behind the blade, and the stroke went up into the gathered lightning before it could fall. Sword and thunder met over his head with a crack that shook the stone under his feet. In the instant the stroke ended, before its force could tear his arm apart, he brought his energy back with his father's art, and all the thunder of the ninth stroke came down the sword with it and into him.
 
 For the first time, his father's art and the Villa's art had shared one arm!
 
@@ -416,11 +420,13 @@ He was still turning the bottle in his fingers when the smell of meat came throu
 - Sword Tribulations: 4 (the fourth endured, absorbed and refined: nine strokes; O082, O083)
 - Sheath Swords: 3 (held); the tempered sheaths not yet tried (Chapter 18)
 - Heaven's Might Sword Art: the first layer (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
-- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the second level of the Spirit Profound Realm a finger's width (day 18)
+- Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
+- Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the tenth level of the True Profound Realm a finger's width (day 18)
 - Hengliu: on the table beside his bed; the fine line on the blade gone (O083, O084; Qiu Shouyi has come every day and not yet said what it is now: Chapter 18)
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his letter to Qingyue with the news; his name in the register of the Master's line; two small jade bottles sealed with the Master's seal, left by his bed during the three days (what is in them: Chapter 18; W-110)
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46)
-- Ling Jie: lost the second match two exchanges to one on day 18; spars with Yuan most mornings since; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days
+- Ling Jie: fourteen; Spirit Profound 1 since early in the third month (B-48); loses to Yuan most mornings and tries to turn strokes aside with his own wrist; came to the gate the night before to demand that he come back alive ("You still owe me a match"); sat by his door through the three days
+- Ling Yun: nineteen, Earth Profound 1 (stepped in this spring; said on the page early in the third month); won the last tournament at Spirit 9 at seventeen; watched the tribulation from the summit's edge
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); took Qingyue to the Palace Master on the day they arrived (B-35; off the page)
 - Paired circulation: does not run when Qingyue is not beside him (B-37); with her, four days gave two levels; at the Villa, four months gave five
@@ -439,6 +445,12 @@ SPENT: "by her next letter he would be standing in the Spirit Profound Realm bes
 ### Discoveries
 - S-06 Jasmine -> tells Yun Che that on her twelfth birthday she killed more than one million three hundred thousand people in one day, and that she was named "Blood-soaked Jasmine"; she cries in front of him (S4–S5)
 - S-16 the Sword Tribulations -> Yuan tells the Master in his study on the fourth day after the first snow; Gu Yunting, Ling Jie and the elders who should know are told; the watchers on the summit see the fourth (S2, S7–S9)
+### Growth
+- Realm: True Profound 10 to Spirit Profound 1 under the fourth Sword Tribulation (nine strokes absorbed and refined; O083); far denser than an ordinary first level
+- Powers used: the Sword Heart Body's tribulation (the fifty-four sheaths take the thunder); the Adaptation Talent (each stroke costs him less than its weight); Sword Intent (the full Heaven's Might stroke up into the ninth); the Returning Current Profound Art (the energy brought back the instant the stroke ends); weapon resonance (the Terrace's swords and the practice grounds' swords fly to him); dragon recovery (every burn healed in three days, before the Master's pellet was needed). Held back: Dragon-Scale Defence — the scales rise by themselves and he pushes them down so that his body learns the thunder
+- Received: the Master's two bottles, given in the study the day before (a medium-grade Heaven Returning Pellet; ten high-grade Profound Recovering Pellets)
+- Reputation: the whole Villa sees the tribulation; the Terrace's swords and the inner disciples' own fly to him; Zhuang Kui loses his sword to the rings and is mocked; the elders who trained beside Yancheng: "Yancheng never had this"
+- Others: Ling Jie Spirit 1, sits by his door three days; Ling Yun Earth 1 at the edge; the Villa Mistress pities the Frozen Cloud marriage aloud; Che swallows the bead, the crimson flame
 ### Panels
 - S1 · focal: Yun Che · source: Ch.53 (the remorse; the three warnings; "I don't want to die"; "this princess" and "I"; hatred, and the angel made a demon; "Didn't we make a deal?"; the drop of blood; the cuts and the blood given mouth to mouth; the fifth and sixth cuts; the faint; the girl's last words)
 - S2 · focal: Jiang Yuan · source: AU O083; the three days; the Master told in his study; the trial ground chosen; help refused; Gu Yunting; Ling Jie; the letter ("Qing Lian")
