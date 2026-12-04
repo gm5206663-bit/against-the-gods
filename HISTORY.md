@@ -4,6 +4,16 @@
 
 ---
 
+## 95th pass · W-118 · 2026-12-04 · The tribulation: foundation, phenomena, his own techniques, dragon abilities
+
+The author: "His foundation also become stronger and others things, phenomena is big that' even swords came from there place to him, and others things, also he also upgrade his own self created teacniques and his dragon bloodline abilities" (W-118, recorded in `Sara/AUTHOR_WORDS.md` this turn).
+
+**What the 94th pass had missed:** the foundation (the ground his cultivation stands on) was not a row; the phenomena were only a cloud; his own techniques were folded into "six Sword Souls"; the dragon abilities were one line ("initial to minor").
+
+**What was done:** O082 (USER) now carries W-118. O084 (WORKING) and `TRIBULATIONS.md`: §1 rule 5 (big phenomena); §4.2a the phenomena (the sword cry; the Sword Management Terrace's thousands of swords and the disciples' swords fly to the summit and circle him; the three Sky Profound Swords shake and stay with their masters; the range's energy drawn in; the swords released when he wakes); §4.4 new rows for the foundation, each of the seven dragon abilities, each technique he created himself, the joined stroke done once and left unnamed, and the inherited arts. Pointers: TECHNIQUES, POWER_MAP, ARC_02, B-46.
+
+**Open for the author:** the same three questions as the 94th pass, plus whether the swords should stay with him or go back (designed: they go back when he releases them).
+
 ## 94th pass · W-117 · 2026-12-04 · The Sword Tribulations: everything grows
 
 The author: "Tribulation, after this this Big change you need to understand this, his everything grow, upgrade or evolve" and "of course he endure it and absorb and refine … his weapon upgrade, his adaption telent because of adaption telent everything, his vains more stronger and body more, bloodline more, natural telents also and others All things" (W-117, recorded in `Sara/AUTHOR_WORDS.md` this turn).

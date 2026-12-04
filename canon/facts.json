@@ -1366,12 +1366,12 @@
   },
   {
    "id": "O082",
-   "claim": "Every Sword Tribulation is the biggest change in Yuan's growth at its realm: he endures it, absorbs it and refines it, and afterwards everything in him grows, upgrades or evolves: his weapon (Hengliu) upgrades; the Adaptation Talent, and through it everything; his Profound Veins and entrances are stronger; his body is stronger; his bloodline is stronger; his natural talents rise; and all other things (sword, soul, Profound Energy, resistances).",
+   "claim": "Every Sword Tribulation is the biggest change in Yuan's growth at its realm: he endures it, absorbs it and refines it, and afterwards everything in him grows, upgrades or evolves: his weapon (Hengliu) upgrades; the Adaptation Talent, and through it everything; his Profound Veins and entrances are stronger; his body is stronger; his bloodline is stronger; his natural talents rise; his foundation is stronger; the techniques he created himself and his dragon bloodline abilities upgrade; and all other things (sword, soul, Profound Energy, resistances). The phenomena are big: even swords leave their places and come to him (W-118).",
    "authority": "USER",
    "grade": "verified",
    "status": "ours",
    "owner": "foundation/TRIBULATIONS.md",
-   "ruling": "the author, W-117 (2026-12-04): 'Tribulation, after this this Big change you need to understand this, his everything grow, upgrade or evolve … of course he endure it and absorb and refine … his weapon upgrade, his adaption telent because of adaption telent everything, his vains more stronger and body more, bloodline more, natural telents also and others All things'; see Sara/AUTHOR_WORDS.md",
+   "ruling": "the author, W-117 (2026-12-04): 'Tribulation, after this this Big change you need to understand this, his everything grow, upgrade or evolve … of course he endure it and absorb and refine … his weapon upgrade, his adaption telent because of adaption telent everything, his vains more stronger and body more, bloodline more, natural telents also and others All things'; see Sara/AUTHOR_WORDS.md; W-118 (2026-12-04): 'His foundation also become stronger and others things, phenomena is big that' even swords came from there place to him, and others things, also he also upgrade his own self created teacniques and his dragon bloodline abilities'",
    "witness": "W-06",
    "note": "Applies to all nine tribulations (O004). The form of each tribulation and the size of each gain are Sara's under OPEN-18 (O083 for the fourth)."
   },
@@ -1384,7 +1384,18 @@
    "owner": "foundation/TRIBULATIONS.md",
    "ruling": "Sara's design under OPEN-18 inside the author's law (O082, W-117) and his earlier rows (O004, O014, O024, O039, O040, O052, W-110); revisable",
    "witness": "W-01",
-   "note": "Built from the page's own facts: Chapter 03 (the Third Tribulation's wild Sword Qi at night), Chapter 06 (the lightning along Hengliu's spine; entrances opened under tribulations). Planned for Chapter 17 (the tribulation) and Chapter 18 (the results seen)."
+   "note": "Built from the page's own facts: Chapter 03 (the Third Tribulation's wild Sword Qi at night), Chapter 06 (the lightning along Hengliu's spine; entrances opened under tribulations). Planned for Chapter 17 (the tribulation) and Chapter 18 (the results seen). W-118 additions (foundation, phenomena, his own techniques, dragon abilities) are O084."
+  },
+  {
+   "id": "O084",
+   "claim": "The fourth Sword Tribulation's W-118 parts (TRIBULATIONS.md §4.2a, §4.4): at the third stroke every sword on Heavenly Sword Mountain rings; the thousands of Sword Management Terrace swords (canon: each must be subdued, Ch.203) rise and fly to the summit and circle him in rings; disciples' swords not held fast leave their sheaths and join them; the Limitless, Celestial Yuan and Celestial Yang Swords shake and hum but stay with their masters; nothing beneath the Terrace stirs (Ch.241); the range's Profound Energy is drawn to the summit; the swords stand around him while he refines and go back when he releases them. Foundation: each stroke refined into the ground of Spirit 1, no hollow place. Dragon abilities: all seven of O023 to minor mastery, each with its own gain. His own techniques: Myriad Swords Return to Origin to minor (six Sword Souls, separate targets, lines changed in flight, thunder in the merged strike); Entrance-Opening by Asking to minor; the paired circulation holds and returns more (still not without Qingyue, B-37); the joined Heaven's Might and Returning Current stroke done once, unnamed until repeatable. Inherited arts deepen.",
+   "authority": "WORKING",
+   "grade": "provisional",
+   "status": "ours",
+   "owner": "foundation/TRIBULATIONS.md",
+   "ruling": "Sara's design under OPEN-18 inside the author's W-117 and W-118 (O082); revisable",
+   "witness": "W-01",
+   "note": "The author fixed that the phenomena are big and swords come to him, and that his foundation, own techniques and dragon abilities upgrade (USER, O082); the forms and sizes here are Sara's."
   }
  ],
  "authority_policy": "Every authored row carries authority USER (author ruled it) or WORKING (author delegated it; revisable, never 'verified', never canon) or INFERENCE. Canon rows carry no authority. Checked by tools/label_gate.py."

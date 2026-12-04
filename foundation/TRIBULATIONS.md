@@ -1,6 +1,6 @@
 # TRIBULATIONS — Yuan's Sword Tribulations and what each one changes
 
-**Owns: what a Sword Tribulation of the Nine-Tribulation Sword Heart Body is, how it comes, how Yuan meets it, and everything it upgrades in him. Also the full design of the fourth Sword Tribulation.** The body itself is in `OC.md` and `NATURAL_TALENTS.md` §2.2. Hengliu's history is in `SWORD_PATH.md`, and the Talent's tiers are in `TALENT.md` §4. The rows are in `canon/facts.json` (O004, O052, O082, O083).
+**Owns: what a Sword Tribulation of the Nine-Tribulation Sword Heart Body is, how it comes, how Yuan meets it, and everything it upgrades in him. Also the full design of the fourth Sword Tribulation.** The body itself is in `OC.md` and `NATURAL_TALENTS.md` §2.2. Hengliu's history is in `SWORD_PATH.md`, and the Talent's tiers are in `TALENT.md` §4. The rows are in `canon/facts.json` (O004, O052, O082, O083, O084).
 
 <!-- SYNC: written W-117 (2026-12-04), at the end of Chapter 16 (True 10, the sheaths ringing). The fourth Sword Tribulation is planned for Chapter 17; its results are shown in Chapter 18. -->
 
@@ -10,12 +10,15 @@
 
 The author's words: "Tribulation, after this this Big change you need to understand this, his everything grow, upgrade or evolve … of course he endure it and absorb and refine … his weapon upgrade, his adaption telent because of adaption telent everything, his vains more stronger and body more, bloodline more, natural telents also and others All things."
 
+His next message (W-118): "His foundation also become stronger and others things, phenomena is big that' even swords came from there place to him, and others things, also he also upgrade his own self created teacniques and his dragon bloodline abilities."
+
 So every Sword Tribulation works like this:
 
 1. **He endures it.** He does not run from it, put it off or ask someone else to carry it (W-110: he never backs away).
 2. **He absorbs it.** He does not only survive the thunder and the Sword Qi. He takes them into himself.
 3. **He refines it.** What he takes in becomes his own power.
-4. **Afterwards, everything in him grows, upgrades or evolves.** This covers his weapon, the Adaptation Talent, his Profound Veins and entrances, his body, his bloodline, his natural talents and his sword, and also his soul, his resistances and his Profound Energy. Nothing is left as it was.
+4. **Afterwards, everything in him grows, upgrades or evolves.** This covers his weapon, the Adaptation Talent, his foundation, his Profound Veins and entrances, his body, his bloodline and every dragon bloodline ability, his natural talents, his sword, the techniques he created himself, and also his soul, his resistances and his Profound Energy. Nothing is left as it was (W-117, W-118).
+5. **The phenomena are big** (W-118). A tribulation is seen and felt far beyond him. Swords leave their places and come to him.
 
 A tribulation is the biggest single change in his growth at each realm. A chapter that shows one must show the change in every foundation, and the files must record it.
 
@@ -52,13 +55,24 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 1. **The step.** He breaks the bottleneck of the tenth level and steps into the first level of the Spirit Profound Realm. At once the Sword Qi of all fifty-four sheaths rises and turns on his meridians.
 2. **The cloud.** A dark tribulation cloud gathers over the summit and nowhere else. Lightning moves inside it in thin, straight lines.
 3. **Nine strokes of tribulation thunder.** Each stroke is heavier than the last, and the ninth is as heavy as the eight before it together. Each one comes down through Hengliu, raised in his hand, and into his body.
-4. **How he takes them:**
+4. **The swords come (W-118, §4.2a).** At the third stroke every sword on Heavenly Sword Mountain answers his fifty-four sheaths.
+5. **How he takes them:**
    - He does not block them. He takes each stroke in, and his father's Returning Current Profound Art carries it out to the sword and back through his arm, around and around.
    - His True Dragon blood burns the wildness out of it.
    - Each of the fifty-four sheaths takes its share.
    - After each stroke the Talent adapts, so the next stroke finds him readier. The second stroke is heavier than the first and still costs him less.
-5. **The ninth stroke.** He does not wait for it. He strikes up into it with a full stroke of the Heaven's Might Sword Art, and the moment the stroke ends, he brings the energy back with the Returning Current. For the first time the two arts share one arm, as the Master set him to learn over the winter.
-6. **Absorbing and refining.** The cloud breaks. He sits down on the scorched stone and refines what he has taken in, for a day and a night, while the Master keeps everyone back. Then he sleeps for three days. He runs a fever while his body is rebuilt, and wakes ravenous (TALENT §5.3).
+6. **The ninth stroke.** He does not wait for it. He strikes up into it with a full stroke of the Heaven's Might Sword Art, and the moment the stroke ends, he brings the energy back with the Returning Current. For the first time the two arts share one arm, as the Master set him to learn over the winter.
+7. **Absorbing and refining.** The cloud breaks. He sits down on the scorched stone and refines what he has taken in, for a day and a night, while the Master keeps everyone back. Then he sleeps for three days. He runs a fever while his body is rebuilt, and wakes ravenous (TALENT §5.3).
+
+### 4.2a The phenomena (USER that they are big and that swords come to him, W-118, O082; the form is WORKING, O084)
+
+- **The cloud and the sky.** The tribulation cloud covers the summit and darkens the six summits around it. Its lightning moves in straight lines, like drawn blades. Each stroke is heard across the range.
+- **The sword cry.** At the first stroke his fifty-four sheaths ring loud enough to be heard on the summit's edge. At the third stroke every sword on Heavenly Sword Mountain rings with them.
+- **The swords leave their places.** At the third stroke the thousands of swords of the Sword Management Terrace rise from their stone racks. In canon a disciple must subdue one of them to take it (Ch.203). Now they fly across the mountain to the summit on their own and circle him in rings, point outward, with the thunder falling through the middle. On the practice grounds and in the courtyards the disciples' swords pull out of their sheaths. Those not held fast fly to the summit and join the rings. The elders hold theirs with both hands.
+- **The three Sky Profound Swords.** The Limitless, Celestial Yuan and Celestial Yang Swords shake in their owners' hands and hum toward the summit. Ling Yuefeng, Ling Yun and Ling Jie hold them. None of them leaves its master; they are never his (TECHNIQUES).
+- **What stays still.** Nothing beneath the Sword Management Terrace stirs. That canon matter stays closed (Ch.241).
+- **The range's Profound Energy** is drawn toward the summit like water to a drain. The cultivation rooms on the six summits feel the pull.
+- **When it ends.** As the cloud breaks, the rings of swords stand still in the air around him while he refines. When he wakes from refining, he lets them go. Each one goes back to its rack or its owner. Some of the disciples' swords are slow to leave him.
 
 ### 4.3 What it costs
 
@@ -75,12 +89,16 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 |---|---|---|
 | **Realm** | True 10 | **Spirit 1**, established on the tribulation. His Profound Energy is far denser than an ordinary Spirit 1's, because a realm founded under nine strokes of thunder is not founded on ordinary ground |
 | **Adaptation Talent** | Tier 1 · Mortal Foundation, Perfected | **Tier 2 · Profound, Nascent** (TALENT §4.2). From now on: a day's wounds heal in hours; Profound Energy denser and purer; a higher realm's strength in an exchange is learned within a few exchanges; resistance spreads from single poisons to kinds of poison; a sword form seen once is copied within the hour; the first touch of the sword's profundity. Its own reach, speed, scale, precision and firmness all rise (TALENT §3.1–3.2) |
+| **Foundation** (the ground his cultivation stands on) | solid; every level settled in days (O081) | **much stronger.** Each of the nine strokes was refined into the ground of his Spirit 1. His Profound Energy has no loose or hollow place. The bottlenecks ahead stay as walls he breaks, never as cracks under him. What he builds from here stands on rock, so each later level holds more for the same name |
 | **Profound Veins and the fifty-four** | stronger than another's fifty-four (O047) | **stronger again.** Each sheath is tempered by thunder, larger and tougher. The meridians are widened and toughened, and the old scars that his Sword Qi cut in childhood are gone. They hold more, carry it faster and refill sooner |
 | **Profound Energy** | dense and steady | **denser and purer, with a thread of tribulation thunder in it.** His Sword Qi now numbs what it cuts, as Hengliu's thunder does |
 | **Body** | tempered by three tribulations and True Dragon blood | **tempered by nine strokes of tribulation thunder.** His flesh, bones and skin are denser, so his raw strength and toughness rise sharply. He heals at Tier 2 speed. He now resists thunder |
-| **Bloodline** | complete and pure; seven manifestations at initial mastery (O023) | **stronger.** The thunder rouses and refines the True Dragon blood: more dragon strength and heat. All seven manifestations go from initial to minor mastery. His dragon presence is heavier and finer to aim. Fire deepens into the first Scarlet Flame fire of Tier 2. The Virgin Seed is untouched (O022) |
+| **Bloodline** | complete and pure; seven manifestations at initial mastery (O023) | **stronger.** The thunder rouses and refines the True Dragon blood: more dragon strength and heat. His dragon presence is heavier and finer to aim. Fire deepens into the first Scarlet Flame fire of Tier 2. The Virgin Seed is untouched (O022) |
+| **Dragon bloodline abilities** (W-118; O023's seven) | all seven at initial mastery | **every one upgraded to minor mastery:** *Dragon Claw*: the claw strength is denser and cuts what it held before; *Dragon Flame Breath*: longer, hotter and narrower at will; *Five Dragon-Shaped Flames*: all five held at once and steered separately; *Dragon Flame Eruption*: a wider burst that he can now aim to one side; *Dragon Roar*: heavier pressure that carries further, still never mind control; *Dragon-Scale Defence*: the tempered body hardens further and now turns thunder as well as heat; *Scarlet Flame Sword*: dragon flame on Hengliu with a thread of thunder in it |
 | **Sword** | strong Sword Intent; Sword Mind stable and developing; three Sword Souls (O024) | **Sword Intent carries thunder.** His Sword Mind is steadier and a step nearer complete. **Six Sword Souls**, because the tempered sheaths can hold more. The Heaven's Might Sword Art and the Returning Current have shared one arm once (the winter's task done once, still to be mastered) |
-| **Natural talents** (NATURAL_TALENTS §2) | Tier 1 | each one rises with the Talent: **Metal**: the edge holds harder; **Space**: his sense of position reaches from a room to a whole arena; **weapon resonance**: Hengliu answers sooner; **Fire**: as the bloodline; **comprehension**: Tier 2 copying; **Innate Sword Heart**: firmer under pressure |
+| **His own techniques** (W-118; the ones he created) | Myriad Swords Return to Origin initial (three Sword Souls, simple lines); Entrance-Opening by Asking initial; the Adapted Yin-Yang Harmonizing Circulation grown once (O072) | **every one upgraded.** *Myriad Swords Return to Origin*: initial to minor; six Sword Souls; each takes its own target and can change its line in flight; the merged strike carries thunder. *Entrance-Opening by Asking*: initial to minor; the tempered sheaths make his sense of another's channels finer, so the needle finds the place sooner and with less strain. *The paired circulation*: his side of the circuit holds and returns more, so the next time he and Qingyue run it, it gives both of them more. It still does not run without her (B-37). *A new working of his own*: the ninth stroke was the first time he struck with the Heaven's Might Sword Art and brought the energy back with the Returning Current. It is not named and not yet a technique; it becomes one when he can repeat it (TECHNIQUES rule 1) |
+| **Inherited arts** | Returning Current minor; Five Returning Forms minor to great; Heaven's Might first layer | the Returning Current has carried thunder round nine times and is deeper for it; the Five Returning Forms are faster and heavier in the tempered body; the Heaven's Might first layer is firmer, and the second layer is closer |
+| **Natural talents** (NATURAL_TALENTS §2) | Tier 1 | each one rises with the Talent: **Metal**: the edge holds harder; **Space**: his sense of position reaches from a room to a whole arena; **weapon resonance**: Hengliu answers sooner, and every sword on the mountain answered him (§4.2a); **Fire**: as the bloodline; **comprehension**: Tier 2 copying; **Innate Sword Heart**: firmer under pressure |
 | **Created natural talents** | paired circulation; treating Profound Veins (stage 1) | new: **thunder**, made by the Talent from four tribulations' thunder taken in and refined (stage 2 · Skill). The others keep growing with use |
 | **Hengliu** | high-grade Spirit Profound Artifact; a fine line near the spine; no consciousness (O014) | **upgraded.** The thunder fuses the line near the spine and reforges the inner pattern, and the grade rises to a **low-grade Earth Profound Artifact**. Qiu Shouyi confirms it in Chapter 18. In canon an Earth Profound Artifact is rare in Blue Wind, a branch sect's greatest treasure (Ch.109, 117). Thunder now shows along the dark spine line when Yuan wills it. It **begins to stir** (Tier 2, TALENT §4.3): it hums with his Intent before he draws it. It is still not a mind (O014) |
 | **Soul** | steady | **steadier**; the Talent's firmness rises |
@@ -100,7 +118,7 @@ Each one: he endures it, absorbs it and refines it, and afterwards everything in
 
 ## 6 · What the world sees (butterflies to carry when it is written)
 
-- **The Villa:** a tribulation cloud over its own summit, around the Master's disciple. No one in Blue Wind has heard of a Sword Tribulation. The elders work out again what the Master has taken in. The Master keeps the matter inside the Villa.
+- **The Villa:** a tribulation cloud over its own summit, around the Master's disciple. The swords of the Sword Management Terrace and the disciples' own swords left their places and flew to him, so every disciple on the mountain felt it in his own hand. This cannot be kept from anyone inside the Villa. No one in Blue Wind has heard of a Sword Tribulation. The elders work out again what the Master has taken in. The Master keeps the matter inside the Villa.
 - **The Villa Mistress:** another thing about her husband's disciple that she cannot place (B-40).
 - **Ling Jie and Ling Yun:** see what is ahead of them.
 - **Outside:** a cloud over Heavenly Sword Mountain can be seen from a long way off. Who hears of it, and what they make of it, is decided when it is written.
