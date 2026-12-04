@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 14 (drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,24 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 16 moved (draft, 2026-12-04)
+
+- **Jiang Yuan – Xia Qingyue:** her first letter, through her father: the Palace Master examined her; Spirit 1; "I sleep alone now, and I do not like it"; "Don't fall behind me"; he laughs aloud, answers that by her next letter he will not be at the fifth level, and sends the old letter from his drawer with the new one (B-45).
+- **Jiang Yuan – Xiao Lie, Lingxi:** a letter in Lingxi's hand; no word from Che; "if Che writes to you before he writes to me, I will never forgive either of you"; he promises to send word the moment he hears.
+- **Jiang Yuan – Yun Che (apart):** Yuan reads his brother's silence: he cannot send a letter, or he is doing something he does not want Lingxi to know about yet.
+- **Jiang Yuan – Ling Jie:** most mornings; once Ling Jie takes two of three; "because Senior Brother beats me" (B-40).
+- **Jiang Yuan – Ling Yuefeng:** "The first layer is yours"; the winter's task; "Ling Jie's stroke couldn't come back. Mine will, Master."
+- **Jiang Yuan – Gu Yunting:** leave for the beast areas; counts the Sword Soul to the end: "Go and tell him yourself."
+- **Jiang Yuan – the Villa's elders:** "He turns his wrist the way Yancheng did" (B-43).
+- **Yun Che – Jasmine:** he takes the bead against her warning; she stands between him and the dragon, knocks him aside, kills it and collapses; "If you die, this princess dies too"; her body turns transparent under his hand.
+
+## What Chapter 15 moved (draft, 2026-12-04)
+
+- **Jiang Yuan – Ling Jie:** the second match on day 18: Ling Jie takes the first exchange and Yuan laughs; Yuan takes the next two; "I took one exchange from you! Next time I'll take two" / "Then come tomorrow."
+- **Jiang Yuan – Ling Yun:** "Father will want to hear what you just did with his art."
+- **Jiang Yuan – Gu Yunting:** the art is strong because its energy does not come back, and that is also where it is weak.
+- **Yun Che – Jasmine:** "I already have Jasmine as my little master"; "How petty"; she tells him the Flame Dragon is a true dragon, and he does not listen when she warns him off its cave.
 
 ## What Chapter 14 moved (draft, 2026-12-03)
 

@@ -75,7 +75,7 @@ For a moment Xuanyuan Yufeng did not move. The elders in the hall were silent, a
 
 Ling Yuefeng opened a thick book bound in blue silk that lay on the altar, took up a brush and wrote in it. Yuan saw the column of names above the new one; the last two were Ling Yun's and Ling Jie's. The Master wrote *Jiang Yuan*, and beside it, smaller, *son of Jiang Yancheng*.
 
-"In this Villa a disciple of my line keeps three rules," he said, and put the brush down. "You do not draw your sword on the weak to shame them. You do not draw it on a fellow disciple, except in the arena and before witnesses. And you do not lie to your master."
+"In this Villa a disciple of my line keeps three rules," he said, and put the brush down. "You do not draw your sword on the weak to shame them. You do not draw it on a fellow disciple, except in a match that an elder judges, before witnesses. And you do not lie to your master."
 
 "I will keep all three, Master." Yuan raised his head. "I will never lie to you. But there may be things I cannot tell you."
 

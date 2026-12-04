@@ -258,6 +258,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — ninety-second pass: two chapters where I planned one
+
+- **W-114:** "Continue." I wrote the second match, the four months and the Flame Dragon. The first draft came out at 10,000 words, twice the norm, so I split it where canon Ch.50 ends. Chapter 15 ends on Che choosing the cave, and Chapter 16 holds Yuan's winter and the dragon's death.
+- **What I got wrong first:** runs of words copied from canon narration; a rule in Chapter 14 that the next morning's match broke; Qingyue called "Qing Lian" in the narration; stale O079 cites after the split; Yulong, whose tendons were cut, walking in a lane; and STORY.md still putting Hengliu on Yuan's back. I found and fixed all of them before the gates ran clean.
+- **What I nearly got wrong:** my working note said the 2026-12-01 date was false and told me to rewrite the records. It is the same wrong note as in W-113. The date given with the author's messages is 2026-12-01 (Asia/Calcutta), and `date` reads 2026-12-04 UTC. The records stay as they are.
+- **What I learned:** a chapter that covers five canon chapters and a second thread needs its length counted at the plan, not after the draft.
+
 ### 2026-12-03 — ninety-first pass: reading every line, not searching
 
 - **W-113 ("Continue more seriously"):** Chapters 03–13 were read line by line, and Chapters 01–02 too. Searching in W-112 had missed whole kinds of mistake that no search term names:

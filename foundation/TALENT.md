@@ -4,7 +4,7 @@
 
 Holder: Jiang Yuan · Checkpoint: the end of day 3, age sixteen (Chapter 07)
 
-**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 5
+**Current tier:** Tier 1 · Mortal Foundation (Elementary–True) · late Mature · True Profound 6
 
 Basis: the author's rulings (facts.json O003–O005, O009, O013, O017, O019, O022, O024); the novel's realm ladder (C006); the author's Adaptation Talent framework (Drive, SOURCE_ARCHIVE row 16), adapted to this world. Rows marked *design* are Sara's and can be revised.
 
@@ -231,11 +231,11 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 ## 9 · Ledger
 
-### 9.1 Now (dawn of day 5, end of Chapter 10)
+### 9.1 Now (about day 138, the first snow, end of Chapter 16)
 
 | | State |
 |---|---|
-| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 5 since the first light of day 5, Chapter 10; unmoved by a Spirit 1 aura on day 2; True 6 later, under the Villa, O017, O055) |
+| Tier | **Tier 1 · Mortal Foundation, late Mature** (True Profound 6 since the first snow, about day 138, alone at the Villa, Chapter 16, O055, O080; True 5 since the first light of day 5, Chapter 10; unmoved by a Spirit 1 aura on day 2) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
 | Scale | High for his age; three Sword Tribulations passed |
@@ -247,7 +247,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | | |
 |---|---|
 | Permanent | the body of sixteen years; clean healing; 54 stable entrances; three tribulations; Returning Current art and forms; seven dragon manifestations (initial); Hengliu (use, repair) |
-| Developing | Sword Mind; Myriad Swords Return to Origin (three Sword Souls); Sword Intent |
+| Developing | Sword Mind; Myriad Swords Return to Origin (three Sword Souls; one held behind him through the whole Five Returning Forms without looking, Chapter 16); Sword Intent; the Heaven's Might Sword Art (first layer, day 29) and the winter's task of joining it to the Returning Current |
 | Resistances | fire (broad); his own Sword Qi (since childhood); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
 
 ### 9.3 Growth log
@@ -258,6 +258,8 @@ It is revealed only through results that pile up over many chapters. Each discov
 | wedding night, before dawn | 04 | True Profound 3 → 4 (no tier change) | the first paired circulation with Qingyue: her measured Frozen Cloud current met, refined and returned as Scarlet Flame (Twin Circulation, O017); the door he had held shut since dawn | a whole night sitting; a ravenous hunger at dawn; some days to settle the level | Chapter 04, "Frost Under the Window": the fifty-four sheaths ring; "Fourth level" |
 | nights 2–3 | 06–07 | no realm change; the Scarlet Flame thread takes on her cold and runs beside her current "without asking the way"; needles set at depth without searching (created talent begun: vein treatment, NATURAL_TALENTS §3.3) | opening her entrances (O019, O061) | sweat, a tired spirit, the dragon blood straining after the thread; his own fourth level left unsettled | Chapter 06 "The Thirty-Three"; Chapter 07 "Like His Name" |
 | night 4, first light of day 5 | 10 | True Profound 4 → 5 (no tier change) | after the fifty-fourth entrance and the purification of the twenty-one, Qingyue ran her new current through him on the paired cycle; it swept every channel and met the dragon blood without fighting it (O055, D09, O068) | a whole night holding the thread and his blood's heat down; Chu Yueli has now seen the method | Chapter 10 S5 |
+| day 18 | 15 | no realm change; one day of failing to stop his own energy from turning back teaches him where the Heaven's Might Sword Art is weak, and he turns a full stroke of it from the second level of the Spirit Profound Realm a finger's width; his arm adapts to Ling Jie's speed within three strokes | the first lesson's failures (O078) met in a match (O079) | loses the first exchange to a tired arm; both palms split at the thumbs | Chapter 15 S1 |
+| day 29 to the first snow (about day 138) | 16 | the first layer of the Heaven's Might Sword Art in twelve days, where most core disciples need a month; the whole Five Returning Forms with a Sword Soul behind him, held without looking, a few days short of three months; True Profound 5 → 6 at the first snow (no tier change) | the Master's lessons, the Villa's monthly issue, one small Heaven Returning Pellet after more than twenty days at the bottleneck (O080) | four months alone for one level, where four days of paired circulation gave two (B-37) | Chapter 16 S1 |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

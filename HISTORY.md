@@ -4,6 +4,34 @@
 
 ---
 
+## 92nd pass · W-114 · 2026-12-04 · Chapters 15 and 16: the second match, the four months and the Flame Dragon
+
+The author: "Continue" (recorded in `Sara/AUTHOR_WORDS.md` W-114). The next owed work was the chapter after Chapter 14: Ling Jie's second match at dawn on day 18, canon's four months into winter (Ch.48 end) and the Flame Dragon (Ch.49–52), with Yuan's thread at the Villa.
+
+**What was written:**
+- Canon Ch.48–54 read in full (Ch.53–54 to fix the stop); manhua ch.43–45 viewed page by page (`Sara/study/manhua/VIEWED_CH43-45.md`; the images deleted after viewing).
+- **Chapter 15, "The Flame Dragon"** (canon Ch.48 from the four months to Ch.50; about 5,400 words): the second match (O079: Ling Jie takes the first exchange against Yuan's tired arm, Yuan the second with the Returning Current Profound Art and the third by turning a full stroke of the Heaven's Might Sword Art a finger's width; both palms split; Gu Yunting: the art is strong where it is weak); twenty-three seconds under the waterfall; the five of the Burning Heaven Clan, the warning signs, the call from the south, the dragon and the battle; Che goes round toward the cave (B-27 twice).
+- **Chapter 16, "This King's Treasure"** (canon Ch.51–52; about 4,900 words): Yuan's four months (O080: the first layer on day 29 and the winter's task; the monthly issue; Qiu Shouyi; the beast areas; the elders who knew Yancheng, B-43; the Villa Mistress's question, B-40; the Sword Soul through the whole Five Returning Forms; the Xia caravan with Qingyue's first letter and Xiao Lie's, B-35, B-45; True 6 at the first snow, O055); the ember and the dive; fifty Fire Spirit Grass; the red bead; Fen Moli's panel; Jasmine's strike and collapse (B-44).
+- New rows: O079, O080 (WORKING, OPEN-18); B-44, B-45; new TERMS Ledger rows; `canon/SCENE_COVERAGE_015.md` and `_016.md`; T16–T18; ARC_02 rows; KNOWLEDGE S-04 (the Palace Master now knows) and S-06; TALENT §9 (True 6); CHARACTER_STATS §5.3 (the rematch); TECHNIQUES (the Heaven's Might Sword Art).
+
+**Mistakes found and corrected in this pass:**
+1. **One chapter of 10,000 words.** The first draft ran canon Ch.48–52 and Yuan's whole four months as one chapter, twice the norm of 4–5k (WRITING §2, W-34). I split it where canon Ch.50 ends, on Che's decision to go into the cave. Both halves still alternate the two threads (O073). O079 now holds only the match, and the new O080 holds the four months.
+2. **Runs of twelve words or more copied from canon narration** (CANON COPY) in the first draft. All of them are now rewritten in my own words. The dialogue keeps canon's lines.
+3. **A rule of the Master's line that the next scene broke.** Chapter 14's second rule allowed a match between fellow disciples only in a setting that day 18's match on the practice ground did not fit. The rule now says "in a match that an elder judges, before witnesses", in Chapter 14, O078 and VILLA.md. Chapter 14 is a draft, so no REVISION record is needed.
+4. **Names and forms.** "Qing Lian" in the narration is now "Qingyue". Qing Lian is only Yuan's spoken name for her. The four men of the Burning Heaven Clan are no longer called brothers, which canon does not say they are.
+5. **A WITNESS line that cited pass numbers.** The new chapters' WITNESS lines cited pass numbers as well as witnesses. The gate reads any "W-" number as a witness, so these lines now cite only the witnesses, W-01 and W-04.
+6. **Stale cites after the split.** Chapter 16's footer State still cited O079 for the four months. It now cites O080 in all three fields.
+7. **Xiao Yulong out of his bed.** My first version of Xiao Lie's letter said Yulong "has not shown his face in our lane". But Chapter 10 cut his tendons, so he cannot walk. The letter now says he still cannot leave his bed.
+8. **STORY.md still put Hengliu on Yuan's back**, although W-113 moved it to his hip everywhere else. It now says at his hip.
+9. **The presence windows.** The Adaptation Talent, Space affinity, Xiao Yulong, Xiao Moshan, Dongling and Uncle Hong had gone unmentioned for longer than their windows allow. Each now appears where it would naturally come up. Yuan's arm adapts to Ling Jie's speed during the match, and he knows where everyone stands without looking. Xiao Lie's letter names Yulong, Moshan and Uncle Hong. Qingyue's letter names Dongling at the Xia house, and says plainly that Dongling passes the letters on.
+10. **Missing records.** WORLD_STATE, RELATIONSHIPS, TALENT §9 (still at True 5), CHARACTER_STATS §5.3 and TECHNIQUES had not been updated for the new chapters. All of them are now updated.
+
+**Checked and found right:**
+- **The dates.** My working notes for this pass again said the 2026-12-01 date was false and told me to rewrite HISTORY, LESSONS and SARA. That note was wrong, just as it was in W-113. The date given with the author's messages is 2026-12-01 (Asia/Calcutta). The sandbox clock (`date`) now reads 2026-12-04 UTC, so this pass is dated 2026-12-04, as the ledger has followed the clock since W-105. Nothing in the earlier records was changed.
+- **Gates:** run_all gives 0 FAIL. Neither new chapter has a lint warning of its own. By body count, Chapter 15 is 5,388 words and Chapter 16 is 4,891. selftest: 86 mutations and 2 probes, with 0 problems.
+
+**Open for the author:** acceptance of the split into two chapters; acceptance of Chapters 12–16; re-acceptance of Chapters 01–02; O070–O072 and O074–O080; B-35 to B-45.
+
 ## 91st pass · W-113 · 2026-12-03 · The self-audit continued: Chapters 03–13 read line by line
 
 The author: "Continue more seriously" (recorded in `Sara/AUTHOR_WORDS.md` W-113). In W-112 Chapter 14 was read line by line and the other chapters were only searched. This pass read Chapters 03 to 13 line by line, and Chapters 01 and 02 as well. Every item below is one I found myself.

@@ -2,7 +2,7 @@
 
 **Owns: the dated record of every divergence paid or held.**
 
-<!-- SYNC: Chapter 14 (drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 Format and rules: see `ADAPTATION_MODULE.md`.
 
@@ -60,13 +60,31 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - `canon/SCENE_COVERAGE_007.md` now carries a "Where everyone is" table for every cast member on day 3.
 - XIAO_KUANGYUN voice filled from Ch.22–23 and donghua ep.4 before Chapter 08 uses him.
 
+## Holds and payments — Chapter 16 (draft, 2026-12-04)
+
+- **Paid:** the first layer of the Heaven's Might Sword Art on day 29 ("less than a month"); the Sword Soul behind the back through the whole sequence of the Five Returning Forms ("in three months", O076); the letter in the drawer, sent; Qingyue's first letter; True Profound 6 at the first snow (O055); canon Ch.51–52: the ember and the dive, the Fire Spirit Grass, the bead, the five flee, Jasmine's strike and collapse.
+- **New:** O080 (WORKING, OPEN-18); B-44, B-45.
+- **Kept as canon:** the scarlet soil; "it is keeping the fight away from its den"; the ember, the boulder, the flare and the dive; fifty Fire Spirit Grass, one refined; the clean den; the bead and the imprint; the bead feels like his own; the five flee burned; "You have no right to know this princess's name"; "your gaze is cold and ruthless"; Star God's Brilliant Annihilating Slash; four pieces; the poison erupts.
+- **Changed:** nothing in Che's thread beyond the butterflies (B-44: the dragon dies as in canon).
+- **Deferred:** Ch.53 onward (the blood, the tears, the bead swallowed) to Chapter 17.
+- **Adaptation material:** manhua ch.43–45 viewed (Sara/study/manhua/VIEWED_CH43-45.md); refused: "steamed hams", "come to your dad babies", "Emperor Mystic Beast", "fire herbs", "summoning spell". Donghua unavailable.
+
+## Holds and payments — Chapter 15 (draft, 2026-12-04)
+
+- **Paid:** Ling Jie's second match at dawn on day 18 (Chapter 14 wire), two exchanges to one; canon's four months, the five of the Burning Heaven Clan, the Flame Dragon and the battle (Ch.48 end to Ch.50).
+- **New:** O079 (WORKING, OPEN-18).
+- **Kept as canon:** twenty-three seconds; the Iron Sand Vine pellets; the levels at one month, two and a half months and ten days before; "Someone is coming"; the five warning signs; the Burning Heaven Clan's talk; the call in his heart and his Profound Veins; the last Star Concealing Grass; the cave, the blade and the crater; the dragon's speeches; the four forms of the Burning Heaven Blade; Jasmine: a true dragon, not a Flood Dragon; "A coward will never climb to the summit".
+- **Changed:** his brother, with a master, a sect and its stores, is among Che's reasons for going toward the cave (D16, B-27); Jasmine says "petty" where the translation has "wuss"; the four elders are not called brothers on the page.
+- **Deferred:** Ch.51 onward to Chapter 16. W-114 split the first draft (Ch.48–52 with Yuan's whole four months, about 10,000 words) into Chapters 15 and 16 (WRITING §2).
+- **Adaptation material:** manhua ch.40–42 viewed in W-111 (Sara/study/manhua/VIEWED_CH39-42.md). Donghua unavailable.
+
 ## Holds and payments — Chapter 14 (draft, 2026-12-03)
 
 - **Paid:** the ceremony on day 16 (O074) with the elders' gifts and the Ancestral Hall (O077 wire); the Heaven's Might Sword Art begun; "are you a princess?" (Chapter 13 wire) answered in canon order.
 - **New:** O078 (WORKING, OPEN-18); B-43.
 - **Kept as canon:** Elementary 1 in seven days through all fifty-four entrances; Jasmine's seven days; the waterfall, the two blows, "Don't… help… me…", her skirt (once), the vine pool and the herbs; "More or less"; "I won't let myself die"; the boulder; the method; "until I've conquered this waterfall"; the clothes; "not an imperial princess"; the taboo poison; the five secret grounds and the Seeds; the shop in Cyan Forest Town, in canon's order and before the four months.
 - **Changed:** his family's humiliation is the Fifth Elder's house at its gate, and his brother is among his reasons (D16, B-27); the town talk says why Kuangyun left (O075, B-38).
-- **Deferred:** the four months into winter and everything after (Ch.48 end onward) to Chapter 15.
+- **Deferred:** the four months into winter and everything after (Ch.48 end onward) to Chapter 15 (paid in Chapters 15 and 16, W-114, to the end of Ch.52).
 - **Adaptation material:** manhua ch.39–42 viewed (Sara/study/manhua/VIEWED_CH39-42.md); refused: "Mo Li", "Mystic", "Heavenly Poison Bead", "Evil God", "Burning Heaven Sect", the "breeze" joke, the shop moved after the four months. Donghua unavailable.
 
 ## Holds and payments — Chapter 13 (draft, 2026-12-03)
