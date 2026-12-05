@@ -10,7 +10,7 @@
 
 `CANON BASE: Ch.59 · Ch.60`
 
-**Why the span stops at the end of Ch.60.** Ch.59 finishes the Guild and brings him to the Palace gate; Ch.60 is Yuanba, the gate and the tablet, Jasmine's reading of Yuanba's veins, and Sikong Han's "seven years", where canon's chapter ends. Ch.61 (the Elders' Hall: the name Yun, Kuangyun's passage and Xiao Lie's sentence as Sikong Han heard them, the sixteen entrances, Class One, the banquet) is a scene of its own and opens Chapter 22. With the Villa thread the chapter is about 7,700 words in two parts (W-134).
+**Why the span stops at the end of Ch.60.** Ch.59 finishes the Guild and brings him to the Palace gate; Ch.60 is Yuanba, the gate and the tablet, Jasmine's reading of Yuanba's veins, and Sikong Han's "seven years", where canon's chapter ends. Ch.61 (the Elder's Hall: the name Yun, Kuangyun's passage and Xiao Lie's sentence as Sikong Han heard them, the sixteen entrances, Class One, the banquet) is a scene of its own and opens Chapter 22. With the Villa thread the chapter is about 7,700 words in two parts (W-134).
 
 **Day count (TIMELINE T20).** Che: New Moon City about day 205 (Chapter 20), the Guild and the Palace the same day. Yuan: day 179 to the end of the month (about day 205). The threads meet on about the same day at the chapter's end.
 
@@ -42,12 +42,12 @@
 | 540. Today the new Palace Chief takes office; the evening banquet; the sects; "let's go anyway" | retained | Ch.60 | read | S3 |
 | 541. The gate disciple, Senior Brother Zhan: one guest on an ordinary day, not today; the tablet; "Elder Sikong's Seven Profound Tablet? Why didn't you show it sooner" | altered | Ch.60 | read | S3. Yuanba presents him as "my friend from home, Brother Che" (D04, O087) |
 | 542. Yuanba: only an elder's seven closest hold one; free entry; Che: given to Grandfather; no small kindness | retained | Ch.60 | read | S3 |
-| 543. The walk to the Elders' Hall; Yuanba tells of the Palace and his half year | retained | Ch.60 | read | S3; AU additions on the walk (O087): the Palace talks of the Villa Master's personal disciple and Yuanba was not believed; Yuan's letter ten days ago; Che asks his brother's realm; "So he is already that far" (B-47); Che asks that only "alive, well and in New Moon City" go home (B-47); Kuangyun came through half a year ago without two guards, the Xiao Sect's branch gave him a banquet, the elder spoke to no one (B-38; canon Ch.61 has Kuangyun pass through New Moon City) |
+| 543. The walk to the Elder's Hall; Yuanba tells of the Palace and his half year | retained | Ch.60 | read | S3; AU additions on the walk (O087): the Palace talks of the Villa Master's personal disciple and Yuanba was not believed; Yuan's letter ten days ago; Che asks his brother's realm; "So he is already that far" (B-47); Che asks that only "alive, well and in New Moon City" go home (B-47); Kuangyun came through half a year ago without two guards, the Xiao Sect's branch gave him a banquet, the elder spoke to no one (B-38; canon Ch.61 has Kuangyun pass through New Moon City) |
 | 544. Jasmine: "your friend? how old?" "fifteen and a half"; the Tyrannical Emperor's Divine Veins; more than twice as wide, a different structure; "Even in the God…"; where she was born he would rule a region; here crippled veins; why he is so big; ten times the effort past the Nascent Profound Realm; never the True Profound Realm | retained | Ch.60 | read | S3; agrees with Chu Yueli's examination (Chapter 11: nine entrances, veins twice as thick); "Even in the… hmph" keeps her break without naming a later realm |
-| 545. The Elders' Hall; the door opens; a dark robe, about forty, younger than Che imagined; "Yuanba, do you need me?" | retained | Ch.60 | read | S3 |
+| 545. The Elder's Hall; the door opens; a dark robe, about forty, younger than Che imagined; "Yuanba, do you need me?" | retained | Ch.60 | read | S3 |
 | 546. "Yun Che, from Floating Cloud City in the east… Xiao Lie?"; both shoulders gripped; "Where is he? Has he come to New Moon City?"; "Grandfather is still in Floating Cloud City"; the tablet | retained | Ch.60 | read | S3 |
 | 547. "It has already been seven years"; he meant to go and never did; to repay a little of the kindness | retained | Ch.60 | read | S3 end |
-| 548. Ch.61: the Elders' Hall; "why Yun?"; Kuangyun's passage and Xiao Lie's sentence as Sikong Han heard them; the son saved seven years ago; the Nascent Profound Realm at sixteen; sixteen entrances shown, thirty-eight hidden; Class One without a test; the silver badge and the key; the banquet; Yuanba to come; "you've been pretending"; Jasmine: "how long will you stay?" | deferred | Ch.61 | read | Chapter 22. Read in full this pass. Re-derive there: in this world Xiao Lie was not sentenced to the rear mountains (D13, D16), and Sikong Han may have heard of the Villa Master's disciple from Floating Cloud City (B-43) |
+| 548. Ch.61: the Elder's Hall; "why Yun?"; Kuangyun's passage and Xiao Lie's sentence as Sikong Han heard them; the son saved seven years ago; the Nascent Profound Realm at sixteen; sixteen entrances shown, thirty-eight hidden; Class One without a test; the silver badge and the key; the banquet; Yuanba to come; "you've been pretending"; Jasmine: "how long will you stay?" | deferred | Ch.61 | read | Chapter 22. Read in full this pass. Re-derive there: in this world Xiao Lie was not sentenced to the rear mountains (D13, D16), and Sikong Han may have heard of the Villa Master's disciple from Floating Cloud City (B-43) |
 | 549. — | — | — | — | **Not canon (ours, O087; W-44, W-45, W-110, W-115/116, W-122, W-136):** S2, Ling Jie's breakfast past the bet; the closed inner ground of the southern valleys; Gu Yunting's leave and Sound Transmission Talisman (canon Ch.200–202: the Villa sends word by talisman); the pack of twelve grown Ironback Blue Wolves (canon Ch.171: Spirit Profound when grown, packs) in a cleft three metres wide; the second layer eleven times, eight brought back; the dragon powers where the Master's ban does not reach; the steward's register and the store's table; Gu Yunting's count (STORY_AUDIT M7). S4, the second monthly night in the chamber; the hundred strokes; Spirit 3 on day 194; seventy-one on open ground; Elegant Upheaval laid evenly, a few dozen silhouettes; Qingyue's third letter (Spirit 3; the Palace Master's question, B-35; the witch, B-40) |
 
 ## Where everyone is (L51, L54)
@@ -68,13 +68,13 @@
 | Xia Qingyue | the Frozen Cloud Immortal Palace; her third letter | her letter (S4) |
 | Chu Yueli, the Palace Master | the Frozen Cloud Immortal Palace | in the letter (S4) |
 | Xiao Lie, Xiao Lingxi, Uncle Hong | the Fifth Elder's courtyard; their letter | their letter (S4) |
-| Yun Che | the Black Moon Merchant Guild; an alley; the streets; the Palace gate; the Elders' Hall | S1, S3 |
+| Yun Che | the Black Moon Merchant Guild; an alley; the streets; the Palace gate; the Elder's Hall | S1, S3 |
 | Jasmine | in the Sky Poison Pearl, speaking | S1, S3 |
 | Pu He, the clerk | the Guild | S1 |
 | A passer-by | the streets; the way to the Palace and what the Palace is | S1 |
-| Xia Yuanba | the Palace steps; the gate; the walk; the Elders' Hall | S3 |
+| Xia Yuanba | the Palace steps; the gate; the walk; the Elder's Hall | S3 |
 | Senior Brother Zhan | the Palace gate | S3 |
-| Sikong Han | the Elders' Hall | S3 |
+| Sikong Han | the Elder's Hall | S3 |
 | Xiao Kuangyun, Xiao Moshan | the Xiao Sect; passed through New Moon City half a year ago (Yuanba's gossip; canon Ch.61) | named (S3) |
 | Xia Hongyi | Floating Cloud City; his caravan carries the letters | named (S3, "Father's caravan") |
 

@@ -95,10 +95,10 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 | Day | What he receives | From / by what rule |
 |---|---|---|
 | 6 | token, spatial ring, the courtyard over a gathering point, cultivation room, weekly stipend (10 medium Profound Recovering, 3 Bone Quenching, 3 Profound Quenching, 2 small Heaven Returning; no coins in the issue, as canon's Ch.135 issue has none) and, once, 100 Purple Profound Coins from the Master (W-141 fix: Chapter 12 had read as if the hundred came every week) | the Master; the personal disciple's rule (exists; make the envy at the store and the effect seen) |
-| 16 | the ceremony gifts: Han Song's high-grade Bone Quenching Pellets; a Spirit Profound Beast Core; the profound silk inner vest (Ling Wugou); his father's token (Gu Yunting) | elders (exists; Han Song's bottle named and used) |
+| 16 | the ceremony gifts: Han Song's high-grade Bone Quenching Pellets; the Profound Core of a Spirit Profound beast; the profound silk inner vest (Ling Wugou); his father's token (Gu Yunting) | elders (exists; Han Song's bottle named and used) |
 | 29 | first layer of the Heaven's Might Sword Art | the Master (exists) |
 | about 60 | **the Villa's sword manual pavilion opened to him**: one footwork art of the Villa, chosen by him and approved by the Master | the Master's reward for the first layer in twelve days (new; WORKING) |
-| hunts | Beast Cores exchanged at the pellet store for pellets by the store's table (a True 10 core = so many Profound Quenching Pellets) | the store's rule (exists in passing; make it a scene) |
+| hunts | Profound Cores exchanged at the pellet store for pellets by the store's table (a True 10 core = so many Profound Quenching Pellets) | the store's rule (exists in passing; make it a scene) |
 | 138 | for the gate of the Spirit Profound Realm: a **medium-grade Heaven Returning Pellet** and ten high-grade Profound Recovering Pellets | the Master (exists in Ch18; move the giving onto the page before the tribulation, Ch17) |
 | 143 | the second layer's route | the Master (exists, Ch19) |
 | 148 | the place among the first three of the inner court: a **Spirit Profound stipend** (the weekly issue raised) and one session a month in the Villa's best cultivation chamber on the main peak | the inner court's rule (new; WORKING; rules stated) |

@@ -127,7 +127,7 @@ All the way back to the waterfall, Jasmine, still in her old white dress, refuse
 - Heaven's Might Sword Art: begun on day 17 (O078); the route understood on the first pass; the energy turns back by habit one stroke in three by evening; the first layer when it stops turning back by itself ("most of the core disciples need a month")
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held)
 - Hengliu: at his hip in its plain scabbard (O052; OC Dress); Qiu Shouyi has looked at the fine line on the blade on day 16 ("It holds"); to the forging hall at the end of every month
-- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with this week's pellets and a hundred Purple Profound Coins; the elders' gifts (an inner vest of profound silk from Ling Wugou; jade bottles of pellets; a Spirit Profound Beast Core; sword oil; a book of notes on footwork); Ling Yun's jade tablet; the Villa's robes, oils and whetstones; his name in the register of the Master's line
+- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with this week's pellets and a hundred Purple Profound Coins; the elders' gifts (an inner vest of profound silk from Ling Wugou; jade bottles of pellets; the Profound Core of a Spirit Profound beast; sword oil; a book of notes on footwork); Ling Yun's jade tablet; the Villa's robes, oils and whetstones; his name in the register of the Master's line
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; "I will never lie to you. But there may be things I cannot tell you"
 - Ling Jie: a second match at dawn on day 18 (the day after tomorrow, from day 16)
 - Virgin Seed: intact (O022)
@@ -151,7 +151,7 @@ SPENT: the ceremony on day 16 with the Villa Mistress beside the Master · the A
 ### Growth
 - Realm: True Profound 5 (settled, held)
 - Powers used: Absolute Sword Comprehension (the route of the Heaven's Might Sword Art understood on the Master's first pass, why it turns at the shoulder); the Adaptation Talent (one stroke in three by evening against ten years of habit). Held back: his bloodline before the elders — a ceremony, nothing to answer
-- Received: Han Song's jade bottle of pellets; a Beast Core of a Spirit Profound beast; pellets, sword oil, a book of footwork notes; Ling Wugou's profound silk inner vest (turns a Spirit Profound blade); Qiu Shouyi's monthly look at Hengliu; his name in the register of the Master's line; the first lesson of the Heaven's Might Sword Art
+- Received: Han Song's jade bottle of pellets; the Profound Core of a Spirit Profound beast; pellets, sword oil, a book of footwork notes; Ling Wugou's profound silk inner vest (turns a Spirit Profound blade); Qiu Shouyi's monthly look at Hengliu; his name in the register of the Master's line; the first lesson of the Heaven's Might Sword Art
 - Reputation: named Jiang Yancheng's son before the whole Villa; Zhuang Kui withholds his gift; Shao Kuan's grudge begins at the square
 - Others: the Jewel of Icy Song seen; Che at the waterfall
 ### Panels

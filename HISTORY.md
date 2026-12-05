@@ -4,6 +4,26 @@
 
 ---
 
+## 118th pass · W-142 · 2026-12-04 · every topic researched against the novel
+
+The author (W-142, verbatim in AUTHOR_WORDS): "Sara i found your mistakes,i think you should research on every topic or things". The mistakes were not listed, so I went looking for them: every canon-sourced row of `foundation/TERMS.md` was matched by script against the English chapter it cites, each miss was read, the Chinese was fetched where the two differ (Ch.43, 49, 51, 56; Ch.602 read in English), and the chapters were checked by topic. The record is the new `foundation/FACT_AUDIT.md`.
+
+**Mistakes found and fixed (13; FACT_AUDIT §1).**
+- One core, two names: "Beast Core" in the Villa thread, "Profound Core" in the Che thread. Canon's word is 玄丹 in both Ch.43 and Ch.49. Now Profound Core everywhere; "Beast Core" is a Variant.
+- One pill, two names: Fire Spirit Pellet (Chapter 16) and Fire Spirit Pill (Chapter 20), both 火靈丹. Now Fire Spirit Pill.
+- "Four hundred jin" (Chapter 16): the English novel never uses jin. Now more than six hundred kilograms.
+- Ironback Blue Wolves had no canon size or eyes (Ch.171: more than three metres, red eyes). Added in Chapter 16; the Chapter 21 leader is no longer compared to a horse; the cleft is five metres wide, not three, so three such wolves fit abreast; Ling Jie's line gives the reason for a Spirit 4 leader of a low-level kind.
+- Gu Yunting's line about core disciples in the True Profound Realm now speaks of when they were in it.
+- CHARACTER_STATS gave Ling Jie "Spirit Profound strength" on day 18; he was True 10.
+- "Painting Department" → Art Department (Ch.59); "Elders' Hall" → Elder's Hall (Ch.60).
+- TERMS sources and labels corrected (Sound Transmission Talisman Ch.83, Mighty Heavenly Sword Region Ch.160, the Seven Gates, the Great Elder, Five Dragon-shaped Flames, Dragon Roar, Senior Brother Ling); kinds "address" and "beast" merged into address/title and creature.
+
+**Checked and right.** The Heaven's Might Sword Art is canon's name (Ch.602); flight only from the Sky Profound Realm; Ling Yun's tournament at seventeen at Spirit 9 (Ch.164); pill names; the silver ring; Fire Spirit Grass.
+
+**Kept as ours, with the reason (FACT_AUDIT §3).** "Sword Qi" (the OC's own energy; canon prints "sword aura"); the Villa's "pellet store"; the layers of the Heaven's Might Sword Art.
+
+Also: STORY_AUDIT A6 marked fixed (the rebuild used every gift). Lesson L83.
+
 ## 117th pass · W-141 · 2026-12-04 · every coin, pellet and gift collected and checked
 
 The author (W-141, verbatim in AUTHOR_WORDS): "What you ever write Purple Profound Coins and pills and others All things in your original you create". Collected every material thing from the chapter text into `foundation/RESOURCES.md` and checked each against canon's prices (Ch.40, 56, 58, 59, 93, 96, 107, 120, 135, 141, 143, read from the study texts).

@@ -17,7 +17,7 @@
 | Beat (canon order) | Type | Source | Status | Notes |
 |---|---|---|---|---|
 | 331. Yun Che is stirred by "profound veins with the strength of a god", believes it after what he has seen her do, and asks for the three conditions | retained | Ch.43 | read | S2 opening |
-| 332. Condition one: a Netherworld Udumbara Flower, three Profound Beast Cores of the Tyrant Profound Realm or above, and at least thirty-five kilos of Purple Veined God Crystal, within thirty years | retained | Ch.43 | read | S2 |
+| 332. Condition one: a Netherworld Udumbara Flower, three Profound Cores from Profound Beasts of the Tyrant Profound Realm or above, and at least thirty-five kilos of Purple Veined God Crystal, within thirty years | retained | Ch.43 | read | S2 |
 | 333. What he knows: his old master told him the Netherworld Udumbara Flower is extremely Yin, blooms once in twenty-four years and withers in three days; no Tyrant Profound beast has been seen in Blue Wind for a thousand years; God Crystal is refined from Purple Veined Heaven Crystal, a fingernail's worth from a piece the size of a house | retained | Ch.43 | read | S2. His old master is the Azure Cloud master (S-06); nothing of Azure Cloud is named aloud |
 | 334. Why she needs them: the poison has reached her soul; once the Pearl has cleared it over some years, the three things rebuild her body | retained | Ch.43 | read | S2 |
 | 335. Condition two: the Sovereign Profound Realm within thirty years, because only a Sovereign's vitality can bear her strength; he sees that her strength was once above it, and accepts calmly | retained | Ch.43 | read | S2 |

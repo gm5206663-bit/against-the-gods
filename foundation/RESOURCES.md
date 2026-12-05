@@ -1,6 +1,6 @@
 # RESOURCES — every coin, pellet, core, artifact, gift and place in the story
 
-**Owns: the ledger of every material thing written into the chapters (money, pellets and pills, beast cores, herbs, artifacts, gifts, places and access), who gave it, what it cost, what it did, and the canon scale every number must answer to.** Chapter footers ("What he holds", "Received") record the state at each chapter's end; this file collects them in one place and checks them against canon. The techniques Yuan uses are in `TECHNIQUES.md`, and the Villa's people and rules are in `characters/VILLA.md`.
+**Owns: the ledger of every material thing written into the chapters (money, pellets and pills, Profound Cores, herbs, artifacts, gifts, places and access), who gave it, what it cost, what it did, and the canon scale every number must answer to.** Chapter footers ("What he holds", "Received") record the state at each chapter's end; this file collects them in one place and checks them against canon. The techniques Yuan uses are in `TECHNIQUES.md`, and the Villa's people and rules are in `characters/VILLA.md`.
 
 > Made 2026-12-04 (W-141), when the author asked: "What you ever write Purple Profound Coins and pills and others All things in your original you create". Every row below was taken from the chapter text, not from memory, and checked against the canon prices in §1. Labels: CANON = the novel says it; USER = the author ruled it; WORKING = Sara's invention for the AU, awaiting the author.
 
@@ -46,21 +46,21 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | 6 | The token of the Master's personal disciple (white jade, a sword on its face, his Profound Imprint set in it) | the Master | opens his courtyard, its cultivation room and every gate open to a disciple | 12 |
 | 6 | A spatial ring, plain silver, about a cubic metre | the Master | holds his pellets, coins, letters | 12 |
 | 6 | The first week's issue: ten medium Profound Recovering Pellets, three Bone Quenching Pellets, three Profound Quenching Pellets, two small Heaven Returning Pellets | the pellet store, every seventh day with the token | three Recovering taken on night 6, one on night 8 (True 5); afterwards all used weekly except the Heaven Returning Pellets, kept for wounds | 12, 13, 16 |
-| 6 | **A hundred Purple Profound Coins, given once** | the Master ("for whatever the Villa does not give you") | untouched until the end of the third month, then all spent on a fire-attribute beast core for Qingyue | 12 → 16 |
+| 6 | **A hundred Purple Profound Coins, given once** | the Master ("for whatever the Villa does not give you") | untouched until the end of the third month, then all spent on a fire-attribute Profound Core for Qingyue | 12 → 16 |
 | 6 | A courtyard on the terrace below the Master's, with a cultivation room over a gathering of the range's Profound Energy | the Master | where he settles every realm until day 164 | 12 |
 | 7–8 | Robes of the Master's line, sword oils and whetstones (two lacquered boxes) | the Villa Mistress, on the Villa's behalf | "And I'm keeping the robes." | 13 |
 | 7–8 | The Villa's wound medicine; a jade tablet of the range's paths | Ling Yun | on the spar cuts; the tablet is used to find his way | 13 |
 | 16 | His father's old disciple token | Gu Yunting (sent back by Xiao Lie after Yancheng's death) | kept in his drawer beside the first letter | 14 |
 | 16 | An inner vest of profound silk that turns a Spirit Profound blade | Ling Wugou | turns the claws of a Spirit Profound wolf in the fourth month (five claw marks); the torn robe sent to Ling Wugou with thanks | 14 → 16 |
 | 16 | A jade bottle of three high-grade Bone Quenching Pellets | Han Song | one a night for three nights; one high-grade does what a month of the medium ones does, and an outer disciple saves half a year for one | 14 → 16 |
-| 16 | A fist-sized beast core of a Spirit Profound beast | an elder | refined by the pellet hall into four pellets; the last breaks the bottleneck of True 9 | 14 → 16 |
+| 16 | A fist-sized Profound Core of a Spirit Profound beast | an elder | refined by the pellet hall into four pellets; the last breaks the bottleneck of True 9 | 14 → 16 |
 | 16 | Pellets, a box of sword oil, a book of notes on footwork | other elders | the footwork notes read in his first week and taken to the Sword Manual Pavilion | 14 → 16 |
 | 16 | Zhuang Kui's gift withheld: "I will give my gift when the boy is worth one." | — | still withheld (open) | 14 |
 | 16 | Qiu Shouyi's look at Hengliu every month; later the forge every tenth day | Qiu Shouyi | Hengliu's inner pattern re-laid for the tribulation thunder (Chapter 20) | 14, 16, 20 |
 | 29 | The fourth floor of the Sword Manual Pavilion and the Sword-Following Steps | the Master's reward for the first layer of the Heaven's Might Sword Art | his footwork art | 16 |
-| months 2–4 | Beast cores from his own hunts, traded at the pellet store's table: two Profound Quenching Pellets for a True 9 core, three for a True 10 | the store | used | 16 |
-| end of month 3 | A fire-attribute beast core the size of a walnut, from a True Profound beast; warm for years if never refined | bought with the hundred Purple | sent to Qingyue with his letter: "Keep this under your pillow, not in your meridians." | 16 |
-| month 4 | The core of a Spirit Profound Ironback Blue Wolf (four hundred jin, carried four kilometres) | his own kill | written in the steward's register under his name | 16 |
+| months 2–4 | Profound Cores from his own hunts, traded at the pellet store's table: two Profound Quenching Pellets for a True 9 core, three for a True 10 | the store | used | 16 |
+| end of month 3 | A fire-attribute Profound Core the size of a walnut, from a True Profound beast; warm for years if never refined | bought with the hundred Purple | sent to Qingyue with his letter: "Keep this under your pillow, not in your meridians." | 16 |
+| month 4 | The core of a Spirit Profound Ironback Blue Wolf (more than three metres tall, as canon's grown wolves are, Ch.171; more than six hundred kilograms, carried four kilometres) | his own kill | written in the steward's register under his name | 16 |
 | before the tribulation | Two jade bottles under the Master's seal: one medium-grade Heaven Returning Pellet; ten high-grade Profound Recovering Pellets | the Master | the Heaven Returning Pellet never needed (his body healed itself) and kept in the ring; one Recovering taken on waking, nine left | 17 → 18 |
 | after the tribulation | Hengliu named a low-grade Earth Profound Artifact | the forge | — | 18 |
 | 148 | Zhuang Yifan's place among the inner court's first three: from day 154 the first three's issue every seventh day, **fifteen medium Profound Recovering, five Bone Quenching, five Profound Quenching, three small Heaven Returning Pellets (pellets only, no coins)**; one day and one night each month in the cultivation chamber under the main peak | the inner court's rule; the Master | first drawn day 154 (Shao Kuan and Fang Lie at the store door); chamber nights on day 164 and day 194 (Spirit 3) | 19 → 21 |
@@ -88,7 +88,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 | Thing | Chapter |
 |---|---|
-| The fire-attribute beast core (warmth, not for refining) and his letters by the Xia steward and caravans | 16, 19–21 |
+| The fire-attribute Profound Core (warmth, not for refining) and his letters by the Xia steward and caravans | 16, 19–21 |
 | Her own resources are Frozen Cloud's and are not shown on the page (her letters: Spirit 3, the witch line) | 21 |
 
 ---
@@ -108,7 +108,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | Three tenth-rank Fire Spirit Pills | sold for 300 Purple (three million Yellow, a century's income) | 20 | CANON |
 | The Smoky Red Fairy Dress (500 Purple) | Pu He's gift "to make a friend"; Jasmine wears it | 21 | CANON |
 | The Profound Opening Powder | the Xiao Sect's gift to the clan; stolen; the case at clan law | 08–09 | CANON, re-staged |
-| Jasmine's three conditions: a Netherworld Udumbara Flower, three Tyrant Profound beast cores, thirty-five kilos of Purple Veined God Crystal | within thirty years | 13 | CANON |
+| Jasmine's three conditions: a Netherworld Udumbara Flower, three Profound Cores of Tyrant Profound beasts, thirty-five kilos of Purple Veined God Crystal | within thirty years | 13 | CANON |
 
 ---
 
