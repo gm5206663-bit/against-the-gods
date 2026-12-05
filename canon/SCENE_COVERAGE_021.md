@@ -2,7 +2,7 @@
 
 **Owns: the source-ordered inventory for one chapter's canon span.**
 
-> Filled 2026-12-04 (W-139) in the same pass as the draft. Sources: Ch.59–60 in the English translation (W-01), read in full (`Sara/study/novel/en/atg_ch59.txt`, `atg_ch60.txt`); Ch.61–62 read in full to fix the stop. The Chinese original 第59章 姐夫? and 第60章 新月玄府、司空寒 (黃金屋 mirror, tw.hjwzw.com 35394,8592630–8592631; fetched into /tmp, nothing copied into the workspace; checked: 蒼風皇城, 玄之府大長老, 為人謙和正派, 紅熏留仙裙, 十四歲以下, 八十一顆赤血晶, 500紫玄幣, 女兒, 圣域或海殿, 72個城市, 十三個府地 (玄之府、藥之府、文之府、琴之府、畫之府), 首席長老, 僅次于三位府主, 十五歲, 兩米二三, 半年, 一班, 初玄境四級, 副府主, 展師兄, 七玄牌, 最親近的七個人, 十五歲半, 霸皇神脈, 寬出一倍還多, 十倍, 永遠不可能突破到真玄境, 四五十歲, 已經七年了). Manhua ch.51–52 viewed page by page this pass (W-04). Donghua season 1 ep.8 "新月玄府" (official upload `QhAWpPXCzek`), English subtitle cues 150–270 read again this pass (W-05).
+> Filled 2026-12-04 (W-139) in the same pass as the draft. Sources: Ch.59–60 in the English translation (W-01), read in full (`Sara/study/novel/en/atg_ch59.txt`, `atg_ch60.txt`); Ch.61–62 read in full to fix the stop. The Chinese original 第59章 姐夫? and 第60章 新月玄府、司空寒 (黃金屋 mirror, tw.hjwzw.com 35394,8592630–8592631; fetched into /tmp, nothing copied into the public tree; Sara's private check notes are `Sara/study/novel/zh/RAW_CH59-60_CHECK.md`; checked: 蒼風皇城, 玄之府大長老, 為人謙和正派, 紅熏留仙裙, 十四歲以下, 八十一顆赤血晶, 500紫玄幣, 女兒, 圣域或海殿, 72個城市, 十三個府地 (玄之府、藥之府、文之府、琴之府、畫之府), 首席長老, 僅次于三位府主, 十五歲, 兩米二三, 半年, 一班, 初玄境四級, 副府主, 展師兄, 七玄牌, 最親近的七個人, 十五歲半, 霸皇神脈, 寬出一倍還多, 十倍, 永遠不可能突破到真玄境, 四五十歲, 已經七年了). Manhua ch.51–52 viewed page by page this pass (W-04). Donghua season 1 ep.8 "新月玄府" (official upload `QhAWpPXCzek`), English subtitle cues 150–270 read again this pass (W-05).
 
 ---
 

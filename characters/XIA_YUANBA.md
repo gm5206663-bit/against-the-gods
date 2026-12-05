@@ -39,7 +39,7 @@ Young, earnest, loud; says what he feels the moment he feels it. Hugs too hard.
 |---|---|
 | Xia Qingyue | adores her |
 | Jiang Yuan | brother-in-law; open |
-| Xiao Che | friend |
+| Xiao Che | friend; calls him "Brother Che" when they meet again at the New Moon Profound Palace (Chapter 21) |
 | Xia Hongyi | son |
 
 ## 5b · On the page (arc 2)
@@ -50,4 +50,4 @@ Young, earnest, loud; says what he feels the moment he feels it. Hugs too hard.
 
 ## 6 · Forward
 
-New Moon Profound Palace; his veins; what the missing nine-tenths cost him, and whether anyone ever learns it.
+New Moon Profound Palace; his veins (since Chapter 21 Che knows them for the Tyrannical Emperor's Divine Veins, which Yuanba does not); what the missing nine-tenths cost him, and whether anyone ever learns it.

@@ -13,6 +13,7 @@ The author (W-140, verbatim in AUTHOR_WORDS): "Chapters who crose 5 thousands sp
 - Proof that no word moved: the prose, card and footer of all twenty-one chapters were hashed before and after the split (whitespace normalised), and every part's word count compared; 0 differences.
 - `tools/_common.py` reads a split chapter's two files as one chapter (its logical name stays `Chapter_NN.md`, the ACCEPTED.json key) and stops with an error if a chapter exists both whole and split, or has only one part file. `tools/check.py` gains SPLIT: a chapter over 5,000 kept in one file fails, the card must open Part_1 and the Footer must close Part_2. Three selftest mutations prove it (93 mutations, 0 problems). `ensemble_brief.py` and `index_chapters.py` read through the reader.
 - Records: WRITING §2 ("Two files"), RULES §6, README layout, STATUS ledger, LESSONS L81, AUTHOR_WORDS (the message and the answer).
+- Owed from the 115th pass, found by grep and paid: TECHNIQUES rows for Dragon Claw, Dragon Roar, Scarlet Flame Sword, Dragon-Scale Defence, Dragon Flame Breath and Hengliu now record the day-179 pack fight; SCENE_COVERAGE_021 names its private Chinese check notes; XIA_YUANBA bonds and §6 record "Brother Che" and that Che knows his veins' name.
 
 ## 115th pass · W-139 · 2026-12-04 · owed items closed; Chapter 21 written
 
