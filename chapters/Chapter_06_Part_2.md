@@ -108,7 +108,7 @@ Che set the mortar down. Then he reached over and laid two fingers on Yang's shi
 
 "You… you wouldn't dare…"
 
-"In the stable yard you told him you'd never been near the kitchens. Nobody had asked you about the kitchens." The fingers pressed, a hair's breadth. "Murdering Heart Powder, Brother Yang. One packet of it costs more than your allowance for ten years. So who paid?"
+"In the stable yard you told him you'd never been near the kitchens. Nobody had asked you about the kitchens." The fingers pressed, a hair's breadth. "Murdering Heart Powder, Brother Yang. One packet of it costs more coins than you have ever held in your life. So who paid?"
 
 Yang's lips shook, and without meaning to, he glanced at the door.
 

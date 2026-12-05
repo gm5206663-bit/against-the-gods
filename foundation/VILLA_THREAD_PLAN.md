@@ -79,7 +79,7 @@ By the end of Chapter 20 (day about 178), Yuan is, in the Villa's own mouths, **
 | 6–7 | arrives at True 5; beats Ling Jie (True 10) | "a small family's forms" becomes "the Master's disciple is no joke" |
 | 16 | ceremony; Jiang Yancheng's son | the elders who knew Yancheng speak for him (Han Song); Zhuang Kui against |
 | 18 | turns the Heaven's Might Sword Art aside | Ling Yun tells his father; the elders hear |
-| 29 | the first layer in twelve days (canon norm for a Villa genius: months) | Gu Yunting tells the elders; the inner court hears |
+| 29 | the first stage in twelve days (canon norm for a Villa genius: months) | Gu Yunting tells the elders; the inner court hears |
 | 33–138 | True 6 to True 10 in four months; the southern valleys | "no one in the Villa's records climbed five levels in four months"; the beast areas' stewards record his cores |
 | 143 | the fourth Sword Tribulation; the Villa's swords fly to him | the whole Villa; the Master seals what happened on the summit inside the Villa, but not the fact of his talent |
 | 148 | beats Zhuang Yifan (Spirit 7, top three) at Spirit 1 | he takes Zhuang Yifan's place among the inner court's first three (the inner court's rule, §4); the elders' council speaks of him as the first talent in a hundred years |
@@ -90,18 +90,18 @@ By the end of Chapter 20 (day about 178), Yuan is, in the Villa's own mouths, **
 
 ## 4 · Resources, places and gifts (canon names; shown as events)
 
-Every receipt is a small scene. It names the thing and its grade, says what it does and what it is worth, shows who envies it, and then shows its effect on him. The weekly stipend and the Master's gifts exist on the page now, but as asides. The author is right that nothing *lands*. The canon pills of this span are the Profound Recovering Pellet, Bone Quenching Pellet, Profound Quenching Pellet and Heaven Returning Pellet. Dragon Blood, Goldscale and Divine Phoenix Pellets are Yun Che's own and do not go to Yuan.
+Every receipt is a small scene. It names the thing and its grade, says what it does and what it is worth, shows who envies it, and then shows its effect on him. The weekly issue and the Master's gifts exist on the page now, but as asides. The author is right that nothing *lands*. The canon pills of this span are the Profound Recovering Pellet, Bone Quenching Pellet, Profound Quenching Pellet and Heaven Returning Pellet. Dragon Blood, Goldscale and Divine Phoenix Pellets are Yun Che's own and do not go to Yuan.
 
 | Day | What he receives | From / by what rule |
 |---|---|---|
-| 6 | token, spatial ring, the courtyard over a gathering point, cultivation room, weekly stipend (10 medium Profound Recovering, 3 Bone Quenching, 3 Profound Quenching, 2 small Heaven Returning; no coins in the issue, as canon's Ch.135 issue has none) and, once, 100 Purple Profound Coins from the Master (W-141 fix: Chapter 12 had read as if the hundred came every week) | the Master; the personal disciple's rule (exists; make the envy at the store and the effect seen) |
+| 6 | token, spatial ring, the courtyard over a gathering point, cultivation room, weekly issue (10 medium Profound Recovering, 3 Bone Quenching, 2 small Heaven Returning, canon's Inner Palace issue exactly; no coins in the issue, as canon's Ch.135 issue has none) and, once, 100 Purple Profound Coins from the Master (W-141 fix: Chapter 12 had read as if the hundred came every week) | the Master; the personal disciple's rule (exists; make the envy at the store and the effect seen) |
 | 16 | the ceremony gifts: Han Song's high-grade Bone Quenching Pellets; the Profound Core of a Spirit Profound beast; the profound silk inner vest (Ling Wugou); his father's token (Gu Yunting) | elders (exists; Han Song's bottle named and used) |
-| 29 | first layer of the Heaven's Might Sword Art | the Master (exists) |
-| about 60 | **the Villa's sword manual pavilion opened to him**: one footwork art of the Villa, chosen by him and approved by the Master | the Master's reward for the first layer in twelve days (new; WORKING) |
+| 29 | first stage of the Heaven's Might Sword Art | the Master (exists) |
+| about 60 | **the Villa's sword manual pavilion opened to him**: one footwork art of the Villa, chosen by him and approved by the Master | the Master's reward for the first stage in twelve days (new; WORKING) |
 | hunts | Profound Cores exchanged at the pellet store for pellets by the store's table (a True 10 core = so many Profound Quenching Pellets) | the store's rule (exists in passing; make it a scene) |
 | 138 | for the gate of the Spirit Profound Realm: a **medium-grade Heaven Returning Pellet** and ten high-grade Profound Recovering Pellets | the Master (exists in Ch18; move the giving onto the page before the tribulation, Ch17) |
-| 143 | the second layer's route | the Master (exists, Ch19) |
-| 148 | the place among the first three of the inner court: a **Spirit Profound stipend** (the weekly issue raised) and one session a month in the Villa's best cultivation chamber on the main peak | the inner court's rule (new; WORKING; rules stated) |
+| 143 | the second stage's route | the Master (exists, Ch19) |
+| 148 | the place among the first three of the inner court: **no more pellets** (canon's issues go by tier; his is already the Master's own disciple's, W-144) and one session a month in the Villa's best cultivation chamber on the main peak | the inner court's rule (new; WORKING; rules stated) |
 | 172 | Spirit 2: Qiu Shouyi tunes Hengliu to the thunder; the Master gives a Heaven's Might Sword Formation form to learn next | the Master; the forge (new) |
 
 ---
@@ -110,7 +110,7 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 
 | Day | Ling Jie (canon anchor: 15, Spirit 3 at Ch.161, about day 390) | Butterfly |
 |---|---|---|
-| 7 | **14, tenth level of the True Profound Realm**, the Villa's youngest genius; Elegant Upheaval; the first layer of Heaven's Might | none |
+| 7 | **14, tenth level of the True Profound Realm**, the Villa's youngest genius; Elegant Upheaval; the first stage of Heaven's Might | none |
 | 18 | True 10; plain strokes, then Heaven's Might | none |
 | about 75 | **breaks through to the first level of the Spirit Profound Realm** after two months of losing to Yuan every morning; comes at dawn to boast; takes an exchange; the next week loses again | B-new: Yuan's mornings push him over early |
 | 149 | 15, Spirit 1 (seventy days settled), the same realm level as Yuan for the first time; he has trained a way past Backwash; loses in two exchanges | |
@@ -148,5 +148,5 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 3. Ch16 rebuilt: hunts as scenes (dragon, space, Body as the Blade); Ling Jie's breakthrough; the manual pavilion; reputation.
 4. Ch17–18: the Master's pellet given on the page; the forging hall and path (presence, resonance); Ch18 to 4k+ with this, not with filler.
 5. Ch19–20: the inner court rule and the rewards; Ling Jie at Spirit 1; dragon presence at the pellet store; Spirit 2's rewards.
-6. Ch12 and 14: the stipend's effect and the ceremony gifts landing.
+6. Ch12 and 14: the issue's effect and the ceremony gifts landing.
 7. Footers, ledgers, the new gate, and a selftest for it.

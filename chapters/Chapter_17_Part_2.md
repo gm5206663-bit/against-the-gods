@@ -258,7 +258,7 @@ He was still turning the bottle in his fingers when the smell of meat came throu
 - Entrances open: 54 (held); tempered by the thunder: larger, quiet and full (O083)
 - Sword Tribulations: 4 (the fourth endured, absorbed and refined: nine strokes; O082, O083)
 - Sheath Swords: 3 (held); the tempered sheaths not yet tried (Chapter 18)
-- Heaven's Might Sword Art: the first layer (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
+- Heaven's Might Sword Art: the first stage (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
 - Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held); with the Returning Current Profound Art he turns a full stroke of the Heaven's Might Sword Art from the tenth level of the True Profound Realm a finger's width (day 18)
 - Hengliu: on the table beside his bed; the fine line on the blade gone (O083, O084; Qiu Shouyi has come every day and not yet said what it is now: Chapter 18)

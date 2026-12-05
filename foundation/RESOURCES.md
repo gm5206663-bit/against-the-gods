@@ -21,7 +21,7 @@
 | A branch sect spends 600,000 Purple, almost all its funds, on one pill for one genius | Ch.96 |
 | Spatial rings: even the lowest grade is very costly and holds a few cubic metres at most; silver about 1 cubic metre, yellow 3–5, cyan 10, purple hundreds | Ch.56, Ch.107 |
 | A disciple's issue every seven days (the Blue Wind Profound Palace's Inner Palace): ten medium Profound Recovering Pellets, three Bone Quenching Pellets, two small Heaven Returning Pellets. **No coins** | Ch.135 |
-| An outer disciple's issue: three Bone Quenching Pellets and three Profound Quenching Pellets | Ch.141 |
+| An outer disciple's issue: thirty small Profound Recovery Pellets, ten small Profound Opening Pellets, three Bone Quenching Pellets and three Profound Quenching Pellets. The higher tier differs by grade (small → medium) and kind, not by a larger count | Ch.141 |
 
 What the scale means: 100 Purple is about **33 years** of a household's income; 300 Purple is a century's. A great sect, though, deals in hundreds of thousands. So a gift of 100 Purple from the Villa Master is small for the Villa and enormous for the Fifth Elder's house, and that is how the page treats it.
 
@@ -45,7 +45,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 |---|---|---|---|---|
 | 6 | The token of the Master's personal disciple (white jade, a sword on its face, his Profound Imprint set in it) | the Master | opens his courtyard, its cultivation room and every gate open to a disciple | 12 |
 | 6 | A spatial ring, plain silver, about a cubic metre | the Master | holds his pellets, coins, letters | 12 |
-| 6 | The first week's issue: ten medium Profound Recovering Pellets, three Bone Quenching Pellets, three Profound Quenching Pellets, two small Heaven Returning Pellets | the pellet store, every seventh day with the token | three Recovering taken on night 6, one on night 8 (True 5); afterwards all used weekly except the Heaven Returning Pellets, kept for wounds | 12, 13, 16 |
+| 6 | The first week's issue, canon's Inner Palace issue exactly (Ch.135; W-144 removed the three Profound Quenching Pellets I had mixed in from the outer issue): ten medium Profound Recovering Pellets, three Bone Quenching Pellets, two small Heaven Returning Pellets | the pellet store, every seventh day with the token | three Recovering taken on night 6, one on night 8 (True 5); afterwards all used weekly except the Heaven Returning Pellets, kept for wounds | 12, 13, 16 |
 | 6 | **A hundred Purple Profound Coins, given once** | the Master ("for whatever the Villa does not give you") | untouched until the end of the third month, then all spent on a fire-attribute Profound Core for Qingyue | 12 → 16 |
 | 6 | A courtyard on the terrace below the Master's, with a cultivation room over a gathering of the range's Profound Energy | the Master | where he settles every realm until day 164 | 12 |
 | 7–8 | Robes of the Master's line, sword oils and whetstones (two lacquered boxes) | the Villa Mistress, on the Villa's behalf | "And I'm keeping the robes." | 13 |
@@ -57,18 +57,18 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | 16 | Pellets, a box of sword oil, a book of notes on footwork | other elders | the footwork notes read in his first week and taken to the Sword Manual Pavilion | 14 → 16 |
 | 16 | Zhuang Kui's gift withheld: "I will give my gift when the boy is worth one." | — | still withheld (open) | 14 |
 | 16 | Qiu Shouyi's look at Hengliu every month; later the forge every tenth day | Qiu Shouyi | Hengliu's inner pattern re-laid for the tribulation thunder (Chapter 20) | 14, 16, 20 |
-| 29 | The fourth floor of the Sword Manual Pavilion and the Sword-Following Steps | the Master's reward for the first layer of the Heaven's Might Sword Art | his footwork art | 16 |
+| 29 | The fourth floor of the Sword Manual Pavilion and the Sword-Following Steps | the Master's reward for the first stage of the Heaven's Might Sword Art | his footwork art | 16 |
 | months 2–4 | Profound Cores from his own hunts, traded at the pellet store's table: two Profound Quenching Pellets for a True 9 core, three for a True 10 | the store | used | 16 |
 | end of month 3 | A fire-attribute Profound Core the size of a walnut, from a True Profound beast; warm for years if never refined | bought with the hundred Purple | sent to Qingyue with his letter: "Keep this under your pillow, not in your meridians." | 16 |
 | month 4 | The core of a Spirit Profound Ironback Blue Wolf (more than three metres tall, as canon's grown wolves are, Ch.171; dragged four kilometres; the weight is not written, W-143) | his own kill | written in the steward's register under his name | 16 |
 | before the tribulation | Two jade bottles under the Master's seal: one medium-grade Heaven Returning Pellet; ten high-grade Profound Recovering Pellets | the Master | the Heaven Returning Pellet never needed (his body healed itself) and kept in the ring; one Recovering taken on waking, nine left | 17 → 18 |
 | after the tribulation | Hengliu named a low-grade Earth Profound Artifact | the forge | — | 18 |
-| 148 | Zhuang Yifan's place among the inner court's first three: from day 154 the first three's issue every seventh day, **fifteen medium Profound Recovering, five Bone Quenching, five Profound Quenching, three small Heaven Returning Pellets (pellets only, no coins)**; one day and one night each month in the cultivation chamber under the main peak | the inner court's rule; the Master | first drawn day 154 (Shao Kuan and Fang Lie at the store door); chamber nights on day 164 and day 194 (Spirit 3) | 19 → 21 |
-| 148 | The route of the second layer of the Heaven's Might Sword Art | the Master | through on day 165 | 19 → 20 |
+| 148 | Zhuang Yifan's place among the inner court's first three: **no more pellets** (canon's issues go by tier, Ch.135, 141, and he already draws the Master's own disciple's; W-144 removed the fifteen/five/five/three I had invented); one day and one night each month in the cultivation chamber under the main peak | the inner court's rule; the Master | chamber nights on day 164 and day 194 (Spirit 3) | 19 → 21 |
+| 148 | The route of the second stage of the Heaven's Might Sword Art | the Master | through on day 165 | 19 → 20 |
 | 179 | Gu Yunting's leave for the closed southern ground and a Sound Transmission Talisman | Gu Yunting | returned unbroken | 21 |
 | 179 | Nine cores of the Ironback Blue Wolf pack (eight and the leader's): six at Spirit 1–2 for three Bone Quenching Pellets each, two at Spirit 3 for five each (twenty-eight); the leader's Spirit 4 core for three high-grade Bone Quenching Pellets, kept for the first three alone | the pellet store's table | taken on days 180–181; healed in four days | 21 |
 
-**What he holds at the end of Chapter 21:** the two tokens; the spatial ring with the weekly and first-three issues; the medium-grade Heaven Returning Pellet; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); Hengliu (low-grade Earth); the vest (clawed). **Coins: none.** The hundred went on the core for Qingyue, and no coins have come since, because no issue in canon or in our Villa pays coins.
+**What he holds at the end of Chapter 21:** the two tokens; the spatial ring with the weekly issue; the medium-grade Heaven Returning Pellet; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); Hengliu (low-grade Earth); the vest (clawed). **Coins: none.** The hundred went on the core for Qingyue, and no coins have come since, because no issue in canon or in our Villa pays coins.
 
 ### 2.3 Places and access (not things, but resources)
 
@@ -123,6 +123,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 ## 6 · Rules from here
 
-- Coins are never part of an issue. Yuan gets coins only by a named gift, a sale or a reward, and every sum is checked against §1 before it is written.
+- An issue goes by tier (canon Ch.135 Inner Palace, Ch.141 Outer Palace): a higher place changes the grade and kind of pellets, not their count. No place gives a larger count, and the first three's place gives the chamber, not pellets (W-144).
+- Coins are never part of an issue, and no disciple receives coins on a schedule. Canon has nothing of the kind (Ch.135, 141); I asked the author about "pocket money", which was a modern idea, and it is not asked again (W-144). Yuan gets coins only by a named gift, a sale or a reward, and every sum is checked against §1 before it is written.
 - Every new receipt gets a row here in the same pass as its chapter: day, thing, giver, what it did, chapter.
 - A gift that is given must be used, refused or kept on the page (STORY_AUDIT A6).

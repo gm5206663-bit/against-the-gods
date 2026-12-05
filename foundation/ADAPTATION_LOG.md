@@ -71,7 +71,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 
 ## Holds and payments — Chapter 20 (draft, 2026-12-04)
 
-- **Paid:** Ling Jie's deferred match (Chapter 19 wire); the letter with the news (sent); the route of the second layer (through on day 165); the Villa Mistress's "witch" carried to Qingyue; Che's road to New Moon City (canon Ch.57) and the Black Moon Merchant Guild (Ch.58).
+- **Paid:** Ling Jie's deferred match (Chapter 19 wire); the letter with the news (sent); the route of the second stage (through on day 165); the Villa Mistress's "witch" carried to Qingyue; Che's road to New Moon City (canon Ch.57) and the Black Moon Merchant Guild (Ch.58).
 - **New:** O086 (WORKING, OPEN-18).
 - **Kept as canon:** seven hundred kilometres in a little over a month; three hundred and thirty kilograms of pig iron, four hundred steps the first day, the breakthrough held down; the sixteen-metre leap and the flame at will; the first gate, not before the seventh level of the Nascent Profound Realm; the directions, the plaque, the Divine Phoenix Empire; the disguise and the chirp; three tenth-rank Fire Spirit Pills at one hundred Purple Profound Coins each; the ranks of pills; "Done!"; the Profound Currency Card; the core, Pu He, the killing intent, "It's useless to me", not a fifth.
 - **Changed:** his savings are the eighteen hundred Yellow Profound Coins of Chapter 12 (canon: "a little more than a thousand"), and he thinks of his brother (B-47); canon's Asura legend kept plainly ("the Asuras of hell in the old legends").
@@ -100,7 +100,7 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 
 ## Holds and payments — Chapter 16 (draft, 2026-12-04)
 
-- **Paid:** the first layer of the Heaven's Might Sword Art on day 29 ("less than a month"); the Sheath Sword behind the back through the whole sequence of the Five Returning Forms ("in three months", O076); the letter in the drawer, sent; Qingyue's first letter; True 6 to True 10, and the fourth Sword Tribulation waiting (O055, O081); canon Ch.51–52: the ember and the dive, the Fire Spirit Grass, the bead, the five flee, Jasmine's strike and collapse.
+- **Paid:** the first stage of the Heaven's Might Sword Art on day 29 ("less than a month"); the Sheath Sword behind the back through the whole sequence of the Five Returning Forms ("in three months", O076); the letter in the drawer, sent; Qingyue's first letter; True 6 to True 10, and the fourth Sword Tribulation waiting (O055, O081); canon Ch.51–52: the ember and the dive, the Fire Spirit Grass, the bead, the five flee, Jasmine's strike and collapse.
 - **New:** O080 (WORKING, OPEN-18); B-44, B-45.
 - **Kept as canon:** the scarlet soil; "it is keeping the fight away from its den"; the ember, the boulder, the flare and the dive; fifty Fire Spirit Grass, one refined; the clean den; the bead and the imprint; the bead feels like his own; the five flee burned; "You have no right to know this princess's name"; "your gaze is cold and ruthless"; Star God's Brilliant Annihilating Slash; four pieces; the poison erupts.
 - **Changed:** nothing in Che's thread beyond the butterflies (B-44: the dragon dies as in canon).

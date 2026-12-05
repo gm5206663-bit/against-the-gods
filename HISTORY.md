@@ -4,6 +4,21 @@
 
 ---
 
+## 120th pass · W-144 · 2026-12-04 · modern things out; canon's answers applied
+
+The author (W-144, verbatim in AUTHOR_WORDS) quoted my four questions back and wrote: "How i can you do … How many times i need don't put your morden thing's here,use canon … What is pocket money, when does canon had". He was right. "Pocket money" is a modern idea; canon pays no disciple coins on a schedule (Ch.135, 141). And canon already answered the other three, so asking him was wrong (L84).
+
+**Canon's answers, applied (FACT_AUDIT §1c):**
+- **The invented art.** The "Six Summits Sword Art" is gone. Zhuang Yifan strikes **Moon Break**, the fastest form of the Heaven's Might Absolute Sword (Ch.230). Yuan sees the flaw in Zhuang Yifan's execution and strikes the shape once in the air, slowly; he has not learned it. The summits keep canon's plain "six summits".
+- **The first three's place.** Canon's issues go by tier, by grade and kind, never by a bigger count (Ch.135, 141). The place now gives no more pellets, only the monthly day and night in the chamber; my fifteen / five / five / three is gone from Chapters 19–21 and every record. The store's "kept for the first three alone" is gone too.
+- **The weekly issue** is canon's Inner Palace issue exactly (ten medium Profound Recovering, three Bone Quenching, two small Heaven Returning); the three Profound Quenching Pellets I had mixed in from the outer issue are removed (Chapters 12, 16). An envious disciple now says "I still draw the small ones" instead of an invented count.
+- **Coins:** none on any schedule. RESOURCES §6 has the rule.
+- **"The spar outcome"** was an empty question; every match on the page already ends.
+
+**Other modern things found by searching every word in the chapters against the English novel:** Chapter 06's "allowance" (now "more Profound Coins than you have ever held in your life"); "first layer / second layer" of the Heaven's Might Sword Art, where the novel says **stage** for progress in an art (changed in Chapters 14–21 and every record).
+
+Also: canon/facts.json O085 still carried the two hundred Purple that W-141 removed from the chapters; removed. Lesson L84.
+
 ## 119th pass · W-143 · 2026-12-04 · the research pass finished
 
 The author (W-143, verbatim in AUTHOR_WORDS): "Continue". The W-142 report had said ages, the timeline and distances had only spot checks, so the pass was finished before any new chapter (FACT_AUDIT §1b).

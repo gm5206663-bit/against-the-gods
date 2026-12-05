@@ -47,6 +47,21 @@ The author said "Continue" after the first report, which had said ages, the time
 | The Villa's titles | Villa Master, Villa Mistress | Ch.161–204 |
 | Weights in the Che thread | two hundred and three hundred and thirty kilograms (四百斤, 六百六十斤) | Ch.57 |
 
+### 1c · Modern things taken out (W-144)
+
+The author: "How many times i need don't put your morden thing's here,use canon … What is pocket money, when does canon had". My W-143 report had asked him four questions, and each one was either a modern idea or a thing canon already answers.
+
+| # | What I had | What canon has (anchor) | Fix |
+|---|---|---|---|
+| 16 | the question "pocket money": coins paid to a disciple on a schedule | no issue in canon pays coins (Ch.135 Inner Palace, Ch.141 Outer Palace); coins come by a gift, a sale or a reward | the question withdrawn; RESOURCES §6 rule; Yuan's coins stay at none until a sale or a reward on the page |
+| 17 | Chapter 06: Murdering Heart Powder "costs more than your allowance for ten years" | a clan disciple is not paid an allowance in canon | "costs more Profound Coins than you have ever held in your life" |
+| 18 | the "Six Summits Sword Art", an inner-court art I invented and named after the range's summits (Chapter 19) | canon's Villa arts all belong to the Heaven's Might family; its fastest form is **Moon Break** of the Heaven's Might Absolute Sword (Ch.230), taught to core disciples | Zhuang Yifan strikes Moon Break; Yuan sees the flaw in Zhuang Yifan's execution and strikes the shape once in the air, slowly (the forms are the Master's to give). The summits keep canon's description, "six summits", with no name |
+| 19 | "the first three's issue" of fifteen / five / five / three pellets, and the question of its size | canon's issues go by tier: the outer issue is small pellets, the inner issue medium ones (Ch.135, 141); a higher place changes the grade, never adds a count | the first three's place gives no more pellets (his issue is already the Master's own disciple's) and keeps the monthly day and night in the chamber; Chapters 19, 20, 21 and every record changed |
+| 20 | the weekly issue held three Profound Quenching Pellets beside the Inner Palace issue | Ch.135's Inner Palace issue is ten medium Profound Recovering, three Bone Quenching, two small Heaven Returning; Profound Quenching Pellets are in the outer issue (Ch.141) | his weekly issue is now Ch.135's exactly (Chapters 12, 16); Profound Quenching Pellets stay as what the store pays for True Profound cores |
+| 21 | "first layer", "second layer" of the Heaven's Might Sword Art (Chapters 14–21) | the English novel never says "layer" for an art; it says **stage** (Star God's Broken Shadow, the Great Way of the Buddha, the Frozen Cloud Arts) | "first stage", "second stage" in every chapter and record |
+| 22 | "the pellet store kept high-grade Bone Quenching Pellets for the first three alone" (Chapter 21) | no such rule in canon | the clause removed |
+| 23 | "the spar outcome", asked of the author | every match written so far ends on the page; my question did not even say which match | withdrawn: the question had no content |
+
 ## 2 · Checked and right (no change)
 
 | Topic | Story | Canon anchor |
@@ -68,7 +83,7 @@ The author said "Continue" after the first report, which had said ages, the time
 |---|---|---|---|
 | "Sword Qi" | the OC's own sword energy (Chapters 03–21) | the English prints "sword aura", "sword force", "sword beam" | it names his inborn Sword Heart's energy, marked AU in `TERMS.md` since Chapter 03; the author may ask for "sword aura" instead |
 | "pellet store" | the Villa's place to exchange cores for pellets | the Profound Palace's "Profound Pellet Pavilion" (Ch.135) | that name belongs to the Palace; the Villa's own hall is not named by canon |
-| Layers of the Heaven's Might Sword Art | first and second layer | canon names forms, not layers | the measure of his progress (O078, O086) before he is taught the forms |
+| Stages of the Heaven's Might Sword Art | first and second stage ("layer" until W-144) | canon names forms, and measures progress in an art by stages | the measure of his progress (O078, O086) before he is taught the forms |
 
 ## 4 · How to keep it right
 

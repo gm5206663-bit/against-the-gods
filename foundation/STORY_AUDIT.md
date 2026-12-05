@@ -47,7 +47,7 @@ These were factual contradictions between files. I fixed them now, because each 
 | # | Mistake | Fixed |
 |---|---|---|
 | **F1** | TECHNIQUES still stood at Chapter 07:<br>• Hengliu "high-grade Spirit Profound Artifact" (it is low-grade Earth Profound since day 147, O083/O085);<br>• "three Sheath Swords" (six, O084);<br>• "third Sword Tribulation passed" (four);<br>• the Returning Current "at True Profound 4";<br>• all seven dragon abilities "initial" (minor since the fourth tribulation, O084, shown Ch19).<br>Its SYNC marker claimed that sync_audit checks it, but sync_audit never read the file. | rows corrected; marker moved to Chapter 20; TECHNIQUES and KNOWLEDGE added to sync_audit's documents |
-| **F2** | **There was no ledger row for the Heaven's Might Sword Art**, although he has held its first layer since day 29 and its second since day 165. TECHNIQUES rule 1 says nothing goes on the page as just a name. | row added |
+| **F2** | **There was no ledger row for the Heaven's Might Sword Art**, although he has held its first stage since day 29 and its second since day 165. TECHNIQUES rule 1 says nothing goes on the page as just a name. | row added |
 | **F3** | CHARACTER_STATS §5.1 rows 4, 5, 7 and 8 still gave three tribulations, three Sheath Swords, initial dragon mastery and the Spirit-grade Hengliu. Row 9 had not moved to Tier 2. The demonstrated ledger listed the Zhuang Yifan match under Chapter 18 (it is Chapter 19 since the split). | corrected |
 | **F4** | SWORD_PATH ("not Earth grade") and OC (Hengliu "restored high-grade Spirit Profound Artifact") contradicted O083/O085. | corrected |
 | **F5** | **NATURAL_TALENTS §3.3 ledger stopped at Chapter 07.** The thunder talent (stage 2, TRIBULATIONS §4.4) was missing, and so was reading Ling Jie's style. | thunder row added; Chapter 16–20 changes entered |
@@ -113,7 +113,7 @@ Canon fixes where the people around him stand at the tournament, about day 365 (
 |---|---|---|---|---|
 | 172 | Spirit 2 | Spirit 2 (her second letter) | (re-base) True 10 → Spirit 1 about day 75 | Earth 1 |
 | 194–205 (now; Chapter 21) | **Spirit 3 on day 194** (actual, O087) | Spirit 3 by about day 183 (her third letter, O087) | Spirit 1 | Earth 1 |
-| about 250 | Spirit 4–5: hunts in the southern valleys, the manual pavilion, the second layer mastered | Spirit 4–5 | Spirit 2 | Earth 1–2 |
+| about 250 | Spirit 4–5: hunts in the southern valleys, the manual pavilion, the second stage mastered | Spirit 4–5 | Spirit 2 | Earth 1–2 |
 | about 330 | Spirit 7–8 | Spirit 8–9 | Spirit 3 (Ch.161) | Earth 2 |
 | about 365 (tournament) | **Spirit 10, or the gate of the Earth Profound Realm**, where the fifth Sword Tribulation waits. Whether it falls before or at the tournament is a decision for its own time. | Earth 3 (canon) | Spirit 6 (canon) | Earth 3 (canon) |
 

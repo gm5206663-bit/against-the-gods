@@ -191,7 +191,7 @@ Her voice was as cold and indifferent as ever, with no feeling in it at all. But
 - Entrances open: 54 (held); tempered by the thunder: larger and fuller (O083)
 - Sword Tribulations: 4 (held)
 - Sheath Swords: 3 (held); the tempered sheaths not yet tried (Chapter 19)
-- Heaven's Might Sword Art: the first layer (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
+- Heaven's Might Sword Art: the first stage (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
 - Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held)
 - Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147, before the forging hall; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; Qiu Shouyi also feels fire in the pattern, which neither he nor Yancheng put there (the Scarlet Flame Sword in the southern valleys), and does not ask; every blade in the forging hall rang when it came in; to the forging hall at the end of every month, as before

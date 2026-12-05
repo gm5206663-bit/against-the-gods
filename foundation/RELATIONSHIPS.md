@@ -80,7 +80,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Jiang Yuan – Ling Jie:** the deferred match taken at dawn on day 149; Ling Jie boasts that today he will win and bets breakfast for a month against being taught the thunder; two exchanges, Ling Yun judging; "A man keeps his word!"; "until I win" / "Then bring two bowls tomorrow. Beating you makes me hungry"; breakfast every morning after; "you look like a ghost" / "And you lost to a ghost. Again." He goes to the training ground, not to his mother (O086).
 - **Jiang Yuan – Ling Yun:** judges the match under the Villa's rule; "Thank you for not holding back. If you had let him win, he would have known" / "That's why I didn't."
-- **Jiang Yuan – Ling Yuefeng:** the second layer shown before dawn ("I said the spring" / "The spring came early, Master"); the next task; "Then for once my son is right."
+- **Jiang Yuan – Ling Yuefeng:** the second stage shown before dawn ("I said the spring" / "The spring came early, Master"); the next task; "Then for once my son is right."
 - **Jiang Yuan – the inner disciples:** "a Frozen Cloud outsider"; Shao Kuan (Spirit 4) and Fang Lie (Spirit 3) of Zhuang Kui's line at the pellet store: "Frozen Cloud's son-in-law"; "My wife's name is Xia Qingyue. Use it"; the store's steward sends it to the square; three exchanges against both offered, refused before the door ("They didn't dare"); the whispering continues (B-42).
 - **Jiang Yuan – Xia Qingyue:** the Villa Mistress's "witch" and his promise go north in his letter ("So get strong, Qing Lian. I promised her"); her second letter at Spirit 2 ("Don't fall behind me"); "Exactly beside you. And next time I'll be ahead"; one line folded small.
 - **Jiang Yuan – Xiao Lie, Lingxi:** "tell him from me that I'm already in the Spirit Profound Realm and he had better hurry"; their letter: no word from Che (B-47).
@@ -91,7 +91,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 ## What Chapters 18–19 moved (draft, 2026-12-04; split W-129: Qiu Shouyi and the path in Chapter 18; the Master, the Villa Mistress, Zhuang Kui (the hook-nosed elder), Gu Yunting in Chapter 19)
 
-- **Jiang Yuan – Ling Yuefeng:** the bottles kept and used ("Master gave it to me, so it's mine"); "He asked me for pointers… So I pointed"; "She will not forget that" / "Neither will I, Master. She was the one who said it first"; the ruling to the elders, "what you are is my disciple"; the route of the second layer given early.
+- **Jiang Yuan – Ling Yuefeng:** the bottles kept and used ("Master gave it to me, so it's mine"); "He asked me for pointers… So I pointed"; "She will not forget that" / "Neither will I, Master. She was the one who said it first"; the ruling to the elders, "what you are is my disciple"; the route of the second stage given early.
 - **Jiang Yuan – Xuanyuan Yufeng:** she says "Frozen Cloud witch" to his face; he answers with Xia Qingyue's name and a promise to bring her up the mountain; her trace of pressure; her broken-off sentence; open enmity (B-40).
 - **Jiang Yuan – Zhuang Kui and his grandson Zhuang Yifan:** "ask for pointers", the elder judging; six Sheath Swords; the draw refused; the sword thrown back ("Too light"); an enemy for life (B-42).
 - **Jiang Yuan – Gu Yunting:** "what a defeat looks like in your eyes."
@@ -116,7 +116,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Xiao Lie, Lingxi:** a letter in Lingxi's hand; no word from Che; "if Che writes to you before he writes to me, I'll pull both your ears the day you come home"; he promises to send word the moment he hears.
 - **Jiang Yuan – Yun Che (apart):** Yuan reads his brother's silence: he cannot send a letter, or he is doing something he does not want Lingxi to know about yet.
 - **Jiang Yuan – Ling Jie:** most mornings; one exchange of three on some mornings in the first weeks, none from the third month, and he still comes; "because Senior Brother beats me" (B-40).
-- **Jiang Yuan – Ling Yuefeng:** "The first layer is yours"; the winter's task; "Ling Jie's stroke couldn't come back. Mine will, Master."
+- **Jiang Yuan – Ling Yuefeng:** "The first stage is yours"; the winter's task; "Ling Jie's stroke couldn't come back. Mine will, Master."
 - **Jiang Yuan – Gu Yunting:** leave for the beast areas; at the eighth level: "Most of our core disciples need more than a year to climb three levels of the True Profound Realm. You did it in three months", and leave for the southern valleys; counts the Sheath Sword to the end: "Go and tell him yourself."
 - **Jiang Yuan – the Villa's elders:** "He turns his wrist the way Yancheng did" (B-43).
 - **Yun Che – Jasmine:** he takes the bead against her warning; she stands between him and the dragon, knocks him aside, kills it and collapses; "If you die, this princess dies too"; her body turns transparent under his hand.

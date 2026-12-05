@@ -219,7 +219,7 @@ Her voice dropped, and her eyes became deep and strange.
 - Sword Tribulations: 3 (held)
 - Sheath Swords: 3 (held; one shown to the Villa Master on day 6 and corrected: his eyes, not his Sword Intent, hold it)
 - Hengliu: at his hip in its plain scabbard (O052; OC Dress); the Villa Master knows Qiu Shouyi's repair
-- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; a spatial ring with this week's pellets (ten medium Profound Recovering Pellets (three taken on the night of day 6), three Bone Quenching Pellets, three Profound Quenching Pellets, two small Heaven Returning Pellets) and a hundred Purple Profound Coins (the Master's, given once; never part of the weekly issue); the weekly issue from the pellet store; the Sword Management Terrace, the training and trial grounds open to him; the herb gardens and beast areas with Gu Yunting's leave; the Ancestral Hall with the Master at the ceremony; the Heaven's Might Sword Art after it
+- What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; a spatial ring with this week's pellets (ten medium Profound Recovering Pellets (three taken on the night of day 6), three Bone Quenching Pellets, two small Heaven Returning Pellets) and a hundred Purple Profound Coins (the Master's, given once; never part of the weekly issue); the weekly issue from the pellet store; the Sword Management Terrace, the training and trial grounds open to him; the herb gardens and beast areas with Gu Yunting's leave; the Ancestral Hall with the Master at the ceremony; the Heaven's Might Sword Art after it
 - Virgin Seed: intact (O022)
 - Chu Yueli: Sky Profound 7 (C012); Profound Entrances 25 of 54 (O072); back at the Frozen Cloud Immortal Palace with Qingyue (off the page)
 - Paired circulation: grown on day 5 (O051, O072); does not run when Qingyue is not beside him (found on the night of day 5, B-37)
@@ -245,7 +245,7 @@ SPENT: Ling Yuefeng on the page (O053) · the Villa Master hears about True 5 fr
 ### Growth
 - Realm: True Profound 5 (held; firmer on the night of day 6)
 - Powers used: Sheath Sword (one, for the Master); the Returning Current Profound Art in the thick air of the cultivation room
-- Received: the token of the Master's personal disciple; a spatial ring; the weekly issue (ten medium Profound Recovering, three Bone Quenching, three Profound Quenching, two small Heaven Returning); a hundred Purple Profound Coins from the Master, once; the courtyard and its cultivation room; the Terrace, training and trial grounds
+- Received: the token of the Master's personal disciple; a spatial ring; the weekly issue (ten medium Profound Recovering, three Bone Quenching, two small Heaven Returning); a hundred Purple Profound Coins from the Master, once; the courtyard and its cultivation room; the Terrace, training and trial grounds
 - Reputation: two inner disciples on the path see the Master's token on a True Profound stranger; the envy begins
 - Others: Che in Cyan Forest Town and the Scarlet Dragon Mountain Range; Kuangyun's party at the inn
 ### Panels
