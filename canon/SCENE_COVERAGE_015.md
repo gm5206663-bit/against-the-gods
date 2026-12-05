@@ -65,7 +65,7 @@
 | The Flame Dragon | its cave; fights the five and draws them south | S3 |
 | Xia Qingyue, Chu Yueli | the Frozen Cloud Immortal Palace | not on the page (Chapter 16, by letter) |
 | Xiao Lie, Xiao Lingxi | the Fifth Elder's courtyard | not on the page (Chapter 16, by letter) |
-| Xiao Kuangyun, Xiao Moshan | gone east four months ago (B-38) | not on the page; nothing in this span reaches them |
+| Xiao Kuangyun, Xiao Moshan | gone on west four months ago (B-38) | not on the page; nothing in this span reaches them |
 
 ## Adaptation inventory
 

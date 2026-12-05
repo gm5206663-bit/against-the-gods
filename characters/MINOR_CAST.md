@@ -1,6 +1,6 @@
 # Minor cast of arc 1
 
-**Owns: everyone else who appears or matters in canon Ch.1–38, with what this AU does to them.**
+**Owns: everyone else who appears or matters in canon Ch.1–38, with what this AU does to them; Che's New Moon City cast (Ch.58 onward) is added at the end as it reaches the page (the Villa's cast is in `VILLA.md`).**
 
 ---
 
@@ -31,3 +31,7 @@
 | Chief Physician Xiao Gu | the clan's physician; "who would be so bold" at the infirmary (Ch.17) | treats Xiao Yang's bitten fingers and finds Qingyue's frost palm on Yulong (Chapter 06); seals Yulong's stump and finds his cultivation gone (Chapter 07) | CANON + WORKING |
 | The head stableman | — | waited up with lamps for Yuan's promise; names the croton and Xiao Yang's sack (Chapter 05) | WORKING |
 | Xia Dongling, now | (row above) | lives in the courtyard with her mistress; sets the cushions at the bride's tea (Chapter 05); weeps at the bride's return to the Xia house (Chapter 07) | WORKING (W-85, L54) |
+| Pu He | elder of the Black Moon Merchant Guild's New Moon City branch (Ch.58–59) | frightened by Che's core and killing intent (Chapter 20); sends him to the branch in the Blue Wind Imperial City, names Sikong Han and gives the Smoky Red Fairy Dress "to make a friend" (Chapter 21) | CANON |
+| The Guild's clerk | Pu He's clerk (Ch.59) | felt only the first level of the Nascent Profound Realm; told that such experts hide their aura (Chapter 21) | CANON |
+| Sikong Han (司空寒) | Great Elder of the Profound Department of the New Moon Profound Palace, below only the three Palace Chiefs; Xiao Lie saved his only son seven years ago (Ch.59–61) | about forty to look at, a dark robe; "Where is he?", "seven years" (Chapter 21); the debt, the name Yun and Class One are Chapter 22, re-derived (Xiao Lie was never sentenced here, D13, D16) | CANON + WORKING |
+| Senior Brother Zhan | the disciple at the Palace gate (Ch.60) | lets Che in at the Seven Profound Tablet on the new Palace Chief's day (Chapter 21) | CANON |

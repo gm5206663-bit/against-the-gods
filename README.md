@@ -97,7 +97,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 
 ## Latest chapter
 
-Chapter 20, "False Bravado" (canon Ch.57–58 and the Villa, days 149 to about 178: Che carries three hundred and thirty kilograms of pig iron seven hundred kilometres to New Moon City and sells three tenth-rank Fire Spirit Pills at the Black Moon Merchant Guild, then frightens Pu He with the Emperor Profound dragon core; Yuan beats Ling Jie in two exchanges, answers "Frozen Cloud's son-in-law" to their faces, takes the second layer of the Heaven's Might Sword Art and reaches the second level of the Spirit Profound Realm; Qingyue's second letter): drafted 2026-12-04, awaiting the author. Canon Ch.59 opens Chapter 21. Chapters 01–02 accepted; 03–20 drafts.
+Chapter 21, "Seven Years" (canon Ch.59–60 and the Villa, days 179 to about 205: Pu He gives Che the Smoky Red Fairy Dress and names Sikong Han; Yuanba finds him at the steps of the New Moon Profound Palace and tells him what the Palace says of his brother; the Seven Profound Tablet takes him to Sikong Han, who has waited seven years; Yuan clears the closed inner ground of the southern valleys alone, reaches the third level of the Spirit Profound Realm in the chamber under the main peak and begins Elegant Upheaval; Qingyue writes from the third level). Draft for the author's acceptance, in two parts (about 7,700 words). Previous: Chapter 20, "False Bravado".
 
 ## Links & backups
 

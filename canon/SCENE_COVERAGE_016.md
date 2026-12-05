@@ -61,7 +61,7 @@
 | Jasmine | in the Pearl; then out of it, in the cave | S2, S3, S5 |
 | The Burning Heaven Clan's five (Fen Moli and four elders) | the Flame Dragon's core; then flight | heard (S3), S4 panel (Fen Moli, focal) |
 | The Flame Dragon | its cave and its bead | S2, S3, S4, S5 |
-| Xiao Kuangyun, Xiao Moshan | gone east four months ago (B-38) | not on the page; nothing in this span reaches them |
+| Xiao Kuangyun, Xiao Moshan | gone on west four months ago (B-38) | not on the page; nothing in this span reaches them |
 
 ## Adaptation inventory
 

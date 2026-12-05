@@ -62,7 +62,7 @@
 | Jasmine | in the cave; then back in the Pearl | S1, S3–S5 (S3 and S5 focal) |
 | Xiao Lie, Xiao Lingxi | the Fifth Elder's courtyard; no word from Che | not on the page; nothing in this span reaches them |
 | The Burning Heaven Clan's five | fled burned (Chapter 16) | not on the page |
-| Xiao Kuangyun, Xiao Moshan | gone east (B-38) | not on the page |
+| Xiao Kuangyun, Xiao Moshan | gone on west (B-38) | not on the page |
 
 ## Adaptation inventory
 

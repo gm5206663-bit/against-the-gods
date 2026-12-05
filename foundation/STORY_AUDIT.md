@@ -111,7 +111,8 @@ Canon fixes where the people around him stand at the tournament, about day 365 (
 
 | Day | Yuan (WORKING) | Qingyue (AU; canon anchor Earth 3 at 17) | Ling Jie (canon Spirit 3 at Ch.161, Spirit 6 at the tournament) | Ling Yun (canon Earth 3 at 20) |
 |---|---|---|---|---|
-| 172 (now) | Spirit 2 | Spirit 2 (her second letter) | (re-base) True 10 → Spirit 1 about day 75 | Earth 1 |
+| 172 | Spirit 2 | Spirit 2 (her second letter) | (re-base) True 10 → Spirit 1 about day 75 | Earth 1 |
+| 194–205 (now; Chapter 21) | **Spirit 3 on day 194** (actual, O087) | Spirit 3 by about day 183 (her third letter, O087) | Spirit 1 | Earth 1 |
 | about 250 | Spirit 4–5: hunts in the southern valleys, the manual pavilion, the second layer mastered | Spirit 4–5 | Spirit 2 | Earth 1–2 |
 | about 330 | Spirit 7–8 | Spirit 8–9 | Spirit 3 (Ch.161) | Earth 2 |
 | about 365 (tournament) | **Spirit 10, or the gate of the Earth Profound Realm**, where the fifth Sword Tribulation waits. Whether it falls before or at the tournament is a decision for its own time. | Earth 3 (canon) | Spirit 6 (canon) | Earth 3 (canon) |

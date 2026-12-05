@@ -42,6 +42,12 @@ Young, earnest, loud; says what he feels the moment he feels it. Hugs too hard.
 | Xiao Che | friend |
 | Xia Hongyi | son |
 
+## 5b · On the page (arc 2)
+
+- Chapter 08: saw Che expelled; his father held his arm. The next morning he rode the west road to the river crossing and found no one.
+- Chapter 20: writes from the New Moon Profound Palace (there since the second month); has asked at the gate, the outer court and the inns; Yuan writes back that he believes him.
+- Chapter 21 (O087): fifteen and a half, more than two metres twenty; in the Profound Department's Class One through his grandfather's friend, a Vice Palace Chief, without a test (Elementary 4 when he entered); greets Che at the Palace steps as "Brother Che" ("brother-in-law" is Yuan's, D04); the bear hug stopped; tells him the Palace talks of the Villa Master's personal disciple and nobody believed it was his brother-in-law; Yuan's letter reached him ten days before; takes Che to Sikong Han. Jasmine names his veins the Tyrannical Emperor's Divine Veins (more than twice as wide, a different structure; tenfold effort past the Nascent Profound Realm, never the True), which agrees with Chu Yueli's examination (Chapter 11). He does not know it.
+
 ## 6 · Forward
 
 New Moon Profound Palace; his veins; what the missing nine-tenths cost him, and whether anyone ever learns it.

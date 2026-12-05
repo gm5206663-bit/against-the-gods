@@ -4,6 +4,25 @@
 
 ---
 
+## 115th pass · W-139 · 2026-12-04 · owed items closed; Chapter 21 written
+
+The author (W-139, verbatim in AUTHOR_WORDS): "Continue".
+
+**Owed items closed first (commit 4c69f25).**
+- NEGATION density cut in Chapters 17 (13 sentences), 18 (8), 19 (4) and 20 (10); two exclamations restored in Chapter 13; the Chapter 17 and 18 footers given their missing PERSONALITY and COST lines and the Growth claims matched to the prose.
+
+**Mistakes found and fixed this pass.**
+- **Kuangyun's direction.** Chapter 14's town talk and nine records had Kuangyun's party ride on *east* from Cyan Forest Town; canon Ch.61 has him pass through New Moon City on his way home, so it is *west*. Fixed in Chapter 14, WORLD_STATE, POWER_MAP, TIMELINE, BUTTERFLY_EFFECTS, ARC_02, SCENE_COVERAGE_015/016/017 and STATUS (L64 again).
+- **Elegant Upheaval.** The first Chapter 21 draft had Yuan's first try make "three silhouettes of five", which contradicts Chapter 13 and Chapter 20 (Ling Jie's form throws hundreds; its flaw is the three crossing points). Rewritten: a few dozen silhouettes laid evenly, nothing at the crossing points; "Make hundreds without it" (L80).
+- **The pack fight's count.** The draft said eight wolves lay dead but showed six kills, and its eleven strokes did not add up. A paragraph now shows the last five wolves, six more strokes (five brought back), two kills and three fleeing; the fifth stroke "never left the blade". The bite is measured against Chapter 16's (a first-level wolf left no mark; a third-level one bruises through), and "four months ago, at the ninth level" is corrected to "the fourth month, at the eighth level" (Chapter 16).
+- **Day arithmetic.** "eight days before" (day 179 to day 194) is fifteen; the open-ground count now reads seventy-one completed, the seventy-second dying.
+- **CANON COPY risk.** One ten-word run from Ch.60 ("Before I left Floating Cloud City, Grandfather told me to come and find him") rephrased.
+- **Records stale since earlier passes.** POWER_MAP still read the end of Chapter 17 (Spirit 1; Qingyue Spirit 1; Che Elementary 4) and is now at Chapter 21. KNOWLEDGE S-13 had not moved for Lingxi, Xia Hongyi and the clan's Elders after Chapter 20's caravan news. TECHNIQUES had no row for the Six Summits Sword Art (Chapter 19). RELATIONSHIPS lacked the W-138 rebuild's moves. Ch14's B3 line and SCENE_COVERAGE_013's Ling Jie row (True 10) tidied.
+
+**Chapter 21 "Seven Years" (canon Ch.59–60; Yuan days 179–about 205; O087).** Part One 4,180 words, Part Two 3,517. Sources read this pass: the novel Ch.59–62 in English and Ch.59–60 in Chinese (figures in `Sara/study/novel/zh/RAW_CH59-60_CHECK.md`, private), manhua ch.51–52, donghua ep.8 cues 150–270. Canon's 姐夫 at the gate becomes "Brother Che" (D04). Yuan clears the closed inner ground of the southern valleys by Gu Yunting's leave, reaches Spirit 3 on day 194 and begins Elegant Upheaval; Qingyue writes from Spirit 3 and answers the Villa Mistress. Records: facts O087, SCENE_COVERAGE_021, BUTTERFLY_EFFECTS (B-35, B-38, B-40, B-42, B-43, B-45, B-47), STATUS, STORY, WORLD_STATE, TIMELINE T20, RELATIONSHIPS, ADAPTATION_LOG, TECHNIQUES, KNOWLEDGE, TALENT §9, CHARACTER_STATS §5.3–5.4, STORY_AUDIT §5, ARC_02, MINOR_CAST, XIA_YUANBA, TERMS (21 rows; "Vice Palace Chiefs" with its early: reason), README, P-013 paid.
+
+**Open for the author.** Acceptance of Chapters 12–21; re-acceptance of Chapters 01–02; the Six Summits name; the spar outcome; the size of the first three's issue. Canon Ch.61 (owed beat 548) opens Chapter 22.
+
 ## 114th pass · W-138 · 2026-12-04 · Chapters 12–20 rebuilt (Villa thread)
 
 The author (W-138, verbatim in AUTHOR_WORDS) approved the six decisions, the §5 curve and the §7 order: "Okay do".

@@ -60,7 +60,7 @@
 | Jiang Yuan | Heavenly Sword Villa: the practice ground (day 7), his courtyard (day 9) | S1, S3 |
 | Gu Yunting | teaches him on the Master's behalf (O064) | S1, S3 |
 | Ling Yuefeng | comes down to the practice ground on day 7; not told about the Mistress's visit on the page | S1 |
-| Ling Jie | fourteen or fifteen, Spirit Profound; curious about the disciple his father chose; challenges him and loses the third exchange, calls him Senior Brother (O077) | S1, S3 |
+| Ling Jie | fourteen, the tenth level of the True Profound Realm (re-based in the W-138 rebuild; Spirit 1 early in the third month, B-48); curious about the disciple his father chose; challenges him and loses the third exchange, calls him Senior Brother (O077) | S1, S3 |
 | Xuanyuan Yufeng | the Villa Mistress; wants to see the disciple her husband went to Floating Cloud City to see | S3 |
 | Ling Yun | at the Villa; comes running at the noise of Elegant Upheaval (W-110, O077: the Villa's pride would come when his brother uses the Sword Formation on a newcomer, canon Ch.163's "Little Jie!"); shows Yuan the Villa on day 8; not on his mother's visit | S1, S3 |
 | Villa disciples | the practice ground's edge | S1 (seen) |
