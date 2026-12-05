@@ -4,6 +4,10 @@
 
 ---
 
+## 121st pass · W-145 · 2026-12-04 · why the character files and records fell behind
+
+The author (W-145) asked why new people get no files and why the files do not update with the chapters. My check found it true: thirteen people who carry scenes have only a row in VILLA.md or MINOR_CAST.md, Yin Long has nothing, and the files of Qingyue, Xiao Che, Xiao Lie, Chu Yueli and Yuan himself stop between Chapter 07 and Chapter 18. The cause is mine: I updated the documents the gates check and let the rest go, though characters/README says a person's file changes in the same pass. The same failure was found in W-137 and I fixed two files instead of the cause. Recorded as P-019; the fix is the next owed work, before Chapter 22.
+
 ## 120th pass · W-144 · 2026-12-04 · modern things out; canon's answers applied
 
 The author (W-144, verbatim in AUTHOR_WORDS) quoted my four questions back and wrote: "How i can you do … How many times i need don't put your morden thing's here,use canon … What is pocket money, when does canon had". He was right. "Pocket money" is a modern idea; canon pays no disciple coins on a schedule (Ch.135, 141). And canon already answered the other three, so asking him was wrong (L84).
