@@ -45,5 +45,6 @@ Yulong: flawless manners, a mild voice, slaps instead of shouting. Yang: deferen
 - **Chapter 20:** Xiao Lie's letter: he still cannot leave his bed.
 - **Chapter 21:** not on the page (checked W-147).
 - **Chapter 22:** not on the page (checked W-148).
+- **Chapter 23:** not on the page; in Che's measure of the small city: the first of the Xiao Clan's young generation at Nascent 3 at twenty, until the day his brother took his right hand at the clan gate.
 - **Xiao Yang:** limps for life on the foot broken at the stable (Chapter 05); off the page since Chapter 10.
 - **Forward:** a mute, crippled heir in a shut house; his father's grudge (`XIAO_YUNHAI.md`). What the porridge cost him is paid; what the Will's history meant for him is closed.

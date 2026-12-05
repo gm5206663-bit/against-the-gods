@@ -1,6 +1,6 @@
 # CHARACTER_STATS — measurable state of every person on the page
 
-**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning, when Qingyue leaves (day 5, O055), and now (the end of Chapter 22; brought up W-146/W-147, W-148).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
+**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning, when Qingyue leaves (day 5, O055), and now (the end of Chapter 23; brought up W-146/W-147, W-148, W-149).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
 
 Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span not yet read; it is never guessed.
 
@@ -10,12 +10,12 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
 |---|---|---|---|---|---|---|---|---|
-| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow; Spirit 1 under the fourth Sword Tribulation (Chapter 17, O083); Spirit 2 day 172; Spirit 3 day 194 (Chapter 21, O087); **Spirit 4 day 219 (Chapter 22, O088; §4)** | 54 open; each a sword sheath; tempered by the thunder | Sword, Metal, Space active (O033); Fire through the bloodline; thunder taken in (O083) | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (6 Sheath Swords since Chapter 18); the Heaven's Might Sword Art to its second stage (day 165); Elegant Upheaval begun (day 172); Sword-Following Steps; seven dragon manifestations at minor mastery; Twin Circulation | Hengliu (low-grade Earth Profound since the fourth Sword Tribulation, Chapter 18; pattern re-laid for the thunder about day 178) | O003–O005, O009, O010, O014, O017, O033, O083–O087 |
+| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow; Spirit 1 under the fourth Sword Tribulation (Chapter 17, O083); Spirit 2 day 172; Spirit 3 day 194 (Chapter 21, O087); **Spirit 4 day 219 (Chapter 22, O088; §4)** | 54 open; each a sword sheath; tempered by the thunder | Sword, Metal, Space active (O033); Fire through the bloodline; thunder taken in (O083) | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (6 Sheath Swords since Chapter 18); the Heaven's Might Sword Art to its second stage (day 165); Elegant Upheaval begun (day 172), two hundred on day 228; Heavenly Star Frenzy begun (day 228; nineteen copies that cut, day 234; O089); Sword-Following Steps; seven dragon manifestations at minor mastery; Twin Circulation | Hengliu (low-grade Earth Profound since the fourth Sword Tribulation, Chapter 18; pattern re-laid for the thunder about day 178) | O003–O005, O009, O010, O014, O017, O033, O083–O089 |
 | **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 by her first letter, Chapter 16; Spirit 2 by the second, Chapter 20; **Spirit 3 by the third, about day 183, Chapter 21**) | 21 natural → 54 open (night 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
 | **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | Elementary 1; then by canon's path: Elementary 1 in seven days (Chapter 14), Elementary 4 (Chapter 15), **Nascent 1** under the Seed (Chapter 18) and held there by force (Chapter 21); sixteen entrances shown to Sikong Han, thirty-eight forced shut (Chapter 22) | all 54, by the Heretic God's blood (Chapter 13); crimson | Sky Poison Pearl; the Heretic God's veins; fire attribute and immunity to fire (Chapter 18) | Azure Cloud medicine and poison knowledge; the Heretic God Arts (first of the Seven Gates barely bearable); Star God's Broken Shadow, first stage | none on the page | CANON Ch.1, 43–60 |
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
 | **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
-| **Xia Yuanba** | 15 (fifteen and a half by Chapter 21) | Elementary 4; fights on par with sixth | Elementary 4 when Che last saw him; *not restated on the page through Chapter 21*; New Moon Profound Palace, Class One, the Tyrannical Emperor's Divine Veins (canon Ch.60) | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
+| **Xia Yuanba** | 15 (fifteen and a half by Chapter 21) | Elementary 4; fights on par with sixth | Elementary 4 when Che last saw him; **Elementary 6** at the banquet (canon Ch.64; first stated in Chapter 23, O089: half a year of the Palace's pills), among the weaker of the Profound Department; New Moon Profound Palace, Class One, the Tyrannical Emperor's Divine Veins (canon Ch.60) | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
 | **Xia Hongyi** | *not stated through Ch.38* | *not stated through Ch.38*; a merchant, never shown fighting | | | | | | CANON Ch.4 |
 | **Situ Xuan** | 16 | Elementary 8 (O036) | the same | not measured | weak at birth; raised on medicine | | | C032, C033, O036 |
 | **Situ Nan** | about 45 | True 10 (O036) | the same | | | | | C034, O036 |
@@ -34,7 +34,7 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 | Ling Yuefeng | more than fifty; fifty-one at the tournament (Ch.200) | Emperor (broke through at forty-seven, Ch.200) | Villa Master; Yuan's master | O053 |
 | Xuanyuan Yufeng | *not stated* | *to read* | the Villa Mistress | CANON Ch.200–202 |
 | Ling Yun | 19 | Earth 1 (this spring; Chapter 16) | Young Villa Master; won the last tournament at Spirit 9 at seventeen | W-138 |
-| Ling Jie | 15 (day 149) | True 10 at fourteen (day 7); Spirit 1 early in the third month (B-48); still Spirit 1 on day 219 (Chapter 22; his first Spirit Profound beast, a Spirit 2 wolf, day 206) | re-based for Yuan's timeline (canon Spirit 3 at fifteen, Ch.161) | W-136, W-138 |
+| Ling Jie | 15 (day 149) | True 10 at fourteen (day 7); Spirit 1 early in the third month (B-48); still Spirit 1 on day 219 (Chapter 22; his first Spirit Profound beast, a Spirit 2 wolf, day 206); still Spirit 1 on day 235, Elegant Upheaval down to two crossings (Chapter 23) | re-based for Yuan's timeline (canon Spirit 3 at fifteen, Ch.161) | W-136, W-138 |
 | Gu Yunting | *Sara designs* | Sky (level open) | Villa elder; found and tested Yuan | O020 |
 | Ling Wugou | *not stated* | Sky 8, rumoured (Ch.204) | "Scarless Sword" | C041, O056 |
 | Qiu Shouyi | *Sara designs* | *open* | Villa forging hall; names grades | archive 28 |
@@ -42,6 +42,11 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 | Zhuang Kui | 120 | middle Earth | elder; Zhuang Yifan's grandfather | WORKING (O078) |
 | Zhuang Yifan | 22 | Spirit 7 | lost his place among the first three to Yuan (day 148) | WORKING (O085) |
 | Shao Kuan, Fang Lie | 21, 19 | Spirit 4, Spirit 3 | inner disciples of Zhuang Kui's line | WORKING (O086) |
+| Ye Hongling | 17 (Ch.64) | *not stated* | Class One | CANON Ch.64 |
+| Qin Wuyou | looks about sixty (Ch.64) | unfathomable (Ch.64) | Palace Chief of the New Moon Profound Palace; formerly an elder of the Imperial City's Profound Palace | CANON Ch.64 |
+| Xiao Luocheng | 16 (Ch.64) | Nascent 10, near True (Ch.64) | young master of the Xiao Sect's branch in New Moon City | CANON Ch.64 |
+| Murong Ye, Lan Xueruo | 19, 18 (Ch.63) | Nascent 8 (Murong nearly 9), Nascent 8 (Ch.63) | Class One's two geniuses; the Governor's son; Sikong Han's distant relative | CANON Ch.62–63 |
+| Tie Zhancang, Tie Hengjun, Yan Zizai, Fen Hanyan, Murong Hang | *not stated* | *not stated* | the Iron Spear Clan's master and son; the Cloudy Sun Sect's Head Elder; the Burning Heaven Clan's Sixth Elder; the Governor | CANON Ch.64 |
 | Sikong Han | about forty (Ch.60) | *not stated through Ch.61* | Great Elder of the Profound Department, New Moon Profound Palace | CANON Ch.59–61 |
 | Jasmine | looks twelve or thirteen (Ch.41) | far above the empire; her aura alone stopped the Emperor Profound Flame Dragon and she killed it with her hands (Ch.52); no Profound Energy for three months (Ch.54) | the Pearl's spirit | CANON |
 | Pu He | *not stated* | *not stated* | Black Moon Merchant Guild, New Moon City | CANON Ch.58–59 |
@@ -63,9 +68,9 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 ## 4 · Yuan's separate tracks (never merge)
 
-| Track | At the wedding | When she leaves | Now (end of Chapter 22, day 219; brought up W-147, W-148) |
+| Track | At the wedding | When she leaves | Now (end of Chapter 23, day 235; brought up W-147, W-148, W-149) |
 |---|---|---|---|
-| Profound realm | True 3 | True 5 | **Spirit 4** (True 10 about day 138, O081; Spirit 1 under the fourth Sword Tribulation, day 143, O083; Spirit 2 day 172, O086; Spirit 3 day 194, O087; Spirit 4 day 219 on open ground, O088) |
+| Profound realm | True 3 | True 5 | **Spirit 4** (True 10 about day 138, O081; Spirit 1 under the fourth Sword Tribulation, day 143, O083; Spirit 2 day 172, O086; Spirit 3 day 194, O087; Spirit 4 day 219 on open ground, O088; settled to its edges on the third chamber night, day 224, O089) |
 | Entrances | 54 | 54 | 54 |
 | Sword Tribulations | 3 of 9 | 3 of 9 | 4 of 9 (the fourth, Chapter 17); the fifth at the gate of the Earth Profound Realm |
 | Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit | Intent carries the thunder since the fourth Sword Tribulation (numbs a Spirit 7's arm, Chapter 19); on the three crossing points of Elegant Upheaval (Chapter 20) |

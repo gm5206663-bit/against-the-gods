@@ -20,7 +20,7 @@
 | Che measures his pace against his brother, and she hears of a brother at the Villa | the AU's Yuan (B-47) | WORKING (Chapters 18, 20) |
 | She first appears on night 1 at the hill as a poisoned red-haired girl who vanishes into the Pearl | canon Ch.10–13, moved with Chapter 05 | CANON (moved) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** her body back (the three conditions); Che strong enough to be useful; pretty clothes, which she will not admit.
 - **Fears:** her own weakness for three months (one left); being treated as a child.
@@ -55,6 +55,7 @@
 - **Chapter 20:** "fight people"; the first Gate as a last resort; alarm at the core.
 - **Chapter 21:** the Smoky Red Fairy Dress; "Daughter"; "we are truly alike"; the Tyrannical Emperor's Divine Veins.
 - **Chapter 22:** silent in the Elder's Hall; outside, "How long are you planning to stay here?"
+- **Chapter 23:** silent in the Pearl; not on the page (checked W-149).
 
 ## 8 · Forward
 

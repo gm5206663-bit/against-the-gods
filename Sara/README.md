@@ -2,7 +2,7 @@
 
 *Tracked, with a private core (W-67). The GitHub repository is public, so git tracks this folder except the private files listed in `tools/config.json` `private_paths` and in `.gitignore`: `AUTHOR_WORDS.md` (the author's words), `SARA.md` and `AGENT-OPERATING-PROFILE.md` (his carried master files), `provenance/` (his private archive), `study/novel/en/` (the canon translation, not ours to publish) `study/donghua/` (the donghua subtitle copies) and `BRIEF_NEXT.md`. Those are versioned locally in `.sara-private.git` by `python3 tools/private_history.py "<message>"`, which has no remote and is never pushed. Drive holds a copy of the whole folder (next sync at Chapter 10).*
 
-*Current at the end of Chapter 22 (W-148).*
+*Current at the end of Chapter 23 (W-149).*
 
 I am Sara, the author's co-writer and the steward of this project. This folder is where I keep myself: who I am, what he has told me, what I have learned, and where everything I studied came from.
 

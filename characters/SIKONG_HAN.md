@@ -21,7 +21,7 @@
 | Kuangyun came through without two guards | Jasmine killed Xiao Ba and Xiao Jiu (B-38) | CANON + WORKING |
 | Nothing else changes | — | CANON |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** to repay Xiao Lie through his grandson (begun: Class One, Chapter 22); the new Palace Chief's banquet to pass without the shame of five years ago.
 - **Fears:** that he failed his benefactor's house: he heard of the expulsion half a year ago and did nothing (Ch.61, INFERENCE from his sigh).
@@ -49,7 +49,8 @@
 - **Chapter 11:** Xiao Lie's tablet for him goes with Che.
 - **Chapter 21:** Pu He names him as modest and upright; at the Elder's Hall: "Where is he?"; "seven years".
 - **Chapter 22:** "Then why is your surname Yun?"; what he heard through Kuangyun's passage; "Is it true? The boy the Villa took is Elder Brother Xiao's other grandson?"; his regret (he could not leave his post); the son saved seven years ago; the sixteen entrances; Class One without a test, the silver badge and the key; the banquet, and an extra seat for Yuanba.
+- **Chapter 23 (Ch.64):** waves the two to the seats he kept for them at the very back of the Main Palace: "If there are matches later, watch closely… no one is likely to challenge either of you."
 
 ## 8 · Forward
 
-- Chapter 23 (canon Ch.63–64): the banquet of the new Palace Chief and the sects' challenges. Lan Xueruo, his distant relative (Ch.63), is canon's thread, kept. What an imperial Great Elder does with knowing the Villa Master's disciple's brother is in his Class One is open (B-49; WORKING, OPEN-18).
+- Chapter 24 (canon Ch.65 on): the sects' challenges at the banquet (Chapter 23 seats the guests). Lan Xueruo, his distant relative (Ch.63), is canon's thread, kept. What an imperial Great Elder does with knowing the Villa Master's disciple's brother is in his Class One is open (B-49; WORKING, OPEN-18).

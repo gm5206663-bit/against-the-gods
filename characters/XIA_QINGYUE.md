@@ -49,9 +49,9 @@ Yuan loved her through all their years; that is his side (O008). Her side is jus
 - **Fears:** being made someone's possession: by a sect, by Kuangyun's kind of man, by fate. Losing her freedom to a rule.
 - **Hidden:** her True 10. She lets the city believe Elementary 10.
 
-## 4b · Wants and fears (end of Chapter 22; brought up W-146, W-148)
+## 4b · Wants and fears (end of Chapter 23; brought up W-146, W-148, W-149)
 
-- **Wants:** Yuan beside her, level for level ("Don't fall behind me", every letter); the Palace Master's decision; to answer the Villa Mistress herself one day.
+- **Wants:** Yuan beside her, level for level ("Don't fall behind me", every letter); the Palace Master's decision; to answer the Villa Mistress herself one day (her written line was given for her before the elders on day 235, B-52; she does not yet know).
 - **Fears:** the Palace Master's question about who opened her veins, and what the Palace will do with the answer (B-35); sleeping alone ("I do not like it", Chapter 16).
 - **Hidden:** the closing line of her third letter, below the fold where the Xia steward will not see it (Chapter 21).
 
@@ -76,6 +76,11 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 |---|---|
 | Knows | his letters: the Villa, the ceremony, the tribulation and the Spirit Profound Realm, the Villa Mistress's "witch"; the fire core is his; the Palace Master has asked who opened her veins and whose disciple he is, and she told her (B-35); Yuan's reply to her third letter is on its way north (sent day 206), not yet read |
 | Does not know | where Che is; the third level he reached eleven days before her letter came; the Palace Master's decision |
+
+| | End of Chapter 23 (day 235; she is not on the page) |
+|---|---|
+| Knows | as at the end of Chapter 22; whether Yuan's reply of day 206 has reached her is not on the page |
+| Does not know | his fourth level (day 219); that her line was given to the Villa Mistress in front of the elders on day 235 and answered ("Write back to your wife that the Villa Mistress has heard her", B-52), which is the first line of his next letter, not yet sent; Heavenly Star Frenzy; where Che is |
 
 ## 7 · Bonds
 
@@ -110,6 +115,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Chapter 20 (second letter):** the second level; the core under her pillow; her master says she reads his letter too often.
 - **Chapter 21 (third letter, about day 183):** the Palace Master's question; the third level; on the back: "Tell the Villa Mistress that the witch is at the third level."
 - **Chapter 22 (not on the page):** Yuan writes back on the caravan night (about day 205) and the letter goes north on day 206: "Let her ask. The next time she asks, you will be able to tell her more"; the Villa Mistress will be told the witch's line "in front of the elders, so that I can see her face". On day 219 he reckons thirty-six days since she wrote the third level, and reaches the fourth.
+- **Chapter 23 (not on the page):** her line given to the Villa Mistress in front of the elders on day 235 (B-52); the answer: "Write back to your wife that the Villa Mistress has heard her"; Yuan begins his next letter that night; in Che's measure, the Elementary 10 at sixteen the city saw.
 
 ## 9 · Forward
 

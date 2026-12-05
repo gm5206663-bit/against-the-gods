@@ -16,7 +16,7 @@
 | A blood enemy since day 2: Yuan's aura broke Xiao Yang's left foot at the stable, and he limps for life | Xiao Yang's part in the porridge (O045) | WORKING |
 | In the Elders' hall he throws his full Spirit 1 aura on Yuan, fails to move him, and ends with three Sheath Swords at his throat, brow and heart and blood on his collar | O039, O054, O057 | WORKING |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** the Fifth Elder's house brought down; his grandson's foot paid for.
 - **Fears:** the Sheath Swords; the Villa that now stands behind the boy; a clan that has remembered whose grandson Yuan is (Chapter 20).
@@ -45,6 +45,7 @@
 - **Chapter 11 (day 5):** at Xiao Lie's gate behind the Clan Master, the bandage on his throat; Ling Wugou's eye passes over it.
 - **Chapter 20:** Xiao Lie's letter: three of the clan's Elders came to his gate with gifts; it does not name them.
 - **Chapters 21–22:** not on the page (checked W-148).
+- **Chapter 23:** not on the page (checked W-149).
 
 ## 7 · Forward
 

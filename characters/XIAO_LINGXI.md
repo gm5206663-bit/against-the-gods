@@ -81,6 +81,7 @@ The girl's will, the Ancestral Will, and the Ancestral God are three things (arc
 - **Chapter 20:** writes the second letter; below it: "Your grandfather says Che is stubborn, and that he will write when he has something he can boast about, and not one day before." Yuanba writes that she asked him to look for Che.
 - **Chapter 21:** writes the third letter.
 - **Chapter 22:** not on the page; Che tells Lan Xueruo "There is one at home" who would not mind "a few more"; Lingxi promised him no such thing, and would pinch his arm black and blue if she heard.
+- **Chapter 23:** not on the page; Che tells Yuanba she promised he could find a few more (a lie, and his arm would be black and blue for a month); Yuanba tells Ye Hongling that Che "only has Little Aunt waiting at home" (B-51).
 
 ## 9 · Forward
 

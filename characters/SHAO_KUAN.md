@@ -15,7 +15,7 @@ Not in the novel. Built to canon's scale for a great sect's inner disciples who 
 | Shao Kuan | twenty-one; the fourth level of the Spirit Profound Realm; six years in the Villa; of Zhuang Kui's line, a step behind Zhuang Yifan | WORKING (O086) |
 | Fang Lie | nineteen; the third level of the Spirit Profound Realm; of Zhuang Kui's line; beside Shao Kuan | WORKING (O086) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Shao Kuan wants** the Master's eye, which he never had ("six years, and the Master has never looked at me twice", Chapter 14); **fears** being passed by a junior for good.
 - **Fang Lie wants** what his senior wants.
@@ -39,6 +39,7 @@ Not in the novel. Built to canon's scale for a great sect's inner disciples who 
 - **Chapter 18 (day 147):** Shao Kuan on the path to the forging hall; his pressure meets the dragon presence; Ling Yun: "Let him pass."
 - **Chapter 20 (day 154):** both at the pellet store: the count of the issue, "Frozen Cloud's son-in-law"; Yuan offers the square; Shao Kuan walks away.
 - **Chapters 21–22:** silent at the pellet store while the steward reads the register (Chapter 21, B-42); not on the page in Chapter 22, where his elder's brother's grandson is the outer disciple the third wolf tore (checked W-148).
+- **Chapter 23:** not on the page (checked W-149).
 
 ## 7 · Forward
 

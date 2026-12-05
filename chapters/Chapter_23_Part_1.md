@@ -1,0 +1,189 @@
+# Chapter 23 — The Main Palace (Part One)
+
+```card
+STATUS: draft
+CANON BASE: Ch.63 · Ch.64 — Yuanba's mouth falls open at Che's answer; Murong Ye's eyes go cold; Lan Xueruo is not offended, calls him an interesting little junior, says she must go to the Medicine Department for pills because tonight's banquet may bring a hard fight, winks and leaves; Che watches her go and judges that her status cannot be simple; Murong Ye's hand on his shoulder, unfriendly; she does not turn to call him, so his feeling is one-sided; "little junior Yun", how did you sneak into Class One, learn what not to do, stay far away from Lan Xueruo, I have many ways to throw you out of the Palace; he knows Yuanba is a merchant's son from a small city and does not hesitate to mock; Che: his eyes have grown to the top of his head; Yuanba used to it, angry now because Che is threatened; the vice Palace Chief behind Yuanba; Murong Ye the Governor of New Moon City's son, nineteen, eighth level of the Nascent Profound Realm, nearly the ninth, no one dares provoke him; courting Lan Xueruo, the acknowledged pair, petty, be careful; Lan Xueruo: Sikong Han's distant relative, entered half a year ago with Yuanba, never speaks of her home, eighteen, eighth level, the most talented in the Palace; Che's measure of Floating Cloud City against New Moon City (Xiao Yulong, Xia Qingyue, Xiao Lie at the tenth level of the Spirit Profound Realm only upper-middle among his age here); the serious matter: the name he is called, the conquest speech, "Boss"; the slip that comes straight back; the Medicine Department's set, the lowest Profound Recovering and Profound Opening Pellets at forty to fifty percent; the quarters beside Yuanba's, small and complete; his first bed in half a year; sleep from noon to evening; Yuanba's knock and his hope that Che will not go; "Of course I'm going"; the Main Palace in a sparse bamboo forest at the Palace's heart; not a fifth of the seats filled, the sects late on purpose, a contempt · Ch.64: Murong Ye at the door, "Leave at once", "two pieces of trash", if you shame the Palace; a whole afternoon behind Lan Xueruo and not one look from her; Che tugs Yuanba's arm, "Let's go in"; Sikong Han's seats at the very back; watch and learn, no one will challenge you; about thirty of the Profound Department's best out of three thousand; Lan Xueruo in the centre of the first row; Yuanba at the sixth level of the Elementary Profound Realm does not belong here, Che is a stranger; Ye Hongling in fiery red, seventeen, Class One; Yuanba's slip; "I won't marry so early", "come to me"; Yuanba shrinks; Palace Chief Qin Wuyou, about sixty, an elder of the Imperial City's Profound Palace, a month in the post; Tie Zhancang of the Iron Spear Clan and his youngest son Tie Hengjun with seven disciples, half a month ago, the gift, the praise; "too harmonious"; Iron Spear's good name; the Cloudy Sun Sect's Head Elder Yan Zizai; the Profound Heart Sect, the Seven Deadly Sword Pavilion, the Stormy Profound Palace, seven or eight disciples each, the Palace Chief greeting each in person; the Burning Heaven Clan's outer sect late, Sixth Elder Fen Hanyan in red with flame patterns, the heat; the Xiao Sect's branch last, led by a youth of about sixteen or seventeen with one man in his forties and six disciples under twenty; "Junior Xiao Luocheng of the Xiao Sect"; neither humble nor proud, which is arrogance; sixteen, young master of the branch, number one of New Moon City's younger generation, tenth level of the Nascent Profound Realm, near the True Profound Realm; Lan Xueruo's face grows serious; "your father did not come?" unwell, I come in his place; the other heads came or sent a Head Elder, the Burning Heaven Clan a Sixth Elder; the branch sent juniors, naked contempt; the Palace Chief laughs it off; the seating: the two branches first, the five sects, then Governor Murong Hang, who does not dare be displeased; the medium clans tremble
+EVIDENCE: I
+WITNESS: W-01 (Ch.63–64 read in full in the English translation, and the Chinese original 第63章 主殿 and 第64章 一戰驚城(一) (黃金屋 mirror, 35394,8592634–8592635; checked: 十九歲 入玄境八級 快突破到入玄境九級, 城主, 司空長老的遠房親戚, 半年, 十八歲, 藥之府, 回玄丹和通玄丹 成色都在四到五成, 老大, 竹林 主殿, 初玄境六級, 三十來個, 葉紅菱 十七歲, 秦無憂 六十歲上下 一個月前, 鐵戰蒼 鐵橫軍, 云陽宗首席長老炎自在, 七八名弟子, 焚天門第六長老焚寒煙, 十六七歲, 蕭宗蕭洛城, 入玄境十級, 慕容航); Ch.65 read to fix the stop), W-04 (manhua ch.54–55 viewed page by page this pass), W-05 (donghua season 1 ep.8, English subtitle cues 259–394 as recorded in the earlier passes; the track could not be fetched again this pass, recorded in canon/SCENE_COVERAGE_023.md)
+STAGING: O089 (WORKING: canon's "don't call me brother-in-law" re-based for a world where Yuanba's brother-in-law is Yuan (D04): Yuanba introduces Che as "my brother-in-law's brother", and Che, who will stand on his own name in New Moon City, asks him to stop; canon's three names become "Boss" by the same road; canon's "you already have my sister" becomes Yuanba's worry about Lingxi, and Che's conquest speech stays; canon's measure of Floating Cloud City against New Moon City keeps Xiao Yulong, Xia Qingyue and Xiao Lie and adds his brother, who left at the fifth level of the True Profound Realm at sixteen; Murong Ye has heard Yuanba's boast and believes none of it (B-43); Ye Hongling hears "brother-in-law" and asks whether Che is married, and Yuanba's correction makes it worse; at the Xiao Sect's branch Che remembers that it feasted Xiao Kuangyun half a year ago (B-38); Yuan's thread days 224–235: the third night in the chamber; the half breath found by counting; a hundred, each one home, the morning after; Elegant Upheaval to two hundred; the Master shows Heavenly Star Frenzy once; a dozen copies with sword aura; Ling Jie's crossings from three to two; the elders' meeting at the turn of the month; Zhuang Kui closes the matter of the valleys and not the matter of the shoulder; the Villa Mistress hears the witch's line in front of the elders) · carried in the State and the scene: O070 (Qingyue's Heavenly God's Spiritual Veins); O077 (his standing, the weekly issue, the first three's monthly chamber); O083 (the refined thunder through his sword aura); O086 (the second stage, Elegant Upheaval given); O087 (Spirit 3, the hundred in the chamber, Yuanba's "Brother Che", Qingyue's third letter); O088 (Spirit 4 on open ground, the third wolf, Zhuang Kui's ruling answered, the bottle)
+OC PRESENT: yes — spends the third night in the chamber under the main peak counting the breaths each stroke takes to come home; brings a hundred second-stage strokes home on open ground, each one before the next, the morning after; lays two hundred silhouettes of Elegant Upheaval with nothing gathered at the crossings; sees Heavenly Star Frenzy once and sends Hengliu up into a dozen copies that carry its sword aura; stands before the elders at the turn of the month; gives the Villa Mistress his wife's message to her face, in front of them all
+```
+
+<!--
+Draft for the author's acceptance. Canon Ch.63–64 (Murong Ye's warning; the Governor's son and Sikong Han's distant relative; the measure of the small city against the big one; "Boss"; the Medicine Department's pills; the quarters and the sleep; the Main Palace; Murong Ye at the door; the back row; Ye Hongling; Qin Wuyou; the seven powers arriving one after another; Xiao Luocheng; the seating) and Yuan's days 224–235 at the Villa; both threads alternate (W-105, O073).
+The span stops at the end of Ch.64, canon's own chapter line: everyone seated. Ch.65 (the toasts, the half-time boredom, Xuan Ao's proposal and the first challenge) opens Chapter 24.
+Yuanba's "brother-in-law" was always Yuan's (D04, O087). Canon's "don't call me brother-in-law, or the beauties will know I'm married" becomes "don't introduce me as your brother-in-law's brother": in this world the name that follows Che everywhere is his brother's. The reason Che gives is canon's (the beauties of Class One), and the reason under it is his own: he came to New Moon City alone and means to be known by his own name. Che is not married; Lingxi is his sweetheart (USER, W-29). Canon's "Brother-in-law, it slipped out" becomes "my brother-in-law's brother" slipping out, twice.
+Canon's line "in this life it's unknown whether I'll see your sister again" belongs to a marriage Che does not have here and is not used.
+The donghua's "Brother… boss" (ep.8, W-130 cues) agrees with the road to "Boss".
+The author's laws carried: W-44/W-122 no forced peace (Murong Ye, the Xiao Sect's contempt, Zhuang Kui's shoulder, the Villa Mistress); W-45 his real personality (the message given in front of the elders); W-115/116 growth never held down (a hundred each one home; two hundred; Heavenly Star Frenzy begun); W-136 the Master's arts, his receipts and his rule on the page; W-96/W-124 butterflies in both threads. Sara's design: O089.
+Coverage: canon/SCENE_COVERAGE_023.md (L56); plan: foundation/ARC_02.md.
+Butterflies first (W-96): B-51 (Che asks Yuanba to stop calling him his brother-in-law's brother; "Boss"); B-52 (the witch's line given in front of the elders); B-43 (Murong Ye and Ye Hongling and the boast); B-38 (the branch that feasted Kuangyun); B-40 (the Villa Mistress); B-50 (the matter of the valleys closed, the shoulder not).
+-->
+
+# Part One
+
+## Boss
+
+Yuanba's mouth fell open so wide that his whole face changed shape, and his eyes very nearly came out of his head.
+
+Murong Ye's eyes narrowed. The look he gave Yun Che turned cold all at once, and a faint sneer came out through his nose.
+
+Lan Xueruo only smiled, and sweetly. "What an interesting little junior brother. It seems the days ahead won't be so dull after all." She tilted her head. "Then your senior sister will stop chatting with you for now. There's a banquet tonight, and there may be a hard fight at it. We have to go to the Medicine Department first and get some pills that might be of use. We'll see each other again, all right?"
+
+"Goodbye, Senior Sister."
+
+She gave him a playful wink with her left eye and walked away with a light smile, and a faint fragrance went with her. His words had been a little frivolous, yet they seemed only to have fixed him more firmly in her memory.
+
+Yun Che turned his head and watched her slender figure go, without hiding his admiration in the least. A face that could turn the world upside down, a noble and graceful air, and not a trace of arrogance with it, only warmth… She really was a girl few men could resist. *But a girl like that is not someone of ordinary standing either.*
+
+A hand came down on his shoulder, and not in a friendly way.
+
+He turned around. Murong Ye was looking at him coldly. Yun Che smiled faintly. "Senior Brother Murong, is there something you need from me? Come to think of it, weren't you walking with Senior Sister Xueruo?"
+
+Lan Xueruo was already a long way down the path, walking on alone, and she seemed quite unaware that he had stayed behind. *So it is not what I thought at first,* Yun Che decided. *Most of it is on his side.*
+
+Murong Ye's eyes narrowed further. The contempt in them was open now, and he looked at Yun Che the way one looks at someone far beneath one. "Your name is Yun Che, isn't it? Little Junior Brother Yun, I don't know what method you used to slip into our Class One. But as your senior, there are a few things I must remind you of. Now that you are in Class One, learn properly what you should do and what you should not, so that you won't blame me for not warning you when you suffer for it." His voice dropped. "And remember this clearly. Stay away from Lan Xueruo from now on. The further, the better. If I see you talk to her like that again, don't forget that I have more than enough ways to have you thrown out of the New Moon Profound Palace. Hmph."
+
+When he had finished, his eyes swept over Yun Che and Yuanba once more, and he walked off quickly after Lan Xueruo. He knew who Xia Yuanba was: a merchant's son from a small, remote city, who for half a year had been telling anyone who would listen that his brother-in-law was the Villa Master's personal disciple at Heavenly Sword Villa. Not one person in Class One believed him. A friend of a boy like that, newly arrived from the same small city, could only be someone without a name or a family behind him. Murong Ye saw no reason at all to hold back.
+
+Yun Che glanced after him and gave a cold little laugh. "That one's eyes have grown right up to the top of his head."
+
+"He's always like that. I got used to it long ago." Yuanba's face was angry and helpless at once. When Murong Ye looked down on him, he had never really minded. But this time Murong Ye had threatened Brother Che, and anger rose up in him from somewhere deep. Then he thought of the other's strength and his family, and there was nothing he could do about it. For himself it might be all right, because the Vice Palace Chief stood behind him. For Brother Che, it might truly be impossible to stay.
+
+"It seems this Murong Ye isn't just anybody," Yun Che murmured.
+
+Seeing Yun Che so calm, Yuanba relaxed a little and lowered his voice. "His father is the Governor of New Moon City! And his talent is frightening too. He's only nineteen this year and he's already at the eighth level of the Nascent Profound Realm. They say he's almost at the ninth. In the whole New Moon Profound Palace, nobody dares provoke him."
+
+"The Governor's son? Heh. I see." Yun Che laughed softly. Then he said, "He's courting Lan Xueruo, isn't he?"
+
+"Mm. Senior Sister Xueruo is beautiful and gentle, so lots of senior brothers like her. But everyone takes her and Senior Brother Murong as a pair, because nobody dares compete with him. So the ones who like her never dare go near her." Yuanba's voice turned strange. "Brother Che, you're the first person I've ever seen who dared talk to her like that. You have to be careful of Murong Ye from now on. He's strong, but he's also very petty."
+
+"That's easy enough to see." Yun Che shrugged, plainly not taking the warning to heart. "Yuanba, where does this Lan Xueruo come from? I can tell her family is anything but ordinary. Why would she come to the New Moon Profound Palace?"
+
+Yuanba shook his head. "That, I don't know either. I only know she's supposed to be Elder Sikong's distant relative, and she came into the Profound Department at the open intake half a year ago, the same time as me. She's never said where her home is. But Senior Sister Xueruo is really amazing. She's only eighteen and she's already at the eighth level of the Nascent Profound Realm. She's the most talented person in the whole Palace, even more than Senior Brother Murong."
+
+Both at the eighth level. Murong Ye at nineteen, Lan Xueruo at eighteen. Her talent was plainly the greater.
+
+Yun Che measured it against what he knew. In Floating Cloud City, Xiao Yulong had been the first of the Xiao Clan's young generation at the third level of the Nascent Profound Realm at twenty, until the day his brother took his right hand at the clan gate. Xia Qingyue had shown the tenth level of the Elementary Profound Realm at sixteen, and the city had called her a talent seen once in a hundred years. Either of these two was far beyond both of them. And youths of this level would not be rare inside the great sects of New Moon City. Next to this place, Floating Cloud City really did deserve to be called small and forgotten. Grandfather, at the tenth level of the Spirit Profound Realm, was the strongest man in Floating Cloud City. Here, among men of his own age, he would stand in the upper ranks, but he could not stand at the top.
+
+Then there was his brother. On the morning Jiang Yuan left Floating Cloud City with the Villa's elder, he had been at the fifth level of the True Profound Realm, at sixteen. Neither of the two geniuses of the New Moon Profound Palace had reached the True Profound Realm yet. And that had been half a year ago, before the Villa.
+
+Yun Che let the thought go and turned to Yuanba with a solemn face. "Yuanba. There is a very serious matter I have to discuss with you."
+
+"Uh… what is it?" Seeing his expression, Yuanba grew nervous.
+
+"From now on, you are not allowed to introduce me as your brother-in-law's brother."
+
+"Why?" Yuanba's eyes went wide.
+
+Yun Che patted his shoulder and let his gaze drift into the distance. "From what Senior Sister Xueruo said, there are a lot of beauties in our Class One, aren't there?"
+
+"Er… it seems so. But Senior Sister Xueruo is still the prettiest."
+
+Yun Che's eyebrows twitched, and he spoke in a voice full of righteousness. "Since there are so many beauties in Class One, if you go around telling everyone I'm your brother-in-law's brother, every one of them will look at me and see my brother! How am I supposed to get to know those beautiful senior sisters and junior sisters as myself?"
+
+That was the reason he said aloud. The other one he kept. He had come to New Moon City alone, with nothing but his own name, and he meant to be known by it.
+
+"…" Yuanba's mouth opened and his head stopped working for a good three breaths. Then he said weakly, "But, Brother Che… you have Little Aunt already. If you go around with other girls… wouldn't that be a bit…"
+
+"No, no." Yun Che waved his hand and spoke in deadly earnest. "What I told Senior Sister Xueruo, about Lingxi not minding if I find a few more, that really is what she promised me." He did not blink. Lingxi had promised nothing of the kind, and if she ever heard of this, his arm would be black and blue for a month. "Besides…"
+
+He looked into the distance, and his gaze turned deep. "A man pursues only two things in his life. One is to conquer the world, and the other is to win women. Conquering the world takes a man to a new height in his life. Winning women is what makes that life worth looking at. If a man cannot win the woman he wants, then even if he conquers the whole world, he stands on the summit alone, and every place he looks is lonely. Yuanba, don't you think what your Brother Che just said is right?"
+
+"…" Yuanba did not really understand any of it, but he still felt it sounded very impressive.
+
+"Then if I can't call you my brother-in-law's brother, what do I call you?" From childhood Yuanba had known Yun Che only as Brother Che, the brother of the man who would marry his sister, and his head, which did not turn corners easily, could not think of anything else on such short notice.
+
+"Hm, about that… You can call me Big Brother, or Boss, or Brother Yun, or Senior Brother Yun, or just Yun Che… In short, just don't introduce me as anybody's brother."
+
+"Oh! Oh! Then I'll call you Boss from now on! All right?"
+
+"That's fine."
+
+"Boss, Boss, Boss… Hmm, it still feels a bit strange. Ah, right. Senior Sister Xueruo said she was going to the Medicine Department for pills, to be ready for tonight's banquet. Should we go too? Someone who's just come into the Profound Department can get a set of pills from the Medicine Department straight away. You can get one set a month. My brother-in-law's brother should…"
+
+"…Yuanba."
+
+"Ah! I forgot! I'll be careful, I really will. Then, Boss… should we go to the quarters first, or the Medicine Department?"
+
+## The Third Night
+
+On the evening of day 224 Yuan went down into the cultivation chamber under the main peak for the third time.
+
+It was the place among the inner court's first three that gave it: one day and one night a month, from day 164. The first night had given him a thousand tries at the second stage of the Heaven's Might Sword Art; the second had given him the Master's hundred and the third level of the Spirit Profound Realm. Five days ago he had broken through to the fourth level standing up on the open practice ground, and the new level had already settled on the ground the nine strokes of the tribulation had laid. He did not need the chamber for a realm tonight.
+
+He needed it for half a breath.
+
+*The hundredth stroke went out before the ninety-ninth was home.* The Master had said it on the practice ground with Ling Jie listening, without any sharpness. *On the arena it is half a breath in which you have nothing in your veins and a man in front of you who knows it.*
+
+The stone door closed behind him. The Profound Energy of the whole range gathered in the room as thick as it had the first time, so thick that the air pressed on his skin. He sat down in the middle of the floor with Hengliu across his knees, and for a long while he only breathed.
+
+Then he understood why the chamber had hidden the fault from him. In here, the moment a stroke emptied his Profound Veins, the room poured energy back into them from outside. On the ninety-ninth stroke on day 194 his veins had been full again before his own energy came home, and he had never once felt the gap. On the open ground there was nothing to fill it, and the gap had opened at his elbow.
+
+*So the room is no use for this,* he thought, *unless I stop it helping me.*
+
+He could not shut out the energy of a whole mountain. But he could stop drawing on it. He closed the Returning Current Profound Art down to its narrowest thread, until it carried only his own energy and nothing of the room's, and let the room's energy press on his skin without taking any of it in. Then he stood up, raised Hengliu, and cut the second stage of the Heaven's Might Sword Art into the empty air of the chamber, slowly.
+
+The energy went out with the stroke and did not turn back until the stroke ended. Then it began to come home along his father's road, up through the wrist, past the elbow, past the shoulder, down into his Profound Veins. He held the sword still and counted breaths.
+
+Four. Four breaths and a little more, from the end of a stroke to the last of its energy reaching his veins.
+
+He cut again, and counted again. Four and a little more. A third time. The same.
+
+Then he cut at the pace he had used on day 219, when he had been hurrying for the hundredth, and he felt the place where it went wrong. He had begun each new stroke when the returning energy passed his shoulder, because at the shoulder it felt as though it was home. It was not home. A breath remained between the shoulder and the veins, and in that breath the new stroke was already drawing on what had not yet arrived.
+
+*Not the shoulder. The veins.*
+
+He cut ten strokes the slow way, waiting each time until the last of the energy had settled before the next went out. Then twenty. Then he cut faster, and stopped himself every time he felt the old habit begin at the shoulder. By midnight he could feel the difference without counting. By the time the chamber's lamp had burned to a stub he had cut more than six hundred strokes, and not one of them had gone out before the one before it was home.
+
+His Profound Veins, which had held the fourth level for five days, had been full the whole night without the room's help, because he had taken nothing from it. When the door opened at dawn, he went out tired and very hungry, and with the fourth level settled to its edges.
+
+Ling Jie was at the practice ground with his sword on his back and the basket in his hand. He looked at Yuan's face. "You didn't break through again, did you?"
+
+"No," Yuan said, and took a bun. "I learned to count."
+
+He ate three, drank from the spring, and asked the Master, who had come down from his courtyard as he did every morning, for a hundred.
+
+Ling Yuefeng nodded once and stood at the edge of the ground with his hands behind his back.
+
+The first stroke went out, and Yuan waited until its energy was in his veins. The second went out. By the twentieth Ling Jie had stopped eating. By the fiftieth he had sat down on the grass. Each stroke took the same time as the one before it, and none of them hurried. The sun climbed above the eastern peaks and then above the trees. On the ninety-ninth Yuan felt the energy come past his elbow and past his shoulder, and he stood still. Only when it reached his Profound Veins did the hundredth go out.
+
+The stroke finished. The energy came back. All of it.
+
+"That took you from dawn nearly to noon," Ling Jie said. "On day 219 you did it before the buns were cold."
+
+"On day 219 I did it wrong."
+
+The Master came across the ground and stopped in front of him. "Each one home before the next goes out," he said. "That is the art. Now it is slow." He said it as a fact. "Shorten it. Not by starting sooner. By bringing it home faster. The road your father laid can carry more than you put on it."
+
+"Yes, Master."
+
+"And Elegant Upheaval?"
+
+"A hundred and some," Yuan said. "Hundreds by the turn of the month."
+
+The Master looked at him a moment longer, and then went back up the slope without another word. Ling Jie watched him go.
+
+"He didn't say you were wrong," Ling Jie said. "That's the most he says to anybody."
+
+## The Medicine Department
+
+Yun Che followed Yuanba to the Medicine Department first and received his set of pills. They were exactly what he had expected… the lowest grade of Profound Recovering Pellets and Profound Opening Pellets, and none of them reached more than forty or fifty percent of what such a pill could be. With pills of this level to support them, the disciples here stood far below those of the great sects, and it was no surprise at all that the New Moon Profound Palace's strength had stayed where it was for so long.
+
+He put the set away without a word. On the Azure Cloud Continent he had refined pills far above these with his own hands, and he had nothing to say about them.
+
+The quarters Sikong Han had arranged for him were right beside Yuanba's. The room was small, but it was clean and well made and had everything in it a person needed, which was a good deal better than he had expected. For half a year he had been on the road, and now at last he had somewhere to set down his feet and sleep. He stood in the doorway for a moment longer than he needed to.
+
+He lay down on the narrow bed and was asleep almost at once. For half a year he had slept in the wilds. He had passed every night of it under trees and against rocks, and he had forgotten the feel of a bed under him. He slept deeply and without moving from noon until evening, until Yuanba knocked on his door.
+
+"Boss, are you awake? The banquet is about to start… are we still going?"
+
+Yuanba knew very well what might happen at that banquet, and in his heart he would rather Yun Che did not go. If he went, someone might challenge him, and the one who challenged him might hurt him on purpose.
+
+Yun Che opened his eyes and sat up at once. "Of course I'm going! Give me a moment and we'll leave right away!"
+
+The heart of the New Moon Profound Palace was a wide, sparse forest of green bamboo. In the middle of it stood a great palace with a heavy, solemn air. It was the largest and grandest building in the whole Palace, and its name was as plain as could be: the Main Palace. Every important matter of the Palace was settled in it, and the banquet for the new Palace Chief's appointment would be held in it tonight.
+
+When Yun Che and Yuanba walked up to it, less than half of a quarter of an hour remained before the banquet began. But not even a fifth of the seats inside were filled, and most of the people in them belonged to the Profound Department itself. It was plain that the invited sects were not late because they could not come sooner. They had chosen to come late, to show how high they stood.
+
+It was also contempt for the New Moon Profound Palace.

@@ -45,6 +45,7 @@ Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to ju
 - **Chapter 13:** Che knows that by now Kuangyun knows Xiao Ba is dead, and Cyan Forest Town is closed to him.
 - **Chapter 21:** told of by Yuanba: he came through New Moon City half a year ago on his way home, before Yuanba got there; the Xiao Sect's branch gave him a banquet; he was in a terrible temper because he had lost two of his guards on the road and nobody knew how; Moshan spoke to no one.
 - **Chapter 22:** told of by Sikong Han: the Palace paid attention to his party half a year ago and a little of the news came out with it: the Fifth Elder's grandson driven out, and the old man left untouched because Heavenly Sword Villa came for his other grandson the next day (B-38, B-49). His Sect's New Moon City branch is one of the two powers above the Palace (Yuanba on the walk).
+- **Chapter 23:** not on the page; the Xiao Sect's branch that feasted him half a year ago takes the top seat at Qin Wuyou's banquet, and Che remembers it (B-38).
 - **Xiao Ba, Xiao Jiu:** dead outside Cyan Forest Town (Chapter 12); Che remembers "exactly how" (Chapter 21).
 
 ## 4 · Forward

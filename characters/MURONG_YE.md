@@ -17,14 +17,14 @@
 |---|---|---|
 | Nothing: he meets Che as in canon; what he hears of the Villa Master's personal disciple is Yuanba's boast | B-43 | CANON + WORKING (O088) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** Lan Xueruo's attention to himself.
 - **Fears:** another young man drawing her laughter (shown in the glare, Chapter 22; INFERENCE).
 
 ## 4 · Voice
 
-- Not yet heard on our page (Chapter 22: a nod and a glare). In Ch.63 cold and contemptuous ("little junior Yun").
+- Cold and contemptuous: "Little Junior Brother Yun… Stay away from Lan Xueruo from now on. The further, the better"; "A pair of rubbish like you don't count for anything" (Chapter 23). Chapter 22: a nod and a glare.
 
 ## 5 · Knows / does not know
 
@@ -36,13 +36,14 @@
 | With | Bond |
 |---|---|
 | Lan Xueruo | courts her; the acknowledged pair (Ch.63) |
-| Yun Che | resentment begun (Chapter 22) |
+| Yun Che | resentment begun (Chapter 22); the warning and "a pair of rubbish" (Chapter 23) |
 | His father | the Governor of New Moon City (Ch.63) |
 
 ## 7 · On the page, chapter by chapter
 
 - **Chapter 22:** on the path with Lan Xueruo; a slight nod to Che's greeting, arrogant, the resentment poorly hidden; glares at Che over her joke.
+- **Chapter 23 (Ch.63–64):** the hand on Che's shoulder; "Stay away from Lan Xueruo… more than enough ways to have you thrown out"; he believes none of Yuanba's boast (B-43, O089); Yuanba names him the Governor's son, nineteen, Nascent 8, petty; at the door of the Main Palace: "Get out at once!", "a pair of rubbish", gives way at Elder Sikong's leave; a whole afternoon behind her without one straight look.
 
 ## 8 · Forward
 
-- Chapter 23 (canon Ch.63): the hand on Che's shoulder and the warning; Yuanba names his father and realm. Canon's banquet follows (Ch.64).
+- Chapter 24 (canon Ch.65 on): the banquet's challenges, with the Palace's best on the line and his grudge against Che begun (Chapter 23). Read the span before writing.

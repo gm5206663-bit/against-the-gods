@@ -21,7 +21,7 @@
 
 He never learns that his son ordered the poison. WORKING
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** a father's revenge on Yuan, which the Sect will not give him; the branch's face before the Xiao Sect.
 - **Fears:** the Villa's token on Xiao Lie's table; the city's laughter.
@@ -51,6 +51,7 @@ He never learns that his son ordered the poison. WORKING
 - **Chapter 16:** Xiao Lie's letter: the Clan Master has left the house alone.
 - **Chapter 20:** Xiao Lie's letter: his gate shut since the news of the ceremony.
 - **Chapters 21–22:** not on the page (checked W-148); what reached New Moon City through Kuangyun's passage is that the clan did not dare touch the Fifth Elder because the Villa came for his other grandson (Sikong Han, Chapter 22; B-49).
+- **Chapter 23:** not on the page (checked W-149).
 
 ## 7 · Forward
 

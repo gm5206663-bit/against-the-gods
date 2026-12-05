@@ -20,7 +20,7 @@
 | Her "married so young" is said of Yuan, who married Yuanba's sister at sixteen; her joke to Che turns on "some girl at home" | Qingyue is Yuan's wife, not Che's (D04) | WORKING (O088) |
 | Nothing else changes; her origin is canon's and held | — | CANON |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** not shown beyond the moment; she is amused by Che.
 - **Fears:** none shown.
@@ -46,7 +46,8 @@
 ## 7 · On the page, chapter by chapter
 
 - **Chapter 22:** on the path toward them with Murong Ye, who talks at her side while she smiles and says nothing; greets Yuanba; "no wonder Elder Sikong snatched you into Class One"; "the famous brother-in-law?"; Che's guess that she is not from here; her joke; Che's "There is one at home".
+- **Chapter 23 (Ch.63–64):** "What an interesting little junior brother"; to the Medicine Department for pills against a hard fight at tonight's banquet; the wink; walks on without turning for Murong Ye; Yuanba tells what he knows (Sikong Han's distant relative, half a year, never speaks of home, eighteen, Nascent 8); in the centre of the first row at the banquet; her face grows serious when Xiao Luocheng is named.
 
 ## 8 · Forward
 
-- Chapter 23 (canon Ch.63): "interesting little junior"; the Medicine Department before the banquet; Yuanba tells Che who she is. Her origin stays canon's and is not guessed at here.
+- Chapter 24 (canon Ch.65 on): the banquet's challenges; the Great Elders judge that she alone cannot turn the challenge and fear the end of five years ago again (canon Ch.65, checked W-149); the manhua ch.55 gives that fear to her own thought, and the novel governs. Her origin stays canon's and is not guessed at here.

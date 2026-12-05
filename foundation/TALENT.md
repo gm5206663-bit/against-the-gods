@@ -2,7 +2,7 @@
 
 **Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.** His natural talents themselves are in `NATURAL_TALENTS.md`.
 
-Holder: Jiang Yuan · Checkpoint: day 219, age sixteen (end of Chapter 22; the ledger is §9.1)
+Holder: Jiang Yuan · Checkpoint: day 235, age sixteen (end of Chapter 23; the ledger is §9.1)
 
 **Current tier:** Tier 2 · Profound (Spirit–Sky) · Nascent · Spirit Profound 4
 
@@ -167,7 +167,7 @@ Major improvement takes resources. After a breakthrough he is hungry. After a Sw
 
 ### 5.4 Limits at his current tier
 
-Current tier: Tier 2 (from Spirit 1, Chapter 17; still true at the end of Chapter 22, W-148). The limits below hold at Tier 2 as they did at Tier 1.
+Current tier: Tier 2 (from Spirit 1, Chapter 17; still true at the end of Chapter 23, W-149). The limits below hold at Tier 2 as they did at Tier 1.
 
 | Limit | Why |
 |---|---|
@@ -233,14 +233,14 @@ It is revealed only through results that pile up over many chapters. Each discov
 
 ## 9 · Ledger
 
-### 9.1 Now (day 219, end of Chapter 22)
+### 9.1 Now (day 235, end of Chapter 23; no level gained in Chapter 23)
 
 | | State |
 |---|---|
-| Tier | **Tier 2 · Profound, Nascent** (Spirit Profound 4 on day 219, Chapter 22, O088, on the open practice ground at the hundredth stroke, with no chamber; Spirit Profound 3 on day 194, Chapter 21, O087, in the chamber under the main peak at the hundredth stroke; Spirit Profound 2 on day 172, Chapter 20, O086, settled on the ground the nine strokes laid; Spirit Profound 1 since the fourth Sword Tribulation, about day 143, on the trial ground north of the main peak, Chapter 17, O082, O083: nine strokes endured, absorbed and refined; everything rose with it, `TRIBULATIONS.md` §4.4; shown in Chapter 18). Before it: Tier 1 Perfected at True Profound 10 since the first snow, about day 138, at the Villa, Chapter 16, O080, O081: the top of the tier's realms, with the fourth Sword Tribulation at the gate of the Spirit Profound Realm. Path: True 5 at the first light of day 5, Chapter 10, settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. Unmoved by a Spirit 1 aura on day 2) |
+| Tier | **Tier 2 · Profound, Nascent** (Spirit Profound 4 on day 219, Chapter 22, O088, on the open practice ground at the hundredth stroke, with no chamber, settled to its edges on the third chamber night, day 224, Chapter 23, O089; Spirit Profound 3 on day 194, Chapter 21, O087, in the chamber under the main peak at the hundredth stroke; Spirit Profound 2 on day 172, Chapter 20, O086, settled on the ground the nine strokes laid; Spirit Profound 1 since the fourth Sword Tribulation, about day 143, on the trial ground north of the main peak, Chapter 17, O082, O083: nine strokes endured, absorbed and refined; everything rose with it, `TRIBULATIONS.md` §4.4; shown in Chapter 18). Before it: Tier 1 Perfected at True Profound 10 since the first snow, about day 138, at the Villa, Chapter 16, O080, O081: the top of the tier's realms, with the fourth Sword Tribulation at the gate of the Spirit Profound Realm. Path: True 5 at the first light of day 5, Chapter 10, settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. Unmoved by a Spirit 1 aura on day 2) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
-| Scale | High for his age; four Sword Tribulations passed; five levels in four months at the Villa (Chapter 16), Spirit 1 to Spirit 3 in about fifty days (Chapters 17–21), each settled on the ground the nine strokes laid; Spirit 4 twenty-five days after Spirit 3, on open ground (Chapter 22) |
+| Scale | High for his age; four Sword Tribulations passed; five levels in four months at the Villa (Chapter 16), Spirit 1 to Spirit 3 in about fifty days (Chapters 17–21), each settled on the ground the nine strokes laid; Spirit 4 twenty-five days after Spirit 3, on open ground (Chapter 22), settled on day 224 (Chapter 23) |
 | Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); a Spirit 7's full weight learned in three exchanges (Chapter 19); an Earth 1's full strength met for three strokes, the match lost and his sword at Ling Yun's heart once (Chapter 20); against far stronger cultivators with killing intent, untested; to be shown in scenes, not assumed |
 | Next stage | Tier 2 Developing, by the scene's causes; the fifth Sword Tribulation at the first level of the Earth Profound Realm (TRIBULATIONS §5) |
 
@@ -249,7 +249,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | | |
 |---|---|
 | Permanent | the body of sixteen years; clean healing; 54 stable entrances, tempered by the thunder; four tribulations; Returning Current art and forms; seven dragon manifestations (minor since Chapter 17; first in a fight, Chapter 21); Hengliu (low-grade Earth Profound; use, repair); the thunder taken in and refined |
-| Developing | Sword Mind; Myriad Swords Return to Origin (six Sheath Swords since Chapter 18); Sword Intent with the thunder; the Heaven's Might Sword Art (first stage day 29, second stage day 165, the Master's hundred in the chamber and seventy-one in the open, Chapter 21; a hundred in the open, Chapter 22, the hundredth out before the ninety-ninth was home); Elegant Upheaval (a few dozen silhouettes without the flaw, Chapter 21; a hundred and some, Chapter 22); Space affinity narrowed under concentration (one gully, three hundred paces, Chapter 22); the joined stroke (out by the art, back by the Returning Current: eight in eleven in a fight) |
+| Developing | Sword Mind; Myriad Swords Return to Origin (six Sheath Swords since Chapter 18); Sword Intent with the thunder; the Heaven's Might Sword Art (first stage day 29, second stage day 165, the Master's hundred in the chamber and seventy-one in the open, Chapter 21; a hundred in the open, Chapter 22, the hundredth out before the ninety-ninth was home; the fault found in the chamber and a hundred each one home in the open, Chapter 23, slow); Heavenly Star Frenzy (begun day 228; nineteen copies day 234, Chapter 23); Elegant Upheaval (a few dozen silhouettes without the flaw, Chapter 21; a hundred and some, Chapter 22; two hundred, laid by his Space sense, Chapter 23); Space affinity narrowed under concentration (one gully, three hundred paces, Chapter 22); the joined stroke (out by the art, back by the Returning Current: eight in eleven in a fight) |
 | Resistances | fire (broad); his own sword aura (since childhood); thunder (since the fourth Sword Tribulation); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
 
 ### 9.3 Growth log
@@ -266,6 +266,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 | days 149–172 | 20 | **Spirit Profound 1 → 2** (no tier change) on day 172; the second stage of the Heaven's Might Sword Art on the night of day 165, seventeen nights after the route was given (his meridians adapt night by night; a groove twice as deep as a first-stage stroke) | the Master's route seen once (Comprehension); more than a hundred tries a night; the ground the nine strokes laid (O083) | seventeen nights with little sleep | Chapter 20 S4; Ling Jie beaten in two exchanges, both at the first level of the Spirit Profound Realm (S2; "at Spirit 3" here until W-148 was wrong) |
 | days 179–195 | 21 | **Spirit Profound 2 → 3** (no tier change) on day 194; against the pack on day 179 nothing of the Talent is shown beyond his pace (the bite on the fifth stroke is paid in full, bruised through the scales, healed in four days); the second stage brought back eight in eleven in a fight, a hundred in the chamber, seventy-one on open ground the next morning; Elegant Upheaval laid evenly at the first trial, a few dozen silhouettes (Absolute Sword Comprehension saw Ling Jie's flaw on day 7, so his own form avoids it; the count is paid in practice) | O087 |
 | days 196–219 | 22 | **Spirit Profound 3 → 4** (no tier change) on day 219, on the open practice ground at the hundredth stroke with no chamber; Space affinity turned up one gully for the first time and found the wolf three hundred paces up (day 206); Elegant Upheaval from a few dozen to a hundred and some, one line at a time (sixty about day 209, ninety about day 212); the hundredth stroke out before the ninety-ninth was home (the Master's correction) | the open ground chosen over the chamber ("I wanted the rest from out here"); the third wolf; Ling Jie's crossing at dawn | ninety-three on day 214 and seven short; the correction still to be paid in practice | O088 |
+| days 220–235 | 23 | no realm change: Spirit 4 settled to its edges on the third chamber night (day 224), nothing drawn from the room; the fault found by counting (four breaths and a little more; the next stroke began at the shoulder); more than six hundred each one home that night; a hundred each one home on open ground (day 225); Elegant Upheaval at two hundred, laid by his sense of where things stand (day 228); Heavenly Star Frenzy begun (a dozen copies by noon of day 228, nineteen on day 234) | the chamber with the Returning Current closed to its narrowest thread; the Master's next task (bring it home faster); the Master's one showing of Heavenly Star Frenzy; the weekly issue drawn on twice on day 228 | the hundred took from dawn nearly to noon; copies spent do not come home; his veins emptied twice in a morning | O089 |
 
 **After each chapter:** add a log row for any growth. Record natural talents in `NATURAL_TALENTS.md`. Update §9.1 and the **Current tier** line at the top when the tier changes; `tools/coherence_check.py` checks that line against STATUS.
 

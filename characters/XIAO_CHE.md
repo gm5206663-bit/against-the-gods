@@ -34,10 +34,10 @@
 - **Fears:** being weak again; being used as a lever against his family.
 - **Hidden:** the Pearl, Jasmine, the Azure Cloud life. He will not tell even Yuan.
 
-## 3b · Wants and fears (end of Chapter 22; brought up W-146, W-148)
+## 3b · Wants and fears (end of Chapter 23; brought up W-146, W-148, W-149)
 
 - **Wants:** the three conditions met for Jasmine; strength enough to go home and look his brother in the eye ("I'll have something to tell him too", Chapter 20); a place at the New Moon Profound Palace through Sikong Han (given, Chapter 22: Class One); Profound Skills to learn there, since Jasmine's are too high for him yet (Chapter 22); Lingxi and his grandfather safe.
-- **Fears:** being found by the Xiao Sect over Xiao Ba and Xiao Jiu; sending home any word before he has something to boast of; Jasmine's three weak months.
+- **Fears:** being found by the Xiao Sect over Xiao Ba and Xiao Jiu; sending home any word before he has something to boast of; Jasmine's three weak months (one left at the end of Chapter 23). From Chapter 23 he wants to stand on his own name in New Moon City, not as his brother's brother (O089, B-51).
 - **Hidden:** the Pearl, Jasmine, the Azure Cloud life, the Heretic God's veins, the Emperor Profound core. Only "alive" goes home (B-47).
 
 ## 4 · Voice
@@ -55,6 +55,11 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 |---|---|
 | Knows | his brother is the Villa Master's personal disciple, kowtowed before the whole Villa (from Yuanba: "So he is already that far"); Kuangyun came through New Moon City without his two guards; Yuanba's veins are the Tyrannical Emperor's Divine Veins (Jasmine); Sikong Han gave his grandfather the Seven Profound Tablet, which means a kindness that was "no small kindness" (what it was, he learns in Chapter 22); Sikong Han's debt in full (the son saved seven years ago); the seven powers above the Palace and the banquet five years ago (Yuanba); Murong Ye and Lan Xueruo by sight |
 | Does not know | his brother's realm (the Spirit Profound Realm) and the four Sword Tribulations; Qingyue's realm; anything since his grandfather's last word |
+
+| | End of Chapter 23 (about day 205, the banquet evening; W-149) |
+|---|---|
+| Knows | as at the end of Chapter 22; Murong Ye and Lan Xueruo by name and standing (both Nascent 8; the Governor's son; Sikong Han's distant relative); Yuanba is at Elementary 6; the Medicine Department's pills are the lowest grade; Ye Hongling by name; Qin Wuyou, the seven powers and Xiao Luocheng (Nascent 10 at sixteen) by sight; the Xiao Sect's branch is the one that feasted Kuangyun (B-38) |
+| Does not know | his brother's realm (Spirit 4, day 219), Elegant Upheaval at two hundred, Heavenly Star Frenzy; Qingyue's realm; anything since his grandfather's last word; what the seven powers will ask at the banquet (Chapter 24) |
 
 ## 6 · Bonds
 
@@ -91,6 +96,7 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 - **Chapter 20 (Ch.57–58):** seven hundred kilometres with three hundred and thirty kilograms of pig iron; the sixteen-metre leap; three hundred Purple Profound Coins for three Fire Spirit Pills; frightens Pu He with the core; "He'd say I stole it" (B-47).
 - **Chapter 21 (Ch.59–60):** the core kept for the imperial city; the Smoky Red Fairy Dress and "Daughter"; Yuanba at the Palace steps; Class One; the Seven Profound Tablet; the walk; Sikong Han's "seven years".
 - **Chapter 22 (Ch.61–62):** Sikong Han's "Then why is your surname Yun?" answered; names his brother to Sikong Han, who believes Yuanba (B-49); the son saved seven years ago; thirty-eight entrances forced shut, sixteen shown; Class One without a test, the silver badge and the key; the banquet, and an extra seat for Yuanba; asks Yuanba to keep his crippled veins secret; "you've been pretending"; Jasmine's question; the walk and the seven powers; Murong Ye's glare; to Lan Xueruo: "There is one at home… a few more" (Lingxi promised no such thing).
+- **Chapter 23 (Ch.63–64):** Lan Xueruo's wink; Murong Ye's warning answered with "That one's eyes have grown right up to the top of his head"; the measure of the small city, with his brother at True 5 on the morning he left; "you are not allowed to introduce me as your brother-in-law's brother" (the beauties aloud, his own name kept), the conquest speech, "Boss" (B-51, O089); the Medicine Department's lowest pellets; his first bed in half a year, asleep noon to evening; "Of course I'm going!"; Murong Ye at the door; the back row; Ye Hongling and Yuanba's slip; Qin Wuyou; Xiao Luocheng, the branch that feasted Kuangyun (B-38); watches him take the highest seat.
 
 ## 8 · Forward
 

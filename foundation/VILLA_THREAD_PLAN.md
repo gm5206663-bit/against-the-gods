@@ -115,7 +115,7 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 | 18 | True 10; plain strokes, then Heaven's Might | none |
 | about 75 | **breaks through to the first level of the Spirit Profound Realm** after two months of losing to Yuan every morning; comes at dawn to boast; takes an exchange; the next week loses again | B-new: Yuan's mornings push him over early |
 | 149 | 15, Spirit 1 (seventy days settled), the same realm level as Yuan for the first time; he has trained a way past Backwash; loses in two exchanges | |
-| about 250 | Spirit 2 (the STORY_AUDIT §5 curve; this row read "about 200" until W-148) | still Spirit 1 on day 219 (Chapter 22) |
+| about 250 | Spirit 2 (the STORY_AUDIT §5 curve; this row read "about 200" until W-148) | still Spirit 1 on day 235, two crossings (Chapter 23); Spirit 1 on day 219 (Chapter 22) |
 | about 330 | Spirit 3, two months ahead of canon | B-new |
 | his art | starts building his own way of turning a stroke aside from losing to Backwash, the seed of canon's Redirection Arts (Ch.218, his own) | B-new |
 
@@ -144,7 +144,7 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 
 ## 7 · Order of work
 
-**Status at the end of Chapter 22 (W-148):** unchanged in kind: Chapter 22 carries items 2–7 on (the dawn exchanges, Zhuang Kui's grudge answered by a scene, resources as scenes: the core in Ling Jie's name and five pellets given; Space affinity narrowed where the ban does not reach; Spirit 4 on day 219, ahead of the §5 curve by about a month). Item 1 stands.
+**Status at the end of Chapter 23 (W-149):** unchanged in kind: Chapter 23 carries items 2–7 on (the third chamber night and the fault found; a hundred each one home; Elegant Upheaval at two hundred; Heavenly Star Frenzy begun, nineteen copies by day 234; the elders' meeting, where Zhuang Kui withdraws the valleys and keeps the shoulder, and the witch's line is given, B-52). Ling Jie still Spirit 1 on day 235, down to two crossings; §5 holds (Spirit 2 about day 250). Item 1 stands. **Status at the end of Chapter 22 (W-148):** unchanged in kind: Chapter 22 carries items 2–7 on (the dawn exchanges, Zhuang Kui's grudge answered by a scene, resources as scenes: the core in Ling Jie's name and five pellets given; Space affinity narrowed where the ban does not reach; Spirit 4 on day 219, ahead of the §5 curve by about a month). Item 1 stands.
 
 **Status at the end of Chapter 21 (W-146):** items 2–7 are done and on the page (Chapters 12–21, rebuilt W-138 to W-140; the presence gate and its selftest are in `tools/presence_audit.py`). Item 1 stands: the author approved §5, the six decisions and §7's order (W-138); §3 and §4 are carried as Sara's design.
 

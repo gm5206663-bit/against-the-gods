@@ -43,6 +43,7 @@ Not in the novel. Built to canon's scale for an old sect elder: late Earth Profo
 
 - **Chapters 20–21:** not on the page (checked W-147).
 - **Chapter 22:** not on the page (checked W-148).
+- **Chapter 23 (day 235):** at the elders' meeting: "Not yet a year in the Villa"; coughs into his sleeve at the witch's line, a little longer than a cough needs.
 
 ## 7 · Forward
 

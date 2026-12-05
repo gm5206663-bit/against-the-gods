@@ -2,7 +2,7 @@
 
 **Owns: who is bound to whom, and how, at the current checkpoint, with each bond's authority label.**
 
-<!-- SYNC: Chapter 22 (drafted 2026-12-04, W-148: the Chapter 22 section added; Lan Xueruo and Murong Ye met; O088); Chapter 21 (drafted 2026-12-04, W-139: the Chapter 21 section added, and the W-138 rebuild's moves for Chapters 12–20 carried under Chapter 20; O087); Chapter 20 (drafted 2026-12-04, W-130: canon Ch.57–58, New Moon City and the Black Moon Merchant Guild up to Pu He's "not a fifth"; Ch.59 moved to Chapter 21 for length (W-34); Yuan days 149–about 178, O086); Chapter 19 (split 2026-12-04, W-129: Chapter 18 cut at canon's chapter line for length (W-34); its day-148 sections and canon Ch.56 moved unchanged into Chapter 19; Chapter 18 is now canon Ch.55 and day 147); Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
+<!-- SYNC: Chapter 23 (drafted 2026-12-05, W-149: the Chapter 23 section added; Ye Hongling, Qin Wuyou and Xiao Luocheng met; O089); Chapter 22 (drafted 2026-12-04, W-148: the Chapter 22 section added; Lan Xueruo and Murong Ye met; O088); Chapter 21 (drafted 2026-12-04, W-139: the Chapter 21 section added, and the W-138 rebuild's moves for Chapters 12–20 carried under Chapter 20; O087); Chapter 20 (drafted 2026-12-04, W-130: canon Ch.57–58, New Moon City and the Black Moon Merchant Guild up to Pu He's "not a fifth"; Ch.59 moved to Chapter 21 for length (W-34); Yuan days 149–about 178, O086); Chapter 19 (split 2026-12-04, W-129: Chapter 18 cut at canon's chapter line for length (W-34); its day-148 sections and canon Ch.56 moved unchanged into Chapter 19; Chapter 18 is now canon Ch.55 and day 147); Chapter 18 (drafted 2026-12-04, W-123: the results of the fourth Sword Tribulation seen and tested and the Villa's answer, O085, with canon Ch.55–56); Chapter 17 (drafted 2026-12-04, W-119: the fourth Sword Tribulation, O082–O084, with canon Ch.53–54); Chapter 16 (drafted 2026-12-04, W-114; Chapter 15 drafted 2026-12-04, W-114; Chapter 14 drafted 2026-12-03, W-111; Chapter 13 drafted 2026-12-03, W-109; Chapter 12 drafted 2026-12-03, W-105, the opening of arc 2; Chapter 11 drafted W-102; Chapter 10 drafted W-97; Chapter 09 drafted W-95, rewritten W-96; Chapter 08 drafted W-94; Chapter 07 drafted W-74/W-77; Chapter 06 drafted W-71; Chapter 05 drafted W-51; Chapter 04 drafted W-37; Chapter 03 drafted W-36; Chapters 01–02 accepted W-33, rewritten W-46, re-accepted W-49) — sync_audit.py requires this marker to reach the newest drafted chapter; refresh the core, not just the tail -->
 
 ---
 
@@ -60,6 +60,23 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Yuan and Xiao Che:** each saw the other leave the table sober; Yuan heard the vow and keeps the pour to himself.
 - **Yuan and Xiao Yang:** the steaming cup, the flinch, and the footprints. Suspicion now has evidence.
 - **Xiao Yulong and Qingyue:** carried to Chapter 05 (below).
+
+## What Chapter 23 moved (draft, 2026-12-05)
+
+- **Jiang Yuan – Xia Qingyue:** her line given to the Villa Mistress in front of the elders on day 235, as his reply promised; the first line of his next letter that night: "The Villa Mistress has heard you" (B-52).
+- **Jiang Yuan – Xuanyuan Yufeng:** her jab at Frozen Cloud's women and his far-away wife answered with Qingyue's line before every elder; "Write back to your wife that the Villa Mistress has heard her." Open, colder underneath (B-40, B-52).
+- **Jiang Yuan – Ling Yuefeng:** "Each one home before the next goes out. That is the art. Now it is slow"; the Master draws his own sword and shows Heavenly Star Frenzy once; reads his disciple's month to the elders; "Yufeng," quietly, when she has answered
+- **Jiang Yuan – Ling Jie:** buns at dawn; "I learned to count"; two hundred against two crossings; both see Heavenly Star Frenzy; Ling Jie counts under his breath laying his own.
+- **Jiang Yuan – Zhuang Kui:** the matter of the valleys withdrawn before the elders; the matter of the shoulder not closed (about day 295); the bottle unmentioned (B-50).
+- **Jiang Yuan – Gu Yunting:** on the steps: "You enjoyed that"; "Your father would have said it more politely. And he would have enjoyed it just as much."
+- **Jiang Yuan – the elders:** Ling Wugou's "Nineteen"; Han Song's "Not yet a year in the Villa"; the hall's silence at the witch's line.
+- **Yun Che – Xia Yuanba:** "you are not allowed to introduce me as your brother-in-law's brother"; the conquest speech; "Boss"; the slip twice; Yuanba angry for him at Murong Ye and shrinking after Ye Hongling (B-51).
+- **Yun Che – Murong Ye:** the warning ("more than enough ways to have you thrown out"); "That one's eyes have grown right up to the top of his head"; at the door, "a pair of rubbish"; Che: "Let's go in."
+- **Yun Che – Lan Xueruo:** "an interesting little junior brother"; the wink; she walks on; in the first row at the banquet, serious at Xiao Luocheng's name.
+- **Yun Che – Ye Hongling:** met in the row in front; "You're already married?"; Yuanba's correction; "If you have any trouble later on, just come to me!"
+- **Yun Che – Sikong Han:** the seats at the very back; "watch closely… no one is likely to challenge either of you."
+- **Yun Che – Xiao Luocheng:** watched from the back row; the branch that feasted Kuangyun (B-38); no word between them.
+- **Yun Che – Xiao Lingxi:** absent; told of as having promised he could find a few more (a lie), and as "Little Aunt waiting at home" (Yuanba).
 
 ## What Chapter 22 moved (draft, 2026-12-04)
 

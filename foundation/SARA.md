@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-twenty-fifth pass: Chapter 23 and every record with it
+
+- **The author (W-149):** "Next chapter." Chapter 23, "The Main Palace" (canon Ch.63–64 and the Villa to day 235), written in two parts after reading the novel in English and Chinese and the manhua page by page (the donghua refetch was refused by the host); then every record and every person's file brought to the end of Chapter 23 in the same pass.
+- **My mistakes:** a fix from the last pass that was itself wrong (POWER_MAP's realm gap); quotes in the new record bullets set down from memory; a manhua reading given to a character the novel does not give it to; and a right quote I nearly "corrected" from the English alone (`HISTORY.md` 125th pass; FACT_AUDIT rows 31–33; L88).
+
 ### 2026-12-04 — hundred-and-twenty-fourth pass: Chapter 22 and every record with it
 
 - **The author (W-148):** "Continue." Chapter 22, "Class One" (canon Ch.61–62 and the Villa to day 219), written in two parts after reading the novel in English and Chinese, the manhua and the donghua; then every record and every person's file brought to the end of Chapter 22 in the same pass.

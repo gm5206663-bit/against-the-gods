@@ -120,7 +120,7 @@ Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes on d
 - Two cultivation lives, two sects, one method. Letters and visits keep the bond and the paired sessions; distance is a strain shown on the page, not erased (WORKING, archive 26 §8, 39).
 - Frozen Cloud does not become Yuan's; the Villa does not become hers. Each sect reads the other's spouse with its own politics (C014).
 
-### 6a · On the page, Chapters 11–22 (brought up W-146, W-148)
+### 6a · On the page, Chapters 11–23 (brought up W-146, W-148, W-149)
 
 | Chapter | What |
 |---|---|
@@ -130,6 +130,7 @@ Afterwards: Yuan settles True 5 at the Villa under the Master; True 6 comes on d
 | 20 | her second letter: Spirit 2; the core under her pillow; "I did not give it back"; she is a level ahead, and he has caught her ("Beside you, then, Qing Lian") |
 | 21 | her third letter: the Palace Master asks who opened her veins and whose disciple he is (B-35); Spirit 3; on the back, below the fold: "Tell the Villa Mistress that the witch is at the third level" (B-40); he reached the third level eleven days before it came |
 | 22 | his reply (about day 205, sent day 206): "I reached the third level eleven days before your letter came. I am level with you again, and I do not mean to stay level for long"; the Villa Mistress to be told "in front of the elders"; "Let her ask" (B-35, B-40); on day 219 he reaches the fourth level and counts thirty-six days since she wrote the third; in New Moon City Lan Xueruo hears that the elder brother married Yuanba's sister at sixteen |
+| 23 | on day 235 the Villa Mistress mocks his far-away wife before the elders ("Frozen Cloud keeps its women a long time, and they come back colder than they went"); he gives her Qingyue's line, as his reply promised: "tell the Villa Mistress that the witch is at the third level"; her answer, "Write back to your wife that the Villa Mistress has heard her" (B-40, B-52); that night the first line of his next letter: "The Villa Mistress has heard you"; in New Moon City Yuanba tells Ye Hongling that Che's brother is married to his sister |
 
 - The paired circulation does not run apart (B-37): they climb level for level by their own cultivation, and the letters keep score ("Don't fall behind me").
 - No visit has happened yet; the Villa's distance from the Snow Region of Extreme Ice and her seclusion stand between them. A visit is a future event, to be earned on the page.

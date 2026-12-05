@@ -40,7 +40,7 @@
 | 21 | (by the third letter) has said nothing since the Palace Master asked who opened Qingyue's veins |
 | 10 | night 4: on the roof from the bell; at the fourteenth she comes in at the window ("Take your fire out of her"), carries the current through its turn, watches the last four and the purification; tells Yuan she will remember he never left the room (WORKING, O068; B-32, B-34) |
 
-Since Chapter 11 she is off the Villa's page and reaches Yuan only by name and by Qingyue's letters (Chapter 12, Chapter 13, Chapter 16, Chapter 20, Chapter 21; brought up W-146). Chapter 22: not on the page; Sky Profound 7 (C012) stands (checked W-148).
+Since Chapter 11 she is off the Villa's page and reaches Yuan only by name and by Qingyue's letters (Chapter 12, Chapter 13, Chapter 16, Chapter 20, Chapter 21; brought up W-146). Chapter 23: not on the page (checked W-149). Chapter 22: not on the page; Sky Profound 7 (C012) stands (checked W-148).
 
 The month she granted (Chapter 03) is the plan; the departure on day 5 cuts it short (O055).
 

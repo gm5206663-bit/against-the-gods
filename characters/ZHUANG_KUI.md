@@ -16,7 +16,7 @@ Not in the novel. Built to canon's scale for a sect elder of a great sect: middl
 | Line | his line has trained more inner disciples than any other elder's; Shao Kuan and Fang Lie train under it; his grandson Zhuang Yifan is its best | WORKING (O086) |
 | Position | that the Master's line take no one below the Spirit Profound Realm; his line's place at the top of the inner court | WORKING (O078) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** his grandson's face back; the boy to fall; the elders to say the heavens hate what they strike.
 - **Fears:** that his line's place in the inner court goes to the Master's disciple for good.
@@ -53,8 +53,10 @@ Not in the novel. Built to canon's scale for a sect elder of a great sect: middl
 - **Chapter 20:** his line's disciples speak for him at the pellet store.
 - **Chapter 21:** his line's Shao Kuan and Fang Lie silent at the pellet store while the steward reads the register (B-42).
 - **Chapter 22 (days 206, 214):** in Gu Yunting's hall he demands the southern valleys closed to Yuan over his brother's grandson; Gu Yunting takes the fault; the Master gives Yuan the wolf; the core comes before dark, Ling Jie's kill: "The Master's disciple keeps his word"; on day 214 he slows at the practice ground and walks on.
+- **Chapter 23 (day 235):** before the elders withdraws the matter of the valleys ("the Master's disciple answered it before dark"); "The matter of his shoulder is not closed. In two months it will be closed or it will not"; says nothing of the bottle; his eyes go to the Villa Mistress at the witch's line.
 
 ## 8 · Forward
 
 - His grudge runs through the Villa's rules, not around them: the inner court's lists, the elders' council, the tournament's places.
 - The hurt boy's bottle (kept, not sent back) and what he makes of it (B-50).
+- The matter of the valleys is withdrawn (Chapter 23); the matter of the shoulder is open until the boy lifts a sword, about day 295.

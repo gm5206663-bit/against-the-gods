@@ -52,6 +52,7 @@
 
 - **Chapters 18–21:** not on the page (checked W-147).
 - **Chapter 22:** not on the page (checked W-148).
+- **Chapter 23 (day 235):** at the elders' meeting; one word all afternoon: "Nineteen."
 
 ## 8 · Forward
 

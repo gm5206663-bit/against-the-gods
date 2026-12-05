@@ -2,7 +2,7 @@
 
 **Owns: what a Sword Tribulation of the Nine-Tribulation Sword Heart Body is, how it comes, how Yuan meets it, and everything it upgrades in him. Also the full design of the fourth Sword Tribulation.** The body itself is in `OC.md` and `NATURAL_TALENTS.md` §2.2. Hengliu's history is in `SWORD_PATH.md`, and the Talent's tiers are in `TALENT.md` §4. The rows are in `canon/facts.json` (O004, O052, O082, O083, O084).
 
-<!-- SYNC: written W-117 (2026-12-04), at the end of Chapter 16 (True 10, the sheaths ringing). Brought up to Chapter 22 W-148: no tribulation in Chapter 22 (Spirit 4 is a level, not a realm). Brought up to Chapter 21 W-146: the fourth was written in Chapter 17 and its results shown in Chapters 18–19; none in Chapters 20–21 (§7). -->
+<!-- SYNC: written W-117 (2026-12-04), at the end of Chapter 16 (True 10, the sheaths ringing). Brought up to Chapter 23 W-149: no tribulation in Chapter 23 (no realm or level gained; Spirit 4 settled). Brought up to Chapter 22 W-148: no tribulation in Chapter 22 (Spirit 4 is a level, not a realm). Brought up to Chapter 21 W-146: the fourth was written in Chapter 17 and its results shown in Chapters 18–19; none in Chapters 20–21 (§7). -->
 
 ---
 

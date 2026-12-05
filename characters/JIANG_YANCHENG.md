@@ -50,4 +50,5 @@ Hengliu; the sword case; written notes on the Five Returning Forms; his white-ja
 - **Chapter 20:** the Xia steward carries "he named your father before them all" home to Floating Cloud City (Xiao Lie's letter).
 - **Chapter 21:** Yuanba tells Che at the New Moon Profound Palace that the Villa Master named Yuan's father before the whole Villa.
 - **Chapter 22:** his Returning Current Profound Art brings a hundred second-stage strokes home on open ground, "along his father's road" (day 219; Spirit 4).
+- **Chapter 23:** Yuan counts the breaths his father's road takes to bring a stroke home (four and a little more) and finds the half breath at the shoulder (day 224); the Master: "The road your father laid can carry more than you put on it"; Gu Yunting on the steps: "Your father would have said it more politely."
 - **Forward:** the elders who knew him are Yuan's side of the Villa's council (B-43); the Ashen Pine Ravine and the Shen faction stay closed until Yuan reaches them.

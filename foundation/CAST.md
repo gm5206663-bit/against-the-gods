@@ -27,37 +27,41 @@
 | Gu Yunting | Heavenly Sword Villa; met Yuan at about fifteen (O020); **away at the Villa during the wedding days** (Sara's decision, O064; delegated by the author, W-91) | his sword talent; the Master's disciple brought in after the marriage (E08) | broad-shouldered, grey-haired, laughs aloud; blunt and warm (Chapter 12 S3) | the Villa's offer; his word, carried by Ling Wugou | O020, O053 | USER + WORKING |
 | Ling Wugou | Villa elder, "Scarless Sword", rumoured Sky 8 (Ch.204) | to bring the Master's disciple to the Villa | few words, no jokes, exact (Chapters 11–12) | arrives on day 5 (O065); bows to Xiao Lie first; flies north-west with Chu Yueli's party and turns west at the fork with Yuan (O056) | C041, O056 | CANON + USER |
 
-## 1b · Arc 2 roster, end of Chapter 22 (Che about day 205; Yuan day 219; brought up W-146, W-148)
+## 1b · Arc 2 roster, end of Chapter 23 (Che about day 205, the banquet evening; Yuan day 235; brought up W-146, W-148, W-149)
 
 Each person's full record is in `characters/`; this is the short roster. Rows are the chapter footers'.
 
 | Person | Where and what now | File |
 |---|---|---|
-| Jiang Yuan | Heavenly Sword Villa; Spirit 4 (day 219, on open ground); the Master's personal disciple; among the first three; the third wolf answered before dark (day 206) | `foundation/OC.md` |
-| Xia Qingyue | Frozen Cloud Immortal Palace; Spirit 3 (her third letter); the Palace Master's question (B-35); Yuan's reply on its way north | `characters/XIA_QINGYUE.md` |
-| Yun Che | New Moon Profound Palace, the Profound Department's Class One (silver badge, key); Nascent 1, sixteen entrances shown; Jasmine's Pearl; the Emperor Profound core kept; the banquet tonight | `characters/XIAO_CHE.md` |
+| Jiang Yuan | Heavenly Sword Villa; Spirit 4 (day 219, on open ground; settled on the third chamber night, day 224); the Master's personal disciple; among the first three; a hundred each one home (day 225); Elegant Upheaval at two hundred; Heavenly Star Frenzy begun (nineteen copies, day 234); the witch's line given before the elders (day 235, B-52) | `foundation/OC.md` |
+| Xia Qingyue | Frozen Cloud Immortal Palace; Spirit 3 (her third letter); the Palace Master's question (B-35); Yuan's reply on its way north; her line given to the Villa Mistress before the elders and answered (day 235) | `characters/XIA_QINGYUE.md` |
+| Yun Che | New Moon Profound Palace, the Profound Department's Class One (silver badge, key); Nascent 1, sixteen entrances shown; Jasmine's Pearl; the Emperor Profound core kept; "Boss" to Yuanba (B-51); the Medicine Department's first set; his quarters; the very back of the Main Palace at the banquet | `characters/XIAO_CHE.md` |
 | Jasmine | the Pearl; no Profound Energy for three months (Ch.54), one left; "How long are you planning to stay here?" | `characters/JASMINE.md` |
-| Xia Yuanba | New Moon Profound Palace since the second month; Class One; the Tyrannical Emperor's Divine Veins; believed by Sikong Han; Che's guide at the banquet | `characters/XIA_YUANBA.md` |
-| Sikong Han | Great Elder of the Profound Department; the debt told; took Che into Class One; knows the Villa Master's disciple is Xiao Lie's other grandson (B-49) |
-| Lan Xueruo | Class One; the Palace's most talented disciple; met Che on the path | `characters/LAN_XUERUO.md` |
-| Murong Ye | Class One; the Governor's son (Ch.63); glared at Che | `characters/MURONG_YE.md` |
-| Li Weihao, Xu Aoran | Class One; pointed out on the walk | `characters/MINOR_CAST.md` | `characters/SIKONG_HAN.md` |
+| Xia Yuanba | New Moon Profound Palace since the second month; Class One; the Tyrannical Emperor's Divine Veins; believed by Sikong Han; Che's guide at the banquet; Elementary 6 (canon Ch.64); calls Che "Boss" and slips | `characters/XIA_YUANBA.md` |
+| Sikong Han | Great Elder of the Profound Department; the debt told; took Che into Class One; knows the Villa Master's disciple is Xiao Lie's other grandson (B-49); kept them seats at the back of the Main Palace | `characters/SIKONG_HAN.md` |
+| Lan Xueruo | Class One; the Palace's most talented disciple; Sikong Han's distant relative; the Medicine Department's pills; the centre of the first row at the banquet | `characters/LAN_XUERUO.md` |
+| Murong Ye | Class One; the Governor's son; warned Che off Lan Xueruo and called the two rubbish at the door (Chapter 23) | `characters/MURONG_YE.md` |
+| Li Weihao, Xu Aoran | Class One; pointed out on the walk | `characters/MINOR_CAST.md` |
+| Ye Hongling | Class One, seventeen; in the row in front of Che at the banquet; "just come to me" | `characters/MINOR_CAST.md` |
+| Qin Wuyou | the new Palace Chief; receives the seven powers (Chapter 23) | `characters/QIN_WUYOU.md` |
+| Xiao Luocheng | young master of the Xiao Sect's branch; in the highest seat at the banquet in his father's place (Chapter 23) | `characters/XIAO_LUOCHENG.md` |
+| Tie Zhancang and Tie Hengjun, Yan Zizai, Fen Hanyan, Murong Hang | the Iron Spear Clan, the Cloudy Sun Sect, the Burning Heaven Clan's outer sect and the Governor at the banquet (Chapter 23) | `characters/MINOR_CAST.md` |
 | Pu He | Black Moon Merchant Guild, New Moon City; gave the dress | `characters/PU_HE.md` |
 | Xiao Lie, Xiao Lingxi | the Fifth Elder's courtyard, Floating Cloud City; three letters; no word from Che | `characters/XIAO_LIE.md`, `characters/XIAO_LINGXI.md` |
 | Xia Hongyi | his caravans carry the letters | `characters/XIA_HONGYI.md` |
 | Xiao Yunhai | his gate shut since the ceremony's news | `characters/XIAO_YUNHAI.md` |
 | Xiao Yulong | mute and lame, in bed | `characters/XIAO_YULONG.md` |
-| Xiao Kuangyun, Xiao Moshan | gone home through New Moon City half a year ago, two guards lost | `characters/XIAO_KUANGYUN.md`, `characters/XIAO_MOSHAN.md` |
+| Xiao Kuangyun, Xiao Moshan | gone home through New Moon City half a year ago, two guards lost; the branch that feasted them sits highest at the banquet (Chapter 23) | `characters/XIAO_KUANGYUN.md`, `characters/XIAO_MOSHAN.md` |
 | Chu Yueli | Frozen Cloud; silent since the Palace Master's question | `characters/CHU_YUELI.md` |
-| Ling Yuefeng | Yuan's master; gave him the third wolf; the correction at the hundredth stroke ("each one home before the next goes out") | `characters/LING_YUEFENG.md` |
-| Xuanyuan Yufeng | the Villa Mistress; "witch" answered from the north | `characters/XUANYUAN_YUFENG.md` |
-| Ling Yun | Earth 1; off the page in Chapters 21–22; named by his father ("Ling Yun would know it") | `characters/LING_YUN.md` |
-| Ling Jie | Spirit 1; at dawn with his sword; his first Spirit Profound beast (the third wolf, day 206) | `characters/LING_JIE.md` |
-| Gu Yunting | took the fault for the leave before Zhuang Kui (day 206) | `characters/GU_YUNTING.md` |
-| Qiu Shouyi | re-laid Hengliu's pattern (about day 178) | `characters/QIU_SHOUYI.md` |
-| Han Song | the Sword Manual Pavilion; ended the elders' question (Chapter 19) | `characters/HAN_SONG.md` |
-| Zhuang Kui, Zhuang Yifan, Shao Kuan, Fang Lie | Yuan's enemies in the Villa; silent at the store's door (Chapter 21); Zhuang Kui's demand over his brother's grandson answered before dark (Chapter 22, B-50) | `characters/ZHUANG_KUI.md`, `characters/ZHUANG_YIFAN.md`, `characters/SHAO_KUAN.md` |
-| Ling Wugou | off the page since Chapter 17 | `characters/LING_WUGOU.md` |
+| Ling Yuefeng | Yuan's master; gave him the third wolf; the correction at the hundredth stroke ("each one home before the next goes out"); Heavenly Star Frenzy shown once (day 228); read his disciple's month to the elders (day 235) | `characters/LING_YUEFENG.md` |
+| Xuanyuan Yufeng | the Villa Mistress; "witch" answered from the north, in front of the elders (day 235): "Write back to your wife that the Villa Mistress has heard her" | `characters/XUANYUAN_YUFENG.md` |
+| Ling Yun | Earth 1; off the page in Chapters 21–23; named by his father ("Ling Yun would know it") | `characters/LING_YUN.md` |
+| Ling Jie | Spirit 1; at dawn with his sword; his first Spirit Profound beast (the third wolf, day 206), read to the elders (day 235); down to two crossings; saw Heavenly Star Frenzy | `characters/LING_JIE.md` |
+| Gu Yunting | took the fault for the leave before Zhuang Kui (day 206); at the elders' meeting and on the steps after (day 235) | `characters/GU_YUNTING.md` |
+| Qiu Shouyi | re-laid Hengliu's pattern (about day 178); at the elders' meeting (day 235) | `characters/QIU_SHOUYI.md` |
+| Han Song | the Sword Manual Pavilion; ended the elders' question (Chapter 19); at the elders' meeting (day 235) | `characters/HAN_SONG.md` |
+| Zhuang Kui, Zhuang Yifan, Shao Kuan, Fang Lie | Yuan's enemies in the Villa; silent at the store's door (Chapter 21); Zhuang Kui's demand over his brother's grandson answered before dark (Chapter 22, B-50) and withdrawn before the elders, the shoulder kept open (Chapter 23) | `characters/ZHUANG_KUI.md`, `characters/ZHUANG_YIFAN.md`, `characters/SHAO_KUAN.md` |
+| Ling Wugou | at the elders' meeting on day 235 ("Nineteen"); before it off the page since Chapter 17 | `characters/LING_WUGOU.md` |
 
 ## 2 · Off the page in arc 1
 

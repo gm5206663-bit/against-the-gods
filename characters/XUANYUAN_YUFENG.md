@@ -20,7 +20,7 @@
 | She must stand beside the Master and take the boy's tea at the ceremony | the rules of the Master's line (Chapter 14, O078) | WORKING |
 | "Frozen Cloud witch" — canon's word in her mouth — said of Qingyue twice, once to his face | Ch.235's word; B-40 | WORKING (O083, O085) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** Frozen Cloud kept away from her husband and her house; her sons first in the Villa's eyes.
 - **Fears:** the name Chu in her house again; that the boy's wife, and through her Frozen Cloud, comes up this mountain ("I'll bring her up this one myself", Chapter 19).
@@ -56,8 +56,10 @@
 - **Chapter 20:** her word goes north in his letter.
 - **Chapter 21:** Qingyue's answer comes back on the back of her letter; not yet given.
 - **Chapter 22:** not on the page; Yuan writes to Qingyue that he has not told her yet, and will "in front of the elders, so that I can see her face" (B-40).
+- **Chapter 23 (day 235):** at the elders' meeting beside her husband; softens at her son's first kill; "The fourth level, at sixteen… What a pity your wife is so far away…"; hears the witch's line from Yuan in front of every elder; her hand closes on her sleeve; "Write back to your wife that the Villa Mistress has heard her" (B-40, B-52).
 
 ## 8 · Forward
 
 - Chu Yuechan's visit with the Frozen Cloud party at the tournament (Ch.202) now has a second cause for her anger: her husband's disciple's wife in the party.
+- What she does with Qingyue's line, heard in front of the elders (Chapter 23, B-52); her answer goes north in Yuan's next letter.
 - Her father in the Mighty Heavenly Sword Region (Ch.451) is the Villa's weight from outside; it stays background.

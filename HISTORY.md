@@ -4,6 +4,27 @@
 
 ---
 
+## 125th pass · W-149 · 2026-12-05 · Chapter 23, "The Main Palace", with every record brought to it
+
+The author (W-149): "Next chapter". Chapter 23 is canon Ch.63–64 (the Che thread stops with every guest seated at the end of Ch.64; Ch.65 opens Chapter 24) and the Villa from day 220 to day 235, with every record brought to the end of Chapter 23 in the same pass (W-147).
+
+**Read first:** novel Ch.63–65 in English and Ch.63–64 in Chinese (`Sara/study/novel/zh/RAW_CH63-64_CHECK.md`); manhua ch.54–55 page by page (`Sara/study/manhua/VIEWED_CH54-55.md`); the donghua ep.8 refetch was refused by the host (sign-in), so the earlier cue reading stands and no new reading is claimed (`Sara/study/donghua/EP08_CH57-59.md`). The novel governs: the manhua's "Hong Mai", "Mayor" and sect names are refused, and its Ch.65 pages are held for Chapter 24.
+
+**The chapter (two files, `chapters/Chapter_23_Part_1.md` and `_Part_2.md`):** Murong Ye's warning; the two geniuses measured against Floating Cloud City and against Yuan; Che asks Yuanba to stop introducing him as his brother-in-law's brother and is named "Boss" (B-51, O089, D04); the Medicine Department's lowest pills; the first bed in half a year; the Main Palace, Murong Ye at the door, the very back row; Ye Hongling; Qin Wuyou; the seven powers in canon's order; Xiao Luocheng, Nascent 10 at sixteen, from the branch that feasted Kuangyun (B-38); the seating. At the Villa: the third chamber night, the fault at the shoulder found by counting; a hundred each one home; Elegant Upheaval at two hundred; Heavenly Star Frenzy shown once by the Master and begun (nineteen copies by day 234); the elders' meeting, Zhuang Kui's withdrawal of the valleys and his open shoulder, and the witch's line given in front of the elders (B-52).
+
+**Mistakes found and fixed (mine):**
+- W-148's POWER_MAP fix was itself wrong: between Nascent 1 and Spirit 4 only the True Profound Realm lies whole, so "a whole realm and more" was right; restored, P-021 annotated (FACT_AUDIT row 31, P-022).
+- Quotes in the new record bullets written from memory and caught by a script that checks every quoted string against the Chapter 23 prose: "Yufeng." for "Yufeng,"; "many ways to have you thrown out" for "more than enough ways"; "his eyes have grown" for "That one's eyes have grown" (row 32).
+- LAN_XUERUO §8 gave her the fear of five years ago from the manhua; the novel gives that judgement to the Great Elders (Ch.65; row 33).
+- I nearly undid a right quote: Ye Hongling's "I'll cover you" is the Chinese 我罩你唷, though the English says "just come find me"; kept, with both readings noted (L88).
+- A client list for the yt-dlp attempt in EP08 and SCENE_COVERAGE_023 that I could not show was run; reduced to what was tried and refused.
+- STATUS counted 36 character files; there are 38.
+- Yuanba's realm in CHARACTER_STATS stood at Elementary 4; canon Ch.64 states Elementary 6 (O089).
+
+**Records brought to the end of Chapter 23:** STATUS, STORY, README, RULES (check (c)), LESSONS (L88), PROBLEMS (P-022), CANON, canon/RESEARCH, SCENE_COVERAGE_023 (new), facts.json (O089); foundation: BUTTERFLY_EFFECTS (B-51, B-52), TERMS (twenty rows), WORLD_STATE, TIMELINE (T22), RELATIONSHIPS, ADAPTATION_LOG, TECHNIQUES (Heavenly Star Frenzy row), KNOWLEDGE, CHARACTER_STATS, CAST, POWER_MAP, FACT_AUDIT (rows 31–33, four checked rows), FAMILY_HISTORY, FATE, FOUNDATION, MARRIAGE, NATURAL_TALENTS, RESOURCES, ROMANCE, STORY_AUDIT, SWORD_PATH, TALENT, TRIBULATIONS, VILLA_THREAD_PLAN; every file in `characters/` (Xiao Luocheng and Qin Wuyou new; Ye Hongling and four others in MINOR_CAST); Sara's QUICK-REFERENCE (it had stood at Chapter 21), README, UNDERSTANDING; the study notes RAW_CH63-64_CHECK, VIEWED_CH54-55, EP08.
+
+**Open for the author:** Chapters 03–23 await acceptance; Chapters 01–02 await re-acceptance; O070–O089; B-35–B-52; P-014 and P-015 to be paid by Chapter 24.
+
 ## 124th pass · W-148 · 2026-12-04 · Chapter 22, "Class One", with every record brought to it
 
 The author (W-148): "Continue". Chapter 22 is canon Ch.61–62 (the Che thread stops at the end of Ch.62; Ch.63 opens Chapter 23) and the Villa from day 205 to day 219, with every record brought to the end of Chapter 22 in the same pass (W-147).

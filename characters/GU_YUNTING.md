@@ -20,7 +20,7 @@ Not in the novel. He is a Heavenly Sword Villa elder of this story, built to can
 | The wedding days | away at the Villa; his word came with Ling Wugou; the white-jade sword-token he left with Xiao Lie carried the word of the hall | SARA (delegated, W-91; O064, O065) |
 | Now | teaches Yuan on the Master's behalf; gives or withholds leave for the herb gardens, the beast areas and the southern valleys; judges his matches | WORKING (O077) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** Yancheng's son to live long enough to become what he can be; the boy to stop meeting strokes with his arm before he has read them.
 - **Fears:** that the boy's appetite for danger outruns his realm ("So don't die", Chapter 17); a Spirit Profound beast pack in the closed inner ground; the Villa Mistress and the name Chu; his own leave answered for in front of Zhuang Kui (Chapter 22: "If the inner court wants a ruling, it may rule on me").
@@ -59,6 +59,7 @@ Not in the novel. He is a Heavenly Sword Villa elder of this story, built to can
 - **Chapter 19 (day 148):** arrives with Ling Yun at the square and refuses Zhuang Kui's draw; tells Yuan he met the first stroke with his arm before he had read it.
 - **Chapter 21 (day 179):** gives leave for the closed inner ground of the southern valleys and a Sound Transmission Talisman; counts the pack ("Twelve"); the talisman comes back unbroken; "Eight of eleven."
 - **Chapter 22 (day 206):** the elders' two men report in his hall: two wolves killed, the third lost, an outer disciple torn; he takes the fault for his leave before Zhuang Kui; tells Ling Jie to do what his Senior Brother says; the core on his table before dark.
+- **Chapter 23 (day 235):** at the elders' meeting he puts the matter of the valleys to Zhuang Kui and hears it withdrawn; at Qingyue's line his face shows nothing; on the steps after: "You enjoyed that"; "Your father would have said it more politely. And he would have enjoyed it just as much"; she will not forget it, nor will anyone in that hall.
 
 ## 8 · Forward
 

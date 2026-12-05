@@ -2,7 +2,7 @@
 
 **Owns: the full record of every person who matters to the story except Yuan: who they are in the novel, what this AU changes about them and why, what they want, how they speak, what they know, and where they stand with everyone else.**
 
-Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `foundation/NATURAL_TALENTS.md`). The short rosters for arc 1 and arc 2 are `foundation/CAST.md` (§1 and §1b, current to Chapter 22); the web between people is `foundation/RELATIONSHIPS.md`. This folder holds the depth behind both.
+Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `foundation/NATURAL_TALENTS.md`). The short rosters for arc 1 and arc 2 are `foundation/CAST.md` (§1 and §1b, current to Chapter 23); the web between people is `foundation/RELATIONSHIPS.md`. This folder holds the depth behind both.
 
 ---
 
@@ -23,6 +23,8 @@ Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `fo
 | `SIKONG_HAN.md` | Sikong Han | Great Elder of the New Moon Profound Palace's Profound Department; Xiao Lie's debtor |
 | `LAN_XUERUO.md` | Lan Xueruo | Class One's senior sister, the Palace's most talented disciple; Sikong Han's distant relative (Ch.63) |
 | `MURONG_YE.md` | Murong Ye | Class One's senior brother, the Governor's son; courts Lan Xueruo; resents Che |
+| `QIN_WUYOU.md` | Qin Wuyou | the New Moon Profound Palace's new Palace Chief, from the Imperial City's Profound Palace (Ch.64) |
+| `XIAO_LUOCHENG.md` | Xiao Luocheng | young master of the Xiao Sect's branch in New Moon City, sixteen, Nascent 10 (Ch.64) |
 | `PU_HE.md` | Pu He | Black Moon Merchant Guild elder in New Moon City; the dress |
 | `XIAO_YULONG.md` | Xiao Yulong and Xiao Yang | the poisoner and his hand; Yulong crippled at the gate on day 3 (Chapter 07, D15), Yang's foot broken (Chapter 05) |
 | `XIAO_KUANGYUN.md` | Xiao Kuangyun, Xiao Ba, Xiao Jiu | the Xiao Sect's young master and his attendants |

@@ -1,6 +1,6 @@
 # FACT_AUDIT — every topic in the story checked against the novel
 
-**Owns: the record of the research pass over Chapters 01–22 by topic (names, creatures, units, techniques, places, titles, pills and cores, people's realms), each with the canon anchor checked, the verdict and the fix.** The term ledger itself stays in `TERMS.md`; the material ledger stays in `RESOURCES.md`.
+**Owns: the record of the research pass over Chapters 01–23 by topic (names, creatures, units, techniques, places, titles, pills and cores, people's realms), each with the canon anchor checked, the verdict and the fix.** The term ledger itself stays in `TERMS.md`; the material ledger stays in `RESOURCES.md`.
 
 > Made 2026-12-04 (W-142), when the author wrote: "Sara i found your mistakes,i think you should research on every topic or things". The author did not list the mistakes, so this pass went looking for them. Method: every canon-sourced row of `TERMS.md` was matched by script against the English text of the chapter it cites, and every miss was read; where the English and the Chinese differ, the Chinese was fetched and read. Then the chapters were checked topic by topic against the canon text on disk. Labels: CANON = the novel says it; WORKING = this story's decision, with its reason.
 
@@ -68,6 +68,9 @@ The author: "How many times i need don't put your morden thing's here,use canon 
 | 28 | Ling Jie's curve "Spirit 2 about day 200" in `VILLA_THREAD_PLAN.md` §5 and `BUTTERFLY_EFFECTS.md` B-48 | the approved curve (STORY_AUDIT §5, W-138) is Spirit 2 about day 250; Chapter 22 keeps him at Spirit 1 on day 219 | STORY_AUDIT §5 | "about day 250" in both (W-148) |
 | 29 | the Chapter 22 footer (and STATUS, RESOURCES): "twenty-three Bone Quenching Pellets … and three high-grade ones" held (W-148, in the draft) | the three high-grade pellets for the leader's core were taken on days 180–181 and are in his body (Chapter 21 Part 2: "The three high-grade Bone Quenching Pellets were in his body now"; its footer: "taken on day 180–181") | Chapter 21 | "the three high-grade ones … taken on days 180–181" in the footer, STATUS and RESOURCES (W-148) |
 | 30 | "kept for the first three" still in the Chapter 21 footer's Received line and in RESOURCES §2.2 (row 22 missed them, W-148) | row 22 removed the rule from the prose only | as row 22 | "taken on days 180–181" in the footer; RESOURCES's clause removed with a note (W-148) |
+| 31 | `POWER_MAP.md` §3: Yun Che at Nascent 1 "two whole realms and more" below Spirit 4 (W-148's fix, recorded in P-021) | between Nascent 1 and Spirit 4 lie the rest of the Nascent Profound Realm, the whole True Profound Realm and Spirit 1–3: only one realm whole | §1 the ladder | "a whole realm and more" restored, P-021 annotated (W-149) |
+| 32 | `foundation/RELATIONSHIPS.md`, `characters/LING_YUEFENG.md`: the Master's one word as "Yufeng." in the Chapter 23 bullets; Murong Ye's "many ways to have you thrown out" in RELATIONSHIPS and STORY; Che's "his eyes have grown…" in XIAO_CHE and RELATIONSHIPS (W-149, in the draft records) | the Chapter 23 prose reads "Yufeng," the Master said quietly; "more than enough ways to have you thrown out"; "That one's eyes have grown right up to the top of his head" | Chapter 23 Parts 1–2 | quoted as the prose has them (W-149) |
+| 33 | `characters/LAN_XUERUO.md` §8: her own fear that the defeat of five years ago repeats (from the manhua ch.55) | in the novel the judgement is the Great Elders' (canon Ch.65); the manhua gives it to her thought | canon Ch.65 (en) | the novel's reading kept, the manhua's noted (W-149) |
 
 ## 2 · Checked and right (no change)
 
@@ -88,6 +91,10 @@ The author: "How many times i need don't put your morden thing's here,use canon 
 | The seven powers (Chapter 22) | Profound Heart Sect, Cloudy Sun Sect, Iron Spear Clan, Seven Deadly Sword Pavilion, Stormy Profound Palace; the Xiao Sect's and Burning Heaven Clan's New Moon City branches | 玄心宗, 云陽宗, 鐵槍門, 七殺劍閣, 風云玄府; 蕭宗和焚天門…分宗 (Ch.62), read W-148 |
 | Li Weihao, Xu Aoran (Chapter 22) | seventeen at the third level; eighteen at the fifth, in white | 李圩昊 十七歲 入玄境三級; 許傲然 十八歲 入玄境五級 (Ch.62), read W-148 |
 | Nascent at sixteen (Chapter 22) | fewer than ten in the whole Palace | 不超過十個人 (Ch.61), read W-148 |
+| Murong Ye, Lan Xueruo (Chapter 23) | nineteen and eighteen, both at the eighth level of the Nascent Profound Realm; the Governor's son; Sikong Han's distant relative | 十九歲…入玄境八級; 司空長老的遠房親戚 (Ch.63), read W-149 |
+| The pills (Chapter 23) | the lowest Profound Recovering and Profound Opening Pellets, forty to fifty percent | 最低等的回玄丹和通玄丹，成色都在四到五成 (Ch.63), read W-149 |
+| Yuanba's realm (Chapter 23) | the sixth level of the Elementary Profound Realm | 初玄境六級 (Ch.64), read W-149 |
+| The banquet (Chapter 23) | about thirty of the Palace's disciples; Ye Hongling seventeen; Qin Wuyou about sixty, a month in the post, from the Blue Wind Profound Palace; Tie Zhancang met him half a month before; Xiao Luocheng sixteen at the tenth level of the Nascent Profound Realm, with a man in his forties and six disciples; Murong Hang seated after the seven powers | 三十來個; 葉紅菱 十七歲; 六十歲上下, 一個月前; 蒼風玄府; 半個月前; 入玄境十級; 慕容航 (Ch.64), read W-149 (`Sara/study/novel/zh/RAW_CH63-64_CHECK.md`) |
 
 ## 3 · Kept as this story's own, with the reason (WORKING)
 

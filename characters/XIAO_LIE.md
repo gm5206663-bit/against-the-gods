@@ -48,6 +48,11 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 | Knows | Yuan is the Villa Master's personal disciple before the whole Villa, his father named (the Xia steward, autumn); Yuan's letters |
 | Does not know | where Che is, or that Sikong Han has taken him into Class One for the debt of seven years ago (about day 205); the Pearl; Yuan's realm beyond his letters |
 
+| | End of Chapter 23 (W-149; he is not on the page) |
+|---|---|
+| Knows | as at the end of Chapter 22; nothing new has reached the Fifth Elder's courtyard on the page |
+| Does not know | that Che is in Class One with Yuanba and sat at the back of the new Palace Chief's banquet; that the Xiao Sect's branch which feasted Kuangyun sat highest there (B-38); Yuan's Spirit 4 (day 219), Heavenly Star Frenzy, or the witch's line given before the Villa's elders (B-52) |
+
 ## 6 · Bonds
 
 | With | Bond |
@@ -66,7 +71,7 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 - **Day 4 (Chapter 08):** cannot swear on Xiao Ying's honour (Ch.30); holds Yuan back from turning Ch.32 into a fight (W-84). Chapter 09: the frame collapses (D16); he names Ling Wugou and gives Yuan the jade. **Night 4 (Chapter 10):** ignores the Gathering Order; finds Che and Lingxi in the old room ("I'm old, not blind"); tells Che under the pagoda tree that his father's surname was Yun, the exchange, Xiao Ying's death, the Heavenly Profound Treasure and the pendant; "two sons of other men's houses"; smells the blood on Che's sleeve and asks nothing; sets the grave for the morning.
 - **Day 5:** meets Che at Xiao Ying's grave (Ch.37); Yuan leaves for the Villa; Xiao Lie and Lingxi stay in the courtyard with Uncle Hong, under a Clan Master who suspects their house of the night (B-34).
 
-## 7b · Arc 2: Chapters 11–22 (brought up W-146, W-148)
+## 7b · Arc 2: Chapters 11–23 (brought up W-146, W-148, W-149)
 
 - **Chapter 11 (day 5):** before dawn gives Che the tablet for Sikong Han and sends him to New Moon City by the small roads; meets Che at Xiao Ying's grave; the Clan Master at his gate with a dozen men over Yulong; Chu Yueli's word and Ling Wugou's bow to him first; the Villa's token stays with the family; Yuan goes.
 - **Chapter 12:** Ling Yuefeng to Yuan: if anyone in the clan moves against them, "your grandfather only has to speak into it".
@@ -74,6 +79,7 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 - **Chapter 20 (second letter):** the Xia steward told the city of the ceremony; the Clan Master's gate shut; three Elders came with gifts, he saw two and sent the third away; the Xia charcoal; Uncle Hong's knee; Yulong still in bed; Che has sent no word; "Don't let it go to your head."
 - **Chapter 21 (third letter):** the same: Uncle Hong's knee, the clan's new courtesy, no word from Che. In New Moon City, Sikong Han names him: "seven years".
 - **Chapter 22 (not on the page):** Sikong Han tells Che the debt: seven years ago at Floating Cloud City's entrance Xiao Lie saved his only son, twelve, from an enemy's ambush; "Elder Brother Xiao". What reached New Moon City of him through Kuangyun's passage: that the clan did not dare lay a finger on him because Heavenly Sword Villa came for his other grandson the next day (B-49).
+- **Chapter 23 (not on the page):** in Che's measure of the small city: Spirit 10 and the strongest man in Floating Cloud City, in the upper ranks of his age in New Moon City but not at the top.
 
 ## 8 · Forward
 

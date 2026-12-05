@@ -16,7 +16,7 @@ Not in the novel. Built to canon's scale for one of a great sect's three stronge
 | Place | one of the inner court's first three until day 148 | WORKING (O085) |
 | Art | Moon Break, the fastest form of the Heaven's Might Absolute Sword (canon Ch.230), with a weak step at the end of the stroke | CANON (the form) + WORKING (his use) |
 
-## 3 · Wants and fears (end of Chapter 22)
+## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** the face he lost when his sword flew to the summit, and then his place.
 - **Fears:** the numbed arm again; his grandfather's eyes.
@@ -43,6 +43,7 @@ Not in the novel. Built to canon's scale for one of a great sect's three stronge
 - **Chapter 19 (day 148):** at the square; the full weight of the seventh level drives Yuan back three steps, then one, then none; at the fourth exchange Yuan strikes as Moon Break's weight comes down on the left foot; six Sheath Swords; the arm numbed; the sword on the stone at his feet; his place taken by the inner court's rule.
 - **Chapter 20:** his lost place spoken of at the pellet store ("Now he has Zhuang Yifan's place among the first three").
 - **Chapters 21–22:** not on the page (checked W-148); in Chapter 22 his grandfather's brother's grandson, an outer disciple, is torn by the third wolf and his grandfather asks for the valleys to be closed to Yuan (B-50).
+- **Chapter 23:** not on the page (checked W-149).
 
 ## 8 · Forward
 

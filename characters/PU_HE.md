@@ -35,6 +35,7 @@ Unchanged. CANON
 - **Chapter 20:** comes down for the core; the name; the killing intent; "It's useless to me."
 - **Chapter 21:** sends him to the imperial city branch; names Sikong Han; the dress given; the disguise off; "daughter".
 - **Chapter 22:** not on the page (checked W-148).
+- **Chapter 23:** not on the page (checked W-149).
 
 ## 7 · Forward
 
