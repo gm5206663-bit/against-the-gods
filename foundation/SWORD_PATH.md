@@ -2,7 +2,7 @@
 
 **Owns: Yancheng's sword method as Yuan inherited it, the Hengliu Sword's whole history, Yuan's sword milestones from age three to Qingyue's departure, and how the inheritance separates from Yuan's own art.**
 
-Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa, his master Ling Yuefeng and Gu Yunting in `characters/VILLA.md` (canon study: `canon/study/HEAVENLY_SWORD_VILLA.md`); the techniques' classification rows in `TECHNIQUES.md`; the inborn sword talent in `NATURAL_TALENTS.md` §2.2. Source: archive v1.7, files 07, 28 (revised), 29 and 30.
+Yancheng's character is in `characters/JIANG_YANCHENG.md`; the Villa in `characters/VILLA.md`, his master in `characters/LING_YUEFENG.md`, Gu Yunting in `characters/GU_YUNTING.md`, Qiu Shouyi in `characters/QIU_SHOUYI.md` (canon study: `canon/study/HEAVENLY_SWORD_VILLA.md`); the techniques' classification rows in `TECHNIQUES.md`; the inborn sword talent in `NATURAL_TALENTS.md` §2.2. Source: archive v1.7, files 07, 28 (revised), 29 and 30.
 
 ---
 
@@ -88,6 +88,7 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 | 16, the wedding and after | Body as the Blade at the gate: two fingers, one sweep, Yulong's wrist (Chapter 07); the three Sheath Swords before the Elder council (Chapter 06) | True 4 on the wedding night (Chapter 04); True 5 on night 4 (Chapter 10, O055) |
 | 16, at the Villa (Chapters 12–16) | the turn from Backwash into Divided River corrected (day 7); Ling Jie beaten on day 7 and day 18; the Heaven's Might Sword Art, first stage on day 29, and the winter's task of joining it to the Returning Current; the whole Five Returning Forms with a Sheath Sword behind him, held without looking | True 6 on day 33 → **True 10 at the first snow** (O081); the fifty-four sheaths ring for the **fourth Tribulation**, which comes when he steps into the Spirit Profound Realm: the design and everything it upgrades are in `TRIBULATIONS.md` (O082, O083) |
 | 16, the fourth Tribulation (Chapter 17) | nine strokes taken through Hengliu; the Terrace's swords come to him (O084); the first joined stroke: the Heaven's Might Sword Art out, the Returning Current back; Hengliu's line gone | **Spirit 1, fourth Tribulation** (O082, O083) |
+| 16, after the Tribulation (Chapters 18–21; brought up W-146) | Hengliu named low-grade Earth Profound by Qiu Shouyi (day 147, Chapter 18); six Sheath Swords and the thunder in his sword aura against Zhuang Yifan (day 148, Chapter 19); the second stage of the Heaven's Might Sword Art on the night of day 165 and Elegant Upheaval given on day 172 (Chapter 20); Hengliu's inner pattern re-laid for the thunder (about day 178); eleven second-stage strokes against the pack, eight brought back by the Returning Current (day 179); the Master's hundred in the chamber; Elegant Upheaval at a few dozen silhouettes without the flaw (day 195, Chapter 21) | Spirit 2 on day 172; **Spirit 3 on day 194** (O086, O087) |
 
 The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.
 

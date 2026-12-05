@@ -36,3 +36,12 @@ In this world power decides truth, not evidence (canon Ch.29; canon/study/POWER_
 ## 5 · Voice
 
 Yulong: flawless manners, a mild voice, slaps instead of shouting. Yang: deferential up, contemptuous down, quick to scheme when frightened.
+
+## 6 · After night 4: Chapters 10–21 (brought up W-146)
+
+- **Chapter 10 (night 4):** Che's stab finds nothing left to break; his tongue cut out and his tendons cut; the blood on the wall.
+- **Chapter 11 (day 5):** cannot speak or walk; left behind on his bed when Kuangyun goes; his father at Xiao Lie's gate.
+- **Chapter 16:** Xiao Lie's letter: he still cannot leave his bed, and no one in his father's house has said a word to them.
+- **Chapter 20:** Xiao Lie's letter: he still cannot leave his bed.
+- **Xiao Yang:** limps for life on the foot broken at the stable (Chapter 05); off the page since Chapter 10.
+- **Forward:** a mute, crippled heir in a shut house; his father's grudge (`XIAO_YUNHAI.md`). What the porridge cost him is paid; what the Will's history meant for him is closed.

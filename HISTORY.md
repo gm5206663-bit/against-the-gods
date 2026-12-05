@@ -4,7 +4,21 @@
 
 ---
 
-## 121st pass · W-145 · 2026-12-04 · why the character files and records fell behind
+## 122nd pass · W-146 · 2026-12-04 · every person a file, every file at Chapter 21, and a gate that fails a lagging file
+
+The author (W-146): "Then do, everything". All of P-019, now, before Chapter 22.
+
+**The gate first.** `tools/sync_audit.py` CAST (config `cast`, 33 people mapped): it fails a person on the page with no record; a person past 20 mentions across two chapters with no own file; a file whose title line does not name its person; and a file that does not name the newest chapter in which its person has two or more mentions ("Chapter NN" or inside a span "Chapters NN–MM"). The first run: 37 FAIL.
+
+**Seventeen new files in `characters/`:** LING_YUEFENG, XUANYUAN_YUFENG, LING_YUN, LING_JIE, GU_YUNTING, LING_WUGOU, QIU_SHOUYI, HAN_SONG, ZHUANG_KUI, ZHUANG_YIFAN, SHAO_KUAN (with Fang Lie), XIAO_YUNHAI, XIAO_BO, XIAO_MOSHAN, JASMINE, SIKONG_HAN, PU_HE. Each built from the chapters' own lines and the canon chapters in English.
+
+**Brought to Chapter 21:** XIA_QINGYUE (§4b, knows at Chapter 21, §8b Chapters 11–21), XIAO_CHE (§3b, knows, bonds, §7b canon Ch.37–60), XIAO_LIE (wants, letter voice, knows, §7b, §8 Forward), XIAO_LINGXI, XIAO_YULONG (§6), CHU_YUELI, XIAO_KUANGYUN (§3c), XIA_HONGYI (§5b), JIANG_YANCHENG (§7), `foundation/OC.md` (title names Jiang Yuan; a checkpoint table at the end of Chapter 21), CAST (§1b, the arc 2 roster), MARRIAGE (§6a), SWORD_PATH (§3 row), TRIBULATIONS (§7 row, SYNC), NATURAL_TALENTS (§3.3), VILLA_THREAD_PLAN (§3 row, §7 status). SITU_XUAN, SITU_HOUSE, SHEN_RUYAN and SHEN_FAMILY checked against every scene of Chapters 11–21 (no mention) and marked so. VILLA.md reduced to the sect, with an index of its people; every pointer to its old §2, §2a, §3, §5b and §5c moved to the new files (POWER_MAP, SWORD_PATH, TERMS, facts.json, the Chapter 16 panel). MINOR_CAST: Yin Long, Fen Moli, Xiao Bieli, Xiao Juetian added; four rows now point to own files.
+
+**Mistakes found and fixed on the way:** the old Xiao Bo record made him one of the three Elders at Xiao Lie's gate, which the letter never says (now: it names none); Zhuang Kui was given the elders' "thing the heavens hate" line as fact, though the Master names no one (now INFERENCE); Han Song's Chapter 19 word at the elders' meeting was missing; Kuangyun's passage through New Moon City was attributed to Sikong Han as well as Yuanba (only Yuanba tells it in Chapter 21); Che was said to know that Sikong Han owes his grandfather a life (in Chapter 21 he knows only "no small kindness"); Ling Wugou's Chinese name 凌无垢, written by me in W-73 without a source, is removed, as were Ling Yun's, Ling Jie's and Xuanyuan Yufeng's; Gu Yunting's and Qiu Shouyi's Chinese forms are labelled mine. Checking JASMINE, SIKONG_HAN and PU_HE against the English canon chapters before sealing found four more in my first drafts: the Pearl is ranked fifth of the seven Heavenly Profound Treasures, not first (Ch.41); "because you're my master" and "truly alike" are Che's lines, not hers (Ch.54, 59); "Do you want to die?" is not hers (Ch.52 is "If you don't want to die…"); Pu He's dress is an apology and a chance to become friends, and his later part is the core sold for fifty thousand and passed to the Xiao Sect's branch (Ch.86). In the checker: a person's own mapped file did not count as a record of them (selftest found it).
+
+**System:** RULES §5 item 5 (the people: own file or MINOR_CAST row; the file changes in the same pass; the records that change with them) and the CAST text; README's gate row; `characters/README.md` lists every file and states the gate; selftest +3 mutations (a file that stops before its chapter is red; a file that names the person and the chapter is not; a person with no record is red). P-019 paid. L85.
+
+ 2026-12-04 · why the character files and records fell behind
 
 The author (W-145) asked why new people get no files and why the files do not update with the chapters. My check found it true: thirteen people who carry scenes have only a row in VILLA.md or MINOR_CAST.md, Yin Long has nothing, and the files of Qingyue, Xiao Che, Xiao Lie, Chu Yueli and Yuan himself stop between Chapter 07 and Chapter 18. The cause is mine: I updated the documents the gates check and let the rest go, though characters/README says a person's file changes in the same pass. The same failure was found in W-137 and I fixed two files instead of the cause. Recorded as P-019; the fix is the next owed work, before Chapter 22.
 

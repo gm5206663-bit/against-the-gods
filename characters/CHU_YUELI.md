@@ -33,7 +33,14 @@
 | 07 | day 3: Qingyue sends word of Kuangyun by the icicle transmitter before dinner; she will be close on day 4 |
 | 09 | day 4: the ice, "Master", the thirty-six felt on the steps, "I will be listening"; the east wall (O066, O067) |
 | 11 | day 5: the full examination and the name (O070); the bargain, Milady only; Yuan repays night 4: with Qingyue's Profound Energy carried through him he opens six of her sealed entrances (19 to 25) and clears the meridians to them; "In thirty years of cultivation, I opened two"; "Now Frozen Cloud owes you a debt" (USER, O072); the alibi aloud from the roof; the flight north-west and the hilltop |
+| 12 | day 6, at the Villa: her name, said by Yuan, silences the Villa Master ("Chu Yueli…") |
+| 13 | day 9: her name, said by Yuan, turns the Villa Mistress cold: "Frozen Cloud's women… make men forget where they belong" |
+| 16 | (by Qingyue's first letter) took Qingyue to the Palace Master on the day they arrived; tells her she must wait (B-35) |
+| 20 | (by the second letter) says a disciple of Frozen Cloud should not need a fire core; tells Qingyue she reads his letter too often |
+| 21 | (by the third letter) has said nothing since the Palace Master asked who opened Qingyue's veins |
 | 10 | night 4: on the roof from the bell; at the fourteenth she comes in at the window ("Take your fire out of her"), carries the current through its turn, watches the last four and the purification; tells Yuan she will remember he never left the room (WORKING, O068; B-32, B-34) |
+
+Since Chapter 11 she is off the Villa's page and reaches Yuan only by name and by Qingyue's letters (Chapter 12, Chapter 13, Chapter 16, Chapter 20, Chapter 21; brought up W-146).
 
 The month she granted (Chapter 03) is the plan; the departure on day 5 cuts it short (O055).
 

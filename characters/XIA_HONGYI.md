@@ -39,6 +39,13 @@ A merchant's courtesy over a father's worry. Polite to everyone, careful with th
 | Jiang Yuan | son-in-law; his dead friend's son |
 | Jiang Yancheng | friend; saviour of his daughter |
 
+## 5b · Chapters 11–21 (brought up W-146)
+
+- **Chapter 11 (day 5):** holds the reins of two horses himself for an hour, so no servant sees how he feels; "I have always been grateful that you were taken into the Frozen Cloud Immortal Palace… Write to your old father when you can."
+- **Chapters 16–21:** his caravans carry the letters both ways: "a letter from a daughter to her father is not" noticed (Qingyue, Chapter 16); Dongling back at his house handles them; his steward brings the ceremony's news home in the autumn.
+- **Chapter 20:** sends Xiao Lie a whole cart of winter charcoal, which he never did before; Yuanba's letter goes in with the caravan's.
+- **End of Chapter 21:** his caravans still carry both sides' letters (the third, at the end of the month).
+
 ## 6 · Forward
 
 The Artifact truth, if it ever reaches him, does not change that he raised her (archive 35 §5).

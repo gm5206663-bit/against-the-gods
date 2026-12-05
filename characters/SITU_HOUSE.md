@@ -42,3 +42,7 @@ The novel does not say how Situ Yun is related to the governor.
 | Ch.25–32 (our 08), the match | Yulong has lost his right hand and all his cultivation (Chapter 07). A governor who bows to whoever is strongest lets the talks with Xiao Yunhai die quietly; nobody says so aloud (INFERENCE, Sara) |
 | Ch.22 (our 07) | written: the Governor among the heads of the great families pressing gifts on Kuangyun at the gate; Xiao Ba and Xiao Jiu take each without a word (Chapter 07) |
 | Ch.25–32 (our 08–09) | the governor's party among the city's nobles at the assembly; they side with whoever holds power, as every noble there does |
+
+## Status at Chapter 21 (W-146)
+
+Not on the page in Chapters 11–21; nothing in the chapters changes this file. Checked against every titled scene of Chapters 11–21 (no mention).

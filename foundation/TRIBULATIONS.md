@@ -2,7 +2,7 @@
 
 **Owns: what a Sword Tribulation of the Nine-Tribulation Sword Heart Body is, how it comes, how Yuan meets it, and everything it upgrades in him. Also the full design of the fourth Sword Tribulation.** The body itself is in `OC.md` and `NATURAL_TALENTS.md` §2.2. Hengliu's history is in `SWORD_PATH.md`, and the Talent's tiers are in `TALENT.md` §4. The rows are in `canon/facts.json` (O004, O052, O082, O083, O084).
 
-<!-- SYNC: written W-117 (2026-12-04), at the end of Chapter 16 (True 10, the sheaths ringing). The fourth Sword Tribulation is planned for Chapter 17; its results are shown in Chapter 18. -->
+<!-- SYNC: written W-117 (2026-12-04), at the end of Chapter 16 (True 10, the sheaths ringing). Brought up to Chapter 21 W-146: the fourth was written in Chapter 17 and its results shown in Chapters 18–19; none in Chapters 20–21 (§7). -->
 
 ---
 
@@ -131,3 +131,4 @@ Each one: he endures it, absorbs it and refines it, and afterwards everything in
 | 16 | the sign: True 10, the sheaths ring (written) |
 | 17 | the fourth Sword Tribulation, alternating with canon Ch.53–54 (the blood, Jasmine's tears, the Seed): **written** (W-119). The results not yet shown on the page: the six Sheath Swords, the dragon abilities, the techniques he made, the created talent of thunder, Hengliu's grade (Chapter 18) |
 | 18–19 | the results tested and seen, alternating with canon Ch.55 (Chapter 18) and Ch.56 (Chapter 19): **written** (W-123, O085; split W-129: Qiu Shouyi in Chapter 18, the rest in Chapter 19): Qiu Shouyi names a low-grade Earth Profound Artifact; six Sheath Swords and the thunder in his sword aura against Zhuang Yifan, Zhuang Kui's grandson (Spirit 7); the Villa's answer (the elders, the Master's ruling, the Villa Mistress to his face); the dragon abilities in the cultivation room. Not yet on the page: Entrance-Opening by Asking at minor (needs a patient), the paired circulation's gain (needs Qingyue), the created talent of thunder by name of its use, the joined stroke repeated |
+| 20–21 | no Sword Tribulation: Spirit 2 (day 172) and Spirit 3 (day 194) are levels inside the Spirit Profound Realm, and a tribulation comes only at a new realm (§2). The thunder taken in shows in his sword aura and in Hengliu against the pack (Chapter 21). The fifth comes when he steps into the Earth Profound Realm (§5) |

@@ -257,7 +257,7 @@ SPENT: the first stage of the Heaven's Might Sword Art ("less than a month": twe
 - S3 · focal: Jiang Yuan · source: AU O080, O023 (manifestations); canon Ch.171 (Ironback Blue Wolves, packs), Ch.190 (a breakthrough leaves one unable to move); the Master's ban; True 7
 - S4 · focal: Jiang Yuan · source: AU O080, O039 (Absolute Sword Comprehension); canon Ch.134–135 (the manual hall by floors; two arts every two months); the Sword-Following Steps
 - S5 · focal: Jiang Yuan · source: AU O080, B-48; canon Ch.161, 163, 200 (Ling Jie; Ling Yun won the last tournament at seventeen at Spirit 9); the Sheath Sword sequence; True 8
-- S6 · focal: Jiang Yuan · source: AU O080, characters/VILLA.md §3 (Qiu Shouyi); the Terrace (Chapter 13, O077); Zhuang Kui (O078)
+- S6 · focal: Jiang Yuan · source: AU O080, characters/QIU_SHOUYI.md (Qiu Shouyi); the Terrace (Chapter 13, O077); Zhuang Kui (O078)
 - S7 · focal: Jiang Yuan · source: AU O080, B-45, B-47; canon Ch.200–202 (Sound Transmission Talismans), Ch.57 (the Imperial Profound Government in New Moon City); the letters; the fire core
 - S8 · focal: Jiang Yuan · source: AU O080, Q6 (the vest); canon Ch.171 (a grown Ironback Blue Wolf, low Spirit Profound); True 9; the New Moon City answer; Han Song (B-43)
 - S9 · focal: Jiang Yuan · source: AU O080, O004, O081; the first snow; True 10; the sheaths stir

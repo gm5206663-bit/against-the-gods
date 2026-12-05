@@ -27,10 +27,13 @@
 
 - **Wants:** all three children standing; the house's face kept; Xiao Ying's secret kept.
 - **Fears:** the secret used as a weapon; losing another child.
+- **End of Chapter 21 (brought up W-146):** wants a word from Che, which does not come; keeps the Villa's token on the table; tells Yuan not to let the clan's new courtesy go to his head. Fears the Clan Master's waiting (B-34).
 
 ## 4 · Voice
 
 Plain, warm, tired; says less than he knows. Gives orders in few words and expects them done. Gruff tenderness: a hand on a shoulder, not a speech.
+
+**In his letters (Chapters 16, 20, 21), written by Lingxi because "my characters are too ugly to send to a Villa":** "Yuan'er"; the house first, the clan second, Che last ("Che has sent no word"); a dry warning at the end ("The clan has remembered whose grandson you are. Don't let it go to your head.").
 
 ## 5 · Knows / does not know
 
@@ -38,6 +41,11 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 |---|---|---|
 | Knows | Xiao Che collapsed after breakfast; Doctor Situ came; Che's true birth; Yuan's parents' last hours and place | the clan's sentence; Yuan's promise |
 | Does not know | the poisoner; the Pearl; the Will; the full Shen faction | that Yulong overheard him at the grave (he searched the boy's face and let it go, Chapter 07); the Pearl; the Will |
+
+| | End of Chapter 21 |
+|---|---|
+| Knows | Yuan is the Villa Master's personal disciple before the whole Villa, his father named (the Xia steward, autumn); Yuan's letters |
+| Does not know | where Che is, or that Sikong Han has him (about day 205); the Pearl; Yuan's realm beyond his letters |
 
 ## 6 · Bonds
 
@@ -56,3 +64,15 @@ Plain, warm, tired; says less than he knows. Gives orders in few words and expec
 - **Day 3 (Chapter 07):** at the gate his aura stops Xiao Yunhai's palm at Yuan's back; "Your father would have taken the head." The Powder in the Clan Master's hands; that night he stops Lingxi going to steal it, and sees Xiao Moshan on the roof.
 - **Day 4 (Chapter 08):** cannot swear on Xiao Ying's honour (Ch.30); holds Yuan back from turning Ch.32 into a fight (W-84). Chapter 09: the frame collapses (D16); he names Ling Wugou and gives Yuan the jade. **Night 4 (Chapter 10):** ignores the Gathering Order; finds Che and Lingxi in the old room ("I'm old, not blind"); tells Che under the pagoda tree that his father's surname was Yun, the exchange, Xiao Ying's death, the Heavenly Profound Treasure and the pendant; "two sons of other men's houses"; smells the blood on Che's sleeve and asks nothing; sets the grave for the morning.
 - **Day 5:** meets Che at Xiao Ying's grave (Ch.37); Yuan leaves for the Villa; Xiao Lie and Lingxi stay in the courtyard with Uncle Hong, under a Clan Master who suspects their house of the night (B-34).
+
+## 7b · Arc 2: Chapters 11–21 (brought up W-146)
+
+- **Chapter 11 (day 5):** before dawn gives Che the tablet for Sikong Han and sends him to New Moon City by the small roads; meets Che at Xiao Ying's grave; the Clan Master at his gate with a dozen men over Yulong; Chu Yueli's word and Ling Wugou's bow to him first; the Villa's token stays with the family; Yuan goes.
+- **Chapter 12:** Ling Yuefeng to Yuan: if anyone in the clan moves against them, "your grandfather only has to speak into it".
+- **Chapter 16 (first letter):** the house is well; the token on the table; the Clan Master leaves them alone; Yulong still in bed; Che has sent no word.
+- **Chapter 20 (second letter):** the Xia steward told the city of the ceremony; the Clan Master's gate shut; three Elders came with gifts, he saw two and sent the third away; the Xia charcoal; Uncle Hong's knee; Yulong still in bed; Che has sent no word; "Don't let it go to your head."
+- **Chapter 21 (third letter):** the same: Uncle Hong's knee, the clan's new courtesy, no word from Che. In New Moon City, Sikong Han names him: "seven years".
+
+## 8 · Forward
+
+- Che's first word home, when he has something to boast of (Lingxi, Chapter 20). The Clan Master's waiting (B-34). Sikong Han's debt paid through his grandson.

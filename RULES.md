@@ -117,10 +117,11 @@ When a chapter is drafted, in the same pass:
 2. `STATUS.md` — chapter ledger row; `## Current state` mirrors `python3 tools/state.py --current` exactly.
 3. `STORY.md`, `foundation/WORLD_STATE.md`, `TIMELINE.md`, `RELATIONSHIPS.md`, `ADAPTATION_LOG.md` — refresh the **core** rows (not only append), then move the `<!-- SYNC: Chapter NN -->` marker.
 4. `canon/SCENE_COVERAGE_NNN.md` — every source beat: retained / altered (with O###/D##) / deferred / shown-earlier, status `read`.
-5. `HISTORY.md` — dated entry naming the chapter. `PROBLEMS.md` — new problems and debts in, fixed ones closed with receipts.
-6. Reseal; Sara ledger entry.
+5. **The people (W-145, W-146; P-019).** Every person on the page has a record: an own file in `characters/` once they carry scenes (the README's 8 sections), a `MINOR_CAST.md` row while they pass through. Each person's file changes in the same pass as the chapter that changes them: §3 wants and fears, §5 knows, §6 bonds and §7 a line for the chapter, by its number. `foundation/OC.md` (Yuan's checkpoint table), `foundation/CAST.md` (the roster), `foundation/MARRIAGE.md` (§6a), `foundation/SWORD_PATH.md` (§3), `foundation/CHARACTER_STATS.md` and `foundation/NATURAL_TALENTS.md` (§3.3) change in the same pass when the chapter moves what they hold. `characters/README.md` lists every file.
+6. `HISTORY.md` — dated entry naming the chapter. `PROBLEMS.md` — new problems and debts in, fixed ones closed with receipts.
+7. Reseal; Sara ledger entry.
 
-`tools/sync_audit.py` fails a doc whose marker lags the newest drafted chapter.
+`tools/sync_audit.py` fails a doc whose marker lags the newest drafted chapter. Its CAST check (config `cast`) fails a person on the page with no record; a person past the threshold (20 mentions across two chapters with two or more each) with no own file; a person's file whose title line does not name them; and a person's file that does not name, as "Chapter NN" or inside "Chapters NN–MM", the newest chapter in which they have two or more mentions.
 
 ## 6 · Chapter file format (read by every tool through `tools/_common.py`)
 

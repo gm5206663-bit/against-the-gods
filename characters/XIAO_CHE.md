@@ -34,6 +34,12 @@
 - **Fears:** being weak again; being used as a lever against his family.
 - **Hidden:** the Pearl, Jasmine, the Azure Cloud life. He will not tell even Yuan.
 
+## 3b · Wants and fears (end of Chapter 21; brought up W-146)
+
+- **Wants:** the three conditions met for Jasmine; strength enough to go home and look his brother in the eye ("I'll have something to tell him too", Chapter 20); a place at the New Moon Profound Palace through Sikong Han; Lingxi and his grandfather safe.
+- **Fears:** being found by the Xiao Sect over Xiao Ba and Xiao Jiu; sending home any word before he has something to boast of; Jasmine's three weak months.
+- **Hidden:** the Pearl, Jasmine, the Azure Cloud life, the Heretic God's veins, the Emperor Profound core. Only "alive" goes home (B-47).
+
 ## 4 · Voice
 
 Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for poison and pulse. With Lingxi: teasing, tender, a little reckless. With Yuan: the old easy brotherhood, now with something held back that Yuan notices.
@@ -45,6 +51,11 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 | Knows | both lives; the powder; the Pearl; Yuan is his brother; Qingyue is his sister-in-law | Yulong framed Lingxi; his own expulsion; his father's surname, the exchange and the Heavenly Profound Treasure (Chapter 10); Kuangyun's plan for his road (Chapter 10) |
 | Does not know | who ordered it; the Will | the Will; that Yuan suspects him of the Yulong wound |
 
+| | End of Chapter 21 (about day 205) |
+|---|---|
+| Knows | his brother is the Villa Master's personal disciple, kowtowed before the whole Villa (from Yuanba: "So he is already that far"); Kuangyun came through New Moon City without his two guards; Yuanba's veins are the Tyrannical Emperor's Divine Veins (Jasmine); Sikong Han gave his grandfather the Seven Profound Tablet, which means a kindness that was "no small kindness" (what it was, he learns in Chapter 22) |
+| Does not know | his brother's realm (the Spirit Profound Realm) and the four Sword Tribulations; Qingyue's realm; anything since his grandfather's last word |
+
 ## 6 · Bonds
 
 | With | Bond | Notes |
@@ -53,7 +64,9 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 | Xiao Lingxi | aunt in name; closer than that | the kiss, "marry me" said half in earnest, the door promise (Chapter 02). After Ch.30 the word *aunt* no longer holds (see `XIAO_LINGXI.md` §3) |
 | Xiao Lie | grandson | loved without condition |
 | Xia Qingyue | brother-in-law | new; no canon marriage dynamic carried over |
-| Xia Yuanba | friend | canon bond kept |
+| Xia Yuanba | friend | canon bond kept; at the Palace steps he shouts "Brother Che?!" and is stopped mid-hug (Chapter 21); "brother-in-law" is Yuan's (D04) |
+| Jasmine | partner in the Pearl | see `JASMINE.md`; she is his alone |
+| Sikong Han | his grandfather's debtor | see `SIKONG_HAN.md` |
 | Xiao Yulong, Xiao Yang | enemies | from day 2 (Chapter 06, the infirmary) he knows: Yang carried the powder and Yulong paid for it, read in Yang's eyes. He keeps it from everyone and means to make them pay for the porridge himself; Yuan has said aloud that it is his (Chapters 05, 07) |
 
 ## 7 · Arc 1
@@ -64,6 +77,20 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 - **Ch.33–34 (Chapter 10, O069):** the Star Concealing Pill; in the Guest Hall he hears Yulong, Kuangyun's one-handed attendant, boast of the porridge and plan his road and Lingxi in a year; the stab that breaks nothing left; the fires; the tongue and the tendons; the blood on the wall. His act alone; Yuan learns at dawn and judges it himself.
 - **Ch.35–36 (Chapter 10, D16):** at home, not a gorge: the old room he shared with Yuan; Lingxi says the word *aunt* is gone (B-17); Xiao Lie tells him his father's surname was Yun (the names Yun Qinghong and Mu Yurou are not yet his; C022); the vow of three years, re-made for a family at home; the grave in the morning (Ch.37, Chapter 11).
 
+## 7b · Arc 2: Chapters 11–21 (canon Ch.37–60; brought up W-146)
+
+- **Chapter 11 (day 5, Ch.37–38):** "My name is Yun Che" at Xiao Ying's grave; Xiao Lie's tablet for Sikong Han; gone at first light by the small roads, not the main road, because he heard Yulong tell Kuangyun that Xiao Ba could find him; Kuangyun's chase refused by Moshan at the gate.
+- **Chapter 12 (days 5–10, Ch.39–42):** no horse, the slow walk west; Cyan Forest Town; sees Xiao Ba break Yin Long and walks away from the inn door; the pharmacy; "my name is Yun Che"; Xiao Ba sent openly after him (B-38); Jasmine wakes, kills Xiao Ba and then Xiao Jiu; the wolf; the offer of new veins.
+- **Chapter 13 (Ch.43–46):** the three conditions; the Indestructible Blood of the Heretic God; all fifty-four entrances; the vow; the Heretic God Arts and the Seven Gates; into the Scarlet Dragon Mountain Range.
+- **Chapter 14 (Ch.47–48):** the first level of the Elementary Profound Realm in seven days; the waterfall; the Demon Skull Vine; "I won't let myself die."
+- **Chapter 15 (Ch.48–50):** four months into winter; the fourth level; the Burning Heaven Clan's five; the Flame Dragon.
+- **Chapter 16 (Ch.51–52):** fifty Fire Spirit Grass; the red bead; Jasmine cuts the dragon into four and collapses.
+- **Chapter 17 (Ch.53–54):** his blood mouth to mouth through six cuts; her 1.3 million and his own seven million seven hundred thousand; her tears; the bead swallowed; the crimson flame.
+- **Chapter 18 (Ch.55):** the Seed burns him from the fourth level of the Elementary Profound Realm to the first level of the Nascent Profound Realm; fire Profound Veins and immunity; measures it against his brother's True Profound Realm at thirteen (W-124).
+- **Chapter 19 (Ch.56):** the core and the corpse into the Pearl; Star God's Broken Shadow, the first stage in one month.
+- **Chapter 20 (Ch.57–58):** seven hundred kilometres with three hundred and thirty kilograms of pig iron; the sixteen-metre leap; three hundred Purple Profound Coins for three Fire Spirit Pills; frightens Pu He with the core; "He'd say I stole it" (B-47).
+- **Chapter 21 (Ch.59–60):** the core kept for the imperial city; the Smoky Red Fairy Dress and "Daughter"; Yuanba at the Palace steps; Class One; the Seven Profound Tablet; the walk; Sikong Han's "seven years".
+
 ## 8 · Forward
 
-Ch.45: his own 54, by his own medicine. The Yun family. The Will's design still pointed at him; Qingyue no longer his wife; the Chain's fortune now moving through a different family (archive 35 §8).
+Chapter 22 (canon Ch.61–62): the Elder's Hall, Class One, the banquet. Ch.45's fifty-four came by the Pearl and the Heretic God's blood (Chapter 13). The Yun family. The Will's design still pointed at him; Qingyue no longer his wife; the Chain's fortune now moving through a different family (archive 35 §8).

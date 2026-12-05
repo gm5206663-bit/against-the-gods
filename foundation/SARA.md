@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-twenty-second pass: every person a file
+
+- **The author (W-146):** "Then do, everything." Seventeen new character files; every person's file and Yuan's own brought to Chapter 21; a check that fails a file which stops before its person does. Writing them from the chapters' own lines found six things I had recorded wrong, among them an Elder I put at Xiao Lie's gate whom the letter never names, and a Chinese name I wrote in W-73 without a source (HISTORY 122nd pass).
+- **Ledger gap, my fault, again:** this ledger skipped passes 109–121; `HISTORY.md` holds them in full.
+
 ### 2026-12-04 — hundred-and-eighth pass: how a scene is built
 
 - **W-131:** He quoted one line of Ling Jie's and said it was not canon, and that the same fault is in everything I make up. I checked, and he is right. My gates count words; none of them asks whether a scene is built the way the book builds one. So I read the book's own invented spar, the one where Ling Jie bets Yun Che three strikes, and saw everything mine lacks: a reason before the fight, terms said out loud, a bet, numbers, a plan that changes, and a boy who talks like a boy who has never left his father's mountain. I rewrote Yuan's half of Chapter 20 that way and wrote the method down. Chapter 19's grandson still has no name. That comes next.

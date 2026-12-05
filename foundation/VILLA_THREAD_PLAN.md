@@ -84,7 +84,8 @@ By the end of Chapter 20 (day about 178), Yuan is, in the Villa's own mouths, **
 | 143 | the fourth Sword Tribulation; the Villa's swords fly to him | the whole Villa; the Master seals what happened on the summit inside the Villa, but not the fact of his talent |
 | 148 | beats Zhuang Yifan (Spirit 7, top three) at Spirit 1 | he takes Zhuang Yifan's place among the inner court's first three (the inner court's rule, §4); the elders' council speaks of him as the first talent in a hundred years |
 | 149–178 | beats Ling Jie again; Shao Kuan and Fang Lie back down; Spirit 2 | the disciples' word for him changes from "the outsider" to "Senior Brother Jiang" in the mouths of those below him; envy stays (W-44) |
-| outside | Blue Wind hears that the Villa Master's personal disciple is a monster of talent, without the details (the Master's seal) | Che may hear it in New Moon City (butterfly, a B-row); Qingyue hears it in the Palace; the Villa Mistress hates it |
+| 179–195 | alone in the closed inner ground of the southern valleys: nine of twelve grown Ironback Blue Wolves, the leader at Spirit 4, before the elders sent two men; Spirit 3 on day 194 (Chapter 21) | the steward's register read aloud at the pellet store; Zhuang Kui's line silent at the door; Gu Yunting smiles once |
+| outside | Blue Wind hears that the Villa Master's personal disciple is a monster of talent, without the details (the Master's seal) | **done in Chapter 21:** the New Moon Profound Palace has heard since the autumn, Yuanba is not believed, and Che hears it from him (B-43, B-47); Qingyue's Palace Master asks whose disciple he is (B-35); the Villa Mistress's "witch" is answered from the north (B-40) |
 
 ---
 
@@ -142,6 +143,9 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 ---
 
 ## 7 · Order of work
+
+**Status at the end of Chapter 21 (W-146):** items 2–7 are done and on the page (Chapters 12–21, rebuilt W-138 to W-140; the presence gate and its selftest are in `tools/presence_audit.py`). Item 1 stands: the author approved §5, the six decisions and §7's order (W-138); §3 and §4 are carried as Sara's design.
+
 
 1. Author's word on §3, §4 and §5. The items marked "new" are my design.
 2. Ch13, 15: Ling Jie's and Ling Yun's numbers.

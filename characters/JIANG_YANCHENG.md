@@ -41,3 +41,11 @@ He chose the road because it led toward Xiao Lie. Shen Taicang's force and Shen 
 ## 6 · What he left Yuan
 
 Hengliu; the sword case; written notes on the Five Returning Forms; his white-jade disciple token, its Profound Imprint faded at his death (Xiao Lie sent it back to the Villa, as the token of a dead disciple must be sent back; Gu Yunting asked to keep it and gave it to Yuan at the ceremony on day 16, Chapter 14, O078); the friendships with Xiao Lie, Xia Hongyi and Gu Yunting; the promise; the Villa's memory of his name. Not his soul, not a sealed spirit.
+
+## 7 · His name at the Villa, Chapters 12–21 (brought up W-146)
+
+- **Chapter 14 (day 16):** the Master names him before the whole Villa ("Twelve years ago… a swordsman of this Villa named Jiang Yancheng died on the road") and writes *son of Jiang Yancheng* beside Yuan's name; two elders look at each other; Han Song, who taught him in the outer court, tells Yuan he saw him break his old sword three times in a single year.
+- **Chapter 17:** Han Song and three more elders who trained beside him stand at the summit's edge; "Yancheng never had this."
+- **Chapter 18:** Qiu Shouyi: "I forged this sword for your father with everything I had… I never put fire into this sword, and neither did your father."
+- **Chapter 20:** the Xia steward carries "he named your father before them all" home to Floating Cloud City (Xiao Lie's letter).
+- **Forward:** the elders who knew him are Yuan's side of the Villa's council (B-43); the Ashen Pine Ravine and the Shen faction stay closed until Yuan reaches them.

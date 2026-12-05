@@ -12,6 +12,8 @@ G12 the pass updates world, relationships and timeline · G1 one source of truth
   * STATUS.md's "## Current state" section carries the value of every state
     line exactly as state.py derives it (two copies must agree)
   * HISTORY.md mentions the newest drafted chapter
+  * CAST: every person on the page has a record; a person who carries scenes has an own
+    file; a person's file names the newest chapter the person is on the page (W-146)
 
 Usage: python3 tools/sync_audit.py [--quiet]
 """
@@ -64,7 +66,73 @@ def run():
 
     if newest and not re.search(r"Chapter\s*0*%d\b" % newest, C.read("HISTORY.md")):
         rep.bad(f"HISTORY.md: no entry mentions Chapter {newest:02d}")
+    cast_check(rep, cfg, drafted)
     return rep
+
+
+def _count(text, names):
+    return sum(len(re.findall(r"(?<![A-Za-z])" + re.escape(n) + r"(?![A-Za-z])", text)) for n in names if n)
+
+
+def _names_chapter(body, n):
+    """True if the file names Chapter n, alone ("Chapter 21") or inside a span ("Chapters 10–21")."""
+    if re.search(r"Chapters?\s*0*%d(?![\d–-])" % n, body):
+        return True
+    for a, b in re.findall(r"Chapters?\s*0*(\d+)\s*[–-]\s*0*(\d+)", body):
+        if int(a) <= n <= int(b):
+            return True
+    return False
+
+
+def cast_check(rep, cfg, drafted):
+    """CAST (W-145/W-146): a person's file keeps up with the person.
+
+      * every TERMS person on the page has a record in characters/ (own file or group row)
+      * a person past the thresholds (mentions and chapters) has an own file, mapped in
+        config cast.people, whose title line names them
+      * a mapped file names the newest chapter in which its person is on the page
+        (appear_min mentions or more) — a file that stops while its person goes on fails
+    """
+    cast = cfg.get("cast")
+    if not cast:
+        return
+    people = cast.get("people", {})
+    skip = set(cast.get("not_people", []))
+    amin = cast.get("appear_min", 2)
+    fmin_m, fmin_c = cast.get("own_file_min_mentions", 20), cast.get("own_file_min_chapters", 2)
+    story = {c.num: "\n".join(t for h, t in c.scenes() if h) or c.prose for c in drafted}
+    records = "\n".join(C.read(str(p.relative_to(C.root()))) for p in sorted((C.root() / "characters").glob("*.md")))
+    records += "\n" + C.read("foundation/CAST.md")
+    terms = [r.split("|")[1].strip() for r in C.read("foundation/TERMS.md").splitlines()
+             if re.match(r"\|[^|]+\|\s*person\s*\|", r)]
+    names = list(dict.fromkeys([n for n in terms if n not in skip] + list(people)))
+    for n in names:
+        meta = people.get(n, {})
+        probes = [n] + meta.get("aliases", [])
+        per = {k: _count(v, probes) for k, v in story.items()}
+        total = sum(per.values())
+        on = sorted(k for k, v in per.items() if v >= amin)
+        if not total:
+            continue
+        if n not in records and not (meta.get("file") and n in C.read(meta["file"])):
+            rep.bad(f"CAST: '{n}' is on the page ({total} mentions) but named in no file in characters/ or CAST.md")
+            continue
+        f = meta.get("file")
+        if not f:
+            if total >= fmin_m and len(on) >= fmin_c:
+                rep.bad(f"CAST: '{n}' carries {total} mentions in {len(on)} chapters and has no own file (map it in config cast.people)")
+            continue
+        body = C.read(f)
+        if not body:
+            rep.bad(f"CAST: '{n}' is mapped to {f}, which is missing")
+            continue
+        title = body.splitlines()[0] if body else ""
+        if not any(p in title for p in probes):
+            rep.bad(f"CAST: {f} title line does not name '{n}'")
+        if on and not _names_chapter(body, on[-1]):
+            rep.bad(f"CAST: {f} stops before Chapter {on[-1]:02d}, where '{n}' is on the page — bring the file up to that chapter in the same pass")
+        else:
+            rep.ok(f"CAST: {n} -> {f} (on the page last in Chapter {on[-1] if on else 0:02d})")
 
 
 def main():

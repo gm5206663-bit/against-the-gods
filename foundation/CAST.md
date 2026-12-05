@@ -27,6 +27,35 @@
 | Gu Yunting | Heavenly Sword Villa; met Yuan at about fifteen (O020); **away at the Villa during the wedding days** (Sara's decision, O064; delegated by the author, W-91) | his sword talent; the Master's disciple brought in after the marriage (E08) | broad-shouldered, grey-haired, laughs aloud; blunt and warm (Chapter 12 S3) | the Villa's offer; his word, carried by Ling Wugou | O020, O053 | USER + WORKING |
 | Ling Wugou | Villa elder, "Scarless Sword", rumoured Sky 8 (Ch.204) | to bring the Master's disciple to the Villa | few words, no jokes, exact (Chapters 11–12) | arrives on day 5 (O065); bows to Xiao Lie first; flies north-west with Chu Yueli's party and turns west at the fork with Yuan (O056) | C041, O056 | CANON + USER |
 
+## 1b · Arc 2 roster, end of Chapter 21 (about day 195–205; brought up W-146)
+
+Each person's full record is in `characters/`; this is the short roster. Rows are the chapter footers'.
+
+| Person | Where and what now | File |
+|---|---|---|
+| Jiang Yuan | Heavenly Sword Villa; Spirit 3 (day 194); the Master's personal disciple; among the first three | `foundation/OC.md` |
+| Xia Qingyue | Frozen Cloud Immortal Palace; Spirit 3 (her third letter); the Palace Master's question (B-35) | `characters/XIA_QINGYUE.md` |
+| Yun Che | New Moon Profound Palace with Sikong Han's tablet; Nascent 1; Jasmine's Pearl; the Emperor Profound core kept | `characters/XIAO_CHE.md` |
+| Jasmine | the Pearl; no Profound Energy for three months (Ch.54) | `characters/JASMINE.md` |
+| Xia Yuanba | New Moon Profound Palace since the second month; Class One; the Tyrannical Emperor's Divine Veins | `characters/XIA_YUANBA.md` |
+| Sikong Han | Great Elder of the Profound Department; "seven years" | `characters/SIKONG_HAN.md` |
+| Pu He | Black Moon Merchant Guild, New Moon City; gave the dress | `characters/PU_HE.md` |
+| Xiao Lie, Xiao Lingxi | the Fifth Elder's courtyard, Floating Cloud City; three letters; no word from Che | `characters/XIAO_LIE.md`, `characters/XIAO_LINGXI.md` |
+| Xia Hongyi | his caravans carry the letters | `characters/XIA_HONGYI.md` |
+| Xiao Yunhai | his gate shut since the ceremony's news | `characters/XIAO_YUNHAI.md` |
+| Xiao Yulong | mute and lame, in bed | `characters/XIAO_YULONG.md` |
+| Xiao Kuangyun, Xiao Moshan | gone home through New Moon City half a year ago, two guards lost | `characters/XIAO_KUANGYUN.md`, `characters/XIAO_MOSHAN.md` |
+| Chu Yueli | Frozen Cloud; silent since the Palace Master's question | `characters/CHU_YUELI.md` |
+| Ling Yuefeng | Yuan's master; Elegant Upheaval's next measure | `characters/LING_YUEFENG.md` |
+| Xuanyuan Yufeng | the Villa Mistress; "witch" answered from the north | `characters/XUANYUAN_YUFENG.md` |
+| Ling Yun | Earth 1; off the page in Chapter 21 | `characters/LING_YUN.md` |
+| Ling Jie | Spirit 1; breakfast and his sword at dawn | `characters/LING_JIE.md` |
+| Gu Yunting | gave the leave and the talisman; smiled once | `characters/GU_YUNTING.md` |
+| Qiu Shouyi | re-laid Hengliu's pattern (about day 178) | `characters/QIU_SHOUYI.md` |
+| Han Song | the Sword Manual Pavilion; ended the elders' question (Chapter 19) | `characters/HAN_SONG.md` |
+| Zhuang Kui, Zhuang Yifan, Shao Kuan, Fang Lie | Yuan's enemies in the Villa; silent at the store's door (Chapter 21) | `characters/ZHUANG_KUI.md`, `characters/ZHUANG_YIFAN.md`, `characters/SHAO_KUAN.md` |
+| Ling Wugou | off the page since Chapter 17 | `characters/LING_WUGOU.md` |
+
 ## 2 · Off the page in arc 1
 
 | Person | Why they matter | Rows | Label |

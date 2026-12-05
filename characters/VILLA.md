@@ -1,6 +1,6 @@
-# Heavenly Sword Villa: Ling Yuefeng (凌月枫), Gu Yunting (顾云庭), Qiu Shouyi (邱守一) and the Villa
+# Heavenly Sword Villa: the sect, Yuan's standing, and its people (Ling Yuefeng, Gu Yunting, Qiu Shouyi and the rest)
 
-**Owns: Yuan's sect: his master, the people who know him there, and what the Villa knows and wants.** The canon study (people, the Heaven's Might Sword Art, every technique and place, with anchors) is `canon/study/HEAVENLY_SWORD_VILLA.md`.
+**Owns: Yuan's sect as a whole: what it is, what his standing gives him, what the Villa knows, and the index of its people.** Each person's full record is in their own file (§2), split out W-146 so that a person's file keeps up with the chapters (P-019). The canon study (people, the Heaven's Might Sword Art, every technique and place, with anchors) is `canon/study/HEAVENLY_SWORD_VILLA.md`.
 
 ---
 
@@ -10,37 +10,25 @@
 - Three famous Sky Profound Swords: the Limitless Sword, the Celestial Yuan Sword and the Celestial Yang Sword; the last two combine. CANON (Ch.230)
 - Sword forms and Sword Intent are distinct in a fight (Ch.218). Ling Jie's Redirection Arts (Ch.218) are his own. Heaven's Might Absolute Sword (seven forms; Final Form: Radiant Sky, Ch.232) is the Villa's art, taught to its core, and so open to the Master's own disciple (corrected W-69; the full list is in the canon study). Dragon Fault and the old heavy-sword department (Ch.241). The Sword Management Terrace, thousands of swords, each of which a disciple must subdue to take it (Ch.203, 241, 278, 293–294; the study's and this file's anchors joined W-107, Ch.203 re-read). The Sword Discourse Arena: one main stage and thirty small stages (Ch.203). CANON
 - **Where it stands (CANON, Ch.200, read W-107):** the Heavenly Sword Mountain Range, inside Blue Wind's borders but outside the imperial family's jurisdiction (once the Heavenly Cloud Mountain Range, granted by the imperial family); four hundred kilometres north to south, four hundred and fifty east to west; no one enters without the Villa's permission. The Villa spans the main peak, "The Sword that Penetrates the Peak of the Sky", and six summits over three thousand metres, more than twenty-five kilometres, "a small city". From the main mountain gate it is a five-kilometre walk to the Villa, whose own main entrance is where the Villa Master receives guests (Ch.200–202). Canon gives no compass bearing from Floating Cloud City; ours: the Villa's road turns west from the north-west road at a fork some hours' flight from the city (Chapter 11), and the flight takes a day and a half with a night's rest (Chapter 12)
-- Ling Yuefeng leads (and is Yuan's master, §2a); Ling Yun and Ling Jie, his sons, are its young stars. CANON
+- Ling Yuefeng leads (and is Yuan's master, `LING_YUEFENG.md`); Ling Yun and Ling Jie, his sons, are its young stars. CANON
 - Has suppressed Frozen Cloud for several hundred years. CANON (C014)
 
-## 2 · Gu Yunting (WORKING, archive 30)
+## 2 · Its people (each has an own file since W-146)
 
-| Field | Record |
-|---|---|
-| Rank | elder; Sky Profound |
-| History | trained alongside Yancheng; knows the Returning Current method |
-| First meeting | Yuan about fifteen, in Floating Cloud City on other business; Xiao Lie shows him Hengliu and the boy's practice (USER, O020) |
-| What he saw | a swordsman who understands the line, not a child copying moves; Sword Intent already formed; unusual circulation through all 54 entrances he cannot explain |
-| The test | handling Hengliu; the five forms in sequence; real Sword Intent; recognising when his own method fails. Gu attacked from shifting angles and never committed; Yuan dropped his planned finish and changed his footwork. That was the pass |
-| Recommendation | reported to the Villa Master, who came to see for himself (§2a); formal acceptance after Yuan turns sixteen and marries, honouring the families' promise and Yancheng's wish that Yuan choose his own path |
-| Now | teaches Yuan on the Master's behalf on his visits to Floating Cloud City; at the wedding he is back at the Villa (WORLD_STATE E08, far), so he is not in the hall (Sara's decision, W-35; O064, delegated by the author W-91). When Ling Wugou arrives (Chapter 08) he can carry Gu Yunting's word |
-| As mentor | forms versus Intent; holding Sword Mind under pressure; understanding without assuming mastery; the Terrace as a place to practise; Yuan may subdue a sword there whenever he chooses (the Master's word, O077), and keeps Hengliu; gives or withholds leave for the herb gardens and beast areas |
-| Voice | on the page from Chapter 12 S3: broad-shouldered, grey-haired, a plain sword at his waist; laughs aloud, grips the boy by both shoulders, says what he sees ("did you feed him pills on the road?") |
-
-## 2a · Ling Yuefeng, Yuan's master (USER, the author W-69, O053; canon person)
-
-| Field | Record |
-|---|---|
-| Canon | Villa Master; chosen behind closed doors at eighteen; Emperor Profound at forty-seven, youngest in Blue Wind for three hundred years; fifty-one at the tournament but looks thirty; face like jade, hands like white jade that do not look like a swordsman's; refined, scholarly, gentle; met Chu Yuechan at twenty (she was fifteen), went to Frozen Cloud seventy times in ten years and she never once met him; married Xuanyuan Yufeng at thirty, no concubines; sons Ling Yun (born when he was thirty-one) and Ling Jie (Ch.200, 202, 235) |
-| At the wedding | forty-nine or fifty (the tournament is about one year and seven months later); Emperor Profound; looks about thirty (Chapter 12 S3, corrected W-107 from "a man of about fifty") |
-| How he took Yuan | after Gu Yunting's report (Yuan about fifteen) he came to see the boy himself and recognised the sword talent, the Sword Heart Body and Hengliu; he accepted Yuan as his own disciple, personally. The ceremony waited for the marriage (O020's timing) and was held on day 16 before the whole Villa, in the square of the Heavenly Sword Ancestral Hall (Chapter 14, O078; B-43) (WORKING detail, OPEN-18) |
-| What he gives | the Heaven's Might Sword Art and its forms as the Master teaches his own disciple (first lesson day 17, Chapter 14); an Emperor Profound swordsman's eye on every step; a Master's protection inside the Villa |
-| Live wire | his heart for Chu Yuechan; his wife's hatred of Frozen Cloud; his eldest son, the Villa's pride; his own later weakness (Ch.603). His disciple's wife is Frozen Cloud. Nothing here is forced; it develops in the story |
-| Voice | on the page from Chapter 12 S3 (Ch.202's portrait: gentle, scholarly, a sword master who does not look like one, looks thirty): asks after the family first; corrects in one sentence and gives a time ("In three months you will hold it without looking at it"); does not press a disciple to break his word |
-
-## 3 · Qiu Shouyi (WORKING, archive 28 §6–9, 30 §2)
-
-The forging hall's senior smith, known for balanced personal swords, not the sacred three. Forged Hengliu for Yancheng; restored it when Xiao Lie brought Yuan at fourteen; a fine line stays on the blade where the crack was. Taught Yuan to read stress in the inner pattern and to maintain it. Not his sword teacher; gave him no better sword.
+| Person | Who | File |
+|---|---|---|
+| Ling Yuefeng | Villa Master, Emperor Profound; Yuan's master (O053) | `LING_YUEFENG.md` |
+| Xuanyuan Yufeng | the Villa Mistress; hates Frozen Cloud | `XUANYUAN_YUFENG.md` |
+| Ling Yun | eldest son, Young Villa Master, Earth 1 | `LING_YUN.md` |
+| Ling Jie | second son, Spirit 1; Yuan's sparring junior who calls him Senior Brother | `LING_JIE.md` |
+| Gu Yunting | the elder who found and tested Yuan; teaches him on the Master's behalf | `GU_YUNTING.md` |
+| Ling Wugou | "Scarless Sword", rumoured Sky 8; took Yuan to the Villa | `LING_WUGOU.md` |
+| Qiu Shouyi | the forging hall's senior smith; Hengliu's maker | `QIU_SHOUYI.md` |
+| Han Song | the white-bearded elder; taught Yancheng; keeps the Sword Manual Pavilion | `HAN_SONG.md` |
+| Zhuang Kui | the hook-nosed elder; Yuan's enemy in the elders' ranks | `ZHUANG_KUI.md` |
+| Zhuang Yifan | his grandson; lost his place among the first three to Yuan | `ZHUANG_YIFAN.md` |
+| Shao Kuan, Fang Lie | inner disciples of Zhuang Kui's line; envy | `SHAO_KUAN.md` |
+| Ling Tianni | past Villa Master, the Sword Saint, in seclusion (Ch.602) | off the page; `canon/study/HEAVENLY_SWORD_VILLA.md` §2 |
 
 ## 4 · Yuan's standing
 
@@ -61,20 +49,6 @@ The forging hall's senior smith, known for balanced personal swords, not the sac
 ## 5 · What the Villa knows
 
 His sword, his Intent, his father's weapon, odd circulation, quick learning. The Master has seen more: the Sword Heart Body at work and the thunder in Hengliu. Not the Adaptation Talent; not the full purity of his blood. A visible Dragon Aura would draw attention from individuals, not an instant conclusion.
-
-## 5b · Ling Wugou (凌无垢), the elder who takes him (CANON person; AU role O056)
-
-- **Canon (Ch.204):** a Heavenly Sword Villa elder called "Scarless Sword"; rumoured at the eighth level of the Sky Profound Realm; "looks like any normal elder"; has hosted the Blue Wind Ranking Tournament for several years and is "fair and just. He does not joke around and even within the Heavenly Sword Villa, he is a well respected figure" (Qin Wushang). On the arena in Ch.237.
-- **AU role (USER that a canon elder takes him, W-73; Sara's choice of Ling Wugou, the one named Villa elder of the Blue Wind arc, revisable):** sent by Ling Yuefeng on word of the hall (the Sheath Swords before the Elders, Chapter 06; the route of the word is the jade token, O065), to bring the Master's disciple home in the Villa's name. Reaches the city on day 5 (the token's answer, Chapter 08; O065). Flies north-west with Chu Yueli's party (canon Ch.38: "headed northwest") until the way to Heavenly Sword Mountain turns off, then takes Yuan to the Villa.
-- **Voice:** few words, no jokes, exact; a Sky Profound elder beside a Sky Profound Frozen Cloud Fairy, with the two sects' rivalry between them and courtesy on top.
-
-## 5c · The elders of the Villa in Yuan's story (AU people; WORKING, named W-132 under WRITING §11)
-
-- **Zhuang Kui**, the hook-nosed elder (WORKING): a hundred and twenty; middle levels of the Earth Profound Realm; his line has trained more inner disciples than any other elder's. *Want:* that the Master's line take no one below the Spirit Profound Realm, and his line's place at the top of the inner court. *Record:* refused his gift at the ceremony (Chapter 14, O078); "nonsense" at the fourth Sword Tribulation and his hooked-guard sword flew to Yuan (Chapter 17); judged his grandson's match and called a "draw", which Gu Yunting refused (Chapter 19, O085). Shao Kuan and Fang Lie train under his line (Chapter 20).
-- **Zhuang Yifan**, Zhuang Kui's grandson (WORKING): twenty-two; seventh level of the Spirit Profound Realm; one of the three strongest inner disciples; fifteen years with the sword. *Want:* to take back the face he lost when his sword flew to the summit. *Record:* lost to Yuan in four exchanges on day 148, his arm numbed by the thunder, his sword thrown back at his feet (Chapter 19).
-- **Shao Kuan** (WORKING, O086): twenty-one; fourth level of the Spirit Profound Realm; six years in the Villa; of Zhuang Kui's line, a step behind Zhuang Yifan. *Want:* the Master's eye, which he never had. *Record:* "six years, and the Master has never looked at me twice", named to Yuan by Gu Yunting (Chapter 14); sneers on the path to the forging hall on day 147 (Chapter 18); "Frozen Cloud's son-in-law" at the pellet store on day 154 and walks away from the square (Chapter 20).
-- **Fang Lie** (WORKING, O086): nineteen; third level of the Spirit Profound Realm; of Zhuang Kui's line. *Record:* beside Shao Kuan at the pellet store (Chapter 20).
-- **Han Song**, the white-bearded elder (WORKING): more than a hundred and forty; late levels of the Earth Profound Realm; taught the sword in the outer court when Jiang Yancheng came up. *Want:* to see Yancheng's line stand again. *Record:* nodded at the founder's hall and gave pellets (Chapter 14); said aloud that Yuan turns his wrist as Yancheng did (Chapter 16); "I never saw the Terrace move for anyone" (Chapter 17).
 
 ## 6 · First instruction (WORKING, archive 30 §9; calendar per O055, O056)
 

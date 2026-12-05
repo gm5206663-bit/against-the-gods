@@ -41,6 +41,7 @@ The author said to write it naturally. The decision:
 
 - **Wants:** Xiao Che alive and happy; the house whole; Xiao Lie safe.
 - **Fears:** that her porridge killed him; being parted from Che; the house breaking.
+- **End of Chapter 21 (brought up W-146):** wants a word from Che; asks every day whether Yuan has heard from him (Chapter 16); threatens to pull both their ears if Che writes to Yuan first.
 
 ## 5 · Voice
 
@@ -52,6 +53,11 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 |---|---|---|
 | Knows | she made the porridge; Che collapsed | Che is not Xiao Ying's son, and whose son he is (the surname Yun, Chapter 10); she was framed and the frame collapsed (D16); she has said the word *aunt* is gone (Chapter 10, B-17) |
 | Does not know | Xiao Yang tampered with it; the reversed death; the Will inside her | what Yun Che did to Yulong (she felt only that he came back that night); the Will |
+
+| | End of Chapter 21 |
+|---|---|
+| Knows | Yuan's place at the Villa (the Xia steward); she asked Yuanba to look for Che in New Moon City |
+| Does not know | where Che is; that he is alive and at the New Moon Profound Palace (about day 205) |
 
 ## 7 · Bonds
 
@@ -67,6 +73,13 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 ## 8 · Layers that must stay separate
 
 The girl's will, the Ancestral Will, and the Ancestral God are three things (archive 17, 35 §2). The girl's will is the strongest in her; the Will cannot defy it (Ch.1931). Nothing in arc 1 shows the Will.
+
+## 8b · Arc 2: Chapters 11–21 (brought up W-146)
+
+- **Chapter 11 (day 5):** by the pagoda tree with a basket of washing when the Clan Master comes; behind her father; her eyes wet; the bundle she packed goes with Che.
+- **Chapter 16:** writes her father's letter in her own hand; below it, faster: "Yuan, if Che writes to you before he writes to me, I'll pull both your ears the day you come home."
+- **Chapter 20:** writes the second letter; below it: "Your grandfather says Che is stubborn, and that he will write when he has something he can boast about, and not one day before." Yuanba writes that she asked him to look for Che.
+- **Chapter 21:** writes the third letter.
 
 ## 9 · Forward
 
