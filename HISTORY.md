@@ -4,6 +4,16 @@
 
 ---
 
+## 119th pass · W-143 · 2026-12-04 · the research pass finished
+
+The author (W-143, verbatim in AUTHOR_WORDS): "Continue". The W-142 report had said ages, the timeline and distances had only spot checks, so the pass was finished before any new chapter (FACT_AUDIT §1b).
+
+**Checked in full and right:** every age and every canon person's realm stated in Chapters 01–21 against Ch.1–62; the Che thread's clock (Ch.48, 56, 57, 60: New Moon City about day 205); the distances and the direction of the flight north-west (Ch.37); the Villa's ground; Yulong's wound (Ch.34); the Villa's titles.
+
+**Fixed:**
+- Ling Yun's canon title, "Young Villa Master" (Ch.161, 164), had never been on the page. Chapter 13 now gives it when he introduces himself.
+- My own W-142 fix was wrong. The Chinese original does use 斤 (Ch.57), so "the novel never uses jin" was true only of the English; and setting the wolf at more than six hundred kilograms carried on the shoulders by body alone outran canon's scale (Yun Che at Nascent 1 spends Profound Energy at every step under 330 kilograms, Ch.57). Yuan now drags the wolf by its hind legs and no weight is written.
+
 ## 118th pass · W-142 · 2026-12-04 · every topic researched against the novel
 
 The author (W-142, verbatim in AUTHOR_WORDS): "Sara i found your mistakes,i think you should research on every topic or things". The mistakes were not listed, so I went looking for them: every canon-sourced row of `foundation/TERMS.md` was matched by script against the English chapter it cites, each miss was read, the Chinese was fetched where the two differ (Ch.43, 49, 51, 56; Ch.602 read in English), and the chapters were checked by topic. The record is the new `foundation/FACT_AUDIT.md`.

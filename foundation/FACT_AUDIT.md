@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | 1 | Beast cores | "Beast Core" in the Villa thread (Chapters 13–21) and "Profound Core" in the Che thread: two names for one thing | 玄丹 in both Ch.43 (Jasmine: 三顆不低于霸玄境玄獸的玄丹) and Ch.49; "Profound Beast Cores" and "beast core" are the English translator's variants | one name, **Profound Core**, in every chapter and file; "Beast Core" moved to Variants in `TERMS.md` |
 | 2 | Pills | "Fire Spirit Pellet" (Chapter 16) and "Fire Spirit Pill" (Chapter 20) | 火靈丹 in Ch.51 and Ch.58, the same pill | one name, **Fire Spirit Pill** |
-| 3 | Units | the lone wolf "weighed four hundred jin" (Chapter 16) | the English novel never uses jin; it uses metres, kilograms, feet and inches (Ch.4: Yuanba "over one hundred seventy five kilograms"; Ch.50, 51, 134) | "more than six hundred kilograms", which also fits a wolf more than three metres tall |
+| 3 | Units | the lone wolf "weighed four hundred jin" (Chapter 16) | the English novel never uses jin; it uses metres, kilograms, feet and inches (Ch.4: Yuanba "over one hundred seventy five kilograms"; Ch.50, 51, 134) | W-142 first wrote "more than six hundred kilograms"; W-143 found that wrong in two ways: the Chinese original does use 斤 (Ch.57: 四百斤, 六百六十斤), and the story's rule, as in Chapter 20, is to give the English kilograms; and a 3-metre wolf carried on the shoulders by body alone outran the scale canon sets (Ch.57: Yun Che at Nascent 1 spends Profound Energy at every step under 330 kilograms). Now he drags it by its hind legs, and no weight is written |
 | 4 | Ironback Blue Wolf | no size or eyes given; one wolf "as large as a profound horse" (Chapter 21) | "low-level Spirit Profound Beasts"; an enormous body, more than three metres tall, red eyes, a thick grey back (Ch.171) | Chapter 16: "more than three metres tall… with red eyes"; Chapter 21: the leader is "a head taller than any wolf of its pack" |
 | 5 | The cleft (Chapter 21) | three grown wolves abreast in a gap "no more than three metres wide" | wolves more than three metres tall (Ch.171) cannot stand three abreast in three metres | the gap is five metres wide |
 | 6 | Pack leader's realm | a leader at Spirit 4 with no reason given, though canon calls the kind low-level | Ch.171 | Ling Jie's line now says the leader is "higher than their kind ever grows in the near valleys", which is why the pack came up from the deep south |
@@ -23,6 +23,29 @@
 | 11 | `TERMS.md` sources | Sound Transmission Talisman sourced to Ch.200; Mighty Heavenly Sword Region to Ch.200; the Seven Gates and the Great Elder rows citing words the English does not print together | first named Ch.83 and Ch.97; Ch.160; Ch.46 ("The Seven Gates" that activate the seven realms of the Heretic God Arts); Ch.60 ("Profound Department's Great Elder") | sources corrected |
 | 12 | `TERMS.md` labels | Five Dragon-shaped Flames and Dragon Roar marked AU with no note that canon prints the words | Ch.50: the Flame Dragon's five dragon-shaped flames; Ch.52, 241: a dragon roar | both rows note the canon words; his are his bloodline's own forms |
 | 13 | `TERMS.md` kinds | "address" beside "address/title", and "beast" beside "creature" | — | one label each: address/title, creature |
+
+### 1b · The second half of the pass (W-143)
+
+The author said "Continue" after the first report, which had said ages, the timeline and distances had only spot checks. These were then checked in full against the English text of Ch.1–62 and the Chinese where the two differ.
+
+| # | Topic | What the story said | What canon says (anchor) | Fix |
+|---|---|---|---|---|
+| 14 | Ling Yun's title | never named on the page in twenty-one chapters | "Young Villa Master" (Ch.161, 164) | Chapter 13: Yuan knows the name, the title and the tournament at seventeen when Ling Yun introduces himself |
+| 15 | The wolf after the fight (Chapter 16) | carried on his shoulders four kilometres; W-142 had set its weight at more than six hundred kilograms | see row 3 | dragged by its hind legs; no weight written |
+
+**Checked in full and right:**
+
+| Topic | Story | Canon anchor |
+|---|---|---|
+| Ages | Che and Qingyue sixteen; Lingxi fifteen; Yuanba fifteen (fifteen and a half at the Palace); Xiao Lie fifty-five; Xiao Yulong twenty, Xiao Yang nineteen; Jasmine thirteen | Ch.1, 2, 3, 4, 6, 35, 43, 60 |
+| Realms of canon people | Xiao Lie Spirit 10; Qingyue publicly Elementary 10; Yulong Nascent 3; Xiao Yang Elementary 9; Chu Yueli Sky 7; Fen Moli Sky 10 for seven years; Che Nascent 1 at New Moon City; Yuanba Elementary 4 six months before | Ch.2, 3, 16, 17, 38, 50, 60, 61 |
+| The Che thread's clock | four months at the waterfall to Elementary 4, then one month for the Star God's Broken Shadow, then over a month on foot: New Moon City about day 205, "half a year" for Yuanba | Ch.48, 56, 57, 60 |
+| Distances | the wedding procession over ten li (canon "over five kilometers", one and a half hours); Cyan Forest Town nearly 200 km west of Floating Cloud City; seven hundred kilometres to New Moon City (七百公里; the English halves it) | Ch.3–4, 39, 57 |
+| The Villa's ground | 400 km north to south; the Villa more than 25 km across the main peak and six summits; the five-kilometre road from the gate | Ch.200–202 |
+| Direction | Chu Yueli and Qingyue fly north-west | Ch.37 ("headed northwest") |
+| Yulong's wound | the dagger into the Profound Heart of the Profound Vein, below the navel | Ch.34 |
+| The Villa's titles | Villa Master, Villa Mistress | Ch.161–204 |
+| Weights in the Che thread | two hundred and three hundred and thirty kilograms (四百斤, 六百六十斤) | Ch.57 |
 
 ## 2 · Checked and right (no change)
 

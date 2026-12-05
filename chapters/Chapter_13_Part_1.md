@@ -134,6 +134,8 @@ The young man in white came over. He was eighteen or nineteen, tall, with a hand
 
 "The Villa's wound medicine. Put it on before the blood dries." He smiled a little. "I am Ling Yun. My brother has wanted to fight someone new for months, and I am sorry it had to be you on your first morning."
 
+Yuan knew the name. Grandfather had spoken it at home more than once: Ling Yun, the Young Villa Master, the Master's elder son, who had taken first place at the last Blue Wind Ranking Tournament at seventeen.
+
 "Sorry?! Senior Brother, I've been here one day, and I've already seen the Heaven's Might Sword Formation twice with my own eyes," Yuan said, taking the bottle. He glanced at the disciples along the edge of the ground and grinned. "Some people stood here for an hour and saw only a small family's forms. I'd say I had the better morning."
 
 The disciples who had whispered found that they had urgent practice of their own somewhere else.
