@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-twenty-third pass: every other record
+
+- **The author (W-147):** "Update all files every single one accordingly." Every record outside the character files read against the end of Chapter 21; about forty brought up, the finished plans and old papers marked historical with a pointer, and a check (RECORDS) that fails a record which does neither.
+- **My mistakes:** while bringing them up I wrote facts from memory again, and grepping caught them before they stood (a pattern re-laid in Chapter 20 that I put in Chapter 21, a pellet-store scene that was a question to Ling Jie, a punishment that was Che's own payment, and more; `HISTORY.md` 123rd pass). The private ledger had gone without an entry since W-92.
+
 ### 2026-12-04 — hundred-and-twenty-second pass: every person a file
 
 - **The author (W-146):** "Then do, everything." Seventeen new character files; every person's file and Yuan's own brought to Chapter 21; a check that fails a file which stops before its person does. Writing them from the chapters' own lines found six things I had recorded wrong, among them an Elder I put at Xiao Lie's gate whom the letter never names, and a Chinese name I wrote in W-73 without a source (HISTORY 122nd pass).

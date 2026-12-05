@@ -51,26 +51,36 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 |---|---|---|---|---|
 | **Xia Qingyue** | **Spirit 3** (her third letter, written about day 183; O087); Spirit 2 in her second (O086); Spirit 1 in her first (O055) | Ice; Frozen Cloud Arts; all 54 entrances open (his treatment, O019, O061), by canon's count the Heavenly God's Spiritual Veins (O070); Nine Profound Exquisite Body (S-12); Heart of Snow Glazed Glass | examined by the Palace Master herself on the day she arrived, who has not yet decided (B-35); writes through her father (B-45): "Don't fall behind me" (Ch.16) | `characters/XIA_QINGYUE.md` |
 | **Yun Che** | Nascent 1 (the Seed, canon Ch.55; a breakthrough held down by force); 54 of 54 entrances, crimson, the fire attribute | the Sky Poison Pearl; Azure Cloud medicine; Jasmine in the Pearl; fire at will and immunity to it; Star God's Broken Shadow (first stage); the first of the Seven Gates as a last resort; the Emperor Profound core kept; three hundred Purple Profound Coins; Sikong Han's Seven Profound Tablet | the Elder's Hall of the New Moon Profound Palace, Sikong Han's "seven years" (Ch.21) | `characters/XIAO_CHE.md` |
-| **Jasmine** | far above the empire (canon); poisoned in her soul | Star God's Brilliant Annihilating Slash | kills the Emperor Profound Flame Dragon with one strike; the poison erupts (Ch.16); no Profound Energy for three months (Ch.17); the Smoky Red Fairy Dress; names the Tyrannical Emperor's Divine Veins (Ch.21) | canon |
+| **Jasmine** | far above the empire (canon); poisoned in her soul | Star God's Brilliant Annihilating Slash | kills the Emperor Profound Flame Dragon with one strike; the poison erupts (Ch.16); no Profound Energy for three months (Ch.17); the Smoky Red Fairy Dress; names the Tyrannical Emperor's Divine Veins (Ch.21) | `characters/JASMINE.md` |
 | **Xiao Lie** | Spirit 10 peak | — | at home with the Villa's token; letters by Lingxi's hand; still no word from Che (Ch.21) | `characters/XIAO_LIE.md` |
-| **Xiao Lingxi** | early Elementary 6 (not restated since) | — | writes his letter; "if Che writes to you before he writes to me…" (Ch.16) | `characters/XIAO_LINGXI.md` |
-| **Xiao Yulong** | no cultivation | right hand gone, arm meridians burst (Ch.07); tongue, left hand and both legs cut (Ch.10, O069) | still bedridden (Ch.16 letter) | `characters/XIAO_YULONG.md` |
+| **Xiao Lingxi** | early Elementary 6 (not restated since) | — | writes his letter; "if Che writes to you before he writes to me…" (Ch.16); "he will write when he has something he can boast about" (Ch.20); writes the third (Ch.21) | `characters/XIAO_LINGXI.md` |
+| **Xiao Yulong** | no cultivation | right hand gone, arm meridians burst (Ch.07); tongue, left hand and both legs cut (Ch.10, O069) | still bedridden (the letters, Ch.16 and Ch.20) | `characters/XIAO_YULONG.md` |
 | **Chu Yueli** | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); 25 of 54 entrances (O072) | took Qingyue to the Palace Master on the day they arrived (B-35); "Master has said nothing since either" (Ch.21) | `characters/CHU_YUELI.md` |
 | **Ling Yuefeng** | Emperor (since 47) | the Heaven's Might Sword Art | "A few dozen without the flaw is where you begin. Make hundreds without it" (Ch.21) | `characters/LING_YUEFENG.md` |
 | **Ling Jie** | True 10 at fourteen (day 7); Spirit 1 early in the third month (B-48); Spirit 1 at fifteen on day 149 (re-based; canon: Spirit 3 at fifteen, Ch.161) | the Heaven's Might Sword Art and Formation; the seed of a redirection of his own | spars with Yuan most mornings; one exchange taken once after his breakthrough (Ch.16, Ch.20); breakfast past the bet; told to come at dawn with his sword (Ch.21) | `characters/LING_JIE.md` |
 | **Ling Yun** | Earth 1 at nineteen (stated early in the third month, Ch.16; W-138); won the last tournament at Spirit 9 at seventeen | the Heaven's Might Sword Art | judged Ling Jie's match and crossed swords with Yuan on day 149 (Ch.20); his word on the closed ground through Ling Jie (Ch.21) | `characters/LING_YUN.md` |
 | **Gu Yunting** | Sky (level open) | — | counted the Sheath Sword to the end; leave for the beast areas and the southern valleys (Ch.16); leave for the closed inner ground and a Sound Transmission Talisman, returned unbroken; "Eight of eleven" (Ch.21) | `characters/GU_YUNTING.md` |
-| **Ling Wugou** | Sky 8 (rumoured, canon Ch.204) | — | the inner vest at the ceremony (Ch.14) | `characters/LING_WUGOU.md` |
-| **Fen Moli** | Sky 10 | First Elder of the Burning Heaven Clan | fled burned with four elders (Ch.16) | canon Ch.52 |
-| **Xiao Kuangyun / Xiao Moshan** | as before; Moshan unreadable | — | gone on west from Cyan Forest Town (B-38); took Xiao Chengzhi away; came through New Moon City half a year before Che, given a banquet by the Xiao Sect's branch, Moshan silent (Yuanba's gossip, Ch.21) | `characters/XIAO_KUANGYUN.md` |
+| **Ling Wugou** | Sky 8 (rumoured, canon Ch.204) | — | the inner vest at the ceremony (Ch.14); at the summit's edge for the tribulation (Ch.17) | `characters/LING_WUGOU.md` |
+| **Fen Moli** | Sky 10 | First Elder of the Burning Heaven Clan | fled burned with four elders (Ch.16) | `characters/MINOR_CAST.md` (canon Ch.52) |
+| **Xiao Kuangyun / Xiao Moshan** | as before; Moshan unreadable | — | gone on west from Cyan Forest Town (B-38); took Xiao Chengzhi away; came through New Moon City half a year before Che, given a banquet by the Xiao Sect's branch, Moshan silent (Yuanba's gossip, Ch.21) | `characters/XIAO_KUANGYUN.md`, `characters/XIAO_MOSHAN.md` |
 | **Xia Yuanba** | Elementary 4 when he entered (canon Ch.60); not restated since | the Tyrannical Emperor's Divine Veins (Jasmine, Ch.21; nine entrances, veins twice as thick, Chu Yueli, Ch.11); fifteen and a half, more than two metres twenty | Class One of the Profound Department since the second month; finds Che at the Palace steps (Ch.21) | `characters/XIA_YUANBA.md` |
-| **Sikong Han** | not stated (canon: Great Elder of the Profound Department of the New Moon Profound Palace) | — | "Where is he?", "seven years" (Ch.21) | `characters/MINOR_CAST.md` |
-| **Xiao Bo** | Spirit 1 (O054) | — | (rested) | `characters/MINOR_CAST.md` |
+| **Sikong Han** | not stated through Ch.61 (canon: Great Elder of the Profound Department of the New Moon Profound Palace) | — | "Where is he?", "seven years" (Ch.21) | `characters/SIKONG_HAN.md` |
+| **Xiao Bo** | Spirit 1 (O054) | — | the bandage on his throat at Xiao Lie's gate (Ch.11); off the page since | `characters/XIAO_BO.md` |
+| **Xuanyuan Yufeng** | not stated (canon) | — | "Frozen Cloud's women… make men forget where they belong" (Ch.13); at the summit's edge (Ch.17); her "witch" answered from the north (Ch.21) | `characters/XUANYUAN_YUFENG.md` |
+| **Han Song** | late Earth, more than 140 (WORKING) | — | the Sword Manual Pavilion (Ch.16); "Yancheng never had this" (Ch.17); ended the elders' question (Ch.19, told) | `characters/HAN_SONG.md` |
+| **Zhuang Kui** | middle Earth, 120 (WORKING) | — | tried to call his grandson's lost match a draw and was answered by Gu Yunting (Ch.19); his line silent at the store (Ch.21) | `characters/ZHUANG_KUI.md` |
+| **Zhuang Yifan** | Spirit 7, 22 (WORKING) | Moon Break (Ch.230's form) | lost his place among the first three on day 148 (Ch.19) | `characters/ZHUANG_YIFAN.md` |
+| **Shao Kuan / Fang Lie** | Spirit 4, 21 / Spirit 3, 19 (WORKING) | — | backed down at the pellet store (Ch.20); silent this time (Ch.21) | `characters/SHAO_KUAN.md` |
+| **Qiu Shouyi** | open | the forging hall | re-laid Hengliu's pattern for the thunder at the end of the month, about day 178 (Ch.20) | `characters/QIU_SHOUYI.md` |
+| **Xiao Yunhai** | not stated through Ch.38 | — | his gate shut since the ceremony's news (Ch.20 letter) | `characters/XIAO_YUNHAI.md` |
+| **Pu He** | not stated | — | gave the Smoky Red Fairy Dress (Ch.21) | `characters/PU_HE.md` |
 
 **Arithmetic (now):**
 - Qingyue at Spirit 3 (about day 183) stood a level above Yuan's Spirit 2 when she wrote; level with him from day 194.
 - Ling Jie at Spirit 1 stands two levels below him from day 194; at the same level on day 149; on day 7 five levels above (True 10 against True 5).
 - Xiao Lie, at Spirit 10, stands seven levels above him.
+- Yun Che at Nascent 1 stands a whole realm and more below him by level (Nascent, True, Spirit); his strength is the Pearl, the crimson veins and Jasmine, not his level.
+- Ling Yun at Earth 1 stands a realm above him; Zhuang Yifan at Spirit 7 four levels above, beaten on day 148 at Spirit 1.
 
 ## 3b · Backing: who stands behind whom (W-84, O063)
 
@@ -92,7 +102,7 @@ Realm is not the only weight. Before any person or power acts against someone, a
 |---|---|
 | S-01 the Adaptation Talent | nobody, Yuan included |
 | S-02 a complete, pure dragon line | Yuan (the basic truth); Qingyue suspects more |
-| S-04 the 54 entrances | Yuan, Qingyue, Chu Yueli (Chapter 10) and, through her report, the Palace Master (Chapter 16, B-35) |
+| S-04 the 54 entrances | Yuan, Qingyue, Chu Yueli (Chapter 10) and, through her report, the Palace Master (Chapter 16, B-35), who now asks who opened them (Chapter 21) |
 | S-06 Che's Pearl and past life | Che; Jasmine (the Pearl) |
 | S-07 Qingyue's true cultivation | the city knows she is Chu Yueli's disciple since Chapter 09 |
 | S-10 Che is not Xiao Ying's son | Xiao Lie, Yulong, Che and Lingxi (Chapter 10) |
@@ -116,7 +126,7 @@ Realm is not the only weight. Before any person or power acts against someone, a
 ## 6 · Corrections made in W-116
 
 1. This page was still at Chapter 07. It now stands at Chapter 16.
-2. Yuan's realm: the first Chapter 16 gave him one level in four months at the Villa (True 6), below canon's own measure for fifty-four open veins (Ch.190). It is now True 10, by the path in §2 (O081).
+2. Yuan's realm: the first Chapter 16 gave him one level in four months at the Villa (True 6), below canon's own measure for fifty-four open veins (Ch.190). It was raised to True 10 by the first snow (O081); since then Spirit 1 to Spirit 3 (§2 is the current row).
 3. The Villa's issue was monthly; canon's Inner Palace issue comes every seven days (Ch.135). The Master's disciple now draws it weekly.
 4. The first Chapter 16 broke his bottleneck with a small Heaven Returning Pellet. Canon makes that pellet a healing panacea (Ch.103, 116). It is now kept for wounds.
 

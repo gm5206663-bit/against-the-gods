@@ -6,8 +6,11 @@
 
 ## 1 · What has actually been examined
 
-| Material | Witness | Extent (as of 2026-12-02, W-90) | What it established |
+Brought to the end of Chapter 21 (W-147): the rows below that end with "(W-147)" record what was read after W-90; the older rows are kept as written, and where an older row says a reading is *owed*, the newer row says whether it was paid.
+
+| Material | Witness | Extent (as of 2026-12-02, W-90; updated W-147) | What it established |
 |---|---|---|---|
+| *Ni Tian Xie Shen*, Ch.25–62 | W-01 | **read in full** span by span before each chapter (English, `Sara/study/novel/en/atg_ch25.txt` to `atg_ch62.txt`; P-002 paid); Chinese checks for Ch.52–54, 57–59 and 59–60 (`Sara/study/novel/RAW_CH52-54_CHECK.md`, `RAW_CH57-59_CHECK.md`, `RAW_CH59-60_CHECK.md`) (W-147) | Chapters 08–21 and the stop for Chapter 22; `canon/SCENE_COVERAGE_008.md` to `canon/SCENE_COVERAGE_021.md` |
 | *Ni Tian Xie Shen*, Ch.37 | W-01 | read, verified | the 54 entrances and natural counts (C010, C011); the tablet and Yun Che's vow (C017, C018) |
 | *Ni Tian Xie Shen*, Ch.38 | W-01 | read, verified | Chu Yueli at Sky 7 (C012); the needles (C013); the Villa's suppression (C014); Yuanba (C015); the departure (C016) |
 | *Ni Tian Xie Shen*, Ch.214 | W-01 | read, verified | Qingyue's true cultivation at the marriage (C009) |
@@ -22,13 +25,13 @@
 | *Ni Tian Xie Shen*, Ch.3, 14, 20, 26, 29, 31–35 | W-01 | **read for the power study** (English, on disk), 2026-12-01 (W-64) | aura on the body, power over proof, how canon retaliates: `canon/study/POWER_SYSTEM.md`, O045 |
 | Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
 | Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
-| Manhua | W-04 | **ch.1–14 viewed panel by panel** (ch.10 before Chapter 06; ch.11–14 for Chapter 07, W-74); ch.16–17 viewed for the power study (W-64); **ch.15–20 owed page by page before Chapter 08** (novel Ch.24–36) | read with each novel span (OPEN-02); map (manhua → novel): ch.5 = Ch.7–8 · ch.6 = Ch.8–9 · ch.7 = Ch.10–11 · ch.8 = Ch.12–13 · ch.9 = Ch.13 end–14 · ch.11 = Ch.16–17 · ch.12 = Ch.18–19 · ch.16 ≈ Ch.24 ("Mystic Connecting Powder" = the Profound Opening Powder) · ch.17 ≈ Ch.25–28 (the theft, "room 66") |
-| Donghua | W-05 | **ep.1–3 watched in full** (2026-12-02, W-70; P-005 paid; `canon/study/DONGHUA_S1_EP01-03.md`); **ep.4 subtitles saved privately** (W-85; `Sara/study/donghua/ep04_subs.txt`) and used for Chapter 07's grave and gate | ep.4 (novel Ch.24–36) beats owed to Chapter 08: Moshan's restraint, the scent trap, Xiao Lie's alibi, Yulong at the grave; read with each novel span (OPEN-02) |
+| Manhua | W-04 | **ch.1–14 viewed panel by panel** (ch.10 before Chapter 06; ch.11–14 for Chapter 07, W-74); ch.16–17 viewed for the power study (W-64); **ch.15–20 owed page by page before Chapter 08** (novel Ch.24–36); paid, and ch.21–52 viewed page by page since, up to novel Ch.60 (`Sara/study/manhua/VIEWED_CH15-20.md` to `VIEWED_CH50-51.md`; ch.52 in `canon/SCENE_COVERAGE_021.md`) (W-147) | read with each novel span (OPEN-02); map (manhua → novel): ch.5 = Ch.7–8 · ch.6 = Ch.8–9 · ch.7 = Ch.10–11 · ch.8 = Ch.12–13 · ch.9 = Ch.13 end–14 · ch.11 = Ch.16–17 · ch.12 = Ch.18–19 · ch.16 ≈ Ch.24 ("Mystic Connecting Powder" = the Profound Opening Powder) · ch.17 ≈ Ch.25–28 (the theft, "room 66") |
+| Donghua | W-05 | **ep.1–3 watched in full** (2026-12-02, W-70; P-005 paid; `canon/study/DONGHUA_S1_EP01-03.md`); **ep.4 subtitles saved privately** (W-85; `Sara/study/donghua/ep04_subs.txt`) and used for Chapter 07's grave and gate; ep.5–8 since read from the official channel's subtitle tracks for Chapters 11–21 (`Sara/study/donghua/EP05-06_CH30-51.md`, `EP07_CH52-56.md`, `EP08_CH57-59.md`) (W-147) | ep.4 (novel Ch.24–36) beats owed to Chapter 08: Moshan's restraint, the scent trap, Xiao Lie's alibi, Yulong at the grave; read with each novel span (OPEN-02) |
 | The author's Yuan archive v1.7 | W-07 | **partly studied** (see §6) | the OC and the AU (O001–O035); `canon/SOURCE_ARCHIVE.md` |
 
 ## 2 · Source limits (declare, don't hide)
 
-- The later arcs (God Realm, Abyss) are referenced only as Yuan's eventual scope. Arc 1 is canon Ch.1–38 (OPEN-07); see `foundation/ARC_01.md`.
+- The later arcs (God Realm, Abyss) are referenced only as Yuan's eventual scope. Arc 1 is canon Ch.1–38 (OPEN-07; `foundation/ARC_01.md`, written as Chapters 01–11); arc 2 runs from canon Ch.39 (`foundation/ARC_02.md`; written to Ch.60 in Chapter 21).
 - A provisional row (C019–C028) may be planned around but is re-read on the page before a chapter spends it.
 - Adaptation staging is used freely where it agrees with the novel; contradictions go to `CANON.md` §3 (OPEN-02).
 - No named calendar: relative time (OPEN-03).
@@ -49,8 +52,11 @@ Each chapter's source span is read before the chapter is drafted, never after. F
 |---|---|---|
 | done | Ch.1–24 (the poison, the wedding, the first three days) | Chapters 01–07 |
 | done | the day count behind O025 | C040, O055 (four days) |
-| 1 | Ch.25–36 with manhua ch.15–20 and donghua ep.4 (the assembly, the Powder, the parentage reveal, the Gorge) | Chapter 08 onward |
-| 2 | Ch.37–38 again with the manhua and donghua for them | the departure (day 5) |
+| done | Ch.25–36 with manhua ch.15–20 and donghua ep.4 (the assembly, the Powder, the parentage reveal, the Gorge) | Chapters 08–10 |
+| done | Ch.37–38 again with the manhua and donghua for them | the departure (day 5), Chapter 11 |
+| done | Ch.39–60 with manhua ch.21–52 and donghua ep.5–8 | Chapters 12–21 |
+| 1 | Ch.61–62 (read in full in W-139 to fix Chapter 21's stop; read again with the manhua and donghua for them before drafting) | Chapter 22 |
+| 2 | Ch.63 onward, one span ahead | Chapter 23 |
 
 ## 4 · Provenance correction discipline
 

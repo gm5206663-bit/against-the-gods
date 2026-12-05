@@ -2,7 +2,7 @@
 
 **Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.** His natural talents themselves are in `NATURAL_TALENTS.md`.
 
-Holder: Jiang Yuan · Checkpoint: the first snow, about day 138, age sixteen (end of Chapter 16; the ledger is §9.1)
+Holder: Jiang Yuan · Checkpoint: about day 205, age sixteen (end of Chapter 21; the ledger is §9.1)
 
 **Current tier:** Tier 2 · Profound (Spirit–Sky) · Nascent · Spirit Profound 3
 
@@ -98,12 +98,12 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 
 ### 4.3 Each tier in brief
 
-- **Tier 1 · Mortal Foundation (now).**
+- **Tier 1 · Mortal Foundation (Perfected at the first snow, Chapter 16; left at the fourth Sword Tribulation, Chapter 17).**
   - A cultivator's body built since birth; cuts heal to faint lines overnight.
   - All 54 entrances held stable; sword aura rests in them.
   - A sword form seen once can be copied by evening and mastered with practice.
   - He resists fire broadly; poisons only after he has survived them.
-- **Tier 2 · Profound.**
+- **Tier 2 · Profound (now: Nascent since Chapter 17).**
   - A day's wounds heal in hours.
   - Profound Strength becomes denser and purer.
   - Sword Mind completes, and first contact with sword, metal and space profundities.
@@ -166,6 +166,8 @@ Learning runs **seeing → understanding → first copy → steady practice → 
 Major improvement takes resources. After a breakthrough he is hungry. After a Sword Tribulation he sleeps deeply. While something heavy is being rebuilt, he runs a fever.
 
 ### 5.4 Limits at his current tier
+
+Current tier: Tier 2 (from Spirit 1, Chapter 17; still true at the end of Chapter 21, W-147). The limits below hold at Tier 2 as they did at Tier 1.
 
 | Limit | Why |
 |---|---|
@@ -238,17 +240,17 @@ It is revealed only through results that pile up over many chapters. Each discov
 | Tier | **Tier 2 · Profound, Nascent** (Spirit Profound 3 on day 194, Chapter 21, O087, in the chamber under the main peak at the hundredth stroke; Spirit Profound 2 on day 172, Chapter 20, O086, settled on the ground the nine strokes laid; Spirit Profound 1 since the fourth Sword Tribulation, about day 143, on the trial ground north of the main peak, Chapter 17, O082, O083: nine strokes endured, absorbed and refined; everything rose with it, `TRIBULATIONS.md` §4.4; shown in Chapter 18). Before it: Tier 1 Perfected at True Profound 10 since the first snow, about day 138, at the Villa, Chapter 16, O080, O081: the top of the tier's realms, with the fourth Sword Tribulation at the gate of the Spirit Profound Realm. Path: True 5 at the first light of day 5, Chapter 10, settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. Unmoved by a Spirit 1 aura on day 2) |
 | Reach | Body, veins, entrances, Profound Strength, skills, natural talents. Laws not yet touched; Sword Intent is the first step toward them |
 | Speed | Fastest with swords and fire; slower with unfamiliar elements |
-| Scale | High for his age; three Sword Tribulations passed; five levels in four months at the Villa, each settled in about two days |
-| Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); untested against far stronger cultivators in a real exchange; to be shown in scenes, not assumed |
+| Scale | High for his age; four Sword Tribulations passed; five levels in four months at the Villa (Chapter 16), Spirit 1 to Spirit 3 in about fifty days (Chapters 17–21), each settled on the ground the nine strokes laid |
+| Firmness | held under a Spirit 1 Elder's full aura (Chapter 06, with the Innate Sword Heart); a Spirit 7's full weight learned in three exchanges (Chapter 19); an Earth 1's full strength met for three strokes, the match lost and his sword at Ling Yun's heart once (Chapter 20); against far stronger cultivators with killing intent, untested; to be shown in scenes, not assumed |
 | Next stage | Tier 2 Developing, by the scene's causes; the fifth Sword Tribulation at the first level of the Earth Profound Realm (TRIBULATIONS §5) |
 
 ### 9.2 Gains
 
 | | |
 |---|---|
-| Permanent | the body of sixteen years; clean healing; 54 stable entrances; three tribulations; Returning Current art and forms; seven dragon manifestations (initial); Hengliu (use, repair) |
-| Developing | Sword Mind; Myriad Swords Return to Origin (three Sheath Swords; one held behind him through the whole Five Returning Forms without looking, Chapter 16); Sword Intent; the Heaven's Might Sword Art (first stage, day 29) and the winter's task of joining it to the Returning Current |
-| Resistances | fire (broad); his own sword aura (since childhood); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
+| Permanent | the body of sixteen years; clean healing; 54 stable entrances, tempered by the thunder; four tribulations; Returning Current art and forms; seven dragon manifestations (minor since Chapter 17; first in a fight, Chapter 21); Hengliu (low-grade Earth Profound; use, repair); the thunder taken in and refined |
+| Developing | Sword Mind; Myriad Swords Return to Origin (six Sheath Swords since Chapter 18); Sword Intent with the thunder; the Heaven's Might Sword Art (first stage day 29, second stage day 165, the Master's hundred in the chamber and seventy-one in the open, Chapter 21); Elegant Upheaval (a few dozen silhouettes without the flaw, Chapter 21); the joined stroke (out by the art, back by the Returning Current: eight in eleven in a fight) |
+| Resistances | fire (broad); his own sword aura (since childhood); thunder (since the fourth Sword Tribulation); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
 
 ### 9.3 Growth log
 

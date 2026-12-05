@@ -1,3 +1,5 @@
+> **Historical (W-147):** an early draft of Chapter 11's scenes (the published chapter is `chapters/Chapter_11_Part_1.md` and `chapters/Chapter_11_Part_2.md`), kept as the record of that pass. It is not current and is not updated with later chapters. The current state lives in `STATUS.md`, `foundation/STORY_AUDIT.md` and the files under `foundation/` and `characters/`.
+
 ## The Grave
 
 The Xiao Clan cemetery lay on the slope behind the clan's eastern wall, and at first light there was nobody on it but a boy kneeling in the wet grass.

@@ -61,6 +61,8 @@ Fragments: the smell of hot stone, red light around him, steel breaking, his mot
 | Shen Ziming | Ruyan fled with husband and child | that Yuan lived |
 | Heavenly Sword Villa | Yancheng died; his son was raised outside the Villa | the Shen conflict |
 
+**Now (end of Chapter 21; checked W-147):** no one in the table has learned anything new about the parents' deaths; the table above still holds. What moved is the name: on day 16 the Villa Master named Jiang Yancheng before the whole Villa, said he "died on the road" twelve years ago, and named Yuan his son (Chapter 14, B-43); Floating Cloud City heard it by the Xia caravan in the autumn (Chapter 20); the New Moon Profound Palace has heard of the Villa Master's disciple (Chapter 21). The public name is a slow trace toward the Shen faction (`WORLD_STATE.md`), not yet a discovery (`KNOWLEDGE.md` S-03).
+
 ## 9 · Rules
 
 - The deaths do not make Yuan live for revenge, and do not make every Shen an enemy (archive 01 §5).

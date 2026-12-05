@@ -14,6 +14,9 @@ G12 the pass updates world, relationships and timeline · G1 one source of truth
   * HISTORY.md mentions the newest drafted chapter
   * CAST: every person on the page has a record; a person who carries scenes has an own
     file; a person's file names the newest chapter the person is on the page (W-146)
+  * RECORDS: every record matched by config "records.files" either names the newest
+    drafted chapter or says plainly that it is historical or standing rules
+    (config "records.marker"), so no record ages silently (W-147)
 
 Usage: python3 tools/sync_audit.py [--quiet]
 """
@@ -67,7 +70,38 @@ def run():
     if newest and not re.search(r"Chapter\s*0*%d\b" % newest, C.read("HISTORY.md")):
         rep.bad(f"HISTORY.md: no entry mentions Chapter {newest:02d}")
     cast_check(rep, cfg, drafted)
+    records_check(rep, cfg, newest)
     return rep
+
+
+def records_check(rep, cfg, newest):
+    """RECORDS (W-147): a record either keeps up with the chapters or says it is historical.
+
+    A file matched by records.files must name the newest drafted chapter ("Chapter 21" or a span
+    ending there) or carry records.marker (a plain statement that it is historical, frozen, or
+    standing rules, with a pointer to where the current state lives).
+    """
+    rc = cfg.get("records")
+    if not rc or not newest:
+        return
+    import fnmatch
+    import glob
+    import os
+    marker = re.compile(rc.get("marker", r"Historical|Frozen at|Kind: standing rules"))
+    skip = set(rc.get("skip", []))
+    seen = set()
+    for pat in rc.get("files", []):
+        for path in sorted(glob.glob(os.path.join(C.ROOT, pat))):
+            rel = os.path.relpath(path, C.ROOT)
+            if rel in seen or any(fnmatch.fnmatch(rel, s) for s in skip):
+                continue
+            seen.add(rel)
+            body = C.read(rel)
+            if _names_chapter(body, newest) or marker.search(body):
+                continue
+            rep.bad(f"RECORDS: {rel} names no Chapter {newest:02d} and does not say it is historical "
+                    f"— bring it to the newest chapter, or mark it historical with where the current state lives (W-147)")
+    rep.ok(f"RECORDS: {len(seen)} records checked against Chapter {newest:02d}")
 
 
 def _count(text, names):

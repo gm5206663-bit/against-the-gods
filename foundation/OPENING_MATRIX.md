@@ -26,7 +26,7 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 16 | Young Master Xiao, Looking for Death | Yulong's "pointers", the palm, the two teeth | kept: Yuan is in the hall; Qingyue answers for herself and throws him over the wall | kept | 06 | read |
 | 17–21 | the infirmary; the cold; the needles; the grave | Yun Che treats Qingyue; Yulong overhears at Xiao Ying's grave | **Yuan** treats her on nights 2–4 by his own method and his mother's needles (O019, O055, O061, O062); Che is at the infirmary for himself; the grave kept | re-caused | 06–07 | read |
 | 22–24 | the Sect party; the Powder; Lingxi in black | the clan bends to its guests | kept; Yulong crippled at the gate that morning (O058); Moshan refuses to judge the Villa's disciple and forbids Kuangyun Yuan's wife (W-84, D14) | kept + new | 07 | read |
-| 25–29 | the assembly; the Sect chooses | the clan bends to its guests | to read before Chapter 08; the Villa's weight over Yuan, the clan's law over everyone else (W-84); Chengzhi's sneer on the walk (Ch.25) kept; with Yulong crippled the Sect's choice falls on Chengzhi, the Third Elder's grandson (C017, B-29), or is left open | kept + new | 08 | read (W-94–W-102) |
+| 25–29 | the assembly; the Sect chooses | the clan bends to its guests | read before Chapter 08 (W-94); the Villa's weight over Yuan, the clan's law over everyone else (W-84); Chengzhi's sneer on the walk (Ch.25) kept; with Yulong crippled the Sect's choice falls on Chengzhi, the Third Elder's grandson (C017, B-29): Kuangyun sends for him on the morning of day 5 and takes him (Chapter 11) | kept + new | 08 | read (W-94–W-102) |
 | 30 | (title to read) | Yulong exposes Che's parentage; Yunhai expels him | kept; Yuan's birth was never hidden; Lingxi's turn (XIAO_LINGXI §3) | kept + new | 08 | read (W-94–W-102) |
 | 31 | Frozen Cloud's Seven Fairies | the marriage argument; Kuangyun's grab for the document; Chu Yueli | not replayed as canon (W-84, D14): the Sect will not touch Yuan's wife; Chu Yueli comes down for her own cause: in canon Ch.32 she argues the Powder herself, and here Qingyue has asked her to protect Lingxi (D14; settle the staging when the span is re-read, L51) | re-caused | 08–09 | read (W-94–W-102) |
 | 32 | The Ice Fairy Deterrent | Chu's rule; the Powder frame-up; Reflection Gorge | kept up to the frame; the frame collapses on day 4, so no Reflection Gorge sentence (D16, O067, W-96) | re-caused | 09 | read (W-94–W-102) |
@@ -36,6 +36,8 @@ Kinds as in `BUTTERFLY_EFFECTS.md` §1. "Ours" = our chapter after the W-31 spli
 | 38 | Peerless Sage | Chu Yueli asks who did it; Yuanba's 9; the departure | Qingyue protects Yuan's identity; leaves on day 5, four days after the wedding (O055) | re-caused | 11 | read (W-94–W-102) |
 
 Rule: an *outline* row is rewritten from the text before its chapter is drafted (LESSONS: dramatise source beats in order).
+
+**Status (W-147):** every row is read and written (Chapters 01–11, arc 1 complete). This matrix is now the historical record of the opening volume; it does not change with later chapters. Arc 2's span plan is `ARC_02.md`; the current state of the story is `STATUS.md` and `foundation/WORLD_STATE.md`.
 
 ## 2 · The wedding morning, in order (restored history)
 

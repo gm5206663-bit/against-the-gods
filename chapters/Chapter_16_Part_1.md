@@ -239,7 +239,7 @@ He reached Hengliu in three steps and sent his own fire into it, the Scarlet Fla
 
 When it was dead, Yuan sat down in the grass. His Profound Energy was nearly gone and his forearm ached where the teeth had closed on it. He looked down at the vest under his torn robe. The claws had left five white marks on the silk, and nothing more.
 
-"Elder Ling," he said to the valley, "I owe you a robe."
+"Elder Ling," he said to the valley, "your vest was worth far more than this robe."
 
 His Profound Energy was too low to lift the wolf with it, and a wolf more than three metres tall was too large for any man to carry. He tied its hind legs together with the torn strips of his robe and dragged it with his body alone, over the grass and the loose stones, four kilometres back to the steward's lodge. The steward looked at the size of it, and then at the boy who had dragged it, and wrote the core of a Spirit Profound beast in his register under Yuan's name. That night Yuan wrote a letter of thanks to Ling Wugou and sent it to the elder's courtyard with the torn robe, so that he could see the five marks on it.
 

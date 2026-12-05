@@ -1,5 +1,7 @@
 # AUDIT W-96 — butterfly effects in Chapter 09 (and the ledger behind it)
 
+> **Historical (W-147):** a working paper from its own pass, kept as the record of that pass. It is not current and is not updated with later chapters. The current state lives in `STATUS.md`, `foundation/STORY_AUDIT.md` and the files under `foundation/` and `characters/`.
+
 The author (W-96): "This is very serious problem, butterfly effects not carried."
 The author is right. Findings below. The author ruled (W-96): the frame collapses; Chu Yueli notices on the steps; rewrite Chapter 09. **Done W-96** — see §D.
 

@@ -1,5 +1,7 @@
 # Full audit tracker (W-85, W-86): every file, every word
 
+> **Historical (W-147):** a working paper from its own pass, kept as the record of that pass. It is not current and is not updated with later chapters. The current state lives in `STATUS.md`, `foundation/STORY_AUDIT.md` and the files under `foundation/` and `characters/`.
+
 The author: "check everything completely every single file, things, words." This file persists across turns so the audit cannot be forgotten when working memory is condensed. Each turn reads the next files in order, fixes what it finds, and marks them here. Never mark a file done without reading it in full.
 
 ## What each file is checked against

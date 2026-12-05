@@ -1,5 +1,7 @@
 # Audit W-85 — what would naturally be there (2026-12-02)
 
+> **Historical (W-147):** a working paper from its own pass, kept as the record of that pass. It is not current and is not updated with later chapters. The current state lives in `STATUS.md`, `foundation/STORY_AUDIT.md` and the files under `foundation/` and `characters/`.
+
 Method: every author entry W-23…W-85 re-read as one directive list; each chapter checked by search against that list, the cast and household, the customs of each day, the backers (POWER_MAP §3b), and the donghua ep.4 subtitle track (re-downloaded, `Sara/study/donghua/ep04_subs.txt`, private).
 
 ## Fixed in this pass

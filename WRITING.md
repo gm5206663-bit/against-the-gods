@@ -2,6 +2,8 @@
 
 **Owns: the prose voice, the style band every chapter must sit inside, point of view, and scene craft.**
 
+*Kind: standing rules, not a state record. They do not age with chapters; examples cite the chapter they came from. Checked against the end of Chapter 21 in W-147: every rule still applies. The current state of the story is `STATUS.md`.*
+
 ---
 
 ## 1 · Voice principles

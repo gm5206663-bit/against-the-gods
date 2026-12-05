@@ -25,11 +25,11 @@
 
 | ID | Source | Class | Consulted so far | Good for |
 |---|---|---|---|---|
-| W-01 | the novel text | **P** | Ch.1–24 read in full span by span for Chapters 01–07 (2026-12-01 to 12-02); Ch.37, 38, 214 verified; topic chapters and the Villa and tournament chapters (`canon/RESEARCH.md` §1). **Ch.25–36 to be read in full before Chapter 08** (P-002) | everything on the page |
+| W-01 | the novel text | **P** | Ch.1–24 read in full span by span for Chapters 01–07 (2026-12-01 to 12-02); Ch.37, 38, 214 verified; topic chapters and the Villa and tournament chapters (`canon/RESEARCH.md` §1). Ch.25–36 read in full before Chapter 08 (P-002 paid); Ch.37–62 read span by span for Chapters 11–21 and the stop of Chapter 22 (W-147; `canon/RESEARCH.md` §1) | everything on the page |
 | W-02 | official realm/power charts | E | consulted for the ladder (C006, provisional) | realm progression, power tiers |
 | W-03 | published synopsis/wiki | S | consulted for beat order (C019–C024, provisional) | beat order, appearance list |
-| W-04 | manhua adaptation | M | ch.1–14 viewed page by page (English scanlation), 2026-12-01 to 12-02; ch.16–17 for the power study; read alongside each novel span (`canon/SCENE_COVERAGE_001–007.md`); ch.15–20 owed before Chapter 08 | staging, faces, costume, rooms |
-| W-05 | donghua adaptation | M | ep.1 first through official clips and stills (2026-12-01); **ep.1–3 watched in full 2026-12-02** (iq.com official; `canon/study/DONGHUA_S1_EP01-03.md`); ep.4 English subtitle track read in full with frames (official iQIYI YouTube, 2026-12-02; private copy) | staging, light, movement, blocking, looks, lines |
+| W-04 | manhua adaptation | M | ch.1–14 viewed page by page (English scanlation), 2026-12-01 to 12-02; ch.16–17 for the power study; read alongside each novel span (`canon/SCENE_COVERAGE_001–007.md`); ch.15–20 viewed before Chapter 08, and ch.21–52 since, with each span to novel Ch.60 (W-147) | staging, faces, costume, rooms |
+| W-05 | donghua adaptation | M | ep.1 first through official clips and stills (2026-12-01); **ep.1–3 watched in full 2026-12-02** (iq.com official; `canon/study/DONGHUA_S1_EP01-03.md`); ep.4 English subtitle track read in full with frames (official iQIYI YouTube, 2026-12-02; private copy); ep.5–8 subtitle tracks read for Chapters 11–21 (W-147; `canon/RESEARCH.md` §1) | staging, light, movement, blocking, looks, lines |
 | W-06 | author clarification posts | P-R | no published author posts found; also used for the project author's own words in this project (`Sara/AUTHOR_WORDS.md`, private), e.g. O055, O062 | intent, later corrections |
 | W-07 | the author's Yuan ATG archive v1.7 + updates 38–40 (`canon/SOURCE_ARCHIVE.md`) | A | read in full, mined 2026-12-01 | author rulings and approved designs; **not canon** |
 

@@ -1,6 +1,6 @@
-# CHARACTER_STATS — measurable state of every arc-1 person
+# CHARACTER_STATS — measurable state of every person on the page
 
-**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning and when Qingyue leaves (day 5, O055).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
+**Owns: the numbers and hard facts per person: realm, entrances, attribute, arts, weapon, age, at the wedding morning, when Qingyue leaves (day 5, O055), and now (the end of Chapter 21; brought up W-146/W-147).** Updated in the same pass as any chapter that changes one. Narrative, wants and voice live in `characters/`; this file holds only what can be checked.
 
 Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span not yet read; it is never guessed.
 
@@ -10,12 +10,12 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Wedding morning | When Qingyue leaves | Entrances | Attribute / body | Arts | Weapon | Rows |
 |---|---|---|---|---|---|---|---|---|
-| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow; Spirit 1 under the fourth Sword Tribulation (Chapter 17, O083; §4) | 54 open; each a sword sheath | Sword, Metal, Space active (O033); Fire through the bloodline | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (3 Sheath Swords); Twin Circulation | Hengliu (high-grade Spirit, restored) | O003–O005, O009, O010, O014, O017, O033 |
-| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 soon after) | 21 natural → 54 open (night 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
-| **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | his own path (canon) | *to read* | crippled veins; Sky Poison Pearl after waking | Azure Cloud medicine and poison knowledge | none | CANON Ch.1 |
+| **Jiang Yuan** | 16 | True 3 | True 5 (night 4); True 10 at the first snow; Spirit 1 under the fourth Sword Tribulation (Chapter 17, O083); Spirit 2 day 172; **Spirit 3 day 194 (Chapter 21, O087; §4)** | 54 open; each a sword sheath; tempered by the thunder | Sword, Metal, Space active (O033); Fire through the bloodline; thunder taken in (O083) | Returning Current art, Intent, Five Forms; Myriad Swords Return to Origin (6 Sheath Swords since Chapter 18); the Heaven's Might Sword Art to its second stage (day 165); Elegant Upheaval begun (day 172); Sword-Following Steps; seven dragon manifestations at minor mastery; Twin Circulation | Hengliu (low-grade Earth Profound since the fourth Sword Tribulation, Chapter 18; pattern re-laid for the thunder about day 178) | O003–O005, O009, O010, O014, O017, O033, O083–O087 |
+| **Xia Qingyue** | 16 | True 10, presents Elementary 10 | True 10, all 54 (Spirit 1 by her first letter, Chapter 16; Spirit 2 by the second, Chapter 20; **Spirit 3 by the third, about day 183, Chapter 21**) | 21 natural → 54 open (night 4) | Ice; Nine Profound Exquisite Body; Heart of Snow Glazed Glass | Frozen Cloud arts; Twin Circulation | *to read* | C009, C010, O017, O019 |
+| **Xiao Che → Yun Che** | 16 | Elementary 1 (since seven and a half) | Elementary 1; then by canon's path: Elementary 1 in seven days (Chapter 14), Elementary 4 (Chapter 15), **Nascent 1** under the Seed (Chapter 18) and held there by force (Chapter 21) | all 54, by the Heretic God's blood (Chapter 13); crimson | Sky Poison Pearl; the Heretic God's veins; fire attribute and immunity to fire (Chapter 18) | Azure Cloud medicine and poison knowledge; the Heretic God Arts (first of the Seven Gates barely bearable); Star God's Broken Shadow, first stage | none on the page | CANON Ch.1, 43–60 |
 | **Xiao Lingxi** | 15 | early Elementary 6 | the same | *to read* | | | | C030; CANON Ch.2 |
 | **Xiao Lie** | 55 | Spirit 10 peak (five years) | the same | *to read* | | | | C030 |
-| **Xia Yuanba** | 15 | Elementary 4; fights on par with sixth | *to read* | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
+| **Xia Yuanba** | 15 (fifteen and a half by Chapter 21) | Elementary 4; fights on par with sixth | Elementary 4 when Che last saw him; *not restated on the page through Chapter 21*; New Moon Profound Palace, Class One, the Tyrannical Emperor's Divine Veins (canon Ch.60) | 9 natural; veins twice normal thickness | | | | C015; CANON Ch.4 |
 | **Xia Hongyi** | *not stated through Ch.38* | *not stated through Ch.38*; a merchant, never shown fighting | | | | | | CANON Ch.4 |
 | **Situ Xuan** | 16 | Elementary 8 (O036) | the same | not measured | weak at birth; raised on medicine | | | C032, C033, O036 |
 | **Situ Nan** | about 45 | True 10 (O036) | the same | | | | | C034, O036 |
@@ -24,16 +24,29 @@ Ladder: `canon/facts.json` C006. "*to read*" means the novel gives it in a span 
 
 | Person | Age | Realm | Notes | Rows |
 |---|---|---|---|---|
-| Xiao Yulong | 20 | Nascent 3 → **none** (day 3) | Clan Master's son; right hand cut off at the clan gate and the arm's meridians burst by Yuan, Nascent cultivation scattered (Chapter 07, O058); canon's Ch.34 dantian stab has lost its target (D15) | C029, O058 |
+| Xiao Yulong | 20 | Nascent 3 → **none** (day 3) | Clan Master's son; right hand cut off at the clan gate and the arm's meridians burst by Yuan, Nascent cultivation scattered (Chapter 07, O058); canon's Ch.34 dantian stab has lost its target (D15); tongue cut out and tendons cut by Yun Che (Chapter 10, O069); bedridden (letters, Chapters 16, 20) | C029, O058, O069 |
 | Xiao Yang | 19 | Elementary 9 | Second Elder's youngest grandson; left foot broken (Chapter 05), will never walk straight | C029 |
 | Xiao Bo | *not stated* | Spirit 1 (O054, WORKING) | Second Elder; cut at the throat by Yuan's Sheath Swords in the hall (Chapter 06) | O054 |
 | Xiao Yunhai | *not stated through Ch.38* | *not stated through Ch.38*; "preeminent in the Xiao Clan" in cultivation (Ch.27); below Xiao Lie, who is the city's strongest (Ch.2) | Clan Master | CANON Ch.27 |
 | Xiao Kuangyun, Xiao Ba, Xiao Jiu | *not stated through Ch.38* | Kuangyun: "only average among the Xiao Sect's young" (Ch.22), yet "higher than Yulong by many levels" (Ch.35); Xiao Moshan beside him shows no readable aura (Ch.22) | Xiao Sect visitors; Kuangyun about twenty (Chapter 07) | C021; CANON Ch.22, 35 |
 | Xiao Moshan | old | unreadable to Xiao Yunhai (Spirit) and to Xiao Lie (Spirit 10 peak) even when looked at directly (Ch.22; Chapter 07); exact realm *to read* | the Sect's escort; black robes, corpse-still face; donghua: white-haired, bearded (ep.4) | CANON Ch.22; D14 |
 | Chu Yueli | *not stated* | Sky 7 | fifth of the Frozen Cloud Seven Fairies (Ch.31); "ten of me together could not" (Xiao Sect guard, Ch.31) | C012; CANON Ch.31 |
-| Ling Yuefeng | canon (Ch.200, 202) | Emperor (since 47) | Villa Master; Yuan's master | O053 |
+| Ling Yuefeng | more than fifty; fifty-one at the tournament (Ch.200) | Emperor (broke through at forty-seven, Ch.200) | Villa Master; Yuan's master | O053 |
+| Xuanyuan Yufeng | *not stated* | *to read* | the Villa Mistress | CANON Ch.200–202 |
+| Ling Yun | 19 | Earth 1 (this spring; Chapter 16) | Young Villa Master; won the last tournament at Spirit 9 at seventeen | W-138 |
+| Ling Jie | 15 (day 149) | True 10 at fourteen (day 7); Spirit 1 early in the third month (B-48) | re-based for Yuan's timeline (canon Spirit 3 at fifteen, Ch.161) | W-136, W-138 |
 | Gu Yunting | *Sara designs* | Sky (level open) | Villa elder; found and tested Yuan | O020 |
-| Qiu Shouyi | *Sara designs* | *open* | Villa forging hall | archive 28 |
+| Ling Wugou | *not stated* | Sky 8, rumoured (Ch.204) | "Scarless Sword" | C041, O056 |
+| Qiu Shouyi | *Sara designs* | *open* | Villa forging hall; names grades | archive 28 |
+| Han Song | more than 140 | late Earth | keeps the Sword Manual Pavilion | WORKING (O080) |
+| Zhuang Kui | 120 | middle Earth | elder; Zhuang Yifan's grandfather | WORKING (O078) |
+| Zhuang Yifan | 22 | Spirit 7 | lost his place among the first three to Yuan (day 148) | WORKING (O085) |
+| Shao Kuan, Fang Lie | 21, 19 | Spirit 4, Spirit 3 | inner disciples of Zhuang Kui's line | WORKING (O086) |
+| Sikong Han | about forty (Ch.60) | *not stated through Ch.61* | Great Elder of the Profound Department, New Moon Profound Palace | CANON Ch.59–61 |
+| Jasmine | looks twelve or thirteen (Ch.41) | far above the empire; her aura alone stopped the Emperor Profound Flame Dragon and she killed it with her hands (Ch.52); no Profound Energy for three months (Ch.54) | the Pearl's spirit | CANON |
+| Pu He | *not stated* | *not stated* | Black Moon Merchant Guild, New Moon City | CANON Ch.58–59 |
+| Fen Moli | *not stated* | Sky 10, held there seven years (Ch.50) | First Elder of the Burning Heaven Clan | CANON Ch.50, 52 |
+| Yin Long | a little over forty | True 2 | head of the Silver Dragon Mercenary Group; both arms broken by Xiao Ba | CANON Ch.39 |
 
 ## 3 · The dead and the distant (AU; WORKING, archive 27)
 
@@ -50,18 +63,18 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 ## 4 · Yuan's separate tracks (never merge)
 
-| Track | At the wedding | When she leaves | Now (the first snow, end of Chapter 16) |
+| Track | At the wedding | When she leaves | Now (end of Chapter 21, about day 195; brought up W-147) |
 |---|---|---|---|
-| Profound realm | True 3 | True 5 | **True 10** (True 6 day 33 → True 10 about day 138; O081) |
+| Profound realm | True 3 | True 5 | **Spirit 3** (True 10 about day 138, O081; Spirit 1 under the fourth Sword Tribulation, day 143, O083; Spirit 2 day 172, O086; Spirit 3 day 194, O087) |
 | Entrances | 54 | 54 | 54 |
-| Sword Tribulations | 3 of 9 | 3 of 9 | 3 of 9; the fourth rings in his sheaths at the gate of the Spirit Profound Realm |
-| Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit | a Sheath Sword held behind him through the whole Five Returning Forms without looking |
-| Sheath Swords | 3 | 3 | 3 |
+| Sword Tribulations | 3 of 9 | 3 of 9 | 4 of 9 (the fourth, Chapter 17); the fifth at the gate of the Earth Profound Realm |
+| Sword Intent / Sword Mind | Intent since ~11; Mind distinct since ~15 | holds against a foe who will not commit | Intent carries the thunder since the fourth Sword Tribulation (numbs a Spirit 7's arm, Chapter 19); on the three crossing points of Elegant Upheaval (Chapter 20) |
+| Sheath Swords | 3 | 3 | 6 (since the fourth Sword Tribulation, shown Chapter 18; against Zhuang Yifan, Chapter 19; past an Earth 1's guard, Chapter 20) |
 | Bloodline | complete and pure; development open (O032); future Dragon-Phoenix God bloodline (O041) | the same | the same |
 | Virgin Seed | intact | intact | intact |
 | Twin Circulation | none | practised | does not run without her (B-37) |
-| Hengliu | restored; no consciousness | the same | the same; "It holds" each month (Qiu Shouyi) |
-| Talent tier | 1 | 1 | 1, Perfected |
+| Hengliu | restored; no consciousness | the same | low-grade Earth Profound (Chapter 18); pattern re-laid for the thunder (about day 178); through a grown Ironback Blue Wolf's ridge and spine (Chapter 21); stirs, no consciousness |
+| Talent tier | 1 | 1 | 2 since the fourth Sword Tribulation (`TALENT.md`) |
 
 ## 5 · Yuan's battle power (assessed by the author's protocol)
 
@@ -74,15 +87,15 @@ Twelve years have passed since the ravine; their present realms are not set unti
 
 File 40 already withdrew an earlier assistant's exact "Spirit/Earth level" equivalences as unsupported precision. Sara's W-39 and W-40 tables repeated that error. They are withdrawn here (L32).
 
-### 5.1 The ten conclusions (written at True 4, end of day 3; now True 10, the first snow, end of Chapter 16: the rows below stand, and §5.3 logs each fight since)
+### 5.1 The ten conclusions (written at True 4, end of day 3; brought to Spirit 3, end of Chapter 21: the rows below stand, and §5.3 logs each fight since)
 
 | # | Axis | Conclusion | Shown so far |
 |---|---|---|---|
-| 1 | Profound Realm | **Spirit Profound 2** on day 172 (Chapter 20, O086); Spirit Profound 1 under the fourth Sword Tribulation (Chapter 17, O083); True Profound 10 from the first snow, about day 138 (Chapter 16, O081); the path: True 5 at the first light of day 5 (Chapter 10), settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. A Spirit Profound 1 aura did not move him on day 2 (Chapter 06, O057). The fourth Sword Tribulation came at the gate of the Spirit Profound Realm and was refined (Chapter 17). A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
-| 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by four Sword Tribulations (the fourth's nine strokes raised raw strength and toughness sharply, TRIBULATIONS §4.4) and carried by complete True Dragon blood. **Not yet tested on the page** (STORY_AUDIT A14: owed in the Villa rebuild) | — |
+| 1 | Profound Realm | **Spirit Profound 3** on day 194 (Chapter 21, O087); Spirit Profound 2 on day 172 (Chapter 20, O086); Spirit Profound 1 under the fourth Sword Tribulation (Chapter 17, O083); True Profound 10 from the first snow, about day 138 (Chapter 16, O081); the path: True 5 at the first light of day 5 (Chapter 10), settled night 8; True 6 day 33; True 7 near the end of the second month; True 8 twenty days later; True 9 in the middle of the fourth month. A Spirit Profound 1 aura did not move him on day 2 (Chapter 06, O057). The fourth Sword Tribulation came at the gate of the Spirit Profound Realm and was refined (Chapter 17). A strong feat never promotes his realm | Ch.04 breakthrough; Ch.06 Spirit 1 aura |
+| 2 | Body without Profound reinforcement | well above his age and realm: a body tempered by four Sword Tribulations (the fourth's nine strokes raised raw strength and toughness sharply, TRIBULATIONS §4.4) and carried by complete True Dragon blood | dragged a wolf more than three metres tall four kilometres with his body alone (Chapter 16); the same day the edge of his hand cut the wolf's tendon, but that was sword aura driven into the hand (Body as the Blade), not the bare body |
 | 3 | Body with blood and Profound Energy | 54 permanently open entrances, and stronger than another man's 54 (sheaths, True Dragon blood, the Talent; O047), give him Profound Energy depth and recovery far beyond the same realm (Heavenly God's Spiritual Veins); dragon strength through Dragon Claw is at initial mastery | — |
-| 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (minor since the fourth Sword Tribulation; it turns thunder as well as heat, O084), and quick, clean recovery (a day's wounds in hours at Tier 2). Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | — |
-| 5 | Fire power and resistance | broad fire resistance; yang heat that can burn off wine and heat a cup; thunder resisted since the fourth Sword Tribulation; seven dragon manifestations at minor mastery since then (initial before; tried alone in the cultivation room on the night of day 148, Chapter 19, and not yet used in a fight: STORY_AUDIT, VILLA_THREAD_PLAN §2). Their strength is measured by the scene, never by a rank label (archive 38 §6) | Ch.02–04 heat; Ch.04 wine, cup |
+| 4 | Defence and endurance | a body tempered by tribulation, Dragon-Scale Defence (minor since the fourth Sword Tribulation; it turns thunder as well as heat, O084), and quick, clean recovery (a day's wounds in hours at Tier 2). Unknown poisons and soul attacks can still reach him (`TALENT.md` §5.4) | turns a third-level Ironback Blue Wolf's bite, the bone bruised black under the scales; healed in four days (Chapter 21) |
+| 5 | Fire power and resistance | broad fire resistance; yang heat that can burn off wine and heat a cup; thunder resisted since the fourth Sword Tribulation; seven dragon manifestations at minor mastery since then (initial before; tried alone in the cultivation room on the night of day 148, Chapter 19; first used in a fight against the pack on day 179, Chapter 21: Five Dragon-Shaped Flames, Dragon-scale Defence, Dragon Claw, Dragon Flame Eruption, the Scarlet Flame Sword). Their strength is measured by the scene, never by a rank label (archive 38 §6) | Ch.02–04 heat; Ch.04 wine, cup; Chapter 21 the pack |
 | 6 | Dragon Aura and suppression | presses weaker beasts and weaker wills, and he can aim it, though a crowded street still feels the edge. Never mind control | Ch.03 zhengtu; Ch.05 Xiao Yang to his knees |
 | 7 | Sword | Returning Current art; Five Returning Forms; Five Returns, One Severing against an opponent who gives line and commitment; strong Sword Intent carrying thunder since the fourth Sword Tribulation and a Sword Mind a step nearer complete; six Sheath Swords (minor Myriad Swords, O084; three before it); the Heaven's Might Sword Art to its second stage (O086). Absolute Sword Comprehension: he sees a witnessed sword technique's flaw at once, though executing and mastering it are separate steps. Innate Sword Heart: an enemy's Sword Intent cannot suppress him, and fear auras do not take hold. Body as the Blade: his Profound Energy cuts, even bare-handed | Ch.03 lantern cut in four (told); Ch.06 three Sheath Swords; Ch.07 the two-finger cut and the burst meridians; Ch.19 six Sheath Swords |
 | 8 | Hengliu | low-grade Earth Profound Artifact since the fourth Sword Tribulation (Qiu Shouyi, day 147, Chapter 18; O083, O085), restored high-grade Spirit Profound before it; made for his father's art; it begins to stir (no consciousness yet). Part of him (O052): it releases more of his power than any other sword, performs above its grade in his hands (O049), carries tribulation thunder; breaking it costs him heavily | on the wall (Ch.03–04); the thunder numbs Zhuang Yifan's arm (Ch.19) |

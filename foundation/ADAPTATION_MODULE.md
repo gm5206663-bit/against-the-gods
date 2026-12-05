@@ -2,6 +2,8 @@
 
 **Owns: the rules for how this story changes canon.**
 
+*Kind: standing rules, not a state record. The changes themselves are logged in `ADAPTATION_LOG.md` and `BUTTERFLY_EFFECTS.md` (both kept to the end of Chapter 21). Checked W-147.*
+
 Canon supplies the world, the people and the events. Yuan's presence changes what happens, and every change needs a cause shown in the story. Canon events may still happen when the causes still lead there. Canon events do not happen just because canon has them, and changes are not invented without a cause.
 
 ---

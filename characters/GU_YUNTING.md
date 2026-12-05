@@ -1,4 +1,4 @@
-# Gu Yunting (顾云庭), the Villa elder who found Yuan
+# Gu Yunting, the Villa elder who found Yuan
 
 **Owns: the full record of Gu Yunting.** An AU person (the author's Yuan archive, file 30). Split out W-146 from `VILLA.md` (its old §2) and Chapters 08–21. The Chinese form in the title is Sara's for an AU person (SARA, W-69), open to the author.
 

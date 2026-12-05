@@ -1,5 +1,7 @@
 # Carried into Chapter 05 — the same night, two scenes
 
+> **Historical (W-147):** a working paper from its own pass, kept as the record of that pass. It is not current and is not updated with later chapters. The current state lives in `STATUS.md`, `foundation/STORY_AUDIT.md` and the files under `foundation/` and `characters/`.
+
 **Owns: two finished scenes moved out of Chapter 04 on 2026-12-01 (W-44) to keep it inside the 4–5k length; they open Chapter 05 ("that same night"). Coverage beats 64–65 move with them.**
 
 > **Used 2026-12-01 (W-51):** both scenes open Chapter 05 (now `chapters/Chapter_05_Part_1.md`, split into two files in W-140; the Pearl scene extended), and the mark is seen there at breakfast. This file is kept as the record of the move.

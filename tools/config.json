@@ -156,6 +156,13 @@
  "powers_note": "W-136/W-137: his bloodline, affinity and sword talents, checked by presence_audit POWERS across OC chapters from thresholds.powers_from. Mode switched to fail in W-138 after the Chapters 12-20 rebuild (VILLA_THREAD_PLAN, STORY_AUDIT). A held-back power needs its reason on the page.",
  "sync_docs": ["STATUS.md", "STORY.md", "foundation/WORLD_STATE.md", "foundation/TIMELINE.md", "foundation/RELATIONSHIPS.md", "foundation/ADAPTATION_LOG.md", "foundation/TECHNIQUES.md", "foundation/KNOWLEDGE.md"],
  "sync_docs_note": "W-137 audit: TECHNIQUES and KNOWLEDGE drifted thirteen and three chapters behind while every gate passed, because sync_audit read only its six default documents. CHARACTER_STATS and NATURAL_TALENTS carry no SYNC marker and stay a hand check every chapter (LESSONS L79).",
+ "records": {
+  "note": "W-147: the author asked for every file to be brought up to the chapters. Non-character records had aged while every gate passed (the STATUS build panel at Chapter 18, RESEARCH at W-90, the Sara quick reference at Chapter 07). sync_audit RECORDS: each matched record names the newest drafted chapter, or carries the marker (says it is historical, frozen or standing rules, and where the current state lives).",
+  "files": ["*.md", "foundation/*.md", "characters/*.md", "canon/RESEARCH.md", "Sara/QUICK-REFERENCE.md", "Sara/README.md", "Sara/UNDERSTANDING.md", "Sara/docs/*.md", "Sara/drafts/*.md"],
+  "skip": ["REVISION_*.md"],
+  "skip_note": "REVISION records are dated records of one change to an accepted chapter; they never describe the current state.",
+  "marker": "Historical \\(W-|historical record|Frozen at|Kind: standing rules|Kind: an index|Kind: a log"
+ },
  "cast": {
   "note": "W-145/W-146: character files fell behind while every gate passed, because nothing tied a person's file to the chapters the person is on. sync_audit CAST: every TERMS person on the page is named in characters/ or CAST.md; a person with own_file_min_mentions or more in own_file_min_chapters chapters has an own file mapped here, whose title names them; a mapped file must name the newest chapter where its person has appear_min mentions. Count is over titled scenes only (notes and footers excluded). Aliases are given names the prose uses alone.",
   "appear_min": 2,

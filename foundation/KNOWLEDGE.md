@@ -37,4 +37,4 @@ Names are comma-separated; probes are separated by ` / ` (case-insensitive phras
 
 ## Checkpoint note
 
-These rows show the designed state on day 5, when Qingyue leaves (O055). A row becomes true on the page only when a chapter shows the scene in which the person learns it. Chapters 01–12 are drafted; each footer's `### Discoveries` records what its scenes taught (S-10: Yulong at the grave, Chapter 07).
+These rows began as the designed state on day 5, when Qingyue leaves (O055), and have been carried chapter by chapter since: they now show the state at the end of Chapter 21 (S-13 to the whole Villa and, through Yuanba, to Yun Che; S-16 to those on the Villa's summit and the elders; S-04's Palace Master asking; S-06 to Jasmine; brought up W-146/W-147). A row becomes true on the page only when a chapter shows the scene in which the person learns it. Chapters 01–21 are drafted; each footer's `### Discoveries` records what its scenes taught (S-10: Yulong at the grave, Chapter 07).

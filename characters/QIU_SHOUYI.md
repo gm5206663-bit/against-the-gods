@@ -1,4 +1,4 @@
-# Qiu Shouyi (邱守一), the forging hall's senior smith
+# Qiu Shouyi, the forging hall's senior smith
 
 **Owns: the full record of Qiu Shouyi.** An AU person (the author's Yuan archive, files 28 and 30). Split out W-146 from `VILLA.md` (its old §3) and Chapters 12–20. The Chinese form in the title is Sara's for an AU person (SARA, W-69), open to the author.
 
@@ -49,6 +49,7 @@ Not in the novel. Built to canon's scale: a sect forges and grades its own artif
 - **Chapter 17:** arrives at the summit's edge and fears for the old repair; comes to the courtyard every day of the three days and says not to wake him.
 - **Chapter 18 (day 147):** reads the blade; the thunder numbs his arm; the line gone; names a low-grade Earth Profound Artifact.
 - **Chapter 20 (about day 178):** "The thunder is fighting the old pattern"; two days at the bellows; the inner pattern re-laid.
+- **Chapter 21:** not on the page; his re-laid pattern carries the thunder through a grown Ironback Blue Wolf's iron ridge and spine on day 179 (checked W-147).
 
 ## 8 · Forward
 

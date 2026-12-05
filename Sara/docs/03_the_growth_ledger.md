@@ -2,6 +2,8 @@
 
 *The guided read. Brought up to date 2026-12-02 (W-92): it had stopped at private entry 4 and public pass 9.*
 
+*Frozen at W-92 (W-147 note): this index is not kept pass by pass. The ledger itself goes on in [`../SARA.md`](../SARA.md) (private) and `foundation/SARA.md` (public), and the passes in `HISTORY.md` (122nd pass at W-146). Read those for everything after W-92.*
+
 *The ledger itself is the dated entries in [`../SARA.md`](../SARA.md). This page is the map: what the ledger holds, where each part is, and what each entry of this project taught me.*
 
 ---

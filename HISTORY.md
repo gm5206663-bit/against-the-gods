@@ -4,6 +4,25 @@
 
 ---
 
+## 123rd pass · W-147 · 2026-12-04 · every other record brought to Chapter 21, or marked historical
+
+The author (W-147): "Continue / Update all files every single one accordingly". After W-146 brought every person's file to Chapter 21, the rest of the project was read file by file for anything that still described an earlier chapter.
+
+**Mistakes found and fixed (mine, and caught by grepping before writing):**
+- Facts I wrote from memory this pass and corrected against the prose before they stood: Hengliu's pattern re-laid "in Chapter 21" (it is Chapter 20, about day 178) in POWER_MAP, STORY_AUDIT and TIMELINE; the Villa Mistress "asks at the pellet store" in ARC_02 (Chapter 16 has her ask Ling Jie why he spends his mornings with Yuan); the poison investigation "closed with Yulong's punishment" in WORLD_STATE (Che paid for the porridge himself on night 4, O069); Zhuang Kui "called a draw" in POWER_MAP (he tried, and Gu Yunting answered him); Ling Yun's match "met three strokes" in TALENT (Yuan lost it, his sword at Ling Yun's heart once); "three faces" for the dragon-shaped flames and "places twelve wolves on a slope" in NATURAL_TALENTS (the prose says neither); a tendon cut with sword aura listed under the bare body in CHARACTER_STATS; the KNOWLEDGE note giving S-16 to Yun Che (the chapters give him S-13 only).
+- Canon rows checked against the English text: Ling Yuefeng is fifty-one at the tournament and broke through to Emperor at forty-seven (Ch.200); Jasmine's aura stopped the Flame Dragon and she put it out with her hands (Ch.52), not "one strike"; Fen Moli held at Sky 10 for seven years (Ch.50).
+- Records that had aged: the STATUS build panel (Chapters 03–18 drafts, a sixteen-layer suite, reseal W-114, O001–O080); OPEN said "nothing" though acceptance waits; RESEARCH and the CANON witness table at W-90 with readings still "owed"; STORY_AUDIT A1–A16 and PROBLEMS P-017/P-018 still "waiting for the author" though he approved the plan in W-138 and the rebuild was done (each row checked against the chapters: A1, A3–A16 fixed, A2 in part); P-010 (DEBT) owed a skill name that was refused; ADAPTATION_LOG had no Chapter 11 section; four facts.json rows owned by VILLA.md now have their people's files; GU_YUNTING and QIU_SHOUYI carried unverified Chinese names (removed); Chapter 16's "I owe you a robe" to Ling Wugou, who gave the vest, not the robe (now: "your vest was worth far more than this robe").
+- The private ledger `Sara/SARA.md` had no entry since W-92.
+- HISTORY's 122nd pass says only Yuanba tells of Kuangyun in Chapter 21. That is true of our Chapter 21; canon Ch.61 has Sikong Han tell it too, and that belongs to Chapter 22.
+
+**Brought to the end of Chapter 21:** STATUS (build panel, open threads, reseal), OPEN (what waits on the author's reading), STORY (§4 table, Che and the dress, Xiao Lie's row, the world row), CANON (witness table), canon/RESEARCH (§1 extent rows, §2, §3 reading plan), ARC_02 (written marks, debts), TIMELINE, WORLD_STATE (the Chapter 05 rows marked historical; off-screen pressure), KNOWLEDGE (checkpoint note), STORY_AUDIT, POWER_MAP (rows checked line by line; arithmetic; S-04), CHARACTER_STATS, TALENT (§5.4), NATURAL_TALENTS (§2.2a, §3.2), FAMILY_HISTORY, FATE, ROMANCE, FOUNDATION (reading order), ADAPTATION_LOG (Chapter 11), MINOR_CAST (Xiao Shan and Xiao He; Jasmine's file), VILLA (standing now, what the Villa knows, the instruction table), HAN_SONG, LING_WUGOU, QIU_SHOUYI, XIAO_YULONG, JIANG_YANCHENG, XIAO_YUNHAI (萧云海), characters/README, Sara's QUICK-REFERENCE, README, UNDERSTANDING.
+
+**Marked historical, with where the current state lives:** ARC_01 and OPENING_MATRIX (arc 1 written), the WORLD_STATE Chapter 05 rows, the growth-ledger index (frozen at W-92), the five papers in `Sara/drafts/`. WRITING and ADAPTATION_MODULE are marked as standing rules.
+
+**The gate.** `tools/sync_audit.py` RECORDS (config `records`): every root file, every file in `foundation/` and `characters/`, `canon/RESEARCH.md` and Sara's public files must name the newest drafted chapter or say at its head that it is historical, frozen or standing rules. REVISION records are skipped (each is a dated record of one change). Two selftest mutations: an aged record is red; a record marked historical is not. RULES §5 items 7–8, README gate row, LESSONS L86, PROBLEMS P-020 (paid).
+
+**Open:** Drive's last snapshot is W-105 (`README.md`, Links). Chapter 22 (canon Ch.61–62) is next.
+
 ## 122nd pass · W-146 · 2026-12-04 · every person a file, every file at Chapter 21, and a gate that fails a lagging file
 
 The author (W-146): "Then do, everything". All of P-019, now, before Chapter 22.

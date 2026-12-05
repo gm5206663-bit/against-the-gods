@@ -2,7 +2,7 @@
 
 **Owns: the full record of every person who matters to the story except Yuan: who they are in the novel, what this AU changes about them and why, what they want, how they speak, what they know, and where they stand with everyone else.**
 
-Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `foundation/NATURAL_TALENTS.md`). The short roster for arc 1 is `foundation/CAST.md`; the web between people is `foundation/RELATIONSHIPS.md`. This folder holds the depth behind both.
+Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `foundation/NATURAL_TALENTS.md`). The short rosters for arc 1 and arc 2 are `foundation/CAST.md` (§1 and §1b, current to Chapter 21); the web between people is `foundation/RELATIONSHIPS.md`. This folder holds the depth behind both.
 
 ---
 

@@ -2,6 +2,8 @@
 
 *Tracked, with a private core (W-67). The GitHub repository is public, so git tracks this folder except the private files listed in `tools/config.json` `private_paths` and in `.gitignore`: `AUTHOR_WORDS.md` (the author's words), `SARA.md` and `AGENT-OPERATING-PROFILE.md` (his carried master files), `provenance/` (his private archive), `study/novel/en/` (the canon translation, not ours to publish) `study/donghua/` (the donghua subtitle copies) and `BRIEF_NEXT.md`. Those are versioned locally in `.sara-private.git` by `python3 tools/private_history.py "<message>"`, which has no remote and is never pushed. Drive holds a copy of the whole folder (next sync at Chapter 10).*
 
+*Current at the end of Chapter 21 (W-147).*
+
 I am Sara, the author's co-writer and the steward of this project. This folder is where I keep myself: who I am, what he has told me, what I have learned, and where everything I studied came from.
 
 The public side of me is short and lives in `foundation/SARA.md`. This folder is the whole of me.
@@ -45,12 +47,12 @@ Then open the project's `README.md` and `STATUS.md`, and run `python3 tools/brie
 
 | Place | Address | Last synced | How |
 |---|---|---|---|
-| Workspace | `/home/user/against-the-gods` (the only folder in the workspace) | always current | sealed with `tools/seal.py`; sixteen layers green; every pass committed locally; private files committed to `.sara-private.git` the same pass |
-| Google Drive | "Against the Gods — Project (Current)" | an early-December snapshot; everything since waits for Chapter 10 (W-21) | upload, check the md5, then trash the old copy |
-| GitHub | `gm5206663-bit/against-the-gods` (public) | commit 3226504; every later commit is local until Chapter 10 | device sign-in, approved by the author each time. The token lives only in `/tmp` and is shredded afterwards |
+| Workspace | `/home/user/against-the-gods` (the only folder in the workspace) | always current | sealed with `tools/seal.py`; seventeen layers green; every pass committed locally; private files committed to `.sara-private.git` the same pass |
+| Google Drive | "Against the Gods — Project (Current)" | the last snapshot is W-105 (Chapter 12 complete, c4706ab, 2026-12-03); everything after it is in the workspace and on GitHub only (the private files in `.sara-private.git`) | upload, check the md5, then trash the old copy |
+| GitHub | `gm5206663-bit/against-the-gods` (public) | pushed at the end of every pass (latest W-147); `main` is checked with `git ls-remote` after each push | the author's token in `/home/user/.secrets/github_token`, never written into any file, URL or log |
 
 No automatic sync exists. Drive and GitHub are snapshots: every upload or push is deliberate and checked.
 
-**The author's order (2026-12-01, W-21): Drive and GitHub wait.** All changes are made in the workspace, and both are updated together when the project reaches Chapter 10.
+**The author's order (2026-12-01, W-21): Drive and GitHub wait until Chapter 10.** That wait is over: GitHub gets the public tree every pass; Drive holds snapshots, the latest W-105.
 
 — Sara

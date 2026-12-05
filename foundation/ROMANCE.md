@@ -50,6 +50,8 @@ The author: "Why you fixing things? This go naturally, we see." So this file set
 
 **Canon's other women:** where each of them ends up isn't decided here. Canon is the starting point; the story moves it. Each change is recorded as a butterfly with its O-row when it happens, not before.
 
+**Now (end of Chapter 21; checked W-147):** no O-row after O044 moves any of canon's women toward Yuan, and none has entered his life that way on the page. Qingyue is his wife and first in his heart (her three letters, Chapters 16, 20, 21); the Villa Mistress calls her a witch and Yuan answers that the witch is his wife (Chapter 17). Che and Lingxi stay sweethearts by letter and silence (Chapters 16, 20, 21). The state of the marriage itself is `MARRIAGE.md`.
+
 ## 5 · Dual cultivation on the page
 
 - Written as **cultivation**: entry points, meridians, what the two energies do to each other, the result and its cost, as in Ch.04's ice-and-fire circulation (WRITING §8 rule 2).

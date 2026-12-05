@@ -1,4 +1,4 @@
-# Xiao Yunhai, Clan Master of the Floating Cloud Xiao Clan
+# Xiao Yunhai (萧云海), Clan Master of the Floating Cloud Xiao Clan
 
 **Owns: the full record of Xiao Yunhai.** Canon person. Made W-146 from `MINOR_CAST.md`, canon Ch.2, 22, 27, 30–32 and Chapters 03–11, 16, 20.
 

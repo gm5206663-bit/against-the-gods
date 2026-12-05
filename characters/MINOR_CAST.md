@@ -12,9 +12,10 @@
 | The Xiao elders | outraged at the concealment (Ch.30) | same; Yuan's Jiang birth was never hidden, so their anger cannot turn on him | CANON + WORKING (archive 34 §2) |
 | Xiao Ying (萧应) | Xiao Lie's son; in canon saved newborn Qingyue; swapped infants with sworn brother Yun Qinghong; murdered refusing to tell where the couple went (Ch.2, Ch.36) | **did not** save Qingyue (Yancheng did); the infant exchange and murder stand on their own causes and are unchanged | CANON + USER (O007) |
 | Yun Qinghong, Mu Yurou | Xiao Che's true parents, fleeing pursuers with their infant (Ch.36) | unchanged | CANON |
-| Jasmine (茉莉) | the Sky Poison Pearl's spirit; Yun Che's secret (Ch.9–13 onward) | unchanged; Yun Che's alone | CANON |
+| Jasmine (茉莉) | the Sky Poison Pearl's spirit; Yun Che's secret (Ch.9–13 onward) | unchanged; Yun Che's alone; **own file since W-146: `JASMINE.md`** | CANON |
 | Xiao Zheng | the figure whose legacy ties the Xiao Sect to the Floating Cloud branch (Ch.14) | unchanged; the visit's cause | CANON; *to read* |
 | Xiao Bieli | the clan's founder, an Elder's bastard of poor talent sent to Floating Cloud City a hundred and sixty years ago; Xiao Zheng's son (Ch.14) | named in the Sect's letter (Chapter 06) | CANON |
+| Xiao Shan, Xiao He | not in canon's text (Ch.33–35 searched, W-147) | two clan guards the Clan Master sets on the Fifth Elder's gate on night 4; both answer the Clan Gathering Order, so the gate is unguarded when Che comes (Chapter 10) | WORKING (OPEN-18) |
 | Xiao Juetian | the Xiao Sect's Master; Kuangyun's father (Ch.15, 200) | named in the letter (Chapter 06); forbade flying beasts on his son's journey (Moshan, Chapter 11); off the page | CANON |
 | Feng Qianhui | later warns about Qingyue's vital Yin and the Frozen End Divine Arts (Ch.382) | the warning is why the one-time exchange waits (O022) | CANON |
 | Yue Wugou, Yue Wuya | the Artifact's blood and Moon God bloodline (Ch.1930) | unchanged; nobody in arc 1 knows | CANON |

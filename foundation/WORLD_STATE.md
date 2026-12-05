@@ -71,7 +71,9 @@
 | Shen Bloodline Steward faction | off-stage, far | believes Yuan dead; the public naming of "Jiang Yancheng's son" (B-43) is a slow trace, held (STORY_AUDIT §6 Q4) | O015, S-03 |
 | The Ancestral Will | off-stage, beyond the story's reach | its work (Layer B) is done; it is not watching | O021 |
 
-### Rows as of Chapter 05 (breakfast on the first morning)
+### Rows as of Chapter 05 (breakfast on the first morning) — historical
+
+Kept as the record of where everyone stood on the first morning. It is not current: the current rows are the table above (end of Chapter 21).
 
 | Entity | Location | State | Source |
 |---|---|---|---|
@@ -111,11 +113,13 @@ Read by `tools/world_tick.py`. IDs are E## (W-## belongs to witnesses). Kind: **
 
 ## Off-screen pressure (prose notes)
 
-These are suggestions for later chapters, not requirements. A thread may wait on purpose; mark it HOLD so it is not forgotten. Seed list (to grow as the story runs):
+These are suggestions for later chapters, not requirements. A thread may wait on purpose; mark it HOLD so it is not forgotten. Seed list (to grow as the story runs; brought to the end of Chapter 21, W-147):
 
-- The Xiao Clan branch's standing before the Xiao Sect.
-- The Jiang–Xia promise: held (D14); Yulong's plan to break it died at the gate (Chapter 07).
-- Frozen Cloud's schedule and the Villa rivalry (C014).
-- The poison investigation (S-08).
+- The Xiao Clan branch's standing before the Xiao Sect: the Clan Master's gate shut since the ceremony's news; Elders at Xiao Lie's gate with gifts (Chapter 20).
+- The Jiang–Xia promise: held (D14); Yulong's plan to break it died at the gate (Chapter 07); Yulong still in bed (Chapter 20).
+- Frozen Cloud's schedule and the Villa rivalry (C014): the Palace Master asks who opened Qingyue's veins (Chapter 21, B-35); the Villa Mistress knows (B-40).
+- The poison investigation (S-08): paid by Che himself on night 4, for the poisoned porridge Yulong boasted of (Chapter 10, O069).
+- The Xiao Sect: two guards lost on the Cyan Forest road (B-38); Kuangyun and Moshan silent since day 5 (P-014, P-015: pay by Chapter 24).
+- The New Moon Profound Palace and Sikong Han: Che and Yuanba at the Elder's Hall (Chapter 21); Che's entry is Chapter 22.
 
 Each is answered by an off-screen beat, a line, or a deliberate HOLD recorded in `ADAPTATION_LOG.md`.

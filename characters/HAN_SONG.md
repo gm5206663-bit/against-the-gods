@@ -41,6 +41,8 @@ Not in the novel. Built to canon's scale for an old sect elder: late Earth Profo
 - **Chapter 17:** at the summit's edge: "I never saw the Terrace move for anyone."
 - **Chapter 19 (told by the Master):** at the elders' meeting after the tribulation he reminds them that in the autumn Yuan refused the Terrace's swords to Elder Zhuang's face, "and that ended the question".
 
+- **Chapters 20–21:** not on the page (checked W-147).
+
 ## 7 · Forward
 
 - What the elders who trained beside Yancheng knew of his last road (O006) can come through him.

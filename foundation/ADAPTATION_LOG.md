@@ -144,6 +144,13 @@ Every row is **designed, not yet dramatised**: "Last paid: foundation" means the
 - **Adaptation material:** manhua ch.30–35 viewed (Sara/study/manhua/VIEWED_CH30-35.md); refused: Yin Long grey-haired; Che calling for wine in the inn. Donghua: ~~unavailable~~ **paid 2026-12-04 UTC (W-120): ep.5 viewed as its official English subtitle track** (`Sara/study/donghua/EP05-06_CH30-51.md`); nothing in the prose changed; refused: "Dalarnite", "Mystic".
 - **HOLD E06, Xiao Sect (Kuangyun):** waits at the inn for two dead guards; what Moshan reports (B-38, arc 2).
 
+## Holds and payments — Chapter 11 (draft, 2026-12-03; section added W-147 from the chapter's own footer, which was the only record)
+
+- **Paid:** Chu Yueli's examination of all fifty-four (Ch.37); the name, the Heavenly God's Spiritual Veins (TERMS Held released); Xiao Ying's grave and the tablet; Kuangyun's plan for Che's road ends at the western gate on Moshan's word (O069, O071); Ling Wugou's arrival (O056, O065); Chu Yueli's alibi aloud from the roof (B-34); Yuan's debt for night 4, repaid with six of her entrances (O072, B-37).
+- **New:** O070, O071, O072. Butterflies shown: B-13, B-14, B-15, B-26, B-27, B-29, B-30 and B-34 to B-37 (the chapter footer).
+- **Changed:** canon's "spirit doctor" and "widow" lines belong to Che's marriage (D04) and are not spoken; canon's three items are not on the page (B-36); no gorge, so the farewell and the tablet happen at Xiao Ying's grave and Lingxi is kept home (B-30, D16); Chengzhi rides with the Sect and Yulong stays on his bed (B-29).
+- **Held (alive at the end):** Frozen Cloud's debt to Yuan; Chu Yueli's report to Milady (paid by letter, Chapter 16; the Palace Master's question, Chapter 21); Yuan's own fifty-four unknown to Frozen Cloud; Yuanba's veins and New Moon City (paid, Chapter 21); Sikong Han and the tablet (Chapter 22); the token on the stone table; the Clan Master's hatred of the Fifth Elder's house; Kuangyun's grudge and Lingxi "in a year" (P-014).
+
 ## Holds and payments — Chapter 10 (draft, 2026-12-03)
 
 - **Paid:** D16's re-placement (the visit, the history and the vow in the Fifth Elder's courtyard, B-30); D15's re-cause of Ch.33–34 (O069: Yulong as Kuangyun's attendant, the porridge boast, the plot on Che's road; the first stab breaks nothing left); D09 (True 5 at first light, O055); D08 (all 54 and the purification, O068).
