@@ -1,6 +1,6 @@
 # FACT_AUDIT — every topic in the story checked against the novel
 
-**Owns: the record of the research pass over Chapters 01–21 by topic (names, creatures, units, techniques, places, titles, pills and cores, people's realms), each with the canon anchor checked, the verdict and the fix.** The term ledger itself stays in `TERMS.md`; the material ledger stays in `RESOURCES.md`.
+**Owns: the record of the research pass over Chapters 01–22 by topic (names, creatures, units, techniques, places, titles, pills and cores, people's realms), each with the canon anchor checked, the verdict and the fix.** The term ledger itself stays in `TERMS.md`; the material ledger stays in `RESOURCES.md`.
 
 > Made 2026-12-04 (W-142), when the author wrote: "Sara i found your mistakes,i think you should research on every topic or things". The author did not list the mistakes, so this pass went looking for them. Method: every canon-sourced row of `TERMS.md` was matched by script against the English text of the chapter it cites, and every miss was read; where the English and the Chinese differ, the Chinese was fetched and read. Then the chapters were checked topic by topic against the canon text on disk. Labels: CANON = the novel says it; WORKING = this story's decision, with its reason.
 
@@ -61,6 +61,13 @@ The author: "How many times i need don't put your morden thing's here,use canon 
 | 21 | "first layer", "second layer" of the Heaven's Might Sword Art (Chapters 14–21) | the English novel never says "layer" for an art; it says **stage** (Star God's Broken Shadow, the Great Way of the Buddha, the Frozen Cloud Arts) | "first stage", "second stage" in every chapter and record |
 | 22 | "the pellet store kept high-grade Bone Quenching Pellets for the first three alone" (Chapter 21) | no such rule in canon | the clause removed |
 | 23 | "the spar outcome", asked of the author | every match written so far ends on the page; my question did not even say which match | withdrawn: the question had no content |
+| 24 | Chapter 20's section title "The Second Layer" (row 21 missed it, W-148) | row 21 changed every "layer" for the art's stage in the prose and records, but not a section heading | as row 21: **stage** | "## The Second Stage" (W-148) |
+| 25 | the Chapter 22 footer's discovery "S-14 Sikong Han" (W-148, in the draft) | S-14 in `KNOWLEDGE.md` is a different secret (Yuan opening another's sealed entrances); what Sikong Han learns is S-13 (the Villa Master's personal disciple), its link to Xiao Lie | `KNOWLEDGE.md` ledger | "S-13 Sikong Han" in the footer, the coverage file, facts.json O088 and every record (W-148) |
+| 26 | `characters/SIKONG_HAN.md`: "Gives Che a room beside Yuanba's and Class One (Ch.61–62)"; "His distant relative in the Profound Department (Ch.61)" | Class One and the key are Ch.61; the room beside Yuanba's and Lan Xueruo as his distant relative are Ch.63 | Ch.61, Ch.63 (English, read W-148) | each fact given its own chapter (W-148) |
+| 27 | `TALENT.md` §9.3: Ling Jie "beaten in two exchanges at Spirit 3" on day 149 | both were at the first level of the Spirit Profound Realm that morning | Chapter 20 Part 1 ("Ling Jie had settled his first level for seventy days, and Yuan for six") | "both at the first level" (W-148) |
+| 28 | Ling Jie's curve "Spirit 2 about day 200" in `VILLA_THREAD_PLAN.md` §5 and `BUTTERFLY_EFFECTS.md` B-48 | the approved curve (STORY_AUDIT §5, W-138) is Spirit 2 about day 250; Chapter 22 keeps him at Spirit 1 on day 219 | STORY_AUDIT §5 | "about day 250" in both (W-148) |
+| 29 | the Chapter 22 footer (and STATUS, RESOURCES): "twenty-three Bone Quenching Pellets … and three high-grade ones" held (W-148, in the draft) | the three high-grade pellets for the leader's core were taken on days 180–181 and are in his body (Chapter 21 Part 2: "The three high-grade Bone Quenching Pellets were in his body now"; its footer: "taken on day 180–181") | Chapter 21 | "the three high-grade ones … taken on days 180–181" in the footer, STATUS and RESOURCES (W-148) |
+| 30 | "kept for the first three" still in the Chapter 21 footer's Received line and in RESOURCES §2.2 (row 22 missed them, W-148) | row 22 removed the rule from the prose only | as row 22 | "taken on days 180–181" in the footer; RESOURCES's clause removed with a note (W-148) |
 
 ## 2 · Checked and right (no change)
 
@@ -76,6 +83,11 @@ The author: "How many times i need don't put your morden thing's here,use canon 
 | Pill names | Profound Recovering, Heaven Returning, Bone Quenching, Profound Quenching, Star Concealing, Fire Spirit | Ch.58, 116, 135, 141 |
 | Spatial ring | silver, about a cubic metre | Ch.107 (`RESOURCES.md` §1) |
 | "Senior Brother Ling" | the Villa's address for Ling Yun | canon's form "Senior Brother" + surname (Ch.60, Senior Brother Zhan); Yun Che's "Brother Ling" (Ch.162) |
+| The badge (Chapter 22) | a silver badge slapped on Che's shoulder | 一片銀色的臂章…拍在了云澈的肩膀上 (Ch.61; an armband-badge, hence the shoulder), read W-148 |
+| The disciples (Chapter 22) | more than three thousand; taken at fifteen to eighteen; gone at about twenty | 三千多人; 15歲到18歲; 二十歲 (Ch.62), read W-148 |
+| The seven powers (Chapter 22) | Profound Heart Sect, Cloudy Sun Sect, Iron Spear Clan, Seven Deadly Sword Pavilion, Stormy Profound Palace; the Xiao Sect's and Burning Heaven Clan's New Moon City branches | 玄心宗, 云陽宗, 鐵槍門, 七殺劍閣, 風云玄府; 蕭宗和焚天門…分宗 (Ch.62), read W-148 |
+| Li Weihao, Xu Aoran (Chapter 22) | seventeen at the third level; eighteen at the fifth, in white | 李圩昊 十七歲 入玄境三級; 許傲然 十八歲 入玄境五級 (Ch.62), read W-148 |
+| Nascent at sixteen (Chapter 22) | fewer than ten in the whole Palace | 不超過十個人 (Ch.61), read W-148 |
 
 ## 3 · Kept as this story's own, with the reason (WORKING)
 

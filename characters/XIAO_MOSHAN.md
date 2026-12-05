@@ -19,7 +19,7 @@
 | He keeps his word to the letter ("Not through him") and lets "go round him" stand | his own exactness, used by a fool | WORKING (O066) |
 | He refuses the chase of the expelled boy at the city gate, then objects a second time at the inn and goes silent | O071; canon Ch.39's single objection made the second | WORKING (O071, O075) |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** the Sect's name kept clean; Kuangyun brought home without a quarrel with the Villa or Frozen Cloud.
 - **Fears:** nothing he shows. What he thinks of Xiao Ba's and Xiao Jiu's deaths is unwritten; he spoke to no one in New Moon City (Chapter 21).
@@ -52,6 +52,7 @@
 - **Chapter 11 (day 5):** refuses the chase at the gate: the Sect Master forbade flying beasts so that Kuangyun would learn the road.
 - **Chapter 12 (day 10, Cyan Forest Town):** the Silver Dragons; objects again: the Sect's power is not for oppressing people outside the Sect; then silent while Xiao Ba, and later Xiao Jiu, go out.
 - **Chapter 21:** told of: he came through New Moon City half a year before Che without the two guards and spoke to no one.
+- **Chapter 22:** not on the page; Sikong Han says the Palace paid attention to Kuangyun's party half a year ago and a little news came out with it (B-38, B-49).
 
 ## 8 · Forward
 

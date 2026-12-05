@@ -130,7 +130,7 @@ Useless to him? Pu He's heart jumped again.
 
 Pu He smiled bitterly. "Honoured customer, though this Pu wants this Emperor Profound dragon core with all his heart, I will not hide the truth from you. Its value cannot even be counted. If this Pu pledged the whole of this branch of the Black Moon Merchant Guild to you, it would still not reach a fifth of what this dragon core is worth."
 
-## The Second Layer
+## The Second Stage
 
 The second stage of the Heaven's Might Sword Art still would not go through.
 

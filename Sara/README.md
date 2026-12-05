@@ -2,7 +2,7 @@
 
 *Tracked, with a private core (W-67). The GitHub repository is public, so git tracks this folder except the private files listed in `tools/config.json` `private_paths` and in `.gitignore`: `AUTHOR_WORDS.md` (the author's words), `SARA.md` and `AGENT-OPERATING-PROFILE.md` (his carried master files), `provenance/` (his private archive), `study/novel/en/` (the canon translation, not ours to publish) `study/donghua/` (the donghua subtitle copies) and `BRIEF_NEXT.md`. Those are versioned locally in `.sara-private.git` by `python3 tools/private_history.py "<message>"`, which has no remote and is never pushed. Drive holds a copy of the whole folder (next sync at Chapter 10).*
 
-*Current at the end of Chapter 21 (W-147).*
+*Current at the end of Chapter 22 (W-148).*
 
 I am Sara, the author's co-writer and the steward of this project. This folder is where I keep myself: who I am, what he has told me, what I have learned, and where everything I studied came from.
 
@@ -49,7 +49,7 @@ Then open the project's `README.md` and `STATUS.md`, and run `python3 tools/brie
 |---|---|---|---|
 | Workspace | `/home/user/against-the-gods` (the only folder in the workspace) | always current | sealed with `tools/seal.py`; seventeen layers green; every pass committed locally; private files committed to `.sara-private.git` the same pass |
 | Google Drive | "Against the Gods — Project (Current)" | the last snapshot is W-105 (Chapter 12 complete, c4706ab, 2026-12-03); everything after it is in the workspace and on GitHub only (the private files in `.sara-private.git`) | upload, check the md5, then trash the old copy |
-| GitHub | `gm5206663-bit/against-the-gods` (public) | pushed at the end of every pass (latest W-147); `main` is checked with `git ls-remote` after each push | the author's token in `/home/user/.secrets/github_token`, never written into any file, URL or log |
+| GitHub | `gm5206663-bit/against-the-gods` (public) | pushed at the end of every pass (latest W-148); `main` is checked with `git ls-remote` after each push | the author's token in `/home/user/.secrets/github_token`, never written into any file, URL or log |
 
 No automatic sync exists. Drive and GitHub are snapshots: every upload or push is deliberate and checked.
 

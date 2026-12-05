@@ -38,12 +38,13 @@ Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to ju
 - **Chapter 09:** sends Xiao Ba round Yuan; Chu Yueli freezes Xiao Ba; Moshan names her ("Put ten of me against her"); Kuangyun swallows his words and grovels; Chu Yueli's gift argument ends his claim; Moshan withdraws the Sect's weight ("Least of all in front of Frozen Cloud"); he breaks a chair.
 - **Chapter 10:** takes Yulong as his one-handed attendant; in the Guest Hall the two plan against Che's road and against Lingxi "in a year", and Yulong boasts of the porridge (O069); that night Che, hidden by the Star Concealing Pill, cripples Yulong (tongue and tendons), and the clan's suspicion turns on the Fifth Elder's house (B-34).
 
-## 3c · Chapters 11–21 (brought up W-146)
+## 3c · Chapters 11–22 (brought up W-146, W-148)
 
 - **Chapter 11 (day 5):** takes Xiao Chengzhi away with him on a fifth horse; asks Xiao Ba whether "the trash" has been found; Moshan refuses the chase with a Frozen Cloud fairy and a Villa elder watching from the gate; he looks once at Qingyue and not again; rides west.
 - **Chapter 12 (day 10, Cyan Forest Town):** the Silver Dragons and Yin Long; "Get rid of them, all of them"; Xiao Ba breaks Yin Long's arms; Che at the inn door; Kuangyun sends Xiao Ba after him openly, and Moshan objects a second time (the Sect Master's word on the Sect's power) and then says nothing more. Xiao Ba does not come back; Xiao Jiu is sent and does not come back (Jasmine, B-38).
 - **Chapter 13:** Che knows that by now Kuangyun knows Xiao Ba is dead, and Cyan Forest Town is closed to him.
 - **Chapter 21:** told of by Yuanba: he came through New Moon City half a year ago on his way home, before Yuanba got there; the Xiao Sect's branch gave him a banquet; he was in a terrible temper because he had lost two of his guards on the road and nobody knew how; Moshan spoke to no one.
+- **Chapter 22:** told of by Sikong Han: the Palace paid attention to his party half a year ago and a little of the news came out with it: the Fifth Elder's grandson driven out, and the old man left untouched because Heavenly Sword Villa came for his other grandson the next day (B-38, B-49). His Sect's New Moon City branch is one of the two powers above the Palace (Yuanba on the walk).
 - **Xiao Ba, Xiao Jiu:** dead outside Cyan Forest Town (Chapter 12); Che remembers "exactly how" (Chapter 21).
 
 ## 4 · Forward

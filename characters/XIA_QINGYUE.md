@@ -49,7 +49,7 @@ Yuan loved her through all their years; that is his side (O008). Her side is jus
 - **Fears:** being made someone's possession: by a sect, by Kuangyun's kind of man, by fate. Losing her freedom to a rule.
 - **Hidden:** her True 10. She lets the city believe Elementary 10.
 
-## 4b · Wants and fears (end of Chapter 21; brought up W-146)
+## 4b · Wants and fears (end of Chapter 22; brought up W-146, W-148)
 
 - **Wants:** Yuan beside her, level for level ("Don't fall behind me", every letter); the Palace Master's decision; to answer the Villa Mistress herself one day.
 - **Fears:** the Palace Master's question about who opened her veins, and what the Palace will do with the answer (B-35); sleeping alone ("I do not like it", Chapter 16).
@@ -72,9 +72,9 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 | Knows | Yuan loves her; she chose him; her true realm; her sect's rule; Xiao Che collapsed | Yuan opened her 54; the Xiao Clan crisis; Xiao Lie and Lingxi are confined; she leaves as his wife |
 | Does not know | the poisoner; Yun Che's return; she is the Artifact; the Chain | the same; Yun Che's attack on Yulong |
 
-| | End of Chapter 21 (about day 195) |
+| | End of Chapter 22 (day 219; she is not on the page) |
 |---|---|
-| Knows | his letters: the Villa, the ceremony, the tribulation and the Spirit Profound Realm, the Villa Mistress's "witch"; the fire core is his; the Palace Master has asked who opened her veins and whose disciple he is, and she told her (B-35) |
+| Knows | his letters: the Villa, the ceremony, the tribulation and the Spirit Profound Realm, the Villa Mistress's "witch"; the fire core is his; the Palace Master has asked who opened her veins and whose disciple he is, and she told her (B-35); Yuan's reply to her third letter is on its way north (sent day 206), not yet read |
 | Does not know | where Che is; the third level he reached eleven days before her letter came; the Palace Master's decision |
 
 ## 7 · Bonds
@@ -99,7 +99,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Day 4 (Chapter 08):** the assembly; that night the last eighteen open, all 54 before the dawn of day 5. Heavenly God's Spiritual Veins (the name is held off the page until Chu Yueli says it in Chapter 11, as in canon Ch.37; foundation/TERMS.md Held, W-99). At the assembly she asks Chu Yueli to protect Lingxi (Ch.32). Ch.31's marriage confrontation is not replayed as canon (W-84).
 - **Day 5 (Ch.37–38; O055, O025):** Chu Yueli sees the 54; Qingyue protects Yuan's identity as the practitioner: she does not name him, does not name Yun Che, and does not invent an unknown senior (archive 34 §9); leaves with Chu as Yuan's wife, all 54 open, Spirit 1 soon after. They agree on letters and family channels.
 
-## 8b · Arc 2: Chapters 11–21 (brought up W-146)
+## 8b · Arc 2: Chapters 11–22 (brought up W-146, W-148)
 
 - **Chapter 11 (day 5):** Chu Yueli examines all fifty-four and names the Heavenly God's Spiritual Veins (O070); she keeps Yuan's name out of it; at the western gate her father holds the reins of two horses she does not need, and Yuanba lifts her off her feet; Chu Yueli takes her hand and they fly north-west, her first flight, fifty paces from Yuan and Ling Wugou, until the Villa's road turns west at the fork.
 - **Chapter 12 (day 6):** her name reaches the Villa Master ("Chu Yueli, Master"); he is silent.
@@ -109,6 +109,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Chapter 17:** Yuan's letter: "Qing Lian… Keep it that way until I come for you."
 - **Chapter 20 (second letter):** the second level; the core under her pillow; her master says she reads his letter too often.
 - **Chapter 21 (third letter, about day 183):** the Palace Master's question; the third level; on the back: "Tell the Villa Mistress that the witch is at the third level."
+- **Chapter 22 (not on the page):** Yuan writes back on the caravan night (about day 205) and the letter goes north on day 206: "Let her ask. The next time she asks, you will be able to tell her more"; the Villa Mistress will be told the witch's line "in front of the elders, so that I can see her face". On day 219 he reckons thirty-six days since she wrote the third level, and reaches the fourth.
 
 ## 9 · Forward
 

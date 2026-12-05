@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-04 — hundred-and-twenty-fourth pass: Chapter 22 and every record with it
+
+- **The author (W-148):** "Continue." Chapter 22, "Class One" (canon Ch.61–62 and the Villa to day 219), written in two parts after reading the novel in English and Chinese, the manhua and the donghua; then every record and every person's file brought to the end of Chapter 22 in the same pass.
+- **My mistakes:** an ID from memory (S-14 for S-13); three pellets "held" that Chapter 21 had already used; "Spirit 3" in a letter; staging I had not used written down as used; and three W-147 fixes that stopped at the chapter and stood on in a heading, a footer and a ledger (`HISTORY.md` 124th pass; FACT_AUDIT rows 24–30; L87).
+
 ### 2026-12-04 — hundred-and-twenty-third pass: every other record
 
 - **The author (W-147):** "Update all files every single one accordingly." Every record outside the character files read against the end of Chapter 21; about forty brought up, the finished plans and old papers marked historical with a pointer, and a check (RECORDS) that fails a record which does neither.

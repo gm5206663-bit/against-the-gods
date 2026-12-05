@@ -20,7 +20,7 @@
 | She must stand beside the Master and take the boy's tea at the ceremony | the rules of the Master's line (Chapter 14, O078) | WORKING |
 | "Frozen Cloud witch" — canon's word in her mouth — said of Qingyue twice, once to his face | Ch.235's word; B-40 | WORKING (O083, O085) |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** Frozen Cloud kept away from her husband and her house; her sons first in the Villa's eyes.
 - **Fears:** the name Chu in her house again; that the boy's wife, and through her Frozen Cloud, comes up this mountain ("I'll bring her up this one myself", Chapter 19).
@@ -55,6 +55,7 @@
 - **Chapter 19 (day 148):** the pavilion; "Sharp tongue. Sharp sword… a Frozen Cloud witch"; Yuan's answer with Qingyue's name; the trace of pressure.
 - **Chapter 20:** her word goes north in his letter.
 - **Chapter 21:** Qingyue's answer comes back on the back of her letter; not yet given.
+- **Chapter 22:** not on the page; Yuan writes to Qingyue that he has not told her yet, and will "in front of the elders, so that I can see her face" (B-40).
 
 ## 8 · Forward
 

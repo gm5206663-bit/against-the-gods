@@ -20,7 +20,7 @@
 | Earth 1 at nineteen, stepped through "this spring" (Chapter 16) | re-based for the AU timeline; canon gives no realm between seventeen and twenty | WORKING (W-138) |
 | He tells Yuan the inner court's rule and judges Ling Jie's match | the elder brother's place (canon Ch.162) | WORKING (O085, O086) |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** the Villa's name kept high at the coming tournament; his brother kept out of trouble; to see what his father's disciple will become.
 - **Fears (unspoken):** a disciple his father chose personally standing beside him in the Villa's eyes; he answers it with courtesy, not envy. Live wire, never forced.
@@ -59,6 +59,7 @@
 - **Chapter 19 (day 148):** at the square with Gu Yunting; states the inner court's rule: the first three's place goes to the winner.
 - **Chapter 20 (day 149):** judges Ling Jie's match; that afternoon, three strokes at his full strength in his courtyard; the first throws Yuan across the yard.
 - **Chapter 21:** his word on the closed inner ground through Ling Jie ("Big Brother says the elders will send someone at the end of the month").
+- **Chapter 22:** not on the page; named by his father on day 219 as the one on an arena who would see half a breath of empty veins: "Ling Yun would know it."
 
 ## 8 · Forward
 

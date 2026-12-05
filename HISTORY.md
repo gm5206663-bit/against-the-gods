@@ -4,6 +4,25 @@
 
 ---
 
+## 124th pass · W-148 · 2026-12-04 · Chapter 22, "Class One", with every record brought to it
+
+The author (W-148): "Continue". Chapter 22 is canon Ch.61–62 (the Che thread stops at the end of Ch.62; Ch.63 opens Chapter 23) and the Villa from day 205 to day 219, with every record brought to the end of Chapter 22 in the same pass (W-147).
+
+**Read first:** novel Ch.61–63 in English and Ch.61–62 in Chinese (`Sara/study/novel/zh/RAW_CH61-62_CHECK.md`); manhua ch.52–53 page by page (`Sara/study/manhua/VIEWED_CH52-53.md`); donghua ep.8 cues 143–300 (`Sara/study/donghua/EP08_CH57-59.md`). The novel governs: the donghua stages Lan Xueruo at sword practice, and the page does not use it.
+
+**The chapter (two files, `chapters/Chapter_22_Part_1.md` and `_Part_2.md`):** Sikong Han asks why Yun; this world's story reached him through Kuangyun's passage, and when Che names his brother as the Villa Master's personal disciple, Sikong Han believes Yuanba at last (B-49, S-13, O088); the son saved seven years ago; sixteen entrances shown and thirty-eight forced shut; Class One without a test, the silver badge and the key; the banquet tonight and Yuanba's extra seat; the walk, the seven powers, Li Weihao and Xu Aoran, Murong Ye and Lan Xueruo ("There is one at home"). The Villa: Yuan's reply to Qingyue's third letter; the third burned wolf tears an outer disciple of Zhuang Kui's line; Zhuang Kui asks for the southern valleys to be closed to him, Gu Yunting takes the fault, the Master gives the wolf to Yuan; Space affinity narrowed up one gully for the first time; the wolf turned with the first stage and pinned by a Sheath Sword; Ling Jie's first Spirit Profound kill; "The Master's disciple keeps his word"; five Bone Quenching Pellets "from the one who burned the wolf"; a hundred strokes on open ground and Spirit 4 on day 219 (B-50). Canon Ch.63 (Lan Xueruo's pills, Murong Ye's warning, their realms and families) is Chapter 23's.
+
+**Mistakes found and fixed (mine):**
+- In the draft: the discovery ID S-14 for what is S-13 (FACT_AUDIT row 25); three high-grade Bone Quenching Pellets "held" that Chapter 21 had him take on days 180–181 (row 29; footer, STATUS, RESOURCES); "Spirit 3" in Yuan's letter (letters spell the level out: "I reached the third level…"); two figures removed (one of them a simile), and "his sword, his breakfast and the pride of his first kill" made plain; staging from the donghua and manhua written into records as "used" when the page shows none of it (LAN_XUERUO, MINOR_CAST, ADAPTATION_LOG and the two study notes corrected).
+- W-147 fixes that had stopped at the chapter: Chapter 20's section heading "The Second Layer" is now "The Second Stage" (row 24); "kept for the first three" was still in the Chapter 21 footer and in RESOURCES (row 30); TALENT §9.3 had Ling Jie "at Spirit 3" on day 149, when both were at the first level (row 27); SIKONG_HAN gave Ch.63 facts to Ch.61 (row 26); VILLA_THREAD_PLAN §5 and B-48 had Ling Jie at Spirit 2 about day 200, against the approved curve of about day 250 (row 28); POWER_MAP put Che "a whole realm and more" below Yuan, when it is two whole realms.
+- The manhua ch.52 note's gap line replaced with the earlier record; STATUS's "37 files" corrected to 36.
+
+**Brought to the end of Chapter 22:** STATUS, STORY, README, OPEN, RULES, LESSONS (L87), PROBLEMS (P-021), CANON; canon/facts.json (O088), SCENE_COVERAGE_022, RESEARCH; foundation: TERMS (twenty rows, and the four "layer" forms as Variants, so term_check fails them on any page or heading), BUTTERFLY_EFFECTS (B-49, B-50), TALENT, NATURAL_TALENTS, CHARACTER_STATS, POWER_MAP, CAST, FACT_AUDIT (rows 24–30 and five checked rows), RESOURCES, OC, ARC_02 (a Ch.63–64 row), VILLA_THREAD_PLAN, STORY_AUDIT (§5 row 206–219), SWORD_PATH, TRIBULATIONS, ROMANCE, MARRIAGE, FAMILY_HISTORY, FATE, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, ADAPTATION_LOG, TIMELINE, WORLD_STATE, FOUNDATION; every character file (two new: LAN_XUERUO, MURONG_YE; Li Weihao and Xu Aoran in MINOR_CAST), each quote checked against the chapter; Sara's README and UNDERSTANDING.
+
+**Rule added (RULES §5, L87):** before naming a ledger ID, read its row; a fix is paid when the wrong form is gone from every chapter, heading and record, and where a gate can hold it, a gate does.
+
+**Open:** Chapters 03–22 and Ch01–02 re-acceptance wait on the author's reading; O070–O088 and B-35–B-50 stand under OPEN-18 until vetoed. Chapter 23 (canon Ch.63–64) is next; the Villa's third night in the chamber is due about day 224.
+
 ## 123rd pass · W-147 · 2026-12-04 · every other record brought to Chapter 21, or marked historical
 
 The author (W-147): "Continue / Update all files every single one accordingly". After W-146 brought every person's file to Chapter 21, the rest of the project was read file by file for anything that still described an earlier chapter.

@@ -32,6 +32,10 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Beast Core | Profound Core | one name (WRITING §8 rule 4): canon's word is 玄丹 both in Jasmine's condition (Ch.43, 三顆不低于霸玄境玄獸的玄丹) and for the Flame Dragon's (Ch.49); the English translation's "Profound Beast Cores" and "beast core" are its own variants. Checked in the Chinese W-142; the chapters had used both |
 | beast core | Profound Core | as above |
 | Sword Qi | sword aura | canon's English word for 劍氣 is "sword aura" (with "sword force", Ch.162); "Sword Qi" is never printed in the novel. The OC's inborn sword energy had carried it since Chapter 03; changed everywhere W-144 (the author: "use canon") |
+| first layer | first stage | an art's step is a **stage** in the English novel (Star God's Broken Shadow, the Frozen Cloud Arts); W-144 and FACT_AUDIT row 21; Chapter 20's heading "The Second Layer" survived that fix until W-148 (row 24) |
+| second layer | second stage | as above |
+| First Layer | First Stage | as above (a heading) |
+| Second Layer | Second Stage | as above (a heading) |
 | Fire Spirit Pellet | Fire Spirit Pill | one name: the same pill (火靈丹) in Ch.51 and Ch.58; the translation varies, Chapter 16 had followed Ch.51 and Chapter 20 Ch.58 (W-142) |
 | profound art | Profound Art | casing: one written form for each term (WRITING §8 rule 4, W-112); the chapters had mixed "Profound Energy" with "profound energy" (92 to 22), "Profound Strength" with "profound strength" (12 to 11) and others |
 | profound skill | Profound Skill | casing: one written form for each term (WRITING §8 rule 4, W-112); the chapters had mixed "Profound Energy" with "profound energy" (92 to 22), "Profound Strength" with "profound strength" (12 to 11) and others |
@@ -405,3 +409,23 @@ The author, W-99: "you never use term Heavenly God's Spiritual Veins and now i k
 | Profound Palace | sect/clan | canon Ch.59 (singular of Profound Palaces) | Chapter 21 | …me. He is the Great Elder of the Profound Department, at the New Moon Profound Palace that the Blue Wind Imperial Family set up in this city. He is modest … |
 | Tyrannical Emperor | ability | canon Ch.60 (霸皇; the first words of Tyrannical Emperor's Divine Veins, said alone when Yun Che repeats it) | Chapter 21 | …a moment. Then she said in a low voice, "This person actually has the Tyrannical Emperor's Divine Veins!"  "Tyrannical Emperor's… Divine Veins?" Yun Che's ste… |
 | Divine Veins | ability | canon Ch.60 (神脈; the last words of Tyrannical Emperor's Divine Veins, as Yun Che repeats it) | Chapter 21 | …id in a low voice, "This person actually has the Tyrannical Emperor's Divine Veins!"  "Tyrannical Emperor's… Divine Veins?" Yun Che's step faltered, and… |
+| Iron Spear Clan | sect/clan | canon Ch.62 (鐵槍門; one of the five old powers of New Moon City) | Chapter 22 | …the Profound Heart Sect, the Cloudy Sun Sect, the Iron Spear Clan, the Seven Deadly Sword Pavilion and the Stormy Profound Palace… |
+| Seven Deadly Sword Pavilion | sect/clan | canon Ch.62 (七殺劍閣) | Chapter 22 | …the Iron Spear Clan, the Seven Deadly Sword Pavilion and the Stormy Profound Palace… |
+| Stormy Profound Palace | sect/clan | canon Ch.62 (風云玄府; the English prints "Stormy Profound Palace") | Chapter 22 | …the Seven Deadly Sword Pavilion and the Stormy Profound Palace." He stopped there… |
+| Profound Heart Sect | sect/clan | canon Ch.62 (玄心宗) | Chapter 22 | …"Seven altogether. There's the Profound Heart Sect, the Cloudy Sun Sect… |
+| Cloudy Sun Sect | sect/clan | canon Ch.62 (云陽宗) | Chapter 22 | …There's the Profound Heart Sect, the Cloudy Sun Sect, the Iron Spear Clan… |
+| Li Weihao | person | canon Ch.62 (李圩昊; seventeen, third level of the Nascent Profound Realm, his family's Profound Arts) | Chapter 22 | …That senior brother over there is Li Weihao. He's seventeen this year… |
+| Xu Aoran | person | canon Ch.62 (許傲然; in white, eighteen, fifth level of the Nascent Profound Realm) | Chapter 22 | …I think his name is Xu Aoran. He's only eighteen… |
+| Profound Arts | ability | canon Ch.62 (a family's inherited arts, Li Weihao's) | Chapter 22 | …I heard his family has its own Profound Arts that he inherited… |
+| Murong Ye | person | canon Ch.62 (慕容夜; one of the Palace's two great geniuses) | Chapter 22 | …these are the Senior Brother Murong Ye and Senior Sister Lan Xueruo I just told you about… |
+| Lan Xueruo | person | canon Ch.62 (藍雪若; the chapter's title; one of the Palace's two great geniuses) | Chapter 22 | …the Senior Brother Murong Ye and Senior Sister Lan Xueruo I just told you about… |
+| Senior Brother Murong | address/title | canon Ch.62 (慕容師兄) | Chapter 22 | …It's Senior Brother Murong and Senior Sister Xueruo… |
+| Senior Brother Murong Ye | address/title | canon Ch.62 (慕容夜師兄; Yuanba's introduction) | Chapter 22 | …these are the Senior Brother Murong Ye and Senior Sister Lan Xueruo… |
+| Senior Sister | address/title | canon (the counterpart of Senior Brother between disciples of one sect; Ch.62 師姐) | Chapter 22 | …"Greetings, Senior Brother, Senior Sister. This junior brother is Yun Che…" |
+| Senior Sister Xueruo | address/title | canon Ch.62 (雪若師姐) | Chapter 22 | …It's Senior Brother Murong and Senior Sister Xueruo… |
+| Senior Sister Lan Xueruo | address/title | canon Ch.62 (藍雪若師姐; Yuanba's introduction) | Chapter 22 | …Senior Brother Murong Ye and Senior Sister Lan Xueruo I just told you about… |
+| Junior Brother Xia | address/title | canon Ch.62 (夏師弟; Lan Xueruo to Yuanba) | Chapter 22 | …"Junior Brother Xia. Are you going back to rest?"… |
+| Little Junior Brother Yun | address/title | canon Ch.62 (云小師弟; Lan Xueruo to Yun Che) | Chapter 22 | …"Little Junior Brother Yun is good-looking and talented…" |
+| Imperial Family | sect/clan | canon Ch.59, Ch.61–62 (皇室; short form of the Blue Wind Imperial Family) | Chapter 22 | …a Great Elder whom the Imperial Family had appointed to a Profound Palace… |
+| Elder Brother Xiao | address/title | canon Ch.61 (Sikong Han's name for Xiao Lie) | Chapter 22 | …"You say you are Elder Brother Xiao's grandson," he said… |
+| Main Hall | place | canon Ch.62 (中心大殿; the great hall at the centre of the New Moon Profound Palace; Ch.63's "Main Palace" is the banquet hall, held for Chapter 23) | Chapter 22 | …At its centre stood a magnificent Main Hall, and around it buildings stretched… |

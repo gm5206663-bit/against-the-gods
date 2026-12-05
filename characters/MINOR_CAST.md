@@ -37,5 +37,8 @@
 | The Guild's clerk | Pu He's clerk (Ch.59) | felt only the first level of the Nascent Profound Realm; told that such experts hide their aura (Chapter 21) | CANON |
 | Sikong Han (司空寒) | Great Elder of the Profound Department of the New Moon Profound Palace | **own file since W-146: `SIKONG_HAN.md`** | CANON |
 | Senior Brother Zhan | the disciple at the Palace gate (Ch.60) | lets Che in at the Seven Profound Tablet on the new Palace Chief's day (Chapter 21) | CANON |
+| Li Weihao (李圩昊) | a senior brother of Class One, seventeen, the third level of the Nascent Profound Realm, heir to a family Profound Art (Ch.62) | pointed out by Yuanba on the walk (Chapter 22) | CANON |
+| Xu Aoran (許傲然) | a senior brother of Class One in white, eighteen, the fifth level of the Nascent Profound Realm (Ch.62) | pointed out by Yuanba on the walk (Chapter 22) | CANON |
+| Lan Xueruo, Murong Ye | Class One's two great geniuses (Ch.62–63) | **own files since W-148: `LAN_XUERUO.md`, `MURONG_YE.md`** | CANON |
 | Yin Long | head of the Silver Dragon Mercenary Group at Cyan Forest Town, a little over forty, calls himself the "Silver Dragon"; picks a quarrel with Kuangyun's party over clothes and is beaten (Ch.39) | same, at the inn on day 10 (Chapter 12): second level of the True Profound Realm; splits Kuangyun's table with his machete for the clothes; Xiao Ba breaks his men and both his arms, and Che sees Xiao Ba from the doorway | CANON |
 | Fen Moli | First Elder of the Burning Heaven Clan; at the tenth level of the Sky Profound Realm for seven years; leads the five against the Flame Dragon (Ch.50, 52) | same; flees burned and means to find the man who gave them the intelligence (Chapter 16); canon's later Burning Heaven threads stay | CANON |

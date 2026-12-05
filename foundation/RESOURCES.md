@@ -39,7 +39,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | The hurry-the-bride gifts: rouge and powder, a bronze mirror, a comb, a bolt of red silk | the groom's house, carried by Yuan himself | the custom at dawn; it places him at the Xia gate | 01 | WORKING (custom) |
 | No money of his own is ever named | — | the Fifth Elder's house is poor; no one there has owned a spatial ring | 12 | WORKING |
 
-### 2.2 Heavenly Sword Villa (Chapters 12–21)
+### 2.2 Heavenly Sword Villa (Chapters 12–22)
 
 | Day | Thing | From | What it did / where it went | Chapter |
 |---|---|---|---|---|
@@ -66,9 +66,12 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | 148 | Zhuang Yifan's place among the inner court's first three: **no more pellets** (canon's issues go by tier, Ch.135, 141, and he already draws the Master's own disciple's; W-144 removed the fifteen/five/five/three I had invented); one day and one night each month in the cultivation chamber under the main peak | the inner court's rule; the Master | chamber nights on day 164 and day 194 (Spirit 3) | 19 → 21 |
 | 148 | The route of the second stage of the Heaven's Might Sword Art | the Master | through on day 165 | 19 → 20 |
 | 179 | Gu Yunting's leave for the closed southern ground and a Sound Transmission Talisman | Gu Yunting | returned unbroken | 21 |
-| 179 | Nine cores of the Ironback Blue Wolf pack (eight and the leader's): six at Spirit 1–2 for three Bone Quenching Pellets each, two at Spirit 3 for five each (twenty-eight); the leader's Spirit 4 core for three high-grade Bone Quenching Pellets, kept for the first three alone | the pellet store's table | taken on days 180–181; healed in four days | 21 |
+| 179 | Nine cores of the Ironback Blue Wolf pack (eight and the leader's): six at Spirit 1–2 for three Bone Quenching Pellets each, two at Spirit 3 for five each (twenty-eight); the leader's Spirit 4 core for three high-grade Bone Quenching Pellets ("kept for the first three alone" removed W-148: FACT_AUDIT row 22 had taken that rule out of the chapter, not out of this row) | the pellet store's table | taken on days 180–181; healed in four days | 21 |
+| 206 | The third burned wolf's core (Spirit 2) | Ling Jie's kill, Yuan's hunt | written in the beast steward's register under Ling Jie's name, not Yuan's | 22 |
+| 206 | **Five Bone Quenching Pellets given away** (twenty-eight → twenty-three) | Yuan | to the outer disciple with the torn shoulder, Zhuang Kui's brother's grandson, by the beast steward, "from the one who burned the wolf"; the boy keeps the bottle; the pellet store gives what his physician asks, on the Master's word ("the boy's shoulder is the Villa's debt") | 22 |
+| 196–219 | The weekly issue, taken after the strokes instead of before (the Master's task is to bring the energy back by his own road, not by the pellets') | the pellet store | Spirit 4 on day 219 | 22 |
 
-**What he holds at the end of Chapter 21:** the two tokens; the spatial ring with the weekly issue; the medium-grade Heaven Returning Pellet; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); Hengliu (low-grade Earth); the vest (clawed). **Coins: none.** The hundred went on the core for Qingyue, and no coins have come since, because no issue in canon or in our Villa pays coins.
+**What he holds at the end of Chapter 22:** as below, with twenty-three Bone Quenching Pellets (five of the twenty-eight to the hurt outer disciple, day 206); the three high-grade ones were taken on days 180–181 and are not held; no new thing received but the weekly issue. **At the end of Chapter 21:** the two tokens; the spatial ring with the weekly issue; the medium-grade Heaven Returning Pellet; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); Hengliu (low-grade Earth); the vest (clawed). **Coins: none.** The hundred went on the core for Qingyue, and no coins have come since, because no issue in canon or in our Villa pays coins.
 
 ### 2.3 Places and access (not things, but resources)
 
@@ -76,7 +79,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 |---|---|---|
 | Sword Management Terrace | free; one sword of his choosing whenever he wants (he keeps Hengliu: "a fool or showing off", Zhuang Kui) | 12, 16 |
 | Training and trial grounds | open; the fourth Sword Tribulation fell on the trial summit | 12, 17 |
-| Herb gardens and profound beast areas | with Gu Yunting's leave; the southern valleys from True 8; the closed inner ground on day 179 | 12, 16, 21 |
+| Herb gardens and profound beast areas | with Gu Yunting's leave; the southern valleys from True 8; the closed inner ground on day 179; the outer valleys for the third wolf on day 206, on the Master's word, after Zhuang Kui asked for the southern valleys to be closed to him (answered before dark, so not closed) | 12, 16, 21, 22 |
 | Sword Manual Pavilion | fourth floor (the personal disciple's right); an inner disciple chooses two arts every two months | 16 |
 | Forging hall | Qiu Shouyi, every tenth day | 16 |
 | Cultivation chamber under the main peak | one day and night a month, from day 164 | 19–21 |
@@ -88,7 +91,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 | Thing | Chapter |
 |---|---|
-| The fire-attribute Profound Core (warmth, not for refining) and his letters by the Xia steward and caravans | 16, 19–21 |
+| The fire-attribute Profound Core (warmth, not for refining) and his letters by the Xia steward and caravans (his reply to the third letter sent day 206) | 16, 19–22 |
 | Her own resources are Frozen Cloud's and are not shown on the page (her letters: Spirit 3, the witch line) | 21 |
 
 ---

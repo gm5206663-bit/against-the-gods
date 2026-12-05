@@ -51,6 +51,7 @@
 - **Chapter 17:** at the summit's edge on the Master's left.
 
 - **Chapters 18–21:** not on the page (checked W-147).
+- **Chapter 22:** not on the page (checked W-148).
 
 ## 8 · Forward
 

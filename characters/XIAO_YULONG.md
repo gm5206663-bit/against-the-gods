@@ -44,5 +44,6 @@ Yulong: flawless manners, a mild voice, slaps instead of shouting. Yang: deferen
 - **Chapter 16:** Xiao Lie's letter: he still cannot leave his bed, and no one in his father's house has said a word to them.
 - **Chapter 20:** Xiao Lie's letter: he still cannot leave his bed.
 - **Chapter 21:** not on the page (checked W-147).
+- **Chapter 22:** not on the page (checked W-148).
 - **Xiao Yang:** limps for life on the foot broken at the stable (Chapter 05); off the page since Chapter 10.
 - **Forward:** a mute, crippled heir in a shut house; his father's grudge (`XIAO_YUNHAI.md`). What the porridge cost him is paid; what the Will's history meant for him is closed.

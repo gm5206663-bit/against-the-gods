@@ -21,7 +21,7 @@
 
 He never learns that his son ordered the poison. WORKING
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** a father's revenge on Yuan, which the Sect will not give him; the branch's face before the Xiao Sect.
 - **Fears:** the Villa's token on Xiao Lie's table; the city's laughter.
@@ -50,6 +50,7 @@ He never learns that his son ordered the poison. WORKING
 - **Chapter 11 (day 5):** grey-faced at Xiao Lie's gate with a dozen men: "Where is that bastard Xiao Che?"; Chu Yueli's word that Yuan never left his room and Ling Wugou's bow to Xiao Lie before the Clan Master stop him; he walks out without a word and orders the whole city searched for Che.
 - **Chapter 16:** Xiao Lie's letter: the Clan Master has left the house alone.
 - **Chapter 20:** Xiao Lie's letter: his gate shut since the news of the ceremony.
+- **Chapters 21–22:** not on the page (checked W-148); what reached New Moon City through Kuangyun's passage is that the clan did not dare touch the Fifth Elder because the Villa came for his other grandson (Sikong Han, Chapter 22; B-49).
 
 ## 7 · Forward
 

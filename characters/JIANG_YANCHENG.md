@@ -49,4 +49,5 @@ Hengliu; the sword case; written notes on the Five Returning Forms; his white-ja
 - **Chapter 18:** Qiu Shouyi: "I forged this sword for your father with everything I had… I never put fire into this sword, and neither did your father."
 - **Chapter 20:** the Xia steward carries "he named your father before them all" home to Floating Cloud City (Xiao Lie's letter).
 - **Chapter 21:** Yuanba tells Che at the New Moon Profound Palace that the Villa Master named Yuan's father before the whole Villa.
+- **Chapter 22:** his Returning Current Profound Art brings a hundred second-stage strokes home on open ground, "along his father's road" (day 219; Spirit 4).
 - **Forward:** the elders who knew him are Yuan's side of the Villa's council (B-43); the Ashen Pine Ravine and the Shen faction stay closed until Yuan reaches them.

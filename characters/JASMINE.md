@@ -20,10 +20,11 @@
 | Che measures his pace against his brother, and she hears of a brother at the Villa | the AU's Yuan (B-47) | WORKING (Chapters 18, 20) |
 | She first appears on night 1 at the hill as a poisoned red-haired girl who vanishes into the Pearl | canon Ch.10–13, moved with Chapter 05 | CANON (moved) |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** her body back (the three conditions); Che strong enough to be useful; pretty clothes, which she will not admit.
-- **Fears:** her own weakness for three months; being treated as a child.
+- **Fears:** her own weakness for three months (one left); being treated as a child.
+- **Chapter 22:** wants to know how long he means to stay at the Palace ("How long are you planning to stay here?"); he says to learn Profound Skills, because hers are too high for him yet.
 
 ## 4 · Voice
 
@@ -53,6 +54,7 @@
 - **Chapters 18–19:** the burning; Star God's Broken Shadow; "a waste of your comprehension".
 - **Chapter 20:** "fight people"; the first Gate as a last resort; alarm at the core.
 - **Chapter 21:** the Smoky Red Fairy Dress; "Daughter"; "we are truly alike"; the Tyrannical Emperor's Divine Veins.
+- **Chapter 22:** silent in the Elder's Hall; outside, "How long are you planning to stay here?"
 
 ## 8 · Forward
 

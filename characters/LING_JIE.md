@@ -22,22 +22,23 @@
 | Spirit 1 early in the third month; at fifteen on day 149, the same level as Yuan | re-based for Yuan's timeline; canon: Spirit 3 at fifteen (Ch.161), Spirit 6 at sixteen | WORKING (B-48, W-138) |
 | Yun Che will still meet him in canon's way at the imperial palace; the "Boss" bond stays Yun Che's | canon's own events (Ch.161–164) are not taken from Che | CANON + SARA |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** to win one match back from his Senior Brother before the tournament; to be taken seriously as an adult; his father's praise.
-- **Fears:** losing in front of the disciples ("I'll never be able to lift my head", Chapter 17); his Senior Brother being struck dead before he wins one back; his mother's coldness toward his Senior Brother.
+- **Fears:** losing in front of the disciples ("I'll never be able to lift my head", Chapter 17); his Senior Brother being struck dead before he wins one back; his mother's coldness toward his Senior Brother; staying at the first level while his Senior Brother reaches the fourth ("I'm still at the first", Chapter 22).
 
 ## 4 · Voice
 
 - "This young master" for himself (Chapters 13, 15, 20). Round face that goes red; shouts over his shoulder; stamps off and comes back the next morning.
 - Fair to a fault: tells his opponent what he will not use, "so that it's fair" (Chapter 15).
 - Keeps a bet past its end: "I said until I win. A man keeps his word." (Chapter 21).
+- Boasts the moment he can: "This young master killed a wolf at the second level of the Spirit Profound Realm!" (Chapter 22).
 - Serious only with a sword, or when he names a danger: "That's Zhuang Yifan… one of the three strongest of the inner disciples" (Chapter 19).
 - Says what he sees, even about his mother: "My mother isn't usually like that." (Chapter 13).
 
 ## 5 · Knows / does not know
 
-- **Knows:** that his Senior Brother broke through under a tribulation and that the swords flew to him; that he can put lightning into another's sword; Qingyue's name and that she is Frozen Cloud.
+- **Knows:** that his Senior Brother broke through under a tribulation and that the swords flew to him; that he can put lightning into another's sword; Qingyue's name and that she is Frozen Cloud; that his Senior Brother found a hidden wolf by smell and by sense at three hundred paces (Chapter 22).
 - **Does not know:** the Sword Heart Body by name; the dragon powers; the Talent.
 
 ## 6 · Bonds
@@ -61,9 +62,11 @@
 - **Chapter 19 (day 148):** names Zhuang Yifan; "Elder, that's not fair!"; "you've made an enemy for life of that old man"; puts off his own match.
 - **Chapter 20 (day 149):** at the gate before dawn; the bet (breakfast for a month); loses in two exchanges at the same level; runs off the opposite way from his mother's courtyard.
 - **Chapter 21 (days 179–195):** breakfast past the bet; tells of the closed inner ground and Ling Yun's word; watches Elegant Upheaval: "Only a few dozen. But there's nowhere to hit them… It took me six years to make hundreds."
+- **Chapter 22 (days 196–219):** at dawn with his sword every morning; moves Elegant Upheaval's crossing a step ("I moved it"); goes with his Senior Brother for the third wolf on day 206 and kills it, turning it past him with the flat of his blade first (Backwash learned on a wolf): his first Spirit Profound beast, in the register under his name; "Bring him back with both his arms" / "with breakfast for a month"; counts the ninety ("It took me two years to make ninety"); by day 219 moves the crossing twice in one form; "I'm still at the first."
 
 ## 8 · Forward
 
 - The imperial palace with Ling Yun and the invitation (Ch.161–164): his bet with Yun Che, "Boss". That his Senior Brother is the Master's disciple changes what he boasts about there, not what he does.
 - The Celestial Yang Sword (Ch.230) is his; never Yuan's.
-- Canon's seed of a redirection of his own (Ch.218) can grow from the mornings with Yuan.
+- Canon's seed of a redirection of his own (Ch.218) grows from the mornings with Yuan: first shown on the wolf (Chapter 22); on a stroke next.
+- Spirit 2 about day 250 (STORY_AUDIT §5).

@@ -22,7 +22,7 @@
 | His disciple's wife is Chu Yueli's disciple | the marriage (D04); Chu Yueli's name reaches him on day 6 (Chapter 12) | USER (D04) + INFERENCE |
 | Nothing else of his canon self changes: his heart for Chu Yuechan, his wife, his sons, his age | — | CANON |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** his disciple to grow without being spoiled, and on the day of the tournament to stand without help ("there will be no chamber under the arena", Chapter 21); the Villa kept whole; quiet at home.
 - **Fears (never said):** that the heavens' attention on his disciple brings the empire's attention to the Villa; his wife's hatred of Frozen Cloud turning on the boy; Chu Yuechan's name.
@@ -34,9 +34,9 @@
 - At home, one word stops his wife: "Yufeng." (Chapter 19). The corner of his mouth twitches once when his disciple is cheeky; he does not laugh aloud.
 - Does not press a disciple to break his word (the paired circulation, Chapter 12).
 
-## 5 · Knows / does not know (end of Chapter 21)
+## 5 · Knows / does not know (end of Chapter 22)
 
-- **Knows:** the Sword Heart Body at work; the thunder in Hengliu; the four Sword Tribulations, told by Yuan himself before the fourth (Chapter 17); that Frozen Cloud energy ran in the boy's arms (Chapter 12); that the Terrace's swords flew to him (Chapter 17).
+- **Knows:** the Sword Heart Body at work; the thunder in Hengliu; the four Sword Tribulations, told by Yuan himself before the fourth (Chapter 17); that Frozen Cloud energy ran in the boy's arms (Chapter 12); that the Terrace's swords flew to him (Chapter 17); that he reached the fourth level on open ground without the chamber (Chapter 22).
 - **Does not know:** the Adaptation Talent; the dragon blood's full purity; what the dragon powers are (he banned them from the peaks without asking, Chapter 16); the rest of the paired circulation (refused, B-39).
 
 ## 6 · Bonds
@@ -60,6 +60,7 @@
 - **Chapter 19 (day 148):** the pavilion; "Yufeng"; reports the elders' meeting and gives his ruling: it stays inside the Villa, the Terrace's swords stay the Terrace's until subdued, "what you are is my disciple"; gives the route of the second stage.
 - **Chapter 20 (days 149–178):** gives Elegant Upheaval as the next form on day 172; checks the second stage: "The second level. Good."
 - **Chapter 21 (days 179–195):** "Again. Here." — seventy-one strokes on open ground; "Make hundreds without it."
+- **Chapter 22 (days 196–219):** Ling Jie's sword at dawn; "A wolf that my disciple left on the mountain is his to finish"; the boy's shoulder made the Villa's debt; "He is making his one at a time"; at Spirit 4 on open ground one correction: "A hundred with each one home before the next goes out is the art"; "Ling Yun would know it"; "Hundreds, and then the next thing."
 
 ## 8 · Forward
 

@@ -34,9 +34,9 @@
 - **Fears:** being weak again; being used as a lever against his family.
 - **Hidden:** the Pearl, Jasmine, the Azure Cloud life. He will not tell even Yuan.
 
-## 3b · Wants and fears (end of Chapter 21; brought up W-146)
+## 3b · Wants and fears (end of Chapter 22; brought up W-146, W-148)
 
-- **Wants:** the three conditions met for Jasmine; strength enough to go home and look his brother in the eye ("I'll have something to tell him too", Chapter 20); a place at the New Moon Profound Palace through Sikong Han; Lingxi and his grandfather safe.
+- **Wants:** the three conditions met for Jasmine; strength enough to go home and look his brother in the eye ("I'll have something to tell him too", Chapter 20); a place at the New Moon Profound Palace through Sikong Han (given, Chapter 22: Class One); Profound Skills to learn there, since Jasmine's are too high for him yet (Chapter 22); Lingxi and his grandfather safe.
 - **Fears:** being found by the Xiao Sect over Xiao Ba and Xiao Jiu; sending home any word before he has something to boast of; Jasmine's three weak months.
 - **Hidden:** the Pearl, Jasmine, the Azure Cloud life, the Heretic God's veins, the Emperor Profound core. Only "alive" goes home (B-47).
 
@@ -51,9 +51,9 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 | Knows | both lives; the powder; the Pearl; Yuan is his brother; Qingyue is his sister-in-law | Yulong framed Lingxi; his own expulsion; his father's surname, the exchange and the Heavenly Profound Treasure (Chapter 10); Kuangyun's plan for his road (Chapter 10) |
 | Does not know | who ordered it; the Will | the Will; that Yuan suspects him of the Yulong wound |
 
-| | End of Chapter 21 (about day 205) |
+| | End of Chapter 22 (about day 205, the afternoon) |
 |---|---|
-| Knows | his brother is the Villa Master's personal disciple, kowtowed before the whole Villa (from Yuanba: "So he is already that far"); Kuangyun came through New Moon City without his two guards; Yuanba's veins are the Tyrannical Emperor's Divine Veins (Jasmine); Sikong Han gave his grandfather the Seven Profound Tablet, which means a kindness that was "no small kindness" (what it was, he learns in Chapter 22) |
+| Knows | his brother is the Villa Master's personal disciple, kowtowed before the whole Villa (from Yuanba: "So he is already that far"); Kuangyun came through New Moon City without his two guards; Yuanba's veins are the Tyrannical Emperor's Divine Veins (Jasmine); Sikong Han gave his grandfather the Seven Profound Tablet, which means a kindness that was "no small kindness" (what it was, he learns in Chapter 22); Sikong Han's debt in full (the son saved seven years ago); the seven powers above the Palace and the banquet five years ago (Yuanba); Murong Ye and Lan Xueruo by sight |
 | Does not know | his brother's realm (the Spirit Profound Realm) and the four Sword Tribulations; Qingyue's realm; anything since his grandfather's last word |
 
 ## 6 · Bonds
@@ -77,7 +77,7 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 - **Ch.33–34 (Chapter 10, O069):** the Star Concealing Pill; in the Guest Hall he hears Yulong, Kuangyun's one-handed attendant, boast of the porridge and plan his road and Lingxi in a year; the stab that breaks nothing left; the fires; the tongue and the tendons; the blood on the wall. His act alone; Yuan learns at dawn and judges it himself.
 - **Ch.35–36 (Chapter 10, D16):** at home, not a gorge: the old room he shared with Yuan; Lingxi says the word *aunt* is gone (B-17); Xiao Lie tells him his father's surname was Yun (the names Yun Qinghong and Mu Yurou are not yet his; C022); the vow of three years, re-made for a family at home; the grave in the morning (Ch.37, Chapter 11).
 
-## 7b · Arc 2: Chapters 11–21 (canon Ch.37–60; brought up W-146)
+## 7b · Arc 2: Chapters 11–22 (canon Ch.37–62; brought up W-146, W-148)
 
 - **Chapter 11 (day 5, Ch.37–38):** "My name is Yun Che" at Xiao Ying's grave; Xiao Lie's tablet for Sikong Han; gone at first light by the small roads, not the main road, because he heard Yulong tell Kuangyun that Xiao Ba could find him; Kuangyun's chase refused by Moshan at the gate.
 - **Chapter 12 (days 5–10, Ch.39–42):** no horse, the slow walk west; Cyan Forest Town; sees Xiao Ba break Yin Long and walks away from the inn door; the pharmacy; "my name is Yun Che"; Xiao Ba sent openly after him (B-38); Jasmine wakes, kills Xiao Ba and then Xiao Jiu; the wolf; the offer of new veins.
@@ -90,7 +90,8 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 - **Chapter 19 (Ch.56):** the core and the corpse into the Pearl; Star God's Broken Shadow, the first stage in one month.
 - **Chapter 20 (Ch.57–58):** seven hundred kilometres with three hundred and thirty kilograms of pig iron; the sixteen-metre leap; three hundred Purple Profound Coins for three Fire Spirit Pills; frightens Pu He with the core; "He'd say I stole it" (B-47).
 - **Chapter 21 (Ch.59–60):** the core kept for the imperial city; the Smoky Red Fairy Dress and "Daughter"; Yuanba at the Palace steps; Class One; the Seven Profound Tablet; the walk; Sikong Han's "seven years".
+- **Chapter 22 (Ch.61–62):** Sikong Han's "Then why is your surname Yun?" answered; names his brother to Sikong Han, who believes Yuanba (B-49); the son saved seven years ago; thirty-eight entrances forced shut, sixteen shown; Class One without a test, the silver badge and the key; the banquet, and an extra seat for Yuanba; asks Yuanba to keep his crippled veins secret; "you've been pretending"; Jasmine's question; the walk and the seven powers; Murong Ye's glare; to Lan Xueruo: "There is one at home… a few more" (Lingxi promised no such thing).
 
 ## 8 · Forward
 
-Chapter 22 (canon Ch.61–62): the Elder's Hall, Class One, the banquet. Ch.45's fifty-four came by the Pearl and the Heretic God's blood (Chapter 13). The Yun family. The Will's design still pointed at him; Qingyue no longer his wife; the Chain's fortune now moving through a different family (archive 35 §8).
+Chapter 23 (canon Ch.63–64): Lan Xueruo's "interesting little junior", Murong Ye's warning, "Boss", the Medicine Department, the room beside Yuanba's, the banquet. Ch.45's fifty-four came by the Pearl and the Heretic God's blood (Chapter 13). The Yun family. The Will's design still pointed at him; Qingyue no longer his wife; the Chain's fortune now moving through a different family (archive 35 §8).

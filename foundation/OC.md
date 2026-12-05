@@ -133,28 +133,28 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 | Qingyue | all 54 open (his treatment) on night 4, before the dawn of day 5; Spirit Profound 1 soon after she leaves; left with Chu Yueli the afternoon Kuangyun's party went (day 5, four days after the wedding) | USER | O017, O019, O025, O055 |
 | Family wound | canon's fifteen-year Reflection Gorge confinement does not happen: the frame collapsed in public (Chapter 09; the author's W-96 ruling, D16, O067). The wound that stands is Che's expulsion and the clan's hatred for the Fifth Elder's house, which Yuan leaves behind him on day 5 | CANON beat (C021) changed by USER (W-96) | C021, O067 |
 
-These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–21 are drafted (newest footer: Spirit Profound 3, about day 195, Chapter 21; the table below this one); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
+These checkpoint values are the *designed* state when Qingyue leaves (day 5, O055). Chapters 01–22 are drafted (newest footer: Spirit Profound 4, day 219, Chapter 22; the table below this one); `tools/config.json` `state_lines` follow the newest chapter footer, and this table follows the footer, not the other way round (two-copies law, G1).
 
-## Checkpoint state: end of Chapter 21 (about day 195; brought up W-146)
+## Checkpoint state: end of Chapter 22 (day 219; brought up W-146, W-147, W-148)
 
-This table follows the Chapter 21 footer (`chapters/Chapter_21_Part_2.md` State). The day-5 table above is kept as the designed starting point.
+This table follows the Chapter 22 footer (`chapters/Chapter_22_Part_2.md` State). The day-5 table above is kept as the designed starting point.
 
 | Line | Value | Row |
 |---|---|---|
-| Realm | Spirit Profound 3 (day 194, the chamber under the main peak, at the hundredth stroke); Spirit 2 since day 172; Spirit 1 under the fourth Sword Tribulation (Chapter 17) | O083, O086, O087 |
+| Realm | Spirit Profound 4 (day 219, the open practice ground, at the hundredth stroke, no chamber); Spirit 3 since day 194 (the chamber under the main peak); Spirit 2 since day 172; Spirit 1 under the fourth Sword Tribulation (Chapter 17) | O083, O086, O087, O088 |
 | Entrances | 54, tempered by the thunder | O009, O083 |
 | Sword Tribulations | 4; the fifth comes at the Earth Profound Realm | O082 |
-| Sheath Swords | 6 (Chapter 18); not drawn since Chapter 20 | O085 |
+| Sheath Swords | 6 (Chapter 18); one pins the third wolf's forepaw on day 206 (Chapter 22) | O085, O088 |
 | Hengliu | low-grade Earth Profound Artifact; inner pattern re-laid for the thunder by Qiu Shouyi (about day 178) | O085 |
-| Heaven's Might Sword Art | the second stage since the night of day 165; the Master's hundred in the chamber; seventy-one on open ground; Elegant Upheaval at a few dozen silhouettes without the flaw | O086, O087 |
-| Dragon abilities | minor mastery; in the southern valleys on day 179, where the Master's ban does not reach | O077 |
-| Standing | the Master's personal disciple before the whole Villa from day 16; among the inner court's first three since day 148; nine of twelve grown Ironback Blue Wolves alone on day 179 | B-42, B-43 |
-| Holds | the Master's disciple token; his father's old token; the spatial ring with the weekly issue (ten medium Profound Recovering Pellets, three Bone Quenching Pellets, two small Heaven Returning Pellets; no coins); the medium-grade Heaven Returning Pellet kept; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); the vest (clawed) | O077; `RESOURCES.md` |
-| Qingyue | Spirit Profound 3 (her third letter, about day 183); the Palace Master's question (B-35) | O087 |
+| Heaven's Might Sword Art | the second stage since the night of day 165; the Master's hundred in the chamber; a hundred on open ground (day 219; each one home before the next goes out); Elegant Upheaval at a hundred and some silhouettes without the flaw | O086, O087, O088 |
+| Dragon abilities | minor mastery; last used in the southern valleys on day 179, where the Master's ban does not reach; held back in the outer valleys on day 206 with Ling Jie beside him; Space affinity narrowed up one gully, three hundred paces (day 206) | O077, O088 |
+| Standing | the Master's personal disciple before the whole Villa from day 16; among the inner court's first three since day 148; nine of twelve grown Ironback Blue Wolves alone on day 179; Zhuang Kui's ruling answered before dark with the third wolf, "The Master's disciple keeps his word" (day 206) | B-42, B-43, B-50 |
+| Holds | the Master's disciple token; his father's old token; the spatial ring with the weekly issue (ten medium Profound Recovering Pellets, three Bone Quenching Pellets, two small Heaven Returning Pellets; no coins); twenty-three Bone Quenching Pellets from the pack's cores (five given to the hurt outer disciple, day 206); the medium-grade Heaven Returning Pellet kept; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); the vest (clawed) | O077; `RESOURCES.md` |
+| Qingyue | Spirit Profound 3 (her third letter, about day 183); the Palace Master's question (B-35); his reply sent north on day 206 | O087, O088 |
 | Virgin Seed | intact | O022 |
 | Paired circulation | does not run apart from Qingyue | B-37 |
 
-**Forward (§5 curve, W-138):** about day 250 Spirit 4–5; about day 330 Spirit 7–8; Spirit 10 by day 365. Chapter 22 is Che's thread (canon Ch.61–62); the Villa thread next takes up Elegant Upheaval's hundreds and the end-of-month elders' word.
+**Forward (§5 curve, W-138):** about day 250 Spirit 4–5 (Spirit 4 reached on day 219); about day 330 Spirit 7–8; Spirit 10 by day 365. Chapter 23 is canon Ch.63–64 (the Palace Chief's banquet); the Villa thread next takes up the third night in the chamber (about day 224) and Elegant Upheaval's hundreds.
 
 ## Placed OCs
 

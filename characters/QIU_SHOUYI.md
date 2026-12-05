@@ -17,7 +17,7 @@ Not in the novel. Built to canon's scale: a sect forges and grades its own artif
 | Teaching | taught Yuan to read stress in the inner pattern and to keep the blade; not his sword teacher; gave him no better sword | WORKING |
 | After the tribulation | read Hengliu on day 147 and named it a low-grade Earth Profound Artifact; the thunder in the steel numbed his arm; re-laid its inner pattern for the thunder about day 178 | WORKING (O083, O085, O086) |
 
-## 3 · Wants and fears (end of Chapter 21)
+## 3 · Wants and fears (end of Chapter 22)
 
 - **Wants:** to understand what the thunder did to his steel; Hengliu kept well, brought to the hall every month.
 - **Fears:** that the old repair would fail under the tribulation (Chapter 17).
@@ -50,6 +50,7 @@ Not in the novel. Built to canon's scale: a sect forges and grades its own artif
 - **Chapter 18 (day 147):** reads the blade; the thunder numbs his arm; the line gone; names a low-grade Earth Profound Artifact.
 - **Chapter 20 (about day 178):** "The thunder is fighting the old pattern"; two days at the bellows; the inner pattern re-laid.
 - **Chapter 21:** not on the page; his re-laid pattern carries the thunder through a grown Ironback Blue Wolf's iron ridge and spine on day 179 (checked W-147).
+- **Chapter 22:** not on the page; his re-laid Hengliu turns the third wolf by its iron ridge with the first stage (day 206).
 
 ## 8 · Forward
 

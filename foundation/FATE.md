@@ -78,6 +78,6 @@ Knows: its intervention, the Artifact, the intended link, the balance. Cannot co
 | Lingxi | nothing; the Will is asleep in her |
 | Everyone | the changed family, the changed marriage, the changed crisis: visible, unexplained |
 
-**Now (end of Chapter 21; checked W-147 by searching every chapter):** no chapter through 21 touches the Will, the Artifact or the Chain on the page, and no one has learned anything about them. The table above still holds. The §5 changes are visible: Che reached New Moon City alone with Xiao Lie's tablet and found Yuanba, not a wife (Chapter 21); Qingyue is at Frozen Cloud as Yuan's wife.
+**Now (end of Chapter 22; checked W-148 by searching Chapter 22):** Chapter 22 does not touch the Will, the Artifact or the Chain; Che's line to Lan Xueruo about "one at home" is about Lingxi, and Qingyue stays Yuan's wife on the page ("his brother's wife", Chapter 22). **End of Chapter 21 (checked W-147 by searching every chapter):** no chapter through 21 touches the Will, the Artifact or the Chain on the page, and no one has learned anything about them. The table above still holds. The §5 changes are visible: Che reached New Moon City alone with Xiao Lie's tablet and found Yuanba, not a wife (Chapter 21); Qingyue is at Frozen Cloud as Yuan's wife.
 
 The Abyss-scale mission is a separate layer; Yuan's future need not oppose it.

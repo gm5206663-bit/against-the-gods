@@ -43,6 +43,8 @@ Wants the strongest bearers and their children under family control. Three motiv
 
 No Shen learns Yuan lives without a trail: a witness, a document, a recognised family technique, a visible bloodline manifestation (Dragon Aura, Scarlet Flame), a confession, or an investigation. Each must be written as an event.
 
-## Status at Chapter 21 (W-146)
+## Status at Chapter 22 (W-146, W-148)
 
 Not on the page in Chapters 11–21; nothing in the chapters changes this file. Checked against every titled scene of Chapters 11–21 (no mention).
+
+Chapter 22 (W-148): not on the page; no mention.

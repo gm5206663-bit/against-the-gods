@@ -94,6 +94,8 @@ She is texture in arc 1, never a plot engine. She causes nothing the canon chain
 - When Yun Che's World-Defying dreams come (canon Ch.1891–1892), the bride in them is Situ Xuan, as in canon. The waking memory beside it is now Yuan's wedding, not his own.
 - When Yuan's name grows beyond Floating Cloud, she will measure him again. What she does then depends on the arc and is written when it comes.
 
-## Status at Chapter 21 (W-146)
+## Status at Chapter 22 (W-146, W-148)
 
 Not on the page in Chapters 11–21; nothing in the chapters changes this file. Checked against every titled scene of Chapters 11–21 (no mention).
+
+Chapter 22 (W-148): not on the page; no mention.

@@ -12,11 +12,11 @@ Nothing. The first page and the point of view are ruled (below, Resolved).
 
 Nothing. Under the author's delegation (W-35, OPEN-18) Sara decides what she can understand; this section holds only a question that truly needs the author.
 
-## Waiting on the author's reading (not questions; current at the end of Chapter 21, W-147)
+## Waiting on the author's reading (not questions; current at the end of Chapter 22, W-148)
 
-- Acceptance of Chapters 03–21 (drafts) and re-acceptance of Chapters 01–02 after their REVISION records (`chapters/ACCEPTED.json`).
-- Sara's designs he has not yet seen: O070–O087 in `canon/facts.json` (each stands under OPEN-18 until he vetoes it), and the butterflies B-35 to B-48 in `foundation/BUTTERFLY_EFFECTS.md`.
-- Nothing here blocks Chapter 22 (canon Ch.61–62).
+- Acceptance of Chapters 03–22 (drafts) and re-acceptance of Chapters 01–02 after their REVISION records (`chapters/ACCEPTED.json`).
+- Sara's designs he has not yet seen: O070–O088 in `canon/facts.json` (each stands under OPEN-18 until he vetoes it), and the butterflies B-35 to B-50 in `foundation/BUTTERFLY_EFFECTS.md`.
+- Nothing here blocks Chapter 23 (canon Ch.63–64).
 
 ## Resolved
 

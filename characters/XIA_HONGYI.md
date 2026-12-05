@@ -45,6 +45,7 @@ A merchant's courtesy over a father's worry. Polite to everyone, careful with th
 - **Chapters 16–21:** his caravans carry the letters both ways: "a letter from a daughter to her father is not" noticed (Qingyue, Chapter 16); Dongling back at his house handles them; his steward brings the ceremony's news home in the autumn.
 - **Chapter 20:** sends Xiao Lie a whole cart of winter charcoal, which he never did before; Yuanba's letter goes in with the caravan's.
 - **End of Chapter 21:** his caravans still carry both sides' letters (the third, at the end of the month).
+- **End of Chapter 22:** his steward takes Yuan's reply to Qingyue down the mountain on day 206 (Chapter 22; B-45).
 
 ## 6 · Forward
 

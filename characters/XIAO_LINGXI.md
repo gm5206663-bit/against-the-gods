@@ -80,6 +80,7 @@ The girl's will, the Ancestral Will, and the Ancestral God are three things (arc
 - **Chapter 16:** writes her father's letter in her own hand; below it, faster: "Yuan, if Che writes to you before he writes to me, I'll pull both your ears the day you come home."
 - **Chapter 20:** writes the second letter; below it: "Your grandfather says Che is stubborn, and that he will write when he has something he can boast about, and not one day before." Yuanba writes that she asked him to look for Che.
 - **Chapter 21:** writes the third letter.
+- **Chapter 22:** not on the page; Che tells Lan Xueruo "There is one at home" who would not mind "a few more"; Lingxi promised him no such thing, and would pinch his arm black and blue if she heard.
 
 ## 9 · Forward
 

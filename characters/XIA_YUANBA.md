@@ -28,6 +28,7 @@
 
 - **Wants:** to be strong enough to matter; his sister proud of him.
 - **Fears:** being only big; being left behind.
+- **End of Chapter 22:** wants to be believed about his brother-in-law, and is, by Sikong Han in front of him ("I told them! I told all of them!"); wants the Palace not to be shamed at the banquet as five years ago; fears the banquet a little ("do you really want to go?").
 
 ## 4 · Voice
 
@@ -47,6 +48,7 @@ Young, earnest, loud; says what he feels the moment he feels it. Hugs too hard.
 - Chapter 08: saw Che expelled; his father held his arm. The next morning he rode the west road to the river crossing and found no one.
 - Chapter 20: writes from the New Moon Profound Palace (there since the second month); has asked at the gate, the outer court and the inns; Yuan writes back that he believes him.
 - Chapter 21 (O087): fifteen and a half, more than two metres twenty; in the Profound Department's Class One through his grandfather's friend, a Vice Palace Chief, without a test (Elementary 4 when he entered); greets Che at the Palace steps as "Brother Che" ("brother-in-law" is Yuan's, D04); the bear hug stopped; tells him the Palace talks of the Villa Master's personal disciple and nobody believed it was his brother-in-law; Yuan's letter reached him ten days before; takes Che to Sikong Han. Jasmine names his veins the Tyrannical Emperor's Divine Veins (more than twice as wide, a different structure; tenfold effort past the Nascent Profound Realm, never the True), which agrees with Chu Yueli's examination (Chapter 11). He does not know it.
+- Chapter 22 (O088): Sikong Han believes his boast when Che names his brother (B-49); an extra seat at the banquet as Che's guide; "you've been pretending"; asked by Che never to tell anyone his veins were crippled; tells Che of the three thousand disciples, the banquet five years ago and the seven powers; points out Li Weihao and Xu Aoran; to Lan Xueruo: "Brother-in-law is his brother!"
 
 ## 6 · Forward
 
