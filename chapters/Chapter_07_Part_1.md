@@ -147,7 +147,7 @@ Yulong's eyes flicked down to his own right hand, for the smallest part of a bre
 
 Yuan raised two fingers together, and swept them down once.
 
-There was almost no sound, only a thin line of Sword Qi light that ran from his fingertips through the air and arrived exactly where he aimed it, through Yulong's wrist and not a hair into the sleeve beyond, and out the other side, and then Yulong's right hand dropped onto the flagstones of the gate and lay there, palm up, with the fingers still curled.
+There was almost no sound, only a thin line of sword light that ran from his fingertips through the air and arrived exactly where he aimed it, through Yulong's wrist and not a hair into the sleeve beyond, and out the other side, and then Yulong's right hand dropped onto the flagstones of the gate and lay there, palm up, with the fingers still curled.
 
 For a moment nobody understood what they were looking at, Yulong least of all. At the back of the rows, Xiao Che had arrived in time to see the hand fall, and his eyes went at once to the clean line across the wrist, as a physician's would. The whole front court sucked in a cold breath at once. *His hand… Yulong's hand!* Yulong looked down at the end of his own arm, and his mouth opened, and the scream that came out of him rose until it cracked.
 

@@ -126,19 +126,19 @@ It was Xiao Bo whose breathing had grown ragged! How could this be?!
 
 Then three of his Profound Entrances opened at once.
 
-In his Sword Heart Body every Profound Entrance was also a sheath that held Sword Qi. From each of the three he released the Sword Qi it held and formed it into a sword outside his body, no longer than a forearm. These were his Sheath Swords. They left him from his shoulder, his chest and his right palm, crossed the hall faster than any eye in it could follow, and stopped, one at Xiao Bo's throat, one between his brows and one over his heart.
+In his Sword Heart Body every Profound Entrance was also a sheath that held sword aura. From each of the three he released the sword aura it held and formed it into a sword outside his body, no longer than a forearm. These were his Sheath Swords. They left him from his shoulder, his chest and his right palm, crossed the hall faster than any eye in it could follow, and stopped, one at Xiao Bo's throat, one between his brows and one over his heart.
 
 The Second Elder's aura broke off as though it had been cut.
 
 He stood frozen in front of his chair with his arms half raised, while a single bead of blood swelled at his throat and slid down into his collar, and the sword at his brow had stopped so close that it almost touched his skin.
 
-In the whole hall, nobody made a sound. Sheath Swords, three of them! At sixteen, at the True Profound Realm, he had put three swords of his own Sword Qi at the throat of a Spirit Profound Elder!
+In the whole hall, nobody made a sound. Sheath Swords, three of them! At sixteen, at the True Profound Realm, he had put three swords of his own sword aura at the throat of a Spirit Profound Elder!
 
 Every Elder there had cultivated for more than forty years, and none of them had ever heard of such a thing in Floating Cloud City… not even in the stories about the four great sects.
 
 The First Elder Xiao Li stared at those three points of light, and his mouth opened and closed. Then he looked at Xiao Lie, who had raised this boy for twelve years in the same clan, and not one of the Elders had ever seen what he was.
 
-"Sword Qi formed into swords outside the body…!" the Fourth Elder whispered. "That's Heavenly Sword Villa's art…"
+"sword aura formed into swords outside the body…!" the Fourth Elder whispered. "That's Heavenly Sword Villa's art…"
 
 "It's mine," Yuan said. "The Villa only wants it."
 

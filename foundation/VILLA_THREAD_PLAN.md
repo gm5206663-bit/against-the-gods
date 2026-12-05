@@ -40,7 +40,7 @@ I had him at Spirit 2 on day 7 and Spirit 3 by the autumn, nine months early, an
 
 ## 1 · Name: Sheath Swords (done, W-136)
 
-Canon's sword soul (剑魂, Ch.316–317) is the spirit that lives inside a sword ("its sword soul is also from the soul of a young dragon"). Yuan's art releases the Sword Qi held in one of his fifty-four sheaths and forms it into a sword outside his body. Its name is now **Sheath Swords (鞘剑)**: what it is, where it comes from. It has been renamed in every chapter and file, with TERMS, config, and a REVISION record for the Ch01–02 footers. The Chapter 06 first appearance is rewritten plainly, as the author approved: what they are, how many, where they stop.
+Canon's sword soul (剑魂, Ch.316–317) is the spirit that lives inside a sword ("its sword soul is also from the soul of a young dragon"). Yuan's art releases the sword aura held in one of his fifty-four sheaths and forms it into a sword outside his body. Its name is now **Sheath Swords (鞘剑)**: what it is, where it comes from. It has been renamed in every chapter and file, with TERMS, config, and a REVISION record for the Ch01–02 footers. The Chapter 06 first appearance is rewritten plainly, as the author approved: what they are, how many, where they stop.
 
 ---
 

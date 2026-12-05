@@ -13,7 +13,7 @@ They love each other before the marriage. Qingyue chose it because she wanted it
 | Age | What happened between them | Label |
 |---|---|---|
 | infancy | Yancheng saves her; the promise is made | USER (O007) |
-| 4–8 | when his Sword Qi cuts him from inside, she holds his hands; hers are cold by nature (the Moon God's yin, Ch.1930) and it eases. The first thing between them | WORKING (O040) |
+| 4–8 | when his sword aura cuts him from inside, she holds his hands; hers are cold by nature (the Moon God's yin, Ch.1930) and it eases. The first thing between them | WORKING (O040) |
 | ~13 | his Third Sword Tribulation: she presses Frozen Cloud ice into his meridians in secret; he feels power far above her shown realm and never asks (S-07) | WORKING (O040) |
 | childhood | visits between the houses through Xiao Lie and Hongyi; they know each other as children, not as a betrothed pair performing for adults | WORKING (archive 21) |
 | ~12 | she enters Frozen Cloud under Chu Yueli but stays based in Floating Cloud City | CANON (C020) + WORKING |

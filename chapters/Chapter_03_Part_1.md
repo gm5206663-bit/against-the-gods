@@ -189,9 +189,9 @@ An ice-cold Profound Energy shot into his palm. It pierced through the Laogong p
 
 He had been seven years old the first time.
 
-He had been born with a Sword Heart Body, a rare physique whose body and heart were made for the sword, and whose Sword Qi grew inside it on its own. In those years that Sword Qi turned against him, cutting him from the inside. One evening the little Xia girl found him curled up on his bed, sat down on its edge without asking anyone, and took both his hands. Her hands were cold, and while she held on, the Sword Qi grew quiet.
+He had been born with a Sword Heart Body, a rare physique whose body and heart were made for the sword, and whose sword aura grew inside it on its own. In those years that sword aura turned against him, cutting him from the inside. One evening the little Xia girl found him curled up on his bed, sat down on its edge without asking anyone, and took both his hands. Her hands were cold, and while she held on, the sword aura grew quiet.
 
-At thirteen, on the night of his Third Sword Tribulation, the Sword Qi went wild again, far worse than ever before. Her hands held his once more, and the cold that came out of them suppressed it by force, a cold far stronger than a girl at her known level of cultivation could possibly have. He never asked, and she never explained. That had been their arrangement for three years.
+At thirteen, on the night of his Third Sword Tribulation, the sword aura went wild again, far worse than ever before. Her hands held his once more, and the cold that came out of them suppressed it by force, a cold far stronger than a girl at her known level of cultivation could possibly have. He never asked, and she never explained. That had been their arrangement for three years.
 
 Today the cold was stronger than ever. It ran past his wrist toward his elbow, and his fingers began to stiffen.
 

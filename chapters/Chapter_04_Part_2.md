@@ -108,7 +108,7 @@ It hurt worse than the fire: frost formed inside the meridians of both arms, fin
 
 Then his body began to change.
 
-It was the same thing that had happened all his life, from the first sword placed in his hand to the Sword Qi that had torn him apart at seven: whatever hurt him, his body adapted to. He felt her cold Profound Energy's temperature, speed and weight, and how it moved, tightly bound, always seeking the narrowest path, and his meridians stopped fighting it and began to give way in the right places, until the frost stopped cracking. Before long the cold no longer tore through his meridians but flowed through them, and he could draw it in, refine it and pass it on.
+It was the same thing that had happened all his life, from the first sword placed in his hand to the sword aura that had torn him apart at seven: whatever hurt him, his body adapted to. He felt her cold Profound Energy's temperature, speed and weight, and how it moved, tightly bound, always seeking the narrowest path, and his meridians stopped fighting it and began to give way in the right places, until the frost stopped cracking. Before long the cold no longer tore through his meridians but flowed through them, and he could draw it in, refine it and pass it on.
 
 Only then did he let a single thread of Scarlet Flame Profound Energy go back into her palms.
 
@@ -154,7 +154,7 @@ The barrier of the fourth level of the True Profound Realm shattered, and all th
 
 A wave of heat burst out from his body, and for an instant the frost nearest the bed turned to beads of water.
 
-Inside him, the Sword Qi in all fifty-four of his Profound Entrances stirred at once, for in a Sword Heart Body every opened Profound Entrance was also a sheath for Sword Qi.
+Inside him, the sword aura in all fifty-four of his Profound Entrances stirred at once, for in a Sword Heart Body every opened Profound Entrance was also a sheath for sword aura.
 
 *The fourth level of the True Profound Realm!*
 

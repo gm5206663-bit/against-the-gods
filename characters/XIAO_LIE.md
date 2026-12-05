@@ -17,7 +17,7 @@
 | He adopted Yuan at four | Yancheng, his friend, sent him a sealed warning days before Ashen Pine Ravine: if he does not arrive, follow the marked path to the stone shelf | USER (O001); WORKING (archive 27 §10) |
 | He found Yuan alive under the collapsed hollow, buried both parents near the ravine, and carried home Hengliu and the sword case | he arrived after the attackers left | WORKING (archive 27 §10) |
 | He told Yuan the truth of his adoption as soon as Yuan could understand it, and never hid his parents' names | he would not pretend to be what he is not | WORKING (archive 27 §10) |
-| He resumed Yuan's sword training only when the boy was ready, at four to five; nursed him through the Sword Qi pain with medicine and gentle circulation | the Sword Heart Body cut the child from inside | WORKING (archive 29 §2, §4) |
+| He resumed Yuan's sword training only when the boy was ready, at four to five; nursed him through the sword aura pain with medicine and gentle circulation | the Sword Heart Body cut the child from inside | WORKING (archive 29 §2, §4) |
 | He had a local smith stabilise Hengliu at eight, took Yuan to the Villa at fourteen to Qiu Shouyi, and showed Gu Yunting the sword and the boy at fifteen | he wanted the inheritance understood, not favours | WORKING (archive 28 §9, 30 §1) |
 | Yuan's Jiang birth was never hidden from the clan | so the Ch.30 revelation cannot be turned on Yuan | WORKING (archive 34 §2) |
 

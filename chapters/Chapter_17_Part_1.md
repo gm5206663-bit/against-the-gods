@@ -107,7 +107,7 @@ For three days after the first snow, Yuan stayed in the cultivation room under h
 
 He held back from that push on purpose.
 
-The Sword Qi in his fifty-four sword sheaths had been restless since the first snow, and every day it was worse. Yuan knew exactly what that meant. He had felt it before he was six, before he was nine and before he was thirteen, and each of those three times it had ended with him on the floor of his room with blood in his mouth and Grandfather's hands on his back.
+The sword aura in his fifty-four sword sheaths had been restless since the first snow, and every day it was worse. Yuan knew exactly what that meant. He had felt it before he was six, before he was nine and before he was thirteen, and each of those three times it had ended with him on the floor of his room with blood in his mouth and Grandfather's hands on his back.
 
 *So you're coming again.* He opened his eyes in the dark of the cultivation room, and the corners of his mouth rose. *Good. The first three times, all I could do was live through you. This time I'm going to eat you.*
 
@@ -115,11 +115,11 @@ On the morning of the fourth day he climbed the steps to the Master's study on t
 
 Ling Yuefeng was writing. He set down his brush and looked at his disciple's face for a moment. "You have come to tell me something you have not told me before."
 
-"Master really sees everything." Yuan grinned, then put the grin away and stood straight in front of the desk. "At my ceremony I promised I would never lie to you, so I'll say it plainly. Master knows I was born with the Sword Heart Body. What I haven't told anyone at the Villa is that every time my body enters a new realm, a Sword Tribulation comes down on me. Nine of them, one at the first level of each of the nine realms. The first came at six, when I entered the Elementary Profound Realm. The second came at nine, and the third at thirteen. Each time, the Sword Qi in all my sheaths turns on my own meridians at once, and there is thunder. My father's sword was in my hand every time, and it took part of the thunder each time."
+"Master really sees everything." Yuan grinned, then put the grin away and stood straight in front of the desk. "At my ceremony I promised I would never lie to you, so I'll say it plainly. Master knows I was born with the Sword Heart Body. What I haven't told anyone at the Villa is that every time my body enters a new realm, a Sword Tribulation comes down on me. Nine of them, one at the first level of each of the nine realms. The first came at six, when I entered the Elementary Profound Realm. The second came at nine, and the third at thirteen. Each time, the sword aura in all my sheaths turns on my own meridians at once, and there is thunder. My father's sword was in my hand every time, and it took part of the thunder each time."
 
 Ling Yuefeng's jade-like face stayed as it was, but he was silent for a long time. "…And now you stand at the tenth level of the True Profound Realm."
 
-"I could break through tonight. When I do, the fourth one comes." Yuan laid his hand flat on his chest. "The first three stayed inside my body. This one won't. The Sword Qi in my sheaths has been restless for four days, worse every day, and it was never like this before the first three. This time it will come down out of the sky."
+"I could break through tonight. When I do, the fourth one comes." Yuan laid his hand flat on his chest. "The first three stayed inside my body. This one won't. The sword aura in my sheaths has been restless for four days, worse every day, and it was never like this before the first three. This time it will come down out of the sky."
 
 Ling Yuefeng rose and went to the window, which looked out over the six summits. "The trial ground on the bare summit north of this peak. Nothing is built there, and in winter no one goes up except to be tested." He was quiet for a while. "In fifty years I have never heard of a body that calls down a tribulation of its own… Gu Yunting told me your childhood was hard, and he did not know why."
 

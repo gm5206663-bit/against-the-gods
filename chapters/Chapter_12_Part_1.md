@@ -139,7 +139,7 @@ Ling Yuefeng looked at him for a long time. "Then keep it. I will not make my di
 
 He let go of Yuan's wrist and went back behind the desk. "Elder Gu tells me that in your clan's hall you put three Sheath Swords in front of an Elder's throat, brow and heart. Show me one."
 
-Yuan opened his right hand. A point of white light appeared above his palm and lengthened into a small, sharp sword of Sword Qi, no longer than a finger.
+Yuan opened his right hand. A point of white light appeared above his palm and lengthened into a small, sharp sword, no longer than a finger, made of nothing but his sword aura.
 
 Ling Yuefeng watched it for several breaths. "That is your own art, and I will not put it into the Villa's manuals. But look at me instead of at it."
 

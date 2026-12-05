@@ -17,6 +17,8 @@ The author (W-144, verbatim in AUTHOR_WORDS) quoted my four questions back and w
 
 **Other modern things found by searching every word in the chapters against the English novel:** Chapter 06's "allowance" (now "more Profound Coins than you have ever held in your life"); "first layer / second layer" of the Heaven's Might Sword Art, where the novel says **stage** for progress in an art (changed in Chapters 14–21 and every record).
 
+- **"Sword Qi" → sword aura.** The English novel never prints "Sword Qi"; its word for 劍氣 is "sword aura" (with "sword force", Ch.162). I had kept "Sword Qi" as ours and offered the author the choice; under "use canon" that choice was his order already. Changed in 17 chapter files (93 places) and every record.
+
 Also: canon/facts.json O085 still carried the two hundred Purple that W-141 removed from the chapters; removed. Lesson L84.
 
 ## 119th pass · W-143 · 2026-12-04 · the research pass finished

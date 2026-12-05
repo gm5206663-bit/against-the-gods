@@ -73,7 +73,7 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 
 | Age | Sword | Cultivation |
 |---|---|---|
-| ~3 | first small practice sword under Yancheng; unusual ease with balance and line; first internal Sword Qi pain after repeated practice | |
+| ~3 | first small practice sword under Yancheng; unusual ease with balance and line; first internal sword aura pain after repeated practice | |
 | 4 | parents die; training pauses | |
 | 4–5 | Xiao Lie restarts: handling, stance, grip, drawing and sheathing, care of Hengliu, the simplest moves of the forms | |
 | 6 | | Elementary 1; **first Sword Tribulation**; severe internal pain |
@@ -81,7 +81,7 @@ The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, jo
 | 10 | forms 1–3 physically exact | |
 | ~11 | Sword Intent first visible; understands the forms as one exchange | |
 | 13 | | True 1; **third Tribulation**, worst of his childhood |
-| childhood | the thirty-entrance threshold: open sheaths start carrying the Sword Qi; the constant self-cutting ends | |
+| childhood | the thirty-entrance threshold: open sheaths start carrying the sword aura; the constant self-cutting ends | |
 | 14 | all five forms linked in practice; Hengliu restored | entrances keep opening |
 | ~15 | Sword Mind becomes distinct; Gu Yunting's test; Ling Yuefeng comes to see him and takes him as his own disciple | O053 |
 | by 16 | the Severing with real Intent against a foe who commits; three Sheath Swords | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |

@@ -37,7 +37,7 @@ The ice crystal split, then broke into a dozen glittering pieces, and turned int
 
 Yuan's eyes went wide, his heart jumping violently.
 
-Nobody in Floating Cloud City cultivated an Ice-attribute Profound Art, so ever since he was seven, when her hands first calmed the Sword Qi cutting through his meridians, he had told himself her blood simply ran cold, and his meridians had long since adapted to that cold until it felt like his own. It had never been her blood, but her Profound Energy.
+Nobody in Floating Cloud City cultivated an Ice-attribute Profound Art, so ever since he was seven, when her hands first calmed the sword aura cutting through his meridians, he had told himself her blood simply ran cold, and his meridians had long since adapted to that cold until it felt like his own. It had never been her blood, but her Profound Energy.
 
 His mind was already running: of the four great sects of the Blue Wind Empire, only one was built on ice, and only one took nothing but women.
 

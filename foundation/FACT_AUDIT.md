@@ -81,7 +81,7 @@ The author: "How many times i need don't put your morden thing's here,use canon 
 
 | Topic | Story | Canon | Why it stays |
 |---|---|---|---|
-| "Sword Qi" | the OC's own sword energy (Chapters 03–21) | the English prints "sword aura", "sword force", "sword beam" | it names his inborn Sword Heart's energy, marked AU in `TERMS.md` since Chapter 03; the author may ask for "sword aura" instead |
+| "Sword Qi" → **sword aura** (W-144) | the OC's own sword energy (Chapters 03–21) | the English prints "sword aura" and "sword force" (Ch.162), never "Sword Qi" | changed in every chapter and record when the author said "use canon"; no longer kept as ours |
 | "pellet store" | the Villa's place to exchange cores for pellets | the Profound Palace's "Profound Pellet Pavilion" (Ch.135) | that name belongs to the Palace; the Villa's own hall is not named by canon |
 | Stages of the Heaven's Might Sword Art | first and second stage ("layer" until W-144) | canon names forms, and measures progress in an art by stages | the measure of his progress (O078, O086) before he is taught the forms |
 

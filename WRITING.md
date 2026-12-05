@@ -135,7 +135,7 @@ The author: "Use canon style… write clear and clean and readable… the supern
 | Ellipses (…) | 6–14 | 0.6–4.3 |
 
 **Rules:**
-1. **Name it.** Profound Energy, Profound Strength, meridians, dantian, Profound Entrances, the bottleneck of the Nth level, Ice-attribute, Frozen Cloud Arts, Scarlet Flame bloodline, dragon might, Sword Qi. Never write "the door", "the knives" or "two currents in one bed" for something that has a name.
+1. **Name it.** Profound Energy, Profound Strength, meridians, dantian, Profound Entrances, the bottleneck of the Nth level, Ice-attribute, Frozen Cloud Arts, Scarlet Flame bloodline, dragon might, sword aura. Never write "the door", "the knives" or "two currents in one bed" for something that has a name.
 2. **Mechanics in order.** Where the energy enters (the palm, the Laogong point), where it goes (wrist, arm, meridians, dantian), what it does (frosts the meridian, burns the wine, presses the bottleneck), and the result in plain words. Canon gives numbers when it can: "faster by twenty or thirty percent" (Ch.19).
 3. **Show what can be seen and heard.** Glow and its colour (her ice is pale blue, his fire crimson, his eyes a red-gold glint), mist, frost, heat-haze, candle flames bending, and sound words in italics (*Ka-cha!*, *Boom!*, *Weng…*, *Hiss!*). These are the manhua's panels put into words.
 4. **Inner reaction stated.** "His heart jumped", "Yuan's eyes went wide", inner thoughts in italics (*The tenth level!*). The onlookers react aloud.

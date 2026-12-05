@@ -157,7 +157,7 @@ At the end of every month Yuan carried Hengliu to the forging hall. In the first
 
 In the third month Yuan did not leave when he had his sword back. "Elder Qiu, you taught me to read the stress in Hengliu's inner pattern when I was fourteen. Teach me the rest."
 
-Qiu Shouyi looked at him for a while without answering. Then he pointed at the bellows. Yuan worked the bellows for an apprentice's blank all afternoon, and in the last hour Qiu Shouyi let him hold the tongs while the smith struck. When the blank had cooled, the old smith gave it to him and told him to find the place where it would break. Yuan sent a thread of Sword Qi into it and found the place a finger's width from the tang, where the hammer had folded the steel unevenly.
+Qiu Shouyi looked at him for a while without answering. Then he pointed at the bellows. Yuan worked the bellows for an apprentice's blank all afternoon, and in the last hour Qiu Shouyi let him hold the tongs while the smith struck. When the blank had cooled, the old smith gave it to him and told him to find the place where it would break. Yuan sent a thread of sword aura into it and found the place a finger's width from the tang, where the hammer had folded the steel unevenly.
 
 "Every tenth day," Qiu Shouyi said, and turned back to his anvil. "Not more. You have a master already."
 
@@ -233,7 +233,7 @@ The third time it came in low and fast, and its claws went across his chest. The
 
 Its jaws came down at his throat. Yuan threw his left forearm across them, and with Dragon-scale Defence scarlet scales rose along the forearm from wrist to elbow. The teeth closed on the scales and did not go through. Then he let the fire in his blood out all at once. *Dragon Flame Eruption!* Flame burst from his whole body, and the blast threw the wolf off him and across the grass.
 
-He came up without his sword. The wolf came back at once, and Hengliu lay ten steps away behind it. Yuan did not go round it. A swordsman with the Sword Heart Body was never without a blade; that was what Body as the Blade meant. He drove Sword Qi from his sheaths out into the edge of his bare hand and met the wolf's foreleg with that edge as it struck. The edge of his hand cut through the tendon behind the wolf's knee, and the wolf went down on one side.
+He came up without his sword. The wolf came back at once, and Hengliu lay ten steps away behind it. Yuan did not go round it. A swordsman with the Sword Heart Body was never without a blade; that was what Body as the Blade meant. He drove sword aura from his sheaths out into the edge of his bare hand and met the wolf's foreleg with that edge as it struck. The edge of his hand cut through the tendon behind the wolf's knee, and the wolf went down on one side.
 
 He reached Hengliu in three steps and sent his own fire into it, the Scarlet Flame Sword, so that flame came out along the old sword's edge, and he drove it into the soft place under the wolf's jaw, where its back's iron did not reach.
 

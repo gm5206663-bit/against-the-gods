@@ -29,7 +29,7 @@ The Adaptation Talent acts on them in four ways:
 | Action | Meaning | Example |
 |---|---|---|
 | **Strengthens** | Raises a natural talent above its inborn level, and keeps raising it | Sword Intent is already strong at sixteen; his entrances stayed stable as they opened |
-| **Harmonizes** | Makes his natural talents work as one | The constitution's Sword Qi and the bloodline's Fire live in one body without harming it |
+| **Harmonizes** | Makes his natural talents work as one | The constitution's sword aura and the bloodline's Fire live in one body without harming it |
 | **Creates** | Turns repeated genuine experience into a new natural talent: practice → skill → instinct → natural talent → growing talent | Opening Qingyue's entrances can become a talent for treating Profound Veins (`NATURAL_TALENTS.md` §3) |
 | **Fuses** | Joins a bloodline, energy or inheritance he acquires with what he already has, making something new (O032) | **Author's future (W-47, O041):** after the Phoenix God and Dragon God trials it joins what he takes from them with his Scarlet Flame True Dragon blood into a Dragon-Phoenix God bloodline. Design (O042, W-108): three Dragon God drops and one phoenix drop joined with his line after both trials; the two fires repel before they mix, and the joining costs a long seclusion (`canon/study/TRIALS.md` §6.4) |
 
@@ -100,7 +100,7 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 
 - **Tier 1 · Mortal Foundation (now).**
   - A cultivator's body built since birth; cuts heal to faint lines overnight.
-  - All 54 entrances held stable; Sword Qi rests in them.
+  - All 54 entrances held stable; sword aura rests in them.
   - A sword form seen once can be copied by evening and mastered with practice.
   - He resists fire broadly; poisons only after he has survived them.
 - **Tier 2 · Profound.**
@@ -203,8 +203,8 @@ The three are separate foundations. Each one strengthens the others.
 | | Adaptation Talent | Nine-Tribulation Sword Heart Body | Scarlet Flame True Dragon bloodline |
 |---|---|---|---|
 | What it is | Innate talent of adaptation | Supreme innate constitution: Sword, Metal, Space | Complete, pure True Dragon bloodline, human-born |
-| What it gives | Growth of everything in him | Sword Qi, the 54 sword-sheath entrances, nine Sword Tribulations | Fire, dragon strength, dragon manifestations, the Virgin Seed |
-| What the Talent does for it | — | Helps his meridians bear the Sword Qi; makes each tribulation's gains permanent | Helps his body carry the blood; strengthens the manifestations |
+| What it gives | Growth of everything in him | sword aura, the 54 sword-sheath entrances, nine Sword Tribulations | Fire, dragon strength, dragon manifestations, the Virgin Seed |
+| What the Talent does for it | — | Helps his meridians bear the sword aura; makes each tribulation's gains permanent | Helps his body carry the blood; strengthens the manifestations |
 | What it gives the Talent | — | Each tribulation strengthens the Talent | Each step of the bloodline's growth strengthens the Talent |
 
 **The best it can be for him (the author, W-68, O046).** The Talent does not only help him carry the body and the blood: it has shaped each foundation, and his veins, entrances and natural talents, into the best version possible *for him*, fitted to one another. So his 54 are stronger than another man's 54 (O047), and the whole stack makes him almost invincible at his own realm (O048). The full list is `CHARACTER_STATS.md` §6. In paired circulation it adapts to her current, which is part of why he takes more from it (O051). And because the Talent keeps adapting, nothing it touches stands still (the author, W-69): the foundations, Hengliu's thunder (O052), the paired circulation and what grows from it all keep developing.
@@ -248,7 +248,7 @@ It is revealed only through results that pile up over many chapters. Each discov
 |---|---|
 | Permanent | the body of sixteen years; clean healing; 54 stable entrances; three tribulations; Returning Current art and forms; seven dragon manifestations (initial); Hengliu (use, repair) |
 | Developing | Sword Mind; Myriad Swords Return to Origin (three Sheath Swords; one held behind him through the whole Five Returning Forms without looking, Chapter 16); Sword Intent; the Heaven's Might Sword Art (first stage, day 29) and the winter's task of joining it to the Returning Current |
-| Resistances | fire (broad); his own Sword Qi (since childhood); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
+| Resistances | fire (broad); his own sword aura (since childhood); wine burned off by dragon yang (Chapter 04); Frozen Cloud cold received without harm (since seven; refined into his own circulation in Chapter 04); no poison yet |
 
 ### 9.3 Growth log
 

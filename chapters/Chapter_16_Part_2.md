@@ -14,7 +14,7 @@ That night Yuan sat in the cultivation room beneath his courtyard. For six days 
 
 The bottleneck gave way. His Profound Energy rushed through it, his meridians widened under the flood, and his dantian filled and kept filling. When it settled, he stood at the tenth level of the True Profound Realm.
 
-Then the Sword Qi in all fifty-four sword sheaths in his body stirred at once, very slightly. Yuan knew that feeling. He had felt it three times before, each time at the gate of a new realm, and the last time had been at thirteen, at the gate of the True Profound Realm. Above the tenth level lay the Spirit Profound Realm, and when he stepped into it, the fourth Sword Tribulation would come down on him.
+Then the sword aura in all fifty-four sword sheaths in his body stirred at once, very slightly. Yuan knew that feeling. He had felt it three times before, each time at the gate of a new realm, and the last time had been at thirteen, at the gate of the True Profound Realm. Above the tenth level lay the Spirit Profound Realm, and when he stepped into it, the fourth Sword Tribulation would come down on him.
 
 Yuan laughed aloud. In four days beside Qingyue he had climbed two levels. In four months at the Villa he had climbed five, with everything that Floating Cloud City had never been able to give him. *And it still isn't enough… not nearly enough!* He wanted the Spirit Profound Realm, and the Earth Profound Realm after it, and he wanted the tribulation that stood in his way as well. Everything the last three had done to him, at six, at nine and at thirteen, his body had taken and made its own.
 

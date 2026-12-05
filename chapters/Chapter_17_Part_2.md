@@ -118,9 +118,9 @@ Yuan drew Hengliu, sat down cross-legged on the stone with the sword across his 
 
 The barrier shattered. His Profound Energy poured through it, his dantian opened wider than it had ever been, and in that instant he stood at the first level of the Spirit Profound Realm!
 
-In that same instant the Sword Qi in all fifty-four of his sheaths rose together and turned on his meridians.
+In that same instant the sword aura in all fifty-four of his sheaths rose together and turned on his meridians.
 
-He had known this pain at six, at nine and at thirteen. This was the same pain, many times over. Fifty-four streams of Sword Qi cut into his meridians from fifty-four directions at once, as if his body were being cut apart from the inside. His whole body jerked, and blood rushed up into his mouth… He clenched his teeth, swallowed it, and laughed through the blood.
+He had known this pain at six, at nine and at thirteen. This was the same pain, many times over. Fifty-four streams of sword aura cut into his meridians from fifty-four directions at once, as if his body were being cut apart from the inside. His whole body jerked, and blood rushed up into his mouth… He clenched his teeth, swallowed it, and laughed through the blood.
 
 *Come on!*
 
@@ -144,7 +144,7 @@ The second stroke was heavier than the first, and it cost him less. His meridian
 
 "Is that all you have?" he shouted up at the cloud. "Again!"
 
-The third stroke came down, and as it struck, the Sword Qi in his fifty-four sheaths surged out through his whole body. Then, all over the mountain, swords began to tremble.
+The third stroke came down, and as it struck, the sword aura in his fifty-four sheaths surged out through his whole body. Then, all over the mountain, swords began to tremble.
 
 He turned his head. On the shoulder of the main peak, the thousands of swords of the Sword Management Terrace had risen out of their stone racks. They came without anyone subduing them. In one long, shining stream they crossed the gap between the main peak and the bare summit, and they came down around him and began to circle him, ring outside ring, every point turned outward, with the thunder falling through the middle. More swords came up over the snow from the practice grounds below and joined the rings.
 
@@ -240,7 +240,7 @@ Ling Jie opened his mouth, shut it again, and decided that he had heard nothing 
 
 He ran out. Yuan lay still and listened to his own body.
 
-The burns on his arms and chest were gone, and where they had been, the skin was new and smooth. The bones of his left palm were whole. His meridians were wider and tougher than they had ever been, and the old scars that his own Sword Qi had cut into them when he was small were gone. He had carried those scars all his life and had long since stopped noticing them, and he noticed now that they were not there. His Profound Energy ran through his meridians dense and heavy, and the tribulation thunder he had refined was mixed into it. The Sword Qi in his fifty-four sheaths was quiet now, and each sheath felt larger and fuller than before.
+The burns on his arms and chest were gone, and where they had been, the skin was new and smooth. The bones of his left palm were whole. His meridians were wider and tougher than they had ever been, and the old scars that his own sword aura had cut into them when he was small were gone. He had carried those scars all his life and had long since stopped noticing them, and he noticed now that they were not there. His Profound Energy ran through his meridians dense and heavy, and the tribulation thunder he had refined was mixed into it. The sword aura in his fifty-four sheaths was quiet now, and each sheath felt larger and fuller than before.
 
 *The first level of the Spirit Profound Realm…* He clenched his fist, felt the power in it, and the corners of his mouth curved up. *And that was only the fourth. Five more are waiting for me.*
 
@@ -272,7 +272,7 @@ He was still turning the bottle in his fingers when the smell of meat came throu
 - Qingyue realm: Spirit Profound 1, after seclusion (O055; her letter; Dongling at the Xia house passes the letters); all 54 entrances open, the Heavenly God's Spiritual Veins (O070), examined by the Palace Master herself; writes through her father (B-45)
 - Yun Che: the fourth level of the Elementary Profound Realm; 54 of 54 entrances open; more than fifty mature Fire Spirit Grass in the Sky Poison Pearl; six cuts and more on his left arm, a great deal of blood lost; swallowed the red bead (one of the Heretic God's five Seeds, Jasmine guesses); crimson flame over his whole body that does not burn
 - Location: Yuan in his courtyard at Heavenly Sword Villa, the third day after the tribulation; Yun Che in the Flame Dragon's cave in the Scarlet Dragon Prohibited Region, inside the crimson flame; Jasmine back in the Sky Poison Pearl; Xiao Lie and Lingxi at home with the Villa's token and Uncle Hong, no word from Che; Xiao Yulong still bedridden
-- Wounds: Yuan: burns on both arms and his chest, the left palm burned to the bone, meridians cut by his own Sword Qi; all healed in the three days; fever on waking · Yun Che: six cuts and more on his left arm; too weak to stand · Jasmine: alive; cannot use any Profound Energy for three months
+- Wounds: Yuan: burns on both arms and his chest, the left palm burned to the bone, meridians cut by his own sword aura; all healed in the three days; fever on waking · Yun Che: six cuts and more on his left arm; too weak to stand · Jasmine: alive; cannot use any Profound Energy for three months
 ### Butterflies shown
 - B1 B-46/O083 -> the fourth Sword Tribulation comes down on the bare summit north of the main peak, a black cloud over that summit alone; the Master, told first, keeps everyone at the edge and is refused when he offers to take a part of it
 - B2 B-46/O084 -> at the third stroke the thousands of swords of the Sword Management Terrace fly to the summit without being subdued and circle him; swords from the practice grounds follow; the Master's sword and his sons' swords pull and are held
@@ -297,7 +297,7 @@ SPENT: "by her next letter he would be standing in the Spirit Profound Realm bes
 - S4 · focal: Yun Che · source: Ch.54 ("Why did you save me?"; "I was saving myself"; "a very beautiful girl"; the 1.3 million; "Blood-soaked Jasmine"; his answer; "let me carry them with you")
 - S5 · focal: Jasmine · source: Ch.54 (she cannot understand his gentleness; his face becomes her brother's; the vow never to cry broken; the tears; "You can't bully your master like that"; three months; the bead; "don't touch my face"; back into the Pearl)
 - S6 · focal: Yun Che · source: Ch.54 (a girl's mood; he knew her heart; too weak for any beast; his own seven million seven hundred thousand; the bead swallowed; the crimson flame)
-- S7 · focal: Jiang Yuan · source: AU O083, O084; the step into the Spirit Profound Realm; the Sword Qi of the fifty-four; the cloud; the first three strokes taken in; the swords of the Terrace and of the practice grounds come and circle him
+- S7 · focal: Jiang Yuan · source: AU O083, O084; the step into the Spirit Profound Realm; the sword aura of the fifty-four; the cloud; the first three strokes taken in; the swords of the Terrace and of the practice grounds come and circle him
 - S8 · focal: Gu Yunting · source: AU O084, O083; the edge of the summit: "they're going into him"; the Master's sword and his sons' swords held; the white-bearded elder; Qiu Shouyi arrives and fears for the old repair
 - S9 · focal: Jiang Yuan · source: AU O083, O084; the fifth to the eighth strokes; the ninth met with the Heaven's Might Sword Art and brought back with the Returning Current Profound Art; the cloud breaks; a day and a night of refining; the swords let go; he falls
 - S10 · focal: Jiang Yuan · source: AU O083, O077; three days later: the fever and the hunger; Ling Jie by the door; the Villa Mistress came to the summit (told); the body healed and changed; the line on Hengliu gone; the Master's sealed bottles
