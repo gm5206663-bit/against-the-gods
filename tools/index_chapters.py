@@ -15,7 +15,7 @@ def main():
     print(f"{'#':>3}  {'status':<11} {'words':>6} {'scenes':>6}  canon base")
     for ch in chs:
         print(f"{ch.num:>3}  {ch.status:<11} {len(C.words(ch.prose)):>6} {len(ch.scenes()):>6}  {ch.card.get('CANON BASE', '—')[:60]}")
-    print(f"\n{len(chs)} chapter file(s) · {sum(1 for c in chs if c.status == 'accepted')} accepted")
+    print(f"\n{len(chs)} chapter(s) in {sum(len(c.files) for c in chs)} file(s) · {sum(1 for c in chs if c.status == 'accepted')} accepted")
 
 
 if __name__ == "__main__":

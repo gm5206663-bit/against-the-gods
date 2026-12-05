@@ -8,6 +8,10 @@ config through these functions, so a format change is made in one place
 Chapter file format (RULES §6):
 
     # Chapter NN — Title
+    (W-140: a chapter over 5k words is two files. Chapter_NN_Part_1.md holds the title line
+    '# Chapter NN — Title (Part One)', the card, the notes and '# Part One' with its scenes;
+    Chapter_NN_Part_2.md holds '# Chapter NN — Title (Part Two)', '# Part Two', its scenes
+    and the Footer for the whole chapter.)
     ```card
     STATUS: skeleton | draft | unaccepted | accepted
     CANON BASE: <novel chapter numbers + titles>
@@ -90,13 +94,26 @@ def fact_rows():
     return rows
 
 
+SPLIT_RE = re.compile(r"^Chapter_(\d+)_Part_([12])\.md$")
+
+
 class Chapter:
-    def __init__(self, path):
-        self.path = path
-        self.name = path.name
-        m = re.search(r"Chapter_(\d+)", path.name)
+    """One chapter. W-140: a chapter over 5k words is stored as two files,
+    Chapter_NN_Part_1.md (title, card, notes, '# Part One' and its scenes) and
+    Chapter_NN_Part_2.md (title, '# Part Two', its scenes and the Footer for the whole
+    chapter). The tools read the two files as one text in part order, so every gate
+    sees the chapter whole. self.name stays the chapter's logical name, Chapter_NN.md
+    (the key in ACCEPTED.json); self.files lists the files actually on disk."""
+
+    def __init__(self, path, parts=None):
+        files = list(parts) if parts else [path]
+        self.path = files[0]
+        self.files = files
+        m = re.search(r"Chapter_(\d+)", files[0].name)
         self.num = int(m.group(1)) if m else 0
-        self.text = path.read_text(encoding="utf-8")
+        self.name = f"Chapter_{self.num:02d}.md" if parts else files[0].name
+        self.split = bool(parts)
+        self.text = "\n".join(f.read_text(encoding="utf-8") for f in files)
         # card: the first ```card fenced block
         cm = re.search(r"```card\s*\n(.*?)```", self.text, re.S)
         self.card_text = cm.group(1) if cm else ""
@@ -112,7 +129,8 @@ class Chapter:
         self.footer = body[cut:] if cut != -1 else ""
         # strip title line and HTML comments from prose
         self.prose = re.sub(r"<!--.*?-->", "", self.prose, flags=re.S)
-        self.prose = re.sub(r"\A\s*# Chapter[^\n]*\n", "", self.prose)
+        # every '# Chapter' title line (a split chapter has one at the top of each file)
+        self.prose = re.sub(r"(?m)^# Chapter[^\n]*\n", "", self.prose)
         # W-134: a long chapter is split into two parts ("# Part One" / "# Part Two" lines before a
         # titled scene). The markers are structure, not prose: they are cut from the prose and kept
         # as the list self.parts (title, prose) so that length can be measured part by part.
@@ -161,7 +179,24 @@ def chapters(include_skeletons=True):
     d = ROOT / "chapters"
     if not d.is_dir():
         return []
-    chs = [Chapter(p) for p in sorted(d.glob("Chapter_*.md"))]
+    singles, split = {}, {}
+    for p in sorted(d.glob("Chapter_*.md")):
+        m = SPLIT_RE.match(p.name)
+        if m:
+            split.setdefault(int(m.group(1)), {})[int(m.group(2))] = p
+        else:
+            mm = re.match(r"^Chapter_(\d+)\.md$", p.name)
+            if mm:
+                singles[int(mm.group(1))] = p
+    chs = []
+    for n, p in singles.items():
+        if n in split:
+            raise SystemExit(f"chapters/: Chapter {n:02d} exists both whole ({p.name}) and split into parts — keep one form (W-140)")
+        chs.append(Chapter(p))
+    for n, ps in split.items():
+        if sorted(ps) != [1, 2]:
+            raise SystemExit(f"chapters/: Chapter {n:02d} is split but has part file(s) {sorted(ps)} — a split chapter has Part_1 and Part_2 (W-140)")
+        chs.append(Chapter(ps[1], parts=[ps[1], ps[2]]))
     chs.sort(key=lambda c: c.num)
     return chs if include_skeletons else [c for c in chs if not c.is_skeleton]
 

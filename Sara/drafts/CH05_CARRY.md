@@ -2,7 +2,7 @@
 
 **Owns: two finished scenes moved out of Chapter 04 on 2026-12-01 (W-44) to keep it inside the 4–5k length; they open Chapter 05 ("that same night"). Coverage beats 64–65 move with them.**
 
-> **Used 2026-12-01 (W-51):** both scenes open `chapters/Chapter_05.md` (the Pearl scene extended), and the mark is seen there at breakfast. This file is kept as the record of the move.
+> **Used 2026-12-01 (W-51):** both scenes open Chapter 05 (now `chapters/Chapter_05_Part_1.md`, split into two files in W-140; the Pearl scene extended), and the mark is seen there at breakfast. This file is kept as the record of the move.
 
 ---
 

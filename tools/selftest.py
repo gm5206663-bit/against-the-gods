@@ -208,6 +208,26 @@ def revision_with_hash(d):
     (d / "REVISION_new.md").write_text("# Revision\n**Owns: the record.**\nChapter_01.md, body sha256 " + check.body_hash(ch)[:12] + "\n", encoding="utf-8")
 
 
+def split_fixture(footer_in_part1=False):
+    """W-140: store the fixture chapter as Chapter_01_Part_1.md + Chapter_01_Part_2.md."""
+    def f(d):
+        whole = d / "chapters" / "Chapter_01.md"
+        text = whole.read_text(encoding="utf-8")
+        head, foot = text.split("## Footer", 1)
+        head = head.replace("# Chapter 01 — Fixture", "# Chapter 01 — Fixture (Part One)", 1)
+        cut = head.index("```", head.index("```card") + 3) + 3
+        head = head[:cut] + "\n\n# Part One\n" + head[cut:]
+        part2 = "# Chapter 01 — Fixture (Part Two)\n\n# Part Two\n\n## The Wall\n\nLan Ye stood by the wall until the bell.\n\n"
+        if footer_in_part1:
+            p1, p2 = head + "## Footer" + foot, part2
+        else:
+            p1, p2 = head, part2 + "## Footer" + foot
+        (d / "chapters" / "Chapter_01_Part_1.md").write_text(p1, encoding="utf-8")
+        (d / "chapters" / "Chapter_01_Part_2.md").write_text(p2, encoding="utf-8")
+        whole.unlink()
+    return f
+
+
 CH = "chapters/Chapter_01.md"
 NO_FROST = lambda t: t.replace("Frost Step", "the drill")  # noqa: E731
 WATCHER_PROSE = "\n".join(["Lan Ye watched the elders.", "Lan Ye listened to the rain.", "Lan Ye stood by the wall.",
@@ -249,6 +269,9 @@ MUTATIONS = [
     ("STATUS disagrees with footer", "sync_audit", sub("STATUS.md", "- Stage: 3", "- Stage: 2"), "two copies disagree", True),
     ("banned cliff", "lint_prose", sub(CH, "Night came down", "Little did they know it. Night came down"), "LOCK", True),
     ("duplicate paragraph", "lint_prose", sub(CH, "\n---\n\nThe elders", "\nLan Ye crossed the courtyard before the bell, sleeves tied back, and set his palm against the cold training post. Frost Step answered him; the flagstones under his heel whitened in a thin ring.\n\n---\n\nThe elders"), "DUPLICATE", True),
+    ("chapter over 5,000 words kept in one file (W-140)", "check", sub(CH, "Night came down", "Lan Ye walked on. " * 1700 + "Night came down"), "SPLIT", True),
+    ("split chapter with its Footer in Part_1 (W-140)", "check", split_fixture(footer_in_part1=True), "Footer belongs", True),
+    ("split chapter in two files is read as one, not red (W-140)", "check", split_fixture(), "SPLIT", False),
     ("split chapter with three parts (W-134)", "lint_prose", sub(CH, "Night came down", "\n# Part One\n\n# Part Two\n\n# Part Two\n\nNight came down"), "PARTS", True),
     ("sentient talent", "lint_prose", sub(CH, "Night came down", "The talent whispered a warning. Night came down"), "SENTIENT", True),
     ("canon copied into narration", "lint_prose", sub(CH, "Night came down", CANON_LINE + " Night came down"), "CANON COPY", True),

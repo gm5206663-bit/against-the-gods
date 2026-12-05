@@ -135,7 +135,7 @@ STAGING: <authored material with O### rows, or none>
 OC PRESENT: yes | no — <the cause, shown as a scene>
 ```
 <prose; scenes separated by a line '---' or a '## ' heading>
-<a chapter over 5,000 words is in two parts (W-134): a line '# Part One' before its first titled scene and '# Part Two' before the titled scene nearest the middle; the markers are not prose>
+<a chapter over 5,000 words is in two parts (W-134): a line '# Part One' before its first titled scene and '# Part Two' before the titled scene nearest the middle; the markers are not prose. The parts are two files (W-140): Chapter_NN_Part_1.md (title '(Part One)', card, notes, Part One) and Chapter_NN_Part_2.md (title '(Part Two)', Part Two, then the Footer for the whole chapter)>
 ## Footer
 ### State
 - <Line>: <value>

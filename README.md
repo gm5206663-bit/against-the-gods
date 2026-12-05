@@ -51,7 +51,7 @@ Against the Gods — Project (Current)/
 │                        study/ (topic studies: power system, dragons, bodies, dual cultivation,
 │                        trials, Qingyue, Heavenly Sword Villa, donghua ep.1–3)
 ├── tools/               the sixteen-layer suite + brief, accept, seal, private_history (table below)
-├── chapters/            Chapter_NN.md, ACCEPTED.json (the author's acceptances)
+├── chapters/            Chapter_NN.md (a chapter of 5,000 words or fewer), or Chapter_NN_Part_1.md + Chapter_NN_Part_2.md (a chapter over 5,000, W-140); ACCEPTED.json (the author's acceptances, keyed Chapter_NN.md)
 └── Sara/                Sara's workshop: tracked, except her private files (W-67, `Sara/README.md`)
 ```
 

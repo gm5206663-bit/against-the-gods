@@ -29,6 +29,8 @@ A chapter outside the band fails RULES gate 10. Choose the levels by chapter typ
 
 **Two parts (USER, W-134: "Split into two parts").** When the source beats a chapter must walk (L54) need more than 5,000 words, the chapter is not cut and not renumbered. It is split into **Part One** and **Part Two** at the titled scene nearest its middle (`# Part One` / `# Part Two` lines, RULES §6). Each part is measured by itself (1,800–5,000, `style.part_words`); a split chapter has exactly two parts (lint PARTS fails otherwise). Fifteen chapters were split on 2026-12-04: 03, 04, 05, 06, 07, 09, 10, 11, 12, 13, 14, 15, 16, 17, 20.
 
+**Two files (USER, W-140: "Chapters who crose 5 thousands split them into two parts"; asked, the author chose "Two files, same chapter number").** The two parts are two files: `Chapter_NN_Part_1.md` holds the title line "# Chapter NN — Title (Part One)", the card, the chapter notes and `# Part One` with its scenes; `Chapter_NN_Part_2.md` holds "# Chapter NN — Title (Part Two)", `# Part Two`, its scenes and the Footer for the whole chapter. The chapter number stays the same and nothing is renumbered. The tools read the two files as one chapter (`tools/_common.py`), and `tools/check.py` fails a chapter over 5,000 words kept in one file. Seventeen chapters were moved into two files on 2026-12-04: 03, 04, 05, 06, 07, 09, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21; the prose, card and footer were checked unchanged by hash. Chapters 01, 02, 08 and 18 are under 5,000 and stay whole.
+
 ---
 
 ## 3 · Dialogue share

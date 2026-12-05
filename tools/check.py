@@ -19,6 +19,9 @@ Mechanically checkable parts of RULES §1 and LESSONS:
              record at the time (G8, L55; naming the chapter alone once let two
              edits through unrecorded)
   COUNTS     soft warn on hard-coded counts in prose (L-10)
+  SPLIT      a chapter over 5,000 words is two files, Chapter_NN_Part_1.md (the card,
+             Part One) and Chapter_NN_Part_2.md (Part Two and the Footer); a chapter
+             of 5,000 or fewer stays one file (the author, W-134, W-140)
 
 A PASS here is a claim about structure only — not canon truth, not quality (H1).
 Usage: python3 tools/check.py [--quiet]
@@ -138,6 +141,20 @@ def run():
                 rep.bad(f"CITATIONS: {tag} cites {cid} — no such row (L-08)")
             elif rows[cid].get("grade") in {"withdrawn", "rejected"} or rows[cid].get("status") in {"withdrawn", "rejected"}:
                 rep.bad(f"WITHDRAWN: {tag} cites {cid}, which is {rows[cid].get('grade')} (G7)")
+        # SPLIT (W-140): over 5k words means two files; the card opens Part 1, the Footer closes Part 2
+        nw = len(C.words(ch.prose))
+        if not ch.is_skeleton and nw > 5000 and not getattr(ch, "split", False):
+            rep.bad(f"SPLIT: {tag} is {nw} words in one file — a chapter over 5,000 is two files, "
+                    f"Chapter_{ch.num:02d}_Part_1.md and Chapter_{ch.num:02d}_Part_2.md (W-134, W-140)")
+        if getattr(ch, "split", False):
+            t1 = ch.files[0].read_text(encoding="utf-8")
+            t2 = ch.files[1].read_text(encoding="utf-8")
+            if "```card" not in t1 or "```card" in t2:
+                rep.bad(f"SPLIT: {tag}: the card belongs at the top of Part_1 only (W-140)")
+            if "## Footer" in t1 or "## Footer" not in t2:
+                rep.bad(f"SPLIT: {tag}: the Footer belongs at the end of Part_2 only (W-140)")
+            if not re.search(r"(?m)^# Part One", t1) or not re.search(r"(?m)^# Part Two", t2):
+                rep.bad(f"SPLIT: {tag}: Part_1 carries '# Part One' and Part_2 carries '# Part Two' (W-134, W-140)")
         if re.search(r"\b(realm|level|rank|grade)\s*\d{2,}\b", ch.prose, re.I):
             rep.warn(f"COUNTS: {tag} may hard-code a count in prose (L-10)")
         if ch.status == "accepted" and ch.name not in accepted:

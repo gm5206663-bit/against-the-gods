@@ -4,6 +4,16 @@
 
 ---
 
+## 116th pass · W-140 · 2026-12-04 · chapters over 5,000 words split into two files
+
+The author (W-140, verbatim in AUTHOR_WORDS): "Chapters who crose 5 thousands split them into two parts". Every chapter over 5,000 already had Part One and Part Two since W-134, but as two headings inside one file. Asked which form he meant; he chose "Two files, same chapter number".
+
+**Done.**
+- Seventeen chapters (03, 04, 05, 06, 07, 09, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21) are now `Chapter_NN_Part_1.md` (title "(Part One)", card, notes, Part One) and `Chapter_NN_Part_2.md` (title "(Part Two)", Part Two, the Footer for the whole chapter). Chapters 01, 02, 08 and 18 are 5,000 words or fewer and stay whole. Chapter numbers are unchanged.
+- Proof that no word moved: the prose, card and footer of all twenty-one chapters were hashed before and after the split (whitespace normalised), and every part's word count compared; 0 differences.
+- `tools/_common.py` reads a split chapter's two files as one chapter (its logical name stays `Chapter_NN.md`, the ACCEPTED.json key) and stops with an error if a chapter exists both whole and split, or has only one part file. `tools/check.py` gains SPLIT: a chapter over 5,000 kept in one file fails, the card must open Part_1 and the Footer must close Part_2. Three selftest mutations prove it (93 mutations, 0 problems). `ensemble_brief.py` and `index_chapters.py` read through the reader.
+- Records: WRITING §2 ("Two files"), RULES §6, README layout, STATUS ledger, LESSONS L81, AUTHOR_WORDS (the message and the answer).
+
 ## 115th pass · W-139 · 2026-12-04 · owed items closed; Chapter 21 written
 
 The author (W-139, verbatim in AUTHOR_WORDS): "Continue".

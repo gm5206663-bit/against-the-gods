@@ -51,7 +51,7 @@ def footer_block(ch, name):
 def main():
     chs = C.chapters(include_skeletons=False)
     last = chs[-1]
-    text = C.read(f"chapters/Chapter_{last.num:02d}.md")
+    text = last.text  # W-140: a split chapter is two files; the reader joins them
     out = [f"# ENSEMBLE BRIEF — for Chapter {last.num + 1:02d}", "",
            f"Built from Chapter {last.num:02d}'s footer and the cast cards. Every line below is either "
            "carried onto the page, placed offstage on purpose, or held with a reason in "
