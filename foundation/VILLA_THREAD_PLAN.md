@@ -94,7 +94,7 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 
 | Day | What he receives | From / by what rule |
 |---|---|---|
-| 6 | token, spatial ring, the courtyard over a gathering point, cultivation room, weekly stipend (10 medium Profound Recovering, 3 Bone Quenching, 3 Profound Quenching, 2 small Heaven Returning, 100 purple coins) | the Master; the personal disciple's rule (exists; make the envy at the store and the effect seen) |
+| 6 | token, spatial ring, the courtyard over a gathering point, cultivation room, weekly stipend (10 medium Profound Recovering, 3 Bone Quenching, 3 Profound Quenching, 2 small Heaven Returning; no coins in the issue, as canon's Ch.135 issue has none) and, once, 100 Purple Profound Coins from the Master (W-141 fix: Chapter 12 had read as if the hundred came every week) | the Master; the personal disciple's rule (exists; make the envy at the store and the effect seen) |
 | 16 | the ceremony gifts: Han Song's high-grade Bone Quenching Pellets; a Spirit Profound Beast Core; the profound silk inner vest (Ling Wugou); his father's token (Gu Yunting) | elders (exists; Han Song's bottle named and used) |
 | 29 | first layer of the Heaven's Might Sword Art | the Master (exists) |
 | about 60 | **the Villa's sword manual pavilion opened to him**: one footwork art of the Villa, chosen by him and approved by the Master | the Master's reward for the first layer in twelve days (new; WORKING) |

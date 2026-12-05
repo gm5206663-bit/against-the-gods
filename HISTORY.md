@@ -4,6 +4,19 @@
 
 ---
 
+## 117th pass · W-141 · 2026-12-04 · every coin, pellet and gift collected and checked
+
+The author (W-141, verbatim in AUTHOR_WORDS): "What you ever write Purple Profound Coins and pills and others All things in your original you create". Collected every material thing from the chapter text into `foundation/RESOURCES.md` and checked each against canon's prices (Ch.40, 56, 58, 59, 93, 96, 107, 120, 135, 141, 143, read from the study texts).
+
+**Mistakes found and fixed.**
+- Chapter 12 listed "a hundred Purple Profound Coins" inside the week's pellets, and its footer put them in "the weekly issue", while Chapter 16 spent "the hundred he had not touched since his first day". Canon's issue (Ch.135) pays no coins. The Master now gives the hundred once, in his own words.
+- Chapter 19 put two hundred Purple a week into the first three's issue (about 67 years of a household's income weekly, never seen again). Removed; the issue is pellets only.
+- Chapter 12's plain silver spatial ring held "a space a few metres across"; canon's silver ring is about one cubic metre (Ch.107). Fixed.
+- Chapter 21: "the cores out of nine bodies, and the leader's last" counted ten, but the fight kills eight and the leader. Fixed to "the eight bodies"; the footer and STATUS count nine cores and twenty-eight Bone Quenching Pellets.
+- `characters/VILLA.md` and `foundation/VILLA_THREAD_PLAN.md` brought into line.
+
+**Records:** RESOURCES (new; FOUNDATION index and README), LESSONS L82, AUTHOR_WORDS.
+
 ## 116th pass · W-140 · 2026-12-04 · chapters over 5,000 words split into two files
 
 The author (W-140, verbatim in AUTHOR_WORDS): "Chapters who crose 5 thousands split them into two parts". Every chapter over 5,000 already had Part One and Part Two since W-134, but as two headings inside one file. Asked which form he meant; he chose "Two files, same chapter number".

@@ -204,7 +204,7 @@ His left forearm was black and swollen under the torn sleeve, and a wolf's tooth
 
 He felt the barrier of the next level stir inside his body, very faintly, and he held it down. A man in the middle of a breakthrough could not move, and three burned wolves were still somewhere on the slope above him.
 
-He cut the cores out of nine bodies, and the leader's last.
+He cut the cores out of the eight bodies, and the leader's last.
 
 The steward at the lodge wrote them in the register one by one under his name, slowly, and when he came to the leader's core he weighed it in his hand and looked up at the boy in the torn robe for a long time. "The fourth level," he said. "The elders were going to send two men at the end of the month."
 
