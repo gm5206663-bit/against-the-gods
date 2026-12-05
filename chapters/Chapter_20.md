@@ -101,7 +101,7 @@ Ling Yun was there too. He was the Villa Master's elder son, and he had watched 
 
 The two of them took their places ten metres apart.
 
-Yuan did not underestimate him. Ling Jie had settled his first level for seventy days, and Yuan for six, and Ling Jie's swordsmanship was far above his realm. But after the fourth Sword Tribulation, Yuan's own Profound Energy was much denser than that of an ordinary first level, and the thunder he had refined from the nine strokes now ran through his Sword Qi. And in four months of mornings he had learned Ling Jie's habit: he always opened with the first layer of the Heaven's Might Sword Art at his full strength. Ling Jie had never once felt the thunder. Yuan meant to meet his first stroke head-on and let him feel it.
+Yuan took him seriously. Ling Jie had settled his first level for seventy days, and Yuan for six, and Ling Jie's swordsmanship was far above his realm. But after the fourth Sword Tribulation, Yuan's own Profound Energy was much denser than that of an ordinary first level, and the thunder he had refined from the nine strokes now ran through his Sword Qi. And in four months of mornings he had learned Ling Jie's habit: he always opened with the first layer of the Heaven's Might Sword Art at his full strength. Ling Jie had never once felt the thunder. Yuan meant to meet his first stroke head-on and let him feel it.
 
 "Begin!" said Ling Yun.
 
@@ -127,7 +127,7 @@ Ling Jie stopped shaking his arm. He gripped his sword in both hands, and his fa
 
 His sword split into silhouettes that came at Yuan from three sides at once, and the whole square drew in its breath. None of the inner disciples watching could have taken it.
 
-But Yuan had seen this form twice before, on day 7, and he had seen its flaw then. Every silhouette came from the one sword, so they crossed at three points, and at those three points the formation was weakest. He did not need to look for them. He knew where every silhouette on all three sides of him was, and his Sword Intent was already on the three points before the silhouettes reached them.
+But Yuan had seen this form twice before, on day 7, and he had seen its flaw then. Every silhouette came from the one sword, so they crossed at three points, and at those three points the formation was weakest. He knew where every silhouette on all three sides of him was, and his Sword Intent was already on the three points before the silhouettes reached them.
 
 Six points of light left the sheaths in his body together. Three of them struck the three crossing points at the same instant, and the silhouettes of Elegant Upheaval scattered. The other three went on along their own lines, and one of them changed its line in the air. Then all six stopped. One hung a finger's width from Ling Jie's throat, one at his heart, and one at each wrist and each knee. Not one of them trembled, and Yuan had set all six without measuring.
 
@@ -143,7 +143,7 @@ The six Sheath Swords went back into Yuan's body. Ling Jie sheathed his sword wi
 
 "Then bring two bowls tomorrow," Yuan said. "Beating you makes me hungry."
 
-"You…!" Ling Jie stamped his foot, turned and ran off towards the training ground behind the main hall. Everyone saw that he did not go towards his mother's courtyard.
+"You…!" Ling Jie stamped his foot, turned and ran off towards the training ground behind the main hall. Everyone saw that he went the opposite way from his mother's courtyard.
 
 Ling Yun walked over to Yuan and spoke in a voice the others could not hear. "Except for you, Little Jie has never lost like that to anyone of his own age. Thank you for not holding back. If you had let him win, he would have known, and he would never have forgiven you."
 
@@ -155,13 +155,13 @@ Ling Yun's courtyard stood on the main peak below his father's, with a bare ston
 
 "Don't," Yuan said. "I've felt the seventh level of the Spirit Profound Realm. I haven't felt the Earth Profound Realm. I want to know how heavy it is."
 
-Ling Yun looked at him for a moment, and then he nodded and did not hold back.
+Ling Yun looked at him for a moment, and then he nodded and let out his full strength.
 
 His first stroke came with the weight of the first level of the Earth Profound Realm behind it, and it was the first layer of the Heaven's Might Sword Art, struck by a man who had practised it since he was six. Yuan met it with Backwash, and Backwash turned it a finger's width, no more. The rest of it threw him across the yard. He rolled once, came up on his feet against the wall, and spat out a mouthful of blood.
 
 "Again," he said, and he was smiling.
 
-The second stroke he did not meet at all. Ling Yun moved the way a man of the Earth Profound Realm moves, and Yuan could not follow it with his eyes, so he did not use his eyes. He knew where Ling Yun was in the yard as he knew where his own hands were, and he went with the Sword-Following Steps along the line of the stroke instead of across it. The stroke went past him by the width of his sleeve and cut the sleeve off at the shoulder.
+The second stroke he did not meet at all. Ling Yun moved the way a man of the Earth Profound Realm moves, too fast for Yuan's eyes, so Yuan stopped using his eyes. He knew where Ling Yun was in the yard as he knew where his own hands were, and he went with the Sword-Following Steps along the line of the stroke instead of across it. The stroke went past him by the width of his sleeve and cut the sleeve off at the shoulder.
 
 At the third, Ling Yun's sword came in where Yuan's weight had been, and Yuan was no longer there. Six Sheath Swords came at Ling Yun from six sides. Ling Yun's Profound Energy broke five of them in the air with one turn of his blade. The sixth had changed its line halfway, and it went past his guard and touched the cloth over his heart and vanished.
 
@@ -175,7 +175,7 @@ Not everyone at the edge of the square was as pleased. A few of the inner discip
 
 "Two exchanges against the young master… Hmph. Now he has Zhuang Yifan's place among the first three as well, and the first three's issue. The Master's whole storehouse goes into one outsider, and a Frozen Cloud outsider at that. Of course he wins…"
 
-Yuan heard it, and he did not bother to turn his head.
+Yuan heard it, and he kept walking without turning his head.
 
 He went back to his courtyard and took out the letter to Qingyue that still lay unsent in his spatial ring. At the end of it he added one more line: *The Villa Mistress here hates Frozen Cloud. She called you a witch to my face. I told her your name and said I would bring you up the mountain so that she could say it to you herself. So get strong, Qing Lian. I promised her.*
 
@@ -203,7 +203,7 @@ In a corner where nobody could see him, Yun Che took out a small bottle of medic
 
 "What are you doing?" Jasmine asked curiously.
 
-Yun Che did not answer. When he raised his face again, it was the hard, stern, deathly pale face of a middle-aged man. A little powder turned his hands dry and withered. Then he changed his black clothes for an old, worn cloak and put on a bamboo hat that hid half his face.
+Yun Che kept silent. When he raised his face again, it was the hard, stern, deathly pale face of a middle-aged man. A little powder turned his hands dry and withered. Then he changed his black clothes for an old, worn cloak and put on a bamboo hat that hid half his face.
 
 "You even know how to disguise yourself?" Jasmine cried out in astonishment.
 
@@ -217,7 +217,7 @@ The inside of the Guild was very wide and heavy with silence. On the huge shelve
 
 Behind the counter stood a man in his thirties. Even at the sight of Yun Che's strange disguise, he only glanced at him once. "Buying or selling?"
 
-Yun Che did not waste a word. He raised his right hand and set three scarlet pills down on the counter. "Fire Spirit Pills, three of them," he said coldly. "Name a price!"
+Yun Che wasted no words. He raised his right hand and set three scarlet pills down on the counter. "Fire Spirit Pills, three of them," he said coldly. "Name a price!"
 
 He had refined them in the Sky Poison Pearl from the Fire Spirit Grass he had taken from the Flame Dragon's cave.
 
@@ -329,7 +329,7 @@ Ling Jie kept his word. Every morning he came to the square with two bowls of ri
 
 On day 154 the next week's pellets were due, the first issue of the inner court's first three, and Yuan took his token to the pellet store on the main peak, as he did every seventh day. The store kept the Villa's pellets for all six summits. Its rule was the Villa's rule: no fighting inside it or on the paths around it, and any quarrel between disciples went to the square under the three-exchange rule with a judge.
 
-A group of inner disciples was standing outside the door. Two of them had stood behind Zhuang Yifan on the square on day 148. The taller was Shao Kuan, who had sneered at him on the path to the forging hall on day 147, twenty-one years old and at the fourth level of the Spirit Profound Realm; the other was Fang Lie, nineteen, at the third level. Both had trained under Zhuang Kui's line for years, and both had watched their senior brother lose. When they saw Yuan coming, they did not move out of his way.
+A group of inner disciples was standing outside the door. Two of them had stood behind Zhuang Yifan on the square on day 148. The taller was Shao Kuan, who had sneered at him on the path to the forging hall on day 147, twenty-one years old and at the fourth level of the Spirit Profound Realm; the other was Fang Lie, nineteen, at the third level. Both had trained under Zhuang Kui's line for years, and both had watched their senior brother lose. When they saw Yuan coming, they stayed where they were, in his way.
 
 "The Master's storehouse really is generous," Shao Kuan said, loudly enough for everyone at the door to hear. "Profound Recovering Pellets, fifteen every week now, the first three's issue that Zhuang Yifan drew until six days ago, and an Earth Profound Artifact for a sword. It must be nice. The Villa pays for all of it, and all he thinks about is his Frozen Cloud wife up north."
 
@@ -357,7 +357,7 @@ Shao Kuan opened his mouth and closed it again. Fang Lie looked at the ground.
 
 "They didn't dare," someone said, very quietly.
 
-Yuan went in, drew his pellets, and came out again, and nobody stood in his way. Behind him the whispering began again as soon as he was out of earshot. He did not care.
+Yuan went in, drew his pellets, and came out again, and nobody stood in his way. Behind him the whispering began again as soon as he was out of earshot. He let them whisper.
 
 On day 164 he spent his first day and night in the cultivation chamber under the main peak, where the Profound Energy of the whole range gathered so thick that a disciple of the True Profound Realm could not sit in it for an hour. Yuan sat in it for twelve, and ran the route of the second layer the whole time. On the night of day 165, the seventeenth night since the Master had shown him the route, the energy did not turn back.
 

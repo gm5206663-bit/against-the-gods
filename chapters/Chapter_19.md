@@ -55,7 +55,7 @@ His first stroke came with the full weight of the seventh level of the Spirit Pr
 
 "Ha…!" Someone in the crowd let out a breath. "Six levels is six levels after all…"
 
-Yuan did not even hear him. He stood where the stroke had pushed him and turned his wrist once, and in his eyes there was a gleam of something that looked very much like greed. *So that's how heavy the seventh level is. Good. Let me feel it again.*
+Yuan paid him no attention. He stood where the stroke had pushed him and turned his wrist once, and in his eyes there was a gleam of something that looked very much like greed. *So that's how heavy the seventh level is. Good. Let me feel it again.*
 
 Zhuang Yifan pressed forward and struck a second time. Yuan gave ground, but only one step. Zhuang Yifan's eyes narrowed; he had expected the boy to fall. He changed his sword at once, and his third stroke came short and fast, so that there would be no time to read it. At the third Yuan gave no ground at all. Every exchange with someone above him had always taught his body how to answer that weight, and since the fourth Sword Tribulation the lesson came faster than ever. Within three exchanges, the strength of the seventh level of the Spirit Profound Realm was no longer a strength he did not know.
 
@@ -211,7 +211,7 @@ Yuan sat down across from him.
 
 "Then I'll keep winning, Master," Yuan said, "until he gets tired of thinking."
 
-Ling Yuefeng did not answer that. "Ling Yun told you the inner court's rule this morning. From the next seventh day the pellet store will give you the issue of the inner court's first three: fifteen medium Profound Recovering Pellets, five Bone Quenching Pellets, five Profound Quenching Pellets, three small Heaven Returning Pellets and two hundred Purple Profound Coins. And one day and one night each month in the cultivation chamber under the main peak, where the range's Profound Energy gathers thickest. Zhuang Yifan had that day until this morning."
+Ling Yuefeng let that pass. "Ling Yun told you the inner court's rule this morning. From the next seventh day the pellet store will give you the issue of the inner court's first three: fifteen medium Profound Recovering Pellets, five Bone Quenching Pellets, five Profound Quenching Pellets, three small Heaven Returning Pellets and two hundred Purple Profound Coins. And one day and one night each month in the cultivation chamber under the main peak, where the range's Profound Energy gathers thickest. Zhuang Yifan had that day until this morning."
 
 "Then his grandfather will be even happier with me, Master."
 
@@ -227,7 +227,7 @@ Yuan's eyes lit up, and for a moment he forgot to look cheeky at all. "Master…
 
 "I wasn't going to." Ling Yuefeng picked up his tea again. "Go."
 
-That night Yuan did not sleep. He went down into the cultivation room beneath his courtyard and sat there until dawn, and tried everything his body could do, one thing after another.
+That night Yuan stayed awake. He went down into the cultivation room beneath his courtyard and sat there until dawn, and tried everything his body could do, one thing after another.
 
 The route of the second layer would not go through yet; his Profound Energy turned back halfway down the arm, as the first layer's once had at the elbow. He laughed at it and tried forty times before he let it rest.
 
@@ -261,7 +261,7 @@ But the grey wolf's body went straight through the youth's body and smashed into
 
 Only then did the youth's image fade away. A fist full of Profound Energy came down from the wolf's right side and struck the top of its head with all its strength. The grey wolf gave one terrible howl and died, with blood running from its eyes, ears, nose and mouth.
 
-Yun Che did not even glance at it. He brushed off his hands and walked on.
+Yun Che walked past it without a glance. He brushed off his hands and walked on.
 
 "To finish the first stage of Star God's Broken Shadow completely in just one month," Jasmine said, and she could not help saying it. "Your sixteen years as a cripple were a waste of your comprehension." She had thought that it would take him at least three months to grasp the first stage even partly. She had never imagined that he would perfect it in a single month and use it as freely as walking.
 

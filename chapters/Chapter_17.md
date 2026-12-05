@@ -25,7 +25,7 @@ The results are seen and tested in Chapter 18 (Qiu Shouyi on Hengliu; the Sheath
 
 Yun Che called her name again and again, and his heart clenched tighter each time. Four months ago she had killed two men of the Spirit Profound Realm, and the poison had made her writhe in pain afterwards. Today she had killed a true dragon of the Emperor Profound Realm in a single strike. The Profound Strength she had used today was more than the Profound Strength she had used then by heaven and earth, and the poison now raging in her soul was more than ten times worse.
 
-She had known what killing the Flame Dragon would cost her. She had killed it anyway, because if she had not, the dragon would have killed him, and if he died, she died with him.
+She had known what killing the Flame Dragon would cost her. She had killed it anyway, because otherwise the dragon would have killed him, and if he died, she died with him.
 
 *She warned me three times on the way into the cave.* She had told him that a true dragon's treasures always carried its Profound Imprint and could never be taken easily. He had gone on without slowing down. He had courage, but he had forgotten that he was no longer the Yun Che whose name had once been known across a whole continent. He was a youth at the fourth level of the Elementary Profound Realm, and he had walked into the den of a beast of the Emperor Profound Realm. One careless step was enough to kill him and to kill her along with him, and he had taken that step.
 
@@ -33,7 +33,7 @@ She had known what killing the Flame Dragon would cost her. She had killed it an
 
 He felt her body changing under his hands, and he said it over and over, though he knew that no apology could undo what had happened.
 
-Jasmine's lips moved a little, but he could not hear any sound.
+Jasmine's lips moved a little, but no sound reached him.
 
 Her body grew colder. It had already become half transparent. Her body was only a half-ethereal form that lived on his life force, but it was still the vessel of her soul. If it disappeared, her soul would have nothing to hold it, and the poison would devour it completely.
 
@@ -55,7 +55,7 @@ He noticed something else as well. In what she had just whispered, she had calle
 
 The feeling that the two of them had suffered the same fate rose in him together with his guilt. He shook her harder and shouted, "Jasmine, wake up! Don't you dare lose consciousness! Didn't we make a deal? You gave me new Profound Veins, and I haven't done anything for you yet. Are you just going to leave like this? And you're my master, but you still haven't taught me anything. A master can't be this useless! Wake up!"
 
-She did not answer. The last colour left her small face. He could still feel her body under his hand, but through her chest he could see the sand on the floor of the cave.
+She was silent. The last colour left her small face. He could still feel her body under his hand, but through her chest he could see the sand on the floor of the cave.
 
 A chill spread through him from the inside. He clenched his teeth so hard that his jaw ached, and he struck his own forehead with his fist. The pain did not ease anything. *This is your fault. Your life isn't only yours, it's hers too, and you wouldn't listen. In the end she had to give her life to save yours. You killed her.*
 
@@ -65,7 +65,7 @@ A drop of blood ran down from his split forehead and fell onto the burning groun
 
 She had drunk his blood to bind her life to his. Her half-ethereal body had been made from his blood and his life force. And his body was fused with the Sky Poison Pearl, so his blood might resist poison far better than any ordinary man's.
 
-He did not waste a breath. He held out his left arm and drew the fingertips of his right hand down it hard, and a long, deep cut opened and blood poured from it. With his fingers he carefully parted her colourless lips and let his blood run into her mouth one drop at a time, squeezing his shoulder with his other hand to make it flow faster. "Drink, Jasmine," he said. "Drink as much as you need."
+He wasted no breath. He held out his left arm and drew the fingertips of his right hand down it hard, and a long, deep cut opened and blood poured from it. With his fingers he carefully parted her colourless lips and let his blood run into her mouth one drop at a time, squeezing his shoulder with his other hand to make it flow faster. "Drink, Jasmine," he said. "Drink as much as you need."
 
 *Jasmine, I won't let you die. Not for anything. Even if it were only for the promise I made that year.*
 
@@ -85,7 +85,7 @@ By the time the fifth cut lay across his arm, about a fifth of the blood in his 
 
 Joy rushed through him. He drew the sixth cut without a moment's hesitation. His whole arm was numb, but his heart was full of happiness. If his blood could save her, why should he hold any of it back?
 
-He knew, better than any physician, what happened to a man who lost too much blood too quickly. A fifth of it, and the body began to fail. A third, and he went into shock. Half, and he died. He knew it, and his hand did not slow down or hesitate once. He kept adding cuts, one after another.
+He knew, better than any physician, what happened to a man who lost too much blood too quickly. A fifth of it, and the body began to fail. A third, and he went into shock. Half, and he died. He knew it, and his hand stayed quick and steady the whole time. He kept adding cuts, one after another.
 
 At last the dizziness became too heavy for him to fight. Everything in front of his eyes turned white, and he slid back against the rock wall behind him and lost consciousness.
 
@@ -135,7 +135,7 @@ For a moment the study was completely silent. Then Ling Yuefeng laughed softly. 
 
 "Tomorrow at dawn," Ling Yuefeng said. He opened a drawer of the desk, took out two jade bottles and set them in front of Yuan. "A medium-grade Heaven Returning Pellet, and ten high-grade Profound Recovering Pellets. The first is for a wound that the small ones cannot close. The second is for an empty dantian and a new realm that will not settle. A disciple of the Villa draws the small Heaven Returning Pellet and is glad of it; there are elders here who have never held the medium grade. Take both up the summit with you."
 
-Yuan looked at the two bottles, and then he bowed and took them, and this time he did not make a joke of it. "Thank you, Master."
+Yuan looked at the two bottles, and then he bowed and took them, and this time he made no joke of it. "Thank you, Master."
 
 "Tell Gu Yunting," Ling Yuefeng said. "I will tell the elders who should know."
 
@@ -171,7 +171,7 @@ When Yun Che lost consciousness, Jasmine's body had already stopped fading. Some
 
 * * *
 
-Yun Che did not know how long he lay against the wall. When he finally came to and opened his eyes, the first thing he saw was Jasmine, awake, looking at him.
+Yun Che lost count of how long he lay against the wall. When he finally came to and opened his eyes, the first thing he saw was Jasmine, awake, looking at him.
 
 "Jasmine! You're awake!" he cried. His voice came out hoarse. He tried to get up, but his body felt as heavy as a mountain, and however many times he tried, he could not stand. He had lost too much blood.
 
@@ -223,7 +223,7 @@ The tears came all at once. She had sworn once that she would never cry again. N
 
 "So you can cry too, Jasmine," Yun Che said, smiling. "That's much more like a girl." He reached out and wiped the tears from her cheek with his finger.
 
-She did not push his hand away. She cried even harder, sobbing so that her words broke apart. "I… I'm your master… When you were saving me, you sneaked so many kisses… and now… you've made me cry in front of you… You can't bully your master like that… Waaah…"
+She left his hand where it was. She cried even harder, sobbing so that her words broke apart. "I… I'm your master… When you were saving me, you sneaked so many kisses… and now… you've made me cry in front of you… You can't bully your master like that… Waaah…"
 
 "Master is right to scold me," Yun Che said, still smiling. "When my little master is well again, she can punish me as much as she likes. If she wants to kiss me back, I promise I won't resist."
 
@@ -265,7 +265,7 @@ At once his Profound Veins surged. Before he could even look inward to see what 
 
 "What… what is this?"
 
-He started in shock. Then he realised something stranger still. He could not feel any heat at all. The flames felt warm and comfortable, and even his clothes were unharmed inside them, as if the fire were only light.
+He started in shock. Then he realised something stranger still. He felt no heat at all. The flames felt warm and comfortable, and even his clothes were unharmed inside them, as if the fire were only light.
 
 ## Nine Strokes
 
@@ -307,7 +307,7 @@ The second stroke was heavier than the first, and it cost him less. His meridian
 
 The third stroke came down, and as it struck, the Sword Qi in his fifty-four sheaths surged out through his whole body. Then, all over the mountain, swords began to tremble.
 
-He turned his head. On the shoulder of the main peak, the thousands of swords of the Sword Management Terrace had risen out of their stone racks. They did not wait for anyone to subdue them. In one long, shining stream they crossed the gap between the main peak and the bare summit, and they came down around him and began to circle him, ring outside ring, every point turned outward, with the thunder falling through the middle. More swords came up over the snow from the practice grounds below and joined the rings.
+He turned his head. On the shoulder of the main peak, the thousands of swords of the Sword Management Terrace had risen out of their stone racks. They came without anyone subduing them. In one long, shining stream they crossed the gap between the main peak and the bare summit, and they came down around him and began to circle him, ring outside ring, every point turned outward, with the thunder falling through the middle. More swords came up over the snow from the practice grounds below and joined the rings.
 
 Yuan looked at them, and in the middle of all that pain he threw back his head and laughed aloud.
 
@@ -333,7 +333,7 @@ Behind the elders, the crowd of inner disciples had gone completely silent. Half
 
 Gu Yunting had watched the first three strokes go into the boy. He had watched each one strike the raised sword and had waited for it to come out again, into the stone or the air, and it had not. "Villa Master," he said hoarsely, "he isn't blocking them at all. They're going into him!"
 
-Ling Yuefeng did not answer. His own sword trembled in its sheath at his waist. He laid his hand on it, and it went still.
+Ling Yuefeng was silent. His own sword trembled in its sheath at his waist. He laid his hand on it, and it went still.
 
 Behind them Ling Jie gave a shout. His long sword had come half out of the sheath on his back and was dragging his whole arm toward the middle of the summit. Ling Yun clamped his hand over his brother's on the hilt and held it there, while his own sword shook in his other hand. The elders gripped theirs with both hands. Ling Wugou, who never joked and seldom spoke, stood with his knuckles white on his hilt and said nothing at all.
 
@@ -355,7 +355,7 @@ Above him the cloud drew together. All the lightning in it gathered in one place
 
 *Master, stay there. This one is mine most of all.*
 
-Yuan did not wait for the ninth stroke to come down to him. He stood up and struck up into it!
+Yuan stood up before the ninth stroke could come down to him, and struck up into it!
 
 It was a full stroke of the Heaven's Might Sword Art, with all his Sword Intent behind it. All his Profound Energy went out into Hengliu and stayed there, so that his whole body stood behind the blade, and the stroke went up into the gathered lightning before it could fall. Sword and thunder met over his head with a crack that shook the stone under his feet. In the instant the stroke ended, before its force could tear his arm apart, he brought his energy back with his father's art, and all the thunder of the ninth stroke came down the sword with it and into him.
 
@@ -381,7 +381,7 @@ The elder's face went purple. At the edge of the summit Gu Yunting made a sound 
 
 Yuan meant to walk over to his master and tell him that it had not killed him, exactly as he had said. He took three steps, and the stone came up to meet him.
 
-He did not even feel himself fall.
+He was unconscious before he reached the ground.
 
 * * *
 
@@ -453,7 +453,7 @@ SPENT: "by her next letter he would be standing in the Spirit Profound Realm bes
 - Others: Ling Jie Spirit 1, sits by his door three days; Ling Yun Earth 1 at the edge; the Villa Mistress pities the Frozen Cloud marriage aloud; Che swallows the bead, the crimson flame
 ### Panels
 - S1 · focal: Yun Che · source: Ch.53 (the remorse; the three warnings; "I don't want to die"; "this princess" and "I"; hatred, and the angel made a demon; "Didn't we make a deal?"; the drop of blood; the cuts and the blood given mouth to mouth; the fifth and sixth cuts; the faint; the girl's last words)
-- S2 · focal: Jiang Yuan · source: AU O083; the three days; the Master told in his study; the trial ground chosen; help refused; Gu Yunting; Ling Jie; the letter ("Qing Lian")
+- S2 · focal: Jiang Yuan · source: AU O083; the three days; the Master told in his study; the trial ground chosen; help refused; the two jade bottles given in the study the day before ("Tomorrow at dawn"; W-110, VILLA_THREAD_PLAN §4); Gu Yunting; Ling Jie; the letter ("Qing Lian")
 - S3 · focal: Jasmine · source: Ch.54 (she wakes first; the blood at his mouth and the cuts on his arm; the coldness in her eyes melts)
 - S4 · focal: Yun Che · source: Ch.54 ("Why did you save me?"; "I was saving myself"; "a very beautiful girl"; the 1.3 million; "Blood-soaked Jasmine"; his answer; "let me carry them with you")
 - S5 · focal: Jasmine · source: Ch.54 (she cannot understand his gentleness; his face becomes her brother's; the vow never to cry broken; the tears; "You can't bully your master like that"; three months; the bead; "don't touch my face"; back into the Pearl)
@@ -463,5 +463,5 @@ SPENT: "by her next letter he would be standing in the Spirit Profound Realm bes
 - S9 · focal: Jiang Yuan · source: AU O083, O084; the fifth to the eighth strokes; the ninth met with the Heaven's Might Sword Art and brought back with the Returning Current Profound Art; the cloud breaks; a day and a night of refining; the swords let go; he falls
 - S10 · focal: Jiang Yuan · source: AU O083, O077; three days later: the fever and the hunger; Ling Jie by the door; the Villa Mistress came to the summit (told); the body healed and changed; the line on Hengliu gone; the Master's sealed bottles
 SPECTATOR TEST: PASS — a boy cutting his own arm six times to feed a dying girl his blood mouth to mouth; a girl of thirteen crying and scolding him for it; a youth sitting inside crimson fire that does not burn his clothes; a black cloud over one summit while the sun shines on the next; thunder going into a raised sword and not out of it; thousands of swords flying across a mountain on their own and circling one youth; a boy's sword dragging his whole arm and his brother holding it; a youth striking up into the lightning before it falls; swords that will not leave until he flicks them
-PERSONALITY TEST: PASS — greedy for the tribulation ("This time I'm going to eat you"; "I'm greedy, Master. It's mine"); cheeky to his master and to Ling Jie; laughs through blood and shouts "Again!" at the cloud; possessive in his letter ("Keep it that way until I come for you"); wants every sword and lets them go only because he has not subdued them; mocks the elder who came to see him fail; meets the Villa Mistress's pity with a smile that frightens her son; food first, then the Master's bottles
-COST TEST: PASS — blood in his mouth from the first instant; a burned arm, a split chest, a palm burned to the bone; the old repair in Hengliu straining and the fear that it would break; a day and a night of refining, three days unconscious and a fever; the whole Villa has seen what he is; Che loses so much blood he cannot stand; Jasmine cannot use any Profound Energy for three months
+PERSONALITY TEST: PASS — wants his body to learn, not his blood (pushes the rising scales down at the sixth stroke: "If the scales take it, my body learns nothing"); greedy for the tribulation ("This time I'm going to eat you"; "I'm greedy, Master. It's mine"); cheeky to his master and to Ling Jie; laughs through blood and shouts "Again!" at the cloud; possessive in his letter ("Keep it that way until I come for you"); wants every sword and lets them go only because he has not subdued them; mocks the elder who came to see him fail; meets the Villa Mistress's pity with a smile that frightens her son; food first, then the Master's bottles
+COST TEST: PASS — the scales refused, so the sixth stroke lands on skin; blood in his mouth from the first instant; a burned arm, a split chest, a palm burned to the bone; the old repair in Hengliu straining and the fear that it would break; a day and a night of refining, three days unconscious and a fever; the whole Villa has seen what he is; Che loses so much blood he cannot stand; Jasmine cannot use any Profound Energy for three months

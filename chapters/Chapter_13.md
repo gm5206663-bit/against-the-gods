@@ -86,7 +86,7 @@ Ling Jie did not use any form for the first exchange. He cut once at Yuan's ches
 
 Yuan met it with Backwash. Hengliu took the blade near the guard and turned it aside past his left shoulder, and still the force drove him back four steps, so that his boots scraped white lines across the stone. But at the end of Backwash his weight was already forward, as the Master had told him an hour before, and Divided River came out of it with no pause at all. Hengliu's edge passed along Ling Jie's left sleeve and cut it open from the elbow to the wrist without touching the skin.
 
-Ling Jie looked down at his sleeve. Someone at the edge of the ground drew in a breath.
+Ling Jie looked down at his sleeve. Someone at the edge of the ground drew in a breath. "His sleeve! A fifth level of the True Profound Realm cut the young master's sleeve!"
 
 "First exchange," Gu Yunting said. "Jiang Yuan gave four steps. Ling Jie gave a sleeve."
 
@@ -113,6 +113,8 @@ Ling Jie's face had gone red. He did not look at the young man in white. "Third 
 This time Yuan moved before the wave had finished forming. He had seen this form once, and his body already knew where its three crossing points would be. He did not wait to meet the wave; he went into it. The three Sheath Swords struck the crossing points at the moment the silhouettes reached them, and the gap opened, narrower than before. Yuan went through it. The silhouettes at the edges of the gap cut through his robe and opened his left shoulder and his left forearm. Then Ling Jie's real sword came out of the wave at his chest. Backwash turned it past his ribs, his weight was already forward, and with Return to the Deep he brought Hengliu's edge to the side of Ling Jie's throat and stopped it there.
 
 The sword silhouettes faded. No one on the practice ground spoke. The disciples who had laughed at a small family's sword forms an hour before stood with their mouths half open, and one of them sucked in a breath. "Hiss… He broke Elegant Upheaval… twice?!"
+
+"Impossible! The fifth level of the True Profound Realm!"
 
 "Enough," Gu Yunting said. "The third exchange is Jiang Yuan's."
 

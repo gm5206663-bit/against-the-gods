@@ -21,11 +21,11 @@ Butterflies first (W-96): B-42 (the inner disciples' envy on the path); B-43 (Qi
 
 "Jasmine… what is this?"
 
-Yun Che lifted both hands in front of his face and stared at the crimson flames that covered him from his head to his feet. Yet there was no pain anywhere, and not even the smell of burning cloth.
+Yun Che lifted both hands in front of his face and stared at the crimson flames that covered him from his head to his feet. Yet there was no pain anywhere, and no smell of burning cloth either.
 
 Jasmine did not answer him. Inside the Sky Poison Pearl she watched the fire in silence for a long time, and when she finally spoke, it was in a low voice, to herself rather than to him: "The colour of his Profound Veins has changed… So it really was one of the five Seeds that the Heretic God left behind, and this cave is one of the places where he left them. And this boy simply walked in and found it. Is that luck? Or did the Heretic God's Profound Veins lead him here…?"
 
-The flames on Yun Che's body did not die down. They rose higher with every breath, and in a few moments they were tens of metres high and filling the cave. The rock walls around him began to soften and run, and the stone under his feet slowly melted and sank, so that he stood in a pool of glowing rock. Anyone could have guessed how terrible the heat of such a fire must be. Yet from beginning to end, Yun Che was not hurt in the slightest, and he did not even feel uncomfortable.
+The flames on Yun Che's body did not die down. They rose higher with every breath, and in a few moments they were tens of metres high and filling the cave. The rock walls around him began to soften and run, and the stone under his feet slowly melted and sank, so that he stood in a pool of glowing rock. Anyone could have guessed how terrible the heat of such a fire must be. Yet from beginning to end Yun Che stayed completely unhurt, and he felt entirely at ease.
 
 Inside the fire he could feel his Profound Veins churning violently. It took him a long moment to steady his heart, and then he hurriedly turned his inner vision on them… and at the first look he very nearly cried out.
 
@@ -35,7 +35,7 @@ His Profound Veins had turned completely crimson! Even the fifty-four Profound E
 
 Before he could think any further, his Profound Energy began to surge. Wave after wave of Profound Energy poured into his Profound Veins from a source he could not find, and the energy in them swelled and swelled until his veins could not hold a single thread more. Then, from somewhere deep inside him, came a soft sound, like a thin barrier giving way.
 
-The Profound Energy in his veins drew in on itself. It did not grow less; it grew thicker and heavier than before. Yun Che knew at once what it was. This was a breakthrough! In the blink of an eye, the fourth level of the Elementary Profound Realm had become the fifth!
+The Profound Energy in his veins drew in on itself. It grew thicker and heavier than before. Yun Che knew at once what it was. This was a breakthrough! In the blink of an eye, the fourth level of the Elementary Profound Realm had become the fifth!
 
 But it was not over. The energy from nowhere kept pouring in as though it had gone mad, and in a few breaths it had filled the newly widened veins to the brim once more, and then…
 
@@ -53,7 +53,7 @@ The seventh level of the Elementary Profound Realm… the eighth… the ninth…
 
 Even a genius raised inside one of the great sects, with every resource and the best teachers in the empire, would need at least three years to climb from the fourth level of the Elementary Profound Realm to the tenth. As far as anyone in Floating Cloud City knew, Xia Qingyue had needed three and a half years for those same six levels, and the city had praised her as a talent seen once in a hundred years. And Brother… Brother had grown up across the courtyard from him since Grandfather brought him home at four, and Yun Che had watched him climb these same levels when they were both children. Brother had Grandfather beside him every day, Grandfather had sent his own Profound Energy into Brother's wrist more times than anyone could count, and the whole city called Brother its first genius. Even so, Brother had stepped into the Elementary Profound Realm at six and into the Nascent Profound Realm at nine, three whole years for those ten levels! And Yun Che had needed less than five minutes!!
 
-It did not only overturn everything Yun Che knew. It overturned the very rules by which Profound Strength grew on this continent! And so, even as his heart filled with wild joy, an even greater fear rose up beside it… because the energy pouring into him had still not stopped, and it had not even slowed!
+It did not only overturn everything Yun Che knew. It overturned the very rules by which Profound Strength grew on this continent! And so, even as his heart filled with wild joy, an even greater fear rose up beside it… because the energy pouring into him was still pouring in as fast as ever!
 
 "So it really was one of the Heretic God's Seeds," Jasmine said, and there was plain irritation in her voice. "I searched this whole Blue Wind Empire for it for so long and never found a trace. And you, with that pitiful scrap of strength, blunder in recklessly and pick it up just like that! Your luck is so good that the heavens ought to send lightning down to strike you!"
 
@@ -91,13 +91,13 @@ The last voice was low, but Yuan's ears had always been good, and since the trib
 
 Shao Kuan's face went red. He stepped out onto the path, and the Profound Energy of the fourth level of the Spirit Profound Realm came off him and pressed toward Yuan. "Brat, you've been in the Spirit Profound Realm for three days. Do you know who you're talking to?"
 
-Yuan did not raise his Profound Energy to meet it. He looked at Shao Kuan, and let a little of what was in his blood out through his eyes, at Shao Kuan and at no one else. It was the dragon presence he had once turned on a beast in the streets of Floating Cloud City, and since the tribulation it was heavier. Shao Kuan's pressure stopped where it was. A weight came down on him alone, hot and heavy, and he took a step back on the path before he knew he had moved. The disciples standing beside him felt nothing at all, and they stared at him.
+Yuan did not raise his Profound Energy to meet it. He looked at Shao Kuan, and let a little of what was in his blood out through his eyes, at Shao Kuan and at no one else. It was the dragon presence he had once turned on a beast in the streets of Floating Cloud City, and since the tribulation it was heavier. Shao Kuan's pressure stopped where it was. A weight came down on him alone, hot and heavy, and he took a step back on the path before he knew he had moved. The disciples standing beside him felt only the cold of the morning, and they stared at him.
 
 "I know who I'm talking to, Senior Brother," Yuan said pleasantly. "Do you?"
 
 "Shao Kuan."
 
-Ling Yun was coming down the path from the upper terrace, in white, with his sword at his back. He did not raise his voice. "The Master's disciple is going to the forging hall. Let him pass."
+Ling Yun was coming down the path from the upper terrace, in white, with his sword at his back. He kept his voice low. "The Master's disciple is going to the forging hall. Let him pass."
 
 Shao Kuan's face went from red to white. He stepped off the path, turned his face away and said nothing more. Ling Yun fell into step beside Yuan, and for a while the two of them walked without speaking, until the practice ground was behind them.
 
@@ -117,7 +117,7 @@ The other hammers stopped one after another. In the silence the blades on the ra
 
 "Elder," Yuan said, and drew Hengliu and laid it across his hands. "Ling Jie says you came to my courtyard every day and wouldn't tell anyone what you saw. I thought you might like to look properly."
 
-Qiu Shouyi took the sword without a word. He turned it to the light from the door and ran his thumb slowly along the place where the fine line had been. He did it three times, and his thumb found nothing at all. Then he closed his eyes, laid two fingers on the flat of the blade and sent a thread of Profound Energy into it, to read the inner pattern, as he had taught Yuan to do on the day he restored it.
+Qiu Shouyi took the sword without a word. He turned it to the light from the door and ran his thumb slowly along the place where the fine line had been. He did it three times, and each time his thumb ran over smooth steel. Then he closed his eyes, laid two fingers on the flat of the blade and sent a thread of Profound Energy into it, to read the inner pattern, as he had taught Yuan to do on the day he restored it.
 
 The next moment his whole arm jerked, and he snatched his hand away from the blade. "Hiss…!"
 
@@ -157,7 +157,7 @@ In that instant he felt clearly that his Profound Veins had changed completely. 
 
 "The first level of the Nascent Profound Realm! Congratulations," Jasmine said flatly. "Now that you've stepped into the Nascent Profound Realm, you can finally be called a true profound practitioner. Though in this land, reaching the Nascent Profound Realm at sixteen should count as rather ordinary, shouldn't it?"
 
-At that moment, all the shock and fear and unease he had felt melted away. He raised one hand and lifted a single finger, and with a thought, a small flame sprang up on its tip. The flame was searingly hot, and still it did not burn his skin in the slightest. Yun Che looked at the little fire that burned because his Profound Energy willed it to, and he began to laugh silently.
+At that moment, all the shock and fear and unease he had felt melted away. He raised one hand and lifted a single finger, and with a thought, a small flame sprang up on its tip. The flame was searingly hot, and still his skin stayed whole and cool under it. Yun Che looked at the little fire that burned because his Profound Energy willed it to, and he began to laugh silently.
 
 *Ordinary…?* He thought of his brother, who had stepped into the True Profound Realm at thirteen and who by now, with the Villa Master as his master and the Villa's stores behind him, must have gone even further. *Brother, I told Grandfather that I would be the one to come home first. You had better not slow down.*
 
@@ -194,7 +194,7 @@ Her voice was as cold and indifferent as ever, with no feeling in it at all. But
 - Heaven's Might Sword Art: the first layer (day 29); the winter's task done once: a full stroke into the ninth stroke, the energy brought back with the Returning Current Profound Art the instant it ended (O083)
 - Sword-Following Steps: chosen from the fourth floor of the Sword Manual Pavilion at the end of the second month with the Master's approval, learned with the correction (the third step on the ball of the foot); in use against Ling Jie early in the third month
 - Five Returning Forms: the turn from Backwash into Divided River corrected (held)
-- Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147, before the forging hall; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; to the forging hall at the end of every month, as before
+- Hengliu: a low-grade Earth Profound Artifact (Qiu Shouyi, day 147, before the forging hall; O083, O085); the thunder in the steel numbs the arm of whoever reads its pattern; Qiu Shouyi also feels fire in the pattern, which neither he nor Yancheng put there (the Scarlet Flame Sword in the southern valleys), and does not ask; every blade in the forging hall rang when it came in; to the forging hall at the end of every month, as before
 - Dragon abilities: at minor mastery since the fourth Sword Tribulation (Chapter 17); dragon presence used on day 147 (Shao Kuan steps back; heavier since the tribulation); the rest not yet tried at the new mastery (Chapter 19)
 - What he holds (O077): the token of the Master's personal disciple with his Profound Imprint; his father's old disciple token (Gu Yunting's gift, O078); the spatial ring with the weekly issue drawn every seventh day (the small Heaven Returning Pellets kept for wounds; the rest used); Beast Cores traded at the pellet store; the elders' gifts; Ling Yun's jade tablet; Qingyue's first letter and his grandfather's letter in Lingxi's hand; his name in the register of the Master's line; the Master's two jade bottles, opened on waking (O085): one medium-grade Heaven Returning Pellet, kept in the spatial ring; nine high-grade Profound Recovering Pellets of ten (W-110)
 - Standing: the Master's personal disciple before the whole Villa from day 16, named Jiang Yancheng's son (B-43); three rules; the Master, Gu Yunting, Ling Wugou, Ling Yun, Ling Jie, four elders who trained beside Yancheng and Qiu Shouyi watched the tribulation; the Villa Mistress came to the summit's edge while he refined and pitied his Frozen Cloud marriage aloud (told by Ling Jie); a hook-nosed elder who came uninvited to see him fail lost his sword to the rings and was mocked for it; the inner disciples whose swords flew to him saw it; the swords of the Terrace and of the practice grounds flew to him (B-46)
@@ -225,6 +225,6 @@ SPENT: what Hengliu is now (a low-grade Earth Profound Artifact) · the refined 
 - S2 · focal: Jiang Yuan · source: AU O085, O083, O038 (dragon presence); the meal; the Master's bottles; the envy on the path; Shao Kuan and Ling Yun (A9); Qiu Shouyi reads the pattern and names a low-grade Earth Profound Artifact
 - S3 · focal: Yun Che · source: Ch.55 (the last barrier; the first level of the Nascent Profound Realm; the flame on the fingertip; "Grandfather… Little Aunt… Brother… I've taken the first step" from the donghua, with his brother added (W-124); Jasmine's "rather ordinary" against his brother's True Profound Realm at thirteen and the race home (Chapter 12–13); command and immunity; "a strength that opposes the heavens"; the forbidden box; the shrunk neck; the dragon's body; concern)
 SPECTATOR TEST: PASS — a youth standing in fire tens of metres high while the stone melts into a pool under his feet; a flame on a fingertip that does not burn; an old smith snatching his hand back from a sword and naming its grade while an apprentice drops his tongs
-PERSONALITY TEST: PASS — greedy (eats for two; keeps the panacea: "Master gave it to me, so it's mine"); cheeky to a sneering disciple ("you can always come and ask me yourself") and to the smith ("If the Elder's work were worse, I'd have nothing in my hand right now except a handle")
-COST TEST: PASS — the envy of disciples whose own swords flew to him ("Two years I've carried that sword"; "A sixteen-year-old brat from some small city"), on the path; Che's opened box: countless people would kill him for it, and even Jasmine says she would if her life were not bound to his
+PERSONALITY TEST: PASS — meets Shao Kuan's Spirit 4 pressure with his blood aimed at him alone and lets the others feel nothing; takes Ling Yun's word without false modesty; greedy (eats for two; keeps the panacea: "Master gave it to me, so it's mine"); cheeky to a sneering disciple ("you can always come and ask me yourself") and to the smith ("If the Elder's work were worse, I'd have nothing in my hand right now except a handle")
+COST TEST: PASS — Shao Kuan stepped back in front of his own circle, and that grudge is now open; the envy of disciples whose own swords flew to him ("Two years I've carried that sword"; "A sixteen-year-old brat from some small city"), on the path; Che's opened box: countless people would kill him for it, and even Jasmine says she would if her life were not bound to his
 
