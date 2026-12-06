@@ -79,7 +79,7 @@ By the end of Chapter 20 (day about 178), Yuan is, in the Villa's own mouths, **
 
 | Day | Event | How the Villa's view moves |
 |---|---|---|
-| 6–7 | arrives at True 5; beats Ling Jie (True 10) | "a small family's forms" becomes "the Master's disciple is no joke" |
+| 6–7 | arrives at True 5; beats Ling Jie (True 10) | "a small family's forms" (Chapter 13 Part 1) becomes respect for the Master's disciple (plan wording, not a spoken line) |
 | 16 | ceremony; Jiang Yancheng's son | the elders who knew Yancheng speak for him (Han Song); Zhuang Kui against |
 | 18 | turns the Heaven's Might Sword Art aside | Ling Yun tells his father; the elders hear |
 | 29 | the first stage in twelve days (canon norm for a Villa genius: months) | Gu Yunting tells the elders; the inner court hears |

@@ -100,7 +100,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 | Thing | What it cost / did | Chapter | Label |
 |---|---|---|---|
-| Eighteen hundred Yellow Profound Coins, his whole savings (about three weeks of a household's income) | carried out of Floating Cloud City | 10, 12 | WORKING (canon: "a little more than a thousand") |
+| Eighteen hundred Yellow Profound Coins, his whole savings (about three weeks of a household's income) | carried out of Floating Cloud City | 10, 12 | WORKING (canon Ch.58: "a little more than a thousand") |
 | Purple Lantern Flower and Iron Sand Vine | 20 Yellow; the blinding powder | 12 | CANON (Ch.40–41, text-checked W-155) |
 | The last of the Yellow coins | three hundred and thirty kilograms of pig iron at Cyan Forest Town's smithy | 20 | CANON + WORKING (the iron is canon; paying with his savings is ours) |
 | Star Concealing Grass, two blades | two Star Concealing Pills (Chapter 10, Chapter 15) | 05, 10, 15 | CANON (Ch.10, text-checked W-155) |

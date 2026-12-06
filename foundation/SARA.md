@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-thirty-fifth pass: the W-157 leftovers
+
+- **The author (W-159):** "Continue".
+- **Done:** the record lines flagged at W-157 read for speaker and wording; ADAPTATION_LOG's "Kept as canon" lines brought to canon's words; RELATIONSHIPS' tag-broken lines shown with "…"; a plan phrase unquoted (`HISTORY.md` 135th pass; P-030). The push is still blocked by a rejected token.
+
 ### 2026-12-05 — hundred-and-thirty-fourth pass: the 433 footer quotes read
 
 - **The author (W-158):** "Okay do", on my W-157 open item.
