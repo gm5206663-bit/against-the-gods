@@ -12,7 +12,7 @@
 
 - **Fixed:** Yuan takes part in the Phoenix God trial and the Dragon God trial, and he makes a Dragon-Phoenix God bloodline (O041).
 - **"Once in life" is per person** (the author, W-48).
-- **It realises O032.** The author's earlier example was "acquired Fire Phoenix blood fused with his True Dragon blood could become a dragon-phoenix line". The rest of his future stays open (W-28).
+- **It realises O032.** The author's earlier example (W-28) was "he got fire phonixe blood then of adaption telent fuse them it could become dragon phonix or any other's". The rest of his future stays open (W-28).
 - **"Trials", plural.** Each legacy is a trial of three stages, and there are two legacies. Canon has two phoenix grounds in the Profound Sky Continent, but only one can still be entered when Yuan could reach it (§2.4), so the plural is read as the two legacies and their stages, not as two phoenix grounds.
 
 ## 2 · The Phoenix trial (CANON, C035)
@@ -47,7 +47,7 @@
 |---|---|---|
 | 1 · Purgatory Flame Demon | a world of volcanoes and magma; the heat alone defeats weak challengers | Ch.108, Ch.109 |
 | 2 · Arrows of the Phoenix | a rain of fire arrows to survive | Ch.109, Ch.110 |
-| 3 · Corruption of the Heart's Flame | a trial of the heart, unrelated to flame. The spirit's hint ("firm enough towards the pursuit of power") is **a deliberate false hint**. The illusion is built from the challenger's own happiest memories. Whoever hurts the person they love most to gain strength fails, because they lack affection; whoever refuses passes. Yun Che refused to strike Su Ling'er and passed perfectly | Ch.110, Ch.111, Ch.112 |
+| 3 · Corruption of the Heart's Flame | a trial of the heart, unrelated to flame. The spirit's hint ("If you are firm enough towards the pursuit for power") is **a deliberate false hint**. The illusion is built from the challenger's own happiest memories. Whoever hurts the person they love most to gain strength fails, because they lack affection; whoever refuses passes. Yun Che refused to strike Su Ling'er and passed perfectly | Ch.110, Ch.111, Ch.112 |
 
 ### 2.4 · What a pass gives
 
@@ -73,7 +73,7 @@
 | Yun Che reached it only because Chu Yuechan killed the two Flood Dragons and was crippled doing it. The Azure Dragon: reaching it "was not based on your own power", but fate brought him and he is qualified | Ch.175–177, Ch.179 |
 | The Dragon God's blood is given only to someone with the talent and will to rule; unlike the phoenix's trial, the Dragon God's can drive people to despair and kill | Ch.179 |
 | The residual soul exists "to watch over and conduct the trials and bestowals". Jasmine: it "will disappear in a few years" | Ch.192 |
-| Two years after the first meeting Yun Che returns. The Azure Dragon gives him the Dragon God's Marrow and Soul, calls this legacy "the latest, and also the last", says its other inheritors founded the Dragon God Clan "at that place", and then **passes away** after reforging Dragon Fault | Ch.315, Ch.316 |
+| Less than two years after the first meeting Yun Che returns (Ch.313: "In less than two years"). The Azure Dragon gives him the Dragon God's Marrow and Soul, calls this legacy "the latest, and also the last" (Ch.316), says its other inheritors founded the Dragon God Clan "at that place" (Ch.316), and then **passes away** after reforging Dragon Fault | Ch.313, Ch.314, Ch.315, Ch.316 |
 
 ### 3.2 · The rules
 
@@ -97,7 +97,7 @@
 | Fact | Anchor |
 |---|---|
 | Fusing six drops took seven days and lifted Yun Che from True 7 to True 10. It was "ten times more difficult" than fusing the phoenix blood, because the Dragon God's blood is denser and has no element. The Azure Dragon may have meant the six-at-once as a further test | Ch.192 |
-| His body and strength became "incomparably tyrannical"; six drops already made his line "long surpass the average True Dragon" | Ch.192 |
+| His body and strength became "incomparably tyrannical"; six drops already made his line "long surpassed the average True Dragon" | Ch.192 |
 | **The Virgin Dragon Seed.** "You only have a single virgin dragon seed in your entire life." The method to save Chu Yuechan needed at least six drops fused. The Seed healed her, gave her a share of the Dragon God's bloodline and carried her into the Emperor Profound Realm; her virgin Yin gave him ice-attribute energy that clashed with his phoenix fire | Ch.191, Ch.192, Ch.193 |
 | Only the Evil God's Water Seed lets ice and fire coexist perfectly in one body | Ch.193 |
 | The Azure Dragon's request: find a sword, in a lifetime if need be | Ch.193 |
@@ -139,7 +139,7 @@ The author can overrule any line.
 
 | Point | Design | Label |
 |---|---|---|
-| When | After the Blue Wind Ranking Tournament at the Villa, where the brothers meet, and before Yun Che's return in Ch.315: Yuan seventeen to nineteen | WORKING (window: CANON Ch.194–316) |
+| When | After the Blue Wind Ranking Tournament at the Villa, where the brothers meet, and before Yun Che's return in Ch.313 (said as Ch.315 until W-156; Ch.315 is the fusion): Yuan seventeen to nineteen | WORKING (window: CANON Ch.194–316) |
 | How he learns of it | **Yun Che tells him.** The Azure Dragon forbade nothing; Yun Che is Yuan's brother by household and affection (RELATIONSHIPS), they meet again at the tournament, and he knows from his own pass what the legacy can give. Telling of the legacy reveals nothing of the Sky Poison Pearl (S-06). What Yun Che knows of Yuan's dragon line is then a discovery on the page (S-02) | WORKING; S-15 |
 | Getting there | The Flood Dragons are dead, but the Wasteland of Death is still a profound-beast gathering ground; Yuan crosses it on his own strength | CANON (Ch.170–179) + WORKING |
 | The gate | The Azure Dragon weighs his character before he enters. It recognises a True Dragon line, and says so | CANON rule (Ch.179) + WORKING |

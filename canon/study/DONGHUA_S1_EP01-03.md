@@ -23,7 +23,7 @@ Timestamps are episode time (mm:ss).
 | 14:45–15:30 | **Yulong (gold robe, crown) and Xiao Yang (pale robe)** arrive: "原来是玉龙哥和萧阳哥啊"; "你如今的玄力不及这匹玄兽"; Che insists on riding for the clan's face; Yulong: "不愧是我萧家子弟… 今夜不知道有多少豪门公子羡慕"; Che: "玉龙哥才是我萧门之光" | Ch.4 | **the name is 萧玉龙 in the full episode** ("玉龙哥"): the 萧云龙 variant came only from a recap caption (CANON §3 corrected) |
 | 16:05–16:20 | Che: **"原来下毒之人就是他"**; the two whisper: "喝下粥后就倒下了，我也不知道这是怎么回事啊"; "萧澈这样的废物碰她手指一下…" | Ch.4 | Che recognises the poisoner on the road; our Yuan reaches it by evidence (S-08) |
 | 16:40–17:20 | the street: "天生残废，这辈子都不可能突破初玄一级"; "他父亲萧鹰和夏弘义… 十八年前就定下娃娃亲" | Ch.4 | crowd gossip register: our Ch.02–03 street |
-| 17:30–21:00 | **the 狰涂兽 blocks the road**; its fat owner in teal (Young Master **Yuwen**'s man: "宇文公子早就对夏倾月…") says it is tame and went wild today, offers it as a mount "on behalf of the whole city"; Uncle Hong: "岂有此理，萧门娶亲岂容尔等胡闹"; "这怪兽初玄境六级，一个初玄境一级的废物"; Che's hand glows green and he stops it with poison | donghua addition, built on the Ch.4 street | **confirms** our zhengtu and Yuwen (Ch.02–03); our Yuan answers with the dragon line (O038) |
+| 17:30–21:00 | **the 狰涂兽 blocks the road**; its fat owner in teal (Young Master **Yuwen**'s man: "宇文公子早就对夏倾月…") says it is tame and went wild today, offers it as a mount on behalf of the whole city (subtitle paraphrased); Uncle Hong: "岂有此理，萧门娶亲岂容尔等胡闹"; "这怪兽初玄境六级，一个初玄境一级的废物"; Che's hand glows green and he stops it with poison | donghua addition, built on the Ch.4 street | **confirms** our zhengtu and Yuwen (Ch.02–03); our Yuan answers with the dragon line (O038) |
 | 21:45 | preview: the veiled bride; "一入冰云"; Jasmine | — | — |
 
 ## Ep.2 · 24:35 · novel Ch.4–13 (compressed and reordered)
@@ -61,7 +61,7 @@ Timestamps are episode time (mm:ss).
 | Xiao Lie's rank | 三长老; the Clan Head calls him 三弟 | Fifth Elder (C030) |
 | The clan's name | 萧门 | 萧家 / the Xiao Clan |
 | Yulong's name | **萧玉龙** ("玉龙哥", ep.1 15:00) | 萧玉龙: they agree; the old 萧云龙 row came from a recap caption |
-| Who skips the feast | Xiao Yang's grandfather, "Xiao Yang just reached Elementary 9" | the Third Elder, for Xiao Chengzhi at Elementary 7 (READING Ch.06) |
+| Who skips the feast | Xiao Yang's grandfather, because Xiao Yang has just reached Elementary 9 (subtitle paraphrased) | the Third Elder, for Xiao Chengzhi at Elementary 7 (READING Ch.06) |
 | The zhengtu | a road block by Yuwen's man | not in the novel's road; our Ch.02–03 adopt it (O029, O038) |
 | Jasmine | the wedding night | later nights (Ch.9–12) |
 

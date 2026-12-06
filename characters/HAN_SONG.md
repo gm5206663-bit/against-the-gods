@@ -23,8 +23,8 @@ Not in the novel. Built to canon's scale for an old sect elder: late Earth Profo
 
 ## 4 · Voice
 
-- Slow, plain, says aloud what others only think: "The man who wrote this art found that fault in his fortieth year, and he wrote the correction on the last page. You found it on the first page." (Chapter 16).
-- "In my whole life, I never saw the Terrace move for anyone. Yancheng never had this." (Chapter 17).
+- Slow, plain, says aloud what others only think: "The man who wrote this art found that fault in his fortieth year… and he wrote the correction on the last page. You found it on the first page." (Chapter 16).
+- "In my whole life… I never saw the Terrace move for anyone. Yancheng never had this." (Chapter 17).
 
 ## 5 · Bonds
 

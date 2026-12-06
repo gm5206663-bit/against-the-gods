@@ -12,7 +12,7 @@ Situ Xuan has her own file, `SITU_XUAN.md`. Sources: novel Ch.2 (Chinese: 司徒
 |---|---|---|
 | Situ Nan (司徒南) | Governor of Floating Cloud City. Comes with gifts to greet Xiao Kuangyun the day he arrives, voice trembling, cold sweat down his face: "My lowly name is Situ Nan." Promises to come back tomorrow so the young master can rest | Ch.22 |
 | Situ Nan | In the first timeline: begged the city's Spirit Profound men to save his newborn; swore brotherhood with Xiao Ying; publicly promised his daughter to Xiao Ying's son | Ch.1892 |
-| Situ Yun (司徒允) | "The first physician of Floating Cloud City, known to everyone." Addressed as Master Situ (司徒大师). Takes the pulse, says the collapse was excitement, and cannot hide his pity for a gifted bride married to a useless groom | Ch.2 |
+| Situ Yun (司徒允) | "the number one doctor in Floating Cloud City". Addressed as Master Situ (司徒大师). Takes the pulse, says the collapse was excitement, and cannot hide his pity for a gifted bride married to a useless groom | Ch.2 |
 | The manor's young masters (城主府的少爷们) | Court Qingyue; she treats them with disdain. Xiao Yang proposes stirring them up on the wedding road; Yulong refuses | Ch.3, Ch.9 |
 
 The novel does not say how Situ Yun is related to the governor.

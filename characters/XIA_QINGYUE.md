@@ -63,7 +63,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 
 **Yuan's name for her:** Qing Lian (青莲, cyan-blue lotus), his address to her face (W-80, O059). Only he uses it.
 
-**In her letters (Chapters 16, 20, 21):** short lines, one fact each; her realm stated alone on its line; "Don't fall behind me" before her name every time; what moves her said as a flat fact ("I did not give it back"; "I did not answer her"). Small, straight characters (Chapter 21).
+**In her letters (Chapters 16, 20, 21):** short lines, one fact each; her realm stated alone on its line; "Don't fall behind me" before her name every time; what moves her said as a flat fact ("I did not give it back"; "I did not answer her"; both Chapter 20). Small, straight characters (Chapter 21).
 
 ## 6 · Knows / does not know
 

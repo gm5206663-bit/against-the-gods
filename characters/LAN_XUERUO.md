@@ -16,7 +16,7 @@
 
 | What changes | Cause | Label |
 |---|---|---|
-| She asks whether Che is "the famous brother-in-law", the Villa Master's personal disciple Yuanba keeps telling everyone about | Yuanba's boasting of Yuan (B-43, Chapter 21) | WORKING (O088) |
+| She asks whether Che is "the famous brother-in-law" (Chapter 22), the Villa Master's personal disciple Yuanba keeps telling everyone about | Yuanba's boasting of Yuan (B-43, Chapter 21) | WORKING (O088) |
 | Her "married so young" is said of Yuan, who married Yuanba's sister at sixteen; her joke to Che turns on "some girl at home" | Qingyue is Yuan's wife, not Che's (D04) | WORKING (O088) |
 | Nothing else changes; her origin is canon's and held | — | CANON |
 

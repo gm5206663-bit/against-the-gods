@@ -7,7 +7,7 @@
 ## 1 · In the novel (CANON)
 
 - Chosen behind closed doors as Villa Master at eighteen; Emperor Profound at forty-seven, the youngest in Blue Wind for three hundred years; fifty-one at the Blue Wind Ranking Tournament (Ch.200, 202).
-- Looks about thirty. "Complexion like crown jade", hands "like white jade" that do not look as if they often hold a sword; gentle and mild, "without the dignified air of a sword master". He welcomes guests at the Villa's own main entrance himself, with a smile (Ch.202).
+- Looks about thirty. His "complexion was like crown jade", hands "like white jade" that do not look as if they often hold a sword; gentle and mild, "without the dignified air of a sword master". He welcomes guests at the Villa's own main entrance himself, with a smile (Ch.202).
 - At twenty he saw the fifteen-year-old Chu Yuechan and went to Frozen Cloud seventy times in ten years; she never met him once. He married Xuanyuan Yufeng at thirty, has no concubines, and his sons are Ling Yun (born when he was thirty-one) and Ling Jie (Ch.200, 202). When Chu Yuechan comes to the Villa thirty-one years later he knows her eyes through the veil at one glance (Ch.202).
 - With his wife he is soft-spoken and yielding: "Honey, you are misinterpreting me" (Ch.202). Later he lets her decide and refuses Frozen Cloud help (Ch.603).
 - Holds the Limitless Sword, the first of the Villa's three Sky Profound Swords (Ch.230). His father is Ling Tianni, the Sword Saint, in seclusion (Ch.602).

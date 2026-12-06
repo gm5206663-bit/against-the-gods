@@ -18,21 +18,21 @@ Read 2026-12-01 (W-34). Sources: novel Ch.7–9, 37–38, 45–46 (veins and ent
 
 | Body | What it is | Anchor |
 |---|---|---|
-| **Nine Profound Exquisite Body** | Appears only in women. An Exquisite World, a small world, inside her profound veins stores power her body could not hold, so she can wield arts far above her realm; it "ignores natural law". In its early stages it gives off a recognisable **nine-revolution** profound energy, hidden only at the Divine Origin Realm. "The greatest of the greatest of profound cultivating incubators… someone who obtains her vital virginity will generate an Exquisite World within their dantian during the intercourse of Yin and Yang." Holders in history were seized and most ended badly, so holders hide it | Ch.226, Ch.665, Ch.2061 |
+| **Nine Profound Exquisite Body** | Appears only in women. An Exquisite World, a small world, inside her profound veins stores power her body could not hold, so she can wield arts far above her realm: none of them "would be restricted by her profound strength level and the endurance of her body" (Ch.226). In its early stages it gives off a recognisable **nine-revolution** profound energy, hidden only at the Divine Origin Realm. "the greatest of the greatest of profound cultivating incubators in this world. Especially for someone who obtains her vital virginity; they will generate an Exquisite World within their dantian that belongs to himself during the intercourse of Yin and Yang" (Ch.226). Holders in history were seized and most ended badly, so holders hide it | Ch.226, Ch.665, Ch.2061 |
 | **Heart of Snow Glazed Glass** | A heart pure as ice and snow; immense comprehension and soul strength that grow with her; favoured by the heavens: whoever harms her is punished by the heavenly way. It cannot truly mature in a low plane. Later it gives her Glazed Ice | Ch.226; Baike |
 | Stainless Divine Body | Yue Wugou's. Qingyue has her heart and body because she was born of it | wiki; Ch.1930 |
 | Tyrannical Emperor's Divine Veins | Yuanba's, in the restored history | Ch.226 |
 | Divine Body of Great Rage | the original Yuanba's, with full primordial energy, before the Will took nine tenths for the Artifact | Ch.1892, 1930 |
 | Sacred Body of Nothingness | what the Will needed for Yun Che: one samsara cycle | Ch.1930 |
-| Fire-and-ice bodies | "Even if someone was born with an extraordinary body that could accommodate both elements at once, they still wouldn't cultivate both seriously": canon admits such bodies exist and calls cultivating both unwise | Ch.1192 |
+| Fire-and-ice bodies | "even if someone was born with an extraordinary body that could accommodate both elements at once, they still wouldn't cultivate both elements seriously": canon admits such bodies exist and calls cultivating both unwise | Ch.1192 |
 
 ## 3 · The sword path (CANON)
 
 | Fact | Anchor |
 |---|---|
 | Heavenly Sword Villa holds Sky Profound divine swords: the Celestial Yuan Sword (Ling Yun subdued it at seventeen) and the Celestial Yang Sword (Ling Jie at sixteen). Ling Yun's **Sword Spirit Doppelganger** and **Heaven's Might Absolute Sword — Universe** are the Villa's top arts in the Blue Wind tournament | Ch.228, 237 |
-| Sword intent can grow near-solid around a master "like transparent flames" | Ch.237 |
-| In the God Realm the Sword Monarch Jun Wuming is the Eastern Region's first sword; his only disciple Jun Xilei carries the **Sword Heart** (Yun Che's image is etched on it), the Heartless Sword Domain ("all things become swords") and the Nameless Sword, which she forces with her blood essence | Baike; Ch.1214 |
+| Sword intent can grow near-solid around a master, "as if a cluster of transparent flames were burning around his body" | Ch.237 |
+| In the God Realm the Sword Monarch Jun Wuming is the Eastern Region's first sword; his only disciple Jun Xilei carries the **Sword Heart** (Yun Che's image is etched on it), the Heartless Sword Domain (in which, by Baike's account, all things become swords; not read in a local chapter) and the Nameless Sword, which she forces with her blood essence | Baike; Ch.1214 |
 | In the Abyss, the Zhetian Divine Nation is a sword nation: the Sword Immortal, seven Sword Venerables, Hua Caili's Heaven-Folding Sword Intent. "Sword Heart" is a recognised state of a swordsman's heart | Baike; Ch.2061 |
 
 ## 4 · What this means for Yuan

@@ -26,16 +26,16 @@ Age about twenty, sallow, ordinary face (Ch.22; Chapter 07). Realm and exact ran
 
 ## 3 · Voice
 
-Read Ch.22–23 (W-74): lazy and contemptuous; half-closed eyes, looks at the world down his nose; "this noble one"; short orders ("Lead the way." "Receive it."); takes every gift without thanks; calls the branch the descendants of trash the Sect threw away. Lust undoes his composure at once: stammering, trembling, "a fairy… she's simply a fairy". Obeys Xiao Moshan's one sentence. Xiao Moshan: black robes, a face that moves no more than a corpse's, realm undetectable to Xiao Yunhai (Ch.22); in the donghua drawn white-haired and bearded (ep.4). Xiao Ba and Xiao Jiu: the two eagles, expressionless.
+Read Ch.22–23 (W-74): lazy and contemptuous; half-closed eyes, looks at the world down his nose; "this noble one"; short orders ("Lead the way." "Receive it."); takes every gift without thanks; calls the branch the descendants of trash the Sect threw away. Lust undoes his composure at once: stammering, trembling, "a fairy… she's simply a fairy" (Ch.23). Obeys Xiao Moshan's one sentence. Xiao Moshan: black robes, a face that moves no more than a corpse's, realm undetectable to Xiao Yunhai (Ch.22); in the donghua drawn white-haired and bearded (ep.4). Xiao Ba and Xiao Jiu: the two eagles, expressionless.
 
 ## 3a · Xiao Moshan on the page
 
-Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to judge "the Villa's disciple for a branch clan's quarrel"; looks once at Yulong's sling; at three in the morning stands on the Clan Master's roof looking toward Yuan's window, and Xiao Lie, the strongest man in the city, feels nothing of him. Donghua ep.4: he restrains Kuangyun at the assembly (Chapter 08). Chapter 09: keeps his word to the letter ("Not through him") and lets "go round him" stand; names Chu Yueli as the fifth of the Seven Fairies ("put ten of me against her") and closes his hand on Kuangyun's sleeve (manhua ch.22).
+Chapter 07: walks behind Kuangyun; names himself and nothing more; refuses to judge "the Villa's disciple for a branch clan's quarrel"; looks once at Yulong's sling; at three in the morning stands on the Clan Master's roof looking toward Yuan's window, and Xiao Lie, the strongest man in the city, feels nothing of him. Donghua ep.4: he restrains Kuangyun at the assembly (Chapter 08). Chapter 09: keeps his word to the letter ("Not through him") and lets "go round him" stand; names Chu Yueli as the fifth of the Seven Fairies ("Even ten of me could not defeat her") and closes his hand on Kuangyun's sleeve (manhua ch.22).
 
 ## 3b · Chapters 08–10 on the page
 
 - **Chapter 08:** the assembly; he eyes Chengzhi; the Powder "stolen"; Xiao Jiu finds the box; Moshan forbids Xiao Ba and Xiao Jiu to attack Yuan; Kuangyun accepts clan law; laughs at Che's expulsion; "Now for the thief."
-- **Chapter 09:** sends Xiao Ba round Yuan; Chu Yueli freezes Xiao Ba; Moshan names her ("Put ten of me against her"); Kuangyun swallows his words and grovels; Chu Yueli's gift argument ends his claim; Moshan withdraws the Sect's weight ("Least of all in front of Frozen Cloud"); he breaks a chair.
+- **Chapter 09:** sends Xiao Ba round Yuan; Chu Yueli freezes Xiao Ba; Moshan names her ("Even ten of me could not defeat her"); Kuangyun swallows his words and grovels; Chu Yueli's gift argument ends his claim; Moshan withdraws the Sect's weight ("Least of all in front of Frozen Cloud"); he breaks a chair.
 - **Chapter 10:** takes Yulong as his one-handed attendant; in the Guest Hall the two plan against Che's road and against Lingxi "in a year", and Yulong boasts of the porridge (O069); that night Che, hidden by the Star Concealing Pill, cripples Yulong (tongue and tendons), and the clan's suspicion turns on the Fifth Elder's house (B-34).
 
 ## 3c · Chapters 11–22 (brought up W-146, W-148)

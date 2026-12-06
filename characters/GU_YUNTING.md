@@ -30,7 +30,7 @@ Not in the novel. He is a Heavenly Sword Villa elder of this story, built to can
 
 - Broad-shouldered, grey-haired, a plain sword at his waist (Chapter 12). Laughs aloud; grips the boy by both shoulders; says what he sees: "Elder Ling, did you feed him pills on the road?" (Chapter 12).
 - Counts and judges in short words: "First exchange. Ling Jie." (Chapter 15); "Twelve. The leader at the fourth level, and two at the third. You are at the second." (Chapter 21).
-- Mild on the surface when he faces an elder: "Elder, my eyes are old, but they are not that old." (Chapter 19).
+- Mild on the surface when he faces an elder: "Elder, my eyes are old… but they are not that old." (Chapter 19).
 - Repeats a correction for a year and is not ashamed to say so: "I have been telling you about that change for a whole year." (Chapter 13).
 
 ## 5 · Knows / does not know

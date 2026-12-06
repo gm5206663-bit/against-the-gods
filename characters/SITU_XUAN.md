@@ -17,8 +17,8 @@ Her house (Governor Situ Nan, the physician Situ Yun, the manor's young men) is 
 | Xiao Ying died soon after. The city said half the cause was the strength he spent on her | Ch.1892 |
 | At fifteen or sixteen: tall and slim, luxurious clothes, heavy makeup that made her look older and prettier than her age | Ch.1892 |
 | She never acknowledged Xiao Che until five months before the wedding. Then she stopped him in the street: "Do you know what a toad is?" She was forced to marry a complete cripple and had borne the city's scorn for it. Her father could not break the engagement without being called an ingrate for life. "The Situ family is a venerated family. Its dignity will not suffer for the likes of you." She would not break it either | Ch.1892 |
-| "You do have quite the handsome appearance… very qualified to be a boy toy." Three parts disdain, seven parts malicious play. He should learn obedience before the wedding, or his crippled body "may not stand my teachings" | Ch.1892 |
-| Lingxi: "I don't like that Situ Xuan at all. She's always so aloof… even when she sees Little Che." For two years the city said the governor would cancel the match and give her to Xiao Yulong | Ch.1892 |
+| "You do have quite the handsome appearance… very qualified to be a boy toy." Three parts disdain, seven parts malicious play. He should learn obedience before the wedding, or his crippled body "may not be strong enough to stand my teachings" | Ch.1892 |
+| Lingxi: "I don't like that Situ Xuan at all. She's always so aloof… and she's even like that when she sees Little Che." For two years the city said the governor would cancel the match and give her to Xiao Yulong | Ch.1892 |
 | Xiao Che kept her words from Lingxi and from his grandfather. He married for his grandfather's wish and his father's honour. He died of the porridge on the wedding morning | Ch.1892, 1929 |
 | Lingxi to the Will: "Situ Xuan doesn't deserve to be his wife." The Artifact was made to replace her | Ch.1930 |
 

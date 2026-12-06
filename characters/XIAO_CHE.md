@@ -53,7 +53,7 @@ Quick, sly, self-mocking, then suddenly cold. Uses a doctor's exact words for po
 
 | | End of Chapter 22 (about day 205, the afternoon) |
 |---|---|
-| Knows | his brother is the Villa Master's personal disciple, kowtowed before the whole Villa (from Yuanba: "So he is already that far"); Kuangyun came through New Moon City without his two guards; Yuanba's veins are the Tyrannical Emperor's Divine Veins (Jasmine); Sikong Han gave his grandfather the Seven Profound Tablet, which means a kindness that was "no small kindness" (what it was, he learns in Chapter 22); Sikong Han's debt in full (the son saved seven years ago); the seven powers above the Palace and the banquet five years ago (Yuanba); Murong Ye and Lan Xueruo by sight |
+| Knows | his brother is the Villa Master's personal disciple, kowtowed before the whole Villa (from Yuanba: "So he is already that far"); Kuangyun came through New Moon City without his two guards; Yuanba's veins are the Tyrannical Emperor's Divine Veins (Jasmine); Sikong Han gave his grandfather the Seven Profound Tablet, which means a kindness that was "no small kindness" (Chapter 21; what it was, he learns in Chapter 22); Sikong Han's debt in full (the son saved seven years ago); the seven powers above the Palace and the banquet five years ago (Yuanba); Murong Ye and Lan Xueruo by sight |
 | Does not know | his brother's realm (the Spirit Profound Realm) and the four Sword Tribulations; Qingyue's realm; anything since his grandfather's last word |
 
 | | End of Chapter 23 (about day 205, the banquet evening; W-149) |

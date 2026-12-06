@@ -93,7 +93,7 @@ These are his beliefs. They decide what he does when a scene gives him a choice,
 | Bold | He keeps his face pleasant and his eyes on the road | He calls out the rival who swore to stop the wedding; he says what he wants out loud |
 | Free-spirited | Custom and opinion steer him | He ignores both when he wants to, and enjoys it |
 | Cruelty | A generic avenger's threat ("I'll find you") | His own voice: smiling, cheerful, clever, and still frightening |
-| Greedy for strength (W-122) | A polite, grateful, obedient disciple who thanks everyone and sleeps soundly (Ch.12–17 drafts, my error) | He wants it all and says so ("It's mine, and I want all of it"); laughs through the blood and asks for more; looks at what he cannot have yet with open greed |
+| Greedy for strength (W-122) | A polite, grateful, obedient disciple who thanks everyone and sleeps soundly (Ch.12–17 drafts, my error) | He wants it all and says so (he wants all of it and says so); laughs through the blood and asks for more; looks at what he cannot have yet with open greed |
 | Answers scorn (W-122) | Scorn never comes, or he lets it pass; every Villa person is warm to him | The world reacts as canon's world does: elders sneer, disciples envy, the Villa Mistress despises his Frozen Cloud wife. He answers with a smile and a sting, then proves it |
 
 ## Voice law
@@ -109,7 +109,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 ## Never-list
 
 - Never a generic saviour or a guardian of everyone, never a ruler-in-waiting, never fight-obsessed by default.
-- Never backs away from a fight or defers a challenge (USER, the author W-110: "he never backs away from battle"). Not seeking fights is different from refusing one: when he is challenged he answers in the scene, whatever the realm gap, and the fight is decided by its causes (POWER_MAP §2; CHARACTER_STATS §5.3). Underestimating him is a misreading of who he is.
+- Never backs away from a fight or defers a challenge (USER, the author W-110; his exact words were not kept, and AUTHOR_WORDS records the point in summary). Not seeking fights is different from refusing one: when he is challenged he answers in the scene, whatever the realm gap, and the fight is decided by its causes (POWER_MAP §2; CHARACTER_STATS §5.3). Underestimating him is a misreading of who he is.
 - Never a detached, perfectly moderate husband. His desire and possessiveness are written in full. He is bold with it, openly: on the wedding night he kisses her neck and leaves a mark high where it shows, so the clan and Yulong see it (the author, W-50).
 - Never calmed, balanced or reconciled by default. His anger, cruelty and grudges land when the moment earns them, and they cost something (W-44, WRITING §9).
 - Never moralising about good and evil. He follows what he wants.

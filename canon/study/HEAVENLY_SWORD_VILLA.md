@@ -10,7 +10,7 @@ Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 2
 
 | Fact | Anchor |
 |---|---|
-| The strongest of the Blue Wind Empire's four great sects, founded on the same day as the empire; its founder and the first emperor were "like blood brothers with different surnames"; the Villa guards the imperial family | Ch.160 |
+| The strongest of the Blue Wind Empire's four great sects, founded on the same day as the empire; its founder and the first emperor were "like blood brothers with different last names"; the Villa guards the imperial family | Ch.160 |
 | "For Heavenly Sword Villa, swords were not merely weapons, but a way of life." Its three Sky Profound Swords (Limitless, Celestial Yuan, Celestial Yang) are treated as sacred treasures | Ch.230 |
 | Its founder was the eldest son of a Sovereign Profound practitioner of the **Mighty Heavenly Sword Region** (one of the Four Great Sacred Grounds), sent away because his aptitude was too poor; the Region later accepted the connection, and the Region's elder Ling Kun comes to the tournament | Ch.200–203, 223 |
 | **Core art: the Heaven's Might Sword Art (天威剑诀), which came from the Mighty Heavenly Sword Region**, so the Villa's arts carry a shadow of the Region's **Mighty Heavenly Sword Arts**. Their own ancestor said Frozen Cloud's Frozen End Divine Art was far superior to it | Ch.602 |

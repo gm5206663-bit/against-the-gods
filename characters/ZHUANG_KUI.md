@@ -26,7 +26,7 @@ Not in the novel. Built to canon's scale for a sect elder of a great sect: middl
 
 - Measures a person from head to foot, slowly (Chapter 19). Praise that is a blade: "So the Master's disciple is awake. Good. Very good. The whole Villa has heard how remarkable you are." (Chapter 19).
 - Snorts at what he does not believe: "A junior of the True Profound Realm calls down a tribulation…" (Chapter 17).
-- Uses rules for his own side: calls a "draw" in his grandson's lost match (Chapter 19); asks for a ruling to close the valleys: "If he wants beasts, let him hunt them in a cage." (Chapter 22).
+- Uses rules for his own side: calls a "draw" in his grandson's lost match (Chapter 19); asks for a ruling to close the valleys: "If he wants beasts so badly, let him hunt them in a cage!" (Chapter 22).
 - The same praise when he loses: "The Master's disciple keeps his word. Good. Very good." (Chapter 22).
 
 ## 5 · Knows / does not know

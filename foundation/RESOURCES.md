@@ -109,7 +109,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | Fire Spirit Grass, two or three hundred plants, about a quarter mature | the dragon's food; Fire Spirit Pills | 16 | CANON (Ch.51, 58, text-checked W-155) |
 | The Flame Dragon's Emperor Profound core | kept; Pu He can only send it to the branch in the Blue Wind Imperial City | 19, 21 | CANON (Ch.58–59, text-checked W-155) |
 | Three tenth-rank Fire Spirit Pills | sold for 300 Purple (three million Yellow, a century's income) | 20 | CANON (Ch.58, text-checked W-155) |
-| The Smoky Red Fairy Dress (500 Purple) | Pu He's gift "to make a friend"; Jasmine wears it | 21 | CANON (Ch.59, text-checked W-155) |
+| The Smoky Red Fairy Dress (500 Purple) | Pu He's gift to make a friend; Jasmine wears it | 21 | CANON (Ch.59, text-checked W-155) |
 | The Profound Opening Powder | the Xiao Sect's gift to the clan; stolen; the case at clan law | 08–09 | CANON, re-staged |
 | Jasmine's three conditions: a Netherworld Udumbara Flower, three Profound Cores of Tyrant Profound beasts, thirty-five kilos of Purple Veined God Crystal | within thirty years | 13 | CANON (Ch.43, text-checked W-155) |
 
@@ -117,7 +117,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 ## 5 · Checks made on 2026-12-04 (W-141) and what was fixed
 
-1. **The hundred Purple read as weekly.** Chapter 12 put "a hundred Purple Profound Coins" inside the list of "this week's pellets", and its footer listed the coins in "the weekly issue". Chapter 16 said he spent "the hundred he had not touched since his first day", which only works if there was one hundred. Canon's issue (Ch.135) has no coins. **Fixed:** the Master now gives the hundred once, in his own words; the footer says so; VILLA_THREAD_PLAN agrees.
+1. **The hundred Purple read as weekly.** Chapter 12 put "a hundred Purple Profound Coins" inside the list of "this week's pellets", and its footer listed the coins in "the weekly issue". Chapter 16 said he spent "the hundred Purple Profound Coins he had not touched since his first day", which only works if there was one hundred. Canon's issue (Ch.135) has no coins. **Fixed:** the Master now gives the hundred once, in his own words; the footer says so; VILLA_THREAD_PLAN agrees.
 2. **Two hundred Purple a week for the first three.** Chapter 19 added 200 Purple to the first three's weekly issue. That is about 67 years of a household's income every week, never spent or mentioned again. **Fixed:** the first three's issue is pellets only (Chapter 19 and its footer).
 3. **The ring's size.** Chapter 12 said "a space a few metres across" inside a plain silver ring. Canon (Ch.107): silver is the commonest, about one cubic metre. **Fixed:** "about a cubic metre"; `characters/VILLA.md` cites Ch.107.
 4. **The pack's cores.** Chapter 21 said he "cut the cores out of nine bodies, and the leader's last", ten in all, but the fight on the page kills eight and the leader. **Fixed:** "the eight bodies"; the footer and STATUS now count nine cores and twenty-eight Bone Quenching Pellets.

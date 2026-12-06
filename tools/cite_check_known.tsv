@@ -1,0 +1,95 @@
+# path	quote (or a part of it)	reason it is quoted on purpose. Each row was checked by hand in W-156.
+STORY.md	now Spirit 3	old wording, named in the SYNC note as the stale cell that was corrected (W-149)
+canon/study/DRAGONS.md	Do not self-limit powers	the author's standing order, verbatim at Sara/AUTHOR_WORDS.md l.79 (attribution corrected W-156)
+canon/study/DUAL_CULTIVATION.md	Though Qingyue and I have yet to consummate our marriage	read only on a webnovel user upload ('Chapter 2124', text headed 2133); the row says the chapter is unsettled (W-156)
+canon/study/HEAVENLY_SWORD_VILLA.md	you can check canon information difference between xiao sect and sword sect	author W-84, verbatim in Sara/AUTHOR_WORDS.md
+canon/study/HEAVENLY_SWORD_VILLA.md	no one is stronger	old made-up wording, named as removed in W-155
+canon/study/POWER_SYSTEM.md	go underground properly in novel, manuha donghua about this power system	author W-64, verbatim in Sara/AUTHOR_WORDS.md (spelling his)
+canon/study/POWER_SYSTEM.md	you have no proof, see whose side the clan takes	Sara's old Chapter 05 draft line, named as wrong
+canon/study/TRIALS.md	Dragon-Phoenix God bloodline	author W-47, verbatim in Sara/AUTHOR_WORDS.md
+canon/study/TRIALS.md	two grounds, so two possible trials	old file wording, in the correction list
+canon/study/TRIALS.md	normally refuse each other	old file wording, in the correction list
+characters/LING_JIE.md	silver-white hair	old W-151 wording, named as withdrawn
+characters/LING_YUEFENG.md	corrects in one sentence	old note wording, named as replaced in W-150
+characters/LING_YUEFENG.md	a year and seven months	old wording, named as replaced in W-155
+characters/XIAO_YULONG.md	evidence in layers	old archive wording, named as superseded
+foundation/BUTTERFLY_EFFECTS.md	He's worse than you	old Chapter 07 line, named as cut in W-101
+foundation/BUTTERFLY_EFFECTS.md	about day 200	old wording, named as replaced in W-148
+foundation/CHARACTER_STATS.md	Xiao Sect guard	old wording, named as replaced in W-155
+foundation/FACT_AUDIT.md	Fire Spirit Pellet	correction row: old chapter wording
+foundation/FACT_AUDIT.md	weighed four hundred jin	correction row: old chapter wording
+foundation/FACT_AUDIT.md	as large as a profound horse	correction row: old chapter wording
+foundation/FACT_AUDIT.md	costs more than your allowance for ten years	correction row: old chapter wording
+foundation/FACT_AUDIT.md	Six Summits Sword Art	correction row: the invented name removed
+foundation/FACT_AUDIT.md	for the first three alone	correction row: old chapter wording
+foundation/FACT_AUDIT.md	The Second Layer	correction row: old heading
+foundation/FACT_AUDIT.md	S-14 Sikong Han	correction row: old footer wording
+foundation/FACT_AUDIT.md	twenty-three Bone Quenching Pellets	correction row: old footer wording
+foundation/FACT_AUDIT.md	kept for the first three	correction row: old footer wording
+foundation/FOUNDATION.md	Who would naturally be there	a heading printed by tools/ensemble_brief.py
+foundation/POWER_MAP.md	a whole realm and more	this file's own §3 line, quoted in its checkpoint note
+foundation/POWER_MAP.md	a moment after her	W-38 correction list: old Chapter 04 wording
+foundation/RESOURCES.md	a space a few metres across	correction list: old Chapter 12 wording
+foundation/RESOURCES.md	cut the cores out of nine bodies	correction list: old Chapter 21 wording
+foundation/STORY_AUDIT.md	about a year	old wording of row G3, named as corrected in W-155
+foundation/STORY_AUDIT.md	a Villa sword art that every inner disciple knew	audit finding: old Chapter 18 wording
+foundation/STORY_AUDIT.md	working with the smith on Hengliu	audit finding: a NATURAL_TALENTS §3.2 table row, cells joined with an arrow
+foundation/STORY_AUDIT.md	Not yet tested on the page	audit finding: old CHARACTER_STATS wording
+foundation/STORY_AUDIT.md	Dongling tells me that I read your letter too often	audit finding: old Chapter 20 letter, named as fixed
+foundation/STORY_AUDIT.md	tell Dongling to mind her own business	audit finding: old Chapter 20 reply, named as fixed
+foundation/STORY_AUDIT.md	facing the same fighting style many times	audit finding: a NATURAL_TALENTS §3.2 table row, cells joined with an arrow
+foundation/STORY_AUDIT.md	Reading a style met many times	the NATURAL_TALENTS §3.3 row name it added
+foundation/TERMS.md	the Space in his body	old Chapter 04 wording, named as removed in W-100
+foundation/TERMS.md	The Second Layer	old Chapter 20 heading, named as fixed in W-148
+foundation/OC.md	like a mountain	the banned description, quoted from an old draft line the author cited (W-75)
+canon/study/DUAL_CULTIVATION.md	things grow not stay still	author W-69, verbatim in Sara/AUTHOR_WORDS.md
+canon/study/TRIALS.md	Nascent 2	old facts.json C035 wording, in the correction list
+foundation/FACT_AUDIT.md	more than six hundred kilograms	correction row: old W-142 wording
+foundation/FACT_AUDIT.md	no more than three metres wide	correction row: old chapter wording
+foundation/FACT_AUDIT.md	Most of our core disciples need more than a year	correction row: old chapter wording
+foundation/FACT_AUDIT.md	plain strokes at his full Spirit Profound strength	correction row: old CHARACTER_STATS wording
+foundation/FACT_AUDIT.md	the full strength of the tenth level of the True Profound Realm	correction row: the fixed CHARACTER_STATS wording
+foundation/FACT_AUDIT.md	the Painting Department	correction row: old chapter wording
+foundation/FACT_AUDIT.md	the Elders' Hall	correction row: old chapter wording
+foundation/FACT_AUDIT.md	the first three's issue	correction row: old record wording
+foundation/FACT_AUDIT.md	Gives Che a room beside Yuanba's	correction row: old SIKONG_HAN wording
+foundation/FACT_AUDIT.md	His distant relative in the Profound Department	correction row: old SIKONG_HAN wording
+foundation/FACT_AUDIT.md	beaten in two exchanges at Spirit 3	correction row: old TALENT wording
+foundation/FACT_AUDIT.md	both at the first level	correction row: the fixed TALENT wording
+foundation/FACT_AUDIT.md	Spirit 2 about day 200	correction row: old record wording
+foundation/FACT_AUDIT.md	about day 250	correction row: the fixed record wording
+foundation/FACT_AUDIT.md	many ways to have you thrown out	correction row: old record wording
+foundation/NATURAL_TALENTS.md	facing the same fighting style many times	this file's own §3.2 row, quoted
+foundation/RELATIONSHIPS.md	He's worse than you	old Chapter 07 line, named as cut in W-101
+foundation/STORY_AUDIT.md	the technique by its full name	WRITING §11 rule 4, verbatim
+foundation/STORY_AUDIT.md	not even single good thing	author W-136, verbatim in Sara/AUTHOR_WORDS.md
+foundation/STORY_AUDIT.md	high-grade Spirit Profound Artifact	audit finding: old TECHNIQUES wording
+foundation/STORY_AUDIT.md	third Sword Tribulation passed	audit finding: old TECHNIQUES wording
+foundation/STORY_AUDIT.md	at True Profound 4	audit finding: old TECHNIQUES wording
+foundation/STORY_AUDIT.md	Rows as of Chapter 05	audit finding: old WORLD_STATE heading
+foundation/STORY_AUDIT.md	no consciousness yet	audit finding: old WORLD_STATE registry wording
+canon/study/POWER_SYSTEM.md	you can't prove it	rule wording, an example of a banned line
+canon/study/POWER_SYSTEM.md	There's no proof, so I'll wait	rule wording, an example of a banned line
+characters/VILLA.md	formal junior sword disciple	old record wording, named as replaced
+characters/VILLA.md	not an heir of Ling Yuefeng	old record wording, named as replaced
+foundation/ADAPTATION_LOG.md	Last paid: foundation	the log's own column value
+foundation/CHARACTER_STATS.md	Spirit/Earth level	term named as withdrawn
+foundation/CHARACTER_STATS.md	he was strong too	rule wording, an example of a banned reason
+foundation/FATE.md	Luck cannot be made from nothing	phrase from this file, discussed
+foundation/KNOWLEDGE.md	check this by reading	tool rule wording
+foundation/OC.md	I'll find you	rule wording, an example of a banned line
+foundation/STORY_AUDIT.md	not Earth grade	audit finding: old SWORD_PATH wording
+foundation/STORY_AUDIT.md	Plan is not state	audit maxim
+foundation/SWORD_PATH.md	the beast's body went numb	style example of a plain effect, not a citation
+foundation/TALENT.md	You learned that in one afternoon	style example sentence, not a citation
+foundation/TECHNIQUES.md	as strong as Spirit Profound N	rule wording, an example
+foundation/TECHNIQUES.md	a Spirit Profound 1–2 attack	rule wording, an example of a banned rank
+foundation/TRIBULATIONS.md	Tribulation, after this this Big change	author W-117, verbatim in Sara/AUTHOR_WORDS.md
+foundation/VILLA_THREAD_PLAN.md	the Master's disciple is no joke	plan target wording (§3 ladder)
+foundation/VILLA_THREAD_PLAN.md	no one in the Villa	plan target wording (§3 ladder)
+foundation/VILLA_THREAD_PLAN.md	the outsider	plan target wording (§3 ladder)
+foundation/VILLA_THREAD_PLAN.md	Senior Brother Jiang	plan target wording (§3 ladder); never yet on the page
+foundation/ARC_01.md	I'm not blind	manhua ch.27 panel, recorded in Sara/study/manhua/VIEWED_CH24-27.md
+foundation/OPENING_MATRIX.md	a living one is a handle	old Chapter 02 line, named as replaced in W-100
+foundation/TERMS.md	Fire Spirit Pills, three of them	excerpt is Chapter 20 prose; the first-on-page cell says Chapter 16 because term_check counts Chapter 16's CANON BASE line, where the term first stands
+foundation/TERMS.md	Name a price!	same excerpt (Chapter 20 prose)

@@ -37,7 +37,7 @@ So the tournament falls about a year and a half after the wedding, about day 550
 
 I had him at Spirit 2 on day 7 and Spirit 3 by the autumn, nine months early, and then no growth at all.
 
-**Ling Yun:** his realm is never stated on the page. Canon: the ninth level of the Spirit Profound Realm at seventeen, when he won the last tournament (Qingyue was fourteen). By now he "must already have… stepped into the Earth Profound Realm".
+**Ling Yun:** his realm is stated once on the page, by himself ("I stepped into the Earth Profound Realm this spring", Chapter 16; this line said "never stated" until W-156). Canon: the ninth level of the Spirit Profound Realm at seventeen, when he won the last tournament (Qingyue was fourteen). By now he "must already have broken through the Spirit Profound Realm, and stepped into the Earth Profound Realm" (Ch.168).
 
 ---
 
@@ -75,7 +75,7 @@ The ledgers in NATURAL_TALENTS §3.3 and TECHNIQUES get a row each time.
 
 ## 3 · Reputation ladder
 
-By the end of Chapter 20 (day about 178), Yuan is, in the Villa's own mouths, **the greatest talent the Villa has taken in a hundred years and its number one young genius in talent**. Ling Yun remains its strongest young disciple (Earth Profound), and canon's empire-wide title "number one genius of the younger generation" stays with Ling Yun until the tournament. The page shows each step, each with people who have a reason to speak (WRITING §11 rule 7):
+By the end of Chapter 20 (day about 178), Yuan is, in the Villa's own mouths, **the greatest talent the Villa has taken in a hundred years and its number one young genius in talent**. Ling Yun remains its strongest young disciple (Earth Profound), and canon's empire-wide title "number one genius of the younger generation" (Ch.196, said of Ling Yun) stays with Ling Yun until the tournament. The page shows each step, each with people who have a reason to speak (WRITING §11 rule 7):
 
 | Day | Event | How the Villa's view moves |
 |---|---|---|
@@ -128,7 +128,7 @@ Every receipt is a small scene. It names the thing and its grade, says what it d
 - Ch13: "seven levels" becomes "five levels"; Spirit 2 becomes True 10.
 - Ch15: Ling Jie's strokes carry True 10's energy.
 - Ch16: the breakthrough scene.
-- Ch17: "lost to you twice", kept.
+- Ch17: Ling Jie's count of his losses (now "I've lost to you every morning for four months!", Chapter 17).
 - Ch19–20: Spirit 1, the same level; the match terms are restated.
 - STATS, RELATIONSHIPS, VILLA, TERMS.
 

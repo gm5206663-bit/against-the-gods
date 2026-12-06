@@ -18,7 +18,7 @@
 | Her husband's personal disciple is married to Chu Yueli's disciple | the marriage (D04); she hears it from Yuan himself on day 9 | WORKING (O076, B-40) |
 | She brings the Villa's gifts to his courtyard, then leaves the boxes behind | the Villa's courtesy, and the name Chu | WORKING (O076) |
 | She must stand beside the Master and take the boy's tea at the ceremony | the rules of the Master's line (Chapter 14, O078) | WORKING |
-| "Frozen Cloud witch" — canon's word in her mouth — said of Qingyue twice, once to his face | Ch.235's word; B-40 | WORKING (O083, O085) |
+| "Frozen Cloud witch" (Chapters 17 and 19) — canon's word in her mouth ("That Frozen Cloud Asgard is filled with sluts and witches", Ch.603) — said of Qingyue twice, once to his face | Ch.603's word (this cell said Ch.235 until W-156; Ch.235 has her blame Frozen Cloud for her husband, not the word); B-40 | WORKING (O083, O085) |
 
 - **Look (corrected W-152):** slanting crescent eyebrows and a meaningful smile (canon Ch.202). The W-151 purple robes, silver flowers and jade hairpin were the manhua's or Sara's and are withdrawn.
 

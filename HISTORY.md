@@ -4,6 +4,24 @@
 
 ---
 
+## 132nd pass · W-156 · 2026-12-05 · every unmatched quote read against the text
+
+The author (W-156), quoting my W-155 open item about 18 quotes the checker could not match: "Do". No chapter.
+
+**My mistake first:** my W-155 report said those 18 were all deliberate. I had not read them. Read, most were wrong, and the checker itself skipped 887 quotes because no chapter stood beside them (P-028, L95).
+
+**What I did:** rebuilt `tools/cite_check.py` (quotes paired across stray marks, split by sentence and at "…", table cells split, a whole-line fallback for the chapter, the KNOWN list in `tools/cite_check_known.tsv` with a reason per row, a NOWHERE class for uncited quotes found in no text); saved 29 canon chapters to the private English (Ch.205, 226, 229, 231–240, 313, 314, 602, 603, 1204, 1214, 1302, 1738, 1876, 1892, 1924, 1926, 1928–1931; the wrong `atg_ch2124` deleted, it was canon 2117); read every quote the checker could not match, in the canon or our chapter, and corrected the record. A last speaker check on the 264 uncited quotes located in our chapters flagged 3; all three read.
+
+**Corrected (examples; about 160 in 54 files):** "Frozen Cloud witch" credited to Ch.235 (canon's word is Ch.603's "sluts and witches"; facts.json too); Yun Che's return to the Azure Dragon as Ch.315 (Ch.313, "In less than two years"; TRIALS, facts.json); "ignores natural law" as Ch.226 (never said; replaced by Ch.226's own line); the BODIES, DRAGONS, TRIALS, POWER_SYSTEM, SITU_XUAN, LING_YUEFENG, MINOR_CAST, HEAVENLY_SWORD_VILLA, ARC_01 and ARC_02 canon quotes brought to the exact words; our own lines that had been labelled canon "Ch.N" relabelled "Chapter NN"; eleven RELATIONSHIPS quotes of chapter lines cut in earlier rewrites replaced by the lines on the page (Xiao Lie's "I don't want anything back" had been given to Che); the author's W-28 and W-62 words restored verbatim and the W-110 summary no longer in quote marks; manhua and donghua lines not re-read this turn marked as paraphrase; TIMELINE's sentence still ending at Chapter 21 brought to Chapter 23; VILLA_THREAD_PLAN's "never stated" for Ling Yun's realm corrected (Chapter 16 states it).
+
+**Checked and confirmed:** facts.json's Ling Jie at Spirit 3 at fifteen and a half (Ch.161) and the hundred and thousand sword lights (Ch.229, Ch.234); KNOWLEDGE S-06's "thousands of Profound Entrances" (Chapter 13); POWER_MAP l.7 and l.61 (Chapter 16 "Early in the third month"; Chapter 20; Chapter 23's footer); Lingxi's request (Ch.1930 l.165); XIA_QINGYUE_LIFE's fall and truth rows (Ch.1738, 1924, 1926, 1931); the TIMELINE forward arcs' Ch.101–119 and Ch.170–194.
+
+**Result:** `python3 tools/cite_check.py` OK 852, KNOWN 94, OURS-AS-CH 0, ELSEWHERE 0, NO-TEXT 0, MISSING 0, NOWHERE 0, exit 0.
+
+**Found by the gates on the way:** the newly saved canon chapters showed that Situ Xuan, "Miss Situ" (Ch.1892), "Sister Qingyue" (Ch.1926) and "Fairy Xia" (Ch.235) are canon words after all, so their TERMS rows now give canon's chapter and an `early:` reason instead of "AU"; and a DRAGONS label I had lengthened broke the label gate, so the W-24 note moved to the row's text.
+
+**Records:** README tools row; PROBLEMS P-028; LESSONS L95; facts.json; TERMS; the files named above.
+
 ## 131st pass · W-155 · 2026-12-05 · the foundation's problems, and my own
 
 The author (W-155): "You need to solve your foundation problems and you know your problem". No chapter.

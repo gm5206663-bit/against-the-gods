@@ -32,7 +32,7 @@
 
 ## 5 · Knows / does not know
 
-- **Knows:** Yuan's name and his sword-finger; Chu Yueli's rank ("Put ten of me against her"); that Xiao Ba and Xiao Jiu died near Cyan Forest Town.
+- **Knows:** Yuan's name and his sword-finger; Chu Yueli's rank ("Even ten of me could not defeat her", Chapter 09); that Xiao Ba and Xiao Jiu died near Cyan Forest Town.
 - **Does not know:** who killed them, or how; Che's Pearl.
 
 ## 6 · Bonds

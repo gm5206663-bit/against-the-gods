@@ -2,7 +2,7 @@
 
 **Owns: what the novel and manhua show about how strength acts on the weaker side: aura and pressure on the body, realm gaps, backing and status, power over truth, and how the weak behave in front of the strong. The realm ladder itself is C006; who holds which realm is `foundation/POWER_MAP.md`.**
 
-Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 "Mystic Connecting Powder" and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** ep.1–3 watched in full (2026-12-02, P-005 paid); ep.4, the Xiao Sect episode, read through its English subtitle track with frames (2026-12-02): Moshan's restraint, Kuangyun's anger and the Powder frame are to be re-checked against §1–§3 before Chapter 08.
+Read 2026-12-01 (W-64: "go underground properly in novel, manuha donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 (its chapter title, Mystic Connecting Powder) and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** ep.1–3 watched in full (2026-12-02, P-005 paid); ep.4, the Xiao Sect episode, read through its English subtitle track with frames (2026-12-02): Moshan's restraint, Kuangyun's anger and the Powder frame are to be re-checked against §1–§3 before Chapter 08.
 
 ---
 
@@ -11,10 +11,10 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manhua, donghua about 
 | Scene | What the stronger side does | What happens to the weaker side | Anchor |
 |---|---|---|---|
 | Xiao Lie (Spirit 10) and Xiao Yulong | "An imposing aura abruptly pushed against Xiao Yulong" | "more than what Xiao Yulong could withstand… his complexion paled", he denies everything at once and offers to leave | Ch.20 |
-| Xiao Kuangyun, angry | "his body radiating a baleful aura… anger and killing intent extended to almost the entire Xiao Clan" | "everyone's spines to shiver and their hearts to convulse. They didn't even dare to breathe loudly… hung their heads low" | Ch.26 |
+| Xiao Kuangyun, angry | "his body radiating a baleful aura… Xiao Kuangyun's anger and killing intent had extended to almost the entire Xiao Clan" | "everyone's spines to shiver and their hearts to convulse. They didn't even dare to breathe loudly… hung their heads low" | Ch.26 |
 | Chu Yueli, arriving | floats in the air (Sky Profound); sweeps her gaze down | "no one dared to meet her gaze"; Kuangyun "rapidly curbed his arrogance"; Yulong "broke up into a cold sweat" | Ch.31–32 |
 | Xia Qingyue and Xiao Ba | one strike | blown back, "trembling, and did not get up… a thin layer of ice surrounding his entire body" | Ch.31 |
-| Manhua ch.17 | Kuangyun shouts; the panels are drawn in speed lines and glow | Xiao Yunhai on his knees ("I should die for my sins"), the crowd flinching, faces in shock | manhua ch.17 |
+| Manhua ch.17 | Kuangyun shouts; the panels are drawn in speed lines and glow | Xiao Yunhai on his knees, begging pardon for his crime (panel text paraphrased; not re-read in W-156), the crowd flinching, faces in shock | manhua ch.17 |
 
 **Rule:** a realm gap is felt in the body. The weaker side goes pale, sweats, can't breathe, lowers its head, kneels or collapses. Nobody two realms down stands straight and argues.
 

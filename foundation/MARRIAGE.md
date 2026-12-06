@@ -73,7 +73,7 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 **What it is.** Yuan's own way of opening the 33 sealed entrances. Not medicine, not the Sky Poison Pearl, not paired cultivation. He gives her current a way in; her body does the opening.
 
 **What it rests on (everything together):**
-- **His own 54 (Sword Heart Body):** each of his entrances opened from the inside, one tribulation at a time, like a sheath waiting for its sword. He knows how a shut entrance is built and that it opens to being asked, not struck ("For someone who knew how to ask them", Chapter 06).
+- **His own 54 (Sword Heart Body):** each of his entrances opened from the inside, one tribulation at a time, like a sheath waiting for its sword. He knows how a shut entrance is built and that it opens when his energy adapts to it, not when it is forced ("did not push it at her ice. He let it adapt to her Profound Energy", Chapter 06).
 - **Space affinity (O033):** places each sealed point exactly, its depth and the thickness of the ice around it; he maps all 54 on night 2 and sets each needle without searching.
 - **Comprehension:** reads her Frozen Cloud channels and the map in one night.
 - **Adaptation Talent:** his body learned her cold through the wedding night; the Scarlet Flame thread takes on her cold quality so it runs *beside* her current, not against it.
@@ -83,7 +83,7 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 **The steps, per entrance:**
 1. Needle over the channel nearest the sealed point.
 2. One adapted thread along the channel, beside her current.
-3. The thread touches the seal and waits until the ice "remembers it can move".
+3. The thread touches the seal and waits there until the seal gives way.
 4. Her own Frozen Cloud current pushes the last of the seal aside and floods in; the cold breath of a closed place leaves her.
 5. She runs her art once through the new path so it stays open; he holds still.
 
@@ -93,7 +93,7 @@ Why Yuan can: he lived through all 54 of his own entrances opening under the Swo
 
 **For anyone else (O070, O072).** He will not learn a stranger's body. The one case so far follows from the method: Chu Yueli runs the same Frozen Cloud art his Profound Energy learned through Qingyue. On day 5 Qingyue sends her own Profound Energy into him and he carries it into Chu Yueli's meridians, so her own art touches her seals; the old cold in six meridians is cleared first; a Sky Profound current opens each seal at once. Six in about an hour, then Qingyue is nearly spent and Chu Yueli's current turns. It needs Qingyue present.
 
-**Effect.** At the hour of the tiger the Frozen Cloud cold finds the dark places flooded with her own current and turns back; from day 3 her hands wake warm. Secrecy as canon C013: she keeps it; Chu Yueli's "who did this" has a new answer (B-13).
+**Effect.** At the hour of the tiger the Frozen Cloud cold finds the dark places flooded with her own current and turns back; from day 3 her hands wake warm. Secrecy as canon C013: she keeps it; Chu Yueli's question of who could open them (canon Ch.37–38) has a new answer (B-13).
 
 The Veins are not a realm. From day 4 she feels the new speed and smoothness; she still has to cultivate the breakthrough herself, and it comes after she leaves (O055). Neither one-time essence is touched.
 

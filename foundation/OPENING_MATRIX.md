@@ -54,7 +54,7 @@ Rule: an *outline* row is rewritten from the text before its chapter is drafted 
 | 9 | Xiao compound | Lingxi dresses Che; the kiss and the promise (Ch.02 "Marry Me?") | Lingxi, Che |
 | 10 | stables | the mule; Yang's alibi | Che, Yang, the stableman |
 | 11 | the street | the procession sets out; Hong rides at Che's stirrup (O028) | Yuan, Che, the city |
-| 12 | aside | Yulong slaps Yang and changes plan: "a living one is a handle" | Yulong, Yang |
+| 12 | aside | Yulong slaps Yang and changes plan: "If the cripple had died, that house would only have mourned him… Alive, he's something we can use against them." (Chapter 02; the older line "a living one is a handle" was replaced in the W-100 revision) | Yulong, Yang |
 
 ## 3 · Knowledge across the morning
 

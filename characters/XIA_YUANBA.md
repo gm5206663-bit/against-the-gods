@@ -10,7 +10,7 @@
 - Nine natural Profound Entrances; Profound Veins about twice normal thickness; bound for New Moon City and New Moon Profound Palace. CANON (Ch.38; C015)
 - Xiao Che's loyal friend. Jasmine reads the Tyrannical Emperor's Divine Veins in him (Ch.60). CANON
 - One-tenth of his primordial energy stayed with him; the Will took the other nine-tenths for the Artifact. CANON (Ch.1930)
-- At the wedding he hugs the groom hard; "dragons hide in deep seas". (Manhua ch.3–4)
+- At the wedding he hugs the groom hard; he says the groom is a dragon hidden in deep water (panel text paraphrased; manhua ch.3–4, not re-read in W-156)
 
 ## 2 · In this AU
 
