@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-twenty-ninth pass: correction only
+
+- **The author (W-153):** correct the mistakes and problems; no next chapter.
+- **Done:** a repeated stock line ("your father would have…") cut to the one place it fits and the W-152 "brat" lines removed; a wrong recollection of the Zhuang Yifan match in Chapter 20 fixed against Chapter 19; Ling Yuefeng's register restored; two spliced speeches joined; P-006 closed by reading every provisional C row on the page (C007 and C024 corrected by it); the donghua EP8 track fetched again and the coverage row paid; OPEN brought to Chapter 23; the twelve SHARE warnings checked by hand (`HISTORY.md` 129th pass).
+- **My mistake:** my W-152 liveliness came from a few stock lines repeated, and one recollection I did not check against the chapter it recalled.
+
 ### 2026-12-05 — hundred-and-twenty-eighth pass: the mistakes corrected, the problems fixed
 
 - **The author (W-152):** I added nonsense and did not correct my mistakes and problems. True: W-151 put the manhua's looks and my own images into the novel's people, claimed pages I had not opened, and left P-023 on the list as owed.

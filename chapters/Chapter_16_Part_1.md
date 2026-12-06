@@ -47,7 +47,7 @@ On the twenty-ninth day, twelve days after his first lesson, Yuan's Profound Ene
 
 "Ling Jie's stroke couldn't come back," Yuan said. "Mine will, Master!"
 
-Ling Yuefeng's smile deepened. "Mn. I believe it." "When the second month ends, Elder Gu will take you to the Sword Manual Pavilion. Choose one footwork art and bring it to me before you begin it. A swordsman who has only his father's feet will lose to the first man who has better ones." Then he went back up the steps.
+Ling Yuefeng's smile deepened. "Mn. I believe it. When the second month ends, Elder Gu will take you to the Sword Manual Pavilion. Choose one footwork art and bring it to me before you begin it. A swordsman who has only his father's feet will lose to the first man who has better ones." Then he went back up the steps.
 
 That evening Gu Yunting ate with the elders in the hall on the main peak, and he told them. By the next morning every inner disciple knew that the Master's new disciple had taken the first stage of the Heaven's Might Sword Art in twelve days. Most of them had needed three months for it, and some of them a year.
 
@@ -83,7 +83,7 @@ Then the sixth came out of the grass behind the rock. It was the pack's leader, 
 
 Yuan drew in a breath and roared.
 
-It was not a man's shout. It was the Dragon Roar of his mother's blood, and the pines on the slope shook with it. The wolf stopped in the middle of its spring and fell onto the stones in front of him with its legs folded under it. Hengliu went into its throat before it could rise. The three burned wolves ran.
+It was not a man's shout. It was the Dragon Roar of his mother's blood, and the pines on the slope shook with it. The wolf stopped in the middle of its spring and fell onto the stones in front of him with its legs folded under it. Hengliu went into its throat before it could rise. The three burned wolves ran. *…That was louder than I meant.*
 
 He cut the cores out of four bodies, and the steward of the beast areas wrote them in his register under his name. The pellet store's table gave two Profound Quenching Pellets for a core at the ninth level of the True Profound Realm and three for a core at the tenth, and Yuan took the pellets.
 
@@ -97,7 +97,7 @@ The next morning Gu Yunting met him on the practice ground with his arms folded.
 
 Yuan laughed. "Then the beasts can have all of it! They'll be honoured."
 
-"…Brat."
+"Honoured…" Gu Yunting walked off shaking his head, and did not look back.
 
 Near the end of the second month he killed a beast at the tenth level of the True Profound Realm with Divided River. He held the breakthrough down on the mountain, since a man in the middle of one cannot move, and that night, in the cultivation room, he reached the seventh level.
 
@@ -123,7 +123,7 @@ Han Song put down his tea. He held out his hand for the manual, turned it to the
 
 Gu Yunting looked at the ceiling.
 
-That night Han Song told it in the elders' hall. The next day Ling Yuefeng looked at the manual for a long time, and then he laughed out loud. "Hahaha! Han Song will be telling that story for ten years!"
+That night Han Song told it in the elders' hall. The next day Ling Yuefeng looked at the manual for a long time, and then he smiled. "Mn… not bad."
 
 "Learn it with the correction from the first day," the Master said. "Turn on the ball of the foot, and never once on the heel, even in practice. In a month you will stop thinking about your feet."
 
@@ -171,7 +171,7 @@ At the end of every month Yuan carried Hengliu to the forging hall. In the first
 
 In the third month Yuan did not leave when he had his sword back. "Elder Qiu, you taught me to read the stress in Hengliu's inner pattern when I was fourteen. Teach me the rest."
 
-Qiu Shouyi looked at him for a while without answering. "Hmph. Greedy brat," he said at last, and pointed at the bellows. Yuan worked the bellows for an apprentice's blank all afternoon, and in the last hour Qiu Shouyi let him hold the tongs while the smith struck. When the blank had cooled, the old smith gave it to him and told him to find the place where it would break. Yuan sent a thread of sword aura into it and found the place a finger's width from the tang, where the hammer had folded the steel unevenly.
+Qiu Shouyi looked at him for a while without answering. Then he pointed at the bellows. Yuan worked the bellows for an apprentice's blank all afternoon, and in the last hour Qiu Shouyi let him hold the tongs while the smith struck. When the blank had cooled, the old smith gave it to him and told him to find the place where it would break. Yuan sent a thread of sword aura into it and found the place a finger's width from the tang, where the hammer had folded the steel unevenly.
 
 "Not bad… Every tenth day," Qiu Shouyi said, and turned back to his anvil. "Not more! You have a master already."
 
@@ -229,7 +229,7 @@ Che had left for New Moon City on the same day that Yuan had left for the Villa,
 
 "Elder! The Villa does business in New Moon City, doesn't it? Can someone there ask after my brother? Xiao Che, sixteen, from Floating Cloud City. He left for New Moon City the day I came here!"
 
-Gu Yunting looked at him, then sighed and took a Sound Transmission Talisman from a drawer. "Your father used to come to me with his troubles in exactly that voice… The Villa's steward goes to the Imperial Profound Government in New Moon City every month. He will ask at the city gate, at the inns where travellers from the east stay, and at the gate of the New Moon Profound Palace, where young men from the eastern cities go to try for a place." He sent the message into the talisman while Yuan watched.
+Gu Yunting looked at him, then sighed and took a Sound Transmission Talisman from a drawer. "Hmph… the Villa's steward goes to the Imperial Profound Government in New Moon City every month. He will ask at the city gate, at the inns where travellers from the east stay, and at the gate of the New Moon Profound Palace, where young men from the eastern cities go to try for a place." He sent the message into the talisman while Yuan watched.
 
 That evening Yuan wrote back. To his grandfather and Little Aunt he wrote that he was well, that he had heard nothing from Che either, and that he would tell them the moment he did. To Qingyue he wrote a longer letter. He wrote that he was at the eighth level of the True Profound Realm, and that by her next letter he would be standing in the Spirit Profound Realm beside her. Then he took the first letter he had written to her out of the drawer, where it had lain beside his father's token since his first night at the Villa, and folded it in with the new one.
 
@@ -255,7 +255,7 @@ When it was dead, Yuan sat down in the grass. His Profound Energy was nearly gon
 
 "Elder Ling," he said to the empty valley, and began to laugh, "your vest was worth far more than this robe! Hahaha… ow."
 
-His Profound Energy was too low to lift the wolf with it, and a wolf more than three metres tall was too large for any man to carry. He tied its hind legs together with the torn strips of his robe and dragged it with his body alone, over the grass and the loose stones, four kilometres back to the steward's lodge. The steward looked at the size of it, then at the boy who had dragged it, and his brush stopped in the air. "You… dragged that? Four kilometres? Alone?"
+His Profound Energy was too low to lift the wolf with it, and a wolf more than three metres tall was too large for any man to carry. He tied its hind legs together with the torn strips of his robe and dragged it with his body alone, over the grass and the loose stones, four kilometres back to the steward's lodge. The steward looked at the size of it, then at the boy who had dragged it, and his brush stopped in the air. "You dragged it here by yourself?"
 
 "It wouldn't walk," Yuan said.
 

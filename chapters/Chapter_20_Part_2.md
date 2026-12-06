@@ -178,7 +178,7 @@ Shao Kuan opened his mouth and closed it again. Fang Lie looked at the ground.
 
 "They… they didn't dare," someone said, very quietly.
 
-"Would you dare? I saw the six swords stop around Zhuang Yifan's throat with my own eyes…"
+"Would you dare? I was on the square when he beat Zhuang Yifan. Six Sheath Swords, and the last one stopped against his throat…"
 
 Yuan went in, drew his pellets, and came out again, and nobody stood in his way. Behind him the whispering began again as soon as he was out of earshot. He let them whisper.
 

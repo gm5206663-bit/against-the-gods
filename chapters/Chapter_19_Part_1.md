@@ -155,7 +155,7 @@ When he had finished, Jasmine spoke again, and her voice was serious. "For the n
 
 "A Profound Movement Skill?" Yun Che was a little disappointed. "Isn't there anything for attacking?"
 
-"Of all the attacking Profound Skills this princess has, there is not a single one you could learn now. And don't look down on Star God's Broken Shadow just because it is only a Profound Movement Skill. When you use it, your speed rises so suddenly that your own afterimage has no time to fade. If you master its first stage, two opponents of your own level together will not beat you. If you reach its peak, even opponents three or five levels above you will not beat you easily." "And it is the only Profound Movement Skill this princess has."
+"Of all the attacking Profound Skills this princess has, there is not a single one you could learn now. And don't look down on Star God's Broken Shadow just because it is only a Profound Movement Skill. When you use it, your speed rises so suddenly that your own afterimage has no time to fade. If you master its first stage, two opponents of your own level together will not beat you. If you reach its peak, even opponents three or five levels above you will not beat you easily. And it is the only Profound Movement Skill this princess has."
 
 That last sentence set Yun Che's blood on fire at once. What was Jasmine's level? Then what must her only Profound Movement Skill be? Two opponents of his own level… opponents three or five levels above him… With a skill like that, the distance between him and his brother would close far faster than he had dared to hope. "I'll learn it! Let's start right now!"
 

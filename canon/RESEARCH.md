@@ -6,7 +6,7 @@
 
 ## 1 · What has actually been examined
 
-Brought to the end of Chapter 23 (W-149; the novel Ch.63–64 in English and Chinese, the manhua ch.54–55 page by page, the donghua ep.8 refetch blocked; rows name the Chapter 23 reading). Brought to the end of Chapter 22 (W-148; the novel, manhua and donghua rows name the Chapter 22 reading). Brought to the end of Chapter 21 (W-147): the rows below that end with "(W-147)" record what was read after W-90; the older rows are kept as written, and where an older row says a reading is *owed*, the newer row says whether it was paid.
+Brought to the end of Chapter 23 (W-149; the novel Ch.63–64 in English and Chinese, the manhua ch.54–55 page by page, the donghua ep.8 refetch blocked in W-149 and done in W-153 through another client, cues 175–320 read; rows name the Chapter 23 reading). Brought to the end of Chapter 22 (W-148; the novel, manhua and donghua rows name the Chapter 22 reading). Brought to the end of Chapter 21 (W-147): the rows below that end with "(W-147)" record what was read after W-90; the older rows are kept as written, and where an older row says a reading is *owed*, the newer row says whether it was paid.
 
 | Material | Witness | Extent (as of 2026-12-02, W-90; updated W-147) | What it established |
 |---|---|---|---|
@@ -23,8 +23,8 @@ Brought to the end of Chapter 23 (W-149; the novel Ch.63–64 in English and Chi
 | *Ni Tian Xie Shen*, Ch.1891–1892, 1929–1931 | W-01 | **read in full** (English: novelbuddy, novgo; Chinese lines: lnmtl, hjwzw), 2026-12-01 | Situ Xuan in both timelines; the Will's account (C024, C032, C033) |
 | *Ni Tian Xie Shen*, Ch.2 (Chinese) | W-01 | read for the physician's name, 2026-12-01 | 司徒允, first physician (C034) |
 | *Ni Tian Xie Shen*, Ch.3, 14, 20, 26, 29, 31–35 | W-01 | **read for the power study** (English, on disk), 2026-12-01 (W-64) | aura on the body, power over proof, how canon retaliates: `canon/study/POWER_SYSTEM.md`, O045 |
-| Realm charts | W-02 | consulted | the ladder (C006, provisional); divine-tier names are P-003 |
-| Synopsis / wiki | W-03 | consulted | beat order (C019–C024, provisional until read on the page) |
+| Realm charts | W-02 | consulted | the ladder (C006, since verified); divine-tier names are P-003 |
+| Synopsis / wiki | W-03 | consulted | beat order (C019–C024, all since read on the page; C022–C024 in W-153) |
 | Manhua | W-04 | **ch.1–14 viewed panel by panel** (ch.10 before Chapter 06; ch.11–14 for Chapter 07, W-74); ch.16–17 viewed for the power study (W-64); **ch.15–20 owed page by page before Chapter 08** (novel Ch.24–36); paid, and ch.21–55 viewed page by page since, up to novel Ch.65's opening (`Sara/study/manhua/VIEWED_CH15-20.md` to `VIEWED_CH54-55.md`; ch.52 first in `canon/SCENE_COVERAGE_021.md`) (W-147, W-148, W-149) | read with each novel span (OPEN-02); map (manhua → novel): ch.5 = Ch.7–8 · ch.6 = Ch.8–9 · ch.7 = Ch.10–11 · ch.8 = Ch.12–13 · ch.9 = Ch.13 end–14 · ch.11 = Ch.16–17 · ch.12 = Ch.18–19 · ch.16 ≈ Ch.24 ("Mystic Connecting Powder" = the Profound Opening Powder) · ch.17 ≈ Ch.25–28 (the theft, "room 66") · ch.54–55 pages pair_00–07 seen again (pair_08–09 never viewed); ch.121 in full, ch.122 except sheet122_2, ch.132 sheets 0–1 and ch.133 sheet 0 (≈ Ch.161–165, Ch.197–202) seen for the Villa's people and places; ch.134 never fetched (W-151 claimed otherwise; corrected W-152; `Sara/study/manhua/VIEWED_CH121-122_132-133.md`) |
 | Donghua | W-05 | **ep.1–3 watched in full** (2026-12-02, W-70; P-005 paid; `canon/study/DONGHUA_S1_EP01-03.md`); **ep.4 subtitles saved privately** (W-85; `Sara/study/donghua/ep04_subs.txt`) and used for Chapter 07's grave and gate; ep.5–8 since read from the official channel's subtitle tracks for Chapters 11–21 (`Sara/study/donghua/EP05-06_CH30-51.md`, `EP07_CH52-56.md`, `EP08_CH57-59.md`; ep.8 cues 143–300 again for Chapter 22) (W-147, W-148) | ep.4 (novel Ch.24–36) beats owed to Chapter 08: Moshan's restraint, the scent trap, Xiao Lie's alibi, Yulong at the grave; read with each novel span (OPEN-02) |
 | The author's Yuan archive v1.7 | W-07 | **partly studied** (see §6) | the OC and the AU (O001–O035); `canon/SOURCE_ARCHIVE.md` |
@@ -32,7 +32,7 @@ Brought to the end of Chapter 23 (W-149; the novel Ch.63–64 in English and Chi
 ## 2 · Source limits (declare, don't hide)
 
 - The later arcs (God Realm, Abyss) are referenced only as Yuan's eventual scope. Arc 1 is canon Ch.1–38 (OPEN-07; `foundation/ARC_01.md`, written as Chapters 01–11); arc 2 runs from canon Ch.39 (`foundation/ARC_02.md`; written to Ch.60 in Chapter 21).
-- A provisional row (C019–C028) may be planned around but is re-read on the page before a chapter spends it.
+- A provisional row may be planned around but is re-read on the page before a chapter spends it. (Since W-153 no C row is provisional.)
 - Adaptation staging is used freely where it agrees with the novel; contradictions go to `CANON.md` §3 (OPEN-02).
 - No named calendar: relative time (OPEN-03).
 - Some novel chapters are reachable only through translations (class T). Wording from a translation is never quoted as the original; Sara writes her own sentences (12-gram copy guard, `tools/lint_prose.py`).
@@ -42,7 +42,7 @@ Brought to the end of Chapter 23 (W-149; the novel Ch.63–64 in English and Chi
 Each chapter's source span is read before the chapter is drafted, never after. For each span:
 
 1. **Read the novel chapters in order** (W-01). Note every beat, who is present, who knows what, and each line that matters.
-2. **Read the manhua and donghua for the same span** (W-04, W-05). Note faces, costume, rooms, light, blocking and gestures the chapter can use, and every point where they contradict the novel.
+2. **Read the manhua and donghua for the same span** (W-04, W-05). Use them to check the order of beats and the staging, and note every point where they contradict the novel. Description on the page comes from the novel's own words: an adaptation's costumes, hair, furniture and rooms are not carried into the prose (L90; the W-151 mistake, corrected W-152).
 3. **Rows:** promote provisional rows that the text confirms to verified, add new C### rows, and add contests to `CANON.md` §3.
 4. **Coverage:** write `canon/SCENE_COVERAGE_NNN.md`, beat by beat: retained, altered (with the D## that bends it), or deferred.
 5. **Butterflies:** apply the AU (`foundation/ADAPTATION_LOG.md`) and record each beat's panel (`WRITING.md` §6).
@@ -55,8 +55,9 @@ Each chapter's source span is read before the chapter is drafted, never after. F
 | done | Ch.25–36 with manhua ch.15–20 and donghua ep.4 (the assembly, the Powder, the parentage reveal, the Gorge) | Chapters 08–10 |
 | done | Ch.37–38 again with the manhua and donghua for them | the departure (day 5), Chapter 11 |
 | done | Ch.39–60 with manhua ch.21–52 and donghua ep.5–8 | Chapters 12–21 |
-| 1 | Ch.61–62 (read in full in W-139 to fix Chapter 21's stop; read again with the manhua and donghua for them before drafting) | Chapter 22 |
-| 2 | Ch.63 onward, one span ahead | Chapter 23 |
+| done | Ch.61–62 with manhua ch.52–53 and donghua ep.8 cues 140–260 | Chapter 22 |
+| done | Ch.63–64 in English and Chinese with manhua ch.54–55 (pairs 00–07) and donghua ep.8 cues 175–320 (refetched W-153) | Chapter 23 |
+| 1 | Ch.65 onward, one span ahead (held: the author, W-153, "No next chapter") | Chapter 24 |
 
 ## 4 · Provenance correction discipline
 

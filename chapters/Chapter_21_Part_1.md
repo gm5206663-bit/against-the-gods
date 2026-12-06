@@ -140,7 +140,7 @@ He found Gu Yunting on the practice ground before the sun had cleared the easter
 
 "Elder, the Master gave me a task," Yuan said. "Strike with the second stage and bring the energy back with the Returning Current Profound Art, a hundred times without stopping. In the cultivation room the wall waits for me. A wolf won't wait. And the Master's word is that the fire stays in the valleys. I can't use it with anyone at my back." He grinned. "If the elders send someone at the end of the month, the pack is theirs. Give me leave today, and it's mine. Elder, you wouldn't want two of the elders' men torn up for a pack I could have had, would you?"
 
-Gu Yunting looked at him for a long time. "…Your father talked exactly like that," he said at last, "and I never once managed to say no to him either." He took a strip of yellow paper from his sleeve, folded once, with lines of red script along it.
+Gu Yunting looked at him for a long time. "…You have the whole thing worked out, and I am the last to hear it," he said at last. He took a strip of yellow paper from his sleeve, folded once, with lines of red script along it.
 
 "A Sound Transmission Talisman," he said. "If you break it, I will hear it wherever I am, and I will come. And if I have to come, you will not set foot in the southern valleys again this year."
 
@@ -234,7 +234,7 @@ Gu Yunting nodded. "The Master's task is a hundred," he said. "At the tournament
 
 Yuan took it out of his sleeve, still folded, and gave it back.
 
-Gu Yunting looked at the unbroken paper in his hand, and for the first time since Yuan had known him, the corner of his mouth moved. "Hmph. Brat."
+Gu Yunting looked at the unbroken paper in his hand, and for the first time since Yuan had known him, the corner of his mouth moved.
 
 At dawn Ling Jie came with breakfast, saw the forearm and nearly dropped the box.
 

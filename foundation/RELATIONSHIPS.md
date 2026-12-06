@@ -238,7 +238,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Yuan and Xiao Yulong:** blood enemies. Yuan took his right hand and his cultivation at the gate for reaching for Qingyue (O058); Yulong has nothing left but Kuangyun and revenge.
 - **Yuan and Xiao Yunhai:** a father's hatred; the Clan Master's palm stopped by Xiao Lie; he asked the Xiao Sect to judge Yuan and Moshan refused; his hatred has only the clan's own law left.
-- **Yuan and Xiao Lie:** "This way, you only had to choose whether to stand behind me"; the old man stood over the Clan Master for him: "Your father would have taken the head."
+- **Yuan and Xiao Lie:** "This way, you only had to choose whether to stand behind me"; the old man stood over the Clan Master for him: "Next time, tell me first anyway."
 - **Yuan and Qingyue:** she kept the reach from him to spare him the cost; he asks her to tell him the same day, and she promises.
 - **Yuan and Lingxi:** she told him, assuming he knew; she carries the guilt, and Xiao Lie lifts it ("what he did with it was his own").
 - **Yulong and Kuangyun:** sworn to his side, one-handed kowtow; one method whispered, for Lingxi.

@@ -201,7 +201,7 @@ Xiao Lie let his aura go and followed him, and for a long time neither of them s
 
 Xiao Lie walked a few more steps in silence. Then he let out a long breath that was almost a laugh.
 
-"Your father would have taken the head!" he said.
+"Next time," he said, "tell me first anyway."
 
 When Yuan came back into the courtyard, the soup was still warm.
 

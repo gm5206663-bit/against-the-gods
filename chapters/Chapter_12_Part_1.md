@@ -109,7 +109,7 @@ The three disciples' faces went red and then white, and not one of them answered
 
 "He told me not to say it to their faces in my first month, Elder. He didn't say what to do when they said it to mine first."
 
-Gu Yunting snorted, and then laughed in spite of himself. "Your father would have said exactly the same thing… Hah! Exactly the same!"
+Gu Yunting snorted, and then laughed in spite of himself. "Then I will tell him he wasted his breath."
 
 The Villa Master's courtyard was near the top of the main peak, behind a stand of bamboo. In the study, the Villa Master, Ling Yuefeng, sat writing at a desk covered with books, in a plain blue robe. He was nearly fifty, but since he had reached the Emperor Profound Realm he looked no older than thirty. His face was as smooth as jade, and his hands were so white and fine that they did not look like the hands of a man who held a sword every day. He had a gentle, scholarly manner, and he looked far more like a teacher of letters than the master of Heavenly Sword Villa.
 

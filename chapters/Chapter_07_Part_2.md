@@ -152,7 +152,7 @@ Lingxi stopped arguing all at once. She pulled the black outer robe off over her
 
 "Daddy… this morning, I made Little Yuan cut off a man's hand."
 
-"No," Xiao Lie said. "You told him the truth. What he did with it was his own." He put his hand on her head. "And what he did, his father would have done… only worse. Go to bed. About the Powder, I'll think of something. I still have a voice in this clan."
+"No," Xiao Lie said. "You told him the truth. What he did with it was his own." He put his hand on her head. "Go to bed. About the Powder, I'll think of something. I still have a voice in this clan."
 
 Lingxi went back to her room. Xiao Lie picked the black robe up off the ground, because he knew his daughter, and folded it over his arm.
 

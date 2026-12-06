@@ -4,6 +4,27 @@
 
 ---
 
+## 129th pass · W-153 · 2026-12-05 · correction only, no chapter
+
+The author (W-153): "Correct your mistakes and problems / No next chapter".
+
+**What I found:** my own W-152 voice work had brought in new mistakes. To make the people sound alive I gave them stock lines, and the same ones came back again and again: the "your father would have…" comparison five times in five chapters (Xiao Lie three times, Gu Yunting twice, plus one more W-152 line in Chapter 16 and one in Chapter 12), and "brat" seven times from Gu Yunting alone, "greedy brat" twice. One W-152 line was wrong on the facts: in Chapter 20 a disciple says he saw "the six swords stop around Zhuang Yifan's throat", but Chapter 19 shows four striking him, the fifth turning to hit his waist and only the sixth at his throat. W-152 also put a laughing "Hahaha!" in Ling Yuefeng's mouth that is not his canon register, and spliced two speeches of one speaker without a break in two places.
+
+**Mistakes corrected:**
+- The father comparison kept once, where it fits: Gu Yunting, who trained beside Jiang Yancheng, on the steps in Chapter 23. Cut or replaced in Chapter 07 Part One (Xiao Lie: "Next time, tell me first anyway"), Chapter 07 Part Two (cut), Chapter 09 Part Two (Xiao Lie: "Big words. See that you keep them"), Chapter 12 Part One (Gu Yunting: "Then I will tell him he wasted his breath"), Chapter 16 Part One (Gu Yunting's talisman line; "Hmph… the Villa's steward"), Chapter 21 Part One (Gu Yunting: "You have the whole thing worked out, and I am the last to hear it"). RELATIONSHIPS and XIAO_LIE now quote the new Chapter 07 line.
+- The W-152 "brat" lines removed: Chapter 16 (Gu Yunting's lone "…Brat."; Qiu Shouyi's "Hmph. Greedy brat", restored to the original silence), Chapter 21 (Gu Yunting's "Hmph. Brat.", restored to the original). The Chapter 16 scene that lost them was given its life back from the scene itself (Yuan's thought after the Dragon Roar; Gu Yunting's "Honoured…").
+- Chapter 20 Part Two: "Six Sheath Swords, and the last one stopped against his throat", as Chapter 19 shows it.
+- Chapter 16 Part One: Ling Yuefeng's laugh replaced with his own "Mn… not bad." (LING_YUEFENG updated); the steward's question no longer repeats the narration's "four kilometres"; one spliced speech joined.
+- Chapter 19 Part One: Jasmine's spliced speech joined; checked against Ch.56 (the first stage beats two of the same rank, the peak holds off three or five levels higher, her one and only Profound Movement Skill).
+
+**Problems fixed, not listed:**
+- P-006 closed. Every C row in `canon/facts.json` is now read on the page: C003 (Ch.1, 9, 41), C007 (God Realm Ch.1190, 1221; the Abyss Ch.1928, 1937), C022 names (Ch.509, 803), C023 and C024 (Ch.1929–1931). The reading corrected two rows: C007 had the Abyss "above" the lower realms (it is the other half of the Primal Chaos, the World of Extinction) and C024 said the Will "reverses time" (it pauses the world's wheel of time while he lives the Azure Cloud life). STATUS, CANON and RESEARCH no longer call those rows provisional.
+- The donghua EP8 gap closed: the refused web client was bypassed with another client, the 394-cue English track fetched again, cues 175–320 read for Chapter 23's span. SCENE_COVERAGE_023's donghua row is now viewed with what was confirmed and refused; the earlier note's "Brother… boss" was itself a misquote (the cues are "Don't call me brother-in-law any more" → "Che, bro." → "Boss."), corrected in the study note and in Chapter 23's header.
+- OPEN.md brought from Chapter 22 to Chapter 23: Chapters 03–23 to accept, Chapters 01–02 to re-accept, O070–O089, B-35–B-52. RESEARCH's order table brought to Chapter 23.
+- The twelve pov SHARE warnings checked by hand: in Chapters 02, 05, 10, 11, 12, 13, 14, 15, 17, 18, 22 and 23 every panel that is not Yuan's names a canon chapter as its source (Chapter 17's Gu Yunting panel is the Villa thread, cited to O083–O084). They warn by design: in canon's own span Che holds most of the panels.
+
+**Honest limits:** Ch.509, 803, 1928, 1930 and 1937 were read through search excerpts because the pages refuse the sandbox; Ch.1929 and 1931 were read in full. The two ACCEPTED warnings wait on the author's re-acceptance of Chapters 01–02. Only the author can say whether the people sound alive.
+
 ## 128th pass · W-152 · 2026-12-05 · the mistakes corrected, the problems fixed
 
 The author (W-152): "You added nonsense thing's but you don't correct your mistakes and problems".

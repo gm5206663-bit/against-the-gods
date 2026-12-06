@@ -57,7 +57,7 @@
 - **Chapter 12 (day 6):** his study; raises Yuan from the kowtow ("Get up. The ceremony is in ten days"); hears of the clan and says the token left with Xiao Lie will answer; feels Frozen Cloud energy in the boy's arms and is refused the rest; silent at the name Chu Yueli; gives the token, the ring and the courtyard.
 - **Chapter 13 (day 7):** watches the practice ground; corrects the change from Backwash to Divided River in one sentence; the Sheath Sword held behind his back.
 - **Chapter 14 (days 16–17):** the ceremony; names Jiang Yancheng before the Villa; drinks the tea; gives the first lesson of the Heaven's Might Sword Art: the route given once, the elbow, one stroke in three.
-- **Chapter 16 (months 1–4):** "Twelve days. The first stage is yours"; the Sword Manual Pavilion order; bans the dragon powers from the peaks.
+- **Chapter 16 (months 1–4):** "Twelve days. The first stage is yours"; the Sword Manual Pavilion order; bans the dragon powers from the peaks; at the footwork manual's fault found on the first page, "Mn… not bad."
 - **Chapter 17 (the fourth Sword Tribulation):** told the truth in his study; chooses the trial ground north of the main peak; offers help and is refused; gives two sealed jade bottles; stands at the front of the line at the summit's edge.
 - **Chapter 18 (day 147):** his bottles opened; his word through Ling Yun ("it has not taken in a talent like yours").
 - **Chapter 19 (day 148):** the pavilion; "Yufeng"; reports the elders' meeting and gives his ruling: it stays inside the Villa, the Terrace's swords stay the Terrace's until subdued, "what you are is my disciple"; gives the route of the second stage.

@@ -66,10 +66,10 @@
    "claim": "The Sky Poison Pearl grants poison immunity and pill-refining ability.",
    "class": "P",
    "witness": "W-01",
-   "grade": "provisional",
+   "grade": "verified",
    "owner": "CANON.md",
    "status": "canon",
-   "note": "Poison immunity at the opening is cited by the archive to Ch.1 (see C019); pill-refining scope not yet text-checked."
+   "note": "Read on the page W-153 (2026-12-05): Ch.1 (the Pearl crosses with him; the Murdering Heart Powder does not kill him, C019); Ch.9 (its first powers: 'detoxification, refinement, and fusion', with storage); Ch.41 (Jasmine: 'can counteract all poisons, refine all ingredients'). The archive's citation alone had left it provisional."
   },
   {
    "id": "C004",
@@ -103,13 +103,13 @@
   },
   {
    "id": "C007",
-   "claim": "Higher realms (God Realm, Abyss) exist above the lower realms.",
+   "claim": "The God Realm exists above the lower realms; the Abyss is the World of Extinction, the other half of the Primal Chaos, behind the God Realm of Absolute Beginning.",
    "class": "E",
    "witness": "W-02",
-   "grade": "provisional",
+   "grade": "verified",
    "owner": "CANON.md",
    "status": "canon",
-   "note": "Seeded from general knowledge of the novel; not yet checked against the text. Verify in first research pass."
+   "note": "Read W-153 (2026-12-05): the God Realm on the page in Ch.1190 ('the history of the entire God Realm') and Ch.1221 ('the Flame God Realm'), saved locally; the Abyss in Ch.1928 (wuxiaworld.com and freewebnovel, as returned by search: the Primal Chaos split into the current universe and the Abyss; the God Realm of Absolute Beginning a barrier between) and Ch.1937 (novelfull: World of Existence and World of Extinction). Corrected: the seed row put the Abyss 'above' the lower realms; the novel places it beside the current universe, not above it."
   },
   {
    "id": "C008",
@@ -255,31 +255,31 @@
    "id": "C022",
    "claim": "Canon: Xiao Ying rescued newborn Qingyue and the betrothal followed; his separate infant exchange involves Yun Qinghong and Mu Yurou.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.31 and Ch.36. Text-checked 2026-12-03 (W-94): Ch.31 (Yulong) 'Fifth Elder's son, Xiao Ying, had saved Xia Qingyue's life in the past'; Ch.36 (Xiao Lie) the father surnamed Yun saved Xiao Ying from a profound beast, they travelled as sworn brothers, the couple came hunted with a two-month-old, Xiao Ying swapped his own son into their blankets and was killed half a month later. The names Yun Qinghong and Mu Yurou are not in Ch.36 (Xiao Lie does not know them): that half stays provisional until the later span is read."
+   "note": "Read on the page: Ch.31 (Yulong: Xiao Ying 'had saved Xia Qingyue's life in the past') and Ch.36 (Xiao Lie: the father surnamed Yun, the couple hunted with a two-month-old, the swap into the bloodied blankets, Xiao Ying killed half a month later), W-94. The names, W-153 (2026-12-05): Ch.509 (Yun Qinghong tells it: 'my sworn brother, Xiao Ying', Floating Cloud City, the swap found out only at the safe haven; 'Yurou') and Ch.803 (Xuanyuan Wentian before the continent: Xiao Ying killed by the Mighty Heavenly Sword Region's inquisitor; 'Yun Qinghong and Mu Yurou' named as Yun Che's parents), as returned by search from freenewnovel and noveladd. Late frame: Ch.1929 says that in the first timeline the baby Xiao Ying saved was Situ Xuan (C023, C024); on the page of the opening arc it is Qingyue."
   },
   {
    "id": "C023",
    "claim": "Artifact of Fate: made from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy; meant to replace Situ Xuan as Yun Che's wife and protector; the Will cannot control what she becomes.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.1930-1931; not re-read by Sara."
+   "note": "Read W-153 (2026-12-05), Ch.1930 'Artifact of Fate', in three witnesses: the English (NovelBuddy, as returned by search: 'One-tenth of the energy has already fused with his body. The rest shall be taken away from him and bestowed upon the Artifact of Fate'; her blood after Yue Wugou; Yue Wuya's Moon God bloodline for the father), the Chinese machine text (comrademao: 一成的融合, 其余九成, 便强取之), and the Indonesian (indowebnovel: Lingxi asks for someone to replace Situ Xuan as his wife and guard him before he grows). The Will cannot control her final will (Spanish witness, animeshoy12). Ch.1931 (wuxiaworld.eu, read in full): 'Xia Qingyue is the Artifact of Fate.' The page itself could not be opened by fetch (NovelBuddy 404 to the sandbox), so the English lines are the search excerpt."
   },
   {
    "id": "C024",
-   "claim": "Pre-intervention: Xiao Che dies of the poisoned porridge; Xiao Lingxi's grief awakens the Ancestral Will, which reverses time, sends Yun Che through the Azure Cloud life, pauses the world, makes the Artifact, then resumes.",
+   "claim": "Pre-intervention: Xiao Che dies of the poisoned porridge before the wedding; Xiao Lingxi's wish wakes the Ancestral Will, which forces the Mirror of Samsara to send his soul through one life on the Azure Cloud Continent, pauses the wheel of time of the whole world except that continent, makes the Artifact and alters all the karma tied to it, then resumes.",
    "class": "P",
-   "grade": "provisional",
+   "grade": "verified",
    "status": "canon",
    "witness": "W-01",
    "owner": "CANON.md",
-   "note": "Archive cites Ch.1930. A late-novel reveal: never on the page in the opening arc."
+   "note": "Read W-153 (2026-12-05): Ch.1929 (wuxiaworld.eu, read in full: 'In this life, her name… is Xiao Lingxi'; the Will tells him he died at sixteen) and Ch.1930 (English search excerpt from NovelBuddy: 'You were dead before the wedding ceremony had even begun'; the Azure Cloud life; 'I will pause the wheel of time of the entire world besides the Azure Cloud Continent'; the Chinese 暂停除Azure Cloud Continent外 the entire world 的时间轮 at comrademao). Corrected: the archive row said the Will 'reverses time'; the novel says it pauses the world's time while he lives the Azure Cloud life. A late-novel reveal: never on the page in the opening arc."
   },
   {
    "id": "C025",

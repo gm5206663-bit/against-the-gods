@@ -136,7 +136,7 @@ Yuan turned the jade over in his fingers. Che had asked him to guard them, and t
 
 "Then tomorrow," he said, "when Elder Ling walks through that gate, I'll make sure the Clan Master is standing there to see who he bows to first." He grinned at his grandfather. "And from the day after, I'll start making my name so great that this clan won't even dare to *think* of harming them! And if Xiao Yunhai still thinks of it… then I'll come back, and next time it won't only be his son who loses a hand."
 
-The old man looked at him for a long moment, and then he laughed, a short hoarse sound, the first real one since dawn. "Your father would have said exactly that." He sobered. "And don't go looking for Che'er today. The whole clan is watching you, and he knows it. But he'll have heard by dark, and he'll come over that wall tonight. I am sure of it." He looked toward the kitchen, where the pot rang again. "He always comes back for her."
+The old man looked at him for a long moment, and then he laughed, a short hoarse sound, the first real one since dawn. "Big words. See that you keep them." He sobered. "And don't go looking for Che'er today. The whole clan is watching you, and he knows it. But he'll have heard by dark, and he'll come over that wall tonight. I am sure of it." He looked toward the kitchen, where the pot rang again. "He always comes back for her."
 
 ## The East Wall
 
