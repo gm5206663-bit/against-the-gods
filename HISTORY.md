@@ -6,7 +6,7 @@
 
 ## 135th pass · W-159 · 2026-12-05 · the W-157 leftovers: speakers in the records
 
-The author (W-159): "Continue". No chapter. The push of 7b13306 was tried again; GitHub still rejects the token (401), so both commits wait for a new one.
+The author (W-159): "Continue". No chapter. The push of 7b13306 was tried again; GitHub still rejected the token (401). **W-160:** the author gave a new token; both commits pushed (208aaff..fb4696f, confirmed with ls-remote).
 
 **My mistakes first:** the records I flagged at W-157 for a speaker check held three kinds of error. (1) ADAPTATION_LOG's "Kept as canon" list gave three lines in our wording as canon: canon Ch.53 is "I… don't want… to die… Still haven't… avenged… mother… and brother", canon Ch.54 is "a very… very beautiful girl" and "You can't… bully masters like that". (2) RELATIONSHIPS showed six lines broken by a speech tag as one sentence (Gu Yunting's "Your father would have said it more politely" … "And he would have enjoyed it just as much."; Zhuang Kui's "The Master's disciple keeps his word" … "Good. Very good…"; Yuan's "And you lost to a ghost" … "Again.", "Neither will I, Master" … "She was the one who said it first", "Ling Jie's stroke couldn't come back" … "Mine will, Master!"; the Master's "That is not the same thing" … "Mn… I know the difference"), two with the page's "!" turned to ".". (3) VILLA_THREAD_PLAN put a plan phrase in quote marks ("the Master's disciple is no joke") that no one says on the page; it is now plain words, and its KNOWN row is removed.
 
