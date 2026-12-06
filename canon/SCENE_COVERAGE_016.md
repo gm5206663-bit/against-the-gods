@@ -26,17 +26,17 @@
 | 420. He refines one in the Pearl and swallows it; the heat leaves him | retained | Ch.51 | read | S3 |
 | 421. The den: clean, nothing in it; the dragon's voice: "receive the punishment you deserve"; the Burning Heaven men: "an Emperor Profound Beast! Retreat!" | retained | Ch.51 | read | S3 |
 | 422. He runs; after three steps his heart leaps and he stops; Jasmine shouts; he turns back to the den; the rightmost corner; one rock without dust, often moved; a red bead the size of a marble | retained | Ch.51 | read | S3 |
-| 423. "Don't touch it! The Flame Dragon's imprint is on it!" — too late; red light covers him | retained | Ch.51 | read | S3 |
+| 423. "Don't touch it! There's a Flame Dragon's inflammatory imprint on it!" — too late; red light covers him | retained | Ch.51 | read | S3 |
 | 424. The bead has no weight and no warmth; a familiar red he has never seen; his Profound Veins in turmoil, his blood warm; as if it had always been his | retained | Ch.52 | read | S3 |
-| 425. Jasmine: "this princess does not know what that is, but you are finished"; her wish to slap him (her thought: left out, it is in her head) | retained | Ch.52 | read | S3 |
+| 425. Jasmine: "This princess has no idea what that is… you're a goner"; her wish to slap him (her thought: left out, it is in her head) | retained | Ch.52 | read | S3 |
 | 426. The roar: "lusting after this king's treasure!"; ten at Sky 10 could not beat the lowest Emperor; the fireball over the five; the dragon turns back for its cave | retained | Ch.52 | read | S4 panel (focal Fen Moli). Yun Che, deep in the cave, can hear the roar and nothing else; the rest belongs to the men who saw it |
-| 427. The five escape burned, hair and beards gone; "why did it go back?" "someone sneaked into its nest"; "retreat"; they will beat the man who gave the intelligence | retained | Ch.52 | read | S4 panel (Fen Moli). Canon names him First Elder here |
+| 427. The five escape burned, hair and beards gone; "why did it suddenly flee and go back?" "someone sneaked into its nest"; "retreat"; they will beat the man who gave the intelligence | retained | Ch.52 | read | S4 panel (Fen Moli). Canon names him First Elder here |
 | 428. He runs for the exit; a stomp; the dragon's head; it is stunned by how weak his aura is; then sees the bead: "Presumptuous human" | retained | Ch.52 | read | S5 (Yun Che) |
 | 429. He would give it back, but the dragon's force holds him in place | retained | Ch.52 | read | S5 |
-| 430. "If you don't want to die, stop, in the name of this princess!" Her pressure over the whole cave; the dragon trembles: "Who are you?" "You have no right to know this princess's name. I want this cave; get out" | retained | Ch.52 | read | S5. Manhua ch.45's wording matches |
+| 430. "If you don't want to die, then stop in the name of this princess!" Her pressure over the whole cave; the dragon trembles: "Who are you?" "You have no right to know this princess's name." … "This cave of yours, I want it, if you don't want to die, then get out" | retained | Ch.52 | read | S5. Manhua ch.45's wording matches |
 | 431. The dragon stops trembling and laughs: a bluff; sneaking in proves weakness; the boy's face when he saw it; "your gaze is cold and ruthless"; her age; an illusion | retained | Ch.52 | read | S5 |
-| 432. The fireball; she knocks him aside; "since you want to die, this princess will grant it"; he hits his head on a rock and loses consciousness for a while | retained | Ch.52 | read | S5 |
-| 433. He wakes: her aura has put out the dragon's flames; "Jasmine! Stop! Do you want to die?" "Whose fault is it? If you die, this princess dies too!" | retained | Ch.52 | read | S5 |
+| 432. The fireball; she knocks him aside; "Since you want to die… This princess shall grant your wish!"; he hits his head on a rock and loses consciousness for a while | retained | Ch.52 | read | S5 |
+| 433. He wakes: her aura has put out the dragon's flames; "Jasmine! Stop! Do you want to die?" "Isn't it all your fault! If you died, this princess will also die as well!" | retained | Ch.52 | read | S5 |
 | 434. Star God's Brilliant Annihilating Slash; she passes through it like a shooting star; every sound stops; a cross of blood; "Impos… sible…"; four equal pieces | retained | Ch.52 | read | S5 |
 | 435. The Burning Heaven Blade only scratched it; her bare hands split it | retained | Ch.52 | read | S5. Yun Che saw the scratches with his own eyes (Chapter 15 S3) |
 | 436. She lies white on the ground; he uses all the Pearl's purification through her shoulder; the poison is too strong; she grows cold and transparent; "This time… ought to… really… die…" | retained | Ch.52 | read | S5 end, short and stark (cliff rotation) |

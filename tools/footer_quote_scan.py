@@ -15,6 +15,9 @@ nor in our chapter prose (footer lines excluded). A listed quote is not
 necessarily wrong: manhua and donghua panel text, Chinese-original readings and
 stray quote pairing also land here. Each must be read against its source.
 
+Rows in tools/footer_quote_known.tsv (W-158) are quotes already read against
+their manhua, donghua or title source and found right; they are not listed.
+
 Usage: python3 tools/footer_quote_scan.py [--count]
 Exit 0 always (report only).
 """
@@ -33,6 +36,19 @@ for f in sorted(glob.glob(ROOT + '/chapters/*.md')):
             body.append(dedup(norm(p)))
 allbody = ' '.join(body)
 
+# W-158: quotes read against their own source and found right, whose source is
+# not local canon or our prose (manhua panel text, donghua subtitle cues, a
+# canon title). path<TAB>quote-part<TAB>source. Keep a row only after the
+# source has been read; the source column is required.
+known = []
+kp = os.path.join(HERE, 'footer_quote_known.tsv')
+if os.path.exists(kp):
+    for row in open(kp, encoding='utf-8'):
+        if row.strip() and not row.startswith('#'):
+            r, k, s = row.rstrip('\n').split('\t')
+            assert s.strip(), row
+            known.append((r, k))
+
 targets = []
 for f in sorted(glob.glob(ROOT + '/chapters/*.md')):
     for ln, l in enumerate(open(f, encoding='utf-8'), 1):
@@ -45,8 +61,15 @@ for f in sorted(glob.glob(ROOT + '/canon/SCENE_COVERAGE_*.md')):
 
 bad = []
 for f, ln, l in targets:
-    for m in re.finditer(r'"([^"\n]{8,300})"|“([^”\n]{8,300})”', l):
-        q = m.group(1) or m.group(2)
+    # W-158: match every pair of any length, then skip the short ones. Matching
+    # only 8-300 characters let a short quote's closing mark open a false pair
+    # with the next quote's opening mark (69 such fragments in the W-158 run).
+    for m in re.finditer(r'"([^"\n]*)"|“([^”\n]*)”', l):
+        q = m.group(1) or m.group(2) or ''
+        if not 8 <= len(q) <= 300:
+            continue
+        if any(r == os.path.relpath(f, ROOT) and k in q for r, k in known):
+            continue
         parts = [dedup(norm(p)).strip(' .,!?;:') for p in re.split(r'\.\.\.|…|~~|(?<=[.!?])\s+', q)]
         parts = [p for p in parts if len(p.split()) >= 3]
         if not parts:

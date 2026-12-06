@@ -20,9 +20,9 @@
 | 67. "Will we meet again?" / "No"; the concubine joke; "going out to watch the stars" | removed | Ch.10 | read | Dead with D04; Che leaves by the back window because the yard is frosted and Hong sits at his door (O028) |
 | 68. The Pearl flashes; it senses top-grade toxic herbs; it points north to the rear mountain | retained | Ch.10 | read | Manhua ch.6's six glows open it (S2) |
 | 69. Over the three-metre wall; the foot of the mountain; the search; the wind shows two blades | retained | Ch.10 | read | Manhua ch.7: mist and fireflies; a scraped palm on the wall (S2, S3) |
-| 70. Star Concealing Grass, two; "twenty-four years, only one"; the Pearl harvests it; "kill or rob… whatever I want" | retained | Ch.10 | read | Kept as his revenge thought, no names (S3) |
+| 70. Star Concealing Grass, two; "twenty-four year life… only found one Star Concealing Grass"; the Pearl harvests it; "kill or rob… whatever I want" | retained | Ch.10 | read | Kept as his revenge thought, no names (S3) |
 | 71. The cold flash; the white shape; a girl of twelve or thirteen, scars, one shoe, red hair | retained | Ch.10–11 | read | S3 |
-| 72. Her body cold; the poison bites his hand; the grass and earth burned black; "a Sky Profound expert would die" | retained | Ch.11 | read | Manhua ch.7's "tzzz", green smoke and blistered fingers (S3) |
+| 72. Her body cold; the poison bites his hand; the grass and earth burned black; "even a strong Sky Profound Realm practitioner would die instantly" | retained | Ch.11 | read | Manhua ch.7's "tzzz", green smoke and blistered fingers (S3) |
 | 73. Her beauty described at length | altered | Ch.11 | read | Cut to her eyes and hair; WRITING §8 (plain, readable); no change of fact (O029) |
 | 74. He purifies her with the Pearl; her black eyes open; "Sky… Poison… Pearl…" | retained | Ch.11 | read | S3 |
 | 75. She bites his finger and drinks his blood; he cannot pull free; dizziness | retained | Ch.11 | read | S3 |
@@ -30,12 +30,12 @@
 | 77. Her naked body in the Pearl described; he covers his nose | altered | Ch.11–12 | read | Non-explicit: she floats with her hair drifting; he covers her with her clothes (O029; WRITING §8) |
 | 78. He purifies the clothes and the ground; questions without answers | retained | Ch.12 | read | A ring of withered grass he cannot save, which Yuan finds at dawn (S3, S5) |
 | 79. Lingxi on the path: "Who is it?"; the scolding and the pinch | retained | Ch.12 | read | Her eyes are swollen (S4) |
-| 80. "Your wedding night… consummating?"; "were you forced out by Xia Qingyue?" | altered | Ch.12 | read | Dead with D04: "it's your brother's wedding night"; her sleeplessness is the porridge guilt of Chapter 01 (O018) |
+| 80. "Your wedding night… consummating?"; "You weren't forced out here by Xia Qingyue, were you?" | altered | Ch.12 | read | Dead with D04: "Tonight is your wedding night"; her sleeplessness is the porridge guilt of Chapter 01 (O018) |
 | 81. The hilltop; the snowmen winter; ginger soup | retained | Ch.12 | read | Manhua ch.8: the big tree, the meteor, the two snowmen (S4) |
-| 82. Separate courtyards at twelve; "boys and girls can't sleep together… can't kiss" | retained | Ch.12 | read | S4, compressed |
+| 82. Separate courtyards at twelve; "boys and girls can't sleep together after they grow up!" … "Also, they can't randomly kiss like when they were little!" | retained | Ch.12 | read | S4, compressed |
 | 83. "But I always want to kiss you" / "Then marry me!" / "If you weren't my little aunt, I would" | retained | Ch.12 | read | S4 |
-| 84. "She doesn't sincerely want to marry me… I don't want to be married to her" | altered | Ch.13 | read | Dead (W-29, D04): "I'm not promised to anyone. No one is waiting for me" (O035) |
-| 85. Her hand on his mouth; "the only one I could not marry"; "knowing you think like this… is enough" | retained | Ch.13 | read | Manhua ch.8's "knowing that you love me is enough" (S4) |
+| 84. "she actually doesn't sincerely want to marry me, and I also do not really want to be married to her" | altered | Ch.13 | read | Dead (W-29, D04): "I'm not promised to anyone. No one is waiting for me" (O035) |
+| 85. Her hand on his mouth; "the only one that I could not marry"; "I know in your heart, you really think like this… but that's enough" | retained | Ch.13 | read | Manhua ch.8's "knowing that you love me is enough" (S4) |
 | 86. The ugly duckling; he fought for her; her cultivation to protect him | removed | Ch.13 | read | Length (W-34); already carried by Chapters 01–02 (O029) |
 | 87. The embrace; the accidental touch; they sleep | altered | Ch.13 | read | Non-explicit, both fifteen and sixteen: the embrace and sleep only (O035; MARRIAGE §1 rule of the page) |
 | 88. Qingyue finds them; her twinge; she brings the bridal blanket | altered | Ch.13 | read | Dead with D04: Yuan finds them following the prints and covers them with his own red wedding robe (S5; W-50 morning) |

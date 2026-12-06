@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-thirty-fourth pass: the 433 footer quotes read
+
+- **The author (W-158):** "Okay do", on my W-157 open item.
+- **Done:** every quote listed by footer_quote_scan read in its source (canon, our prose, manhua pages, donghua cues); 262 brought to the source's words, 4 quote marks removed, 3 rows rewritten, 12 cites fixed, 125 confirmed; the scanner's pairing fixed and a known-list with sources added; 0 listed (`HISTORY.md` 134th pass; P-030).
+- **My mistake:** I had written those quotes from memory and paraphrase, cited some to the wrong page or work, and my own scanner hid four quotes. L97.
+
 ### 2026-12-05 — hundred-and-thirty-third pass: the open items
 
 - **The author (W-157):** "Then do", on the open items of my W-156 report.

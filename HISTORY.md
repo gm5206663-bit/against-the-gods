@@ -4,6 +4,22 @@
 
 ---
 
+## 134th pass · W-158 · 2026-12-05 · the 433 quotes in footers and SCENE_COVERAGE read against their sources
+
+The author (W-158), after my W-157 report said the 433 quotes listed by `tools/footer_quote_scan.py` had not been read: "Okay do". No chapter.
+
+**My mistakes first:** (1) Most of those quotes were wrong. The scan listed 433 lines: 394 real quotes and 39 fragments. Of the 394, 262 were not the words of their source: canon paraphrased in quote marks in CANON BASE lines, source lines and SCENE_COVERAGE rows, and manhua and donghua lines paraphrased or misworded. Four more were not quotes of anything and lost their quote marks, and three rows needed rewriting by hand. (2) Some cites gave the wrong place. "I'll always be your grandson" was credited to canon Ch.30 in the Chapter 08 footer and SCENE_COVERAGE_008; it is donghua ep.4 13:07, and canon says "You are my grandfather and I am your grandson". "use force if you can't get what you want" is manhua ch.22 p.5, not ch.21. The completed bear hug ("your sister… is going to be a widow") is ch.51 p.9, not ch.52. "From this day forward, I am Yun Che" is ch.29 p.13, not p.15. The ch.10 line in the Chapter 06 Part 2 footer was credited to ch.9 and had dropped "why". (3) SCENE_COVERAGE_021 called a manhua name "Si Tu Han"; the panels say "SI KONG HAN" (ch.50 p.12, ch.52 p.1). (4) My W-157 scanner hid quotes. Its pattern took only 8–300 characters, so after a short quote the closing mark paired with the next opening mark, producing 69 fragments. Fixed, it showed four quotes no one had read; "Si Tu Han" was one of them (P-030, L97).
+
+**How each was read:** the local canon English for canon-labelled rows; our chapter prose for rows about our scenes; manhua pages for panel text (OCR of ch.2–55 and the page image wherever OCR could drop or reorder a bubble: ch.4 p.8, 23 p.5, 51 p.5/6/12, 52 p.1/2/11, 54 p.8); donghua English subtitle tracks for ep.3–8 by cue time. Rule kept: a canon row takes canon's words, a row about our scene takes our page's words, and an adaptation row takes the panel or cue's words with its page or time.
+
+**Result:** 262 rewordings to the source's words (211 canon, 1 our page, 50 manhua or donghua); 4 quote marks removed (paraphrases that quoted nothing: "flooded with her own clear current", "you saw his sleeve", "the Fifth Elder's rotten house", "her body only"); 3 rows rewritten by hand (SCENE_COVERAGE_003 "jewel and trash" is the manhua's "the number one jewel with the number one trash", ch.4 p.6; SCENE_COVERAGE_004 sets canon Ch.8's "You are not allowed to be within five steps from me" beside our Chapter 4's "you are not allowed to be more than five steps away from me"; SCENE_COVERAGE_007 row 131 in canon Ch.21–22's words); 12 cites corrected or given a page; 124 manhua and donghua quotes and 1 canon title confirmed as written. Examples of rewordings: "Now, Che Er is already married" (canon Ch.20, for "Che'er is married"); "let me bear these sins together with Jasmine" (Ch.54); "is their strength really that bad?" and "those schools are just too strong" (Ch.62); "YOUR LIFE ISN'T YOUR OWN! IT'S ALSO MO LI'S!" (manhua ch.46 p.4; "mine" was wrong); "I can promise you even 300 conditions" (donghua ep.5 16:51); "detained in the back mountain for 15 years" (ep.4 18:52–18:56).
+
+**The tool:** `tools/footer_quote_scan.py` matches every quote pair of any length and skips short ones afterwards. A new `tools/footer_quote_known.tsv` (path, quote part, source read) lists the 173 adaptation quotes read and found right, so they are not listed again. Final count: 1340 lines read, 0 listed.
+
+**Held for the author:** "Senior Brother Jiang" (VILLA_THREAD_PLAN §3) is unchanged.
+
+**Records:** SCENE_COVERAGE 001–023; CANON BASE and source lines (headers and footers only, no prose) of Chapters 06 Part 2, 07 Part 2, 08, 10, 11 Part 1, 14 Part 1, 17 Part 1, 18, 20 Part 1, 21, 22, 23; `tools/footer_quote_scan.py`, `tools/footer_quote_known.tsv`; README tools row; PROBLEMS P-030; LESSONS L97.
+
 ## 133rd pass · W-157 · 2026-12-05 · the open items: quotes in footers, speakers, the manhua, "next month"
 
 The author (W-157), after my W-156 report listed what was still open: "Then do". No chapter.

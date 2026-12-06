@@ -20,7 +20,7 @@
 | 145. Che wakes exhausted after the three o'clock treatment | altered | Ch.25 | read | D08, O055: it is Yuan who spent the night on her entrances (fourteen); her hands warm at dawn for the first time (S1; O060 in private) |
 | 146. — | — | — | — | **Not canon: the jade token.** Xiao Lie's report to the Villa on the night of the hall is answered at dawn: Ling Wugou comes tomorrow (O065, O056, O064); Xiao Lie tells Yuan of Lingxi at three and of Moshan on the roof (Chapter 07) |
 | 147. The late arrival hand in hand; the crowd thinks "excess"; Xiao Lie's "control yourself"; the nail and the blush | altered | Ch.25 | read | D04, O034: the husband is Yuan; Lingxi's jealous pinch dropped (her bond with Yuan is a sister's) |
-| 148. Chengzhi, the Third Elder Xiao Ze's grandson: "trash"; the toad and the swan | altered | Ch.25 | read | B-29 (the clan's eyes moved to him after Yulong's hand, O058); D04: Che is unmarried, so the toad line is remade for him; Chengzhi's look at Qingyue meets Yuan ("you saw his sleeve") |
+| 148. Chengzhi, the Third Elder Xiao Ze's grandson: "trash"; the toad and the swan | altered | Ch.25 | read | B-29 (the clan's eyes moved to him after Yulong's hand, O058); D04: Che is unmarried, so the toad line is remade for him; Chengzhi's look at Qingyue meets Yuan (you saw his sleeve) |
 | 149. Yunhai leads Kuangyun in like a steward; Moshan half a step behind; Xiao Ba and Xiao Jiu | retained | Ch.25 | read | S2; Yulong at Kuangyun's elbow with the empty sleeve (O058, D15) |
 | 150. The city families come in with gifts, Xia Hongyi among them | altered | Ch.25 | read | Hongyi comes with empty hands, as on day 3 (Chapter 07, W-85), and Yuanba with him (L54; O063 for the Xia house's side) |
 | 151. Kuangyun's speech: the founder an Elder's son by a servant, banished; Xiao Zheng's dying wish; the test by strength | retained | Ch.25 | read | S2, told in narration (length, W-34); his eyes stop on Chengzhi and pass over Yuan (O063) |
@@ -28,7 +28,7 @@
 | 153. Che reads Kuangyun's anger and Yunhai's manner as acting | retained | Ch.26 | read | S2 ("Yunhai's grief was too loud") |
 | 154. Xiao Ba's fifteen-second countdown | retained | Ch.26 | read | S3 ("fifteen breaths"); donghua ep.4 counts to three |
 | 155. Xiao Jiu tracks the eagle seal; the box under the pillow of the sixty-sixth courtyard | retained | Ch.26 | read | S3 |
-| 156. Yunhai's plea ("for her crippled nephew") that is really the charge; Xiao Li and Xiao Bo condemn | retained | Ch.27 | read | S3; Xiao Bo's bandaged throat and his look at Yuan (Chapter 06) |
+| 156. Yunhai's plea ("with the intention of saving her nephew, she committed this reckless crime") that is really the charge; Xiao Li and Xiao Bo condemn | retained | Ch.27 | read | S3; Xiao Bo's bandaged throat and his look at Yuan (Chapter 06) |
 | 157. Kuangyun: take her to the Sect's discipline; Xiao Ba and Xiao Jiu ordered | altered | Ch.27 | read | O063, D14: Xiao Ba and Xiao Jiu stop a pace short of Yuan, who stands before Lingxi; Moshan hands the theft to the branch's own law (W-84). Donghua ep.4 04:14 (Kuangyun's "Discipline Room") and 04:31 ("Xiao Ba, Xiao Jiu!") |
 | 158. Che: "leave the rest to me"; the first question, the unguarded infirmary | retained | Ch.27 | read | S3; Xiao Lie adds that he saw the box go into Yunhai's robe (Chapter 07; AU) |
 | 159. "Medicinal energy"; black profound ebony absorbs scent | retained | Ch.28 | read | S3 |
@@ -40,10 +40,10 @@
 | 165. Yulong dares him to swear on Xiao Ying's honour that Che is his blood | altered | Ch.29 | read | D15, O058: Yulong steps out from Kuangyun's side with his empty sleeve; the grave words are Chapter 07's, repeated exactly |
 | 166. Yulong tells what he overheard; Xiao Lie's silence; the admission | retained | Ch.30 | read | S4 from Xiao Lie's panel, with Ch.36's history as his memory |
 | 167. The four Elders pile on ("bastard"); Kuangyun's contempt | retained | Ch.30 | read | S4 |
-| 168. — | — | — | — | **Not canon: Yuan beside Che.** "Is it blood this clan counts, or what stands behind it?"; no Elder answers (D13, O063); Che stops him from a step toward the Clan Master ("every word you say for me today, they'll take out of Little Aunt") |
+| 168. — | — | — | — | **Not canon: Yuan beside Che.** "So tell me, does this clan care about a man's blood, or about who stands behind him?"; no Elder answers (D13, O063); Che stops him from a step toward the Clan Master ("Every word you say for me today, they'll make Little Aunt pay for.") |
 | 169. Kuangyun orders the expulsion and Yunhai pronounces it | retained | Ch.30 | read | S5; Che offers to walk out first (manhua ch.20) |
 | 170. Che asks who his parents are; Xiao Lie does not know | altered | Ch.30 | read | Xiao Lie adds "what I know, I'll tell you… not in front of them", which points at Ch.35's telling (D13 keeps that scene with the brother who stays) |
-| 171. Che kneels, kowtows three times; "I'll always be your grandson" | retained | Ch.30 | read | S5; the manhua's "as long as you don't turn your back on me" |
+| 171. Che kneels, kowtows three times; "You are my grandfather and I am your grandson" (donghua ep.4 13:07: "I'll always be your grandson") | retained | Ch.30 | read | S5; the manhua's "as long as you don't turn your back on me" |
 | 172. Che asks Qingyue to keep his grandfather and little aunt safe; she nods | altered | Ch.30 | read | D13, O056, B-27: he asks Yuan, who must answer that he leaves tomorrow; "then guard them today" |
 | 173. Kuangyun turns back to the thief | shown-earlier | Ch.32 | read | Pulled forward as the last line ("Now. The thief."); canon's Ch.31 certificate scene between is dead (D14); the rest of Ch.32 is Chapter 09's |
 

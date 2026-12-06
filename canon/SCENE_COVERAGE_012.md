@@ -35,13 +35,13 @@
 | 297. Xiao Ba follows without hurrying; the south exit | retained | Ch.40 | read | S5 |
 | 298. The Scarlet Dragon Mountain Range: profound beasts; the town's men keep to its edge; named for a Great Flame Dragon said to live at its centre; no one has seen it | retained | Ch.40 | read | S5. C028 checked only as far as Ch.40 (the legend) |
 | 299. The Pearl refines the two herbs into a purple-black powder that blinds any eye, however strong the cultivator | retained | Ch.40 | read | S5 |
-| 300. Xiao Ba ten steps away: "Xiao Che, the trash"; "No, my name is Yun Che"; the order from the young master | retained | Ch.40 | read | S5 |
+| 300. Xiao Ba ten steps away: "You're called Xiao Che, right? The good for nothing that was kicked out of Xiao Clan!"; "No, my name is Yun Che"; the order from the young master | retained | Ch.40 | read | S5 |
 | 301. Xiao Ba throws a short blade at his throat instead of the slow work he was ordered; Che cannot dodge | retained | Ch.40 | read | S5 |
 | 302. A red shadow leaves his body; the girl in white with bare feet and red hair holds the blade; Xiao Ba falls apart in the wind | retained | Ch.40 | read | S5, said plainly and without lingering |
 | 303. The girl of the night on the rear mountain, who entered the Pearl; Che's shock: no human realm | retained | Ch.40 | read | S5 (Chapter 05: he saw her enter the Pearl) |
 | 304. She drops the blade and crouches, shaking: "this hateful Absolute God Slaying Poison… this princess… a rebound" | retained | Ch.40 | read | S5 |
 | 305. Che compares her with Qingyue, the city's genius at sixteen | dropped | Ch.40 | read | S-07: Che does not know Qingyue's realm, and she is his brother's wife (D04); he thinks of Xiao Ba's realm instead |
-| 306. "Little girl, you woke up?"; "the Sky Poison Pearl chose a useless common person like you… has this Heavenly Profound Treasure's spirit gone wrong?" | retained | Ch.40 | read | S5 end |
+| 306. "Little girl, you woke up?"; "the Sky Poison Pearl would actually choose a useless common person like you as its master! Don't tell me that this Heavenly Profound Treasure's spirituality had already become distorted?" | retained | Ch.40 | read | S5 end |
 | 307. Her beauty and her loftiness, unlike Kuangyun's arrogance | retained | Ch.40 | read | S5, plainly |
 | 308. At the inn, the dishes served, Xiao Ba not back; "lost in this strange place?"; Xiao Jiu sent | retained | Ch.40 | read | S6 (focal Moshan) |
 | 309. Che notes "this princess", the poison and "Heavenly Profound Treasure", Grandfather's word for what his parents carried | retained | Ch.41 | read | S7 (S-10: Xiao Lie told him, Chapter 10) |
@@ -53,14 +53,14 @@
 | 315. "If you could kill me you would have"; the poison in body and soul; her body dissolved that night; she bound herself to the Pearl through his blood; "if I die, you die" | retained | Ch.41 | read | S7 |
 | 316. She lets go; he retches; "how did you know?"; "an exceptionally skilled doctor"; she must be at least Emperor Profound | retained | Ch.41 | read | S7 |
 | 317. "Emperor Profound Realm? What's that?" | retained | Ch.41 | read | S7 |
-| 318. Xiao Jiu arrives; "another one for my life; up to you"; he knows Xiao Ba's remains (companions for decades, both from the Sect's lower blood, trained as guards) | retained | Ch.41 | read | S7 |
+| 318. Xiao Jiu arrives; "Another one has come for my life. What to do is up to you."; he knows Xiao Ba's remains (companions for decades, both from the Sect's lower blood, trained as guards) | retained | Ch.41 | read | S7 |
 | 319. Xiao Jiu sees her and forgets everything; her anger: "you have a death wish"; her palm | retained | Ch.41 | read | S7, without lingering on his stare |
 | 320. Xiao Jiu destroyed in an instant | retained | Ch.42 | read | S7, said plainly |
-| 321. "Blood-dyed Jasmine": how many has she killed; the second rebound | retained | Ch.42 | read | S7 |
+| 321. "Blood-Soaked Jasmine": how many has she killed; the second rebound | retained | Ch.42 | read | S7 |
 | 322. The wolf at the edge of the town, drawn by the smell of blood; she cannot use her power, her body flickers; "Don't use your Profound Energy!" | retained | Ch.42 | read | S7 |
 | 323. Shoulder torn; the powder in the wolf's eyes; the dagger between the throat bones | retained | Ch.42 | read | S7 |
 | 324. The Pearl's power on her shoulder holds the poison down; she flickers faster; she bites his finger and drinks | retained | Ch.42 | read | S7 |
-| 325. "Are you related to a dog?"; "because you're useless"; "you saved me twice" | retained | Ch.42 | read | S7 |
+| 325. "Are you related to a dog?"; "because you're useless"; "If you had not saved me twice" | retained | Ch.42 | read | S7 |
 | 326. His veins crippled; first level of Elementary; "I must find a way" | retained | Ch.42 | read | S7 |
 | 327. Her verdict: damaged in childhood before the veins formed, destroyed at the root; three entrances at most; the fourteenth-year foundation missed; never the Nascent Profound Realm | retained | Ch.42 | read | S7 |
 | 328. "I will find a solution"; she mocks the herb plan | retained | Ch.42 | read | S7. New: Che thinks of the promise sent to his brother ("I'm the one who will come home first", Chapter 11) |

@@ -31,7 +31,7 @@
 | 497. The iron dropped, a deep dent; light as nothing; a sixteen-metre leap; the crimson flame lit and put out at will | retained | Ch.57 | read | S1 |
 | 498. The first of the Heretic God's seven gates, barely; a last resort; permanent damage uncertain; not before the seventh level of the Nascent Profound Realm; he puts the thought away | retained | Ch.57 | read | S1. 邪神七境 kept as TERMS' "Seven Gates of the Heretic God Arts" (Chapter 13); "Evil God" refused |
 | 499. The wall and the crowds; everyone carries Profound Energy; Floating Cloud "a slightly large town" | retained | Ch.57 | read | S1; B-47 his brother at the Villa, added after it |
-| 500. The good-natured middle-aged man: west seven streets, turn right; "you need considerable capital" | retained | Ch.57 | read | S3 |
+| 500. The good-natured middle-aged man: west seven streets, turn right; "it is necessary to have a considerable capital" | retained | Ch.57 | read | S3 |
 | 501. The street goes quiet; the plaque with the black waning moon and the four words | retained | Ch.57 | read | S3 |
 | 502. "Just as grandfather had described" | retained | Ch.57 | read | S3 |
 | 503. The Guild: headquarters in the Divine Phoenix Empire, branches everywhere, the largest chain; the four great sects never rash there; fair; high grade only | retained | Ch.57 | read | S3 |
@@ -43,11 +43,11 @@
 | 509. Three million Yellow Profound Coins, a century's income; his master never charged; he expected one coin each; pills are a shortcut | retained | Ch.58 | read | S3 |
 | 510. "Deal!"; the violet Profound Currency Card; not a coin less | retained | Ch.58 | read | S3 |
 | 511. His savings in sixteen years; "If Little Aunt saw this" | altered | Ch.58 | read | S3. B-47/O086: eighteen hundred Yellow Profound Coins (Chapter 12), spent on the iron; "And Brother would never believe it. He'd say I stole it" added |
-| 512. The core on the counter; Jasmine: "Are you crazy?"; "just to scare them" | retained | Ch.58 | read | S3 |
+| 512. The core on the counter; Jasmine: "Are you crazy?"; "I just want to scare them a little" | retained | Ch.58 | read | S3 |
 | 513. The clerk cannot tell the beast; "dragon core… Emperor Profound"; "Fussing over nothing"; "beyond this little one's authority"; "Elder Pu, come quickly!" | retained | Ch.58 | read | S3 |
 | 514. Pu He, small and old, silent on the wooden stairs, the branch manager; scolds the clerk ("a Sky Profound core?"); cries out louder; the clerk's look | retained | Ch.58 | read | S3 |
 | 515. "A mere Emperor Profound core…"; Pu He asks the name; the sharp eyes | retained | Ch.58 | read | S3 |
-| 516. "Since when does the Guild ask names?"; the killing intent; ten thousand, a hundred thousand, a million; the Asura; the first cold sweat in New Moon City; the apology | retained | Ch.58 | read | S3 |
+| 516. "when did it add on a new rule of asking for someone's name?"; the killing intent; ten thousand, a hundred thousand, a million; the Asura; the first cold sweat in New Moon City; the apology | retained | Ch.58 | read | S3 |
 | 517. Why sell? "It's useless to me!"; Pu He: the whole branch pledged would not reach a fifth | retained | Ch.58 | read | S3 end; Chapter 20 ends here |
 | 518. Ch.59: the imperial city branch; Sikong Han; the Smoky Red Fairy Dress, "Daughter"; the gift; Pu He and the clerk; "we are truly alike"; the New Moon Profound Palace; "Brother-in-law!?" | deferred | Ch.59 | read | Chapter 21. Read in full this pass to fix the stop; Yuanba's "brother-in-law" belongs to Yuan in this world (D04; RELATIONSHIPS: Yuan is brother-in-law of Xia Yuanba), so the Ch.59–60 meeting is a butterfly to re-derive there |
 | 519. — | — | — | — | **Not canon (ours, O086; W-44, W-45, W-110, W-115/116, W-122; rewritten W-131 under WRITING §11 on the model of canon Ch.162 and Ch.62):** S2, Ling Jie's deferred match (the bet, Ling Yun judging, two exchanges), the muttering, the letters; S4, the second stage night by night (what it gathers and why it turns back), Ling Jie's breakfasts, "Frozen Cloud's son-in-law" from Shao Kuan and Fang Lie at the pellet store, the store's rule and the offer of the square, the second stage through on day 165, the Master before dawn, Spirit 2 on day 172, the forging hall, Qingyue's second letter (Spirit 2; the Palace Master silent) and Xiao Lie's, his answer |

@@ -24,8 +24,8 @@
 | 441. "I don't want to die… mother and brother… haven't killed them all" | retained | Ch.53 | read | S1. The translator's note on the word for mother is not carried into the prose |
 | 442. The familiarity he felt from the first day: hatred; his own at seventeen; she is thirteen | retained | Ch.53 | read | S1 |
 | 443. "This princess" became "I": the words came from her soul; she calls herself so on purpose | retained | Ch.53 | read | S1 |
-| 444. "Didn't we make a deal? … you haven't taught me anything" | retained | Ch.53 | read | S1. The manhua's "We had a deal" (ch.46) matches |
-| 445. The sand through her chest; his fist on his forehead; "you killed her"; the drop of blood | retained | Ch.53 | read | S1. The manhua gives the self-reproach as a voice ("your life isn't your own, it's also mine"); here it stays his own thought |
+| 444. "Didn't we make a deal?" … "You're my master, but you still haven't taught me anything" | retained | Ch.53 | read | S1. The manhua's "We had a deal" (ch.46) matches |
+| 445. The sand through her chest; his fist on his forehead; "you killed her"; the drop of blood | retained | Ch.53 | read | S1. The manhua gives the self-reproach as a voice ("your life isn't your own! It's also Mo Li's!", ch.46 p.4); here it stays his own thought |
 | 446. His blood: her life is bound to it, her body made from it, and the Pearl may have given it poison resistance | retained | Ch.53 | read | S1 |
 | 447. The cut on his left arm; the blood will not go down; mouth to mouth; "punish me however you like" | retained | Ch.53 | read | S1 |
 | 448. The wound closes; a new cut beside it; at the fifth cut a fifth of his blood is gone; her body stops fading; the sixth cut and more; a fifth, a third, a half | retained | Ch.53 | read | S1 |
@@ -33,7 +33,7 @@
 | 450. She wakes first and looks at his arm | retained | Ch.54 | read | S3 (Jasmine focal, W-120). The W-119 draft told her waking inside Che's unit while he was unconscious; it is now her own short unit |
 | 451. "Why did you save me?"; "I was saving myself!"; "you're my master"; "it was all for myself"; "I knew all that" | retained | Ch.54 | read | S4 |
 | 452. "A very beautiful girl, as beautiful as an angel" | retained | Ch.54 | read | S4 |
-| 453. Twelfth birthday; more than one million three hundred thousand in one day; "Blood-Soaked Jasmine"; "a demon" | retained | Ch.54 | read | S4. The manhua's "The Bloodied Mo Li" refused (TERMS) |
+| 453. Twelfth birthday; more than one million three hundred thousand in one day; "Blood-Soaked Jasmine"; "a demon" | retained | Ch.54 | read | S4. The manhua's "The Bloodied Mo Li" (ch.47 p.9) refused (TERMS) |
 | 454. His answer: the pain, the nightmares, the labels; a kind girl who did it for the people she loved; "let me carry them with you" | retained | Ch.54 | read | S4 |
 | 455a. She cannot understand his gentleness ("no one could still like me… after Mother and Brother died"); his face becomes her brother's smiling face; she had sworn never to cry again; her heart opens a little | retained | Ch.54 | read | S5 (Jasmine focal). **Missed in the W-119 draft and restored for W-120** (the Chinese original and the English both carry it) |
 | 455. Her tears; "So you can cry too"; "You can't bully your master like that"; "she can punish me as much as she likes" | retained | Ch.54 | read | S5. The donghua cuts the tears and the scolding; the novel governs |
