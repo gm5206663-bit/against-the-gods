@@ -78,6 +78,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | 15 | `tools/coherence_check.py` | the files work as one system: every path a living doc names exists; no resolved OPEN question treated as open; every foundation/, canon/ and characters/ file in its folder index |
 | 16 | `tools/publish_check.py` | the public tree is safe: no credentials, no e-mail addresses, Sara's private files ignored and untracked (they are versioned locally by `tools/private_history.py`) |
 | 17 | `tools/term_check.py` | every term is earned on the page: no variant names, nothing held back used early, every multi-word term registered with its source and introduction in `foundation/TERMS.md`, canon order kept unless an `early:` reason is given, and no narration naming a secret its focal character lacks |
+| — | `tools/cite_check.py` | report only (W-155): every quoted canon line in `foundation/`, `characters/` and `STORY.md` looked up in the chapter it cites; run before writing a quote or citation into a record (L94) |
 | — | `tools/selftest.py` | mutation red-tests prove each checker still turns red; warn probes prove the report-only layer still responds (counts printed by the run) |
 | — | `tools/run_all.py` | runs every layer, aggregates honestly |
 | — | `tools/brief.py` | next-chapter cockpit: §0 read-first list, real blockers, state, owed beats, use-everything board (`--write` saves to `Sara/`) |

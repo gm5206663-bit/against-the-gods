@@ -13,7 +13,7 @@
 - Married Xiao Che because Xiao Ying saved her as a newborn. Chu Yueli called the motive kindness and commitment, not passion. CANON (Ch.2, Ch.32)
 - Nine Profound Exquisite Body; Heart of Snow Glazed Glass. Feng Qianhui later warns she must finish the Frozen End Divine Arts before giving up her vital Yin. CANON (Ch.226, Ch.382; archive 25)
 - Revealed at the end as the Artifact of Fate: made by the Ancestral Will from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy, meant to marry and protect Yun Che and to carry the misfortune that balances his fortune. The Will says it cannot control what she becomes. CANON (Ch.1930–1931)
-- Cool on the outside, soft underneath, very strong-willed: this is the temperament Lingxi asked the Will for. CANON (Ch.1930)
+- "A good deal of talent and willpower; a cool exterior on the outside but a soft heart on the inside", able to protect him until he is grown: this is what Lingxi asked the Will for. CANON (Ch.1930)
 - Her whole life after the wedding (Heaven Basin and the lotus; the cut hair; the Moon God throne; the blood divorce; the swapped Blue Pole Star; the fall into the Abyss; Shen Wuyi; the marriage contract she never let go of) and the six constants of who she is: `canon/study/XIA_QINGYUE_LIFE.md`. Her body and the cauldron danger: `canon/study/BODIES.md`, `DUAL_CULTIVATION.md`. CANON
 
 **Importance (USER, O037, W-34).** She is the second lead of this fan fiction and the most important person in Yuan's life. Her wants, choices, cultivation and fate run beside his for the whole story. In every chapter she is in, she wants something and does something; she is never his reward or his support.

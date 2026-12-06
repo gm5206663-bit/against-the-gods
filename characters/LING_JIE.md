@@ -7,7 +7,7 @@
 ## 1 · In the novel (CANON)
 
 - Second son of Ling Yuefeng and Xuanyuan Yufeng (Ch.200, 202). "Just fifteen and a half this year" at the imperial palace (Ch.161); sixteen at the tournament (Ch.200). Ch.200 prints the variant "Ling Chen" once; refused (TERMS Variants).
-- Trained "bitterly with the sword since a very young age" and rarely left the Villa (Ch.161).
+- "Had bitterly trained with the sword since a very young age at the Heavenly Sword Villa and rarely left" (Ch.161).
 - Loud, boastful and honest: "I'm almost sixteen, and I'm already an adult"; wants "Princess Sis" for a wife at first sight; "you will definitely~~ definitely~~ not be able to block it" (Ch.161–163). Narration: "his pure heart that was completely devoid of filth" (Ch.162).
 - With a sword in hand "the immature aura suddenly disappeared"; his sword force and intent shock Yun Che (Ch.162). Uses the Heaven's Might Sword Formation's third form, Elegant Upheaval, and the Sun Piercer (Ch.163–164). Mastered Moon Break at sixteen (Ch.230).
 - Loses a three-strike bet to Yun Che and keeps his word at once: "The words that I, Ling Jie, have spoken, I obviously won't take them back"; calls him "Boss" from then on, with real admiration (Ch.164).

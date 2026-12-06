@@ -14,7 +14,7 @@ Arc 1 is canon Ch.1–38, rebuilt (OPEN-07). It opens on the wedding morning (OP
 
 ## 2 · The spans
 
-Canon content is the archive's outline (W-07, file 34) plus the provisional rows. Each row is re-written beat by beat once its span is read.
+Canon content began as the archive's outline (W-07, file 34) plus the then-provisional rows. Every row below has since been re-written beat by beat from the span read in full (Ch.1–38; W-90 to W-97), and no C row is provisional now (P-006 closed W-153).
 
 | Span | Canon (outline) | The AU bends | Our chapters | Panels (whose beats) | Label |
 |---|---|---|---|---|---|

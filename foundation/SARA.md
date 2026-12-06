@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-thirty-first pass: the foundation's problems
+
+- **The author (W-155):** "You need to solve your foundation problems and you know your problem".
+- **Done:** the tournament re-dated from the text (about day 550–580); every quoted canon line looked up in its chapter (`tools/cite_check.py`) and the wrong ones fixed; terms, grades and empty cells brought to the truth (`HISTORY.md` 131st pass; P-025–P-027).
+- **My mistake:** the known one, unchecked numbers and citations, and I repeated it three times during the fix itself. L94.
+
 ### 2026-12-05 — hundred-and-thirtieth pass: the five late chapters read in full
 
 - **The author (W-154):** "Try", about the five chapters read only as excerpts.

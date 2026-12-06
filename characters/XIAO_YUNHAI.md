@@ -6,7 +6,7 @@
 
 ## 1 · In the novel (CANON)
 
-- Clan Master; father of Xiao Yulong; "preeminent in the Xiao Clan" in cultivation (Ch.27), below Xiao Lie, the city's strongest (Ch.2).
+- Clan Master; father of Xiao Yulong; "preeminent amongst our Xiao Clan" in profound strength and mental fortitude (Xiao Che's words, Ch.27), below Xiao Lie, the city's strongest (Ch.2).
 - Bows nearly double to the Xiao Sect (Ch.22); expels Xiao Che (Ch.30); sentences Xiao Lie and Lingxi to Reflection Gorge (Ch.32).
 
 ## 2 · In this AU

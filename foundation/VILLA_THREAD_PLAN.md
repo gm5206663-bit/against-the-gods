@@ -26,11 +26,14 @@ He is right. I counted the prose, not my memory:
 
 **Why it happened:** NATURAL_TALENTS and TECHNIQUES describe what he has, but no file says *when he uses it*. Each chapter was planned from its source beats and my scene idea. Nothing made me ask which of his powers the scene called for, what he received, or how the Villa's view of him changed. The gates check words, not this.
 
-**Ling Jie:** I gave him canon's later numbers at the start. Canon Ch.161 has him "a fifteen year old at the third level of the Spirit Profound Realm". From canon's own time words, Ch.161 falls about a year after the wedding:
+**Ling Jie:** I gave him canon's later numbers at the start. Canon Ch.161 has him "a fifteen year old at the third level of the Spirit Profound Realm". From canon's own time words, Ch.161 falls about a year after the wedding (INFERENCE, about day 390; the tournament anchor is Ch.235 "A mere eighteen months"):
 - Ch.61–63: "half a year ago";
 - Ch.125: "three months";
 - Ch.133–148: three months to the Murong Yi match;
-- Ch.164: "half a year" to the tournament.
+- Ch.164: "half a year" to the tournament;
+- Ch.199: Yun Che "had not seen her for a year and half", and she is "seventeen and a half".
+
+So the tournament falls about a year and a half after the wedding, about day 550–580 (STORY_AUDIT G3, corrected W-155; that section had put it at day 365).
 
 I had him at Spirit 2 on day 7 and Spirit 3 by the autumn, nine months early, and then no growth at all.
 

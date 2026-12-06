@@ -7,7 +7,7 @@
 ## 1 · In the novel
 
 - Xiao Che: Xiao Lie's grandson, believed to be Xiao Ying's son. Crippled Profound Veins; scorned in the clan. CANON (Ch.1–2)
-- On his wedding morning he dies of Murdering Heart Powder in porridge Lingxi made. CANON (Ch.1; Ch.1930)
+- On his wedding morning he dies of Murdering Heart Powder in porridge Lingxi made. CANON (Ch.1; Ch.3, 17, 34: Xiao Yulong's powder). In the first timeline, which the Will erased, he died of "a lowly mortal poison" in the porridge Situ Xuan cooked (Ch.1930); the two are never mixed (corrected W-155).
 - Yun Che, after about twenty-four years on the Azure Cloud Continent and a fall from Cloud's End Cliff with the Sky Poison Pearl, wakes in the body with both lives' memories. The Pearl makes him immune to poison. He names the powder. CANON (Ch.1)
 - Ch.1930 reveals the cause: Lingxi's grief woke the Ancestral Will; it turned time back, sent him through the Azure Cloud life to make a Sacred Body of Nothingness, and tied the Artifact of Fate to him. CANON (Ch.1930)
 - Married Qingyue (Ch.4–6). Expelled at Ch.30 when Yulong reveals he is not Xiao Ying's son. Uses a Star Concealing Pill to stab Yulong's dantian (Ch.33–34). Learns his birth at Ch.35–36. Opens his own 54 entrances at Ch.45. CANON

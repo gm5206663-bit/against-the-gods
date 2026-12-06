@@ -32,7 +32,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 | Xiao Yulong | instigator against | Xiao Che (to strike Yuan) | CANON + USER (approved) | C029, O011, O018, S-08 | The chain is canon (Ch.3), and the aim at Yuan is ours. After Chapter 01 he waits: 'a living one is a handle' |
 | Situ Xuan | wanted, and was declined by | Jiang Yuan | WORKING | O036 | Lantern Festival a year ago: a maid's invitation to the governor's pavilion; he thanked her and went back to Qingyue and Che. He is courteous to her and does not seek her out |
 | Situ Xuan | resents | Xia Qingyue | INFERENCE | O036 | one-sided; Qingyue has never noticed her |
-| Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (provisional) + USER (W-84) | C021, D14 | Forbidden by Moshan ("Never this man's", Chapter 07); a fool's risk, not a plan; Ch.31 not replayed as canon |
+| Xiao Kuangyun | predatory interest in | Xia Qingyue | CANON (C021, verified W-94 from Ch.25–36) + USER (W-84) | C021, D14 | Forbidden by Moshan ("Never this man's", Chapter 07); a fool's risk, not a plan; Ch.31 not replayed as canon |
 | Xiao Kuangyun | predatory interest in | Xiao Lingxi | CANON + WORKING | C021, D14 | Yulong's whisper (Chapter 07); Ch.32 |
 | Xiao Yulong | sworn to the side of | Xiao Kuangyun | CANON + USER | O058, D15 | the one-handed kowtow (Chapter 07) |
 | Jiang Yuan | blood enemy of | Xiao Yulong, Xiao Yang, Xiao Bo, Xiao Yunhai | WORKING + USER | O045, O054, O058 | the stable (Chapter 05), the hall (Chapter 06), the gate (Chapter 07) |

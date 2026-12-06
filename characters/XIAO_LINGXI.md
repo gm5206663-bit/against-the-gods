@@ -7,7 +7,7 @@
 ## 1 · In the novel
 
 - Xiao Lie's daughter; Xiao Che's "little aunt" by generation, though at fifteen she is a year younger than him (Elementary 6). Beautiful, bright, stubborn for the people she loves. CANON (Ch.2–3; C030)
-- Cooks Xiao Che's wedding-morning porridge in good faith; the powder was put in after. CANON (Ch.1; Ch.1930)
+- Cooks Xiao Che's wedding-morning porridge in good faith; the powder was put in after. CANON (Ch.1: "the porridge his Little Aunt personally made"; Ch.17, 34: the powder was Yulong's doing). In the first timeline, which the Will erased, the porridge was Situ Xuan's (Ch.1930); the two are never mixed (corrected W-155).
 - Teases him before the wedding: "marry me" in Ch.3 is play inside a close bond. CANON (Ch.3)
 - Framed for stealing Profound Opening Powder; sentenced to fifteen years in Reflection Gorge; Xiao Lie goes with her. CANON (Ch.32) — **not in this AU** (D16, O067, Chapter 09): the frame collapses and she goes home
 - The one-thousandth and final incarnation of the Ancestral God. Her grief at Xiao Che's death woke the Ancestral Will; her current self refused to merge and lose her love for him, and commanded: save Little Che. CANON (Ch.1928–1931)
@@ -72,7 +72,7 @@ Bright, teasing, quick to scold, quicker to forgive. Uses *Little Che*. Gets fie
 
 ## 8 · Layers that must stay separate
 
-The girl's will, the Ancestral Will, and the Ancestral God are three things (archive 17, 35 §2). The girl's will is the strongest in her; the Will cannot defy it (Ch.1931). Nothing in arc 1 shows the Will.
+The girl's will, the Ancestral Will, and the Ancestral God are three things (archive 17, 35 §2). The girl's will is the strongest in her; the Will cannot defy it (Ch.1930: "Your will is my will… I won't be able to defy it"; cited as Ch.1931 until W-155). Nothing in arc 1 shows the Will.
 
 ## 8b · Arc 2: Chapters 11–21 (brought up W-146)
 

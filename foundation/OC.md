@@ -154,7 +154,7 @@ This table follows the Chapter 22 footer (`chapters/Chapter_22_Part_2.md` State)
 | Virgin Seed | intact | O022 |
 | Paired circulation | does not run apart from Qingyue | B-37 |
 
-**Forward (§5 curve, W-138):** about day 250 Spirit 4–5 (Spirit 4 reached on day 219); about day 330 Spirit 7–8; Spirit 10 by day 365. Chapter 23 is canon Ch.63–64 (the Palace Chief's banquet); the Villa thread next takes up the third night in the chamber (about day 224) and Elegant Upheaval's hundreds.
+**Forward (§5 curve, W-138):** about day 250 Spirit 4–5 (Spirit 4 reached on day 219); about day 330 Spirit 7–8; Spirit 10 or the gate of the Earth Profound Realm by about day 365. The Blue Wind Ranking Tournament is about day 550–580, not day 365 (STORY_AUDIT G3, corrected W-155). Chapter 23 is canon Ch.63–64 (the Palace Chief's banquet); the Villa thread next takes up the third night in the chamber (about day 224) and Elegant Upheaval's hundreds.
 
 ## Placed OCs
 

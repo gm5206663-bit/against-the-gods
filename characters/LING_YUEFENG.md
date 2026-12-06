@@ -68,6 +68,6 @@
 
 ## 8 · Forward
 
-- The Blue Wind Ranking Tournament about a year and seven months after the wedding: he hosts the Villa's visitors, and Chu Yuechan comes with Frozen Cloud (Ch.200–202). His disciple's wife will be in that party.
+- The Blue Wind Ranking Tournament about a year and a half after the wedding, about day 550–580 (Ch.199 "a year and half"; Ch.235 "A mere eighteen months"; STORY_AUDIT G3; this line said "a year and seven months", an unchecked reckoning, until W-155): he hosts the Villa's visitors, and Chu Yuechan comes with Frozen Cloud (Ch.200–202). His disciple's wife will be in that party.
 - The Dragon Fault heavy sword (Ch.241) and Yun Che are canon's; nothing moves them toward Yuan.
 - His later weakness (Ch.603) stays canon's; nothing is forced.

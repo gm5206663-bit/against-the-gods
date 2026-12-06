@@ -8,7 +8,7 @@
 
 - Ling Yuefeng's only wife and the mother of Ling Yun and Ling Jie; looks about thirty; graceful, beautiful "as blossoming flowers", dressed in floral patterns (Ch.202).
 - He married her for her family, not her looks; after twenty-odd years of marriage no one dares ask about her background (Ch.202). Her father is an elder of the Mighty Heavenly Sword Region; she chose Ling Yuefeng against his wish (Ch.451).
-- Late Sky Profound; hates Frozen Cloud women and calls them "sluts and witches" (Ch.235, 603). Chu Yuechan's name is "an enormous taboo" to her (Ch.201).
+- Late Sky Profound; hates Frozen Cloud women and calls them "sluts and witches" (Ch.603). At the tournament she mutters that Frozen Cloud harmed her husband and now her son, from "a woman's jealousy" (Ch.235; until W-155 the quote was cited to Ch.235 too). Chu Yuechan's name is "an enormous taboo" to her (Ch.201).
 - At the Villa gate she smiles at Chu Yuechan and asks her to lift her veil; when the guests are inside, her face drops and she sneers at her husband: "you actually still haven't forgotten about her!" (Ch.202). Later she decides, and he follows (Ch.603).
 
 ## 2 · In this AU

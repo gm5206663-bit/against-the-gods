@@ -6,38 +6,38 @@ Lingxi's two layers are in `characters/XIAO_LINGXI.md`; Qingyue's construction i
 
 ---
 
-## 1 · Three identities, never merged (CANON)
+## 1 · Three identities, never merged (CANON: Ch.1928, 1930, 1931; read in full W-153/W-154)
 
 | | Who | Note |
 |---|---|---|
 | The Ancestral God | the original being; the larger mission | absent from arc 1 |
 | The Ancestral Will | the incomplete will carried in Lingxi's line | wakes through her grief |
-| Xiao Lingxi | the thousandth incarnation; her own current-life will | refuses to be merged; insists on saving Little Che |
+| Xiao Lingxi | the thousandth incarnation (Ch.1928: the final cycle after "nine hundred and ninety nine"); her own current-life will | refuses to be merged ("No… No!!", Ch.1930); insists on saving Little Che |
 
 ## 2 · The canon intervention, in order (Ch.1930)
 
-1. Xiao Che dies of Murdering Heart Powder before his wedding; Lingxi's grief wakes the Will.
+1. Xiao Che dies before his wedding of "a lowly mortal poison" in the morning porridge Situ Xuan cooked (Ch.1930); Lingxi's grief wakes the Will. Ch.1930 does not name the poison. In the timeline the novel opens in, the porridge is the one "his Little Aunt personally made" (Ch.1) and the poison is Murdering Heart Powder (Ch.1, C019), which Xiao Yulong paid for (Ch.3, 17, 34). Whether the first timeline's poison was the same powder is not stated; reading it so is ours (INFERENCE, W-155).
 2. The Will cannot undo death, so it reverses the world's time to before he died.
 3. A Sacred Body of Nothingness needs one samsara cycle; the Mirror of Samsara is forced awake.
-4. Yun Che lives the Azure Cloud life (about twenty-four years; real, not a dream).
+4. Yun Che lives the Azure Cloud life ("twenty-four years", Ch.1; "twenty four years", Ch.2; real, not a dream: Su Ling'er keeps her memories, Ch.1930).
 5. The rest of the world's time is paused. The Will creates the Artifact of Fate, rationalises her existence, and corrects the karma; Floating Cloud City is small enough to fit inside five years.
 6. Yun Che returns to Xiao Che's body; Azure Cloud's time is reversed; the world restarts.
-7. Cost: six hundred samsara cycles.
+7. Cost: six hundred samsara cycles ("At the cost of six hundred cycles of samsara", Ch.1930).
 
 The original death is the cause that woke the Will. It does not happen again on the page.
 
-## 3 · The Artifact (CANON) and her place in this AU
+## 3 · The Artifact (CANON: Ch.1930, 1931) and her place in this AU
 
 - Built from Yue Wugou's blood, Yue Wuya's Moon God bloodline and nine-tenths of Xia Yuanba's primordial energy. Raised as Xia Hongyi's daughter; Frozen Cloud assigned as her sect.
 - Lingxi asked for her to replace Situ Xuan as Xiao Che's bride: talented, strong-willed, cool outside, soft inside, able to protect him until he can protect himself.
-- **The Will cannot control what she becomes.** This is the canon foundation of the divergence.
+- **The Will cannot control what she becomes** ("I (you) have no control over what she ultimately becomes", Ch.1930). This is the canon foundation of the divergence.
 - Situ Xuan was not erased. She lives in the restored history without the engagement, a faint face in Xiao Che's memory (C033). How she lives in this AU is in `characters/SITU_XUAN.md` (O036).
 
 **In this AU (USER, O007, O021, O034):** Yancheng's rescue, the conditional promise, the shared childhood, the love and the marriage to Yuan are real events in the one restored history. Not an illusion; not the Will's choice. The Will did shape the karma; the novel does not say how each encounter was reconciled, and this project does not invent a memory spell. The Will never selected Yuan. Qingyue did.
 
 ## 4 · The Chain
 
-- A fate arrangement tying the Artifact to Yun Che: his extraordinary fortune is balanced by her misfortune, which can fall on what she values (siblings, sect, parents, children, land). CANON
+- A fate arrangement tying the Artifact to Yun Che: his extraordinary fortune is balanced by her misfortune, which can fall on what she values (siblings, sect, parents, children, land). CANON (Ch.1930: "his great fortune will be her great misfortune"; the five, as sister, disciple, daughter, parent and ruler)
 - It is not a marriage contract. The intended marriage was only the Will's route to keep her near him. CANON reading
 - In this AU it stays tied to Yun Che; marriage to Yuan neither erases it nor moves it onto Yuan. WORKING interpretation
 - Yuan is now one of the people she values most, so he is a possible route for her misfortune. INFERENCE from the canon list

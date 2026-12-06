@@ -7,9 +7,9 @@
 ## 1 · In the novel (CANON)
 
 - Eldest son of Ling Yuefeng and Xuanyuan Yufeng, born when his father was thirty-one; the "Young Villa Master" (Ch.161, 164, 200). Twenty at the tournament (Ch.168).
-- Won the previous Blue Wind Ranking Tournament at seventeen at the ninth level of the Spirit Profound Realm (Ch.168); "no one is stronger" among the empire's young men (Ch.200).
+- Won the previous Blue Wind Ranking Tournament at seventeen at the ninth level of the Spirit Profound Realm (Ch.168); to enter the Earth Profound Realm below twenty, "in the younger generation of the entire Blue Wind Empire, Ling Yun was most probably the only one" (Ch.168; cited until W-155 as a made-up quote from Ch.200).
 - A gentleman without arrogance: gives a gentleman's salute to a princess and is courteous to a True Profound youth (Ch.161); keeps his brother in hand ("Little Jie, don't be rude!"; "if you mess around anymore, I won't bring you out next time") and protects the other side's face when Ling Jie picks a fight (Ch.161–162). Praises sincerely what he sees: "Unbelievable" (Ch.163); "you have completely surpassed the rumors" (Ch.164). Yun Che calls him "devoid of flaws" (Ch.168).
-- Subdued the Celestial Yuan Sword three years before the tournament (Ch.230). His marks: the Heaven's Might Sword Formation "more than ten times" his brother's, Universe, and the Sword Spirit Doppelganger (Ch.229, 237–238). Loses at the tournament and blames the Domain (Ch.241).
+- Subdued the Celestial Yuan Sword three years before the tournament (Ch.230). His marks: the Heaven's Might Sword Formation "more than ten times greater, in terms of formation, than the one Ling Jie had displayed" (Ch.234), Universe and the Sword Spirit Doppelganger (Ch.237–238). Loses to Qingyue's Frozen Cloud Domain (Ch.238) and believes "he lost due to the Domain that should not have appeared" (Ch.242; both cited as Ch.229/241 until W-155).
 
 ## 2 · In this AU
 

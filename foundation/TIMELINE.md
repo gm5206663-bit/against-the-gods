@@ -29,7 +29,7 @@ Status: **designed** = ruled or approved (or WORKING, for any design newer than 
 | T1 | ~4 | Ashen Pine Ravine: both parents die; Ruyan hides Yuan; the faction thinks him dead; Xiao Lie adopts him and recovers the damaged sword | USER | O006, O015 | designed |
 | T2 | 4–8 | Grows up with Xiao Che and Lingxi; sword foundation; early entrance strain; Qingyue in his childhood | USER (approved) | O017 | designed |
 | T3 | ~6 / ~9 / ~13 | Elementary, Nascent and True established; Sword Tribulations 1–3 | USER (rule; ages approved) | O004, O017 | designed |
-| T4 | 12 | Qingyue joins Frozen Cloud under Chu Yueli but stays in the city | CANON (provisional) | C020 | designed |
+| T4 | 12 | Qingyue joins Frozen Cloud under Chu Yueli but stays in the city | CANON (C020, verified W-90 from Ch.32) | C020 | designed |
 | T5 | ~14 | Xiao Lie takes Yuan to the smith; Hengliu restored | USER (approved) | O016, O020 | designed |
 | T6 | ~15 | Gu Yunting first meets Yuan; Ling Yuefeng comes and takes him as his own disciple | USER | O020, O053 | designed |
 | T7 | by 16 | All 54 of Yuan's entrances permanently open | USER | O009 | designed |
@@ -65,7 +65,7 @@ Villa life · Qingyue at Frozen Cloud · the long-distance marriage · the Shen 
 | 2 | Lower realm | Profound Sky Continent, Blue Wind Empire | Floating Cloud City (C008); Frozen Cloud; Heavenly Sword Villa; New Moon City |
 | 3 | Lower realm | Illusory Demon Realm | later |
 | 4 | Higher realm | God Realm | later |
-| 5 | Apex | Primordial Chaos / Abyss | the Ancestral God's mission; Yuan's eventual beyond-time scope (O003) |
+| 5 | Beyond the realms | the Primal Chaos and the Abyss | the Primal Chaos the living know (rows 1–4) is one half of the true Primal Chaos, the World of Existence; the Abyss is the other half, the World of Extinction; the God Realm of Absolute Beginning is the bridge between them (C007, Ch.1928, 1937; corrected W-155: this row stacked the Abyss above the God Realm as an apex); the Ancestral God's mission; Yuan's eventual beyond-time scope (O003) |
 
 ## Conventions
 

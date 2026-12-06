@@ -89,7 +89,7 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 | **3 · Peak** | Emperor → Sovereign | 7–9 | Adaptation Talent | Laws begin |
 | **4 · Divine** | Divine Origin → Divine Master | — | **Divine Adaptation Talent** | Divine power, divine body and soul, laws in depth |
 | **5 · True God** | Divine Extinction → True God | — | Divine Adaptation Talent | Origin laws, the power of extinction |
-| **6 · Creation** | Creation God | — | Divine Adaptation Talent | Laws of creation and the Primordial Chaos |
+| **6 · Creation** | Creation God | — | Divine Adaptation Talent | Laws of creation and the Primal Chaos |
 | **7 · Beyond** | the Ancestral God and past it | — | Divine Adaptation Talent | Fate, luck, causality, time, existence; open-ended |
 
 - **Divinity:** the Talent takes its divine name when Yuan becomes a god. His whole existence is then rebuilt on a divine foundation, including body, soul, blood, constitution and his bond with Hengliu.

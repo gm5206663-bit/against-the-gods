@@ -101,17 +101,17 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | Thing | What it cost / did | Chapter | Label |
 |---|---|---|---|
 | Eighteen hundred Yellow Profound Coins, his whole savings (about three weeks of a household's income) | carried out of Floating Cloud City | 10, 12 | WORKING (canon: "a little more than a thousand") |
-| Purple Lantern Flower and Iron Sand Vine | 20 Yellow; the blinding powder | 12 | CANON |
+| Purple Lantern Flower and Iron Sand Vine | 20 Yellow; the blinding powder | 12 | CANON (Ch.40–41, text-checked W-155) |
 | The last of the Yellow coins | three hundred and thirty kilograms of pig iron at Cyan Forest Town's smithy | 20 | CANON + WORKING (the iron is canon; paying with his savings is ours) |
-| Star Concealing Grass, two blades | two Star Concealing Pills (Chapter 10, Chapter 15) | 05, 10, 15 | CANON |
-| Iron Sand Vine low-grade Profound Recovering Pellets, refined in the Pearl | under the waterfall | 15 | CANON |
-| Demon Skull Vine and over twenty herbs | the healing pool | 14 | CANON |
-| Fire Spirit Grass, two or three hundred plants, about a quarter mature | the dragon's food; Fire Spirit Pills | 16 | CANON |
-| The Flame Dragon's Emperor Profound core | kept; Pu He can only send it to the branch in the Blue Wind Imperial City | 19, 21 | CANON |
-| Three tenth-rank Fire Spirit Pills | sold for 300 Purple (three million Yellow, a century's income) | 20 | CANON |
-| The Smoky Red Fairy Dress (500 Purple) | Pu He's gift "to make a friend"; Jasmine wears it | 21 | CANON |
+| Star Concealing Grass, two blades | two Star Concealing Pills (Chapter 10, Chapter 15) | 05, 10, 15 | CANON (Ch.10, text-checked W-155) |
+| Iron Sand Vine low-grade Profound Recovering Pellets, refined in the Pearl | under the waterfall | 15 | CANON (Ch.48, text-checked W-155) |
+| Demon Skull Vine and over twenty herbs | the healing pool | 14 | CANON (Ch.47, text-checked W-155) |
+| Fire Spirit Grass, two or three hundred plants, about a quarter mature | the dragon's food; Fire Spirit Pills | 16 | CANON (Ch.51, 58, text-checked W-155) |
+| The Flame Dragon's Emperor Profound core | kept; Pu He can only send it to the branch in the Blue Wind Imperial City | 19, 21 | CANON (Ch.58–59, text-checked W-155) |
+| Three tenth-rank Fire Spirit Pills | sold for 300 Purple (three million Yellow, a century's income) | 20 | CANON (Ch.58, text-checked W-155) |
+| The Smoky Red Fairy Dress (500 Purple) | Pu He's gift "to make a friend"; Jasmine wears it | 21 | CANON (Ch.59, text-checked W-155) |
 | The Profound Opening Powder | the Xiao Sect's gift to the clan; stolen; the case at clan law | 08–09 | CANON, re-staged |
-| Jasmine's three conditions: a Netherworld Udumbara Flower, three Profound Cores of Tyrant Profound beasts, thirty-five kilos of Purple Veined God Crystal | within thirty years | 13 | CANON |
+| Jasmine's three conditions: a Netherworld Udumbara Flower, three Profound Cores of Tyrant Profound beasts, thirty-five kilos of Purple Veined God Crystal | within thirty years | 13 | CANON (Ch.43, text-checked W-155) |
 
 ---
 

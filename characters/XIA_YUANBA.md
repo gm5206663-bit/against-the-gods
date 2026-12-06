@@ -8,7 +8,7 @@
 
 - Qingyue's younger brother, fifteen; enormous for his age. CANON (Ch.4–6)
 - Nine natural Profound Entrances; Profound Veins about twice normal thickness; bound for New Moon City and New Moon Profound Palace. CANON (Ch.38; C015)
-- Xiao Che's loyal friend. Later the Tyrannical Emperor's Divine Veins. CANON
+- Xiao Che's loyal friend. Jasmine reads the Tyrannical Emperor's Divine Veins in him (Ch.60). CANON
 - One-tenth of his primordial energy stayed with him; the Will took the other nine-tenths for the Artifact. CANON (Ch.1930)
 - At the wedding he hugs the groom hard; "dragons hide in deep seas". (Manhua ch.3–4)
 
@@ -24,7 +24,7 @@
 | Day 3, the bride's return: drags Yuan to the Xia practice yard to be thrown about, and asks after Che between falls (Chapter 07) | custom and his own heart | WORKING (W-85, L54) |
 | Day 4–5: Chu Yueli reads his veins; Qingyue's farewell to him (owed to Chapter 08) | canon Ch.38 (C015) | CANON + O055 |
 
-- **Look (corrected W-152):** over two metres twenty or thirty centimetres at fifteen, stacked with muscle, like a small mountain standing there (canon Ch.60; "at least two metres" at Ch.4). The W-151 skin, top-knot, robe and wrist bands were the manhua's and are withdrawn.
+- **Look (corrected W-152):** over two metres twenty or thirty centimetres at fifteen, stacked with muscle, like a small mountain standing there (canon Ch.60; "at least two meters tall" at Ch.4). The W-151 skin, top-knot, robe and wrist bands were the manhua's and are withdrawn.
 
 ## 3 · Wants and fears
 

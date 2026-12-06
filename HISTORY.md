@@ -4,6 +4,18 @@
 
 ---
 
+## 131st pass · W-155 · 2026-12-05 · the foundation's problems, and my own
+
+The author (W-155): "You need to solve your foundation problems and you know your problem". No chapter.
+
+**My problem:** I write numbers, quotes and chapter citations into the records from reckoning or memory and do not check them against the text. This pass found it throughout `foundation/` and `characters/`, and I made it three more times while fixing the others (caught before the commit).
+
+**What I did:** read FOUNDATION and SARA again; re-read canon's time words for the tournament (Ch.161, 164, 168, 192, 197, 199, 200, 235); re-read Ch.1930 and canon 1931 (eu1936) for FATE; wrote `tools/cite_check.py` and looked up every quoted canon line in the chapter it cites; fetched Ch.205, 229–242 and 602–603 from wuxiabox for the citations beyond the local text; checked the uncited CANON labels.
+
+**Corrected:** P-025 (the tournament at about day 550–580, not day 365: Ch.235 "A mere eighteen months"); P-026 (wrong chapters, a made-up Ling Yun quote, paraphrases in quote marks, two timelines mixed over the porridge, Moshan's line given to a guard, and my three new slips); P-027 (Primal Chaos, the Abyss as apex, stale "provisional" grades, *to read* cells, CANON labels without chapters, OPENING_MATRIX header).
+
+**Records:** STORY_AUDIT, OC, VILLA_THREAD_PLAN, TIMELINE, TALENT, FATE, RELATIONSHIPS, ARC_01, ARC_02, CHARACTER_STATS, MARRIAGE, POWER_MAP, RESOURCES, KNOWLEDGE, BUTTERFLY_EFFECTS, TECHNIQUES, TERMS, TRIBULATIONS, OPENING_MATRIX; characters XIAO_CHE, XIAO_LINGXI, XIA_QINGYUE, XIA_YUANBA, XIAO_YUNHAI, LING_JIE, LING_YUN, LING_YUEFENG, XUANYUAN_YUFENG, MINOR_CAST; canon/study TRIALS and HEAVENLY_SWORD_VILLA; STORY. Lesson L94.
+
 ## 130th pass · W-154 · 2026-12-05 · the five late chapters read in full
 
 The author (W-154), quoting my open item about Ch.509, 803, 1928, 1930 and 1937 being read only as search excerpts: "Try".
