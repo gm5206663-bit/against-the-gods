@@ -64,7 +64,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 23 moved (draft, 2026-12-05)
 
 - **Jiang Yuan – Xia Qingyue:** her line given to the Villa Mistress in front of the elders on day 235, as his reply promised; the first line of his next letter that night: "The Villa Mistress has heard you" (B-52).
-- **Jiang Yuan – Xuanyuan Yufeng:** her jab at Frozen Cloud's women and his far-away wife answered with Qingyue's line before every elder; "Write back to your wife that the Villa Mistress has heard her." Open, colder underneath (B-40, B-52).
+- **Jiang Yuan – Xuanyuan Yufeng:** her jab at Frozen Cloud's women and his far-away wife answered with Qingyue's line before every elder; "Write back to your wife… that the Villa Mistress has heard her." Open, colder underneath (B-40, B-52).
 - **Jiang Yuan – Ling Yuefeng:** "Each one home before the next goes out. That is the art. Now it is slow"; the Master draws his own sword and shows Heavenly Star Frenzy once; reads his disciple's month to the elders; "Yufeng," quietly, when she has answered
 - **Jiang Yuan – Ling Jie:** buns at dawn; "I learned to count"; two hundred against two crossings; both see Heavenly Star Frenzy; Ling Jie counts under his breath laying his own.
 - **Jiang Yuan – Zhuang Kui:** the matter of the valleys withdrawn before the elders; the matter of the shoulder not closed (about day 295); the bottle unmentioned (B-50).
@@ -81,12 +81,12 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 ## What Chapter 22 moved (draft, 2026-12-04)
 
 - **Jiang Yuan – Xia Qingyue:** his reply to her third letter goes north with the Xia caravan on day 206: "Let her ask"; the Villa Mistress will be told "in front of the elders" (B-35, B-40, B-45).
-- **Jiang Yuan – Ling Jie:** at dawn with his sword every morning from day 196; Ling Jie moves Elegant Upheaval's crossing a step ("I moved it! You still went through, but I moved it"), then twice in one form by day 219; on day 206 he goes with Yuan for the third wolf, turns it past him with the flat of his blade ("You do that! Backwash!") and kills it: his first Spirit Profound beast, in the register under his name (B-48, B-50); on day 219: "On the day of the bet we were both at the first. I'm still at the first." / "Then hurry up… I'd hate to have nobody to beat."
+- **Jiang Yuan – Ling Jie:** at dawn with his sword every morning from day 196; Ling Jie moves Elegant Upheaval's crossing a step ("I moved it! You still went through, but I moved it"), then twice in one form by day 219; on day 206 he goes with Yuan for the third wolf, turns it past him with the flat of his blade ("You do that! Backwash!") and kills it: his first Spirit Profound beast, in the register under his name (B-48, B-50); on day 219: "On the day of the bet we were both at the first. I'm still at the first." / "Then hurry up… I'd hate to run out of people to beat."
 - **Jiang Yuan – Zhuang Kui:** in Gu Yunting's hall Zhuang Kui asks for the southern valleys to be closed to him over his brother's grandson's torn shoulder; Yuan stakes the valleys on the core before dark and brings it; "The Master's disciple keeps his word. Good. Very good." Grudge kept, with a cause the Villa saw; the five pellets go to the hurt disciple "from the one who burned the wolf", and the boy keeps the bottle (B-50).
 - **Jiang Yuan – Gu Yunting:** the Elder takes the fault for the leave in front of Zhuang Kui ("If the inner court wants a ruling, it may rule on me"); the core put on his table before dark.
 - **Jiang Yuan – Ling Yuefeng:** the Master gives him the wolf ("A wolf that my disciple left on the mountain is his to finish") and makes the boy's shoulder the Villa's debt; on day 219, Spirit 4 on open ground and one correction: "A hundred with each one home before the next goes out is the art"; "Ling Yun would know it".
 - **Yun Che – Sikong Han:** the name Yun told; the old debt told in full (his only son, twelve, saved at the city's entrance seven years ago); Class One without a test, the silver badge and the key; the banquet and an extra seat for Yuanba. Learns from Che that the Villa Master's disciple is Xiao Lie's other grandson (B-49, S-13).
-- **Yun Che – Xia Yuanba:** believed at last in front of an elder ("I told them! I told all of them!"); "you've been pretending"; Che asks him never to tell anyone that his veins were crippled; guide on the walk (the ten lost matches, the seven powers).
+- **Yun Che – Xia Yuanba:** believed at last in front of an elder ("I told them! I told all of them!"); "You were pretending the whole time, right?"; Che asks him never to tell anyone that his veins were crippled; guide on the walk (the ten lost matches, the seven powers).
 - **Yun Che – Jasmine:** "How long are you planning to stay here?"; "to learn some Profound Skills".
 - **Yun Che – Lan Xueruo:** first meeting on the path; "the famous brother-in-law?"; he guesses she is not from New Moon City; her joke about a girl at home; "There is one at home… if I found a few more" (Chapter 22, canon Ch.62). She is amused (Chapter 23, canon Ch.63).
 - **Yun Che – Murong Ye:** an arrogant nod; a glare at Che for the talk with Lan Xueruo; resentment begun (canon Ch.62–63).
@@ -101,7 +101,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Xia Qingyue:** her third letter: Spirit 3, a level ahead when she wrote; the Palace Master's question (B-35); "Tell the Villa Mistress that the witch is at the third level" (B-40). She answers the Villa Mistress through him.
 - **Jiang Yuan – Xiao Lie, Lingxi:** their letter: still no word from Che (B-47).
 - **Yun Che – Jasmine:** "Buy it, buy it, buy it!"; "My daughter" and her fury ("You actually said this princess is your *daughter*!"); forgiven for the dress ("this princess will spare you this once"); "It seems that we are… truly alike."
-- **Yun Che – Pu He:** the core taken back calmly; Sikong Han named "modest and upright"; the dress given "to make a friend" ("Then I will remember this favour"). A debt of goodwill on the Guild's side.
+- **Yun Che – Pu He:** the core taken back calmly; Sikong Han named "modest and upright"; the dress given "so that we may make a friend" ("Then I will remember this favour"). A debt of goodwill on the Guild's side.
 - **Yun Che – Xia Yuanba:** "B… B-b-b… Brother Che?!"; the bear hug stopped; the search told; "Then take me to him"; the friend presented at the gate as "my friend from home, Brother Che"; Che's one close friend found again.
 - **Yun Che – Jiang Yuan (B-47):** "What realm is he at now?" / "He didn't say!"; "So he is already that far"; only "alive" goes to his brother ("The rest, he can hear from me"). The race is now told to himself.
 - **Yun Che – Sikong Han:** Xiao Lie's name; "Where is he? Has he come to New Moon City?"; "It has already been seven years" (Chapter 21; canon Ch.60 "It's already been seven years"). The old debt (Ch.61) waits for Chapter 22.
@@ -112,7 +112,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Ling Jie:** the deferred match taken at dawn on day 149; Ling Jie boasts that today he will win and bets breakfast for a month against being taught the thunder; two exchanges, Ling Yun judging; "A man keeps his word!"; "until I win" / "Then bring two bowls tomorrow. Beating you makes me hungry"; breakfast every morning after; "you look like a ghost" / "And you lost to a ghost. Again." He goes to the training ground, not to his mother (O086).
 - **Jiang Yuan – Ling Yun:** judges the match under the Villa's rule; "Thank you for not holding back. If you had let him win, he would have known" / "That's why I didn't."
 - **Jiang Yuan – Ling Yuefeng:** the second stage shown before dawn ("I said the spring" / "The spring came early, Master"); the next task; "Then for once my son is right."
-- **Jiang Yuan – the inner disciples:** "a Frozen Cloud outsider"; Shao Kuan (Spirit 4) and Fang Lie (Spirit 3) of Zhuang Kui's line at the pellet store: "Frozen Cloud's son-in-law"; "My wife's name is Xia Qingyue. Use it"; the store's steward sends it to the square; three exchanges against both offered, refused before the door ("They didn't dare"); the whispering continues (B-42).
+- **Jiang Yuan – the inner disciples:** "a Frozen Cloud outsider"; Shao Kuan (Spirit 4) and Fang Lie (Spirit 3) of Zhuang Kui's line at the pellet store: "Frozen Cloud's son-in-law"; "Only this time, my wife has a name. It's Xia Qingyue. Use it!"; the store's steward sends it to the square; three exchanges against both offered, refused before the door ("They didn't dare"); the whispering continues (B-42).
 - **Jiang Yuan – Xia Qingyue:** the Villa Mistress's "witch" and his promise go north in his letter ("So get strong, Qing Lian. I promised her"); her second letter at Spirit 2 ("Don't fall behind me"); "Exactly beside you. And next time I'll be ahead"; one line folded small.
 - **Jiang Yuan – Xiao Lie, Lingxi:** "tell him from me that I'm already in the Spirit Profound Realm and he had better hurry"; their letter: no word from Che (B-47).
 - **Jiang Yuan – Qiu Shouyi:** "Bring it to me at the end of every month, the same as before." (Chapter 18)
@@ -124,12 +124,12 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Jiang Yuan – Ling Yuefeng:** the bottles kept and used ("Master gave it to me, so it's mine"); "He asked me for pointers… So I pointed"; "She will not forget that" / "Neither will I, Master. She was the one who said it first"; the ruling to the elders, "what you are is my disciple"; the route of the second stage given early.
 - **Jiang Yuan – Xuanyuan Yufeng:** she says "Frozen Cloud witch" to his face; he answers with Xia Qingyue's name and a promise to bring her up the mountain; her trace of pressure; her broken-off sentence; open enmity (B-40).
-- **Jiang Yuan – Zhuang Kui and his grandson Zhuang Yifan:** "ask for pointers", the elder judging; six Sheath Swords; the draw refused; the sword thrown back ("Too light"); an enemy for life (B-42).
+- **Jiang Yuan – Zhuang Kui and his grandson Zhuang Yifan:** the grandson asks for pointers ("thank you for the pointers", Yuan to the elder), the elder judging; six Sheath Swords; the draw refused; the sword thrown back ("Too light"); an enemy for life (B-42).
 - **Jiang Yuan – Gu Yunting:** "what a defeat looks like in your eyes."
 - **Jiang Yuan – Qiu Shouyi:** the grade named; "If the Elder's work were worse, I'd have nothing in my hand right now except a handle"; the old man's laugh against his will; the sword still every month.
 - **Jiang Yuan – Ling Jie:** brings food for two; puts his match off a night to find a way past the thunder ("Tomorrow you won't be so lucky!").
 - **Jiang Yuan – the inner disciples:** envy on the path, answered with an invitation; awe and colder looks after the match.
-- **Yun Che – Jasmine:** "lightning ought to strike you"; "even this princess would want to kill you"; the faint concern; her only Profound Movement Skill; "a waste of your comprehension"; the brag and her answer.
+- **Yun Che – Jasmine:** "the heavens ought to send lightning down to strike you"; "even this princess would want to kill you"; the faint concern; her only Profound Movement Skill; "a waste of your comprehension"; the brag and her answer.
 
 ## What Chapter 17 moved (draft, 2026-12-04)
 
@@ -168,7 +168,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Jiang Yuan – Ling Wugou:** an inner vest of profound silk, "I heard about your shoulder".
 - **Jiang Yuan – Ling Jie:** "The day after tomorrow" / "Tomorrow, if you like"; dawn on day 18.
 - **Jiang Yuan – the Villa's elders:** two look at each other at Yancheng's name; an old elder remembers Yancheng breaking his old sword three times in a year.
-- **Yun Che – Jasmine:** she wakes after seven days and finds him under the waterfall; "Don't… help… me…"; she does not help; "Demon Skull Vine!"; "has he been through hell?"; "a princess, but not an imperial one"; the five secret grounds told; the clothes refused.
+- **Yun Che – Jasmine:** she wakes after seven days and finds him under the waterfall; "Don't… help… me…"; she does not help; "Demon Skull Vine!"; "Has he really been through hell before?"; "Of course I'm a princess. But not an imperial princess."; the five secret grounds told; the clothes refused.
 
 ## What Chapter 13 moved (draft, 2026-12-03)
 
@@ -201,7 +201,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 - **Ling Wugou – Xiao Lie:** the first bow; the token left with the family on the Villa Master's word (O071).
 - **Xiao Yunhai – the Fifth Elder's house:** he had to close Lingxi's case because Chu Yueli said she would judge his sentence and Xiao Lie said a Villa elder would ask about it; he now hates Che most of all.
 - **Kuangyun – Yun Che:** the chase refused by Moshan; the grudge and "in a year" stay.
-- **Jiang Yuan – Xia Qingyue:** the hilltop; "Every month"; "Then I will wait outside the gate, Senior, until she comes out"; her warm hand for a few breaths. The long-distance marriage begins.
+- **Jiang Yuan – Xia Qingyue:** the hilltop; "Every month"; "Then I'll stand outside the gate and call her name until she comes out, Senior"; her warm hand for a few breaths. The long-distance marriage begins.
 
 ## What Chapter 10 moved (draft, 2026-12-03)
 
@@ -216,7 +216,7 @@ No bond is forbidden in advance and none is forced (archive rule 6). Affection, 
 
 - **Yuan and Qingyue:** she stepped into Xiao Ba's road for his little aunt, and paid for his promise to Che with the rest of her month (O066). He saw the price and let it be hers to give; at dusk: "You paid for my promise, Qing Lian." To her master she says he is not a husband in name.
 - **Yuan and Chu Yueli:** she saw his Sword Intent a hand's width from a Xiao Sect throat and came down faster for it; she weighed him in daylight, and owed him "one look" for her disciple's entrances. She watched him on the road north-west beside Ling Wugou (written: Chapter 11).
-- **Qingyue and Chu Yueli:** the first kneeling in four years outside the palace; "still the same answer". Her master knows of the thirty-six, asked "Tonight?" and got "Yes", and will look at all fifty-four tomorrow.
+- **Qingyue and Chu Yueli:** the first kneeling in four years outside the palace; "still the same answer". Her master knows of the thirty-six, asked "Will he open them tonight?" and got "Yes, Master", and will look at all fifty-four tomorrow.
 - **Yuan and Xiao Lie, Lingxi:** he walked them home instead of into a gorge (D16); Xiao Lie gave him the Villa's jade and warned that Yunhai will wait until both grandsons are gone. Lingxi knows she is free because of Che's questions, and does not know what to call him now.
 - **Chu Yueli and Yuan (W-96):** she felt the thirty-six on the steps and looked at him; he smiled back. She knows whose hands did it.
 - **Xia Hongyi and the Fifth Elder's house:** he stepped out of the crowd as witness against the Sect's box (B-33).

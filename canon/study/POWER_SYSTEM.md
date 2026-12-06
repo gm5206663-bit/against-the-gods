@@ -14,7 +14,7 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manuha donghua about t
 | Xiao Kuangyun, angry | "his body radiating a baleful aura… Xiao Kuangyun's anger and killing intent had extended to almost the entire Xiao Clan" | "everyone's spines to shiver and their hearts to convulse. They didn't even dare to breathe loudly… hung their heads low" | Ch.26 |
 | Chu Yueli, arriving | floats in the air (Sky Profound); sweeps her gaze down | "no one dared to meet her gaze"; Kuangyun "rapidly curbed his arrogance"; Yulong "broke up into a cold sweat" | Ch.31–32 |
 | Xia Qingyue and Xiao Ba | one strike | blown back, "trembling, and did not get up… a thin layer of ice surrounding his entire body" | Ch.31 |
-| Manhua ch.17 | Kuangyun shouts; the panels are drawn in speed lines and glow | Xiao Yunhai on his knees, begging pardon for his crime (panel text paraphrased; not re-read in W-156), the crowd flinching, faces in shock | manhua ch.17 |
+| Manhua ch.17 | Kuangyun shouts; the panels are drawn in speed lines and glow | Xiao Yunhai on his knees in speed lines ("I… I should die for my sins! This morning, when I checked on the Mystic Connecting Powder, it… it disappeared!"), the elders' "WHAT?!" (manhua ch.17 p.6, re-read W-157) | manhua ch.17 |
 
 **Rule:** a realm gap is felt in the body. The weaker side goes pale, sweats, can't breathe, lowers its head, kneels or collapses. Nobody two realms down stands straight and argues.
 

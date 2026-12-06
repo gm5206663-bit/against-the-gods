@@ -48,7 +48,7 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 - At the first snow (Chapter 16) he reaches the tenth level of the True Profound Realm, and the fifty-four sheaths ring faintly. He knows the sign from the three before.
 - He settles the tenth level over a few days. This is the Talent's "days" at Tier 1, not a delay. He does not put the tribulation off.
 - He tells the Master first. His line has the rule of no lie to one's master, and a tribulation over his courtyard would strike the terraces. The Master chooses the trial grounds on a bare summit, away from every building. Who watches from the edge: the Master, Gu Yunting and Ling Wugou; Ling Yun and Ling Jie; the elders who knew Yancheng. The whole Villa sees the cloud from its six summits.
-- The Master offers to stand with him. Yuan refuses: "It's mine, Master. I want all of it."
+- The Master offers to stand with him. Yuan refuses: "I'm greedy, Master. It's mine, and I want all of it."
 
 ### 4.2 The tribulation
 

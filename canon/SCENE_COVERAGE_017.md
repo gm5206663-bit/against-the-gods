@@ -38,7 +38,7 @@
 | 455a. She cannot understand his gentleness ("no one could still like me… after Mother and Brother died"); his face becomes her brother's smiling face; she had sworn never to cry again; her heart opens a little | retained | Ch.54 | read | S5 (Jasmine focal). **Missed in the W-119 draft and restored for W-120** (the Chinese original and the English both carry it) |
 | 455. Her tears; "So you can cry too"; "You can't bully your master like that"; "she can punish me as much as she likes" | retained | Ch.54 | read | S5. The donghua cuts the tears and the scolding; the novel governs |
 | 456. He knew her heart because he had had the same eyes | retained | Ch.54 | read | S6 |
-| 457. Three months without Profound Energy; "swallow it"; a Seed of the Evil God, a guess; "don't touch my face without my permission"; red light into the Pearl | retained | Ch.54 | read | S5 |
+| 457. Three months without Profound Energy; "swallow it"; a Seed of the Evil God, a guess; "not allowed to just casually touch my face without my permission"; red light into the Pearl | retained | Ch.54 | read | S5 |
 | 458. A girl's mood turns quickly; he is too weak for any beast | retained | Ch.54 | read | S6 |
 | 459. His seven million seven hundred thousand by poison, a city; "I am the real demon" | retained | Ch.54 | read | S6 (his thought) |
 | 460. He swallows the bead; the veins surge; crimson flame over his whole body; no heat; his clothes unharmed | retained | Ch.54 | read | S6 end (cliff rotation: Ch.55 opens Chapter 18) |

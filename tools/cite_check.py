@@ -41,6 +41,16 @@ for f in glob.glob(ROOT + '/chapters/Chapter_*.md'):
     n = int(re.search(r'Chapter_(\d+)', f).group(1))
     ours[n] = ours.get(n, '') + ' ' + dedup(norm(open(f, encoding='utf-8').read()))
 allcanon = ' '.join(canon.values()); allours = ' '.join(ours.values())
+# W-157: chapter header and footer lines (CANON BASE, STAGING, '- S1 · focal', tests, ledgers) are our notes, not text.
+# A quote found only there is FOOTER-ONLY: W-157 found canon paraphrases in quote marks in footers, copied into records.
+FOOTLINE = re.compile(r'^(- |[A-Z][A-Z /]+:)')
+oursbody = {}
+for f in glob.glob(ROOT + '/chapters/Chapter_*.md'):
+    n = int(re.search(r'Chapter_(\d+)', f).group(1))
+    oursbody[n] = oursbody.get(n, '') + ' ' + ' '.join(dedup(norm(l)) for l in open(f, encoding='utf-8').read().split('\n') if l.strip() and not FOOTLINE.match(l))
+allbody = ' '.join(oursbody.values())
+# W-157: the logs repeat quotes while recording fixes; a quote found only in them locates nothing (LOG-ONLY).
+LOGS = {'HISTORY.md', 'PROBLEMS.md', 'LESSONS.md', 'foundation/SARA.md', 'Sara/SARA.md'}
 
 aw = norm(open(ROOT + '/Sara/AUTHOR_WORDS.md', encoding='utf-8').read()) if os.path.exists(ROOT + '/Sara/AUTHOR_WORDS.md') else ''
 tooltext = ' '.join(norm(open(f, encoding='utf-8').read()) for f in glob.glob(ROOT + '/tools/*.py'))
@@ -105,7 +115,7 @@ files = [f for f in glob.glob(ROOT + '/foundation/*.md') + glob.glob(ROOT + '/ch
          + glob.glob(ROOT + '/canon/study/*.md') + [ROOT + '/STORY.md'] if not f.endswith('/SARA.md')]
 uncited = 0
 located = {}
-res = {k: [] for k in ('OK', 'KNOWN', 'OURS-AS-CH', 'ELSEWHERE', 'NO-TEXT', 'MISSING', 'NOWHERE')}
+res = {k: [] for k in ('OK', 'KNOWN', 'OURS-AS-CH', 'ELSEWHERE', 'NO-TEXT', 'MISSING', 'NOWHERE', 'FOOTER-ONLY', 'LOG-ONLY')}
 for f in sorted(files):
     rel = os.path.relpath(f, ROOT)
     for ln, line in enumerate(open(f, encoding='utf-8'), 1):
@@ -123,11 +133,18 @@ for f in sorted(files):
                     if not parts: continue
                     uncited += 1
                     def inn(t): return all(p in t for p in parts)
-                    if inn(allours): w = 'our chapters'
+                    if inn(allbody): w = 'our chapters'
+                    elif inn(allcanon): w = 'local canon'
+                    elif inn(allours):
+                        if any(p == rel and kq in norm(q) for p, kq in known): res['KNOWN'].append((rel, ln, q[:110])); continue
+                        res['FOOTER-ONLY'].append((rel, ln, q[:110])); continue
                     elif inn(allcanon): w = 'local canon'
                     elif inn(aw): w = 'AUTHOR_WORDS'
                     elif inn(tooltext): w = 'tools'
-                    elif any(r != rel and inn(t) for r, t in recs.items()): w = 'another record'
+                    elif any(r != rel and r not in LOGS and inn(t) for r, t in recs.items()): w = 'another record'
+                    elif any(r != rel and inn(t) for r, t in recs.items()):
+                        if any(p == rel and kq in norm(q) for p, kq in known): res['KNOWN'].append((rel, ln, q[:110])); continue
+                        res['LOG-ONLY'].append((rel, ln, q[:110])); continue
                     elif any(p == rel and kq in norm(q) for p, kq in known): res['KNOWN'].append((rel, ln, q[:110])); continue
                     else: res['NOWHERE'].append((rel, ln, q[:110])); continue
                     located[w] = located.get(w, 0) + 1
@@ -138,7 +155,7 @@ for f in sorted(files):
                 if not parts: continue
                 item = (rel, ln, q[:110])
                 def found(texts): return all(any(p in t for t in texts) for p in parts)
-                if (cc and found([canon[c] for c in cc if c in canon])) or (oc and found([ours[c] for c in oc if c in ours])):
+                if (cc and found([canon[c] for c in cc if c in canon])) or (oc and found([oursbody[c] for c in oc if c in oursbody])):
                     res['OK'].append(item); continue
                 if any(p == rel and kq in norm(q) for p, kq in known): res['KNOWN'].append(item); continue  # only what fails the text check
                 if cc and found([ours[c] for c in cc if c in ours]) and not found([allcanon]):
@@ -150,6 +167,8 @@ for f in sorted(files):
                     res['ELSEWHERE'].append(item + (cc or oc, 'found in', where)); continue
                 if cc and not any(c in canon for c in cc):
                     res['NO-TEXT'].append(item + (cc,)); continue
+                if oc and found([ours[c] for c in oc if c in ours]):
+                    res['FOOTER-ONLY'].append(item + (oc,)); continue
                 if found([allours]):
                     res['OURS-AS-CH'].append(item + (cc or oc, 'ours, other chapter')); continue
                 res['MISSING'].append(item + (cc or oc,))
@@ -159,4 +178,4 @@ for k, v in res.items():
         for x in v: print('   ', x)
 print(f'(no chapter cited: {uncited} quotes of three or more words; located, not attributed: '
       + ', '.join(f'{v} in {k}' for k, v in sorted(located.items())) + '; the rest are in NOWHERE or KNOWN above)')
-sys.exit(1 if any(res[k] for k in ('OURS-AS-CH', 'ELSEWHERE', 'NO-TEXT', 'MISSING', 'NOWHERE')) else 0)
+sys.exit(1 if any(res[k] for k in ('OURS-AS-CH', 'ELSEWHERE', 'NO-TEXT', 'MISSING', 'NOWHERE', 'FOOTER-ONLY', 'LOG-ONLY')) else 0)

@@ -49,7 +49,7 @@ Not in the novel. Built to canon's scale for a sect elder of a great sect: middl
 - **Chapter 14 (day 16):** refuses his gift at the ceremony.
 - **Chapter 16:** on the Terrace with three of his line's disciples when the swords settle; looks at the mended blade; says nothing more, and his disciples tell it their own way.
 - **Chapter 17:** comes uninvited to see the boy fail; "nonsense"; his hooked-guard sword flies to the summit and he is mocked for it.
-- **Chapter 19 (day 148):** brings his grandson to "ask for pointers"; judges; calls a draw; Gu Yunting refuses it; that afternoon the elders' meeting and the Master's ruling.
+- **Chapter 19 (day 148):** brings his grandson to ask for pointers (the chapter's "Asking for Pointers"); judges; calls a draw; Gu Yunting refuses it; that afternoon the elders' meeting and the Master's ruling.
 - **Chapter 20:** his line's disciples speak for him at the pellet store.
 - **Chapter 21:** his line's Shao Kuan and Fang Lie silent at the pellet store while the steward reads the register (B-42).
 - **Chapter 22 (days 206, 214):** in Gu Yunting's hall he demands the southern valleys closed to Yuan over his brother's grandson; Gu Yunting takes the fault; the Master gives Yuan the wolf; the core comes before dark, Ling Jie's kill: "The Master's disciple keeps his word"; on day 214 he slows at the practice ground and walks on.

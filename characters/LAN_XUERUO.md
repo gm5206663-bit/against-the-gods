@@ -47,7 +47,7 @@
 
 ## 7 · On the page, chapter by chapter
 
-- **Chapter 22:** on the path toward them with Murong Ye, who talks at her side while she smiles and says nothing; greets Yuanba; "no wonder Elder Sikong snatched you into Class One"; "the famous brother-in-law?"; Che's guess that she is not from here; her joke; Che's "There is one at home".
+- **Chapter 22:** on the path toward them with Murong Ye, who talks at her side while she smiles and says nothing; greets Yuanba; "No wonder Elder Sikong snatched you straight into Class One"; "the famous brother-in-law?"; Che's guess that she is not from here; her joke; Che's "There is one at home".
 - **Chapter 23 (Ch.63–64):** "What an interesting little junior brother"; to the Medicine Department for pills against a hard fight at tonight's banquet; the wink; walks on without turning for Murong Ye; Yuanba tells what he knows (Sikong Han's distant relative, half a year, never speaks of home, eighteen, Nascent 8); in the centre of the first row at the banquet; her face grows serious when Xiao Luocheng is named.
 
 ## 8 · Forward

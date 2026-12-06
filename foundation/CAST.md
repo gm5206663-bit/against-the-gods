@@ -54,7 +54,7 @@ Each person's full record is in `characters/`; this is the short roster. Rows ar
 | Xiao Kuangyun, Xiao Moshan | gone home through New Moon City half a year ago, two guards lost; the branch that feasted them sits highest at the banquet (Chapter 23) | `characters/XIAO_KUANGYUN.md`, `characters/XIAO_MOSHAN.md` |
 | Chu Yueli | Frozen Cloud; silent since the Palace Master's question | `characters/CHU_YUELI.md` |
 | Ling Yuefeng | Yuan's master; gave him the third wolf; the correction at the hundredth stroke ("each one home before the next goes out"); Heavenly Star Frenzy shown once (day 228); read his disciple's month to the elders (day 235) | `characters/LING_YUEFENG.md` |
-| Xuanyuan Yufeng | the Villa Mistress; "witch" answered from the north, in front of the elders (day 235): "Write back to your wife that the Villa Mistress has heard her" | `characters/XUANYUAN_YUFENG.md` |
+| Xuanyuan Yufeng | the Villa Mistress; "witch" answered from the north, in front of the elders (day 235): "Write back to your wife… that the Villa Mistress has heard her" | `characters/XUANYUAN_YUFENG.md` |
 | Ling Yun | Earth 1; off the page in Chapters 21–23; named by his father ("Ling Yun would know it") | `characters/LING_YUN.md` |
 | Ling Jie | Spirit 1; at dawn with his sword; his first Spirit Profound beast (the third wolf, day 206), read to the elders (day 235); down to two crossings; saw Heavenly Star Frenzy | `characters/LING_JIE.md` |
 | Gu Yunting | took the fault for the leave before Zhuang Kui (day 206); at the elders' meeting and on the steps after (day 235) | `characters/GU_YUNTING.md` |

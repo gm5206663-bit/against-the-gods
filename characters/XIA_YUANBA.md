@@ -10,7 +10,7 @@
 - Nine natural Profound Entrances; Profound Veins about twice normal thickness; bound for New Moon City and New Moon Profound Palace. CANON (Ch.38; C015)
 - Xiao Che's loyal friend. Jasmine reads the Tyrannical Emperor's Divine Veins in him (Ch.60). CANON
 - One-tenth of his primordial energy stayed with him; the Will took the other nine-tenths for the Artifact. CANON (Ch.1930)
-- At the wedding he hugs the groom hard; he says the groom is a dragon hidden in deep water (panel text paraphrased; manhua ch.3–4, not re-read in W-156)
+- Manhua only (ch.3 pp.13–14, re-read W-157): when the groom comes to Xia Manor for the bride, Yuanba bear-hugs him (Che: "Yuan Ba, please be gentler… or else your sister will be a widow…"; Yuanba: "Sorry about that, brother, I got a little too excited") and rounds on the mockers ("You… don't talk bad about my brother in law!"). The line about a dragon in deep water that this row once carried is in neither manhua ch.3 nor ch.4.
 
 ## 2 · In this AU
 

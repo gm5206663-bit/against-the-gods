@@ -59,7 +59,7 @@
 - **Chapter 20:** her word goes north in his letter.
 - **Chapter 21:** Qingyue's answer comes back on the back of her letter; not yet given.
 - **Chapter 22:** not on the page; Yuan writes to Qingyue that he has not told her yet, and will "in front of the elders, so that I can see her face" (B-40).
-- **Chapter 23 (day 235):** at the elders' meeting beside her husband; softens at her son's first kill; "The fourth level, at sixteen… What a pity your wife is so far away…"; hears the witch's line from Yuan in front of every elder; her hand closes on her sleeve; "Write back to your wife that the Villa Mistress has heard her" (B-40, B-52).
+- **Chapter 23 (day 235):** at the elders' meeting beside her husband; softens at her son's first kill; "The fourth level, at sixteen… What a pity your wife is so far away…"; hears the witch's line from Yuan in front of every elder; her hand closes on her sleeve; "Write back to your wife… that the Villa Mistress has heard her" (B-40, B-52).
 
 ## 8 · Forward
 

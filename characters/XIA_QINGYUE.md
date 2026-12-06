@@ -80,7 +80,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 | | End of Chapter 23 (day 235; she is not on the page) |
 |---|---|
 | Knows | as at the end of Chapter 22; whether Yuan's reply of day 206 has reached her is not on the page |
-| Does not know | his fourth level (day 219); that her line was given to the Villa Mistress in front of the elders on day 235 and answered ("Write back to your wife that the Villa Mistress has heard her", B-52), which is the first line of his next letter, not yet sent; Heavenly Star Frenzy; where Che is |
+| Does not know | his fourth level (day 219); that her line was given to the Villa Mistress in front of the elders on day 235 and answered ("Write back to your wife… that the Villa Mistress has heard her", B-52), which is the first line of his next letter, not yet sent; Heavenly Star Frenzy; where Che is |
 
 ## 7 · Bonds
 
@@ -115,7 +115,7 @@ Few words, exact ones. Statements, rarely questions. Cold to the city, dry with 
 - **Chapter 20 (second letter):** the second level; the core under her pillow; her master says she reads his letter too often.
 - **Chapter 21 (third letter, about day 183):** the Palace Master's question; the third level; on the back: "Tell the Villa Mistress that the witch is at the third level."
 - **Chapter 22 (not on the page):** Yuan writes back on the caravan night (about day 205) and the letter goes north on day 206: "Let her ask. The next time she asks, you will be able to tell her more"; the Villa Mistress will be told the witch's line "in front of the elders, so that I can see her face". On day 219 he reckons thirty-six days since she wrote the third level, and reaches the fourth.
-- **Chapter 23 (not on the page):** her line given to the Villa Mistress in front of the elders on day 235 (B-52); the answer: "Write back to your wife that the Villa Mistress has heard her"; Yuan begins his next letter that night; in Che's measure, the Elementary 10 at sixteen the city saw.
+- **Chapter 23 (not on the page):** her line given to the Villa Mistress in front of the elders on day 235 (B-52); the answer: "Write back to your wife… that the Villa Mistress has heard her"; Yuan begins his next letter that night; in Che's measure, the Elementary 10 at sixteen the city saw.
 
 ## 9 · Forward
 

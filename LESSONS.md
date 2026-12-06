@@ -308,6 +308,7 @@
 
 | L94 | **A number or a quote goes into a record only after I have found it in the text, in the chapter I cite.** W-155 found the tournament dated a year early from my own reckoning, a canon line cited to a chapter it is not in, a made-up quote for Ling Yun, paraphrases in quote marks, and three more of the same written while I was fixing the others. `tools/cite_check.py` looks every quoted line up in its chapter; a reckoning or a memory is labelled INFERENCE, never CANON. |
 | L95 | **"Deliberate" is a finding, not an excuse: a quote I cannot match is read before it is explained, and a check that cannot see something must say so.** W-155 called 18 unmatched quotes deliberate without reading them; read, most were wrong. The same checker skipped every quote with no chapter beside it and printed nothing about it. Now every unmatched quote is read in the text, every on-purpose one is listed with its reason, and the checker counts and searches what it cannot attribute. |
+| L96 | **A footer is not a source, and a skim is not a read.** W-157 found canon paraphrases in quote marks in chapter footers, copied into the records and passed by the checker because footer words counted as text, and about twenty wrong quotes left behind by a speaker check I had reported as done. A quote is checked against canon, the prose or the panel itself, never against a footer or a note, and a check I report has been read line by line. |
 ---
 
 *Counts in this file are not maintained by hand (L-10); `python3 tools/run_all.py` prints them.*

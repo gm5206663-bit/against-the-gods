@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-thirty-third pass: the open items
+
+- **The author (W-157):** "Then do", on the open items of my W-156 report.
+- **Done:** the 264 uncited quotes found in our chapters read for speaker and wording; canon paraphrases in quote marks in footers and records brought to canon's words; stale quotes of our lines brought to the page; manhua ch.3, 4 and 17 re-read; Chapter 20's "next month" made "It holds"; "Senior Brother Jiang" held for the author; cite_check no longer takes footers or the logs as text (nine more wrong quotes found and fixed); a scan for the footers and SCENE_COVERAGE (433 quotes listed, not yet read) (`HISTORY.md` 133rd pass; P-029).
+- **My mistake:** the W-156 speaker check was a skim; I trusted footer lines as text, and in W-156 I marked a manhua line "paraphrased" without looking. It is not in the manhua. L96.
+
 ### 2026-12-05 — hundred-and-thirty-second pass: every unmatched quote read
 
 - **The author (W-156):** "Do", on my open item about the quotes the checker could not match.
