@@ -296,6 +296,8 @@ MUTATIONS = [
     ("flat original scene dated by day number (W-150)", "lint_prose",
      chain(jset("tools/config.json", lambda d: d["style"].update(life_fail_from_chapter=1)),
            sub(CH, "Night came down wet and grey.", "## The Roof\n\nOn day 12 night came down wet and grey.")), "LIFE", True),
+    ("draft footer with no VISUAL TEST line (W-151)", "lint_prose",
+     jset("tools/config.json", lambda d: d["style"].update(visual_fail_from_chapter=1)), "VISUAL", True),
     ("canon text gone: the copy check must not pass blind (W-93)", "lint_prose", lambda d: (d / "canon/text/source_001.txt").unlink(), "no canon text", True),
     ("canon text in the study folder is read (W-93)", "lint_prose",
      chain(lambda d: (d / "canon/text/source_001.txt").unlink(), write("Sara/study/novel/en/atg_ch01.txt", CANON_LINE + "\n"),

@@ -16,6 +16,8 @@
 |---|---|---|
 | Nothing so far. The donghua hold on his name (W-130) is released: the novel names him in Ch.64 | — | CANON |
 
+- **Look on the page (W-151):** A tall black crown with a gold crescent at its front; dark grey robe with gold dragon medallions; a broad gold collar with a round red-orange gem on the chest; long hair and a long narrow beard he strokes; nothing can be felt from him (manhua ch.54–55; Chapter 23, W-151).
+
 ## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** the Palace's standing among the seven powers (INFERENCE from his welcome of each).

@@ -280,3 +280,16 @@ The author, W-150: "your original you create is too bad seriously… your dialog
 7. **The side-by-side reading (§11.7) is done, and written in the footer's PERSONALITY TEST:** which canon scene the original was read beside.
 
 **Gate:** LIFE in `tools/lint_prose.py` measures each original scene (footer focal = the OC) on its own: '!' and '…' under the floors, or a "day N" in the narration, FAIL a draft from `style.life_fail_from_chapter` (23) and WARN earlier chapters until they are rewritten (PROBLEMS P-023). The numbers are a tripwire, not the test; the test is rule 7.
+
+## 13 · Description: the reader sees what canon's reader sees (USER, W-151)
+
+The author (W-151): "Very bad, no style, no good description… You don't even useing Manuha donghua and others All things possible". W-150 gave the people their voices back and left the page bare: rooms with no walls, people with no faces, sword arts with no light. Canon is not bare. Ch.200–202 give the range's size, the main peak and the six summits, the sword energy over the mountains, a Villa Master's jade complexion and white-jade hands, a Villa Mistress's age, brows and flowered dress, and the gate disciple's heartbeat when the Frozen Cloud women pass.
+
+1. **First sight.** The first time a place or a person is on the page in a chapter, say what it looks like: size, material, colour, light, the clothes and hair, how the person stands and walks. Then let it act.
+2. **Look first, then write.** Before drafting a span, view the manhua pages for it, and the donghua when it can be fetched, *for the look of things* as well as for the beats: buildings, rooms, clothes, faces, how each art's light and aura are drawn. Where no adaptation covers an original scene, use the nearest pages that show the same place or people (the Villa's gate and courts, its disciples' dress, its formation's light) and the novel's own descriptions.
+3. **The novel governs.** Where the manhua and the novel disagree (a name, a colour the novel states), the novel wins and the difference is written in the VIEWED note.
+4. **Auras and arts are seen and felt.** Profound energy shows as light of a colour, pressure on the skin, heat or cold, candle flames bending, grass flattened, people leaning back. A great art gets its spectacle and its crowd: who stops, who stands up, who drops a basket.
+5. **Literal words.** Plain description, no invented similes; canon's own stock idioms (a complexion like jade, eyes as round as copper bells) are allowed.
+6. **The footer says so.** A `VISUAL TEST: PASS — …` line names the pages seen and the scenes where their details are used, and says honestly when an adaptation could not be fetched.
+
+**Gate:** VISUAL in `tools/lint_prose.py` FAILs a draft from `style.visual_fail_from_chapter` (23) whose footer has no VISUAL TEST line or names no manhua or donghua source; selftest carries the mutation. The gate only proves the line is there; the description itself is judged by reading (L90).

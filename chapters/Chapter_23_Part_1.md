@@ -26,41 +26,53 @@ Butterflies first (W-96): B-51 (Che asks Yuanba to stop calling him his brother-
 
 Yuanba's mouth fell open so wide that his whole face changed shape, and his eyes very nearly came out of his head.
 
-Murong Ye's eyes narrowed. The look he gave Yun Che turned cold all at once, and a faint sneer came out through his nose.
+Murong Ye's eyes narrowed. The folding fan in his hand, which had been swaying slowly in front of his chest the whole way along the path, stopped. The look he gave Yun Che turned cold all at once, and a faint sneer came out through his nose.
 
-Lan Xueruo only smiled, and sweetly. "What an interesting little junior brother. It seems the days ahead won't be so dull after all." She tilted her head. "Then your senior sister will stop chatting with you for now. There's a banquet tonight, and there may be a hard fight at it. We have to go to the Medicine Department first and get some pills that might be of use. We'll see each other again, all right?"
+Lan Xueruo only smiled, and sweetly. The afternoon sun came slanting through the trees along the path and lay on her long hair, which was so dark that it showed a tint of violet where the light touched it, and fell straight past her waist. A small pink crystal hung at her throat on a chain finer than a thread, and it swung a little as she tilted her head.
+
+"What an interesting little junior brother. It seems the days ahead won't be so dull after all. Then your senior sister will stop chatting with you for now. There's a banquet tonight, and there may be a hard fight at it. We have to go to the Medicine Department first and get some pills that might be of use. We'll see each other again, all right?"
 
 "Goodbye, Senior Sister."
 
-She gave him a playful wink with her left eye and walked away with a light smile, and a faint fragrance went with her. His words had been a little frivolous, yet they seemed only to have fixed him more firmly in her memory.
+She gave him a playful wink with her left eye and walked away with a light smile. The hem of her white robe moved over the grey stone slabs of the path without a sound, and a faint fragrance stayed behind in the air where she had stood. His words had been a little frivolous, yet they seemed only to have fixed him more firmly in her memory.
 
 Yun Che turned his head and watched her slender figure go, without hiding his admiration in the least. A face that could turn the world upside down, a noble and graceful air, and not a trace of arrogance with it, only warmth… She really was a girl few men could resist. *But a girl like that is not someone of ordinary standing either.*
 
 A hand came down on his shoulder, and not in a friendly way.
 
-He turned around. Murong Ye was looking at him coldly. Yun Che smiled faintly. "Senior Brother Murong, is there something you need from me? Come to think of it, weren't you walking with Senior Sister Xueruo?"
+He turned around. Murong Ye was looking at him coldly. Seen this close, he was a full head taller than Yun Che. His robe was white, its collar stitched with pale grey patterns, and a spray of silver cloud embroidery ran down one sleeve. His black hair hung loose down his back nearly to his waist, combed without a single strand out of place The closed fan rested against Yun Che's collarbone.
 
-Lan Xueruo was already a long way down the path, walking on alone, and she seemed quite unaware that he had stayed behind. *So it is not what I thought at first,* Yun Che decided. *Most of it is on his side.*
+Yun Che smiled faintly. "Senior Brother Murong, is there something you need from me? Come to think of it, weren't you walking with Senior Sister Xueruo?"
 
-Murong Ye's eyes narrowed further. The contempt in them was open now, and he looked at Yun Che the way one looks at someone far beneath one. "Your name is Yun Che, isn't it? Little Junior Brother Yun, I don't know what method you used to slip into our Class One. But as your senior, there are a few things I must remind you of. Now that you are in Class One, learn properly what you should do and what you should not, so that you won't blame me for not warning you when you suffer for it." His voice dropped. "And remember this clearly. Stay away from Lan Xueruo from now on. The further, the better. If I see you talk to her like that again, don't forget that I have more than enough ways to have you thrown out of the New Moon Profound Palace. Hmph."
+Lan Xueruo was already a long way down the path, walking on alone between the low hedges, and she seemed quite unaware that he had stayed behind. She had not turned her head once. *So it is not what I thought at first,* Yun Che decided. *Most of it is on his side.*
 
-When he had finished, his eyes swept over Yun Che and Yuanba once more, and he walked off quickly after Lan Xueruo. He knew who Xia Yuanba was: a merchant's son from a small, remote city, who for half a year had been telling anyone who would listen that his brother-in-law was the Villa Master's personal disciple at Heavenly Sword Villa. Not one person in Class One believed him. A friend of a boy like that, newly arrived from the same small city, could only be someone without a name or a family behind him. Murong Ye saw no reason at all to hold back.
+Murong Ye's eyes narrowed further. The contempt in them was open now. He looked at Yun Che the way one looks at someone far beneath one.
+
+"Your name is Yun Che, isn't it? Little Junior Brother Yun, I don't know what method you used to slip into our Class One. But as your senior, there are a few things I must remind you of. Now that you are in Class One, learn properly what you should do and what you should not, so that you won't blame me for not warning you when you suffer for it." His voice dropped, and the fan tapped once against Yun Che's shoulder. "And remember this clearly. Stay away from Lan Xueruo from now on. The further, the better. If I see you talk to her like that again, don't forget that I have more than enough ways to have you thrown out of the New Moon Profound Palace. Hmph."
+
+He snapped the fan open, turned on his heel, and walked off quickly after Lan Xueruo, the white robe swinging behind him.
+
+He knew who Xia Yuanba was: a merchant's son from a small, remote city, who for half a year had been telling anyone who would listen that his brother-in-law was the Villa Master's personal disciple at Heavenly Sword Villa. Not one person in Class One believed him. A friend of a boy like that, newly arrived from the same small city, could only be someone without a name or a family behind him. Murong Ye saw no reason at all to hold back.
 
 Yun Che glanced after him and gave a cold little laugh. "That one's eyes have grown right up to the top of his head."
 
-"He's always like that. I got used to it long ago." Yuanba's face was angry and helpless at once. When Murong Ye looked down on him, he had never really minded. But this time Murong Ye had threatened Brother Che, and anger rose up in him from somewhere deep. Then he thought of the other's strength and his family, and there was nothing he could do about it. For himself it might be all right, because the Vice Palace Chief stood behind him. For Brother Che, it might truly be impossible to stay.
+"He's always like that. I got used to it long ago."
+
+Yuanba's broad face was angry and helpless at once. He was more than two metres tall, a whole head and more above Murong Ye, his skin darkened by the sun of half a year on the Palace's practice grounds. His hair was gathered into a knot on top of his head and tied with a yellow cloth whose two ends hung down behind, his dark robe hung open over a broad chest, and his forearms were wrapped from wrist to elbow in white cloth bands. A body like that, standing on a path, made people step aside for it. Yet when Murong Ye looked down on him, he had never really minded.
+
+This time Murong Ye had threatened Brother Che, and anger rose up in him from somewhere deep. Then he thought of the other's strength and his family, and there was nothing he could do about it. For himself it might be all right, because the Vice Palace Chief stood behind him. For Brother Che, it might truly be impossible to stay.
 
 "It seems this Murong Ye isn't just anybody," Yun Che murmured.
 
 Seeing Yun Che so calm, Yuanba relaxed a little and lowered his voice. "His father is the Governor of New Moon City! And his talent is frightening too. He's only nineteen this year and he's already at the eighth level of the Nascent Profound Realm. They say he's almost at the ninth. In the whole New Moon Profound Palace, nobody dares provoke him."
 
-"The Governor's son? Heh. I see." Yun Che laughed softly. Then he said, "He's courting Lan Xueruo, isn't he?"
+"The Governor's son? Heh. I see." Yun Che laughed softly. "He's courting Lan Xueruo, isn't he?"
 
 "Mm. Senior Sister Xueruo is beautiful and gentle, so lots of senior brothers like her. But everyone takes her and Senior Brother Murong as a pair, because nobody dares compete with him. So the ones who like her never dare go near her." Yuanba's voice turned strange. "Brother Che, you're the first person I've ever seen who dared talk to her like that. You have to be careful of Murong Ye from now on. He's strong, but he's also very petty."
 
 "That's easy enough to see." Yun Che shrugged, plainly not taking the warning to heart. "Yuanba, where does this Lan Xueruo come from? I can tell her family is anything but ordinary. Why would she come to the New Moon Profound Palace?"
 
-Yuanba shook his head. "That, I don't know either. I only know she's supposed to be Elder Sikong's distant relative, and she came into the Profound Department at the open intake half a year ago, the same time as me. She's never said where her home is. But Senior Sister Xueruo is really amazing. She's only eighteen and she's already at the eighth level of the Nascent Profound Realm. She's the most talented person in the whole Palace, even more than Senior Brother Murong."
+Yuanba shook his big head. "That, I don't know either. I only know she's supposed to be Elder Sikong's distant relative, and she came into the Profound Department at the open intake half a year ago, the same time as me. She's never said where her home is. But Senior Sister Xueruo is really amazing. She's only eighteen and she's already at the eighth level of the Nascent Profound Realm. She's the most talented person in the whole Palace, even more than Senior Brother Murong."
 
 Both at the eighth level. Murong Ye at nineteen, Lan Xueruo at eighteen. Her talent was plainly the greater.
 
@@ -70,13 +82,13 @@ Then there was his brother. On the morning Jiang Yuan left Floating Cloud City w
 
 Yun Che let the thought go and turned to Yuanba with a solemn face. "Yuanba. There is a very serious matter I have to discuss with you."
 
-"Uh… what is it?" Seeing his expression, Yuanba grew nervous.
+"Uh… w-what is it?" Seeing his expression, Yuanba grew nervous, and his huge shoulders drew up toward his ears.
 
-"From now on, you are not allowed to introduce me as your brother-in-law's brother."
+"From now on, you are not allowed to introduce me as your brother-in-law's brother!"
 
-"Why?" Yuanba's eyes went wide.
+"Why?!" Yuanba's eyes went as round as copper bells.
 
-Yun Che patted his shoulder and let his gaze drift into the distance. "From what Senior Sister Xueruo said, there are a lot of beauties in our Class One, aren't there?"
+Yun Che reached up, patted his shoulder, which took some reaching, and let his gaze drift into the distance. "From what Senior Sister Xueruo said, there are a lot of beauties in our Class One, aren't there?"
 
 "Er… it seems so. But Senior Sister Xueruo is still the prettiest."
 
@@ -88,9 +100,11 @@ That was the reason he said aloud. The other one he kept. He had come to New Moo
 
 "No, no." Yun Che waved his hand and spoke in deadly earnest. "What I told Senior Sister Xueruo, about Lingxi not minding if I find a few more, that really is what she promised me." He did not blink. Lingxi had promised nothing of the kind, and if she ever heard of this, his arm would be black and blue for a month. "Besides…"
 
-He looked into the distance, and his gaze turned deep. "A man pursues only two things in his life. One is to conquer the world, and the other is to win women. Conquering the world takes a man to a new height in his life. Winning women is what makes that life worth looking at. If a man cannot win the woman he wants, then even if he conquers the whole world, he stands on the summit alone, and every place he looks is lonely. Yuanba, don't you think what your Brother Che just said is right?"
+He looked into the distance. Past the curved grey roofs of the Palace's halls and the tops of the trees, far beyond the city wall, a line of green mountains ran along the edge of the sky with white cloud lying on their shoulders, and a river showed in the valleys between them as a thin bright thread. His gaze turned deep.
 
-"…" Yuanba did not really understand any of it, but he still felt it sounded very impressive.
+"A man pursues only two things in his life. One is to conquer the world, and the other is to win women. Conquering the world takes a man to a new height in his life. Winning women is what makes that life worth looking at. If a man cannot win the woman he wants, then even if he conquers the whole world, he stands on the summit alone, and every place he looks is lonely. Yuanba, don't you think what your Brother Che just said is right?"
+
+"…" Yuanba scratched the back of his head with one huge hand. He did not really understand any of it, but he still felt it sounded very impressive.
 
 "Then if I can't call you my brother-in-law's brother, what do I call you?" From childhood Yuanba had known Yun Che only as Brother Che, the brother of the man who would marry his sister, and his head, which did not turn corners easily, could not think of anything else on such short notice.
 
@@ -100,27 +114,33 @@ He looked into the distance, and his gaze turned deep. "A man pursues only two t
 
 "That's fine."
 
-"Boss, Boss, Boss… Hmm, it still feels a bit strange. Ah, right. Senior Sister Xueruo said she was going to the Medicine Department for pills, to be ready for tonight's banquet. Should we go too? Someone who's just come into the Profound Department can get a set of pills from the Medicine Department straight away. You can get one set a month. My brother-in-law's brother should…"
+"Boss, Boss, Boss… Hmm, it still feels a bit strange. Ah, right! Senior Sister Xueruo said she was going to the Medicine Department for pills, to be ready for tonight's banquet. Should we go too? Someone who's just come into the Profound Department can get a set of pills from the Medicine Department straight away. You can get one set a month. My brother-in-law's brother should…"
 
 "…Yuanba."
 
-"Ah! I forgot! I'll be careful, I really will. Then, Boss… should we go to the quarters first, or the Medicine Department?"
+"Ah! I forgot! I'll be careful, I really will!" Yuanba clapped both hands over his mouth, which hid almost his whole face. Then he lowered them a little. "Then, Boss… should we go to the quarters first, or the Medicine Department?"
 
 ## The Third Night
 
 Five days after he broke through to the fourth level of the Spirit Profound Realm, Yuan went down into the cultivation chamber under the main peak for the third time.
 
-One day and one night a month in that room was the privilege of the inner court's first three. Disciples who had been in the Villa for ten years would have given half their savings for a single night in it, and every time Yuan walked down the stone steps he could feel the eyes on his back. The first night had given him a thousand tries at the second stage of the Heaven's Might Sword Art. The second had given him the Master's hundred and the third level. Tonight he did not want a level at all.
+The way down began behind the elders' hall, where a door of black iron was set into the living rock of the peak. Two inner disciples stood guard before it day and night. Past the door, a stair cut from the same rock went down and down, a hundred and eight steps, lit every twelve steps by a lamp in a niche, and with every step the air grew heavier and colder. The Profound Energy of the whole Heavenly Sword Mountain Range ran down to the roots of the main peak, and the chamber had been cut where it gathered thickest.
+
+One day and one night a month in that room was the privilege of the inner court's first three. Disciples who had been in the Villa for ten years would have given half their savings for a single night in it. Every time Yuan walked past the two guards in his white robe with the narrow blue band of the Master's line at its collar, he could feel the eyes of the whole terrace on his back.
+
+The first night had given him a thousand tries at the second stage of the Heaven's Might Sword Art. The second had given him the Master's hundred and the third level. Tonight he did not want a level at all.
 
 He wanted half a breath.
 
-*"The hundredth stroke went out before the ninety-ninth was home."* The Master had said it in front of Ling Jie, smiling, as if he were remarking on the weather. *"On the arena, that half a breath is a moment with nothing in your veins and a man in front of you who knows it."*
+*"The hundredth stroke went out before the ninety-ninth was home."* The Master had said it in front of Ling Jie, smiling, in the same easy voice he used to remark on the weather. *"On the arena, that half a breath is a moment with nothing in your veins and a man in front of you who knows it."*
 
-Yuan had smiled back at the time and said "Yes, Master." Then he had gone back to his courtyard and kicked a stone so hard it flew over the wall.
+Yuan had smiled back at the time and said, "Yes, Master." Then he had gone back to his courtyard and kicked a stone so hard it flew over the wall.
 
 *Half a breath. He saw half a breath, and I didn't even feel it!*
 
-The stone door closed behind him. At once the Profound Energy of the whole mountain range came pouring into the room, so thick that it pressed against his skin from every side. Yuan sat down in the middle of the floor with Hengliu across his knees, closed his eyes and breathed slowly… and after a long while, his eyes snapped open.
+The stone door ground shut behind him. The chamber was round, perhaps eight metres across, its walls and floor and domed ceiling all of the same smooth grey stone, with sword patterns cut into the walls in rings that rose from the floor to the top of the dome. There was no lamp. The patterns themselves gave off a faint pale light, enough to see one's own hands by. The moment the door closed, the Profound Energy of the range came pouring in through those patterns from every side, so thick that it pressed against his skin and hummed faintly in his ears.
+
+Yuan sat down in the middle of the floor with Hengliu across his knees. The old sword's plain scabbard was dark with years of his father's hands and his own. He closed his eyes and breathed slowly… and after a long while, his eyes snapped open.
 
 "So that's it!"
 
@@ -128,11 +148,13 @@ In here, the instant a stroke emptied his Profound Veins, the room filled them a
 
 "You lying room," Yuan said to the walls, half laughing and half gritting his teeth. "You spoiled me for a whole month!"
 
+The sword patterns on the walls went on glowing as if they had not heard him.
+
 He could not shut out the energy of a whole mountain. But he could refuse to take it. He closed the Returning Current Profound Art down to its narrowest thread, until it carried only his own energy and not a wisp of the room's, and let all that precious energy press on his skin without swallowing a mouthful of it.
 
-*A whole mountain's energy at my door, and I'm turning it away. If Ling Jie knew, he'd call me a madman for a month.*
+*A whole mountain's energy at my door, and I'm turning it away! If Ling Jie knew, he'd call me a madman for a month.*
 
-He stood up, raised Hengliu, and cut the second stage of the Heaven's Might Sword Art into the empty air, slowly.
+He stood up, drew Hengliu, and cut the second stage of the Heaven's Might Sword Art into the empty air, slowly. A pale blue sword light ran the length of the blade and went out from its edge in a crescent as long as his arm, and broke against the far wall in a scatter of sparks without leaving so much as a scratch on the stone.
 
 The energy went out with the stroke and stayed out until the stroke ended. Then it began to come home along his father's road: up through the wrist, past the elbow, past the shoulder, and down into his Profound Veins. Yuan held the sword still and counted his breaths.
 
@@ -146,39 +168,43 @@ Then he cut at the pace he had used out on the practice ground, when he had been
 
 He had been starting each new stroke the moment the returning energy passed his shoulder, because at the shoulder it already felt as if it were home. It was not home. There was a whole breath left between the shoulder and the veins, and in that breath the next stroke had been drawing on energy that had not arrived yet.
 
-*Not the shoulder. The veins.* Yuan laughed out loud, alone in the stone room. *Jiang Yuan, Jiang Yuan, you've been cheating yourself, and you were proud of it!*
+*Not the shoulder. The veins.* Yuan laughed out loud, alone in the stone room, and the dome threw the laugh back at him three times over. *Jiang Yuan, Jiang Yuan, you've been cheating yourself, and you were proud of it!*
 
-He cut ten strokes the slow way, waiting each time until the last thread had settled before the next went out, then twenty, and then he cut faster, and every time he felt the old habit stir at the shoulder he stopped it hard. By midnight he could feel the difference without counting. By the time the lamp had burned down to a stub he had cut more than six hundred strokes, and not one of them had gone out before the one before it was home.
+He cut ten strokes the slow way, waiting each time until the last thread had settled before the next went out, then twenty, and then he cut faster, and every time he felt the old habit stir at the shoulder he stopped it hard. The blue crescents went out one after another and broke on the walls, and the sparks lit the round room in flashes. Sweat ran down his back and soaked the white robe dark. By midnight he could feel the difference without counting. By the time the light of the patterns had dimmed to its dawn grey, he had cut more than six hundred strokes, and not one of them had gone out before the one before it was home.
 
-His veins had stayed full the whole night on his own energy, because he had taken nothing from the room. When the door opened at dawn he walked out with his legs aching, his stomach roaring, and the fourth level settled firmly to its very edges.
+His veins had stayed full the whole night on his own energy, because he had taken nothing from the room. When the door opened at dawn he climbed the hundred and eight steps with his legs aching and his stomach roaring, and the fourth level settled firmly to its very edges.
 
-Ling Jie was already at the practice ground with his sword on his back and the bun basket in his hand. The moment he saw Yuan's face he jumped up.
+Outside, the sky over the eastern peaks had only just turned from grey to white. The main peak rose behind him into the clouds, and below the terrace the roofs of the Villa ran down the slopes in rows of grey tile, one courtyard after another, with thin morning mist lying between them. Far below, on the practice ground at the foot of the Master's slope, a small white figure was already waiting.
+
+Ling Jie stood there with his long sword on his back and the bun basket in his hand. His silver-white hair stuck out in every direction as if he had come straight from his pillow, and it fell over his eyes, and he kept pushing it back. The moment he saw Yuan coming down the steps he jumped up, and the buns nearly went flying.
 
 "Senior Brother! You look like a ghost! Don't tell me… don't tell me you broke through *again*? This young master refuses to accept it!"
 
-"No," Yuan said, and took a bun out of the basket. "I learned to count."
+"No," Yuan said, and took a bun out of the basket. It was still hot. "I learned to count."
 
 "…Count?" Ling Jie's round eyes grew even rounder. "You spent a night in the chamber… the best room on the whole mountain… *counting*?"
 
 "Mn. Up to four, and a little more." Yuan took a second bun, then a third. "It was very difficult."
 
-Ling Jie stared at him, then at the half-empty basket, and his face slowly went red. "Those were for both of us!"
+Ling Jie stared at him, then at the half-empty basket, and his face slowly went red from his neck to the roots of his hair. "Those were for both of us!"
 
 When the Master came down from his courtyard as he did every morning, Yuan wiped his hands, bowed and asked him for a hundred.
 
-Ling Yuefeng looked at his disciple's face, then at the empty basket in his son's hands, and the corner of his mouth lifted. "Already? Then let me see."
+Ling Yuefeng wore the same plain dark blue robe he wore every day. His complexion was like jade, with nothing of the hardness people expected of a sword master, and a man who did not know him would have guessed thirty years at the most. He looked at his disciple's face, then at the empty basket in his son's hands, and the corner of his mouth lifted.
 
-The first stroke went out, and Yuan stood perfectly still until its energy was in his veins before he let the second follow it. By the twentieth Ling Jie had stopped grumbling. By the fiftieth he had sat down on the grass with his chin in his hands. On the paths around the ground, inner disciples on their way to the morning lessons had begun to stop and whisper.
+"Already? Then let me see."
+
+The first stroke went out, a pale blue crescent that skimmed the grass and died a few metres out. Yuan stood perfectly still until its energy was in his veins before he let the second follow it. By the twentieth Ling Jie had stopped grumbling. By the fiftieth he had sat down on the grass with his chin in his hands. On the stone paths around the ground, inner disciples on their way to the morning lessons had begun to stop in twos and threes, and then in tens, and to whisper behind their sleeves.
 
 "Isn't that the Master's disciple? Why is he so slow today?"
 
 "Slow? Use your eyes! Look at the Master's face!"
 
-Each stroke took exactly as long as the one before it. The sun climbed over the eastern peaks and then over the trees, and no one on the ground spoke. On the ninety-ninth Yuan felt the energy pass his elbow and his shoulder, and he did not move. Only when the last thread reached his Profound Veins did the hundredth go out.
+Each stroke took exactly as long as the one before it. The sun climbed over the eastern peaks and then over the trees, and the dew on the grass dried, and no one on the ground spoke. On the ninety-ninth Yuan felt the energy pass his elbow and his shoulder, and he did not move. Only when the last thread reached his Profound Veins did the hundredth go out.
 
 The stroke ended, and the energy came back, all of it.
 
-"That took you from dawn nearly to noon!" Ling Jie burst out. "Last time you did it before the buns were cold!"
+"That took you from dawn nearly to noon!" Ling Jie burst out, jumping to his feet. "Last time you did it before the buns were cold!"
 
 "Last time I did it wrong."
 
@@ -190,7 +216,7 @@ The Master walked across the ground and stopped in front of him, and this time t
 
 "A hundred and some," Yuan said. Then he grinned. "Hundreds by the turn of the month."
 
-"Mn." The Master laughed softly, nodded, and went back up the slope with his hands behind his back.
+"Mn." The Master laughed softly, nodded, and went back up the slope with his hands behind his back, his blue sleeves stirring in the wind.
 
 Ling Jie watched his father go with his mouth slightly open. Then he turned on Yuan with a face full of grievance.
 
@@ -202,13 +228,17 @@ Yuan patted him on the shoulder very kindly. "Then count faster, little junior b
 
 ## The Medicine Department
 
-Yun Che followed Yuanba to the Medicine Department first and received his set of pills. They were exactly what he had expected… the lowest grade of Profound Recovering Pellets and Profound Opening Pellets, and none of them reached more than forty or fifty percent of what such a pill could be. With pills of this level to support them, the disciples here stood far below those of the great sects, and it was no surprise at all that the New Moon Profound Palace's strength had stayed where it was for so long.
+The Medicine Department stood on the east side of the Palace, a long low hall of grey brick with a dark tiled roof. The smell of herbs reached them twenty steps before its door. Inside, the walls were lined from floor to ceiling with small wooden drawers, each one labelled in faded ink, and behind a long counter worn smooth by years of hands, two disciples of the department weighed out dried roots on brass scales.
 
-He put the set away without a word. On the Azure Cloud Continent he had refined pills far above these with his own hands, and he had nothing to say about them.
+Yun Che followed Yuanba there first and received his set of pills: a small cloth bag with a few porcelain bottles in it. They were exactly what he had expected… the lowest grade of Profound Recovering Pellets and Profound Opening Pellets, and none of them reached more than forty or fifty percent of what such a pill could be. He tipped one out into his palm. Its colour was dull and uneven, and the scent of its medicine was thin. With pills of this level to support them, the disciples here stood far below those of the great sects, and it was no surprise at all that the New Moon Profound Palace's strength had stayed where it was for so long.
 
-The quarters Sikong Han had arranged for him were right beside Yuanba's. The room was small, but it was clean and well made and had everything in it a person needed, which was a good deal better than he had expected. For half a year he had been on the road, and now at last he had somewhere to set down his feet and sleep. He stood in the doorway for a moment longer than he needed to.
+He put the pill back and the set away without a word. On the Azure Cloud Continent he had refined pills far above these with his own hands, and he had nothing to say about them.
 
-He lay down on the narrow bed and was asleep almost at once. For half a year he had slept in the wilds. He had passed every night of it under trees and against rocks, and he had forgotten the feel of a bed under him. He slept deeply and without moving from noon until evening, until Yuanba knocked on his door.
+The quarters Sikong Han had arranged for him were right beside Yuanba's, in a row of small rooms along a quiet courtyard where an old locust tree threw its shade over a stone well. The room was small, but it was clean and well made: a bed against the wall with a quilt folded square on it, a table, a chair, a basin on a stand, a window of wooden lattice papered over in white. It had everything in it a person needed, which was a good deal better than he had expected.
+
+For half a year he had been on the road, and now at last he had somewhere to set down his feet and sleep. He stood in the doorway for a moment longer than he needed to.
+
+He lay down on the narrow bed and was asleep almost at once. For half a year he had slept in the wilds. He had passed every night of it under trees and against rocks, and he had forgotten the feel of a bed under him. He slept deeply and without moving from noon until evening, while the patch of sunlight from the lattice window crept across the floor and up the wall and turned red and faded, until Yuanba knocked on his door.
 
 "Boss, are you awake? The banquet is about to start… are we still going?"
 
@@ -216,7 +246,13 @@ Yuanba knew very well what might happen at that banquet, and in his heart he wou
 
 Yun Che opened his eyes and sat up at once. "Of course I'm going! Give me a moment and we'll leave right away!"
 
-The heart of the New Moon Profound Palace was a wide, sparse forest of green bamboo. In the middle of it stood a great palace with a heavy, solemn air. It was the largest and grandest building in the whole Palace, and its name was as plain as could be: the Main Palace. Every important matter of the Palace was settled in it, and the banquet for the new Palace Chief's appointment would be held in it tonight.
+The heart of the New Moon Profound Palace was a wide, sparse forest of green bamboo. A path of white stone wound through it, and the evening wind moved through the leaves on both sides with a dry, steady rustle. Lanterns had already been lit along the path, and their light lay in round patches on the stone.
+
+In the middle of the forest stood a great palace with a heavy, solemn air. It rose from a broad base of grey stone, three steps high and wider than any house in Floating Cloud City was long. Its walls were white, its pillars were painted deep red, and its roof was laid in three tiers of dark tile, each tier smaller than the one below it, the corners of each tier curving up toward the sky. Lanterns hung from the eaves of every tier, and the light from its open doors spilled down the steps and across the stone square before it. It was the largest and grandest building in the whole Palace, and its name was as plain as could be: the Main Palace. Every important matter of the Palace was settled in it, and the banquet for the new Palace Chief's appointment would be held in it tonight.
+
+"Everyone here is strong," Yun Che said quietly, watching the disciples who were climbing the steps ahead of them.
+
+"Of course! Everyone who comes tonight is the elite of their sect!"
 
 When Yun Che and Yuanba walked up to it, less than half of a quarter of an hour remained before the banquet began. But not even a fifth of the seats inside were filled, and most of the people in them belonged to the Profound Department itself. It was plain that the invited sects were not late because they could not come sooner. They had chosen to come late, to show how high they stood.
 

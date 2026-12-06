@@ -22,6 +22,8 @@
 | Spirit 1 early in the third month; at fifteen on day 149, the same level as Yuan | re-based for Yuan's timeline; canon: Spirit 3 at fifteen (Ch.161), Spirit 6 at sixteen | WORKING (B-48, W-138) |
 | Yun Che will still meet him in canon's way at the imperial palace; the "Boss" bond stays Yun Che's | canon's own events (Ch.161–164) are not taken from Che | CANON + SARA |
 
+- **Look on the page (W-151):** Silver-white hair that sticks out and falls over his eyes, a long sword on his back (manhua ch.121–122; first on the page in Chapter 23, W-151).
+
 ## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** to win one match back from his Senior Brother before the tournament; to be taken seriously as an adult; his father's praise.

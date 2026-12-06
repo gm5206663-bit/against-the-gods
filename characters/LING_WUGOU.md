@@ -16,6 +16,8 @@
 | Sent by the Villa Master on word of the hall to bring his personal disciple home in the Villa's name | the word went by the jade token Gu Yunting left with Xiao Lie (O065); a canon elder takes him (the author, W-73) | USER (W-73) + SARA (the choice of Ling Wugou, the one named Villa elder of the Blue Wind arc; revisable) |
 | Reaches Floating Cloud City on day 5; flies north-west with Chu Yueli's party until the Villa's road turns west, then takes Yuan to the Villa | canon Ch.38: "headed northwest"; O056 | WORKING (O056) |
 
+- **Look on the page (W-151):** White hair over his shoulders, half asleep in his chair like any ordinary elder (canon Ch.204; manhua ch.134); at "Nineteen" the sword energy around his chair sharpens for an instant (Chapter 23, W-151).
+
 ## 3 · Wants and fears
 
 - **Wants:** to deliver the Master's disciple whole and on time; the Villa's courtesy kept beside Frozen Cloud's.

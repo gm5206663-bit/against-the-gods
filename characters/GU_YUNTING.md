@@ -20,6 +20,8 @@ Not in the novel. He is a Heavenly Sword Villa elder of this story, built to can
 | The wedding days | away at the Villa; his word came with Ling Wugou; the white-jade sword-token he left with Xiao Lie carried the word of the hall | SARA (delegated, W-91; O064, O065) |
 | Now | teaches Yuan on the Master's behalf; gives or withholds leave for the herb gardens, the beast areas and the southern valleys; judges his matches | WORKING (O077) |
 
+- **Look on the page (W-151):** Broad-shouldered, grey-haired, a plain sword at his waist (Chapter 12; again in the elders' hall, Chapter 23).
+
 ## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** Yancheng's son to live long enough to become what he can be; the boy to stop meeting strokes with his arm before he has read them.

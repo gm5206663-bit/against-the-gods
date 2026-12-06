@@ -70,6 +70,8 @@ NO FORCED PEACE (W-44; WRITING §9)
   COST         a draft footer without a 'COST TEST:' line — FAIL (WARN on an
                accepted chapter): say what the chapter's conflicts cost and what
                stays unresolved
+  VISUAL       from style.visual_fail_from_chapter, a draft footer without 'VISUAL TEST: PASS — …'
+               naming the manhua/donghua pages used for description — FAIL (W-151)
   PERSONALITY  a draft footer without a 'PERSONALITY TEST:' line — FAIL (WARN on
                an accepted chapter): where do his traits and philosophy show?
                (W-45; WRITING §10; foundation/OC.md Philosophy)
@@ -307,6 +309,15 @@ def run():
         if "PERSONALITY TEST:" not in ch.footer:
             msg = f"{tag} PERSONALITY: the footer has no 'PERSONALITY TEST:' line — where do his traits and philosophy show? (W-45, WRITING §10)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # VISUAL (W-151): "no good description… You don't even useing Manuha donghua". From
+        # style.visual_fail_from_chapter on, a draft footer must say what the manhua/donghua showed and
+        # where the prose uses it (places, faces, clothes, auras), or why no adaptation covers the span.
+        if ch.num >= style.get("visual_fail_from_chapter", 10**6) and ch.status != "accepted":
+            vm = re.search(r"VISUAL TEST:\s*(PASS|FAIL)\s*—\s*(.+)", ch.footer)
+            if not vm:
+                rep.bad(f"{tag} VISUAL: the footer has no 'VISUAL TEST: PASS — …' line — which manhua/donghua pages were seen, and where does the prose show the places, faces, clothes and auras? (W-151, WRITING §13)")
+            elif not re.search(r"manhua|donghua", vm.group(2), re.I):
+                rep.bad(f"{tag} VISUAL: the VISUAL TEST line names no manhua or donghua source (W-151, WRITING §13)")
         # CANON CADENCE (W-55): canon Ch.4-13 runs 11.5-17.9 words per sentence by this count
         # (median ~15) and ~7 ellipses per 1000 (WRITING §8.1); clipped modern beats read as modern style.
         sl = nw / max(1, len(re.findall(r"[.!?\u2026]+[\"\u201d*]?(?=\s|$)", p)))

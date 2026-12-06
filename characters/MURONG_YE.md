@@ -17,6 +17,8 @@
 |---|---|---|
 | Nothing: he meets Che as in canon; what he hears of the Villa Master's personal disciple is Yuanba's boast | B-43 | CANON + WORKING (O088) |
 
+- **Look on the page (W-151):** Long straight black hair nearly to the waist; white robe, grey-patterned collar, silver cloud embroidery down one sleeve; a folding fan he snaps open and shut (manhua ch.54; Chapter 23, W-151).
+
 ## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** Lan Xueruo's attention to himself.

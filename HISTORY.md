@@ -4,6 +4,20 @@
 
 ---
 
+## 127th pass · W-151 · 2026-12-05 · Chapter 23 with nothing to see
+
+The author (W-151): "Very bad,no style, no good description and others All things / You don't even useing Manuha donghua and others All things possible / Everything bad".
+
+**What I found:** he was right on both counts. The W-150 rewrite gave the Villa people their canon voices and left every scene bare. The Main Palace had two sentences, and Qin Wuyou, Tie Zhancang, Yan Zizai and Xiao Luocheng had no faces or clothes. Nobody saw the elders' hall, the chamber or the practice ground, and the sword arts had no light. I had looked at the manhua in W-149 only for the order of the beats, and I had not looked at a single manhua page for the Villa thread.
+
+**Seen first, this pass:** manhua ch.54–55 again, all 20 pages, for the look of things; manhua ch.121–122 (= Ch.161–165, Ling Yun and Ling Jie at the imperial palace, the three strikes) and ch.132–133 (= Ch.197–202, the Villa's gate, outer court and guest courts), found by probing ch.100–195; ch.134's first page (Ling Wugou). The novel's own descriptions of the range, the Villa Master and the Villa Mistress (Ch.200, 202) and Ling Wugou (Ch.204). Donghua: ep.8 still asks for a sign-in, so no donghua viewing is claimed. Notes: `Sara/study/manhua/VIEWED_CH54-55.md` (W-151 section), `VIEWED_CH121-122_132-133.md`; pictures in /tmp, deleted.
+
+**The chapter, both parts, every scene rewritten with description:** the path and the far mountains at "Boss"; Murong Ye's fan, robe and hair; Yuanba's look; the chamber's stair, dome and glowing patterns; the Villa roofs at dawn; Ling Jie's silver-white hair; the Master's jade complexion; the Medicine Department's drawers and scales; the quarters; the bamboo forest and the Main Palace outside and in; Sikong Han; Ye Hongling's buns and red; Qin Wuyou's crown, robe, collar and gem; the practice ground and the range; the Master's plain sword and Heavenly Star Frenzy as a thousand blue-edged swords with shadows, a ringing note and the grass pressed flat; the great hall, the ancient sword on its wall, the Villa Mistress's flowered purple and jade pin, Ling Wugou's white hair and the sword energy that sharpens when he speaks; the terrace view; each of the seven powers' arrival with its look and its aura, the candle flames bending from Fen Hanyan, the crowd's whisper at Xiao Luocheng, and Lan Xueruo going still. Every beat, every quote in the records, the seven scenes and their order kept.
+
+**Gate:** WRITING §13 (description on first sight; look before writing; the novel governs; auras seen and felt; literal words; the footer says so). lint_prose VISUAL: a draft footer from Chapter 23 must carry "VISUAL TEST: PASS — …" naming manhua or donghua pages; selftest mutation added. L90, P-024.
+
+**Honest limits:** Part Two is now 6,571 words, over the 5,000 a part should run (LENGTH WARN); I kept the description over the limit and ask him whether to split the chapter into three files or cut. The donghua could not be used. The VISUAL gate proves that the sources are named. It cannot prove the description is good; only his reading can.
+
 ## 126th pass · W-150 · 2026-12-05 · My original scenes are dead beside canon's
 
 The author (W-150): "your original you create is too bad seriously… your dialogue, event scene and relationship and others All things you degine is super bad completely… Kill everyone's personality and others All things." He is right, and it is the fourth time (W-43, W-45, W-131).

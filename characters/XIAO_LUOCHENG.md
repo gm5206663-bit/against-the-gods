@@ -16,6 +16,8 @@
 |---|---|---|
 | Nothing in him; his branch is the one that feasted Xiao Kuangyun half a year ago on his way home from Floating Cloud City, so Che sees him with that feast in mind | B-38 | CANON + WORKING (O089) |
 
+- **Look on the page (W-151):** Tall for sixteen; short violet-black hair, narrow sharp eyes, straight brows; blue robe with a white crossed collar, dark green under-sleeves, a wide dark sash; his aura solid and full, not pressed on anyone (manhua ch.55; Chapter 23, W-151).
+
 ## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** to show the Palace its place (the juniors sent in his father's stead; Ch.64).

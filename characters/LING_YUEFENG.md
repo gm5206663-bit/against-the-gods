@@ -22,6 +22,8 @@
 | His disciple's wife is Chu Yueli's disciple | the marriage (D04); Chu Yueli's name reaches him on day 6 (Chapter 12) | USER (D04) + INFERENCE |
 | Nothing else of his canon self changes: his heart for Chu Yuechan, his wife, his sons, his age | — | CANON |
 
+- **Look on the page (W-151):** Complexion like jade, nothing of a sword master's hardness, looks thirty at most (canon Ch.202); his plain dark blue robe (Chapter 12 on); his own sword plain, cord-wrapped hilt, two fingers wide, first drawn to strike for his disciple in Chapter 23 (Heavenly Star Frenzy: white light with a blue edge, a thousand copies with shadows and a ringing note) (W-151).
+
 ## 3 · Wants and fears (end of Chapter 23)
 
 - **Wants:** his disciple to grow without being spoiled, and on the day of the tournament to stand without help ("there will be no chamber under the arena", Chapter 21); the Villa kept whole; quiet at home.

@@ -66,3 +66,11 @@ His sword, his Intent, his father's weapon, odd circulation, quick learning. The
 | Then | unfamiliar sequences understood at once, executed only after practice; holding Intent against a foe who will not commit; True 6 on day 33; True 7 and 8 in the beast areas' months; True 9 after the southern valleys; True 10 at the first snow, the fourth Sword Tribulation at the gate of the Spirit Profound Realm (O080, O081) |
 | After the Tribulation (Chapters 17–21) | Spirit 1 under the fourth Sword Tribulation (Chapter 17); Hengliu named low-grade Earth and six Sheath Swords (Chapter 18); Zhuang Yifan beaten on day 148 (Chapter 19); the second stage of the Heaven's Might Sword Art on the night of day 165, Spirit 2 and Elegant Upheaval given on day 172, Hengliu's pattern re-laid about day 178 (Chapter 20); the pack on day 179, Spirit 3 on day 194, a few dozen silhouettes of Elegant Upheaval on day 195 (Chapter 21) |
 | Throughout | Myriad Swords examined as his own art, not entered in the Villa's manuals |
+
+## Places on the page (W-151, Chapter 23)
+
+- **The cultivation chamber under the main peak:** reached by a door of black iron in the living rock behind the elders' hall, guarded by two inner disciples, and a stair of a hundred and eight steps with a lamp every twelve; a round room about eight metres across, grey stone, a dome, rings of sword patterns cut into the walls that glow faintly and draw the range's Profound Energy in (Sara's own; no source shows it).
+- **The practice ground at the foot of the Master's slope:** a level field of short grass a hundred paces on each side, a ring of grey stone path and a low wall where old disciples sit; bamboo up the slope to the Master's courtyard.
+- **The great hall on the main peak:** on the highest terrace below the cloud; dark stone, grey tile curving up at the corners; two rows of stone pillars too thick for two men to circle; tall lattice windows on the east; a single ancient sword in a black scabbard on the wall behind the head of the hall; carved chairs and low tables down both sides (Sara's own, in the Villa's look from manhua ch.133).
+- **The Villa seen from the terrace:** grey-tiled roofs down the slopes of the main peak and the six summits (canon Ch.200; manhua ch.133).
+
