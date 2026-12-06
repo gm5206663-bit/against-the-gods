@@ -16,7 +16,7 @@
 |---|---|---|
 | Nothing so far. The donghua hold on his name (W-130) is released: the novel names him in Ch.64 | — | CANON |
 
-- **Look on the page (W-151):** A tall black crown with a gold crescent at its front; dark grey robe with gold dragon medallions; a broad gold collar with a round red-orange gem on the chest; long hair and a long narrow beard he strokes; nothing can be felt from him (manhua ch.54–55; Chapter 23, W-151).
+- **Look (corrected W-152):** about sixty; a gentle, unflustered calm; deep wisdom in clear eyes; an extraordinary aura (canon Ch.64). The W-151 crown, robe, gem and beard were the manhua's and are withdrawn.
 
 ## 3 · Wants and fears (end of Chapter 23)
 

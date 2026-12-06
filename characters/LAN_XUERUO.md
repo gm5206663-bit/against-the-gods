@@ -20,7 +20,7 @@
 | Her "married so young" is said of Yuan, who married Yuanba's sister at sixteen; her joke to Che turns on "some girl at home" | Qingyue is Yuan's wife, not Che's (D04) | WORKING (O088) |
 | Nothing else changes; her origin is canon's and held | — | CANON |
 
-- **Look on the page (W-151):** Dark hair with a violet tint, falling straight past her waist; a small pink crystal on a fine chain at her throat; white robe (manhua ch.54–55, ch.121; Chapter 23, W-151).
+- **Look (corrected W-152):** only what the novel gives: a face that could turn the world upside down, a noble and graceful air with warmth and no arrogance (canon Ch.63). The W-151 hair colour, crystal and robe were the manhua's and are withdrawn.
 
 ## 3 · Wants and fears (end of Chapter 23)
 

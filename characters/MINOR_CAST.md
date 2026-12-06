@@ -49,10 +49,11 @@
 | Yin Long | head of the Silver Dragon Mercenary Group at Cyan Forest Town, a little over forty, calls himself the "Silver Dragon"; picks a quarrel with Kuangyun's party over clothes and is beaten (Ch.39) | same, at the inn on day 10 (Chapter 12): second level of the True Profound Realm; splits Kuangyun's table with his machete for the clothes; Xiao Ba breaks his men and both his arms, and Che sees Xiao Ba from the doorway | CANON |
 | Fen Moli | First Elder of the Burning Heaven Clan; at the tenth level of the Sky Profound Realm for seven years; leads the five against the Flame Dragon (Ch.50, 52) | same; flees burned and means to find the man who gave them the intelligence (Chapter 16); canon's later Burning Heaven threads stay | CANON |
 
-## Looks on the page (W-151, Chapter 23)
+## Looks on the page (Chapter 23; corrected W-152)
 
-- **Ye Hongling:** fiery red from collar to hem (canon Ch.64); hair in two round buns with short locks beneath; presses her hands to her cheeks when she blushes; the wink (manhua ch.55; its pink hair and the name "Hong Mai" refused).
-- **Tie Zhancang:** long dark red hair, a short beard, a sleeveless olive-brown tunic belted tight, a dark scarf at the throat, leather forearm guards; his seven disciples dressed alike and walking in step; the fist-in-palm salute; a heavy pressure rolls out with his steps. **Tie Hengjun:** light brown hair, a calm face (manhua ch.55).
-- **Yan Zizai:** white hair and a beard past his chest, white eyebrows hanging past his eyes, a white jade ornament in his hair knot, a grey robe with drifting clouds, a disciple on each side (manhua ch.55).
-- **Fen Hanyan:** red robe embroidered with crimson flames, a wave of heat (canon Ch.64); the candle flames by the doors lean away from him as he passes (Chapter 23).
+Only what the novel gives. The W-151 list copied the manhua's costumes and hair; withdrawn.
 
+- **Ye Hongling:** seventeen, Class One, in fiery red; turns round to ask if he is new; pink lips; her cheeks redden at Che's smile (canon Ch.64).
+- **Tie Zhancang:** a loud, hearty laugh; comes with his son Tie Hengjun and seven disciples (canon Ch.64).
+- **Yan Zizai:** the Cloudy Sun Sect's Head Elder (canon Ch.64). No look given.
+- **Fen Hanyan:** an old man all in red, his robe embroidered with crimson flames; a wave of heat when he enters (canon Ch.64).

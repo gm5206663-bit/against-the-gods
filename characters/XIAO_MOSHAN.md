@@ -53,7 +53,7 @@
 - **Chapter 12 (day 10, Cyan Forest Town):** the Silver Dragons; objects again: the Sect's power is not for oppressing people outside the Sect; then silent while Xiao Ba, and later Xiao Jiu, go out.
 - **Chapter 21:** told of: he came through New Moon City half a year before Che without the two guards and spoke to no one.
 - **Chapter 22:** not on the page; Sikong Han says the Palace paid attention to Kuangyun's party half a year ago and a little news came out with it (B-38, B-49).
-- **Chapter 23:** not on the page; remembered behind Kuangyun at the branch's feast half a year ago, "the old man in black who never changed his face" (B-38).
+- **Chapter 23:** not on the page; remembered behind Kuangyun at the branch's feast half a year ago, named by Che as "Xiao Moshan, the old man in black whose face never changed" (B-38).
 
 ## 8 · Forward
 

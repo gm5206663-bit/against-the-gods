@@ -10,7 +10,7 @@ On the morning of the eighth day, after the practice, Ling Yun came for Yuan as 
 
 They went first to the Sword Management Terrace, on a broad shoulder of the main peak. Thousands of swords stood there in rows of stone racks, and hundreds more hung in the air above the terrace and moved slowly through it. Every one of them had its own sword energy. When Yuan stepped onto the terrace, the swords in the nearest racks began to ring. The ringing went out across the terrace row after row, and the swords hanging in the air turned their points toward him. Some of the swords in the racks rose a few inches from their stands. At his hip, Hengliu shook in its scabbard.
 
-Ling Yun stopped walking. "I have never seen them do that for a new disciple," he said.
+Ling Yun stopped walking. "I… I have never seen them do that for a new disciple!" he said.
 
 Yuan put his hand on Hengliu's hilt, and the sword at his hip went still. The swords on the terrace went on ringing for a while and then settled back one by one.
 
@@ -18,7 +18,7 @@ Yuan put his hand on Hengliu's hilt, and the sword at his hip went still. The sw
 
 Yuan looked over the rows of swords for a long time, and he did not hide what was in his eyes. "I have my sword, Senior Brother," he said at last. "But so many of them… If I could make them all follow me one day, would the Villa let me keep them?"
 
-Ling Yun stared at him, and then he laughed. "No one has ever asked that."
+Ling Yun stared at him, and then he laughed. "Haha… no one has ever asked that!"
 
 "Then I'll be the first to ask!" Yuan said. "Until then I'll come here to practise, so they get used to me."
 
@@ -46,7 +46,7 @@ The first was Ling Jie, carrying two lacquered boxes, one on top of the other. T
 
 Yuan bowed as well, and the Villa Mistress, Xuanyuan Yufeng, looked him over from his face to the old sword at his hip.
 
-"So you are the disciple my husband went all the way to Floating Cloud City to see." Her voice was pleasant. "Jie'er has called you Senior Brother since the day before yesterday and would not stop talking about you, so I came to look for myself." She nodded to her son, and Ling Jie set the boxes on the stone table. "The Villa's gifts for the Master's disciple: robes of the Master's own line, and the oils and whetstones every disciple of his line is given for his sword. Sit. How is your grandfather?"
+"Hehe, so you are the disciple my husband went all the way to Floating Cloud City to see!" Her voice was pleasant. "Jie'er has called you Senior Brother since the day before yesterday and would not stop talking about you, so I came to look for myself." She nodded to her son, and Ling Jie set the boxes on the stone table. "The Villa's gifts for the Master's disciple: robes of the Master's own line, and the oils and whetstones every disciple of his line is given for his sword. Sit. How is your grandfather?"
 
 Yuan thanked her and bowed again before he sat. He answered her questions about his grandfather and his aunt politely, and she listened. Then she said, "I hear you were married just before you came."
 
@@ -76,7 +76,7 @@ Yuan stood up as well, and he did not lower his eyes. "Madam, my wife is the one
 
 For a moment the courtyard was silent. Then the Villa Mistress looked at him with a face that was merely polite. "Jie'er, we are leaving." She did not take the boxes with her.
 
-Ling Jie looked from his mother to Yuan and back, puzzled, and followed her out. At the gate he turned and said, "My mother isn't usually like that," and then he was gone.
+Ling Jie looked from his mother to Yuan and back, puzzled, and followed her out. At the gate he turned and said, "M-my mother isn't usually like that! Really!" and then he was gone.
 
 Gu Yunting let out a long breath. "Never say the surname Chu in front of the Villa Mistress again."
 

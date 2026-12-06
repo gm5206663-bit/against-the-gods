@@ -29,7 +29,7 @@ When the sun touched the mountains, Ling Wugou came down at the edge of a field 
 
 "We rest here tonight," he said. "We will reach the Villa tomorrow afternoon."
 
-"Elder, you could fly through the night. I wouldn't complain."
+"Elder, you could fly through the night! I wouldn't complain."
 
 "You have not slept since the night before last, and the Villa Master will see you tomorrow. He should see you rested."
 
@@ -45,11 +45,13 @@ Ling Wugou looked at the scars for a moment longer. "Can you hold a sword?"
 
 "Then it is not my business." He went back to his noodles.
 
-Yuan laughed. "Elder, do you ever ask a second question?"
+*Elder Ling… a man of few words. Very few!* Yuan thought, and nearly laughed into his tea.
+
+Yuan laughed. "Elder… do you ever ask a second question?"
 
 "When the first answer is not enough." Ling Wugou laid down his chopsticks. "Listen to me. The Villa Master will see you as soon as we arrive. Elder Gu has been waiting at the Villa since before your wedding. Soon the Villa Master will announce before the whole Villa that you are his personal disciple. There are disciples at the Villa who have trained for ten years in the hope that the Villa Master would one day look at them. Some of them will not be pleased that a boy from Floating Cloud City has been given what they wanted."
 
-"Then they will have to train harder, Elder."
+"Then they will have to train harder, Elder!"
 
 Ling Wugou looked at him without smiling. "That is exactly what the Villa Master would say. Do not say it to their faces in your first month."
 
@@ -85,11 +87,11 @@ He had been here once before, at fourteen, when Grandfather brought Hengliu to t
 
 "Elder Gu." Yuan bowed deeply.
 
-Gu Yunting gripped him by both shoulders, and then his face changed. "The fifth level…? In spring you were at the third. Elder Ling, did you feed him pills on the road?"
+"Hahaha! You're here at last, you brat!" Gu Yunting gripped him by both shoulders, and then his face changed. "Wait… the fifth level?! In spring you were at the third! Elder Ling, did you feed him pills on the road?"
 
 "He came to me at the fifth level," Ling Wugou said.
 
-"Then the Villa Master will want to hear how."
+"Then the Villa Master will want to hear how… and so do I!"
 
 Ling Wugou went ahead to report to the Villa Master, and Gu Yunting led Yuan up through the Villa himself. On the terraces, Villa disciples stopped to stare at the boy from the east with the old sword at his hip, and their voices carried farther than they meant them to.
 
@@ -107,13 +109,13 @@ The three disciples' faces went red and then white, and not one of them answered
 
 "He told me not to say it to their faces in my first month, Elder. He didn't say what to do when they said it to mine first."
 
-Gu Yunting snorted, and then laughed in spite of himself.
+Gu Yunting snorted, and then laughed in spite of himself. "Your father would have said exactly the same thing… Hah! Exactly the same!"
 
 The Villa Master's courtyard was near the top of the main peak, behind a stand of bamboo. In the study, the Villa Master, Ling Yuefeng, sat writing at a desk covered with books, in a plain blue robe. He was nearly fifty, but since he had reached the Emperor Profound Realm he looked no older than thirty. His face was as smooth as jade, and his hands were so white and fine that they did not look like the hands of a man who held a sword every day. He had a gentle, scholarly manner, and he looked far more like a teacher of letters than the master of Heavenly Sword Villa.
 
 Yuan knelt on the floor and touched his forehead to it three times. "Disciple Jiang Yuan greets Master."
 
-Ling Yuefeng put down his brush, came around the desk and raised him by the arms. "Get up. The ceremony is in ten days, when the elders who are away have come back, and you can kowtow to me properly then, in front of everyone. In this room a bow is enough. How is your grandfather? And your family?"
+Ling Yuefeng put down his brush, came around the desk with a warm smile and raised him by the arms. "Haha, get up, get up. The ceremony is in ten days, when the elders who are away have come back, and you can kowtow to me properly then, in front of everyone. In this room a bow is enough. How is your grandfather? And your family?"
 
 Yuan told him the truth. His brother had been expelled from the Xiao Clan and had left for New Moon City at first light, on foot. The Clan Master hated the Fifth Elder's house because of what had been done to his son, and with both grandsons gone, Grandfather and Little Aunt were alone in that clan.
 
@@ -129,19 +131,19 @@ Yuan gave it to him. The Master's Profound Energy entered his meridians, gentle 
 
 "Chu Yueli, Master."
 
-"Chu Yueli…" At that name Ling Yuefeng was silent for a moment, and he looked toward the window. Yuan did not know why, and he did not ask. Then the Master looked back at him with the same gentle face as before.
+"Chu Yueli…?" At that name Ling Yuefeng was silent for a moment, and he looked toward the window. Yuan did not know why, and he did not ask. Then the Master looked back at him with the same gentle face as before.
 
 "From the third level to the fifth in four days, with Frozen Cloud energy running through your arms. How did it happen?"
 
 "My wife and I cultivate together, Master. Her ice and my fire go round in one circulation, and that carried me up two levels." Yuan did not lower his eyes. "The rest of what happened in those four days concerns her and her sect. I gave Senior Chu my word that I would not speak of it, and I mean to keep it."
 
-Ling Yuefeng looked at him for a long time. "Then keep it. I will not make my disciple break his word to Frozen Cloud on his first day at the Villa." The corner of his mouth lifted slightly. "If Frozen Cloud Immortal Palace wants something from you, its people will come to the Villa and tell me themselves."
+Ling Yuefeng looked at him for a long time. "Then keep it. I will not make my disciple break his word to Frozen Cloud on his first day at the Villa." He chuckled. "If Frozen Cloud Immortal Palace wants something from you, its people can come to the Villa and tell me themselves!"
 
 He let go of Yuan's wrist and went back behind the desk. "Elder Gu tells me that in your clan's hall you put three Sheath Swords in front of an Elder's throat, brow and heart. Show me one."
 
 Yuan opened his right hand. A point of white light appeared above his palm and lengthened into a small, sharp sword, no longer than a finger, made of nothing but his sword aura.
 
-Ling Yuefeng watched it for several breaths. "That is your own art, and I will not put it into the Villa's manuals. But look at me instead of at it."
+Ling Yuefeng watched it for several breaths, and his eyes lit up. "Mn… not bad. Not bad at all. That is your own art, and I will not put it into the Villa's manuals. But look at me instead of at it."
 
 Yuan looked up at his master, and the point of the Sheath Sword drifted a little to one side.
 
@@ -165,7 +167,7 @@ Yuan looked at the ring for a moment. Spatial rings were so costly that no one i
 
 "Thank you, Master!" He raised his head, and his eyes were bright. "Master… one week's issue. If I use all of it in three days, may I draw the next one early?"
 
-Ling Yuefeng looked at him for a moment. "If you can use all of that in three days without bursting your meridians, come and tell me, and we will talk about it. Get up. I said a bow was enough." He picked up his brush again. "Go with Elder Gu and rest. Tomorrow you start with your father's Five Returning Forms. Elder Gu says your changes from one form to the next are still rough."
+Ling Yuefeng stared at him for a moment, and then he burst out laughing. "Hahaha! If you can use all of that in three days without bursting your meridians, come and tell me, and we will talk about it! Get up. I said a bow was enough." He picked up his brush again. "Go with Elder Gu and rest. Tomorrow you start with your father's Five Returning Forms. Elder Gu says your changes from one form to the next are still rough."
 
 Gu Yunting took him down to the terrace below the Master's. On the path, two disciples in the grey of the inner court stepped aside for the elder and bowed, and then their eyes went to the white jade token at Yuan's belt and stayed there.
 
@@ -173,7 +175,7 @@ Gu Yunting took him down to the terrace below the Master's. On the path, two dis
 
 "The Master hasn't taken a personal disciple outside his own family in thirty years. I've been asking Elder Zhuang's line to put my name forward for four."
 
-Yuan heard both of them. He did not turn round, but the corner of his mouth went up.
+Yuan heard both of them. He did not turn round, but the corner of his mouth went up. *Thirty years? Then I'd better be worth it!*
 
 Gu Yunting stopped at a courtyard behind a white wall. It had eight rooms around a stone yard, with trees, a pavilion, a small pond and a weapon rack holding a dozen kinds of weapons, and beyond the pond was a practice ground of its own. Behind the main room a stair went down into the rock to a stone door with no lock and no handle. When Yuan held up his token, the door opened.
 

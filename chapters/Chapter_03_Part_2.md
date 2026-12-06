@@ -108,7 +108,7 @@ Yuan stood at the closed door with his back to her, and before his eyes he still
 
 "You made an enemy of the Second Elder today," Xia Qingyue said.
 
-"He was one already. Now he simply knows that I know it." He did not turn around. "I wanted to cut out his tongue."
+"He was one already. Now he simply knows that I know it." He did not turn around. "I wanted to cut out his tongue!"
 
 "I know. I saw the candle flames lean toward you in the hall." She paused. "Good. I did not marry you to watch you swallow insults."
 
@@ -128,9 +128,9 @@ He filled both cups, sat down beside her on the edge of the bed and held one out
 
 She took it without a word. Their arms crossed, the red thread pulled tight between the two cups, and they drank at the same moment, so close that he could feel the cold of her sleeve against his wrist.
 
-"Half this clan is waiting to hear that you won't let me near you tonight," he said, and set the empty cup down on the table. "They can wait for the rest of their lives."
+"Half this clan is waiting to hear that you won't let me near you tonight," he said, and set the empty cup down on the table. "They can wait for the rest of their lives!"
 
-"The first beauty of Floating Cloud City," he murmured. "Those words are far too small for you."
+He looked at her face in the candlelight again. "The first beauty of Floating Cloud City," he murmured. "Those words are far too small for you."
 
 "And you are exactly as sweet-tongued as the city says." She rose from the bed. "That has always been your problem."
 
@@ -146,7 +146,7 @@ She stopped three steps from him and looked up into his face.
 
 She did not deny it. "And whenever you look at me, your eyes still say what they have said since you were twelve: that you want me."
 
-"That will never change." He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "You'll have to get used to it."
+"That will never change! Never!" He took the three steps she had left between them, until she had to tilt her head back to keep looking at him. "You'll have to get used to it, Qing Lian. Hehe…"
 
 For a moment neither of them moved.
 
@@ -164,7 +164,7 @@ She studied his face a while longer.
 
 "Are you still holding it in?"
 
-He gave a short laugh, thinking she meant the hall. "The anger? I spent most of it on the Second Elder."
+He gave a short laugh, thinking she meant the hall. "The anger? Ha! I spent most of it on the Second Elder."
 
 "Not the anger."
 
@@ -174,7 +174,7 @@ A thread of cool Profound Energy entered him, gentle this time, and moved slowly
 
 "You have been at the bottleneck of the fourth level of the True Profound Realm since dawn," Xia Qingyue said, "since the moment a servant came galloping to my gate." Her eyes did not leave his. "Fear can push a bottleneck like that. So can anger, and so can other things… and you have been holding it shut by force all day."
 
-"I wasn't going to break through on a horse with half the city watching." One corner of his mouth tilted up. "Some things I would rather do in private… with my wife."
+"I wasn't going to break through on a horse with half the city watching!" One corner of his mouth tilted up. "Some things I would rather do in private… with my wife."
 
 "No." Her fingers stayed where they were. Her cool energy went on moving through him, and wherever it went, his Scarlet Flame blood rose to meet it, but this time he kept it firmly under control, and the two Profound Energies pressed against each other without tearing. "The ceremony is over," said Xia Qingyue, "and no one from the city can see you in this room. Break through now."
 

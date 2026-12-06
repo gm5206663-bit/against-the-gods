@@ -1,5 +1,7 @@
 # Chapter 22 — Class One (Part Two)
 
+<!-- Part Two of Chapter 22. The card and the chapter notes are at the top of Part One (Chapter_22_Part_1.md); the Footer below covers the whole chapter (W-140). -->
+
 # Part Two
 
 ## The Outer Valleys
@@ -8,15 +10,17 @@ The stream under the second ridge was shallow and fast, and it ran over flat bro
 
 "It went into the water here," he said. "Did it come out upstream or downstream?"
 
-"Senior Brother, they said they looked both ways," Ling Jie said.
+"But Senior Brother, they said they looked both ways!" Ling Jie said.
 
 "They looked for a track. It's had half a month to learn that men follow tracks." Yuan crouched and put his face close to the water. The air over the stream smelled of wet stone and ferns. Under that, faint and stale, there was something else. It was the smell of burned fur, and he knew that smell, because it was his own fire that had burned it. "Downstream."
 
-They went down the middle of the stream, in the water, for most of a kilometre. Yuan stopped twice to breathe in, and twice he went on. At the third stop the smell was gone, and he climbed out on the left bank, walked back twenty paces, and found it again on a stone at the water's edge, where a paw had pressed moss flat. From the stone the smell went up a dry gully choked with fallen pines.
+They went down the middle of the stream, in the water, for most of a kilometre. Yuan stopped twice to breathe in, and twice he went on, and at the third stop the smell was gone. He climbed out on the left bank, walked back twenty paces, and found it again on a stone at the water's edge, where a paw had pressed moss flat. From the stone the smell went up a dry gully choked with fallen pines.
 
-Ling Jie looked at the gully, and then at him. "How do you do that?"
+Ling Jie looked at the gully, and then at him, his round eyes growing rounder. "H-how do you do that? Are you a dog?"
 
-"I burned it. I know what it smells like."
+"I burned it," Yuan said. "A cook always knows his own dish."
+
+"…That's disgusting."
 
 Here, below the second ridge, the outer disciples hunted. The ground was cut by a hundred trails, and on most of them were footprints of men. On this gully there were none. Yuan stood at its mouth and let his sense of where things stood go out into it.
 
@@ -26,25 +30,27 @@ Three hundred paces up, under the roots of a fallen pine, something large lay st
 
 "It's there," he said quietly. "Under the third fallen pine on the left. It knows we're here."
 
-Ling Jie drew his sword. His knuckles were white on the hilt. "What do I do?"
+Ling Jie drew his sword. His knuckles were white on the hilt, but his chin went up. "Hmph! A wolf with one eye. This young master isn't afraid of… of… What do I do?"
 
-"It will come at you, not at me," Yuan said. "You're the smaller. It's starving and half blind, and it has learned that men who hunt alone can be eaten. When it comes, I'll turn it once. Then it's yours."
+"It will come at you, not at me," Yuan said. "You're the smaller of us, It's starving and half blind, and it has learned that men who hunt alone can be eaten. When it comes, I'll turn it once. Then it's yours."
 
-"Mine?"
+"M-mine?!"
 
-"Your father said you do what I say. I'm saying it."
+"Your father said you do what I say, and I'm saying it. Or would you rather tell your mother you watched?"
+
+Ling Jie's face changed. "…Mine."
 
 They went up the gully side by side. At a hundred paces the wolf stopped pretending. It came out from under the pine all at once, low and fast and silent, a grown Ironback Blue Wolf with the iron ridge down its back and the whole right side of its head burned bare and black. Its right eye was a white blister. It came at Ling Jie, exactly as Yuan had said.
 
 Yuan stepped across in front of Ling Jie and struck with the first stage of the Heaven's Might Sword Art, not the second. He did not need the second. Hengliu hit the wolf's iron ridge at an angle and the energy of the stroke went into its body and turned it, so that its jaws closed on air a step to the left of Ling Jie's shoulder. In the same breath one of the Sheath Swords left the sheaths at his back, and it went through the wolf's left forepaw and pinned it to the floor of the gully.
 
-The wolf screamed and tore its paw free in a single wrench, leaving blood and fur on the stones. The sword sprang back to Yuan's back. The wolf backed off three paces on three legs, and its one good eye moved from Yuan to Ling Jie.
+The wolf screamed and tore its paw free in a single wrench, leaving blood and fur on the stones. The sword sprang back to Yuan's back, and the wolf backed off three paces on three legs, and its one good eye moved from Yuan to Ling Jie.
 
 Yuan lowered Hengliu. "Ling Jie. Yours."
 
 The dragon's fire stayed where it was inside him. He could have burned the beast's other eye out before it took a step. But Ling Jie was beside him, Ling Jie told his whole family everything he saw, and his mother's blood was not the Villa's to know about.
 
-Ling Jie swallowed. Then he raised his sword and made the form he had made every morning for ten days.
+Ling Jie swallowed hard, then raised his sword and made the form he had made every morning for ten days.
 
 "Heaven's Might Sword Formation — Elegant Upheaval!"
 
@@ -54,19 +60,19 @@ Ling Jie moved his feet a whole step.
 
 The crossing moved with him, and the wolf's jaws went into the place where it had been and found empty air full of sword aura. It twisted, bleeding from a dozen cuts, and came at Ling Jie again from the blind side. This time he did not meet it. He laid the flat of his blade against the side of its jaw as it came and let its own weight carry it past him, and as it went by with the burned side of its head turned toward him, he struck with the first stage of the Heaven's Might Sword Art, down behind the ear where the ridge ended.
 
-The wolf ran two more steps with its head half cut through, and fell.
+The wolf ran two more steps with its head half cut through, and then it fell and did not move again.
 
-Ling Jie stood over it for a long moment, breathing hard, with his sword still raised, and then he turned around with a grin all over his round face.
+Ling Jie stood over it for a long moment, breathing hard, with his sword still raised. Then he turned around, and a grin spread all over his round face.
 
-"This young master killed a wolf at the second level of the Spirit Profound Realm!"
+"I… I killed it. I killed it! Hahaha! This young master killed a wolf at the second level of the Spirit Profound Realm! Senior Brother, did you see?!"
 
 "A wolf with a burned face, one eye, three legs and half a month of hunger," Yuan said.
 
-"You're going to tell everyone that part, aren't you?"
+Ling Jie's grin froze. "…You're going to tell everyone that part, aren't you?"
 
 "Only your father." Yuan came over and looked at the dead wolf's neck. "You turned it aside. With the flat. You didn't block it."
 
-"I…" Ling Jie looked at his own sword as if it had done it without him. "You do that. Backwash. You do that to my strokes every morning. I couldn't do it to a stroke yet, so I did it to the wolf."
+"I…" Ling Jie looked at his own sword as if it had done it without him. "You do that! Backwash! You do that to my strokes every single morning. I can't do it to a stroke yet, so… so I did it to the wolf."
 
 "A wolf's easier than a stroke," Yuan said. "It's still more than you could do a month ago. Cut the core out. It's your kill."
 
@@ -80,7 +86,7 @@ The steward stepped forward, weighed the core in his hand, and wrote it in the r
 
 Zhuang Kui looked at the core for a long time before he stood up.
 
-"The Master's disciple keeps his word," he said. "Good. Very good." He walked out without looking at anyone.
+"The Master's disciple keeps his word," he said. "Good. Very good…" He walked out without looking at anyone.
 
 That evening Yuan took five Bone Quenching Pellets out of the twenty-eight in his spatial ring and gave them to the beast steward. "For the outer disciple with the shoulder," he said. "The pellet store gives what his physician asks. These are from me. Don't say they're from the Master's disciple. Say they're from the one who burned the wolf."
 
@@ -126,65 +132,71 @@ Yun Che followed his finger to a broad-shouldered youth crossing a courtyard.
 
 ## A Hundred in the Open
 
-From the morning of day 207, Ling Jie came to the practice ground at dawn with his sword and his breakfast, still proud of his first kill, and the Master made the two of them exchange Elegant Upheaval once before they ate, as before.
+From the next morning on, Ling Jie came to the practice ground at dawn with his sword and his breakfast, still so proud of his first kill that he told the story to the gate disciple, the cook and two passing elders before the sun was up. The Master made the two of them exchange Elegant Upheaval once before they ate, as before.
 
-On the first morning Ling Jie moved the crossing a whole step before Yuan's silhouettes arrived, as he had in the gully. Yuan's silhouettes went through anyway, because he had seen Ling Jie's feet begin to move and laid his own lines where the crossing would be, not where it had been. Ling Jie threw down his sword and shouted, and picked it up again.
+On the first morning Ling Jie moved the crossing a whole step before Yuan's silhouettes arrived, exactly as he had in the gully. Yuan's silhouettes went through anyway, because he had seen Ling Jie's feet begin to move, and laid his own lines where the crossing would be, not where it had been.
 
-On the third morning Yuan's form threw sixty silhouettes. On the sixth it threw ninety. He did not try to make more by pouring more energy into the sword. He made more by knowing where each line would run before it left the blade, and laying each one where no other line would meet it, the way he had laid the first few dozen. Every day the number of lines he could hold in his mind at once grew, and the silhouettes grew with it. At no point did any three of them meet.
+"That's cheating!" Ling Jie threw down his sword. "You can't hit where I'm *going* to be!"
 
-"Ninety," Ling Jie counted, and scowled. "It took me two years to make ninety."
+"Then stop telling me where you're going with your feet before you go there."
 
-"And you made them by throwing energy at the sword until it split," the Master said. "He is making his one at a time. When he has hundreds, there will be nowhere in them to strike. Look at them, not at the number."
+Ling Jie opened his mouth, found nothing at all to say, and picked his sword up again, muttering under his breath.
 
-After the exchange, every morning, Yuan struck the second stage on the open ground and brought the energy back with the Returning Current Profound Art, stroke after stroke, with nothing around him but the morning air. Seventy-one became seventy-six. Seventy-six became eighty-two, and then eighty-nine. On the morning of day 214 the hurt outer disciple's great-uncle walked past the edge of the practice ground on his way to the main peak, slowed for a few strokes, and walked on without a word. That morning it was ninety-three.
+On the third morning Yuan's form threw sixty silhouettes, and on the sixth it threw ninety. He did not make more by pouring more energy into the sword. He made more by knowing where each line would run before it left the blade, and laying each one where no other line would meet it, the way he had laid the first few dozen. Every day the number of lines he could hold in his mind at once grew, and the silhouettes grew with it, and nowhere did three of them meet.
 
-The weekly issue came on its seventh day as always, and Yuan took the Profound Recovering Pellets after the strokes instead of before, because the Master's task was to bring the energy back by his own road, not by the pellets'.
+"Ninety," Ling Jie counted, and scowled. "It took me two years to make ninety!"
 
-On the morning of day 219 Ling Jie came with buns and his sword, and lost the exchange of Elegant Upheaval as usual, though Yuan's hundred and some silhouettes had to go round a crossing that Ling Jie moved twice in one form. Then Ling Jie sat down at the edge of the ground with his breakfast and began to count.
+"And you made them by throwing energy at the sword until it split," the Master said, smiling. "He is making his one at a time. When he has hundreds, there will be nowhere in them to strike. Look at them, Jie'er, not at the number."
 
-Yuan struck. He brought the energy back. He struck again.
+"Hmph, hmph! I *am* looking at them, and they're annoying to look at!"
 
-At forty his arm felt light. At seventy it was shaking, and the morning air around him gave him nothing, as it gave him nothing every morning. At ninety his Profound Veins were almost empty after each stroke, and the energy came home along his father's road a breath before the next stroke went out, and not a hair sooner.
+After the exchange, every morning, Yuan struck the second stage on the open ground and brought the energy home with the Returning Current Profound Art, stroke after stroke, with nothing around him but the morning air. Seventy-one became seventy-six, seventy-six became eighty-two, and then eighty-nine. One morning the hurt outer disciple's great-uncle walked past the edge of the practice ground on his way to the main peak, slowed for a few strokes, and walked on without a word. That morning it was ninety-three.
 
-Ninety-eight. Ninety-nine.
+The weekly issue came on its seventh day as always, and Yuan took the Profound Recovering Pellets after the strokes instead of before. The Master's task was to bring the energy back by his own road, not by the pellets'.
 
-The hundredth stroke went out, and the energy of the ninety-ninth was still on its way back up his arm when it left. He felt the two meet at his elbow and pass each other, the old energy going home and the new going out. The stroke finished. The energy came back. All of it.
+Five days later Ling Jie came with buns and his sword and lost the exchange as usual, though this time Yuan's hundred and some silhouettes had to go round a crossing Ling Jie moved twice in one form. Then Ling Jie sat down at the edge of the ground with his breakfast and began to count out loud.
+
+Yuan struck, brought the energy back, and struck again.
+
+At forty his arm felt light. At seventy it was shaking, and the morning air gave him nothing, as it gave him nothing every morning. At ninety his Profound Veins were almost empty after each stroke, and the energy came home along his father's road a breath before the next stroke went out, and not a hair sooner.
+
+"Ninety-eight… ninety-nine…"
+
+The hundredth stroke went out, and the energy of the ninety-ninth was still on its way back up his arm when it left. He felt the two meet at his elbow and pass each other, the old going home and the new going out. The stroke finished, and the energy came back, all of it.
 
 "A hundred," Ling Jie said, with a bun halfway to his mouth.
 
-Yuan did not hear him, because the barrier of the next level had broken open inside his body. It had been there under his Profound Veins since the night in the chamber, and a hundred strokes in the open had worn it through. His Profound Energy surged through the gap into a wider space and settled there, on the ground the nine strokes of the tribulation had laid, the way each level had settled since the summit. He stood on the practice ground with Hengliu at his side and let it settle, and the Master and Ling Jie watched him do it and did not say a word.
+Yuan did not hear him, because the barrier of the next level had broken open inside his body. It had been there under his Profound Veins since the night in the chamber, and a hundred strokes in the open had worn it through. His Profound Energy surged through the gap into a wider space and settled there, on the ground the nine strokes of the tribulation had laid, as each level had settled since the summit. He stood on the practice ground with Hengliu at his side and let it settle, and the Master and Ling Jie watched him without a word.
 
 When it was done, his Profound Veins held more than they had a moment before, and they were already full.
 
-The fourth level of the Spirit Profound Realm.
+It was the fourth level of the Spirit Profound Realm.
 
-Yuan laughed out loud, and the sound carried across the practice ground and down the slope.
+Yuan threw back his head and laughed, and the sound carried across the practice ground and down the slope.
 
-Ling Jie put the bun down. "You broke through. Here. Standing up. Without the chamber."
+The bun fell out of Ling Jie's hand. "Y-you… you broke through. Here?! Standing up?! Without the chamber?!"
 
-"The chamber gave me twenty-nine," Yuan said, still breathing hard. "I wanted the rest from out here."
+"The chamber gave me twenty-nine," Yuan said, still breathing hard, grinning from ear to ear. "I wanted the rest from out here."
 
-Ling Yuefeng came across the ground and stood in front of him. He looked at him for a long moment, from his face down to the sword in his hand.
+Ling Yuefeng came across the ground and stopped in front of him, and for a long moment he only looked at his disciple, and the smile on his face kept growing.
 
-"The hundredth stroke went out before the ninety-ninth was home," he said. "You felt them pass at your elbow."
+"Mn… not bad," he said. "Not bad at all." Then, just as gently: "The hundredth stroke went out before the ninety-ninth was home. You felt them pass at your elbow."
 
-"Yes, Master."
+Yuan's grin faltered. "…Yes, Master."
 
-"In this place that cost you nothing. On the arena it is half a breath in which you have nothing in your veins and a man in front of you who knows it. Ling Yun would know it." He said it without any sharpness at all. "A hundred is the task. A hundred with each one home before the next goes out is the art. Tomorrow, again."
+"Here it cost you nothing. On the arena, that half a breath is a moment with nothing in your veins and a man in front of you who knows it. Ling Yun would know it." He said it as easily as if he were talking about the weather. "A hundred is the task. A hundred with each one home before the next goes out is the art. Tomorrow, again."
 
 "Tomorrow, again," Yuan said, and bowed.
 
-The Master turned to go. Then he stopped, and spoke to the empty ground in front of him, as if to no one. "Elegant Upheaval. A hundred and some, and nothing gathered at the crossings. Hundreds, and then the next thing. That has not changed."
+The Master turned to go, then stopped and spoke to the empty ground in front of him, as if to no one. "Elegant Upheaval. A hundred and some, and nothing gathered at the crossings. Hundreds, and then the next thing. That hasn't changed." And he went up the slope humming.
 
-When he had gone, Ling Jie stared at Yuan for a while.
+Ling Jie stared at Yuan for a long while with his mouth open.
 
-"The fourth level," he said finally. "On the day of the bet we were both at the first. I'm still at the first."
+"The fourth level," he said finally. "On the day of the bet we were both at the first. I'm *still* at the first! This is unfair! Completely unfair!"
 
-"Then hurry up," Yuan said. "Your mornings are making me faster. I'd hate to have nobody to beat."
+"Then hurry up," Yuan said. "Your mornings are making me faster. I'd hate to run out of people to beat."
 
-Ling Jie threw a bun at him, and he caught it and ate it.
-
-That night he did the sum he did every time. Qingyue's letter had said the third level, written about day 183. Thirty-six days had passed since she wrote it. He did not know where she was now. But he knew where he was, and he knew that the next caravan would carry a letter that began with a number.
+Ling Jie threw a bun at him, and Yuan caught it and ate it.
 
 ## Lan Xueruo
 

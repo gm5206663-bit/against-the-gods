@@ -72,7 +72,7 @@ In the dark they sat down on the bed facing each other, cross-legged, still in t
 
 Yuan grinned in the dark.
 
-"Everyone says it's impossible," he said, "which only means nobody has done it yet." He held up his palms. "Let's be the first."
+"Everyone says it's impossible," he said, "which only means nobody has done it yet!" He held up his palms. "Let's be the first!"
 
 First they matched their breathing; hers was long and extremely even, and it took him an incense stick's time to follow it.
 
@@ -96,9 +96,9 @@ Xia Qingyue's body jerked violently, her face went white, and a thin line of blo
 
 He tried to pull his hands back, but her palms followed his and pressed hard against them.
 
-"Don't." Her eyes were open now, cold and furious. "If you break it now, the fire stays in my meridians."
+"Don't!" Her eyes were open now, cold and furious. "If you break it now, the fire stays in my meridians."
 
-Yuan clenched his teeth until his jaw ached. *Then I won't break it, and I won't let the blood decide for me either.*
+Yuan clenched his teeth until his jaw ached. *Then I won't break it… and I won't let the blood decide for me either!*
 
 He could not order a dragon's blood to stop, so he did the only thing left: he stopped feeding it, pulling his own Profound Energy back from his arms, thread by thread, and leaving his meridians open, with nothing to defend them.
 
@@ -126,7 +126,7 @@ The bottleneck inside him shook.
 
 Some time after midnight, both of them suddenly lifted their heads at the same moment.
 
-"Someone's here," she said.
+"Someone's here…" she said.
 
 "At the courtyard gate," said Yuan.
 
@@ -140,7 +140,7 @@ Fury surged through Yuan, the fire in his arms flared with it, and the whole cir
 
 He followed every footstep without opening his eyes, as they stood in the courtyard for a long time, moved along the wall toward Che's door, stopped, hesitated… and finally went back the way they had come, until the gate creaked.
 
-*Nine steps to the window, a long stop, then to Che's door.* Yuan fixed every one of them in his memory. *I'll know that step anywhere now, so walk past me in daylight, and see what happens.*
+*Nine steps to the window, a long stop, then to Che's door.* Yuan fixed every one of them in his memory. *I'll know that step anywhere now. Walk past me in daylight, then… and see what happens!*
 
 Her palms stayed against his, her ice-cold Profound Energy came into him again, and he took it in.
 

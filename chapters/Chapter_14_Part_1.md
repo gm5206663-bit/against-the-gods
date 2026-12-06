@@ -27,15 +27,15 @@ On the sixteenth day, Yuan woke before dawn and put on the robe the Villa Mistre
 
 Gu Yunting came for him while the sky was still grey. He looked Yuan up and down and straightened the belt that held Hengliu at his hip.
 
-"Your father never wore these colours," he said. "He was never of the Master's line. If he could see you in them now, he would laugh first, and then he would be very proud."
+"Your father never wore these colours…" he said. "He was never of the Master's line. If he could see you in them now, he would laugh first, and then he would be very proud."
 
 "Would he have wanted them, Elder?"
 
-"No." Gu Yunting laughed. "He said the Master's line had too many rules. Come. They are waiting."
+"Him? Never!" Gu Yunting laughed. "He said the Master's line had too many rules. Come. They are waiting."
 
 The square in front of the Heavenly Sword Ancestral Hall was already full. The disciples of the Villa stood in rows across the whole of it, hundreds of them, with the core disciples at the front and the newest at the back by the steps down the mountain. When Gu Yunting led Yuan between the rows, the whispering began at once and followed him all the way to the front.
 
-"That's him. The True Profound one."
+"That's him! The True Profound one…"
 
 "He took the third exchange from Ling Jie on his first morning. I was there."
 
@@ -47,7 +47,7 @@ Yuan heard all of it. At the last voice he turned his head, found the disciple w
 
 The man's face went purple. Someone behind him laughed and stopped at once. Gu Yunting, walking ahead, did not turn round, but his shoulders shook once. "Shao Kuan," he said quietly, so that only Yuan heard. "Twenty-one, the fourth level of the Spirit Profound Realm. He trains under the line of the hook-nosed elder you will see on the steps, and he has wanted the Master's eye since the day he came up the mountain. Now he will want your head as well."
 
-"Then he can come and ask for it, Elder," Yuan said.
+"Then he can come and ask for it, Elder!" Yuan said.
 
 Ling Yuefeng stood at the top of the steps before the closed doors of the hall, in a robe of plain dark blue. The Villa Mistress stood beside him in red and gold, as she had to stand on such a day, and her face showed nothing at all. To the left of the steps stood the Villa's elders, more than ten of them, Ling Wugou among them. Yuan did not know the others. Their eyes went over him one by one, measuring. One of them, a thin old man with a hooked nose, looked at him for only a moment and then looked away, as though there were nothing there worth looking at. Ling Yun and Ling Jie stood together at the end of the elders' line. Ling Jie gave him a broad grin. Ling Yun nodded once.
 
@@ -89,13 +89,13 @@ Ling Yuefeng opened a thick book bound in blue silk that lay on the altar, took 
 
 The elders looked at each other. Gu Yunting closed his eyes. Ling Yuefeng looked down at his kneeling disciple for a long moment.
 
-"That is not the same thing," he said at last. "I know the difference. Rise, Jiang Yuan."
+"That is not the same thing," he said at last, and a smile rose slowly on his face. "Mn… I know the difference. Rise, Jiang Yuan."
 
 Yuan stood up.
 
 As he rose, he saw what he had not seen on his knees. To the right of the altar, on a small stand of its own under a cover of clear crystal, lay a jewel the size of a pigeon's egg, pale blue and clear, and even from ten steps away a thread of cold came from it that had nothing to do with the cool of the hall. He knew that cold. It was the cold of the Frozen Cloud Arts in Qingyue's hand.
 
-Ling Jie, at the end of the elders' line, saw where he was looking. "The Jewel of Icy Song," he said under his breath. "Frozen Cloud's founder gave it to our founder. Father says it is the oldest promise the Villa keeps." His eyes went to his mother and back. "Mother never looks at it."
+Ling Jie, at the end of the elders' line, saw where he was looking. "The Jewel of Icy Song," he said under his breath. "Frozen Cloud's founder gave it to our founder. Father says it is the oldest promise the Villa keeps." His eyes went to his mother and back. "Mother never looks at it… never."
 
 Yuan looked at the jewel a moment longer, and then at the Villa Mistress, who was looking at the founder's tablet and nowhere else.
 
@@ -108,6 +108,8 @@ The hall was silent. Ling Yuefeng said nothing at all, and Zhuang Kui's face tur
 Ling Wugou came forward with a folded garment of thin grey silk.
 
 "An inner vest of profound silk," he said. "It will turn a blade of the Spirit Profound Realm. I heard about your shoulder." He went back to his place without another word.
+
+*Elder Ling… you really don't waste a single word, do you?* Yuan bowed to his back, deeply.
 
 Qiu Shouyi of the forging hall came next, a short, broad old man with burn scars on both forearms. He gave no gift. He held out his hands, and Yuan drew Hengliu and laid it across them. The old smith turned the sword to the light and ran his thumb slowly along the fine line on the blade, where he had mended the crack two years before.
 
@@ -125,7 +127,7 @@ Then they came out of the hall again, and the ceremony was over. The Villa Mistr
 
 Outside, Ling Jie pushed past two elders to reach him.
 
-"Senior Brother! Your arm has healed, hasn't it? I want a second match. The day after tomorrow, on the practice ground."
+"Senior Brother! Senior Brother! Your arm has healed, hasn't it? I want a second match! The day after tomorrow, on the practice ground!"
 
 "Tomorrow, if you like," Yuan said.
 
@@ -133,7 +135,9 @@ Outside, Ling Jie pushed past two elders to reach him.
 
 Ling Jie's face fell, then brightened. "The day after tomorrow, then!"
 
-"The day after tomorrow," Yuan said. "I'll be there at dawn."
+"The day after tomorrow," Yuan said. "I'll be there at dawn. Bring your breakfast, you'll need the strength."
+
+"Hmph, hmph! You'll see!"
 
 Ling Yuefeng, passing them on the steps, said, "Tomorrow at dawn, on the practice ground below my courtyard," and went on down.
 

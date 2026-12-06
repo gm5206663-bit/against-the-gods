@@ -80,7 +80,7 @@ An hour after sunrise, someone knocked on the door of the chamber.
 
 Yuan opened his eyes. Qingyue was already sitting up beside him, and the window paper was white with frost again.
 
-"This time she used the door," Yuan said. "Qing Lian, your master is learning manners."
+"This time she used the door!" Yuan said. "Qing Lian, your master is learning manners."
 
 "You told her it had one," Qingyue said, and got up to dress.
 
@@ -152,7 +152,7 @@ Her eyes moved to Yuan, and she stopped.
 
 "Heavenly Sword Villa has stood above my palace for several hundred years," she said slowly. "And it is the Villa's own disciple who has given us the girl who may end it."
 
-Yuan smiled. "Then the Villa will have to work harder, Senior. And I'll be standing in the Villa to watch it try."
+Yuan smiled. "Then the Villa will have to work harder, Senior! And I'll be standing in the Villa to watch it try."
 
 Chu Yueli looked at him without any expression. Qingyue lowered her head, and Yuan saw the corner of her mouth move.
 
@@ -210,7 +210,7 @@ Yuan drew the thread out and took the needle away. "That is six, Senior. Her ene
 
 Chu Yueli sat with her eyes closed for a long time. When she opened them, she looked first at her disciple, who was leaning against Yuan's shoulder with her eyes still shut, and then at Yuan.
 
-"Twenty-five," she said quietly. "In thirty years of cultivation, I opened two."
+"Twenty-five…" she said quietly. "In thirty years of cultivation, I opened two!"
 
 "There are twenty-nine more, Senior," Yuan said, and he grinned in spite of the frost on his hands. "When you want them, you know where to find Qingyue's husband."
 
@@ -222,7 +222,7 @@ Qingyue opened her eyes. Her hands were cold again for the first time in two day
 
 "The paired circulation," she said. "You felt it change at dawn."
 
-"I felt it. So did you."
+"I felt it! So did you."
 
 "I felt it." She rested her head against his shoulder again. "We will find out what it is when I come back."
 

@@ -102,11 +102,11 @@ The clan made way for them. The young men who had shouted *thief* an hour ago ke
 
 "I packed quilts," the old servant kept saying. "Old Hong packed quilts for the rear mountain, the good ones…"
 
-"Then unpack them, Uncle Hong," Lingxi said, and her voice cracked in the middle, but she steadied it. "I'm not going anywhere."
+"Then unpack them, Uncle Hong," Lingxi said, and her voice cracked in the middle, but she steadied it. "I'm not going anywhere!"
 
 In the Fifth Elder's courtyard Lingxi stopped under the pagoda tree and looked round as if she had been away a year. Then she went to Yuan and straightened his collar, hard, the way she did every morning when he came to breakfast untidy.
 
-"Stop looking at me like that, Little Yuan."
+"Stop looking at me like that, Little Yuan!"
 
 "I'm looking at you exactly the same as always…"
 
@@ -114,7 +114,7 @@ In the Fifth Elder's courtyard Lingxi stopped under the pagoda tree and looked r
 
 Yuan waited.
 
-"Sixteen years I called him nephew," Lingxi said, and her voice went very flat. "And now I don't know what to call him. I don't know what I'll say when I see him." She let go of the collar. "I'm going to make soup. Nobody is to come into the kitchen."
+"Sixteen years I called him nephew," Lingxi said, and her voice went very flat. "And now I don't know what to call him. I don't know what I'll say when I see him." She let go of the collar. "I'm going to make soup. Nobody is to come into the kitchen!"
 
 Lingxi went into the kitchen. A moment later they heard a pot hit the stove much harder than it needed to.
 
@@ -124,7 +124,7 @@ Xiao Lie lowered himself into his chair under the pagoda tree, slowly, like an o
 
 Yuan took it. The jade was warm from the old man's body.
 
-"Grandfather, you told the whole city that a Villa elder is coming."
+"Grandfather, you told the whole city that a Villa elder is coming!"
 
 "I did." Xiao Lie's mouth twisted. "Yunhai would have chosen fifteen years, Yuan'er, whether that fairy was standing on the step or not; he'd have chosen it and bowed to her while he did. A man like that needs a reason to be afraid tomorrow as well as today." He looked toward the great courtyard, where the shouting had stopped. "And now this house has made him lose face in front of the whole city twice in two days. He'll endure it, because he has to. And he'll wait for his chance."
 

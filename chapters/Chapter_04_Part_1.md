@@ -23,7 +23,9 @@ Xia Qingyue's two fingers stayed on his chest, and a thread of cool Profound Ene
 
 Then she stopped it: her cold Profound Energy, instead of retreating, settled in front of the bottleneck and wrapped around it in a thin layer, and the Profound Strength surging behind it calmed down at once.
 
-"Not yet," Xia Qingyue said. "Uncle Hong will knock before the hour is out, and once a breakthrough starts, it doesn't stop for a toast."
+Then footsteps crossed the courtyard outside and stopped short of the door.
+
+"Not yet, after all," Xia Qingyue said. "That is Uncle Hong… he will knock before the hour is out, and once a breakthrough starts, it doesn't stop for a toast."
 
 She withdrew her hand and sat back. "For three years you've wanted to know how strong my hands really are, and you never asked." She turned her right hand palm up between them. "Then look properly."
 
@@ -35,17 +37,17 @@ In a few breaths it had condensed into a crystal of ice the size of a plum, and 
 
 The ice crystal split, then broke into a dozen glittering pieces, and turned into mist before the pieces could fall.
 
-Yuan's eyes went wide, his heart jumping violently.
+Yuan's eyes went wide, his heart jumping violently. *Th-this… this is Elementary?!*
 
 Nobody in Floating Cloud City cultivated an Ice-attribute Profound Art, so ever since he was seven, when her hands first calmed the sword aura cutting through his meridians, he had told himself her blood simply ran cold, and his meridians had long since adapted to that cold until it felt like his own. It had never been her blood, but her Profound Energy.
 
 His mind was already running: of the four great sects of the Blue Wind Empire, only one was built on ice, and only one took nothing but women.
 
-"Frozen Cloud Immortal Palace," he said.
+"Frozen Cloud Immortal Palace!" he said.
 
 Her eyebrows rose very slightly. "…You guessed it."
 
-"When we were twelve you put frost on my sword in the middle of summer and told me it was dew." His heart was pounding, yet he grinned.
+"When we were twelve you put frost on my sword in the middle of summer and told me it was dew!" His heart was pounding, yet he grinned. "Dew, Qing Lian!"
 
 "My master is one of the Frozen Cloud Seven Fairies, who found me when I was twelve, and I've been her disciple ever since." She held his eyes steadily. "In this city, the only person who knows is my father, and now you are the second." After a moment she added quietly, "You should have been the first. I'm sorry for the three years."
 
@@ -73,9 +75,9 @@ He saw her make up her mind in less than a breath.
 
 "You're not angry?"
 
-"Angry?" A red-gold glint flashed through his dark eyes. "Now I know how high I have to climb." He leaned forward. "Spar with me before the month is out."
+"Angry? Hahaha!" A red-gold glint flashed through his dark eyes. "Now I know how high I have to climb!" He leaned forward. "Spar with me before the month is out."
 
-"You'd lose."
+"You'd lose…"
 
 "Today, perhaps, but a realm is only a number, and numbers can change." He grinned. "Mine changes tonight, and you've never seen everything I have, either."
 
@@ -83,7 +85,7 @@ Then her expression turned serious.
 
 "There's a rule, and you need to hear it from me." She folded her hands. "Frozen Cloud's first teaching is that the heart must be like a frozen cloud, and its disciples must stay pure while they cultivate; the Frozen Cloud Arts require it. The sect has never forbidden marriage, yet I am the first disciple in several hundred years that the Palace Master has allowed to marry, because she would rather allow it than lose me. The condition is that I stay as I am until my arts are complete, which will take years." Her eyes held his. "When that day comes, there are things I can give you, and things you can give me, that can only be given once, and not before."
 
-"Then we wait."
+"Then we wait!"
 
 "I know it won't be easy for you; I can feel how hot your body is from here."
 
@@ -97,7 +99,7 @@ She looked down at him for a long moment, and did not take her wrist back.
 
 "Young Master." Uncle Hong's voice came gently through the door. "The guests are waiting for the groom's toast."
 
-Xia Qingyue had already filled the two small cups tied together with a red thread. They crossed arms and drank the wedlock wine, each from the cup on the other's side; the wine was sweet and very strong, her wrist was cold against his, and his wrist was hot against hers.
+Xia Qingyue drew her wrist out of his hand and moved the two empty cups, still tied together by their red thread, to the middle of the table. As her fingers left him, her wrist was cold against his, and his wrist was hot against hers.
 
 "Go," she said, "and come back sober."
 

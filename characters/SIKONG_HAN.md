@@ -21,7 +21,6 @@
 | Kuangyun came through without two guards | Jasmine killed Xiao Ba and Xiao Jiu (B-38) | CANON + WORKING |
 | Nothing else changes | — | CANON |
 
-- **Look on the page (W-151):** About forty, a dark robe, a plain open face (canon Ch.60–61; on the page again in Chapter 23, W-151).
 
 ## 3 · Wants and fears (end of Chapter 23)
 

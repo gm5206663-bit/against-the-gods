@@ -156,11 +156,11 @@ Sikong Han took the tablet from him and turned it over in his hands. For a long 
 
 ## A Hundred Strokes
 
-On the night of day 194, Yuan's month came round again, and he went down into the cultivation chamber under the main peak for the second time.
+Fifteen days after the wolves, Yuan's month came round again, and he went down into the cultivation chamber under the main peak for the second time.
 
 The forearm the wolf had bitten had healed in four days. The three high-grade Bone Quenching Pellets were in his body now, and his bones were heavier and harder than they had been on the valley floor. The Profound Energy of the whole range gathered in the chamber as thick as it had the first time, and he sat in it with Hengliu across his knees and began the Master's task.
 
-Strike with the second stage. The moment the stroke ended, turn the Returning Current Profound Art and bring the energy back by his father's road. Strike again.
+Strike with the second stage; the moment the stroke ended, turn the Returning Current Profound Art and bring the energy back by his father's road; strike again.
 
 Up to forty the energy came back every time, because in that chamber the range's own Profound Energy poured into him while he waited. At sixty his arm was shaking. At eighty the stroke and the return had become a single movement, and he no longer thought about either. At ninety-four the energy came back so close behind the stroke that he could no longer feel the gap between them.
 
@@ -170,23 +170,25 @@ The Profound Energy in his veins surged, and he felt it pour through the broken 
 
 The third level of the Spirit Profound Realm.
 
-Yuan laughed aloud in the empty chamber, and the stone threw the laugh back at him.
+Yuan laughed aloud in the empty chamber, and the stone threw the laugh back at him. *Qing Lian, are you still a level ahead of me? Hahaha… let's see you write that again!*
 
-In the morning Ling Yuefeng came down to the practice ground. Yuan told him about the hundred strokes and the third level, and the Master listened without a word. Then he said, "Again. Here."
+In the morning Ling Yuefeng came down to the practice ground. Yuan told him about the hundred strokes and the third level, and the Master listened with a smile that grew wider and wider.
 
-On the open practice ground, with only the morning air around him and none of the chamber's gathered energy, Yuan struck the second stage and brought it back, struck and brought it back. Ling Jie came with breakfast, stopped at the edge of the ground and counted under his breath. Seventy-one came back. Halfway along his arm on the seventy-second, the energy ran out, and the stroke died in the air.
+"Mn, not bad… not bad at all," he said. Then, mildly: "Again. Here."
 
-"Seventy-one," the Master said. "The chamber gave you twenty-nine." He said it gently. "On the day of the tournament, there will be no chamber under the arena."
+On the open practice ground, with only the morning air around him and none of the chamber's gathered energy, Yuan struck the second stage and brought it back, struck and brought it back. Ling Jie came with breakfast, heard the news, wailed "The third level?! Already?!", and then stopped at the edge of the ground and counted under his breath. Seventy-one came back. Halfway along his arm on the seventy-second, the energy ran out, and the stroke died in the air.
+
+"Seventy-one," the Master said. "The chamber gave you twenty-nine." He said it gently, still smiling. "On the day of the tournament, there will be no chamber under the arena."
 
 "Then I'll come back tomorrow morning, Master," Yuan said, breathing hard. "And the morning after that, until it's a hundred out here too."
 
-"Good." Ling Yuefeng nodded towards the empty ground in front of him. "Now Elegant Upheaval."
+"Haha, good!" Ling Yuefeng nodded towards the empty ground in front of him. "Now Elegant Upheaval."
 
 Yuan raised Hengliu and made the form, as the Master had shown him more than twenty days before. The gathered sword energy burst apart into silhouettes, a few dozen of them, where Ling Jie's form threw hundreds. Every one of them still came from his one blade. But he knew where each line ran before it left the sword, and he laid the lines so that they spread evenly across the ground in front of him. At the three places where Ling Jie's silhouettes always crossed, and where he had broken Ling Jie's form twice, nothing gathered at all, and there was no single point for three Sheath Swords to strike.
 
-At the edge of the ground, Ling Jie stopped chewing. "Only a few dozen," he muttered. "But there's nowhere to hit them." He was quiet for a moment. "It took me six years to make hundreds."
+At the edge of the ground, Ling Jie stopped chewing. "Only a few dozen," he muttered. "Only a few dozen, and there's… there's nowhere to hit them." He was quiet for a moment, and then he burst out, "It took me six years to make hundreds! Six years!"
 
-"And you still cross them," his father said, without turning his head. "Tomorrow you will come at dawn with your sword as well as your breakfast." To Yuan he said, "A few dozen without the flaw is where you begin. Make hundreds without it, and then we will talk about the next thing."
+"And you still cross them, Jie'er," his father said cheerfully, without turning his head. "Tomorrow you will come at dawn with your sword as well as your breakfast." To Yuan he said, "A few dozen without the flaw is where you begin. Make hundreds without it, and then we will talk about the next thing."
 
 At the end of the month another Xia caravan came up to the Villa with goods for its stores, and the gate disciple brought Yuan a packet wrapped in oilcloth. Inside it were two letters. Xiao Lie's, in Lingxi's hand, said what the last had said: Uncle Hong's knee, the clan's new courtesy, and no word from Che.
 
@@ -204,7 +206,7 @@ The other was in small, straight characters.
 
 *Qingyue*
 
-Yuan read it twice. The day she wrote it, she had been a level ahead of him. Now he had reached the third level eleven days ago, and he was beside her again.
+Yuan read it twice, and burst out laughing. *Don't fall behind me…* The day she wrote it, she had been a level ahead of him. He had reached the third level eleven days ago, and he was beside her again.
 
 He turned the letter over. On the back, below the fold where the Xia steward would not see it, without her name, she had written one more line.
 

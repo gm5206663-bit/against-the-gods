@@ -118,37 +118,37 @@ The voice came from behind him, so loud that half the people on the steps turned
 
 ## The Southern Valleys
 
-On the morning of day 179, the month of Ling Jie's bet ended, and Ling Jie came to Yuan's gate before dawn with breakfast anyway.
+The month of Ling Jie's bet ended, and the next morning Ling Jie came to Yuan's gate before dawn with breakfast anyway.
 
 "The month was over yesterday," Yuan said, taking the box from him.
 
-"I said until I win." Ling Jie sat down on the step as if it belonged to him. "A man keeps his word."
+"Hmph! I said until I *win*." Ling Jie sat down on the step as if it belonged to him and folded his arms. "A man keeps his word! Mother said so."
 
 "Then you'll be bringing breakfast until the tournament." Yuan opened the box. There were two of everything again. "Your kitchen must be getting tired of me."
 
-"The kitchen thinks I eat for two now." Ling Jie took one of the steamed buns for himself and lowered his voice. "Did you hear? The beast stewards closed the inner ground of the southern valleys three days ago. A pack of grown Ironback Blue Wolves came up out of the deep south, twelve of them. The stewards counted the leader at the fourth level of the Spirit Profound Realm, higher than their kind ever grows in the near valleys, and two more at the third. Four inner disciples went in, two pairs, and both pairs came out hurt. One of them had his arm torn open to the bone."
+"The kitchen thinks I eat for two now. Mother is delighted, she says I'm finally growing." Ling Jie took one of the steamed buns for himself and lowered his voice. "Did you hear? The beast stewards closed the inner ground of the southern valleys three days ago. A pack of grown Ironback Blue Wolves came up out of the deep south, twelve of them. The stewards counted the leader at the fourth level of the Spirit Profound Realm, higher than their kind ever grows in the near valleys, and two more at the third. Four inner disciples went in, two pairs, and both pairs came out hurt. One of them had his arm torn open to the bone! Big Brother saw him carried in."
 
 Yuan stopped eating.
 
-"Now the inner ground is closed to anyone below the fifth level of the Spirit Profound Realm unless an elder gives leave," Ling Jie went on. "Big Brother says the elders will send someone at the end of the month. Father won't let me near it." He looked sideways at Yuan, and his face grew suspicious. "Why are you smiling like that?"
+"Now the inner ground is closed to anyone below the fifth level of the Spirit Profound Realm unless an elder gives leave," Ling Jie went on. "Big Brother says the elders will send someone at the end of the month. Father won't let me near it." He looked sideways at Yuan, and his face grew suspicious. "…Why are you smiling like that? Senior Brother? Senior Brother, don't you dare!"
 
-Yuan finished the bun in two bites and stood up.
+Yuan finished the bun in two bites, patted him on the head, and stood up.
 
 He found Gu Yunting on the practice ground before the sun had cleared the eastern peaks. The elder heard him out with his arms folded.
 
-"Twelve," Gu Yunting said. "The leader at the fourth level, and two at the third. You are at the second."
+"Twelve," Gu Yunting said. "The leader at the fourth level, and two at the third. And you are at the second. Have you lost your mind?"
 
-"Elder, the Master gave me a task," Yuan said. "Strike with the second stage and bring the energy back with the Returning Current Profound Art, a hundred times without stopping. In the cultivation room the wall waits for me. A wolf won't wait. And the Master's word is that the fire stays in the valleys. I can't use it with anyone at my back." He grinned. "If the elders send someone at the end of the month, the pack is theirs. Give me leave today, and it's mine."
+"Elder, the Master gave me a task," Yuan said. "Strike with the second stage and bring the energy back with the Returning Current Profound Art, a hundred times without stopping. In the cultivation room the wall waits for me. A wolf won't wait. And the Master's word is that the fire stays in the valleys. I can't use it with anyone at my back." He grinned. "If the elders send someone at the end of the month, the pack is theirs. Give me leave today, and it's mine. Elder, you wouldn't want two of the elders' men torn up for a pack I could have had, would you?"
 
-Gu Yunting looked at him for a long time. Then he took a strip of yellow paper from his sleeve, folded once, with lines of red script along it.
+Gu Yunting looked at him for a long time. "…Your father talked exactly like that," he said at last, "and I never once managed to say no to him either." He took a strip of yellow paper from his sleeve, folded once, with lines of red script along it.
 
 "A Sound Transmission Talisman," he said. "If you break it, I will hear it wherever I am, and I will come. And if I have to come, you will not set foot in the southern valleys again this year."
 
-"Then I won't break it." Yuan put it in his sleeve, bowed, and went.
+"Then I won't break it!" Yuan put it in his sleeve, bowed, and was gone before the elder could change his mind.
 
-The southern valleys lay four kilometres below the Villa's last summit, a broken country of grass and loose rock cut by dry stream-beds. The steward at the lodge read Gu Yunting's seal, wrote his name in the register and pointed with his brush. "They lie up in the long grass above the third stream-bed in the day," he said. "They hunt at dusk. If you go now, you will find them awake and hungry."
+The southern valleys lay four kilometres below the Villa's last summit, a broken country of grass and loose rock cut by dry stream-beds. The steward at the lodge read Gu Yunting's seal, wrote his name in the register and pointed with his brush. "They lie up in the long grass above the third stream-bed in the day," he said. "They hunt at dusk. If you go now, you'll find them awake and hungry… Young man, are you sure?"
 
-Yuan went now.
+"Awake and hungry is how I like them," Yuan said, and went.
 
 Halfway up the slope above the third stream-bed, he stopped. Nothing moved in the grass. But he knew where all twelve of them were, as surely as he knew where his own hands were. Nine lay in a loose ring across the slope above him, two hundred metres off, flat in the grass. Two of the larger ones lay further up, one on each side of the ring. The twelfth lay alone on a ledge of rock above them all, downwind, and it was the biggest.
 
@@ -184,7 +184,7 @@ A swordsman with the Sword Heart Body was never without a blade. He drove sword 
 
 Yuan pulled Hengliu out of the dead wolf's spine, and the other five came in over the bodies, with the smaller wolf of the third level at their head. He met them with the second stage. Six more times it went out, and five times the Returning Current Profound Art brought the energy back before the next stroke. The sixth he struck too soon after the fifth, and for a breath he was empty again, and the five dragon-shaped flames from his left hand had to hold the cleft until the energy came back. Two more wolves fell, the smaller one of the third level among them. The other three turned and ran back up the slope, burned.
 
-He counted. Eight of the pack lay in the cleft or across its mouth. The leader had not come down at all.
+He counted. Eight of the pack lay in the cleft or across its mouth… and the leader had not come down at all.
 
 He knew exactly where it was. It had come off its ledge while he fought, and now it stood at the mouth of the cleft, ten metres away, a head taller than any wolf of its pack, with an iron ridge on its back as broad as his hand. It had watched him spend his energy on its pack, and now it came, low and fast and without a sound.
 
@@ -206,9 +206,9 @@ He felt the barrier of the next level stir inside his body, very faintly, and he
 
 He cut the cores out of the eight bodies, and the leader's last.
 
-The steward at the lodge wrote them in the register one by one under his name, slowly, and when he came to the leader's core he weighed it in his hand and looked up at the boy in the torn robe for a long time. "The fourth level," he said. "The elders were going to send two men at the end of the month."
+The steward at the lodge wrote them in the register one by one under his name, slowly, and when he came to the leader's core he weighed it in his hand and looked up at the boy in the torn robe for a long time. "The fourth level…" he said. "The fourth level! The elders were going to send two men at the end of the month!"
 
-"Now they won't have to," Yuan said.
+"Now they won't have to," Yuan said cheerfully. "Write it carefully. I want every one of them counted."
 
 The pellet store's table gave three Bone Quenching Pellets for each core of the first and second levels of the Spirit Profound Realm and five for each core at the third. For the leader's core at the fourth level it gave three high-grade Bone Quenching Pellets. Yuan took all of them.
 
@@ -234,12 +234,18 @@ Gu Yunting nodded. "The Master's task is a hundred," he said. "At the tournament
 
 Yuan took it out of his sleeve, still folded, and gave it back.
 
-Gu Yunting looked at the unbroken paper in his hand, and for the first time since Yuan had known him, the corner of his mouth moved.
+Gu Yunting looked at the unbroken paper in his hand, and for the first time since Yuan had known him, the corner of his mouth moved. "Hmph. Brat."
 
 At dawn Ling Jie came with breakfast, saw the forearm and nearly dropped the box.
 
-"Twelve wolves!" he said. "Twelve, and the fourth level, and you didn't take me!"
+"Twelve wolves!" he shouted. "Twelve! And the fourth level! And you didn't take me! Senior Brother, you… you…!"
 
-"Your father wouldn't let you near it," Yuan said, and took the box.
+"Your father wouldn't let you near it," Yuan said, and took the box. "Next time I'll leave one for you."
+
+"You promise?!"
+
+"Mn. A small one."
+
+"Senior Brother!"
 
 <!-- Part One ends here. Part Two, with the Footer for the whole chapter, is Chapter_21_Part_2.md (W-140). -->

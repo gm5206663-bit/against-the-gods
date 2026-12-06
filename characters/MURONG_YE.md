@@ -17,7 +17,7 @@
 |---|---|---|
 | Nothing: he meets Che as in canon; what he hears of the Villa Master's personal disciple is Yuanba's boast | B-43 | CANON + WORKING (O088) |
 
-- **Look on the page (W-151):** Long straight black hair nearly to the waist; white robe, grey-patterned collar, silver cloud embroidery down one sleeve; a folding fan he snaps open and shut (manhua ch.54; Chapter 23, W-151).
+- **Look (corrected W-152):** none in the novel beyond nineteen, the Governor's son, and eyes that grow to the top of his head (canon Ch.63). The W-151 hair, robe and fan were the manhua's and are withdrawn.
 
 ## 3 · Wants and fears (end of Chapter 23)
 

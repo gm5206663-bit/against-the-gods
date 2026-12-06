@@ -78,71 +78,77 @@ On the night the Xia caravan came to the Villa, Yuan wrote his answer to Qingyue
 
 *Yuan*
 
-He folded it, sealed it, and gave it to the gate disciple at dawn on day 206 on his way to the practice ground.
+He read it over once and grinned at the second line, then folded it, sealed it, and gave it to the gate disciple at dawn on his way down to the practice ground.
 
-Ling Jie was already there, with a long sword on his back and a basket of steamed buns in his hand. He had come at dawn with his sword every morning since the Master told him to, ten mornings now, and every morning the Master had made the two of them exchange Elegant Upheaval once, form against form, before either of them was allowed to eat. Ling Jie's form threw hundreds of silhouettes and crossed them at three places, while Yuan's threw a few dozen and crossed them nowhere. Every morning the few dozen went through the hundreds at one of the three places, and every morning Ling Jie's round face went red.
+Ling Jie was already there, with a long sword on his back and a basket of steamed buns in his hand. For ten mornings now, by his father's order, the two of them had exchanged Elegant Upheaval once, form against form, before either was allowed to eat. Ling Jie's form threw hundreds of silhouettes and crossed them at three places, while Yuan's threw a few dozen and crossed them nowhere. And every morning the few dozen went straight through the hundreds at one of the three places, and every morning Ling Jie's round face went red.
 
-This morning it went red again, but at the last of the three places Ling Jie had moved his feet half a step before Yuan's silhouettes arrived, and the crossing had not been where it was the day before.
+This morning it went red again… but at the last of the three places Ling Jie had shifted his feet half a step before Yuan's silhouettes arrived, and the crossing was no longer where it had been the day before.
 
-"You saw that," Ling Jie said, panting. "I moved it. You still went through, but I moved it."
+"Ha! You saw that!" Ling Jie pointed at him, panting. "I moved it! You still went through, but I moved it! Hmph, hmph! Senior Brother, admit it!"
 
 "I saw it," Yuan said. "Tomorrow move it a whole step."
 
-The Master said nothing about it either way. But he did not tell Ling Jie he was wrong, and Ling Jie ate four buns.
+"A whole… a whole step?!"
 
-They were still eating when a disciple of the beast steward's lodge came running up the path to the practice ground and bowed to Ling Yuefeng. "Master, Elder Gu asks whether the Master's disciple can come to his hall. The two men the elders sent to the inner ground have come back."
+"Unless you'd rather keep losing your breakfast."
+
+The Master said nothing about it either way. But he did not tell his son he was wrong, either, and Ling Jie, beaming, ate four buns.
+
+They were still eating when a disciple of the beast steward's lodge came running up the path and bowed to Ling Yuefeng. "Master! Elder Gu asks whether the Master's disciple can come to his hall. The two men the elders sent to the inner ground have come back!"
 
 Gu Yunting's hall was full when Yuan came in.
 
-Two core disciples of the elders' courts stood before Gu Yunting's table in travel-stained robes, both at the Spirit Profound Realm and both older than Ling Yun. The beast steward stood at the side with his register under his arm. And on the other side of the hall, in a chair no one had offered him, sat Elder Zhuang Kui, with his hands on his knees.
+Two core disciples of the elders' courts stood before Gu Yunting's table in travel-stained robes, both at the Spirit Profound Realm and both older than Ling Yun. The beast steward stood to one side with his register under his arm. And across the hall, in a chair no one had offered him, sat Elder Zhuang Kui, his hands on his knees and his face like iron.
 
-Gu Yunting nodded to Yuan, and then to the two men. "Again, from the start. He should hear it from you."
+"Tell it again from the start," Gu Yunting said to the two of them. "He should hear it from your own mouths."
 
-The elder of the two bowed slightly toward Yuan, as a core disciple to the Master's own disciple. "Three wolves ran from the cleft," he said. "We picked up their trail in the inner ground four days ago. Two of them were together, both at the second level of the Spirit Profound Realm, both with their faces burned. We killed them on the second day. The third had gone off alone. Its track went over the boundary of the closed ground and down into the outer valleys, and there are a hundred trails in the outer valleys. We lost it." He paused. "The day before yesterday it came out on an outer disciples' hunting party below the second ridge."
+The elder of the two bowed slightly toward Yuan, as a core disciple to the Master's own disciple. "Three wolves ran from the cleft. We picked up their trail in the inner ground four days ago. Two were together, both at the second level of the Spirit Profound Realm, both with their faces burned… we killed them on the second day. The third had gone off alone. Its track crossed the boundary of the closed ground and went down into the outer valleys, and there are a hundred trails down there. We lost it." He hesitated. "The day before yesterday it came out on an outer disciples' hunting party below the second ridge."
 
-"How many?" Yuan said.
+"How many were in the party?" Yuan asked.
 
-"Four outer disciples. Three got away. The fourth was at the eighth level of the True Profound Realm. His shoulder is torn open to the bone. He will keep the arm. The physician says it will be three months before he can lift a sword with it."
+"Four outer disciples. Three got away. The fourth was at the eighth level of the True Profound Realm. His shoulder is torn open to the bone. He'll keep the arm, but the physician says three months before he can lift a sword with it."
 
-Zhuang Kui spoke without getting up.
+Zhuang Kui spoke without rising.
 
-"The fourth," he said, "is my brother's grandson." He looked at Yuan slowly, from his face down to the sword at his hip and back. "So the Master's disciple is here. Good. The whole Villa has heard how the Master's disciple went alone into a closed ground and killed nine wolves of a grown pack. The whole Villa has not heard how many he left alive with their faces burned, to run mad down into the valleys where boys of the True Profound Realm hunt."
+"The fourth," he said, "is my brother's grandson." He looked Yuan over slowly, from his face down to the sword at his hip and back up again. "So. The Master's disciple has come. Good! The whole Villa has heard how the Master's disciple went alone into a closed ground and killed nine wolves of a grown pack. What the whole Villa has not heard is how many he left alive with their faces burned, to run mad into the valleys where boys of the True Profound Realm hunt!"
 
-"Three," Yuan said.
+"Three of them," Yuan said calmly.
 
-"Three." Zhuang Kui nodded. "Elder Gu, I ask the inner court for a ruling. The southern valleys are closed to this disciple until the tournament. If he wants beasts, let him hunt them in a cage."
+"Three!" Zhuang Kui's hand struck the arm of his chair. "Elder Gu, I ask the inner court for a ruling. The southern valleys are closed to this disciple until the tournament. If he wants beasts so badly, let him hunt them in a cage!"
 
-The two core disciples looked at the floor, and the beast steward looked at his register.
+The two core disciples studied the floor, and the beast steward studied his register.
 
 "The closed ground was opened on my leave," Gu Yunting said evenly. "I knew there were twelve. I knew he was one man. If three ran, they ran on my leave. If the inner court wants a ruling, it may rule on me."
 
-"Elder Gu is generous," Zhuang Kui said. "Elder Gu did not leave the wolves alive."
+"Elder Gu is generous," Zhuang Kui said coldly. "But Elder Gu did not leave the wolves alive."
 
-Yuan turned to the elder of the two core disciples. "Senior Brother. Where did you lose it, exactly?"
+Yuan turned to the elder of the two core disciples as if the old man had not spoken. "Senior Brother. Where did you lose it, exactly?"
 
-The man looked at Gu Yunting, and Gu Yunting nodded. "The stream under the second ridge," he said. "It went into the water, and it did not come out where we looked."
+The man glanced at Gu Yunting, and Gu Yunting nodded. "The stream under the second ridge. It went into the water, and it didn't come out where we looked."
 
-"Elder Zhuang," Yuan said. He bowed properly to the old man, and his voice was perfectly polite. "The wolf is mine. I left it. I'll bring its core to this hall before dark today. If I come back without it, Elder Zhuang can have his ruling, and I won't speak a word against it."
+"Elder Zhuang." Yuan bowed to the old man, properly and politely, and when he straightened there was a smile on his face. "The wolf is mine. I left it, so it's mine to finish. I'll bring its core to this hall before dark today. If I come back without it, Elder Zhuang can have his ruling and his cage both, and I won't say a single word against either."
 
-Zhuang Kui's eyes narrowed. "And the Master will agree to that?"
+Zhuang Kui's eyes narrowed to slits. "Before dark? Boasting is easy. And the Master will agree to that?"
 
 "The Master agrees," Ling Yuefeng said from the door.
 
 No one had heard him come, but every man in the hall stood at once, and even Zhuang Kui rose from his chair.
 
-The Master came in and stood beside Gu Yunting's table. "A wolf that my disciple left on the mountain is his to finish," he said. "Today. Before dark, as he says." He looked at Zhuang Kui. "And the boy's shoulder is the Villa's debt, Elder Zhuang, not only your family's. The pellet store will give him what his physician asks."
+The Master came in and stopped beside Gu Yunting's table, mild as ever. "A wolf that my disciple left on the mountain is his to finish. Today, before dark, as he says." He turned to Zhuang Kui. "And the boy's shoulder is the Villa's debt, Elder Zhuang, not only your family's. The pellet store will give him whatever his physician asks."
 
-Zhuang Kui bowed. "The Master is fair," he said, and sat down again.
+Zhuang Kui's jaw worked for a moment before he bowed. "The Master is fair," he said, and sat down again.
 
-"Father." Ling Jie had followed the Master in and was standing straight behind him with his sword on his back and a bun still in his hand. "I'm going with Senior Brother."
+"Father!" Ling Jie had followed the Master in and stood rigidly straight behind him, his sword on his back and a bun still in his hand. "I'm going with Senior Brother!"
 
-The Master looked at his son for a moment.
+The Master looked at his son for a long moment without speaking.
 
-"One wolf at the second level," he said. "With its face burned and half a month of hunger in it. Go. Your Senior Brother leads, and you do what he says." He turned to Yuan. "Bring him back with both his arms."
+"One wolf at the second level," he said at last, "with its face burned and half a month of hunger in it. Go. Your Senior Brother leads, and you do what he says." He turned to Yuan. "Bring him back with both his arms."
 
-"I'll bring him back with breakfast for a month," Yuan said.
+"I'll bring him back owing me breakfast for a month," Yuan said.
 
-Ling Jie choked on his bun.
+Ling Jie choked on his bun. "W-what? Since when do I owe you…!"
+
+"Since just now," Yuan said, and walked out of the hall ahead of him.
 
 ## Sixteen Entrances
 

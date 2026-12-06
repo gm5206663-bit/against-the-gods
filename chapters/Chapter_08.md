@@ -23,7 +23,7 @@ Qingyue woke with warm hands.
 
 Yuan knew it before he opened his eyes, because her fingers lay against his chest under the quilt, and for four years the hour before dawn had turned those fingers to ice as the Frozen Cloud cold rose through her meridians. He lay still and felt them for a long while, and then he turned his face into the curve of her neck and breathed in, slowly, the faint cold scent of snow that never left her skin.
 
-"You're doing it again," she said, without opening her eyes.
+"You're doing it again," she said, without opening her eyes. "Shameless!"
 
 "Your hands are warm, Qing Lian…"
 
@@ -35,7 +35,7 @@ She opened her eyes and looked at him, very close, for a long moment. She was ab
 
 "Miss… Young Madam," Xia Dongling called through the door, breathless, "the heads of every great family in the city have been standing outside the clan gate since before the sky was light. The Xiao Sect's young master will come at nine, and the clan is called to the great courtyard at eight, every last person, and Uncle Hong says the Fifth Elder wants the young master in the front court now…"
 
-Yuan sighed into his wife's neck. Qingyue pushed him away with one warm hand and sat up.
+"Already?!" Yuan groaned into his wife's neck. Qingyue pushed him away with one warm hand and sat up.
 
 Uncle Hong was waiting in the front court with a lantern he had forgotten to put out, and his face was grey. Xiao Lie stood behind him under the old pagoda tree in yesterday's robe, with the red eyes of a man who had spent the whole night on his feet, and in his hand lay a slip of white jade the length of a finger, carved in the shape of a sword.
 
@@ -45,17 +45,17 @@ Yuan knew the token, because Elder Gu had left it with the old man last year, wh
 
 The Villa's elder would arrive tomorrow. At the bridal-chamber window her master had granted Qingyue a month, and Yuan had meant to spend every day of it beside her; now he would have to leave with the Villa's elder on the fifth day of their marriage.
 
-"Tomorrow…" Yuan said.
+"Tomorrow?!" Yuan said. "Tomorrow…"
 
 "Tomorrow." Xiao Lie closed his hand over the jade. "And there's something else you should hear from me. Last night, at the third hour, Xi'er came out of her room in black to steal that Powder, from a Clan Master who has carried the box inside his own robe since the Sect put it in his hands. I stopped her at her gate and took the clothes; they're folded on my chair," he said, with a jerk of his chin toward his own door. "Then I stood at her gate till dawn. And while I stood there, the old one in black, Moshan, was on the Clan Master's roof, looking at your window."
 
 Yuan's eyes narrowed, and he said nothing yet.
 
-"I'm the strongest man in this city," his grandfather said quietly. "I looked straight at him, and I sensed nothing at all on that roof." He put his hand on Yuan's shoulder, heavily. "The Sect won't touch you, Yuan'er. That old man said so at the gate, and he meant it. Think about what that means today."
+"I'm the strongest man in this city," his grandfather said quietly. "I looked straight at him, and I sensed nothing at all on that roof." He put his hand on Yuan's shoulder, heavily. "The Sect won't touch you, Yuan'er! That old man said so at the gate, and he meant it. Think about what that means today."
 
 Yuan thought about it for the space of three breaths.
 
-"It means that whatever the Sect came here to do, they'll do it to someone else in our house instead of me…" he said. "To Che, or to Lingxi."
+"It means that whatever the Sect came here to do, they'll do it to someone else in our house instead of me…" he said. "To Che, or to Lingxi!"
 
 Xiao Lie only looked at him and did not deny it.
 
@@ -87,7 +87,7 @@ Chengzhi's face went dark… and then his eyes slid past Che to Qingyue, and sta
 
 Yuan stepped half a pace sideways, between Chengzhi and his wife.
 
-"Brother Chengzhi," he said pleasantly. "Everyone says the Sect will pick you today, so keep your eyes on the Sect, which is in front of you." Then his voice turned flat and cold. "Yesterday a man reached for my wife, and you saw what happened to his hand."
+"Brother Chengzhi," he said pleasantly. "Everyone says the Sect will pick you today… so keep your eyes on the Sect, which is in front of you." Then his voice turned flat and cold. "Yesterday a man reached for my wife, and you saw what happened to his hand."
 
 Chengzhi's face went from dark to white. Yuan walked on without waiting for an answer.
 
@@ -103,13 +103,17 @@ He told them about the founder of their branch: an Elder's son by a serving girl
 
 His eyes went along the rows, and stopped on Xiao Chengzhi, and stayed. They passed over Yuan without stopping, and Yuan saw Moshan's eyes rest on the back of the young master's head as they did.
 
-"And the one I choose," Kuangyun said, "receives the Profound Opening Powder, so bring it out, Clan Master."
+"And the one I choose," Kuangyun said, "receives the Profound Opening Powder… so bring it out, Clan Master!"
 
 Xiao Yunhai dropped to his knees on the stone.
 
 "Young Master, this old one deserves death! I left the Powder overnight in the infirmary, to keep its strength among the herbs, and this morning it was gone!"
 
 The whole courtyard broke into noise.
+
+"Gone?! How can it be gone?"
+
+"A thief… there's a thief in the clan!"
 
 Yuan stayed where he was and watched his grandfather, who had gone still at the word *infirmary*, and Che, whose eyes had narrowed to slits. Yunhai's grief was too loud, and only an hour ago, under the pagoda tree, the old man had said that the Clan Master carried that box inside his own robe.
 
@@ -269,7 +273,11 @@ For a moment Yuan could not take in what the words meant. Then he looked at Che 
 
 Yuan's own blood was Jiang, and the whole city knew it.
 
-He walked out into the open space and stood beside Che, and the shouting faltered.
+"A bastard! A bastard wearing the Xiao name for sixteen years!"
+
+"Throw him out!"
+
+Yuan walked out into the open space and stood beside Che, and the shouting faltered.
 
 "Elder Xiao Li," he said, cheerfully. "I've lived in the Fifth Elder's courtyard since I was four years old, and every drop of blood in me is Jiang. The clan has fed me for twelve years too, and nobody in this courtyard has ever called me a bastard." He tilted his head. "So tell me, does this clan care about a man's blood, or about who stands behind him?"
 
@@ -301,7 +309,7 @@ Che nodded once. Then he knelt on the stone before the whole clan, the Xiao Sect
 
 "Grandfather, you raised me for sixteen years. This life is too short to repay it." He rose. "Blood or no blood, as long as you don't turn your back on me, I'm your grandson."
 
-Xiao Lie made one choked sound and could not speak. Lingxi had both hands over her mouth. At the side of the courtyard Yuanba took a step forward, and his father's hand closed on his arm and held him.
+Xiao Lie made one choked sound and could not speak. Lingxi had both hands over her mouth, and through them came a broken "Che'er…!" At the side of the courtyard Yuanba took a step forward with a shout of "Brother Che!", and his father's hand closed on his arm and held him.
 
 Che smiled at Lingxi, a small crooked smile that was only for her. Then he came back to Yuan and spoke so low that only his brother and the girl at his brother's side could hear.
 
@@ -315,7 +323,7 @@ He saw Che understand it: the Villa's elder was coming, and the brother who had 
 
 "Then guard them today," Che said, "while you're still here."
 
-"Today, I will guard them," Yuan said. "And anyone who reaches for them today will lose more than a hand."
+"Today, I will guard them," Yuan said. "And anyone who reaches for them today will lose more than a hand!"
 
 Che nodded, turned his back on the high seat, and walked toward the gate with his hands empty and his head up, while a hundred people of the Xiao Clan watched him go and not one of them said his name.
 

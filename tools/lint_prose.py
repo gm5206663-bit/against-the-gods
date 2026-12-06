@@ -309,13 +309,13 @@ def run():
         if "PERSONALITY TEST:" not in ch.footer:
             msg = f"{tag} PERSONALITY: the footer has no 'PERSONALITY TEST:' line — where do his traits and philosophy show? (W-45, WRITING §10)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
-        # VISUAL (W-151): "no good description… You don't even useing Manuha donghua". From
-        # style.visual_fail_from_chapter on, a draft footer must say what the manhua/donghua showed and
-        # where the prose uses it (places, faces, clothes, auras), or why no adaptation covers the span.
+        # VISUAL (W-151, corrected W-152): from style.visual_fail_from_chapter on, a draft footer must
+        # say which manhua/donghua pages were actually checked (or why none could be). The novel governs
+        # description; an adaptation checks beats and staging and adds no look the novel does not give.
         if ch.num >= style.get("visual_fail_from_chapter", 10**6) and ch.status != "accepted":
             vm = re.search(r"VISUAL TEST:\s*(PASS|FAIL)\s*—\s*(.+)", ch.footer)
             if not vm:
-                rep.bad(f"{tag} VISUAL: the footer has no 'VISUAL TEST: PASS — …' line — which manhua/donghua pages were seen, and where does the prose show the places, faces, clothes and auras? (W-151, WRITING §13)")
+                rep.bad(f"{tag} VISUAL: the footer has no 'VISUAL TEST: PASS — …' line — which manhua/donghua pages were actually checked against the novel's own description? (W-151, W-152, WRITING §13)")
             elif not re.search(r"manhua|donghua", vm.group(2), re.I):
                 rep.bad(f"{tag} VISUAL: the VISUAL TEST line names no manhua or donghua source (W-151, WRITING §13)")
         # CANON CADENCE (W-55): canon Ch.4-13 runs 11.5-17.9 words per sentence by this count

@@ -69,9 +69,9 @@ The high, thick wall of New Moon City rose in front of him, and people streamed 
 
 ## Ling Jie's Match
 
-Since day 18, Ling Jie had come to spar with Yuan on most mornings. In the first weeks he had sometimes taken one exchange of the three, and on those days he had gone back up the steps so happy that the disciples on the practice ground laughed at him. Since he broke through to the Spirit Profound Realm in the third month, he had taken one exchange, once, on the morning he came to boast of it. Yet every time he lost, he came back the next morning with his sword under his arm, as if the loss had never happened.
+Since Yuan's third week at the Villa, Ling Jie had come to spar with Yuan on most mornings. In the first weeks he had sometimes taken one exchange of the three, and on those days he had gone back up the steps so happy that the disciples on the practice ground laughed at him. Since he broke through to the Spirit Profound Realm in the third month, he had taken one exchange, once, on the morning he came to boast of it. Yet every time he lost, he came back the next morning with his sword under his arm, as if the loss had never happened.
 
-Yesterday, after the six Sheath Swords, he had put his match off by one day. On the morning of day 149 he was at Yuan's gate before the sky was light.
+Yesterday, after the six Sheath Swords, he had put his match off by one day. The next morning he was at Yuan's gate before the sky was light.
 
 "Senior Brother! Senior Brother, are you awake? You said today!"
 
@@ -127,7 +127,7 @@ Ling Jie stopped shaking his arm. He gripped his sword in both hands, and his fa
 
 His sword split into silhouettes that came at Yuan from three sides at once, and the whole square drew in its breath. None of the inner disciples watching could have taken it.
 
-But Yuan had seen this form twice before, on day 7, and he had seen its flaw then. Every silhouette came from the one sword, so they crossed at three points, and at those three points the formation was weakest. He knew where every silhouette on all three sides of him was, and his Sword Intent was already on the three points before the silhouettes reached them.
+But Yuan had seen this form twice before, in his first week at the Villa, and he had seen its flaw then. Every silhouette came from the one sword, so they crossed at three points, and at those three points the formation was weakest. He knew where every silhouette on all three sides of him was, and his Sword Intent was already on the three points before the silhouettes reached them.
 
 Six points of light left the sheaths in his body together. Three of them struck the three crossing points at the same instant, and the silhouettes of Elegant Upheaval scattered. The other three went on along their own lines, and one of them changed its line in the air. Then all six stopped. One hung a finger's width from Ling Jie's throat, one at his heart, and one at each wrist and each knee. Not one of them trembled, and Yuan had set all six without measuring.
 

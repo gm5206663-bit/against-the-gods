@@ -94,11 +94,11 @@ The lamp burned low in their chamber, and she sat on the edge of the bed in a pl
 
 She lifted the small icicle of carved jade that hung at her sash, so that he could see the last of the frost fading from it. "I sent word to Master before dinner."
 
-Yuan looked at the icicle, then at her, and slowly smiled. He had been about to ask her to do exactly that. "So the woman who froze my tea in my hand yesterday will be close tomorrow. For once, I'm glad of it."
+Yuan looked at the icicle, then at her, and slowly smiled. He had been about to ask her to do exactly that. "So the woman who froze my tea in my hand yesterday will be close tomorrow… For once, I'm glad of it!"
 
 "Master still hasn't forgiven you for the mark on my neck."
 
-"Your master can forgive me after Kuangyun has gone. Or not at all. The mark stays either way." His smile faded. "Grandfather heard the old one at the gate: the Sect won't touch the Villa's boy, or his wife. But a fool spoiled beyond reason doesn't always listen to his old men… and Yulong was walking at his side, whispering."
+"Your master can forgive me after Kuangyun has gone. Or not at all! The mark stays either way." His smile faded. "Grandfather heard the old one at the gate: the Sect won't touch the Villa's boy, or his wife. But a fool spoiled beyond reason doesn't always listen to his old men… and Yulong was walking at his side, whispering."
 
 "Lingxi told you," she said.
 
@@ -106,9 +106,9 @@ Yuan looked at the icicle, then at her, and slowly smiled. He had been about to 
 
 "Because you would have done exactly what you did."
 
-"Yes."
+"Yes!"
 
-"On the day the Xiao Sect arrived. With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, but he could hear how hurt she was underneath it. "I threw him over a wall! I had already answered him."
+"On the day the Xiao Sect arrived! With Grandfather made to stand over the Clan Master before the whole clan." Her voice stayed cool and even, but he could hear how hurt she was underneath it. "I threw him over a wall! I had already answered him."
 
 "You answered him for yourself, Qing Lian." Yuan reached out and took her hand from the icicle and held it. "I answered him for me. If a man reaches for my wife, he loses that hand. That's the price, and every man in this city should know it before he lifts one." He turned her palm up and looked at the healing scald across it, the mark of the wedding night, and he lowered his voice. "And the next time someone reaches for you, tell me the same day."
 
@@ -120,7 +120,7 @@ He kissed the inside of her wrist, where Yulong's fingers had meant to close, an
 
 "Thirty-two sealed Profound Entrances are left," she said. "You talk too much."
 
-He laughed, and closed his eyes.
+"Hahaha… yes, Madam!" He laughed, and closed his eyes.
 
 That night he went faster than he had the night before, because he knew her now. He moved a needle from meridian to meridian, and the same sense that told him where people stood let him set each needle at the right depth without searching. The thread of Scarlet Flame had already adapted to her cold and ran beside her Frozen Cloud Profound Energy without resistance. At each sealed Profound Entrance it stopped, touched the seal, and waited until the ice around the entrance began to loosen. Then it was her own Profound Energy, not his fire, that pushed the last of the seal aside and flowed in, and the Profound Entrance opened. After each one he held still while she ran her art once through the new path to fix it, and then he moved on to the next entrance, and the one after that. Sweat ran down his jaw as he held down the heat of his blood straining after the thread. Her hands in his went from cold to cool, and once she drew a sharp breath and his grip tightened, and she said, "Go on," before he could ask.
 
@@ -130,7 +130,7 @@ By the time the lamp guttered out, fourteen more of her thirty-three sealed Prof
 
 Eighteen sealed Profound Entrances were left. He meant to finish them tomorrow night.
 
-At the hour of the tiger the Frozen Cloud cold rose in her again, but now her own Profound Energy flowed freely through the newly opened entrances where the cold used to gather, and the cold soon subsided. Yuan felt it go, with his face in the curve of her neck. She lay quietly in his arms in the dark, and once, just before she slept, she said, "I am not sorry about his hand."
+At the hour of the tiger the Frozen Cloud cold rose in her again, but now her own Profound Energy flowed freely through the newly opened entrances where the cold used to gather, and the cold soon subsided. Yuan felt it go, with his face in the curve of her neck. She lay quietly in his arms in the dark, and once, just before she slept, she said, "I am not sorry about his hand…"
 
 ## The Black Clothes
 

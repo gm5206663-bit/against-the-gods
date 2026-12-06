@@ -213,7 +213,7 @@ Yuan reached the gate of their courtyard at the same moment Grandfather did.
 
 Xiao Lie came up the path at a stride that was nearly a run, and he had not fully drawn in his Spirit Profound aura, so the leaves of the courtyard tree trembled as he passed beneath it. Uncle Hong, the Fifth Elder's old housekeeper, was at his shoulder, and behind them came Doctor Situ with his medicine chest, puffing and dignified, the first physician of Floating Cloud City dragged out of bed before dawn by the strongest man in it.
 
-Grandfather saw Yuan and said only, "Come."
+Grandfather saw Yuan and said only, "Come!"
 
 Inside the room a voice said, easy and a little hoarse, "Little Aunt, is Grandfather back?"
 
@@ -239,7 +239,7 @@ Situ's eyes went to Yuan in the doorway, mud-splashed riding coat and all, and h
 
 "And the groom himself! Young Master Jiang, my congratulations… the first beauty of Floating Cloud City and its first young genius, under one roof! The heavens arranged this one with their own hands. Hohoho!"
 
-"The heavens and her father," Yuan said. "I'll thank them both tonight."
+"The heavens and her father," Yuan said. "I'll thank them both tonight!"
 
 Situ laughed loudly, to flatter the Fifth Elder.
 
@@ -277,7 +277,7 @@ Grandfather's white brows lifted, and his face softened. "Did she, now…"
 
 "She did." Yuan could not keep the pride out of it.
 
-"Then we won't make her wait long." Xiao Lie glanced at the window, where the sky had turned pale with dawn. "The hour's close, and Yuan'er, you look like you've ridden through a pigsty, so go and change into your wedding clothes while I see to the procession." He looked back at Che, and his voice gentled. "Che'er, you can rest today, and nobody will say a word. Or if you'd like, I'll have a carriage put at the back of the procession, and…"
+"Then we won't make her wait long!" Xiao Lie glanced at the window, where the sky had turned pale with dawn. "The hour's close, and Yuan'er, you look like you've ridden through a pigsty, so go and change into your wedding clothes while I see to the procession." He looked back at Che, and his voice gentled. "Che'er, you can rest today, and nobody will say a word. Or if you'd like, I'll have a carriage put at the back of the procession, and…"
 
 "A carriage?" Che laughed. "Of course I'm riding a horse!"
 
@@ -297,7 +297,7 @@ Then he went out.
 
 Yuan crossed the room, took his brother by both shoulders and shook him once, hard, to make sure he was really solid.
 
-"Ow," said Che, and then he looked up and grinned. "Go on, Brother, you smell like a horse, and Little Aunt will kill you if you're late."
+"Ow!" said Che, and then he looked up and grinned. "Go on, Brother, you smell like a horse, and Little Aunt will kill you if you're late."
 
 "I will," Lingxi said.
 

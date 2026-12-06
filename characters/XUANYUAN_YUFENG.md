@@ -20,7 +20,7 @@
 | She must stand beside the Master and take the boy's tea at the ceremony | the rules of the Master's line (Chapter 14, O078) | WORKING |
 | "Frozen Cloud witch" — canon's word in her mouth — said of Qingyue twice, once to his face | Ch.235's word; B-40 | WORKING (O083, O085) |
 
-- **Look on the page (W-151):** In the elders' hall (Chapter 23): looks about thirty, deep purple robes with silver-thread flowers at sleeve and hem, a green jade hairpin, slanting crescent brows; her hand closes on the silver flowers at the witch's line (canon Ch.202's flowered dress and brows; W-151).
+- **Look (corrected W-152):** slanting crescent eyebrows and a meaningful smile (canon Ch.202). The W-151 purple robes, silver flowers and jade hairpin were the manhua's or Sara's and are withdrawn.
 
 ## 3 · Wants and fears (end of Chapter 23)
 

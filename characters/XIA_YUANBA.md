@@ -24,7 +24,7 @@
 | Day 3, the bride's return: drags Yuan to the Xia practice yard to be thrown about, and asks after Che between falls (Chapter 07) | custom and his own heart | WORKING (W-85, L54) |
 | Day 4–5: Chu Yueli reads his veins; Qingyue's farewell to him (owed to Chapter 08) | canon Ch.38 (C015) | CANON + O055 |
 
-- **Look on the page (W-151):** Sun-darkened; hair in a knot on top tied with a yellow cloth whose ends hang behind; a dark robe open over his chest; forearms bound wrist to elbow in white bands (manhua ch.54–55; Chapter 23, W-151).
+- **Look (corrected W-152):** over two metres twenty or thirty centimetres at fifteen, stacked with muscle, like a small mountain standing there (canon Ch.60; "at least two metres" at Ch.4). The W-151 skin, top-knot, robe and wrist bands were the manhua's and are withdrawn.
 
 ## 3 · Wants and fears
 

@@ -132,9 +132,11 @@ Pu He smiled bitterly. "Honoured customer, though this Pu wants this Emperor Pro
 
 ## The Second Stage
 
-The second stage of the Heaven's Might Sword Art still would not go through.
+The second stage of the Heaven's Might Sword Art still would not go through… and it was driving him mad.
 
-The first stage gathered Profound Energy from the back, turned it at the shoulder and sent the strength of the whole body out through the sword in a single stroke. The second stage began at the heart and ran down the arm by a longer road, and it gathered about twice as much Profound Energy before it left the sword, so its stroke was far heavier. After the stroke, the route brought the energy back to the body by a different way. Yuan had seen the route once, on the evening of day 148, when the Master's Profound Energy showed it to him, and he had understood it completely. His body was another matter. The meridians of his arm had never carried that much energy at once. Halfway down the forearm, the energy turned back by itself every time.
+The first stage gathered Profound Energy from the back, turned it at the shoulder and sent the strength of the whole body out through the sword in a single stroke. The second stage began at the heart and ran down the arm by a longer road, and it gathered about twice as much Profound Energy before it left the sword, so its stroke was far heavier. After the stroke, the route brought the energy back to the body by a different way. Yuan had seen the route once, on the evening after his match with Zhuang Yifan, when the Master's Profound Energy showed it to him, and he had understood it completely. His body was another matter. The meridians of his arm had never carried that much energy at once. Halfway down the forearm, the energy turned back by itself every time.
+
+*Turn back again, will you?* he thought, glaring at his own arm. *Fine. We'll see which of us gets tired first!*
 
 So every night he went down into the cultivation room beneath his courtyard and ran the route until his Profound Energy was empty, took a pellet, and ran it again. He tried forty times on the first night and more than a hundred on the second. Each attempt widened the meridians of his forearm a little, and on the third night they began to adapt to the longer road: the energy turned back a finger's width further down than before. On the sixth night it turned back at the wrist.
 
@@ -144,11 +146,11 @@ Ling Jie kept his word. Every morning he came to the square with two bowls of ri
 
 "And you lost to a ghost," Yuan said, taking the last bun. "Again."
 
-"You…!" Ling Jie glared at him and ran off to the training ground.
+"You…! Hmph, hmph! Tomorrow I'll beat the ghost!" Ling Jie glared at him and ran off to the training ground.
 
-On day 154 the next week's pellets were due, the first since he had taken a place among the inner court's first three, and Yuan took his token to the pellet store on the main peak, as he did every seventh day. The store kept the Villa's pellets for all six summits. Its rule was the Villa's rule: no fighting inside it or on the paths around it, and any quarrel between disciples went to the square under the three-exchange rule with a judge.
+Six days after the match the next week's pellets were due, the first since he had taken a place among the inner court's first three, and Yuan took his token to the pellet store on the main peak, as he did every seventh day. The store kept the Villa's pellets for all six summits. Its rule was the Villa's rule: no fighting inside it or on the paths around it, and any quarrel between disciples went to the square under the three-exchange rule with a judge.
 
-A group of inner disciples was standing outside the door. Two of them had stood behind Zhuang Yifan on the square on day 148. The taller was Shao Kuan, who had sneered at him on the path to the forging hall on day 147, twenty-one years old and at the fourth level of the Spirit Profound Realm; the other was Fang Lie, nineteen, at the third level. Both had trained under Zhuang Kui's line for years, and both had watched their senior brother lose. When they saw Yuan coming, they stayed where they were, in his way.
+A group of inner disciples was standing outside the door. Two of them had stood behind Zhuang Yifan on the square. The taller was Shao Kuan, who had sneered at him on the path to the forging hall the day before that match, twenty-one years old and at the fourth level of the Spirit Profound Realm; the other was Fang Lie, nineteen, at the third level. Both had trained under Zhuang Kui's line for years, and both had watched their senior brother lose. When they saw Yuan coming, they stayed where they were, in his way.
 
 "The Master's storehouse really is generous," Shao Kuan said, loudly enough for everyone at the door to hear. "Ten medium-grade Profound Recovering Pellets every week, the first three's day in the chamber under the main peak that Zhuang Yifan had until six days ago, and an Earth Profound Artifact for a sword. It must be nice. The Villa pays for all of it, and all he thinks about is his Frozen Cloud wife up north."
 
@@ -156,9 +158,9 @@ Fang Lie laughed. "Frozen Cloud's son-in-law. Our Villa raises him, and the witc
 
 The people around the door went quiet.
 
-Yuan stopped in front of the two of them. He did not smile. He let the dragon presence in his blood out through his eyes, at the two of them and no one else, and this time he did not hold it to a little. Fang Lie's knees bent. Shao Kuan stood, but sweat broke out on his forehead in the cold.
+Yuan stopped in front of the two of them. The smile had gone from his face. He let the dragon presence in his blood out through his eyes, at the two of them and no one else, and this time he did not hold it to a little. Fang Lie's knees bent. Shao Kuan stood, but sweat broke out on his forehead in the cold.
 
-"Say it again," Yuan said. "My wife's name is Xia Qingyue. Use it."
+"Say it again," Yuan said softly. "Go on. Only this time, my wife has a name. It's Xia Qingyue. Use it!"
 
 Shao Kuan had seen the six Sheath Swords stop around his senior brother's body from a few metres away. His face went red and then pale, but in front of so many people he could not take his words back.
 
@@ -168,27 +170,29 @@ The steward of the store came to the door. He was an old outer elder at the Eart
 
 "Then we'll settle it on the square," Yuan said at once. He looked at Shao Kuan. "Three exchanges, no killing intent, the steward or any elder you like to judge, any morning you choose. The two of you together, if you want. If either of you wins, you can have this week's pellets and next week's too. If you lose, you bow at this door and say her name properly, in front of everyone who heard you just now."
 
-The disciples around the door looked at Shao Kuan. A fourth level and a third level together, against one first level, with two weeks of the Master's pellets as the prize: in any other year no one would have doubted the result. But everyone there had heard about day 148, and many had seen this morning's match with the young master with their own eyes.
+The disciples around the door looked at Shao Kuan. A fourth level and a third level together, against one first level, with two weeks of the Master's pellets as the prize: in any other year no one would have doubted the result. But everyone there had heard about Zhuang Yifan, and many had seen this morning's match with the young master with their own eyes.
 
 Shao Kuan opened his mouth and closed it again. Fang Lie looked at the ground.
 
 "…Hmph." Shao Kuan turned and walked away without a word, and Fang Lie followed him.
 
-"They didn't dare," someone said, very quietly.
+"They… they didn't dare," someone said, very quietly.
+
+"Would you dare? I saw the six swords stop around Zhuang Yifan's throat with my own eyes…"
 
 Yuan went in, drew his pellets, and came out again, and nobody stood in his way. Behind him the whispering began again as soon as he was out of earshot. He let them whisper.
 
-On day 164 he spent his first day and night in the cultivation chamber under the main peak, where the Profound Energy of the whole range gathered so thick that a disciple of the True Profound Realm could not sit in it for an hour. Yuan sat in it for twelve, and ran the route of the second stage the whole time. On the night of day 165, the seventeenth night since the Master had shown him the route, the energy did not turn back.
+Ten days later he spent his first day and night in the cultivation chamber under the main peak, where the Profound Energy of the whole range gathered so thick that a disciple of the True Profound Realm could not sit in it for an hour. Yuan sat in it for twelve, and ran the route of the second stage the whole time. On the second night, the seventeenth since the Master had shown him the route, the energy did not turn back.
 
 It ran out from the heart, down the whole length of the arm by the longer road and out through Hengliu in a single stroke. Only when the stroke had ended did it come back to him, by the different way the route laid down. The stroke drove a groove into the stone wall of the cultivation room more than twice as deep as any stroke of the first stage had ever made.
 
-Yuan did it again, and again. When it had gone through ten times out of ten, he went up the steps in the dark and knocked on the gate of his master's courtyard before dawn.
+Yuan stared at the groove. Then he did it again, and again, laughing under his breath each time. When it had gone through ten times out of ten, he went up the steps in the dark and knocked on the gate of his master's courtyard before dawn.
 
 Ling Yuefeng came out in his outer robe, looked at his disciple's face and asked nothing. Yuan drew Hengliu and made one stroke of the second stage at the empty air of the courtyard. The wind of the stroke reached the far wall of the courtyard, ten metres away.
 
-The Master was silent for a while.
+The Master was silent for a while. Then the corners of his mouth rose, and kept rising.
 
-"I said the spring," he said at last.
+"I said the spring," he said at last. "Hahaha… I said the spring!"
 
 "The spring came early, Master." Yuan grinned. "What's next?"
 
@@ -196,17 +200,17 @@ The Master was silent for a while.
 
 "That's what Ling Jie said."
 
-"Then for once my son is right."
+"Then for once my son is right," the Master said, and went back inside still laughing.
 
-Seven days later, on day 172, Yuan broke through to the second level of the Spirit Profound Realm.
+Seven days later, Yuan broke through to the second level of the Spirit Profound Realm.
 
 It came in the middle of the night, after the hundredth stroke of the second stage had come back to him by the Returning Current Profound Art. The Profound Energy in his veins, which had been growing denser for a month, suddenly surged. He felt the barrier of the first level break inside his body, and the energy poured on into a wider space and settled there, on the ground the nine strokes of the tribulation had laid. When it was over, Yuan sat in the dark and felt how much more his Profound Veins held than they had a moment before. Then he laughed aloud.
 
-The next morning the Master came down to the practice ground and watched him strike ten strokes of the second stage, and bring every one of them back. "The second level," Ling Yuefeng said. "Good. Now Elegant Upheaval." He drew his own sword for the first time in front of his disciple and made the form once, slowly, so that every silhouette came from the one blade where Yuan could see it. "You broke it twice on your first morning here. Now learn to make it, and make it without the flaw you broke it by. Until the tournament, that is your work."
+The next morning the Master came down to the practice ground and watched him strike ten strokes of the second stage, and bring every one of them back. "The second level. Mn, not bad…" Ling Yuefeng said, smiling. "Now Elegant Upheaval." He drew his own sword for the first time in front of his disciple and made the form once, slowly, so that every silhouette came from the one blade where Yuan could see it. "You broke it twice on your first morning here. Now learn to make it, and make it without the flaw you broke it by. Until the tournament, that is your work."
 
 At the end of the month he took Hengliu down to the forging hall, as Qiu Shouyi had ordered. The old smith read its pattern with his own Profound Energy, snatched his hand back from the thunder again, and this time he did not say "next month".
 
-"The thunder is fighting the old pattern," he said. "I laid that pattern for a Spirit Profound sword. Bellows." For two days Yuan worked the bellows while Qiu Shouyi opened the inner pattern of the blade a line at a time with his own Profound Energy and laid it again for a sword that carries thunder as well as sword aura. On the evening of the second day Yuan sent his sword aura into Hengliu, and it went through the sword to the point with no resistance at all, faster than it ever had. "Now it is your sword," the old smith said, "and not only your father's."
+"Tsk! The thunder is fighting the old pattern!" he said. "I laid that pattern for a Spirit Profound sword, not for a lightning rod. Bellows, boy!" For two days Yuan worked the bellows while Qiu Shouyi opened the inner pattern of the blade a line at a time with his own Profound Energy and laid it again for a sword that carries thunder as well as sword aura. On the evening of the second day Yuan sent his sword aura into Hengliu, and it went through the sword to the point with no resistance at all, faster than it ever had. "Ha! Now it is your sword," the old smith said, "and not only your father's."
 
 That same afternoon, a disciple from the mountain gate came up to Yuan's courtyard with a packet wrapped in oilcloth. Another Xia caravan had come up with goods for the Villa's stores, he said, and the steward had brought letters for the Master's disciple again.
 
@@ -232,7 +236,7 @@ Yuan read it once, and then he laughed so loudly that the disciple from the gate
 
 She had written it more than a month ago, before the tribulation, when she was a whole level ahead of him. Now he had caught her.
 
-"Beside you, then, Qing Lian," he said to the letter. "Exactly beside you. And next time I'll be ahead."
+"Beside you, then, Qing Lian!" he said to the letter. "Exactly beside you. And next time I'll be ahead!"
 
 The second letter was in Lingxi's hand again, and it was longer than the first.
 
@@ -252,17 +256,17 @@ The third letter was in large, crooked characters that ran uphill across the pap
 
 *Brother-in-law!*
 
-*Father said I could put a letter in with the caravan's. I got into the New Moon Profound Palace! I've been here since the second month. Everyone here has heard that the Villa Master took a personal disciple from Floating Cloud City, and when I told them he's my brother-in-law, nobody believed me, so you have to come to New Moon City one day and let them see you.*
+*Father said I could put a letter in with the caravan's. I got into the New Moon Profound Palace! I've been here since the second month. Everyone here has heard that the Villa Master took a personal disciple from Floating Cloud City, and when I told them he's my brother-in-law, nobody believed me, so you have to come to New Moon City one day and let them see you! Then they'll have to believe me!*
 
-*Little Aunt asked me to look for Brother Che here. I asked at the gate and in the outer court and at the inns. Nobody has seen him. I'll keep asking.*
+*Little Aunt asked me to look for Brother Che here. I asked at the gate and in the outer court and at the inns. Nobody has seen him. I'll keep asking!*
 
-*Brother-in-law, I'm practising every day. Sister said I'm too fat to fight. I'm going to prove her wrong too.*
+*Brother-in-law, I'm practising every day. Sister said I'm too fat to fight. I'm going to prove her wrong too!*
 
 *Yuanba*
 
 Yuan laughed at the last line, and then he read the middle of the letter again and stopped laughing. The Villa's steward had found no one in New Moon City in the autumn, and now Yuanba, inside the Palace itself, had found no one either.
 
-*That's Che, all right,* Yuan thought. More than five months had passed. Che had not gone to New Moon City, or he had gone somewhere first. *Wherever you are, you had better be alive.*
+*That's Che, all right!* Yuan thought. More than five months had passed. Che had not gone to New Moon City, or he had gone somewhere first. *Wherever you are, little brother, you had better be alive!*
 
 That night he wrote to Yuanba first: that he believed him, that he should keep asking, and that if anyone at the Palace doubted whose brother-in-law he was, Yuanba could tell them that Jiang Yuan said so and would come and say it himself. Then he wrote back to Qingyue before he went down to the cultivation room. He wrote that the tribulation had come and gone, that he was at the second level of the Spirit Profound Realm and had the second stage of his master's sword art besides, and that she should tell Senior Chu, with her husband's respects, that his letters were meant to be read as many times as his wife liked.
 

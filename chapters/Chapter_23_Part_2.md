@@ -1,20 +1,18 @@
 # Chapter 23 — The Main Palace (Part Two)
 
+<!-- Part Two of Chapter 23. The card and the chapter notes are at the top of Part One (Chapter_23_Part_1.md); the Footer below covers the whole chapter (W-140). -->
+
 # Part Two
 
 ## Heavenly Star Frenzy
 
 Three days later, Elegant Upheaval reached two hundred.
 
-The practice ground at the foot of the Master's slope was a level field of short grass, a hundred paces on each side, ringed by a path of grey stone and a low wall where the old disciples liked to sit and watch. Above it the slope climbed through a stand of bamboo to the Master's courtyard. Beyond it, on every side, the peaks of the range stood against the sky, the main peak highest of them all with its summit lost in cloud, and on clear mornings the sword energy that hung over the whole range could be felt on the skin even here, faint, cold and sharp.
-
 By the Master's order Ling Jie exchanged Elegant Upheaval with him once every dawn before they ate. Every dawn Ling Jie moved his crossings to meet Yuan's lines, and every dawn Yuan's lines were somewhere else. At first Yuan laid them by sight, watching where each silhouette went and putting the next one where no other would meet it. At a hundred and fifty his eyes could no longer follow them all. So he stopped watching, and laid them by the sense he had carried since childhood of exactly where everything around him stood… and found, to his own delight, that it held them far better than his eyes ever had.
 
-On the third morning the two hundred went out from Hengliu one line at a time. Pale blue silhouettes of swords fanned out across the ground in front of him, each the length of a man, each as clear as the real blade for the instant it lasted, until the air from one side of the field to the other was full of them, and nowhere among them did three lines meet.
+On the third morning the two hundred went out from Hengliu one line at a time. Sword silhouettes filled the air of the field, and nowhere among them did three lines meet. Ling Jie's silhouettes came in from the other side, slipped through the gaps and touched nothing at all.
 
-Ling Jie's silhouettes came in from the other side, a smaller fan of the same blue light, slipped through the gaps and touched nothing at all.
-
-"Two hundred!" Ling Jie threw his sword down on the grass and flopped down beside it, arms and legs spread wide, his silver-white hair all over the grass. "Two hundred, and still not one crossing! Senior Brother, are you even human?"
+"Two hundred!" Ling Jie threw his sword down on the grass and flopped down beside it. "Two hundred, and still not one crossing! Senior Brother, are you even human?"
 
 "Yours are down to two," Yuan said. "On the day of the wolf you had three."
 
@@ -26,23 +24,21 @@ Ling Jie opened his mouth, then shut it again with a snap. It was true. His fath
 
 "You…!"
 
-The Master had been standing at the edge of the ground with his hands behind his back. Now he came across the grass to them, and his eyes were smiling.
+The Master had been standing at the edge of the ground with his hands behind his back. Now he came over to them, and his eyes were smiling.
 
 "Hundreds, and then the next thing," he said. "That is what I told you. Watch once."
 
 He drew his own sword.
 
-Yuan had been his disciple for more than seven months, and this was the first time he had ever seen the Master draw to strike. It was a plain long sword with a hilt wrapped in dark cord and a blade the width of two fingers, with no gem and no pattern on it anywhere. But the moment it came out of the sheath, the air over the whole practice ground grew heavy. The bamboo on the slope stopped rustling. On the paths around the ground every disciple stopped where he stood, and the old disciples on the low wall slowly got to their feet.
+Yuan had been his disciple for more than seven months, and this was the first time he had ever seen the Master draw to strike. The moment the sword came out of its sheath, the air over the whole practice ground grew heavy, and on the paths around the ground every disciple stopped where he stood.
 
 The Master did not take a stance. He simply tossed the sword lightly into the air above his head.
 
-The sword rose, turning slowly, and as it rose its light spread. A white light with a cold edge of blue ran out from the blade on both sides, and the light broke apart, and every piece of it was a sword. It became a dozen swords, each one exactly the same as the first, down to the cord on the hilt. Then several dozen. Then hundreds. By the time it reached the top of its flight there were more than a thousand swords hanging in the sky over the practice ground, row above row of them, their points turned down, and their shadows lay across the grass in thin black lines. A thin, high ringing came down from them, a thousand blades humming on one note. Every single one of them carried a sword aura so sharp that Yuan could feel it on his skin from below, on his face and his hands and the back of his neck.
+The sword rose, and as it rose it became a dozen swords, each one exactly the same as the first. Then several dozen. Then hundreds. By the top of its flight more than a thousand swords hung in the sky over the practice ground with their points turned down, and every single one of them carried a sword aura so sharp that Yuan could feel it on his skin from below.
 
 They were not silhouettes. Elegant Upheaval was a picture of swords that the eye believed. These were swords!
 
-The thousand swords turned together and plunged, each along its own line. The wind of their falling pressed the grass flat across the whole ground in one wave. A hand's breadth above the grass every one of them stopped dead… and then they were gone, and only one sword was falling. The Master caught it and slid it home with a soft click. From the toss to the catch had taken less than two breaths.
-
-The grass slowly stood up again. On the paths around the ground, someone dropped a basket, and the sound of it was very loud.
+The thousand swords plunged, each along its own line. A hand's breadth above the grass every one of them stopped… and then they were gone, and only one sword was falling. The Master caught it and slid it home. From the toss to the catch had taken less than two breaths.
 
 Ling Jie's mouth had fallen open wide enough to fit an egg. "Th-th-that… Father! You never showed me that! I'm your son! Your own son!"
 
@@ -50,7 +46,7 @@ Ling Jie's mouth had fallen open wide enough to fit an egg. "Th-th-that… Fathe
 
 Ling Jie's face crumpled. "Hmph! Then I'll have none by the end of the month! Just watch!"
 
-Yuan had said nothing at all. He was still looking up at the empty sky where the thousand swords had been, and his eyes were shining. In the morning sun a red-gold glint showed deep in them and did not go away.
+Yuan had said nothing at all. He was still looking up at the empty sky where the thousand swords had been, and his eyes were shining.
 
 "Master," he said. "I want it."
 
@@ -62,7 +58,7 @@ The Master laughed aloud. "I know. Your eyes told me before the swords came down
 
 Yuan had seen it once, and once was enough to see how it was done: the energy went up with the sword and spread with its light, and the whole art lay in giving every copy its share before the light broke apart. But seeing how a thing was done and doing it were two different matters.
 
-He tossed Hengliu up. The old sword turned once in the air, and a pale blue light burst from it far too early, and twenty or thirty silhouettes scattered across the sky in a ragged cloud with no more bite in them than Elegant Upheaval's. When they came down, only three thin grooves opened in the grass. The rest passed over it and left nothing.
+He tossed Hengliu up. It split far too early, and twenty or thirty silhouettes scattered across the sky with no more bite in them than Elegant Upheaval's. When they came down, only three thin grooves opened in the grass. The rest passed over it and left nothing.
 
 Hengliu fell back into his hand. A quarter of his Profound Veins was gone, and none of it was coming home.
 
@@ -72,13 +68,13 @@ Hengliu fell back into his hand. A quarter of his Profound Veins was gone, and n
 
 Ling Jie's laughter stopped dead in his throat.
 
-Yuan tossed Hengliu up again and got five grooves, then again and got seven. Every throw the blue light broke a little later and a little more evenly, and every throw more of the copies came down with a sharp hiss instead of none. By noon his veins had been emptied and refilled from the weekly issue twice, his arms were trembling, sweat was running into his eyes, and he was grinning from ear to ear. On the last throw of the morning a dozen copies came down in a ring and cut a dozen lines into the practice ground, each one as deep as a finger, the cut grass lying in neat rows along their edges.
+Yuan tossed Hengliu up again and got five grooves, then again and got seven. Every throw the sword split a little later and a little more evenly, and more of the copies came down cutting. By noon his veins had been emptied and refilled from the weekly issue twice, his arms were trembling, sweat was running into his eyes, and he was grinning from ear to ear. On the last throw of the morning a dozen copies came down and cut a dozen lines into the practice ground, each one as deep as a finger.
 
 Ling Jie looked at the twelve lines for a long time without a word. Then he quietly picked up his sword and went to the far side of the ground, and Yuan heard him muttering under his breath as he laid his own silhouettes, one line at a time, shuffling his feet whenever two of them drifted close together.
 
 "One… two… don't cross… three…"
 
-Six days later, Yuan could send up nineteen copies that cut. The Master watched the nineteen lines open in the grass, smiled, and said only, "Hundreds, and then the next thing." Then he went back up the slope through the bamboo.
+Six days later, Yuan could send up nineteen copies that cut. The Master watched the nineteen lines open in the grass, smiled, and said only, "Hundreds, and then the next thing." Then he went back up the slope.
 
 Yuan looked at the nineteen lines and wiped the sweat from his face with his sleeve.
 
@@ -88,7 +84,7 @@ Yuan looked at the nineteen lines and wiped the sweat from his face with his sle
 
 As Yun Che and Yuanba stepped into the Main Palace, they ran straight into Murong Ye.
 
-He was standing just inside the doors with his fan in his hand, as if he had been waiting there to see who came in. He gave them a sideways look and spoke without any courtesy at all. "What are you two doing here? Do you know what kind of banquet this is? Get out at once!"
+He gave them a sideways look and spoke without any courtesy at all. "What are you two doing here? Do you know what kind of banquet this is? Get out at once!"
 
 "Elder Sikong allowed us to come," Yuanba said, holding back his anger.
 
@@ -96,51 +92,41 @@ He was standing just inside the doors with his fan in his hand, as if he had bee
 
 He had followed Lan Xueruo the whole afternoon. She had smiled the whole afternoon and spoken gently the whole afternoon, and she had not looked straight at him once. He had a stomach full of it, and here were these two, just in time to take it.
 
-Abuse for no reason was enough to anger even a temper as good as Yuanba's. The cords stood out on his thick neck. Yun Che tugged at his arm and said, in a voice that showed nothing, "Let's go in."
+Abuse for no reason was enough to anger even a temper as good as Yuanba's. Yun Che tugged at his arm and said, in a voice that showed nothing, "Let's go in."
 
-Then they were past him, and Yun Che saw the inside of the Main Palace for the first time.
-
-A carpet of deep red ran from the doors straight down the middle of the hall, wide enough for ten men to walk abreast, its whole length worked with large golden medallions and edged on both sides with a broad golden border. At its far end a flight of grey stone steps rose to a raised dais, and gold-patterned runners lay down the steps on either side. On the dais, before a screen of carved gold, stood the Palace Chief's seat, high-backed and gilded, empty. Two rows of thick red pillars held up the roof down the length of the hall. Between the pillars the walls were panels of dark carved lattice, and heavy curtains of grey and gold hung at the tall windows. Bronze lamp stands as tall as a man stood along the walls, each holding a dozen candles, and their light lay warm on the red carpet and the gold.
-
-On both sides of the carpet, low tables of polished dark wood stood in long rows, each set with white porcelain cups and a wine jar, and behind each table, cushions. The rows nearest the dais were for the guests. The rows behind them were for the Palace.
-
-Inside, Sikong Han saw them and waved. He was a man of about forty in a dark robe, with a plain, open face, and he showed them to the seats he had kept for them. Both were at the very back of the hall, against the last pillar, where no one would notice them… except that with Yuanba's body sitting there, folded up behind a low table that came to his knees, it was impossible not to notice them.
+Inside, Sikong Han saw them, waved, and showed them to the seats he had kept for them. Both were at the very back of the hall, where no one would notice them… except that with Yuanba's body sitting there, it was impossible not to notice them.
 
 "Yun Che, Yuanba," Sikong Han said in a low voice. "If there are matches later, watch closely. It would be best if you could learn something from them. You've only just joined the Profound Department, so no one is likely to challenge either of you. Just sit back here and watch."
 
 "Understood, Elder Sikong." Yuanba nodded and sat down obediently.
 
-Yun Che nodded slowly too, and looked around. About thirty disciples of the Profound Department were present, and without doubt they were the best the New Moon Profound Palace had. Out of three thousand disciples, thirty. Then he found Lan Xueruo. She sat in the very centre of the first row of disciples, in her white robe, her long dark hair falling down her back over the cushion, her hands resting on her knees. Even from the back of the hall the line of her neck and shoulders was easy to pick out. That did not surprise him at all. A girl of eighteen at the eighth level of the Nascent Profound Realm would be counted a first-rate talent even in a sect of the upper middle rank.
+Yun Che nodded slowly too, and looked around. About thirty disciples of the Profound Department were present, and without doubt they were the best the New Moon Profound Palace had. Out of three thousand disciples, thirty. Then he found Lan Xueruo. She sat in the very centre of the first row of disciples. That did not surprise him at all. A girl of eighteen at the eighth level of the Nascent Profound Realm would be counted a first-rate talent even in a sect of the upper middle rank.
 
 Yun Che drew a good many looks of his own. Everyone at this gathering was the best of their sect, and they knew one another well enough, and those who knew such banquets were surprised to see Xia Yuanba here at all. Yuanba's Profound Strength stood at the sixth level of the Elementary Profound Realm and no higher, which put him among the weaker disciples of the Profound Department and nowhere near the standard for this hall. And the youth who had come in with him was a face nobody knew.
 
 "Hm? Are you new? I don't think I've ever seen you before."
 
-A girl sitting in the row in front of him had turned around, and her eyes were blinking with curiosity. She was dressed all in fiery red, from the collar to the hem, and her hair was wound up into two round buns, one on each side of her head, with short locks falling free beneath them. Her eyes were large and very bright.
+A girl in fiery red, sitting in the row in front of him, had turned around, and her eyes were blinking with curiosity. "Greetings, Senior Sister. My name is Yun Che. I joined the Profound Palace today." Yun Che inclined his head slightly and gave her a smile that was very hard to look away from.
 
-"Greetings, Senior Sister. My name is Yun Che. I joined the Profound Palace today." Yun Che inclined his head slightly and gave her a smile that was very hard to look away from.
-
-For a moment the girl looked as though something had struck her. Colour flooded up into her cheeks, and she pressed both hands to them, and said in a small voice, "Wow… you're already in the Nascent Profound Realm, so young! No wonder they let you come to the banquet on your very first day."
+For a moment the girl only stared, and colour came up into her cheeks. "Wow! You're already in the Nascent Profound Realm, so young! No wonder they let you come to the banquet on your very first day."
 
 "Of course he's amazing! He's my brother-in-law's…" Yuanba said proudly. He always seemed happier when someone praised Yun Che than when they praised him.
 
-"Ah? Brother-in-law?" The girl had caught only the one word. Her hands dropped from her cheeks, and her eyes filled with plain disappointment. "You're already married?"
+"Ah? Brother-in-law?" The girl had caught only the one word, and disappointment showed plainly in her eyes. "You're already married?"
 
 "No, no!" Yuanba said hastily, waving both huge hands. "His brother is married to my sister! He's not married! He only has Little Aunt waiting at home!"
 
 It took everything Yun Che had not to strangle Xia Yuanba on the spot. His face stayed perfectly calm. "That's right. And a senior sister as beautiful as you must already have someone too, surely?"
 
-"Hmph. I'm certainly not getting married that early." The girl lifted her chin, and the two buns lifted with it. "Oh, that's right. I'm Ye Hongling, of the Profound Department's Class One, seventeen years old. If you have any trouble later on, just come to me!" She said it very grandly, with one eye closed, and tapped her own cheek with a finger.
+"Hmph. I'm certainly not getting married that early." The girl lifted her chin. "Oh, that's right. I'm Ye Hongling, of the Profound Department's Class One, seventeen years old. If you have any trouble later on, just come to me!" She said it very grandly.
 
 "…Many thanks in advance, Senior Sister."
 
-Knowing he had made a mistake, Yuanba lowered his head and shrank down in his seat as far as a body more than two metres tall could shrink, which was not far, and for a long time he did not dare say a word to Yun Che.
+Knowing he had made a mistake, Yuanba lowered his head and shrank down in his seat and for a long time he did not dare say a word to Yun Che.
 
 It was then that the one this whole banquet was for arrived: the New Moon Profound Palace's new Palace Chief, Qin Wuyou.
 
-Every disciple in the hall rose. He came in by a side door near the dais and climbed the grey steps without hurry. He looked to be about sixty, though his long hair, which fell down his back, had kept its colour. He wore a tall black crown with a crescent moon of gold set at its front, and a robe of dark grey patterned all over with golden dragons in round medallions. A broad golden collar lay over his shoulders, and at its centre, on his chest, a round red-orange gem the size of an egg caught the candlelight. A long, narrow beard hung from his chin, and as he sat down in the gilded seat he stroked it once.
-
-His face was calm and gentle, his eyes were clear and full of wisdom, and he carried an air that set him apart from everyone in the hall. He had been one of the elders of the Blue Wind Profound Palace in the Blue Wind Imperial City before he was sent here as Palace Chief, and no one knew how deep his strength really went. Yun Che looked at him for a long moment and could feel nothing from him at all, which told him more than any pressure would have. He had come to the New Moon Profound Palace a month ago, and today was only the day of the banquet itself. In that short month he had won over every elder and every disciple, and they respected him deeply.
+Every disciple in the hall rose. He looked to be about sixty. His face was calm and gentle, his eyes were clear and full of wisdom, and he carried an air that set him apart from everyone in the hall. He had been one of the elders of the Blue Wind Profound Palace in the Blue Wind Imperial City before he was sent here as Palace Chief, and no one knew how deep his strength really went. Yun Che looked at him for a long moment and could feel nothing from him at all, which told him more than any pressure would have. He had come to the New Moon Profound Palace a month ago, and today was only the day of the banquet itself. In that short month he had won over every elder and every disciple, and they respected him deeply.
 
 He had only just taken the Palace Chief's seat when the representatives of the great sects began to arrive one after another, as if they had agreed on it beforehand.
 
@@ -148,9 +134,7 @@ He had only just taken the Palace Chief's seat when the representatives of the g
 
 The elders of Heavenly Sword Villa met at the turn of each month in the great hall on the main peak. This month the Master sent for Yuan to stand at the foot of the hall while they sat, because one of the matters was his.
 
-The great hall stood on the highest terrace of the main peak, below the cloud. It was built of dark stone, and its roof of grey tile curved up at the corners. Inside, two rows of stone pillars, each so thick that two men could not join their arms around it, held up a ceiling of dark beams. The light came in through tall lattice windows on the east side and lay across the floor in long bars. On the wall behind the head of the hall hung a single ancient sword in a black scabbard, with nothing else on the wall around it. Below it sat the Villa Master. Down both sides of the hall, carved chairs stood behind low tables, one for each elder, and the air of the hall carried the cold, sharp sword energy of the range more strongly than any place Yuan had stood except the Terrace.
-
-Ling Yuefeng sat at the head of the hall in his plain dark blue robe, with a mild smile on his face. The Villa Mistress sat beside him. She looked about thirty years old. Her robes were deep purple, embroidered at the sleeves and hem with flowers in silver thread, and a hairpin of green jade held up her black hair. She was graceful and beautiful, her eyebrows two slanting crescents, and she was smiling pleasantly. Gu Yunting sat at the Master's right hand, grey-haired and broad-shouldered, his plain sword at his waist. Han Song, Qiu Shouyi, Ling Wugou and the other elders sat along both sides. Zhuang Kui sat where he always sat, straight-backed, his hands on his knees, his hooked nose and his iron face turned toward the steward. The beast steward stood below them all with his register open in his hands.
+Ling Yuefeng sat at the head of the hall with a mild smile on his face. The Villa Mistress sat beside him, her slanting crescent eyebrows smooth, smiling pleasantly. Gu Yunting sat at the Master's right hand. Han Song, Qiu Shouyi, Ling Wugou and the other elders sat along both sides, and Zhuang Kui sat where he always sat, straight-backed, his hands on his knees. The beast steward stood below them all with his register open in his hands.
 
 The steward read out the month. Cores from the southern valleys, from the outer valleys, from the closed inner ground. Three burned wolves: two killed by the elders' men in the inner ground, one killed in the outer valleys. "That core is written under Ling Jie's name," the steward said. "A beast at the second level of the Spirit Profound Realm. The young master's first beast of the Spirit Profound Realm."
 
@@ -158,7 +142,7 @@ The Villa Mistress's face lit up at once. "Jie'er killed it himself?"
 
 "He did, Villa Mistress. The Master's disciple turned the beast and pinned it, and the young master took it with one stroke."
 
-"Hehe, that child! He never said a word to his mother…" The smile stayed on her face a moment longer, warm and proud. Then it cooled, and her gaze passed over Yuan as if he were one of the pillars of the hall.
+"Hehe, that child! He never said a word to his mother…" The smile stayed on her face a moment longer, warm and proud. Then it cooled, and her gaze passed over Yuan as if he were not there.
 
 "Next," the Master said.
 
@@ -180,11 +164,11 @@ He did not raise his voice, but there was a pride in it that every elder in the 
 
 The hall fell silent for a moment.
 
-"Nineteen!" Ling Wugou said. He had looked like any ordinary old elder until that moment, half asleep in his chair with his white hair falling over his shoulders, and now his eyes opened wide and the sword energy around his chair sharpened for an instant so that the elders beside him felt it. It was the only word he said that whole afternoon.
+"Nineteen!" Ling Wugou said, his eyes opening wide. It was the only word he said that whole afternoon.
 
 Han Song stroked his long white beard and sighed. "Not yet a year in the Villa…" he said, mostly to himself. "Not yet a year!"
 
-The Villa Mistress turned her head then, and looked at Yuan properly for the first time: slowly, from his face down to the white robe with its narrow band of blue, and down to the old sword at his side. A meaningful smile rose on her lips, and her voice was soft and pleasant.
+The Villa Mistress turned her head then, and looked at Yuan properly for the first time. A meaningful smile rose on her lips, and her voice was soft and pleasant.
 
 "The fourth level, at sixteen, standing on open ground. My husband certainly chose well!" She paused. "What a pity your wife is so far away. Frozen Cloud keeps its women a long time, and they come back colder than they went. By the time she comes down from the north, if she ever does, you will have left her far behind."
 
@@ -192,15 +176,15 @@ Han Song's hand froze on his beard. Qiu Shouyi's eyes found something very inter
 
 Yuan smiled.
 
-He had been waiting for exactly this since the night the caravan came, and he had been looking forward to it far more than he should have. He stepped forward onto the bar of light that lay across the floor before the head of the hall and bowed, precisely as deep as the courtesy required and not a hair deeper.
+He had been waiting for exactly this since the night the caravan came, and he had been looking forward to it far more than he should have. He stepped forward and bowed, precisely as deep as the courtesy required and not a hair deeper.
 
 "Villa Mistress," he said, "my wife asked me to give you a message. She wrote it herself, on the back of her last letter, and I promised her I would give it to you in front of the elders." He straightened up, and his smile grew brighter. "She said: tell the Villa Mistress that the witch is at the third level."
 
-Nobody in the hall moved. The dust turned slowly in the bars of light from the windows.
+Nobody in the hall moved.
 
 Then Han Song began to cough into his sleeve, and went on coughing a good deal longer than any cough needed. Ling Wugou's eyes opened a little wider. Gu Yunting's face showed nothing at all, which, on Gu Yunting's face, said a great deal. Zhuang Kui's eyes flicked to the Villa Mistress and away again.
 
-The Villa Mistress's crescent eyebrows slanted sharply. The smile on her lips stayed exactly where it was, but her hand, resting on her purple sleeve, slowly closed on the silver flowers until her knuckles turned white.
+The Villa Mistress's crescent eyebrows slanted sharply. The smile on her lips stayed exactly where it was, but her hand slowly closed on her sleeve until her knuckles turned white.
 
 "The third level…" she said. "And she sends it to *me*!"
 
@@ -214,7 +198,7 @@ She looked at her husband, and then back at Yuan, and when she spoke again her f
 
 "Next," the Master said, and the elders moved on to the forging hall's accounts as if nothing had happened at all.
 
-When the meeting ended and Yuan came out onto the terrace, the whole range lay below him in the afternoon light, peak after peak running away to the south, the roofs of the Villa spread across the slopes of the main peak and the six summits around it, and a cold wind came up from the valleys with the smell of pine in it. Gu Yunting followed him out and walked beside him as far as the head of the long stone stair. For a while the old elder said nothing. Then he burst out laughing. "Hahaha!"
+When the meeting ended, Gu Yunting followed Yuan out and walked beside him as far as the head of the stone stair. For a while the old elder said nothing. Then he burst out laughing. "Hahaha!"
 
 "You enjoyed that," Gu Yunting said.
 
@@ -230,11 +214,9 @@ That night, by the lamp in his courtyard, Yuan wrote the first line of his next 
 
 "Hahahaha! The Iron Spear Clan's Tie Zhancang, with my son Hengjun, comes especially to congratulate Palace Chief Qin on his appointment!"
 
-The laugh was loud and hearty, and it filled the Main Palace from the doors to the dais. With it a big middle-aged man strode in down the red carpet with seven disciples behind him. His dark red hair hung long down his back, and a short beard covered his jaw. Instead of a robe he wore a sleeveless tunic of olive brown, belted tight, with a dark scarf wound around his throat and broad leather guards strapped on both forearms, and his bare arms were thick with muscle. His seven disciples were dressed exactly like him, and they walked in step. Each step the Clan Master took, a heavy pressure went out from him and rolled across the hall, and the disciples of the Palace sitting nearest the carpet leaned back without meaning to.
+The laugh was loud and hearty, and it filled the Main Palace. With it a big middle-aged man strode in with seven disciples behind him.
 
 "That's the Iron Spear Clan's Clan Master," Yuanba whispered in Yun Che's ear, forgetting his disgrace. "The one right behind him is his youngest son, Tie Hengjun. He's young, but his talent is shocking. People say that unless something goes wrong, he'll be the Iron Spear Clan's next Clan Master."
-
-The youth at Tie Zhancang's shoulder had light brown hair and a calm face, and he was dressed like the rest. Yun Che looked at him for a moment and turned his eyes away.
 
 Tie Zhancang stopped at the foot of the steps and put his right fist into his left palm before his chest. "Palace Chief Qin, I trust you've been well since we last met. When I met you by chance half a month ago, your bearing left a deep impression on me. Today I've brought my son especially to meet you… and this small gift, to show my respect."
 
@@ -246,25 +228,19 @@ Qin Wuyou rose from his seat himself and came down two steps to accept it. "The 
 
 Before he could finish, the Cloudy Sun Sect arrived.
 
-The old man at its head walked between two disciples, and the two of them slowed their steps to match his. His hair and beard were both completely white, and the beard reached down past his chest. His white eyebrows were so long that they hung down past the corners of his eyes. A white jade ornament held up the knot of his hair, and his grey robe was patterned all over with drifting clouds. He walked slowly, and he did not look at anyone.
-
 "The Cloudy Sun Sect's Head Elder, Yan Zizai, congratulates Palace Chief Qin on his appointment."
 
-After the Cloudy Sun Sect came the Profound Heart Sect, the Seven Deadly Sword Pavilion and the Stormy Profound Palace, one after another, and the call of each sect's name went up at the doors and ran down the hall. Each brought seven or eight disciples, and each time Qin Wuyou rose and welcomed them himself. The tables along both sides of the carpet filled row by row, and with each sect that sat, the air of the hall grew heavier with the auras of men who did not trouble to hold them in. Only when the banquet was on the very point of beginning did the Burning Heaven Clan arrive, slowly.
+After the Cloudy Sun Sect came the Profound Heart Sect, the Seven Deadly Sword Pavilion and the Stormy Profound Palace, one after another. Each brought seven or eight disciples, and each time Qin Wuyou rose and welcomed them himself. Only when the banquet was on the very point of beginning did the Burning Heaven Clan arrive, slowly.
 
 "The Burning Heaven Clan's Sixth Elder, Fen Hanyan, congratulates Palace Chief Qin on his appointment."
 
-The Burning Heaven Clan… or, more exactly, the Burning Heaven Clan's outer sect in New Moon City. The man at its head was an old man dressed all in red, his robe embroidered everywhere with crimson flames. The moment he stepped into the Main Palace, everyone in it felt a wave of heat on their faces. The candle flames on the bronze stands nearest the doors leaned away from him, all at once, and stood upright again only after he had passed.
+The Burning Heaven Clan… or, more exactly, the Burning Heaven Clan's outer sect in New Moon City. The man at its head was an old man dressed all in red, his robe embroidered everywhere with crimson flames. The moment he stepped into the Main Palace, everyone in it felt a wave of heat on their faces.
 
-The Xiao Sect's branch came after the Burning Heaven Clan's outer sect, the very last to arrive. The one at its head was a youth who looked no more than sixteen or seventeen. Behind him came only one middle-aged man in his forties and six disciples, none of them over twenty.
-
-The youth was tall for his age, with short hair of a deep violet black and narrow, sharp eyes under straight brows. His robe was blue, with a white collar crossed over his chest, sleeves of dark green beneath it, and a wide dark sash at his waist. He walked down the very middle of the red carpet without looking to either side, and the aura around him did not press and did not boast. It simply stood there, solid and full, a tenth level of the Nascent Profound Realm on the very edge of the next.
+The Xiao Sect's branch came after the Burning Heaven Clan's outer sect, the very last to arrive. The one at its head was a youth who looked no more than seventeen. Behind him came only one middle-aged man in his forties and six disciples, none of them over twenty.
 
 "Junior Xiao Luocheng of the Xiao Sect greets Palace Chief Qin." The youth walked up toward Qin Wuyou, put his hands together before his chest and gave the salute of a junior to an elder, calm and refined, neither humble nor overbearing… But for a junior come to pay his respects to the head of the Profound Palace that the Imperial Family itself had founded, not humbling himself was arrogance in itself.
 
 "It's Xiao Luocheng!" Yuanba sucked in a breath and whispered at once. "I never thought he'd come! The first day I came to New Moon City I heard his name over and over. He's sixteen too, the same age as you, Boss, and he's already the young master of the Xiao Sect's branch. Not only that, everyone says he's the number one of New Moon City's whole younger generation!"
-
-Across the hall the whisper went the same way. "It's… it's Xiao Luocheng!" "The young master of the Xiao branch!" "I can't believe he came himself!"
 
 "Number one?" Yun Che looked at Xiao Luocheng a few more times. He was young, as Yuanba said. But there was a clear maturity in the way he held himself, and the space between his brows was full of open pride. Everyone who looked at him felt something… astonishment, admiration, jealousy, or a shamed sense of falling short.
 
@@ -272,15 +248,15 @@ Across the hall the whisper went the same way. "It's… it's Xiao Luocheng!" "Th
 
 Sixteen… the tenth level of the Nascent Profound Realm.
 
-A tangle of feelings crossed Yun Che's face. He glanced toward Lan Xueruo without meaning to. In the centre of the first row her back had straightened, the pink crystal at her throat had gone still, and her face had grown very serious.
+A tangle of feelings crossed Yun Che's face. He glanced toward Lan Xueruo without meaning to. In the centre of the first row her face had grown very serious.
 
-The Xiao Sect. Half a year ago this same branch had given a banquet in New Moon City for Xiao Kuangyun, the Xiao Sect's young master, on his way home from Floating Cloud City, with the old man in black who never changed his face walking behind him. Yuanba had told him so at the Palace steps. It was the same sect that had looked at Floating Cloud City's Xiao Clan as a branch of a branch, and at the Fifth Elder's house as nothing at all.
+The Xiao Sect. Half a year ago this same branch had given a banquet in New Moon City for Xiao Kuangyun, the Xiao Sect's young master, on his way home from Floating Cloud City, with Xiao Moshan, the old man in black whose face never changed, walking behind him. Yuanba had told him so at the Palace steps. It was the same sect that had looked at Floating Cloud City's Xiao Clan as a branch of a branch, and at the Fifth Elder's house as nothing at all.
 
 Sixteen, and the tenth level of the Nascent Profound Realm. The number one of New Moon City's younger generation.
 
 His brother had been past that on the morning he left home.
 
-"Heh heh. Xiao Luocheng? This old man has heard that famous name," Qin Wuyou said, laughing without any concern, his hand on his beard. "I never thought I would have the chance to meet the number one of New Moon City's younger generation. Your honoured father did not come today?"
+"Heh heh. Xiao Luocheng? This old man has heard that famous name," Qin Wuyou said, laughing without any concern. "I never thought I would have the chance to meet the number one of New Moon City's younger generation. Your honoured father did not come today?"
 
 "Palace Chief Qin praises me too much." Xiao Luocheng smiled warmly. "My father very much wished to come and congratulate Palace Chief Qin himself, but he is unwell and could not attend today, so this junior has come in his place. I hope Palace Chief Qin will not take offence."
 
@@ -288,15 +264,15 @@ Qin Wuyou was the head of the New Moon Profound Palace. At the banquet for his a
 
 The Xiao Sect's branch had sent a group of juniors.
 
-Xiao Luocheng was perfectly courteous. But anyone who was not a fool or blind could see it for what it was: contempt, with nothing covering it. Down the rows of the Palace's disciples, faces darkened, and more than one hand closed on the edge of a table.
+Xiao Luocheng was perfectly courteous. But anyone who was not a fool or blind could see it for what it was: contempt, with nothing covering it. Down the rows of the Palace's disciples, faces darkened.
 
 "Hahahaha!" Qin Wuyou laughed heartily, as though it did not trouble him in the least. "Young Master of the Xiao Sect, what are you saying? Every day I hear of the young master's fine manners. To meet you at last today fulfils a wish of mine, and I am more pleased than I can say. Honoured guests of the Xiao Sect, please be seated."
 
-With that, every invited guest had arrived. The Xiao Sect's branch and the Burning Heaven Clan's outer sect took the two highest places, at the tables nearest the steps of the dais, as was only natural. The five great sects sat after them, and only after them came the seat of New Moon City's Governor, Murong Hang. He showed not the slightest displeasure at it. The Murong family could call the wind and the rain in New Moon City, but only before common people and small sects. Before the seven great powers, Governor or not, he had to keep his head down and dare not offend any of them.
+With that, every invited guest had arrived. The Xiao Sect's branch and the Burning Heaven Clan's outer sect took the two highest places, as was only natural. The five great sects sat after them, and only after them came the seat of New Moon City's Governor, Murong Hang. He showed not the slightest displeasure at it. The Murong family could call the wind and the rain in New Moon City, but only before common people and small sects. Before the seven great powers, Governor or not, he had to keep his head down and dare not offend any of them.
 
 The medium clans that had been invited sat in fear and trembling at the tables further down. Rarely did they see the seven great powers gathered in one place, and none of them dared offend a single one.
 
-At the very back of the hall, under the last red pillar, Yun Che leaned back in his seat and watched the young master of the Xiao Sect take the highest place.
+At the very back of the hall, Yun Che leaned back in his seat and watched the young master of the Xiao Sect take the highest place.
 
 ## Footer
 ### State
@@ -348,5 +324,5 @@ SPENT: the third night in the chamber · a hundred each one home before the next
 - S7 · focal: Yun Che · source: Ch.64 (Tie Zhancang and Tie Hengjun with seven disciples; half a month ago; the gift; "a dragon among men"; "too friendly"; Iron Spear's good name; Yan Zizai, Head Elder of the Cloudy Sun Sect; the Profound Heart Sect, the Seven Deadly Sword Pavilion, the Stormy Profound Palace with seven or eight disciples each; Fen Hanyan, Sixth Elder of the Burning Heaven Clan, in red with crimson flames, the heat; the Xiao Sect's branch last, a youth of sixteen or seventeen, one man in his forties, six disciples; "Junior Xiao Luocheng of the Xiao Sect"; neither humble nor proud; number one of the younger generation, sixteen, tenth level, near the True Profound Realm; Lan Xueruo serious; "your father did not come?"; unwell; the heads who came; naked contempt; Qin Wuyou laughs; the seating; Governor Murong Hang; the medium clans); AU B-38
 SPECTATOR TEST: PASS — a boy is told he is nobody's brother from now on and is renamed Boss on the spot; a youth who broke through standing up spends a night in the best room on the mountain refusing every breath it offers him; a thousand swords stop a hand above the grass and become one; a new disciple sits at the very back of a palace and watches the number one of the city take the highest seat; a youth bows to a Villa Mistress exactly as deep as he must and tells her, in front of every elder, that the witch is at the third level
 PERSONALITY TEST: PASS — cheeky ("I learned to count"); greedy for growth (six hundred strokes in a night; a dozen copies and then nineteen); bold and possessive with his wife (the message given in front of the elders, as he promised her; "She called my wife a witch to my face. My wife has answered her"); honest with his master ("Last time I did it wrong"); laughing at himself alone in the chamber ("You lying room… You spoiled me for a whole month!"); open greed ("Master, I want it"); teasing Ling Jie ("Three more than you can make"; "Then count faster, little junior brother"); Qing Lian in his thoughts at nineteen copies and in his letter ("Qing Lian, I wish you could have seen it"). Read beside canon (W-150, WRITING §12.7): Ling Jie beside Ch.161–162 (loud, stammering, jealous of a laugh), Ling Yuefeng beside Ch.202 and 230 (smiling, laughing, "Mn"), the Villa Mistress beside Ch.202 (meaningful smile, slanting eyebrows, doting on her son); Che keeps his own name and his own pride ("just don't introduce me as anybody's brother")
-VISUAL TEST: PASS — manhua ch.54–55 (= Ch.63–64) seen again for the look of things (Sara/study/manhua/VIEWED_CH54-55.md, W-151 section): the Main Palace's red carpet with gold medallions, grey steps and gold runners, the gilded seat before a gold screen, red pillars, lattice walls, grey-and-gold curtains, low tables with white cups (S5); Qin Wuyou's tall crown with the gold crescent, dark robe with gold dragon medallions, gold collar and red-orange gem, long narrow beard (S5, S7); Murong Ye's long black hair, white robe with grey-patterned collar and silver cloud sleeve, the folding fan (S1, S5); Yuanba's sun-dark skin, top-knot tied with yellow cloth, open robe and bound forearms (S1); Lan Xueruo's violet-black hair past the waist and the pink crystal at her throat (S1, S7); Ye Hongling's two hair buns and her hands to her cheeks (S5; her red is the novel's, the manhua's pink and its name refused); Tie Zhancang's long dark red hair, sleeveless olive tunic, scarf and arm guards, the fist salute (S7); Yan Zizai's white beard, long white eyebrows, jade hair ornament and cloud-patterned grey robe between two disciples (S7); Xiao Luocheng's violet-black hair, narrow eyes, blue robe with green under-sleeves and dark sash (S7); the mountains seen beyond the city at the conquest speech (S1). Manhua ch.121–122 (= Ch.161–163) and ch.132–133 (= Ch.199–202) seen for the Villa (Sara/study/manhua/VIEWED_CH121-122_132-133.md): Ling Jie's silver-white hair (S2, S4); the Heaven's Might Sword Formation's silhouettes in pale blue light (S2, S4); the Villa's grey-tiled roofs down the slopes and its stone stairs (S2, S6). Novel description used with them: Ch.200 (the range, the main peak and six summits, the sword energy over it; S4, S6), Ch.202 (Ling Yuefeng's jade complexion, the Villa Mistress about thirty with slanting crescent brows and flowered dress; S2, S6), Ch.204 (Ling Wugou like any ordinary elder; S6). Donghua: ep.8 could not be fetched again (the host asks for a sign-in); no new donghua viewing is claimed. Sara's own: the chamber's stair and dome and the great hall's ancient sword (no source shows them).
+VISUAL TEST: PASS — the novel's own description governs (Ch.63–64: the bamboo forest and the Main Palace's solemn air, Qin Wuyou about sixty with a gentle calm and clear eyes, the Burning Heaven elder all in red with flame embroidery and a blast of heat; Ch.200–202 and Chapters 20–21 for the Villa). Manhua ch.54–55 checked for the order of beats and who sits where: pages pair_00–07 seen (W-149, W-151); pair_08–09 never viewed. No manhua page was seen for the Villa's elders' hall or chamber (ch.134 never fetched). W-152: every look and place the novel does not give was taken out (crown, robes, hair colours, fan, hall furnishings, the chamber's stair, door and dome, the hall's sword, Ling Wugou's white hair); donghua ep.8 could not be fetched again
 COST TEST: PASS — a whole morning spent on a hundred strokes he once did before the buns went cold; Heavenly Star Frenzy spends what it sends up and none of it comes home (his veins emptied twice by noon); the Villa Mistress will not forget it, and neither will the elders; the matter of the shoulder stays open; Che is marked by the Governor's son on his first day and sits at the back of a hall where the Palace expects to lose

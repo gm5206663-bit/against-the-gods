@@ -182,7 +182,7 @@ He went out barefoot with the red wedding overrobe over his shoulders, and the f
 
 The prints ran along the wall toward Che's door and stopped three paces short of it, where Uncle Hong sat on a stool in front of the door, chin on his chest, frost in his grey hair. *So that's why they turned back!*
 
-"Uncle Hong."
+"Uncle Hong…?"
 
 The old man jerked awake with a start, and Profound Energy surged into his right hand, which was on the knife at his belt before his eyes were open. "Young Master! I swear it, the whole night, I saw no one!"
 
@@ -202,9 +202,9 @@ He memorised it, as he had the footprints, and followed Che's trail up the slope
 
 He found them asleep under the old tree on the hilltop, Lingxi curled against Che's chest with both arms around him, and Che's arm around her, and on his sleeping face was a smile Yuan had not seen there in years.
 
-Yuan stood there until his pounding heart slowly calmed.
+Yuan stood there until his pounding heart slowly calmed. *You little rascal… you scared me half to death!*
 
-*Aunt.* Lingxi was Che's aunt only by her place in the family tree, a title other people had given them, and the whole clan treated it as an unbreakable law, but Yuan had never once let other people decide what he was allowed to want. Whether those two could be together was for the two of them to decide, and no one else.
+*Aunt…* Lingxi was Che's aunt only by her place in the family tree, a title other people had given them, and the whole clan treated it as an unbreakable law, but Yuan had never once let other people decide what he was allowed to want. Whether those two could be together was for the two of them to decide, and no one else.
 
 He took off the red wedding robe and laid it over them both, then went back down the hill, for he still had a promise about the horses to keep.
 

@@ -151,15 +151,15 @@ For a moment he said nothing, and then he reached past Yuan's shoulder and set t
 
 Yuan watched the old man's face in the mirror. Grandfather spoke of his parents as he did everything else, plainly and without ceremony, and in twelve years he had always called Yuan Jiang Yancheng's son, to his face and in front of the clan.
 
-"Did he walk like a duck?"
+"Did he walk like a duck? Hahaha!"
 
 "Like a man carrying a sword he wasn't allowed to draw." Xiao Lie's mouth twitched. "You walk the same."
 
-"My father's sword Hengliu stays on the wall today. I promised the steward."
+"My father's sword Hengliu stays on the wall today! I promised the steward."
 
 "Good, for the Xias have enough to fear from you already." The old man's hand came down on his shoulder, heavy and warm, and stayed there a breath longer than it needed to, and through the palm Yuan could feel Grandfather's Spirit Profound Energy, deep and vast, held tightly in. "Yancheng carried that girl out of a raiders' ambush before she could open her eyes. He would have liked to see who she grew into… and whom she chose."
 
-Yuan's throat went tight, and he covered it with a grin. "She chose the handsome one."
+Yuan's throat went tight, and he covered it with a grin. "She chose the handsome one!"
 
 "She chose the stubborn one." Grandfather took his hand away. "Che'er frightened ten years off me this morning, so don't you do anything today to take the other ten."
 
@@ -183,7 +183,7 @@ Where a second horse should have stood for the groom's brother, there stood a mu
 
 It was a grey mule with enormous ears, with a red ribbon tied round its neck, and holding its bridle were two grooms Yuan had never seen in the Xiao stables, with dull, sullen faces and breath that reached him from six paces away.
 
-"What," Yuan said, "is that?"
+"What," Yuan said, "is that?!"
 
 The head stableman's face had gone pale. "Young Master Xiao Yang came down to the stables before light, sir, to help, and he said all the horses have the runs this morning, every one. He found these two to lead the young master's mount, and…"
 
@@ -195,11 +195,11 @@ The air in the court went warm, for the Scarlet Flame bloodline in Yuan's body h
 
 Xiao Yang, of course. Xiao Yang had never said a word against Che where Yuan could hear it, and he did not need to, because he always acted as though Che were not there. This was exactly the kind of joke he would think was clever, and exactly the kind he could call help, and Yuan could walk to the stables right now, find every horse in its stall as healthy as a temple ox, and then find Xiao Yang.
 
-"Don't," Xiao Che said.
+"Don't!" Xiao Che said.
 
 He walked up to the mule in his festive robe and scratched it between the ears, and it leaned its whole great head into his hand and half closed its eyes.
 
-"Look at her," he said, "the prettiest girl in the procession, after the bride."
+"Look at her," he said, "the prettiest girl in the procession… after the bride!"
 
 One of the drummers snorted before he could stop himself.
 
@@ -215,7 +215,7 @@ Yuan pressed his Profound Energy back down into his dantian, and the heat sank w
 
 He turned to the head stableman and spoke loudly enough for the whole court.
 
-"Keep every one of those sick horses in its stall until I come back, because I want to see them all. If they've all recovered by tonight, I'll want to know who cured them so fast." He smiled. "And I'll want to thank Brother Xiao Yang for his help in person."
+"Keep every one of those sick horses in its stall until I come back, because I want to see them all! If they've all recovered by tonight, I'll want to know who cured them so fast." He smiled. "And I'll want to thank Brother Xiao Yang for his help in person."
 
 The stableman bowed so low his forehead nearly touched his knees, and every servant in the court had heard it; by noon, Yuan judged, half the clan would have heard it too.
 
@@ -225,7 +225,7 @@ Uncle Hong brought his thick-necked grey alongside and set himself at the groom'
 
 "Young Master, I'll be at your side the whole road and guard you with everything I have." The old man's face creased. "Though I shouldn't fuss, since it's your great day, and only good things wait for you today."
 
-"Thank you, Uncle Hong." Yuan leaned down and lowered his voice. "Ride with Che."
+"Thank you, Uncle Hong." Yuan leaned down and lowered his voice. "Ride with Che…"
 
 Hong looked at him in surprise.
 
@@ -255,13 +255,13 @@ Few people ever came to Che's door: Grandfather did, and Little Aunt, and Yuan f
 
 "Brother Yulong's joking," Yuan said. "With your talent, every girl in the city is yours to choose from."
 
-"Every girl but one, today."
+"Every girl but one… today."
 
 "Today and every day after," Yuan agreed pleasantly.
 
 Yulong kept smiling as he turned toward the mule. "And Brother Xiao Che! Riding too, and on…" He paused for the briefest moment. "Well, a steady mount is wise, with your health. We heard a rumour you'd been taken ill this morning, and I'm so glad to see it was nonsense."
 
-"This city loves its rumours," Xiao Che said agreeably.
+"This city loves its rumours…" Xiao Che said agreeably.
 
 Xiao Yang was staring at him.
 

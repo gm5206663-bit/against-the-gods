@@ -166,7 +166,7 @@ Then the city was behind them, and they were flying north-west.
 
 Fifty paces to his right, Chu Yueli flew with Qingyue's hand in hers. It was Qingyue's first flight, and Yuan saw her lean forward a little to see the land below, and then sit back.
 
-Ling Wugou had not said a word since they rose. After a long time he spoke without turning his head.
+Ling Wugou had not said a word since they rose. After a long time… he spoke, without turning his head.
 
 "Fifth level of the True Profound Realm."
 
@@ -174,7 +174,7 @@ Ling Wugou had not said a word since they rose. After a long time he spoke witho
 
 "The letter the Villa received this spring said the third."
 
-"It was the third four days ago, Elder."
+"It was the third… four days ago, Elder."
 
 Ling Wugou looked at him for a long moment, without smiling, and asked nothing. He only said, "The Villa Master will want to hear about it from you," and looked ahead again.
 
@@ -198,13 +198,13 @@ Yuan walked to his wife and stood in front of her. Ling Wugou turned and looked 
 
 "Every month."
 
-"And when I reach the Sky Profound Realm, I'll fly to your palace myself."
+"And when I reach the Sky Profound Realm, I'll fly to your palace myself!"
 
 "Frozen Cloud Immortal Palace does not let men through its gates," Chu Yueli said.
 
 "Then I'll stand outside the gate and call her name until she comes out, Senior," Yuan said. "Or until the Palace Master gets tired of hearing it!"
 
-Qingyue looked up at him. Her face showed nothing, as it never did in front of other people, but she put her right hand into his, and held it. Her hand was warm. On their wedding night her hands had been ice-cold; since the third day they had been warm, because of the treatment he had given her with his mother's needles. He closed his fingers around it and said nothing more. He had already said everything else to her in private, in their own room.
+Qingyue looked up at him for a long moment… Her face showed nothing, as it never did in front of other people, but she put her right hand into his, and held it. Her hand was warm. On their wedding night her hands had been ice-cold; since the third day they had been warm, because of the treatment he had given her with his mother's needles. He closed his fingers around it and said nothing more. He had already said everything else to her in private, in their own room.
 
 After a few breaths she drew her hand back.
 
@@ -222,7 +222,7 @@ Yuan bowed toward the north-west sky, and then he straightened and grinned at it
 
 "We go," Ling Wugou said behind him.
 
-Yuan turned around once, toward the east, where Floating Cloud City lay beyond the hills. Last night there had been two grandsons in the Fifth Elder's courtyard. Tonight there would be only Grandfather and Little Aunt, with the Villa's jade token on the stone table. *Wait for us, Grandfather. Wait for us, Little Aunt.*
+Yuan turned around once, toward the east, where Floating Cloud City lay beyond the hills. Last night there had been two grandsons in the Fifth Elder's courtyard. Tonight there would be only Grandfather and Little Aunt, with the Villa's jade token on the stone table. *Wait for us, Grandfather… Wait for us, Little Aunt!*
 
 Then he turned west, and Ling Wugou took him by the shoulder, and they rose into the sky toward the mountains of the Villa.
 

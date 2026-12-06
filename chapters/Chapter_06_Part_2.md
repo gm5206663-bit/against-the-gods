@@ -58,9 +58,9 @@ All around them, the Xiao Clan had changed overnight. The training yards were fu
 
 "Look at them," Xiao Lie said, and laughed, and the laugh was a little too loud. "Every one of them thinks he's about to climb into the sky."
 
-"Grandfather."
+"Grandfather…"
 
-"It's a good thing, really. The Xiao Sect is as big as the heavens, and anyone from here who went there would be among the lowest of the low. How can that compare to living freely at the top of Floating Cloud City?" He was silent for a few steps. "Besides, it has nothing to do with us. You're a Jiang, and Che'er…"
+"It's a good thing, really! The Xiao Sect is as big as the heavens, and anyone from here who went there would be among the lowest of the low. How can that compare to living freely at the top of Floating Cloud City?" He was silent for a few steps. "Besides, it has nothing to do with us. You're a Jiang, and Che'er…"
 
 He did not finish.
 
@@ -74,13 +74,13 @@ Xiao Lie looked at him sideways. Then he stopped walking, took hold of Yuan's wr
 
 Yuan's fourth level, broken through only the night before, was perfectly stable in his body. There was not a single tear in his meridians.
 
-"Nothing," Xiao Lie said slowly. "He threw his whole aura at you, and there's nothing."
+"Nothing…?" Xiao Lie said slowly. "He threw his whole aura at you, and there's nothing!"
 
 "The Second Elder is only at the first level of the Spirit Profound Realm, Grandfather." Yuan grinned. "If he wants me to kneel, he'll need to cultivate for a few more decades… and even then, my knees don't bend for anyone's aura. They never have."
 
 Xiao Lie stared at him for a long time. Then he let go of his wrist and slapped him hard on the back of the head, and his eyes had gone red, and the laugh that came out of him this time was not too loud at all. "This old man raised you for twelve years, and I still don't know what you are!"
 
-"Your grandson," Yuan said.
+"Your grandson!" Yuan said.
 
 Shouting broke out by the inner gate. Two servants were half carrying the Clan Master's son toward the physician's hall, his pale blue robe covered in dust, one hand pressed over his bleeding mouth, and the servant at the back was telling everyone they passed, far too loudly, that Young Master Yulong had stumbled and fallen over a wall.
 
@@ -152,15 +152,15 @@ That night, the moment she laid her palm against his, she sent her own Profound 
 
 "There's nothing," Qingyue said after a while, and she sounded almost displeased. "Not a single tear. The whole courtyard heard that the Second Elder had pressed you with his aura… I thought you'd been hurt."
 
-"By a Spirit Profound one?" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you think too little of me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was trying to make kneel."
+"By a Spirit Profound one? Hah!" He lay back against the headboard with his hands behind his head and smiled up at her. "Qing Lian, you think too little of me. The Second Elder wanted me on my knees in front of the tablets, so I showed the whole council exactly who he was trying to make kneel."
 
 "And now they've all seen your Sheath Swords."
 
-"And now they know that nobody in this clan below Grandfather can make me kneel, and that the Villa is behind me." He opened one eye. "I heard you threw the Clan Master's son over a wall, Qing Lian."
+"And now they know that nobody in this clan below Grandfather can make me kneel, and that the Villa is behind me." He opened one eye. "I heard you threw the Clan Master's son over a wall, Qing Lian!"
 
 "He came looking for you." Her face did not change. "He talked too much, so I asked him to leave."
 
-"Two teeth for talking too much?" Yuan laughed. "Qing Lian, remind me never to talk too much."
+"Two teeth for talking too much? Hahaha!" Yuan laughed. "Qing Lian, remind me never to talk too much!"
 
 "If I'd asked him any harder, the whole city would know my realm by morning."
 
@@ -174,7 +174,7 @@ After a while he sat up, put his arms around her from behind, and pressed his fa
 
 "You're doing it again," she said.
 
-"I am." He stayed where he was. "You smell like snow."
+"I am." He stayed where he was. "You smell like snow… mn."
 
 She let him stay there.
 
@@ -192,11 +192,11 @@ Twenty-one opened Profound Entrances shone in her, cool and bright, scattered th
 
 It took a long time. The lamp burned low.
 
-"Thirty-three," he said at last, and his voice was very quiet. "All of them are there, and none of them are broken. They're only sealed."
+"Thirty-three…" he said at last, and his voice was very quiet. "All of them are there, and none of them are broken. They're only sealed."
 
 "Can they be opened?"
 
-"Yes, if they are opened gently and in the right order, not forced."
+"Yes! If they are opened gently and in the right order, not forced."
 
 He knew this from his own body. All fifty-four of his own Profound Entrances had been sealed like hers once, and they had opened one at a time, each under a Sword Tribulation of his Sword Heart Body. Hers were sealed in the same way, from the inside, and a sealed Profound Entrance that was coaxed open gently would open more easily, and with less harm, than one that was struck open by force.
 

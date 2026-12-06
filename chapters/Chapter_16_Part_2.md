@@ -16,9 +16,9 @@ The bottleneck gave way. His Profound Energy rushed through it, his meridians wi
 
 Then the sword aura in all fifty-four sword sheaths in his body stirred at once, very slightly. Yuan knew that feeling. He had felt it three times before, each time at the gate of a new realm, and the last time had been at thirteen, at the gate of the True Profound Realm. Above the tenth level lay the Spirit Profound Realm, and when he stepped into it, the fourth Sword Tribulation would come down on him.
 
-Yuan laughed aloud. In four days beside Qingyue he had climbed two levels. In four months at the Villa he had climbed five, with everything that Floating Cloud City had never been able to give him. *And it still isn't enough… not nearly enough!* He wanted the Spirit Profound Realm, and the Earth Profound Realm after it, and he wanted the tribulation that stood in his way as well. Everything the last three had done to him, at six, at nine and at thirteen, his body had taken and made its own.
+Yuan laughed aloud. *Ha… hahaha! Come, then!* In four days beside Qingyue he had climbed two levels. In four months at the Villa he had climbed five, with everything that Floating Cloud City had never been able to give him. *And it still isn't enough… not nearly enough!* He wanted the Spirit Profound Realm, and the Earth Profound Realm after it, and he wanted the tribulation that stood in his way as well. Everything the last three had done to him, at six, at nine and at thirteen, his body had taken and made its own.
 
-He went up the steps into the snow, still in his practice robe, and the snow melted on his shoulders as it fell. Then he went back inside, sat down at his desk and began next month's letter to Qingyue with the news.
+He went up the steps into the snow, still in his practice robe, and the snow melted on his shoulders as it fell. Then he went back inside, sat down at his desk and began next month's letter to Qingyue with the news. *Qing Lian, the gate of the Spirit Profound Realm is right in front of me… wait for me!*
 
 ## Thirty-Three Metres
 
