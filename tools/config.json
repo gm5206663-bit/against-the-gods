@@ -399,6 +399,9 @@
    "close-up"
   ],
   "negation_per_1000_warn": 14,
+  "life_exclaim_floor": 3.5,
+  "life_ellipsis_floor": 1.5,
+  "life_fail_from_chapter": 23,
   "attribution_repeat_warn": 8,
   "sentence_cap": 70,
   "summary_markers": [

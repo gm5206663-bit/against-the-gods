@@ -258,6 +258,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-twenty-sixth pass: my original scenes beside canon's
+
+- **The author (W-150):** my original scenes are far worse than canon's and kill everyone's personality. Put side by side, they are: a sulking Ling Jie, a stern Ling Yuefeng, a one-note Villa Mistress, a dutiful Yuan, dates in the narration. Chapter 23's three original scenes rewritten in canon's voices; a LIFE gate; WRITING §12; Chapters 22 back to 12 owed (P-023).
+- **My mistake:** I fixed earlier faults by taking things out, and took the life out with them (L89).
+
 ### 2026-12-05 — hundred-and-twenty-fifth pass: Chapter 23 and every record with it
 
 - **The author (W-149):** "Next chapter." Chapter 23, "The Main Palace" (canon Ch.63–64 and the Villa to day 235), written in two parts after reading the novel in English and Chinese and the manhua page by page (the donghua refetch was refused by the host); then every record and every person's file brought to the end of Chapter 23 in the same pass.

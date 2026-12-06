@@ -29,9 +29,10 @@
 
 ## 4 · Voice (on the page from Chapter 12)
 
-- Gentle, scholarly; asks after the family first. Corrects in one sentence and gives a time or a number: "When Backwash ends, your weight is on your back foot" (Chapter 13); "Twelve days" (Chapter 16); "Seventy-one. The chamber gave you twenty-nine" (Chapter 21).
-- Never raises his voice; it carries to the back of the square anyway (Chapter 14).
-- At home, one word stops his wife: "Yufeng." (Chapter 19). The corner of his mouth twitches once when his disciple is cheeky; he does not laugh aloud.
+- **Canon's man (Ch.202, 230, 241; corrected W-150):** elegant, gentle and warm, with an amiable smile; chuckles; explains slowly and at length; plainly pleased by a good disciple and plainly pained to lose a treasure ("Mn, not bad… enough to make me pleasantly surprised", Ch.230). With his wife: "Honey", a wry smile, her hand taken when she sneers (Ch.202). Until W-150 this note read "corrects in one sentence… does not laugh aloud", which was my flattened draft written down as his character (`Sara/study/STYLE_GAP_W150.md`).
+- Exact about the sword, and gives a time or a number when he corrects: "When Backwash ends, your weight is on your back foot" (Chapter 13); "Twelve days" (Chapter 16); "Seventy-one. The chamber gave you twenty-nine" (Chapter 21). He says it smiling.
+- Never needs to raise his voice; it carries to the back of the square anyway (Chapter 14).
+- At home, one word stops his wife: "Yufeng." (Chapter 19), and in the elders' hall "Yufeng," quietly, with the corner of his mouth twitching (Chapter 23). He laughs aloud when his disciple is greedy or cheeky (Chapter 23).
 - Does not press a disciple to break his word (the paired circulation, Chapter 12).
 
 ## 5 · Knows / does not know (end of Chapter 23)

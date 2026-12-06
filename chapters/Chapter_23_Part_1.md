@@ -108,63 +108,97 @@ He looked into the distance, and his gaze turned deep. "A man pursues only two t
 
 ## The Third Night
 
-On the evening of day 224 Yuan went down into the cultivation chamber under the main peak for the third time.
+Five days after he broke through to the fourth level of the Spirit Profound Realm, Yuan went down into the cultivation chamber under the main peak for the third time.
 
-It was the place among the inner court's first three that gave it: one day and one night a month, from day 164. The first night had given him a thousand tries at the second stage of the Heaven's Might Sword Art; the second had given him the Master's hundred and the third level of the Spirit Profound Realm. Five days ago he had broken through to the fourth level standing up on the open practice ground, and the new level had already settled on the ground the nine strokes of the tribulation had laid. He did not need the chamber for a realm tonight.
+One day and one night a month in that room was the privilege of the inner court's first three. Disciples who had been in the Villa for ten years would have given half their savings for a single night in it, and every time Yuan walked down the stone steps he could feel the eyes on his back. The first night had given him a thousand tries at the second stage of the Heaven's Might Sword Art. The second had given him the Master's hundred and the third level. Tonight he did not want a level at all.
 
-He needed it for half a breath.
+He wanted half a breath.
 
-*The hundredth stroke went out before the ninety-ninth was home.* The Master had said it on the practice ground with Ling Jie listening, without any sharpness. *On the arena it is half a breath in which you have nothing in your veins and a man in front of you who knows it.*
+*"The hundredth stroke went out before the ninety-ninth was home."* The Master had said it in front of Ling Jie, smiling, as if he were remarking on the weather. *"On the arena, that half a breath is a moment with nothing in your veins and a man in front of you who knows it."*
 
-The stone door closed behind him. The Profound Energy of the whole range gathered in the room as thick as it had the first time, so thick that the air pressed on his skin. He sat down in the middle of the floor with Hengliu across his knees, and for a long while he only breathed.
+Yuan had smiled back at the time and said "Yes, Master." Then he had gone back to his courtyard and kicked a stone so hard it flew over the wall.
 
-Then he understood why the chamber had hidden the fault from him. In here, the moment a stroke emptied his Profound Veins, the room poured energy back into them from outside. On the ninety-ninth stroke on day 194 his veins had been full again before his own energy came home, and he had never once felt the gap. On the open ground there was nothing to fill it, and the gap had opened at his elbow.
+*Half a breath. He saw half a breath, and I didn't even feel it!*
 
-*So the room is no use for this,* he thought, *unless I stop it helping me.*
+The stone door closed behind him. At once the Profound Energy of the whole mountain range came pouring into the room, so thick that it pressed against his skin from every side. Yuan sat down in the middle of the floor with Hengliu across his knees, closed his eyes and breathed slowly… and after a long while, his eyes snapped open.
 
-He could not shut out the energy of a whole mountain. But he could stop drawing on it. He closed the Returning Current Profound Art down to its narrowest thread, until it carried only his own energy and nothing of the room's, and let the room's energy press on his skin without taking any of it in. Then he stood up, raised Hengliu, and cut the second stage of the Heaven's Might Sword Art into the empty air of the chamber, slowly.
+"So that's it!"
 
-The energy went out with the stroke and did not turn back until the stroke ended. Then it began to come home along his father's road, up through the wrist, past the elbow, past the shoulder, down into his Profound Veins. He held the sword still and counted breaths.
+In here, the instant a stroke emptied his Profound Veins, the room filled them again from outside. On the night of the Master's hundred his veins had been full long before his own energy returned, so he had never once felt the gap. Out on the open ground nothing filled it, and the gap had opened up right under his elbow.
 
-Four. Four breaths and a little more, from the end of a stroke to the last of its energy reaching his veins.
+"You lying room," Yuan said to the walls, half laughing and half gritting his teeth. "You spoiled me for a whole month!"
 
-He cut again, and counted again. Four and a little more. A third time. The same.
+He could not shut out the energy of a whole mountain. But he could refuse to take it. He closed the Returning Current Profound Art down to its narrowest thread, until it carried only his own energy and not a wisp of the room's, and let all that precious energy press on his skin without swallowing a mouthful of it.
 
-Then he cut at the pace he had used on day 219, when he had been hurrying for the hundredth, and he felt the place where it went wrong. He had begun each new stroke when the returning energy passed his shoulder, because at the shoulder it felt as though it was home. It was not home. A breath remained between the shoulder and the veins, and in that breath the new stroke was already drawing on what had not yet arrived.
+*A whole mountain's energy at my door, and I'm turning it away. If Ling Jie knew, he'd call me a madman for a month.*
 
-*Not the shoulder. The veins.*
+He stood up, raised Hengliu, and cut the second stage of the Heaven's Might Sword Art into the empty air, slowly.
 
-He cut ten strokes the slow way, waiting each time until the last of the energy had settled before the next went out. Then twenty. Then he cut faster, and stopped himself every time he felt the old habit begin at the shoulder. By midnight he could feel the difference without counting. By the time the chamber's lamp had burned to a stub he had cut more than six hundred strokes, and not one of them had gone out before the one before it was home.
+The energy went out with the stroke and stayed out until the stroke ended. Then it began to come home along his father's road: up through the wrist, past the elbow, past the shoulder, and down into his Profound Veins. Yuan held the sword still and counted his breaths.
 
-His Profound Veins, which had held the fourth level for five days, had been full the whole night without the room's help, because he had taken nothing from it. When the door opened at dawn, he went out tired and very hungry, and with the fourth level settled to its edges.
+Four. Four breaths and a little more, from the end of a stroke to the moment the last of its energy settled in his veins.
 
-Ling Jie was at the practice ground with his sword on his back and the basket in his hand. He looked at Yuan's face. "You didn't break through again, did you?"
+He cut again and counted again, and it was four and a little more; a third time, and it was the same.
 
-"No," Yuan said, and took a bun. "I learned to count."
+Then he cut at the pace he had used out on the practice ground, when he had been racing for the hundredth, and his whole body went still.
 
-He ate three, drank from the spring, and asked the Master, who had come down from his courtyard as he did every morning, for a hundred.
+*There.*
 
-Ling Yuefeng nodded once and stood at the edge of the ground with his hands behind his back.
+He had been starting each new stroke the moment the returning energy passed his shoulder, because at the shoulder it already felt as if it were home. It was not home. There was a whole breath left between the shoulder and the veins, and in that breath the next stroke had been drawing on energy that had not arrived yet.
 
-The first stroke went out, and Yuan waited until its energy was in his veins. The second went out. By the twentieth Ling Jie had stopped eating. By the fiftieth he had sat down on the grass. Each stroke took the same time as the one before it, and none of them hurried. The sun climbed above the eastern peaks and then above the trees. On the ninety-ninth Yuan felt the energy come past his elbow and past his shoulder, and he stood still. Only when it reached his Profound Veins did the hundredth go out.
+*Not the shoulder. The veins.* Yuan laughed out loud, alone in the stone room. *Jiang Yuan, Jiang Yuan, you've been cheating yourself, and you were proud of it!*
 
-The stroke finished. The energy came back. All of it.
+He cut ten strokes the slow way, waiting each time until the last thread had settled before the next went out, then twenty, and then he cut faster, and every time he felt the old habit stir at the shoulder he stopped it hard. By midnight he could feel the difference without counting. By the time the lamp had burned down to a stub he had cut more than six hundred strokes, and not one of them had gone out before the one before it was home.
 
-"That took you from dawn nearly to noon," Ling Jie said. "On day 219 you did it before the buns were cold."
+His veins had stayed full the whole night on his own energy, because he had taken nothing from the room. When the door opened at dawn he walked out with his legs aching, his stomach roaring, and the fourth level settled firmly to its very edges.
 
-"On day 219 I did it wrong."
+Ling Jie was already at the practice ground with his sword on his back and the bun basket in his hand. The moment he saw Yuan's face he jumped up.
 
-The Master came across the ground and stopped in front of him. "Each one home before the next goes out," he said. "That is the art. Now it is slow." He said it as a fact. "Shorten it. Not by starting sooner. By bringing it home faster. The road your father laid can carry more than you put on it."
+"Senior Brother! You look like a ghost! Don't tell me… don't tell me you broke through *again*? This young master refuses to accept it!"
 
-"Yes, Master."
+"No," Yuan said, and took a bun out of the basket. "I learned to count."
+
+"…Count?" Ling Jie's round eyes grew even rounder. "You spent a night in the chamber… the best room on the whole mountain… *counting*?"
+
+"Mn. Up to four, and a little more." Yuan took a second bun, then a third. "It was very difficult."
+
+Ling Jie stared at him, then at the half-empty basket, and his face slowly went red. "Those were for both of us!"
+
+When the Master came down from his courtyard as he did every morning, Yuan wiped his hands, bowed and asked him for a hundred.
+
+Ling Yuefeng looked at his disciple's face, then at the empty basket in his son's hands, and the corner of his mouth lifted. "Already? Then let me see."
+
+The first stroke went out, and Yuan stood perfectly still until its energy was in his veins before he let the second follow it. By the twentieth Ling Jie had stopped grumbling. By the fiftieth he had sat down on the grass with his chin in his hands. On the paths around the ground, inner disciples on their way to the morning lessons had begun to stop and whisper.
+
+"Isn't that the Master's disciple? Why is he so slow today?"
+
+"Slow? Use your eyes! Look at the Master's face!"
+
+Each stroke took exactly as long as the one before it. The sun climbed over the eastern peaks and then over the trees, and no one on the ground spoke. On the ninety-ninth Yuan felt the energy pass his elbow and his shoulder, and he did not move. Only when the last thread reached his Profound Veins did the hundredth go out.
+
+The stroke ended, and the energy came back, all of it.
+
+"That took you from dawn nearly to noon!" Ling Jie burst out. "Last time you did it before the buns were cold!"
+
+"Last time I did it wrong."
+
+The Master walked across the ground and stopped in front of him, and this time there was no hiding the pleasure on his face. "Each one home before the next goes out," he said. "That is the art. Now it is slow." He held up one finger. "Shorten it. Not by starting sooner. By bringing it home faster. The road your father laid can carry more than you put on it."
+
+"Yes, Master!"
 
 "And Elegant Upheaval?"
 
-"A hundred and some," Yuan said. "Hundreds by the turn of the month."
+"A hundred and some," Yuan said. Then he grinned. "Hundreds by the turn of the month."
 
-The Master looked at him a moment longer, and then went back up the slope without another word. Ling Jie watched him go.
+"Mn." The Master laughed softly, nodded, and went back up the slope with his hands behind his back.
 
-"He didn't say you were wrong," Ling Jie said. "That's the most he says to anybody."
+Ling Jie watched his father go with his mouth slightly open. Then he turned on Yuan with a face full of grievance.
+
+"He laughed! Do you know how long I've been his son? Fifteen years! If I tell him I've learned to count, he'll tell me to count my mistakes!"
+
+Yuan patted him on the shoulder very kindly. "Then count faster, little junior brother."
+
+"Senior Brother!"
 
 ## The Medicine Department
 

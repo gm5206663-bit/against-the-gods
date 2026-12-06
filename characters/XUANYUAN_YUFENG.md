@@ -27,6 +27,7 @@
 
 ## 4 · Voice
 
+- **Canon's woman (Ch.202; added W-150):** graceful and beautiful, with a meaningful smile; quick-tempered (her crescent eyebrows slant); sneers at her husband in private over his old pursuit of Chu Yuechan; dotes on her sons ("Jie'er killed it himself?", Chapter 23); calls herself "Yufeng" to guests. Not one note: warm to her own, sharp to Frozen Cloud.
 - Pleasant first, cold underneath: "So you are the disciple my husband went all the way to Floating Cloud City to see." (Chapter 13).
 - Her contempt comes as pity: "What a pity. What a great pity." (Chapter 19). "Frozen Cloud's women are very good at one thing. They make men forget where they belong." (Chapter 13).
 - Looks a person over from head to foot, slowly (Chapter 19). Lets a trace of Sky Profound pressure fall and takes it back at once (Chapter 19).

@@ -4,6 +4,16 @@
 
 ---
 
+## 126th pass · W-150 · 2026-12-05 · My original scenes are dead beside canon's
+
+The author (W-150): "your original you create is too bad seriously… your dialogue, event scene and relationship and others All things you degine is super bad completely… Kill everyone's personality and others All things." He is right, and it is the fourth time (W-43, W-45, W-131).
+
+**What I found when I put them side by side** (`Sara/study/STYLE_GAP_W150.md`): canon's Ling Jie is loud, naive, stammering and adorable (Ch.161–162); mine sulked and sounded tired. Canon's Ling Yuefeng is warm, smiling and chuckling (Ch.202, 230, 241); mine "said it as a fact" and "does not laugh aloud", and I had written that flattening into his own voice note and obeyed it. Canon's Villa Mistress has a meaningful smile, a quick temper and a doting heart for her sons; mine had one note. Yuan, who is meant to be playful, bold and greedy, said "Yes, Master". My narration dated scenes by day number and ran as a training log. Measured scene by scene, 35 original scenes in Chapters 01–22 have almost no exclamations or trailing speech, against canon's median of about 7 per 1000; the chapter averages hid it because the canon-derived scenes beside them carried the life.
+
+**Done this pass:** Chapter 23's three original scenes rewritten (The Third Night, Heavenly Star Frenzy, In Front of the Elders), with every recorded fact kept and the people given back their canon voices; LING_JIE, LING_YUEFENG and XUANYUAN_YUFENG files corrected; `WRITING.md` §12; a LIFE gate in `tools/lint_prose.py` that measures each original scene alone and fails a draft from Chapter 23 on (a selftest mutation holds it); LESSONS L89; PROBLEMS P-023 (open).
+
+**Owed:** the original scenes of Chapters 22 back to 12, then 01–11, rewritten the same way; the author's verdict on the rewritten Chapter 23 scenes first, so that eleven chapters are not rebuilt in a manner he rejects.
+
 ## 125th pass · W-149 · 2026-12-05 · Chapter 23, "The Main Palace", with every record brought to it
 
 The author (W-149): "Next chapter". Chapter 23 is canon Ch.63–64 (the Che thread stops with every guest seated at the end of Ch.64; Ch.65 opens Chapter 24) and the Villa from day 220 to day 235, with every record brought to the end of Chapter 23 in the same pass (W-147).

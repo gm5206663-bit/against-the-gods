@@ -265,3 +265,18 @@ Every scene canon does not supply is built the way canon builds its own invented
 8. **Which of his powers does this scene call for?** (the author, W-136; Sara's audit, W-137) Every Yuan scene with danger, a test or a teacher asks it before a word is written. That covers the dragon manifestations and dragon presence, Space, Sword Intent, Absolute Sword Comprehension, Body as the Blade, the Adaptation Talent's tier, the thunder, Hengliu and the gifts he holds. What the scene calls for is on the page by name and effect. A power held back is held back for a reason the page gives (a match rule, the Master's seal, a witness he must not show it to). A power that was upgraded (`TRIBULATIONS.md`) is shown upgraded the first time a scene calls for it.
 9. **Every promise is paid or kept alive on purpose.** A gift, a rule, an offered place, a grudge or a letter that the page sets up is either used, refused on the page, or listed ALIVE in the footer's Wires with the chapter it is meant for. After a gift, the page shows its effect. After an event, it shows the world's reaction: the Villa, Floating Cloud City, the Xia house, Frozen Cloud, each as its own actor with its own reasons and timescale (`STORY_AUDIT.md` §3).
 
+
+## 12 · Every original scene as alive as canon's (USER, W-150)
+
+The author, W-150: "your original you create is too bad seriously… your dialogue, event scene and relationship and others All things you degine is super bad completely… Kill everyone's personality and others All things." The evidence and the measure: `Sara/study/STYLE_GAP_W150.md`. §11 already asked for this (W-131); it had no gate, and my fixes for other faults had been made by subtraction, so the life went out with the faults.
+
+**Rules for every scene canon does not supply:**
+1. **Each canon person in canon's own voice, from canon's own pages, read before the draft:** Ling Jie loud, naive, proud, stammering when shocked, quoting his mother, betting at once, adorable (Ch.161–162, 230); Ling Yuefeng warm, elegant, smiling, chuckling, explaining at length, proud of a good disciple and saying so (Ch.202, 230, 241); Xuanyuan Yufeng graceful, smiling meaningfully, quick to anger, doting on her sons, sharp about Frozen Cloud (Ch.202). A voice note in `characters/` is checked against those pages, never against my own earlier draft.
+2. **Yuan drives and enjoys his scenes** (§10, `foundation/OC.md`): he teases, grins, boasts, wants things aloud ("Master, I want it"), and Qing Lian is in his thoughts.
+3. **Feelings are stated, with their cause and the room's reaction.** Others watch: disciples stop on the paths, whisper and argue; elders cough, stare and look away.
+4. **Events have stakes and faces,** not only counts: a boast answered, a jealousy, a laugh at someone's expense and the reply, a thing wanted and shown.
+5. **No ledger in the narration.** Time by "five days later", "the next morning", "half a month ago"; day numbers live in the footer and the records.
+6. **Canon's punctuation of life:** exclamations, trailing ellipses, laughter, stammers. Plain words, no similes; canon's own idioms are allowed.
+7. **The side-by-side reading (§11.7) is done, and written in the footer's PERSONALITY TEST:** which canon scene the original was read beside.
+
+**Gate:** LIFE in `tools/lint_prose.py` measures each original scene (footer focal = the OC) on its own: '!' and '…' under the floors, or a "day N" in the narration, FAIL a draft from `style.life_fail_from_chapter` (23) and WARN earlier chapters until they are rewritten (PROBLEMS P-023). The numbers are a tripwire, not the test; the test is rule 7.

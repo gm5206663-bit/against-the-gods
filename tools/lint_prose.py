@@ -37,6 +37,8 @@ Profound terms 1.6–9.5 per 1000 words)
   ELLIPSIS     '…' per 1000 under style.ellipsis_per_1000_floor (3) — WARN
   EXCLAIM      '!' per 1000 under style.exclaim_per_1000_floor (3.5; canon Ch.1-60 median 7.0) — WARN (W-122)
   MODERN       modern idioms (okay, guys, stuff, "that's the point"…) — FAIL on a draft
+  LIFE         each original scene (footer focal: Jiang Yuan) measured alone: '!' and '…'
+               floors and no 'day N' in narration — FAIL from style.life_fail_from_chapter (W-150)
   PROOF        court logic ("no proof", "can't prove it", "see whose side the clan
                takes") — FAIL on a draft: in ATG power decides truth, not evidence
                (W-64; canon Ch.29; canon/study/POWER_SYSTEM.md §2)
@@ -318,6 +320,31 @@ def run():
             rep.warn(f"{tag} EXCLAIM: {exc:.1f} '!' per 1000 (canon median ~7) — canon's people shout, gasp and boast; a subdued chapter is not canon style (W-122, L74)")
         if ell < style.get("ellipsis_per_1000_floor", 3.0):
             rep.warn(f"{tag} ELLIPSIS: {ell:.1f} per 1000 (canon median ~7) — canon trails speech and thought with '…' (W-55, WRITING §8)")
+        # LIFE (W-150): the chapter averages hid it. The canon-derived scenes carry the exclamations and
+        # ellipses, and Sara's original scenes (focal: Jiang Yuan) ran flat, with dates in the narration.
+        # Each original scene is measured on its own. FAIL from style.life_fail_from_chapter on; WARN before.
+        focal = dict(re.findall(r"^- S(\d+) · focal: ([^·]+?) ·", ch.footer, re.M))
+        oc_names = [n.lower() for n in cfg.get("oc", {}).get("names", [])]
+        for i, sc in enumerate(re.split(r"^## ", p, flags=re.M)[1:], 1):
+            if focal.get(str(i), "").strip().lower() not in oc_names:
+                continue
+            title = sc.split("\n")[0].strip()[:40]
+            sw = max(1, len(C.words(sc)))
+            problems = []
+            e1 = sc.count("!") * 1000 / sw
+            if e1 < style.get("life_exclaim_floor", 3.5):
+                problems.append(f"{e1:.1f} '!' per 1000")
+            e2 = sc.count("\u2026") * 1000 / sw
+            if e2 < style.get("life_ellipsis_floor", 1.5):
+                problems.append(f"{e2:.1f} '…' per 1000")
+            dn = re.findall(r"\bday \d+", unquoted(sc))
+            if dn:
+                problems.append(f"{len(dn)} 'day N' date(s) in the narration")
+            if problems:
+                msg = (f"{tag} LIFE: original scene S{i} '{title}' runs flat ({'; '.join(problems)}) — "
+                       f"canon's people shout, trail off, laugh and boast, and canon dates nothing by day number; "
+                       f"read it beside canon's own scene (W-150, WRITING §12)")
+                rep.bad(msg) if (ch.num >= style.get("life_fail_from_chapter", 23) and ch.status != "accepted") else rep.warn(msg)
         mods = [m.group(0) for m in MODERN.finditer(p)]
         if mods:
             msg = f"{tag} MODERN: {len(mods)} modern idiom(s), e.g. '{mods[0]}' — use the canon register (W-55, WRITING §8)"

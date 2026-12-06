@@ -4,51 +4,79 @@
 
 ## Heavenly Star Frenzy
 
-Elegant Upheaval reached two hundred on the morning of day 228.
+Three days later, Elegant Upheaval reached two hundred.
 
-Ling Jie had been made to exchange it with him once every dawn before they ate, as the Master had ordered, and every dawn he moved his crossings to meet Yuan's lines and every dawn Yuan laid his lines somewhere else. In the first days after the third night Yuan laid them by sight, the way he had always laid them, watching where each silhouette went and putting the next one where no other would meet it. At a hundred and fifty he stopped being able to watch them all. Then he stopped watching and laid them by the sense he had always had of where things stood around him, and found that it held them better than his eyes did. The silhouettes went out from Hengliu one line at a time, two hundred of them, and nowhere among them did three lines come together.
+By the Master's order Ling Jie exchanged it with him once every dawn before they ate, and every dawn Ling Jie moved his crossings to meet Yuan's lines, and every dawn Yuan's lines were somewhere else. At first Yuan laid them by sight, watching where each silhouette went and putting the next one where no other would meet it. At a hundred and fifty his eyes could no longer follow them all. So he stopped watching, and laid them by the sense he had carried since childhood of exactly where everything around him stood… and found, to his own delight, that it held them far better than his eyes ever had. Two hundred silhouettes went out from Hengliu one line at a time, and nowhere among them did three lines meet.
 
-Ling Jie's silhouettes came in from the other side and went through the gaps without touching anything.
+Ling Jie's silhouettes came in from the other side, slipped through the gaps and touched nothing at all.
 
-"Two hundred!" Ling Jie said, and put his sword down. He did not sound angry. He sounded tired. "And still not one crossing."
+"Two hundred!" Ling Jie threw his sword down on the grass and flopped down beside it. "Two hundred, and still not one crossing! Senior Brother, are you even human?"
 
 "Yours are down to two," Yuan said. "On the day of the wolf you had three."
 
-Ling Jie opened his mouth and shut it again, because it was true. His father had told him so the day before, and he had not told anyone.
+Ling Jie opened his mouth, then shut it again with a snap. It was true. His father had told him so only yesterday, and he had been saving it up to boast about at the right moment.
 
-The Master had been standing at the edge of the ground with his hands behind his back. He came across to them now.
+"How do you know that?!"
 
-"Hundreds, and then the next thing," he said. "That is what I said. Watch once."
+"I can count now. Did you forget?"
 
-He drew his own sword. It was the first time Yuan had seen him draw it. It was a plain long sword in a plain sheath, and when it came out the air over the whole practice ground seemed to grow heavier. The Master did not take a stance. He tossed the sword lightly into the air above his head, the way a man tosses a stone.
+"You…!"
 
-The sword rose, and as it rose its light spread. It became a dozen swords, every one the same. Then several dozen. Then hundreds. By the time it reached the top of its flight there were more than a thousand swords in the sky over the practice ground, and every one of them carried a sword aura so sharp that Yuan felt it on his skin from below.
+The Master had been standing at the edge of the ground with his hands behind his back. Now he came across to them, and his eyes were smiling.
 
-They were not silhouettes. Elegant Upheaval was a picture of swords that the eye believed. These were swords.
+"Hundreds, and then the next thing," he said. "That is what I told you. Watch once."
 
-The thousand swords turned in the sky and cut downward together, every one along its own line. They did not touch the ground. A hand's breadth above the grass they all stopped, and then they were gone, and only one sword was falling. The Master caught it and sheathed it. From the toss to the catch had taken less than two breaths.
+He drew his own sword.
 
-Ling Jie's mouth was open. "Father! You never showed me that!"
+Yuan had been his disciple for more than seven months, and this was the first time he had ever seen the Master's sword leave its sheath. It was a plain long sword, but the moment it came out the air over the whole practice ground grew heavy, and on the paths around the ground every disciple stopped where he stood. The Master did not take a stance. He simply tossed the sword lightly into the air above his head.
 
-"Heaven's Might Sword Formation, Heavenly Star Frenzy," the Master said, to both of them. "Elegant Upheaval puts a sword where the eye thinks one is. Heavenly Star Frenzy puts a sword wherever the eye sees one. Every copy carries the aura, and every copy can kill." He looked at his son. "You will have it when you have no crossings. Not before."
+The sword rose, and as it rose its light spread. It became a dozen swords, each one exactly the same. Then several dozen. Then hundreds. By the time it reached the top of its flight there were more than a thousand swords hanging in the sky over the practice ground, and every single one of them carried a sword aura so sharp that Yuan could feel it on his skin from below.
 
-Then he looked at Yuan. "What goes into the copies does not come home. Your father's road cannot bring it back, because there is nothing to bring it back from. Each copy is energy spent. Remember that before you send up a thousand of them."
+They were not silhouettes. Elegant Upheaval was a picture of swords that the eye believed. These were swords!
+
+The thousand swords turned together and plunged, each along its own line. A hand's breadth above the grass every one of them stopped dead… and then they were gone, and only one sword was falling. The Master caught it and slid it home. From the toss to the catch had taken less than two breaths.
+
+On the paths around the ground, someone dropped a basket.
+
+Ling Jie's mouth had fallen open wide enough to fit an egg. "Th-th-that… Father! You never showed me that! I'm your son! Your own son!"
+
+"Heaven's Might Sword Formation, Heavenly Star Frenzy," the Master said calmly, to both of them. "Elegant Upheaval puts a sword where the eye thinks one is. Heavenly Star Frenzy puts a sword wherever the eye sees one. Every copy carries the aura, and every copy can kill." He looked at his son, and his voice was gentle. "You will have it when you have no crossings. Not a day before."
+
+Ling Jie's face crumpled. "Hmph! Then I'll have none by the end of the month! Just watch!"
+
+Yuan had said nothing at all. He was still looking up at the empty sky where the thousand swords had been, and his eyes were shining.
+
+"Master," he said. "I want it."
+
+The Master laughed aloud. "I know. Your eyes told me before the swords came down." Then his face grew serious. "Listen well. What goes into the copies does not come home. Your father's road cannot bring it back, because there is nothing to bring it back from. Each copy is energy spent. Remember that before you send up a thousand of them."
 
 "Yes, Master."
 
 "Try."
 
-Yuan had seen it once, and once was enough to see how it was done: the energy went up with the sword and spread with its light, and the art lay in giving each copy its share before the light broke. Seeing how it was done was not doing it.
+Yuan had seen it once, and once was enough to see how it was done: the energy went up with the sword and spread with its light, and the whole art lay in giving every copy its share before the light broke apart. But seeing how a thing was done and doing it were two different matters.
 
-He tossed Hengliu up. The light broke too early, and twenty or thirty silhouettes scattered in the air above him with no more aura in them than Elegant Upheaval's. Only a few of them carried anything. When they cut down, three thin grooves opened in the grass, and the rest passed over it and left nothing.
+He tossed Hengliu up, and the light broke far too early, and twenty or thirty silhouettes scattered across the air with no more bite in them than Elegant Upheaval's. When they came down, only three thin grooves opened in the grass. The rest passed over it and left nothing.
 
-Hengliu came down and he caught it. His Profound Veins were a quarter empty, and none of it was coming back.
+Hengliu fell back into his hand. A quarter of his Profound Veins was gone, and none of it was coming home.
 
-He did it again. Five grooves. Again. Seven. By noon his veins had been emptied and filled from the weekly issue twice, and on the last throw of the morning a dozen of the copies cut a dozen lines into the practice ground, each one as deep as a finger.
+"Pfft… hahahaha!" Ling Jie rolled over on the grass, clutching his stomach. "Three! Senior Brother, three! Father made a thousand!"
 
-Ling Jie looked at the twelve lines for a long time without saying anything. Then he picked up his sword and went to the far side of the ground, and Yuan heard him counting under his breath as he laid his own silhouettes, one line at a time, and moving his feet whenever two of them came near each other.
+"Three more than you can make," Yuan said, without even turning his head.
 
-By the evening of day 234 Yuan could send up nineteen copies that cut. The Master watched the nineteen lines open in the grass and said only, "Hundreds, and then the next thing." Then he went back up the slope.
+Ling Jie's laughter stopped dead in his throat.
+
+Yuan tossed Hengliu up again and got five grooves, then again and got seven. By noon his veins had been emptied and refilled from the weekly issue twice, his arms were trembling, and he was grinning from ear to ear. On the last throw of the morning a dozen copies came down and cut a dozen lines into the practice ground, each one as deep as a finger.
+
+Ling Jie looked at the twelve lines for a long time without a word. Then he quietly picked up his sword and went to the far side of the ground, and Yuan heard him muttering under his breath as he laid his own silhouettes, one line at a time, shuffling his feet whenever two of them drifted close together.
+
+"One… two… don't cross… three…"
+
+Six days later, Yuan could send up nineteen copies that cut. The Master watched the nineteen lines open in the grass, smiled, and said only, "Hundreds, and then the next thing." Then he went back up the slope.
+
+Yuan looked at the nineteen lines and wiped the sweat from his face.
+
+*Nineteen. Qing Lian, when you finally come down from that cold mountain of yours, I'll throw a thousand into the sky just for you to look at… and then you'd better not dare say you're a level ahead of me again.*
 
 ## The Back Row
 
@@ -104,75 +132,83 @@ He had only just taken the Palace Chief's seat when the representatives of the g
 
 ## In Front of the Elders
 
-The elders met at the turn of each month in the hall on the main peak, and on day 235 the Master sent for Yuan to stand at the foot of the hall while they did, because one of the matters was his.
+The elders of Heavenly Sword Villa met at the turn of each month in the great hall on the main peak. This month the Master sent for Yuan to stand at the foot of the hall while they sat, because one of the matters was his.
 
-Ling Yuefeng sat at the head of the hall, and the Villa Mistress sat beside him in robes of deep purple. Gu Yunting sat at his right hand. Han Song, Qiu Shouyi, Ling Wugou and the other elders sat along both sides, and Zhuang Kui sat where he always sat, straight-backed, with his hands on his knees. The beast steward stood below them with his register.
+Ling Yuefeng sat at the head of the hall with a mild smile on his face, and the Villa Mistress sat beside him in robes of deep purple, graceful and beautiful, a jade hairpin in her hair. Gu Yunting sat at the Master's right hand. Han Song, Qiu Shouyi, Ling Wugou and the other elders sat along both sides, and Zhuang Kui sat where he always sat, straight-backed, his hands on his knees and his face like iron. The beast steward stood below them with his register.
 
-The steward read the month. Cores from the southern valleys, from the outer valleys, from the closed inner ground. Three burned wolves, two killed by the elders' men in the inner ground on day 204, one killed in the outer valleys on day 206. "That core is written under Ling Jie's name," the steward said. "The second level of the Spirit Profound Realm. His first beast of the Spirit Profound Realm."
+The steward read out the month. Cores from the southern valleys, from the outer valleys, from the closed inner ground. Three burned wolves: two killed by the elders' men in the inner ground, one killed in the outer valleys. "That core is written under Ling Jie's name," the steward said. "A beast at the second level of the Spirit Profound Realm. The young master's first beast of the Spirit Profound Realm."
 
-The Villa Mistress's face softened for the first time that afternoon. "Jie'er killed it himself?"
+The Villa Mistress's face lit up at once. "Jie'er killed it himself?"
 
-"He did, Villa Mistress. The Master's disciple turned the beast and pinned it, and Ling Jie took it with one stroke."
+"He did, Villa Mistress. The Master's disciple turned the beast and pinned it, and the young master took it with one stroke."
 
-The softness stayed on her face, but it went no further, and she did not look at Yuan.
+"Hehe, that child! He never said a word to his mother…" The smile stayed on her face a moment longer. Then it cooled, and her gaze passed over Yuan as if he were a pillar of the hall.
 
 "Next," the Master said.
 
-Gu Yunting spoke. "On day 206 Elder Zhuang asked for a ruling that the southern valleys be closed to the Master's disciple. The Master gave the wolf to him instead. The core was on my table before dark." He looked down the hall. "Elder Zhuang?"
+Gu Yunting spoke. "Last month Elder Zhuang asked for a ruling that the southern valleys be closed to the Master's disciple. The Master gave the disciple the wolf instead. The core was on my table before dark." He looked down the hall. "Elder Zhuang?"
 
-Zhuang Kui did not look at Yuan. "I asked for a ruling, and the Master's disciple answered it before dark," he said. "The matter of the valleys is closed. I withdraw it."
+Every eye turned to Zhuang Kui. His jaw tightened until the muscles stood out, but his eyes stayed on the steward…
+
+"I asked for a ruling, and the Master's disciple answered it before dark," he said, each word heavy. "The matter of the valleys is closed. I withdraw it."
 
 "And the boy?"
 
-"The physician says two more months before he lifts a sword." Zhuang Kui's voice did not change. "The matter of his shoulder is not closed. In two months it will be closed or it will not." He said nothing about the bottle. Everyone in the hall knew the boy had kept it.
+"The physician says two more months before he lifts a sword." Zhuang Kui's voice did not change at all. "The matter of his shoulder is not closed. In two months it will be closed or it will not."
 
-"Next," the Master said. "My disciple. The fourth level of the Spirit Profound Realm on day 219, on the open practice ground, with no chamber. A hundred strokes of the second stage brought home, each one before the next, on day 225. Elegant Upheaval at two hundred on day 228. Heavenly Star Frenzy begun on day 228; nineteen copies that cut, on day 234."
+He said nothing about the bottle of pellets. Everyone in the hall knew the boy had kept it.
 
-The hall was quiet for a moment.
+"Next," the Master said. "My disciple."
 
-"Nineteen," Ling Wugou said. It was the only word he said that afternoon.
+He did not raise his voice, but there was a pride in it that every elder in the hall heard. "The fourth level of the Spirit Profound Realm, half a month ago, on the open practice ground, with no chamber. A hundred strokes of the second stage brought home, each one before the next. Elegant Upheaval at two hundred. Heavenly Star Frenzy begun a week ago; yesterday, nineteen copies that cut."
 
-Han Song stroked his beard. "Not yet a year in the Villa," he said, mostly to himself.
+The hall fell silent for a moment.
 
-The Villa Mistress turned her head then, and looked at Yuan for the first time, slowly, from his face down to the sword at his side. Her voice was pleasant.
+"Nineteen!" Ling Wugou said, and his eyes opened wide for a moment. It was the only word he said that whole afternoon.
 
-"The fourth level, at sixteen, standing on open ground. My husband chose well." She paused. "What a pity your wife is so far away. Frozen Cloud keeps its women a long time, and they come back colder than they went. By the time she comes down from the north, if she ever does, you will have left her far behind."
+Han Song stroked his white beard and sighed. "Not yet a year in the Villa…" he said, mostly to himself. "Not yet a year!"
 
-Yuan had been waiting for something like it since the night the caravan came and he wrote his answer to the north. He bowed, exactly as deep as the line required.
+The Villa Mistress turned her head then, and looked at Yuan properly for the first time: slowly, from his face down to the sword at his side. A meaningful smile rose on her lips, and her voice was soft and pleasant.
 
-"Villa Mistress," he said, "my wife asked me to give you a message. She wrote it herself on the back of her last letter, and I told her I would give it to you in front of the elders." He straightened. "She said: tell the Villa Mistress that the witch is at the third level."
+"The fourth level, at sixteen, standing on open ground. My husband certainly chose well!" She paused. "What a pity your wife is so far away. Frozen Cloud keeps its women a long time, and they come back colder than they went. By the time she comes down from the north, if she ever does, you will have left her far behind."
+
+Han Song's hand froze on his beard. Qiu Shouyi's eyes found something very interesting on the ceiling. Every elder in the hall knew why the Villa Mistress could not bear the name Frozen Cloud, and not one of them would ever have dared to say it aloud.
+
+Yuan smiled.
+
+He had been waiting for exactly this since the night the caravan came, and he had been looking forward to it far more than he should have. He bowed, precisely as deep as the courtesy required and not a hair deeper.
+
+"Villa Mistress," he said, "my wife asked me to give you a message. She wrote it herself, on the back of her last letter, and I promised her I would give it to you in front of the elders." He straightened up, and his smile grew brighter. "She said: tell the Villa Mistress that the witch is at the third level."
 
 Nobody in the hall moved.
 
-"The third level of the Spirit Profound Realm," Yuan said. "She wrote it about day 183."
+Then Han Song began to cough into his sleeve, and went on coughing a good deal longer than any cough needed. Ling Wugou's eyes opened a little wider. Gu Yunting's face showed nothing at all, which, on Gu Yunting's face, said a great deal. Zhuang Kui's eyes flicked to the Villa Mistress and away again.
 
-Han Song coughed into his sleeve and kept coughing a little longer than a cough needed. Qiu Shouyi looked at the ceiling. Gu Yunting's face showed nothing at all, which on Gu Yunting's face was a great deal. Zhuang Kui's eyes went to the Villa Mistress and away again.
+The Villa Mistress's crescent eyebrows slanted sharply. The smile on her lips stayed exactly where it was, but her hand, resting on her purple sleeve, slowly closed on the cloth until her knuckles turned white.
 
-The Villa Mistress went on smiling. Her hand, resting on her purple sleeve, closed slowly on the cloth.
+"The third level…" she said. "And she sends it to *me*!"
 
-"The third level," she said. "And she sends it to me."
+"She sent it to the Villa Mistress," Yuan said innocently. "I only carried it."
 
-"She sent it to the Villa Mistress," Yuan said. "I only carried it."
+At the head of the hall the corner of Ling Yuefeng's mouth twitched once. He covered it at once, and said quietly, "Yufeng."
 
-"Yufeng," the Master said quietly.
+She looked at her husband, and then back at Yuan, and when she spoke again her face was as pleasant as it had been at the start. "Write back to your wife," she said, "that the Villa Mistress has heard her."
 
-She looked at her husband, and then back at Yuan, and her face was as pleasant as it had been at the start. "Write back to your wife," she said, "that the Villa Mistress has heard her."
+"I will, Villa Mistress! Word for word."
 
-"I will, Villa Mistress."
+"Next," the Master said, and the elders moved on to the forging hall's accounts as if nothing had happened at all.
 
-"Next," the Master said, and the elders went on to the forge's accounts.
-
-When the meeting ended and Yuan came out onto the terrace, Gu Yunting came out after him and walked beside him as far as the steps.
+When the meeting ended and Yuan came out onto the terrace, Gu Yunting followed him out and walked beside him as far as the steps. For a while the old elder said nothing. Then he burst out laughing. "Hahaha!"
 
 "You enjoyed that," Gu Yunting said.
 
-"She called my wife a witch to my face," Yuan said. "My wife has answered her."
+"Very much!" Yuan said. "She called my wife a witch to my face. My wife has answered her."
 
-Gu Yunting was silent for a few steps. "Your father would have said it more politely," he said. "And he would have enjoyed it just as much." He stopped at the top of the steps. "She will not forget it. Neither will anyone in that hall."
+Gu Yunting shook his head, still laughing, and was silent for a few steps. "Your father would have said it more politely," he said. "And he would have enjoyed it just as much." He stopped at the top of the steps, and his face grew serious. "She will not forget it. Neither will anyone in that hall."
 
-"I didn't say it so they would forget it."
+"Good!" Yuan said. "I didn't say it so they would forget it."
 
-That night Yuan wrote the first line of his next letter to the north, though no caravan was due for another twenty days: *The Villa Mistress has heard you. She said so herself, in front of the elders, and I watched her face while she said it.*
+That night Yuan wrote the first line of his next letter to the north, though no caravan was due for another twenty days: *The Villa Mistress has heard you. She said so herself, in front of the elders, and I watched her face the whole time she said it. Qing Lian, I wish you could have seen it.*
 
 ## Xiao Luocheng
 
@@ -287,5 +323,5 @@ SPENT: the third night in the chamber · a hundred each one home before the next
 - S6 · focal: Jiang Yuan · source: AU O089, O088, B-40, B-50, B-52; canon Ch.202 (the Villa Mistress: pleasant first, cold underneath), Ch.235 (her word for Frozen Cloud's women); the elders' meeting (Chapter 19: "The elders met this afternoon"); the register; Zhuang Kui's withdrawal; the Master's report; the witch's line; "Write back to your wife that the Villa Mistress has heard her"
 - S7 · focal: Yun Che · source: Ch.64 (Tie Zhancang and Tie Hengjun with seven disciples; half a month ago; the gift; "a dragon among men"; "too friendly"; Iron Spear's good name; Yan Zizai, Head Elder of the Cloudy Sun Sect; the Profound Heart Sect, the Seven Deadly Sword Pavilion, the Stormy Profound Palace with seven or eight disciples each; Fen Hanyan, Sixth Elder of the Burning Heaven Clan, in red with crimson flames, the heat; the Xiao Sect's branch last, a youth of sixteen or seventeen, one man in his forties, six disciples; "Junior Xiao Luocheng of the Xiao Sect"; neither humble nor proud; number one of the younger generation, sixteen, tenth level, near the True Profound Realm; Lan Xueruo serious; "your father did not come?"; unwell; the heads who came; naked contempt; Qin Wuyou laughs; the seating; Governor Murong Hang; the medium clans); AU B-38
 SPECTATOR TEST: PASS — a boy is told he is nobody's brother from now on and is renamed Boss on the spot; a youth who broke through standing up spends a night in the best room on the mountain refusing every breath it offers him; a thousand swords stop a hand above the grass and become one; a new disciple sits at the very back of a palace and watches the number one of the city take the highest seat; a youth bows to a Villa Mistress exactly as deep as he must and tells her, in front of every elder, that the witch is at the third level
-PERSONALITY TEST: PASS — cheeky ("I learned to count"); greedy for growth (six hundred strokes in a night; a dozen copies and then nineteen); bold and possessive with his wife (the message given in front of the elders, as he promised her; "She called my wife a witch to my face. My wife has answered her"); honest with his master ("On day 219 I did it wrong"); Che keeps his own name and his own pride ("just don't introduce me as anybody's brother")
+PERSONALITY TEST: PASS — cheeky ("I learned to count"); greedy for growth (six hundred strokes in a night; a dozen copies and then nineteen); bold and possessive with his wife (the message given in front of the elders, as he promised her; "She called my wife a witch to my face. My wife has answered her"); honest with his master ("Last time I did it wrong"); laughing at himself alone in the chamber ("You lying room… You spoiled me for a whole month!"); open greed ("Master, I want it"); teasing Ling Jie ("Three more than you can make"; "Then count faster, little junior brother"); Qing Lian in his thoughts at nineteen copies and in his letter ("Qing Lian, I wish you could have seen it"). Read beside canon (W-150, WRITING §12.7): Ling Jie beside Ch.161–162 (loud, stammering, jealous of a laugh), Ling Yuefeng beside Ch.202 and 230 (smiling, laughing, "Mn"), the Villa Mistress beside Ch.202 (meaningful smile, slanting eyebrows, doting on her son); Che keeps his own name and his own pride ("just don't introduce me as anybody's brother")
 COST TEST: PASS — a whole morning spent on a hundred strokes he once did before the buns went cold; Heavenly Star Frenzy spends what it sends up and none of it comes home (his veins emptied twice by noon); the Villa Mistress will not forget it, and neither will the elders; the matter of the shoulder stays open; Che is marked by the Governor's son on his first day and sits at the back of a hall where the Palace expects to lose
