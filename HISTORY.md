@@ -4,6 +4,20 @@
 
 ---
 
+## 130th pass · W-154 · 2026-12-05 · the five late chapters read in full
+
+The author (W-154), quoting my open item about Ch.509, 803, 1928, 1930 and 1937 being read only as search excerpts: "Try".
+
+**What I did:** wuxiaworld.com serves only 230–360-word teasers for those chapters, but each teaser carries the canon number and title. wuxiaworld.eu (the source of the local English, which runs three to six ahead) had four of them in full, and I fixed each page's canon number by matching its opening to the teaser: Ch.509 "Secret Vow" = page 512, Ch.803 "Fully Exposed" = page 807, Ch.1928 "Rebirth of the Ancestral God" = page 1934, Ch.1937 "When Dread Fills The Sky" = page 1942. wuxiaworld.eu skips Ch.1930. Of eighteen other sites tried, wuxiabox.com had it in full (3,467 words), opening word for word as the teaser does. All five were read; nothing was saved to the workspace.
+
+**What the full text corrected (my own W-153 mistakes):**
+- C024: in W-153 I replaced the archive's "the Will reverses time" with "it pauses the world's time", on the strength of search excerpts. Ch.1930 has both, in order: it cannot undo his death, so it reverses the world's time to when he is alive; it pauses the whole world except the Azure Cloud Continent while he lives that life and it makes the Artifact; then it reverses the Azure Cloud Continent's time and restarts the world. `foundation/FATE.md` already had it right; only the row was wrong. Row rewritten with the chapter's own lines.
+- C007: I called the God Realm of Absolute Beginning a "barrier" between the two worlds. Ch.1937 says "the bridge between the two worlds", and "the Primal Chaos we live in is but one half of the true Primal Chaos". Row rewritten.
+
+**Confirmed, nothing to change:** C022 (Ch.509: "my sworn brother, Xiao Ying", Floating Cloud City, the waterfall, "secretly swapped both our sons"; Xiao Ying's son raised as theirs is Yun Xiao; Ch.803: the Region's inquisitor killed Xiao Ying "with a single blow"; "Yun Qinghong is my father by blood and Mu Yurou is my mother by blood"). C023 (Ch.1930: the wish to replace Situ Xuan; one-tenth fused, the rest to the Artifact; Yue Wugou and Yue Wuya; Frozen Cloud as her sect; "Xia Qingyue (Xia's Love For The Moon)"; no control over what she becomes). No chapter leans on the two corrected words; the story files (FATE, WORLD_STATE, TIMELINE) needed no change.
+
+**Records:** facts.json C007, C022, C023, C024; RESEARCH (new row for the five chapters); PROBLEMS P-006; STATUS; CANON. Lesson L93.
+
 ## 129th pass · W-153 · 2026-12-05 · correction only, no chapter
 
 The author (W-153): "Correct your mistakes and problems / No next chapter".

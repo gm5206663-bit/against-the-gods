@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-thirtieth pass: the five late chapters read in full
+
+- **The author (W-154):** "Try", about the five chapters read only as excerpts.
+- **Done:** Ch.509, 803, 1928 and 1937 read in full on wuxiaworld.eu, each number fixed against the wuxiaworld.com teaser; Ch.1930 read in full on wuxiabox.com. C022 and C023 confirmed; C007 and C024 corrected (`HISTORY.md` 130th pass).
+- **My mistake:** in W-153 I corrected two rows from search excerpts, and the full chapters proved both corrections partly wrong. L88 already said a correction needs the same reading as the thing it corrects; I broke it. L93.
+
 ### 2026-12-05 — hundred-and-twenty-ninth pass: correction only
 
 - **The author (W-153):** correct the mistakes and problems; no next chapter.
