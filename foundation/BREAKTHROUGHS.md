@@ -1,149 +1,122 @@
-# BREAKTHROUGHS: every step Yuan takes, quality by quality, before → after, by how much, and what it does
+# BREAKTHROUGHS: what each of Yuan's breakthroughs changed, told the way this world tells it
 
-**Owns: the ledger of Yuan's breakthroughs in numbers.** Each row says what a quality was, what it became, by how much, and every effect. Written W-163 because the author rejected records of the kind *got stronger; his dragon bloodline, constitution and all qualities increased* and asked for the True → Spirit breakthrough to be defined "properly, extremely". **Every future breakthrough is entered here in the same form before the chapter that shows it is drafted.**
+**Owns: every breakthrough Yuan makes. For each one it records what changed in his veins, his energy, his body, his blood, his constitution, his Sword Intent, his Talent, his sword and his arts. Each change is given as what he could do before, what he can do after, and the scene that shows it.** **Every future breakthrough is entered here in the same form before the chapter that shows it is drafted.**
 
-What the measures are: `PROFOUND_ENERGY.md` §2 (fills, density, purity, measures, flow, intake, recovery). What his Sword Intent is: `SWORD_PATH.md` §1–§3. Why the thunder upgrades everything: `TRIBULATIONS.md` §4. Energy numbers come from `Sara/study/pe_model.py` (`python3 Sara/study/pe_model.py bt`).
+**Rewritten W-164.** The W-163 version gave each quality an invented number (*4,257 measures*, *resist thunder 60 %*). The author rejected that too: *it's not how things do*. Canon tells a breakthrough in a set order: the veins from inside, the energy, the body, the senses, the aura as others read it, whom he can face now, and what new thing he can do (Ch.192, Ch.259; `Sara/study/HOW_POWER_IS_TOLD.md` §2). This file follows that order. Its measures are the world's own: realm and level, "several times", whom he can beat, steps driven back, swords, paces, breaths, days.
 
-**Labels:** USER, CANON, PAGE, SARA as in `PROFOUND_ENERGY.md`. All numbers are SARA unless a row says otherwise; each is made to agree with the PAGE line beside it. None is printed in a chapter.
+**Labels.** PAGE = shown in our chapters (chapter given). CANON = the novel (chapter given). USER = the author's ruling. SARA = my design, where no scene shows it yet. A SARA line names the scene where it will first show, or says that none has been planned.
 
 ---
 
 ## 1 · True 10 → Spirit 1, under the fourth Sword Tribulation (about day 143; Chapter 17)
 
-Before: the end of Chapter 16 (True 10 since the first snow, about day 138). After: when the ninth stroke had been refined (PAGE, Chapter 17). For comparison, the standard step from True 10 to Spirit 1 for an ordinary cultivator is ×2.20 in Profound Strength and nothing else (`PROFOUND_ENERGY.md` §3).
+### 1.0 In one paragraph
 
-### 1.1 Profound Energy
+At the tenth level of the True Profound Realm his Profound Energy was already far beyond the same realm (`CHARACTER_STATS.md` §5.1, axis 3). A first-level Spirit Profound beast was about the limit of what he could kill alone, and only after it had thrown him across a valley floor twice (PAGE, Chapter 16). The fourth Sword Tribulation struck him nine times. He refused to block with his scales, took every stroke through Hengliu and his own body, and carried the thunder round his veins with his father's art until it was his (PAGE, Chapter 17). He stood up at the first level of the Spirit Profound Realm. His energy was denser than an ordinary first level's by several times, and a thread of tribulation thunder now ran through it. His meridians had been scarred since childhood; now they were whole, and wider than they had ever been. His sheaths could each make a full sword, and six of them could do it at once. His Sword Intent now carried a second nature: whatever his sword aura enters goes numb. **Five days later he beat an inner disciple at the seventh level of the Spirit Profound Realm in front of a hundred witnesses. The next day he beat the Villa Master's son at the same level, then reached an Earth Profound genius's heart once in three exchanges** (PAGE, Chapters 19–20).
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Realm** | True 10 | **Spirit 1** | one realm gate | the qualitative change of the energy (CANON word, Ch.140); the fourth of nine Sword Tribulations done (USER, O082) |
-| **Volume** (what the veins hold) | 86.3 fills | **102.5 fills** | ×1.19 (+16.2) | standard gate ×1.10 × the fourth tribulation's tempering ×1.08. He can fight 19 % longer at the same output before the veins are empty |
-| **Density** (how heavy each fill is) | 13.84 | **34.25** | ×2.48 | standard gate ×2.00 × Talent Tier 1 → Tier 2 (1.20 → 1.35, so ×1.125) × a realm founded under thunder ×1.10. Every stroke weighs 2.48 times as much for the same volume; in a clash with a standard Spirit 1 his weight counts ×1.22 and theirs ÷1.22 (`PROFOUND_ENERGY.md` §4.2) |
-| **Purity** (share fully refined) | 0.92 | **0.97** | +0.05 | the nine strokes refined every loose and hollow place (the W-118 design, O083/O084: *no loose or hollow place*). Effects: Profound Strength ×1.054; each later level settles in days, not weeks; no level of his can fall back under a blow (that needs purity under 0.80) |
-| **Profound Strength** (the reserve) | 1,373 measures | **4,257 measures** | **×3.10** (+2,884) | 2.26 times a standard True 10 before; **3.18 times** a standard Spirit 1 after. Equal to a Spirit 7 of good talent at the Villa (Zhuang Yifan, 4,572) |
-| **Meridian factor** | 0.85 (narrowed by the childhood scars) | **1.25** | +0.40 (×1.47) | the scars his own sword aura cut in childhood are gone, and the meridians are "wider and tougher than they had ever been" (PAGE, Chapter 17) |
-| **Flow** (share of the reserve out in one breath) | 45.9 % | **67.5 %** | ×1.47 | 54 entrances × 1 % × the meridian factor. He empties in 1.48 breaths at full effort, against 2.18 before |
-| **Output in one breath** | 630 measures | **2,873 measures** | **×4.56** | reserve × flow. The largest single change of the breakthrough: what he can put into a moment |
-| **A full stroke** (half a breath) | 315 measures | **1,437 measures** | ×4.56 | the Heaven's Might second stage (from day 165) spends one full stroke; three without his father's art empty him (PAGE, Chapter 20) |
-| **Protective layer** (holds blows under 4 % of the reserve) | 55 measures | **170 measures** | ×3.10 | upkeep 1 % of the reserve each ten breaths while raised |
-| **Thunder in the energy** | 0 | **3 %** of all his energy | new | carried into the sword aura (§1.5); a limb it enters goes numb (`SWORD_PATH.md` §3.3) |
-| **Recovery, empty → full** | his courtyard (place 1.6): 3 h 16 min; the Sky Vein Chamber (4.0): 1 h 19 min | **2 h 13 min; 53 min** | ×0.68 | 24 h × 10 ÷ (54 × meridians) ÷ place |
-| **Intake while cultivating** (his courtyard, with beast cores) | 16.2 measures a day | **46.0 measures a day** | ×2.84 | the larger reserve draws more (PS^0.76) and the Talent's help rose 1.25 → 1.50. Spirit 1 → 2 took 29 days (PAGE; the model 25, `PROFOUND_ENERGY.md` §6) |
-| **Walls** | half cost (the Talent keeps the work spent on a wall) | half cost | unchanged | each Spirit level's wall is 15 %; his costs 7.5 % |
+### 1.1 His Profound Veins and Profound Energy
 
-### 1.2 Body
+| | Before (True 10, end of Chapter 16) | After (Spirit 1) | How it shows |
+|---|---|---|---|
+| **The breaking** | the tenth level settled over three days, and the Master was told first; the tribulation would come when he stepped into the next realm (PAGE, Chapter 17) | at the ninth stroke the last of the thunder was refined, and the gate of the Spirit Profound Realm broke open under it (PAGE, Chapter 17) | for him the hurdle canon describes (Ch.259) is not a soft sound but the ninth stroke. Every realm gate he crosses is a Sword Tribulation (USER, O082) |
+| **Weight of the energy** | far beyond the same realm: the True Dragon blood and fifty-four open entrances made his tenth level the heaviest in the Villa (`CHARACTER_STATS.md` §5.1, axis 3) | **"dense and heavy"** (PAGE, Chapter 17); many times what an ordinary first level carries, as canon says of a realm gate (Ch.259) | Ling Jie had been at Spirit 1 seventy days longer. Meeting him blade to blade at seven parts of his strength, Yuan threw him back seven steps and gave two himself (PAGE, Chapter 20). Zhuang Yifan's full seventh level drove him back three steps on the first exchange, one on the second and none on the third (PAGE, Chapter 19). The page shows weight by steps given, never by naming the level it equals (the author, W-41; `CHARACTER_STATS.md` §5) |
+| **Its nature** | his own sword-natured energy, with the dragon's fire in his blood beside it | the same, **with the refined tribulation thunder mixed into it** (PAGE, Chapter 17) | what his sword aura enters goes numb: Zhuang Yifan's arm "from the fingers to the shoulder in an instant" (PAGE, Chapter 19); Ling Jie's arm to the shoulder, his fingers unable to close (PAGE, Chapter 20); Qiu Shouyi's arm to the elbow from only reading the blade (PAGE, Chapter 18) |
+| **Meridians** | narrowed by the scars his own sword aura cut into them when he was small; he had stopped noticing them | **"wider and tougher than they had ever been"**, the scars gone (PAGE, Chapter 17) | his energy leaves him faster. At full effort he can put most of his reserve into one stroke. Before, the narrow channels held back half of it |
+| **How long he lasts** | three full strokes of the Heaven's Might Sword Art would have emptied him | with the second stage (from day 165), three strokes still empty him without his father's art (the Master, PAGE, Chapter 20). **With it, what a stroke does not spend comes home**: eleven against a pack, eight brought back (PAGE, Chapter 21); more than six hundred in a night, each one home (PAGE, Chapter 23) | the reserve did not grow as much as the weight of each stroke did. The Returning Current is what makes the difference in a long fight (`SWORD_PATH.md` §4) |
+| **Purity** | a few loose places left by fast True levels | none: the nine strokes refined every loose and hollow place (SARA, the W-118 design) | each later Spirit level settled in days, not weeks (PAGE, Chapters 20–23); no blow can knock him back down a level |
+| **Speed of cultivation** | True 6 → True 10 in about a hundred days with the Villa's help (PAGE, Chapters 12–16) | one Spirit level every three to four weeks: Spirit 2 on day 172, Spirit 3 on day 194, Spirit 4 on day 219 (PAGE, Chapters 20–22) | an ordinary Villa inner disciple takes a year or more for one Spirit level (SARA). Yuan's pace is a scandal at the Villa only because almost nobody knows it (KNOWLEDGE) |
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Bare strength** (lift and hold, no Profound Energy) | 700 kg | **950 kg** | +250 kg (×1.36) | flesh, bone and skin made denser by nine strokes taken without the scales (PAGE, Chapter 17: "If the scales take it, my body learns nothing"). Kilograms are for bodies only (`PROFOUND_ENERGY.md` §4.4); canon's Great Way of the Buddha gives Che 1,950 at its first stage (Ch.162), so Che's body stays the stronger body |
-| **Skin** | a True Profound blade struck with full strength cuts it | a True Profound blade without sword aura does not; a Spirit Profound blade with aura does | one realm of blade | the vest still turns a Spirit Profound blade that his skin would not (PAGE, Chapter 16; `CHARACTER_STATS.md` §5.4) |
-| **Healing** (a wound an ordinary cultivator of his realm heals in 24 hours) | 8 hours | **3 hours** | ×2.7 faster | Talent Tier 2: *a day's wounds heal in hours* (the W-118 design, O083/O084). The burns on his arms and chest and the broken bones of his left palm were whole when the tribulation ended (PAGE, Chapter 17) |
-| **Stamina of the body** (hard fighting before the body, not the energy, fails) | 6 hours | **10 hours** | +4 hours | |
-| **Hunger after a great step** | ravenous (PAGE, Chapter 04) | the same | unchanged | the body pays for what it builds |
-| **Resist thunder** (share of thunder harm the body cancels) | 0 % | **60 %** | new | the thunder he has refined is his own kind now |
-| **Resist fire** | 50 % | **60 %** | +10 points | the blood's fire deepened (§1.3) |
-| **His own sword aura** | could still nick his meridians at a tribulation (PAGE, Chapter 03 for the third) | **cannot cut him** | ended | the scars are gone and the meridians tempered (PAGE, Chapter 17) |
+### 1.2 His body
 
-### 1.3 The Scarlet Flame True Dragon blood (USER, O005; seven manifestations O023)
+| | Before | After | How it shows |
+|---|---|---|---|
+| **Wounds of the tribulation** | burns on his arms and chest; the bones of his left palm broken; three days asleep with fever | when he woke, "The burns on his arms and chest were gone… The bones of his left palm were whole" (PAGE, Chapter 17) | |
+| **Healing** | a day's cuts healed overnight (Talent Tier 1, `TALENT.md`) | **a day's wounds heal in hours** (Talent Tier 2, the W-118 design) | he came back from every hunt with cuts on his arms, and they healed clean (PAGE, Chapter 16). After the tribulation the same cuts close within hours (SARA; first shown when he is next cut) |
+| **Toughness** | a True Profound blade struck at full strength cut his skin | a True Profound blade without sword aura no longer does; a Spirit Profound blade with aura still does, and the vest stops it (SARA; PAGE, Chapter 16 for the vest) | not yet tested on the page |
+| **Thunder** | at each of the first three Sword Tribulations his sword aura went wild inside him; at the third, at thirteen, "far worse than ever before" (PAGE, Chapter 03) | his own refined thunder is his own. The sword aura that cut his meridians as a child cannot cut him now (PAGE, Chapter 17: the scars gone) | the fifth Sword Tribulation will strike at what he can bear then, not now (`TRIBULATIONS.md` §5) |
+| **Hunger** | ravenous after every great step (PAGE, Chapter 04) | the same: his first words on waking were about food (PAGE, Chapter 17) | the body pays for what it builds |
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Purity of the line** | complete and pure (USER, O005) | the same | unchanged | purity of a bloodline is what he was born with; it does not rise |
-| **Awakening** (share of the line's power his body can carry now) | 18 % | **22 %** | +4 points | the thunder roused and refined the blood (the W-118 design, O083/O084). Every manifestation below rose one mastery step: initial → minor |
-| **Dragon presence** | reach 10 paces; forces a mind of a lower realm to its knees (Xiao Yang, PAGE, Chapter 05); drives back one of his own realm up to his own level | **reach 15 paces; drives back one of his own realm up to three levels above him** | +5 paces; +3 levels | aimed at one man alone: Shao Kuan (Spirit 4) "took a step back on the path before he knew he had moved", and the disciples beside him "felt only the cold of the morning" (PAGE, Chapter 18) |
-| **Dragon Roar** | carries 300 m | **500 m** | +200 m | presses as the presence does; never mind control (the W-118 design, O083/O084) |
-| **Dragon Claw** | the edge cuts a True Profound beast's hide | **cuts a Spirit 1–3 beast's hide** away from its armoured parts | one realm of hide | Body as the Blade: a tendon cut with the edge of his hand (`CHARACTER_STATS.md` §5.4) |
-| **Dragon Flame Breath** | reach 6 m; cost 5 % of the reserve a breath of flame | **reach 10 m; 4 %; narrowed to a hand's width at will** | +4 m; −1 point; new | |
-| **Five Dragon-Shaped Flames** | five sent at once, each on the line it left on: "each went to a different wolf… The fifth went under its flame" (PAGE, Chapter 16) | **all five held at once, each steered alone in flight** | steering added | the W-118 design, O083/O084; a flame can now follow a beast that ducks |
-| **Dragon Flame Eruption** | radius 8 m, all round | **radius 12 m; can be thrown to one side** | +4 m; new | |
-| **Dragon-Scale Defence** | turns True Profound blades and heat; scales from wrist to elbow, and a wolf's "teeth closed on the scales and did not go through" (PAGE, Chapter 16) | **the same, harder, and it turns thunder** | thunder added; the scales cover more of him at once (wrist to shoulder) | a grown Ironback's bite on the scales still drove him back two steps and "the bone under the scales ached to the shoulder" (PAGE, Chapter 21): it turns teeth; it does not cancel weight |
-| **Scarlet Flame Sword** (dragon fire along Hengliu's edge) | +20 % to a cut against flesh | **+30 %, with a thread of thunder** | +10 points | |
-| **Virgin Seed** | intact (USER, O022) | intact | unchanged | |
+### 1.3 His Scarlet Flame True Dragon blood (USER, O005; the manifestations O023)
 
-### 1.4 The Nine-Tribulation Sword Heart Body (USER, O004)
+**What changed:** under the thunder, one more layer of the blood woke. **Every manifestation went one step up, from its first mastery to its second** (SARA, the W-118 design). The line's purity did not change; it was complete from birth (USER, O005).
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Sword Tribulations** | 3 of 9 | **4 of 9** | +1 | the fifth comes at the Earth gate (`TRIBULATIONS.md` §5) |
-| **The sheaths' share of his reserve** | 27 % | **43 %** | +16 points | held as sword aura; usable only as sword aura and Sheath Swords |
-| **Energy in one sheath** | 6.9 measures | **33.9 measures** | ×4.9 | 43 % × 4,257 ÷ 54. The 1,460 measures the larger sheaths needed were filled by the refined thunder itself |
-| **Sheaths charged to a full sword at once** | 3 | **6** | +3 | *because the tempered sheaths can hold more* (the W-118 design, O083/O084); six Sheath Swords on day 148 (PAGE, Chapter 19) |
-| **Refill of one spent sheath** | 30 breaths | **15 breaths** | ×2 faster | the meridians widened |
-| **Metal affinity** (× his edge) | ×1.25 | **×1.30** | +0.05 | *the edge holds harder* (the W-118 design, O083/O084) |
-| **Space affinity: the field** | about 40 m all round: a practice ground with everyone placed (PAGE, Chapter 15) | **about 90 m all round**: a whole square with a hundred people, a man behind his back (PAGE, Chapter 19) | +50 m | (the old record *from a room to a whole arena* was wrong about the start: Chapter 15 already shows a practice ground) |
-| **Space affinity: fine reading** (to the inch) | a sword's length, about 1 m | **about 2 m** | ×2 | |
-| **Space affinity: narrowed** | not yet done | not yet done | — | first done on day 206 at Spirit 3: three hundred paces up one gully (PAGE, Chapter 22) |
-| **Weapon resonance** | Hengliu answers in a quarter of a breath | **an eighth**; at the third stroke every sword on Heavenly Sword Mountain answered his sheaths (PAGE, Chapter 17) | ×2 faster | the mountain's answer was the tribulation's, once; the eighth of a breath stays |
+| Manifestation | Before | After | How it shows |
+|---|---|---|---|
+| **Dragon presence** | aimed at one man of a lower realm, it forced him to his knees (Xiao Yang, PAGE, Chapter 05); against his own realm it pressed but did not move a man | aimed at one man of his own realm three levels above him, it moves him: Shao Kuan, Spirit 4, "took a step back on the path before he knew he had moved", and the disciples beside him "felt only the cold of the morning" (PAGE, Chapter 18) | aimed, it touches only the one he means |
+| **Five Dragon-Shaped Flames** | five sent at once, each on the line it left on: "each went to a different wolf… The fifth went under its flame" (PAGE, Chapter 16) | each of the five can be steered in flight; a beast that ducks is followed (SARA) | first shown in the pack fight, three flames into three faces (PAGE, Chapter 21) |
+| **Dragon-Scale Defence** | scales from wrist to elbow; a wolf's "teeth closed on the scales and did not go through" (PAGE, Chapter 16) | scales to the shoulder at once; they turn thunder as well as teeth and heat (SARA) | they turn teeth, not weight: a grown Ironback's bite still drove him back, and "the bone under the scales ached to the shoulder" (PAGE, Chapter 21) |
+| **Dragon Flame Eruption** | flame burst from his whole body and threw a wolf off him (PAGE, Chapter 16) | the same, wider, and it can be thrown to one side (SARA) | it threw two Ironbacks off his back (PAGE, Chapter 21) |
+| **Dragon Roar, Dragon Flame Breath, Dragon Claw** | as shown in Chapter 16 | one step stronger (SARA) | the Roar is banned on the Villa's peaks (the Master, PAGE, Chapter 16) and has not been used there since |
+| **Scarlet Flame Sword** | dragon fire along Hengliu's edge | the fire carries a thread of thunder (SARA) | Qiu Shouyi felt fire in Hengliu's pattern that neither he nor Yancheng put there (PAGE, Chapter 18) |
 
-### 1.5 His Sword Intent and Sword Mind (`SWORD_PATH.md` §3)
+### 1.4 His Nine-Tribulation Sword Heart Body (USER, O004)
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Stage** | Great, early | **Great, middle** | one step | the Intent carries a second nature (thunder) |
-| **Edge** (stage × Metal) | 2.50 | **2.99** | ×1.20 | through Hengliu (×1.30 → ×1.60): 3.25 → **4.78**, ×1.47 |
-| **Aura reach off the blade** | 1 m | **2 m** | ×2 | |
-| **Force reach** (a stroke's wind) | 5 m | **10 m** | ×2 | ten metres to the far wall of the courtyard (PAGE, Chapter 20) |
-| **Pressure when released** | 10 paces | **15 paces** | +5 | |
-| **Separate lines** | 4 | **7** | +3 | Hengliu and six Sheath Swords |
-| **Sword Mind hold** | 10 breaths | **20 breaths** | ×2 | |
-| **Thunder in the aura** | none | **3 %** | new | a limb it enters goes numb when the thunder is 0.3 % of that man's reserve or more (Zhuang Yifan's arm, PAGE, Chapter 19) |
+| | Before | After | How it shows |
+|---|---|---|---|
+| **Tribulations** | three of nine | **four of nine**; the fifth comes at the gate of the Earth Profound Realm | `TRIBULATIONS.md` |
+| **The sheaths** | fifty-four sheaths of sword aura; three could make a full Sheath Sword at once | "each sheath felt larger and fuller than before" (PAGE, Chapter 17); **six Sheath Swords at once** | six appeared on six lines in front of a hundred disciples; one changed its line in flight (PAGE, Chapter 19) |
+| **The swords' answer** | Hengliu answered his Intent quickly, as an arm answers | Hengliu answers faster; at the third stroke of the tribulation every sword on the trial ground answered his sheaths (PAGE, Chapter 17) | the mountain's answer came once, from the tribulation. The faster answer stays |
+| **Space affinity: the field** | a practice ground with everyone on it placed (PAGE, Chapter 15) | a whole square with more than a hundred inner disciples round its edges, "all hundred of them" placed, and the man behind his back (PAGE, Chapter 19) | it shows where an Earth Profound master is, not what he will do (PAGE, Chapter 20) |
+| **Space affinity: narrowed** | not yet done | not yet done at Spirit 1 | first done at Spirit 3: up one gully, a wolf lying still three hundred paces away (PAGE, Chapter 22) |
 
-### 1.6 The Adaptation Talent (USER, O003; never named on the page, TALENT §8)
+### 1.5 His Sword Intent (`SWORD_PATH.md` §3)
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Tier** | Tier 1 · Mortal Foundation, Perfected | **Tier 2 · Profound, Nascent** | one tier | TALENT §4.2 |
-| **Density it gives** | ×1.20 | **×1.35** | +0.15 | in §1.1 |
-| **Intake it gives** | ×1.25 | **×1.50** | +0.25 | in §1.1 |
-| **A higher realm's weight learned** | in about ten exchanges | **in three** | ×3.3 faster | PAGE, Chapter 19 |
-| **A sword form seen once, copied** | in about a day | **within the hour** | ×24 faster | the W-118 design, O083/O084 |
-| **Poison** | resists single poisons once met | **kinds of poison** once one of the kind is met | broader | none met yet (`TALENT.md`) |
-| **Healing** | ×3 an ordinary man's | **×8** | | in §1.2 |
+| | Before | After | How it shows |
+|---|---|---|---|
+| **Stage** | Great Accomplishment, early: the Severing with real Intent against a foe who commits | **Great Accomplishment, middle**: the Intent carries a second nature (the thunder) | `SWORD_PATH.md` §2 |
+| **What it does** | his lines are his and come home | his lines are his, come home, **and still what they touch** | Zhuang Yifan's sword fell from his numb hand and slid across the square to Yuan's feet (PAGE, Chapter 19) |
+| **Lines held at once** | Hengliu and three Sheath Swords | Hengliu and six, each with its own target and decision | PAGE, Chapter 19 |
+| **The guard** | the Innate Sword Heart: no other man's Intent finds anything to press on (USER, O039) | the same | inborn, it did not change |
+
+### 1.6 His Adaptation Talent (USER, O003; never named on the page)
+
+| | Before | After | How it shows |
+|---|---|---|---|
+| **Tier** | Tier 1, perfected | **Tier 2, nascent** | `TALENT.md` |
+| **Against a higher realm** | the weight of a man above him learned over days of fighting him | **learned within three exchanges** | Zhuang Yifan: three steps, one, none (PAGE, Chapter 19) |
+| **Healing** | overnight | hours | §1.2 |
 
 ### 1.7 Hengliu (`SWORD_PATH.md` §7)
 
-| Quality | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Grade** | high-grade Spirit Profound Artifact | **low-grade Earth Profound Artifact** | one realm of grade | Qiu Shouyi names it on day 147 (PAGE, Chapter 18) |
-| **Conduction** | 90 % | **98 %** | +8 points | |
-| **Edge** | ×1.30 | **×1.60** | ×1.23 | |
-| **Answers his Intent** | a quarter of a breath | **an eighth** | ×2 faster | |
-| **Thunder kept in the steel** | none | a standing charge | new | Qiu Shouyi's arm numb to the elbow (PAGE, Chapter 18) |
-| **The mended line** | present | gone | | PAGE, Chapter 17 |
+| | Before | After | How it shows |
+|---|---|---|---|
+| **Grade** | high-grade Spirit Profound Artifact, restored | **low-grade Earth Profound Artifact** | "Low-grade… Earth Profound Artifact" said Qiu Shouyi, and every forge in the hall fell silent (PAGE, Chapter 18) |
+| **The mended line** | Qiu Shouyi's fine line on the blade | gone (PAGE, Chapter 17) | |
+| **Thunder** | none | the thunder is in the steel: reading its pattern, the smith's arm "went numb up to the elbow" (PAGE, Chapter 18) | his cuts carry it when he wills |
 
-### 1.8 His arts and his own techniques
+### 1.8 His arts
 
-| Art | Before | After | Change | Every effect |
-|---|---|---|---|---|
-| **Myriad Swords Return to Origin** | initial: 3 Sheath Swords on assigned lines, reach 12 m, no change of line | **minor: 6, reach 25 m, each may change its line once in flight; merged strike 203 measures with thunder** | one step | `SWORD_PATH.md` §6 |
-| **Returning Current Profound Art** | carries the forms' energy home on the short road in a breath and a half; joined to the Heaven's Might Sword Art never | **the first joined stroke**: the ninth stroke went out by the Heaven's Might Sword Art and came home by the Returning Current (PAGE, Chapter 17) | new joining | not yet a technique until he can repeat it (TECHNIQUES rule 1); repeated from day 165 |
-| **Five Returning Forms** | the costs and windows of `SWORD_PATH.md` §4.2 on a 1,373 reserve | the same shares on 4,257 | every form carries 4.56 times the energy in the same time | Backwash turns a blow up to six times its own weight; its own weight rose ×4.56 |
-| **Heaven's Might Sword Art, first stage** | ×1.25 on a quarter breath: 158 measures × 1.25 | 718 × 1.25 | ×4.56 | the art's multiplier does not change with the realm; what goes into it does |
-| **Entrance-Opening by Asking** | initial: one entrance in about eleven minutes of needlework (thirty-three of Qingyue's opened by night 4, PAGE) | **minor: about six minutes** | ×1.8 faster | the tempered sheaths make his sense of another's channels finer (the W-118 design, O083/O084) |
-| **The paired circulation** (USER, O017) | his side holds and returns in proportion to his reserve | ×3.10 | | still does not run without Qingyue (B-37) |
-| **Thunder** (a created natural talent) | none | **stage 2 · Skill** | new | `NATURAL_TALENTS.md` §3.3 |
+| | Before | After | How it shows |
+|---|---|---|---|
+| **Heaven's Might Sword Art** | the first stage; the winter's task was to join it to the Returning Current | **the first joined stroke**: a full stroke out into the ninth bolt, the energy brought back with his father's art the instant it ended (PAGE, Chapter 17) | the second stage on the night of day 165 (PAGE, Chapter 20) |
+| **Myriad Swords Return to Origin** | three Sheath Swords on simple assigned lines | six, and a change of line in flight | §1.4 |
 
 ### 1.9 What did not change
 
-The Virgin Seed; the purity of the bloodline; the number of entrances (54); the arts' own multipliers; the Innate Sword Heart; his age and character.
+Fifty-four entrances. The blood's purity. The Virgin Seed (USER, O022). The Innate Sword Heart. His character. What he lets the Villa see: the dragon manifestations stay hidden on the peaks (KNOWLEDGE).
 
 ---
 
-## 2 · The levels inside the Spirit Profound Realm (days 172, 194, 219)
+## 2 · The levels inside the Spirit Profound Realm
 
-A level is not a realm: no tribulation, no new nature, no change to the Talent, the blood's awakening, the Intent's stage or the arts (`TRIBULATIONS.md` §2). Each level changes only the Profound Energy, by the standard level step (volume ×1.15, density ×1.04: ×1.196), and everything that is a share of it.
+A level is not a realm gate. It brings no tribulation and no new nature. The Talent, the blood, the Intent's stage and the arts stay where they were. Each level makes his energy thicker, as canon says of every level (Ch.155). On the page that shows as more of the same: a longer fight before he is empty, a heavier stroke, a Sheath Sword that goes deeper. Never a new ability.
 
-| Quality | Spirit 1 (day 143) | Spirit 2 (day 172) | Spirit 3 (day 194) | Spirit 4 (day 219) | Each step |
-|---|---|---|---|---|---|
-| Volume (fills) | 102.5 | 117.9 | 135.5 | 155.9 | ×1.15 |
-| Density | 34.25 | 35.62 | 37.05 | 38.53 | ×1.04 |
-| Profound Strength (measures) | 4,257 | 5,091 | 6,089 | 7,282 | ×1.196 |
-| Output in one breath | 2,873 | 3,436 | 4,110 | 4,915 | ×1.196 |
-| A full stroke | 1,437 | 1,718 | 2,055 | 2,458 | ×1.196 |
-| Energy in one sheath | 33.9 | 40.5 | 48.5 | 58.0 | ×1.196 |
-| Protective layer holds under | 170 | 204 | 244 | 291 | ×1.196 |
-| Intake a day (courtyard) | 46.0 | 52.7 | 60.4 | 69.2 | ×1.146 |
-| Flow, recovery time, purity, edge, lines, sheath count, body, blood | as §1 | the same | the same | the same | unchanged |
-| Where it came | the summit, under the tribulation (PAGE, Chapter 17) | at the Villa (PAGE, Chapter 20) | the chamber under the main peak, at the hundredth stroke of the Master's task (PAGE, Chapter 21) | the open practice ground at the hundredth stroke, no chamber; settled "to its very edges" on the third chamber night, day 224 (PAGE, Chapters 22–23) | |
+| Level | Day and place (PAGE) | What he could do that he could not before |
+|---|---|---|
+| **Spirit 2** | day 172, at the Villa (Chapter 20) | eleven second-stage strokes against a pack of twelve grown Ironbacks led by a fourth-level wolf, alone, from a cleft three metres wide (Chapter 21, day 179) |
+| **Spirit 3** | day 194, in the chamber under the main peak, at the hundredth stroke of the Master's task (Chapter 21) | his Space affinity narrowed up one gully for the first time (Chapter 22, day 206) |
+| **Spirit 4** | day 219, on the open practice ground at the hundredth stroke, no chamber; settled "to its very edges" on the third chamber night, day 224 (Chapters 22–23) | more than six hundred strokes in a night, each one home; Elegant Upheaval at two hundred silhouettes; Heavenly Star Frenzy begun (Chapter 23) |
 
-**What the page shows for each level:** a level shows only as more of the same: a longer fight before he is empty, a heavier stroke, a Sheath Sword that goes deeper. Never a new ability.
+**Ling Yun's word for the next mark:** "Come again when you are at the fifth level. I will not need to hold back then either, and it will be harder for me" (PAGE, Chapter 20).
+
+---
+
+## 3 · How to write a breakthrough (from canon, Ch.192 and Ch.259)
+
+1. **Inside first.** The veins, the energy reaching the brim, the hurdle. For Yuan the hurdle is a Sword Tribulation at every realm gate. Within a realm it is a quiet settling.
+2. **What the energy became**, in the world's words: denser, heavier, several times; what is mixed into it now.
+3. **The body**: what healed, what is tougher, what hungers.
+4. **The senses**: what reaches further.
+5. **The aura**, read by someone who knows how to read it, and what they say or do.
+6. **What the next fight shows**: steps given, a blade turned, an arm numbed. Never announced, and never a level he "equals" (the author, W-41: the ten axes and the scene's causes decide, `CHARACTER_STATS.md` §5).
+7. **No numbers** in the chapter beyond levels, steps, paces, breaths and days.

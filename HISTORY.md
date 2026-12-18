@@ -4,6 +4,26 @@
 
 ---
 
+## 139th pass · W-164 · 2026-12-01 · power told the way the genre tells it
+
+The author (W-164), on the W-163 numbers: still disappointed. The fault is the *style of writing describing*; *it's not how things do*. Check other fan fictions on the web. "I want you to understand": he gave no example, so finding the way was mine to do.
+
+**My mistakes first:**
+1. **W-163 answered "define it" with a spreadsheet.** I invented units ("measures", "fills"), constants and multipliers, and wrote the breakthrough, his Sword Intent and every person's Profound Energy in them. Canon and the fan works never measure power so. They use realm and level, "several times", the aura someone reads, steps driven back, strokes before a man is empty, and whom he can face. Seventy rows of numbers told the author nothing he could see.
+2. **My first drafts this pass gave Yuan realm-equivalents** (*about a Villa Spirit 6–7*; *any Villa disciple of the Spirit Profound Realm is within his reach*). That breaks the author's W-41 law (`CHARACTER_STATS.md` §5): no level he "equals". The coherence gate caught one line; I found and removed the rest. Each fight now stands as the page showed it.
+3. **Quotes I could not prove:** my study file quoted four fan works and a wiki from notes, and called Ch.2144 "fetched". I re-fetched *Against the Heavens* Chapter 2 and its three quotes are exact. The darvom, charan56, *Cultivating Disciples*, *Fantasy* and Fandom lines are now paraphrases marked "not re-checked", and Ch.2144 is marked "from a web search, to be checked". My drafts also cited Ling Yuefeng as Emperor from Ch.200 and 316. Neither chapter says it, so the realm now points to `POWER_MAP.md`, our design. Vein widening was pinned on Ch.140, which does not say it; Ch.192 does, and it now cites that.
+4. **A wrong working note about the date.** My notes said the W-162 and W-163 records were mis-dated and that today is 2026-12-18. That is the sandbox clock (`date` UTC). The date given with the author's messages is 2026-12-01, and the earlier passes already settled which date rules (the 89th and 113th entries). I changed nothing, and this pass carries 2026-12-01.
+
+**Done:**
+- `Sara/study/HOW_POWER_IS_TOLD.md` (new): how canon tells a breakthrough (Ch.192, 259, 286) and a Sword Intent (Ch.162, 163, 229–239), how the fan works tell strength, aura and Intent, what I did wrong, and eight rules for every foundation file on power.
+- `foundation/BREAKTHROUGHS.md` rewritten: True 10 → Spirit 1 in canon's order (veins, energy, body, senses, aura, the next fight, what is new), each change a before and an after with its scene; the Spirit levels as what he could newly do; how to write one.
+- `foundation/SWORD_PATH.md` rewritten whole: the words as canon uses them; the stages of Sword Intent and where each swordsman stands; **what his Sword Intent is**: the Returning Current Sword Intent, *a line that leaves him is still his, and it comes home*, with its three understandings, its look and feel, before and after, limits and growth; the Returning Current, Heaven's Might, the Sheath Swords; Hengliu and what its grade changed, in words.
+- `foundation/PROFOUND_ENERGY.md` rewritten: what it is; the six ways this world measures it; what each realm means; how a contest is decided; each person's energy by its nature, weight, how it runs and what the page has shown. The W-163 file was moved to `Sara/study/PE_ARITHMETIC_W163.md`, marked retired, with `pe_model.py`.
+- Ch.259, 215 and 293 saved to `Sara/study/novel/en/`.
+- The numbers other files quoted were replaced in words: TRIBULATIONS §4.4, POWER_MAP §2, the FOUNDATION.md rows, the OC forward pace.
+
+**Not done yet (P-032):** CHARACTER_STATS, NATURAL_TALENTS, TECHNIQUES, TALENT §3–4, characters/JIANG_YANCHENG, canon/study/POWER_SYSTEM and BODIES to be told the same way; the beast register; Qingyue's breakthrough ledger.
+
 ## 138th pass · W-163 · 2026-12-01 · Profound Energy defined, the breakthrough in numbers, his Sword Intent stated
 
 The author (W-163): I still do not understand what he asks. The True → Spirit breakthrough may not be written as *got stronger, all qualities increased*: for each quality, what it was, how much, what increased, by how much, and every effect. "Tell me what his sword intent is." SWORD_PATH is "complete trash". Profound Energy, as a system and in any single person, I do not understand; it is "far worse than imagined" and covers "almost everything".

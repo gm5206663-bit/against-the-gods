@@ -16,7 +16,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 ## 2 · Jiang Yuan now
 
-**In numbers (W-163):** Profound Strength 7,282 measures at Spirit 4 (5.45 times a standard Spirit 1); 67.5 % of it out in one breath; a full stroke 2,458; Sword Intent Great, middle, edge 2.99 (4.78 through Hengliu), seven separate lines. Definitions and everyone else's: `PROFOUND_ENERGY.md`; every step before → after: `BREAKTHROUGHS.md`; his Intent: `SWORD_PATH.md` §3.
+**What he is now (W-164):** Spirit 4 at sixteen; energy far beyond the same realm, with refined thunder in it; at the same realm almost invincible (the author, W-68). What the page has shown: Zhuang Yifan, six levels up, his sword at Yuan's feet (Chapter 19); Ling Yun at Earth 1, a match Yuan lost with one touch over the heart (Chapter 20). Every fight goes by the ten axes (`CHARACTER_STATS.md` §5). His Sword Intent: the Returning Current Sword Intent, Great Accomplishment, middle (`SWORD_PATH.md` §3). Profound Energy as the world measures it: `PROFOUND_ENERGY.md`; each breakthrough: `BREAKTHROUGHS.md`.
 
 | Track | Now | What the page has shown | Owner |
 |---|---|---|---|

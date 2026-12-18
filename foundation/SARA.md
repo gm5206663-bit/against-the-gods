@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-01 — hundred-and-thirty-ninth pass: told, not tabled
+
+- **The author (W-164):** the numbers disappointed him; *it's not how things do*; learn from the fan fictions; "I want you to understand".
+- **Done:** `Sara/study/HOW_POWER_IS_TOLD.md`; BREAKTHROUGHS, SWORD_PATH and PROFOUND_ENERGY rewritten in the world's own measures; the W-163 arithmetic retired to `Sara/study/PE_ARITHMETIC_W163.md`; the numbers quoted elsewhere replaced.
+- **My mistake:** I answered "define" with invented units. L101.
+
 ### 2026-12-01 — hundred-and-thirty-eighth pass: defined
 
 - **The author (W-163):** no *got stronger*. For every quality: before, how much, what increased, by how much, every effect. "Tell me what his sword intent is." SWORD_PATH "complete trash". Profound Energy not understood, "almost everything".

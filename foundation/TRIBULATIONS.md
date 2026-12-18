@@ -85,14 +85,14 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 
 ### 4.4 What it upgrades: everything (the author's list, then all things)
 
-**The numbers live in `BREAKTHROUGHS.md` §1 (W-163).** This section used to carry a table of words ("stronger again", "denser and purer", "heavier"), which the author rejected (W-163: no "got stronger"; for each quality, what it was, how much, what increased, by how much, and every effect). The table is gone from here so that there are not two copies. In short, from `BREAKTHROUGHS.md` §1:
+**The whole account lives in `BREAKTHROUGHS.md` §1 (rewritten W-164).** This section once held a table of adjectives ("stronger again", "denser and purer"), and W-163 replaced it with invented numbers. The author rejected both. `BREAKTHROUGHS.md` now tells each change as canon tells a breakthrough: what he could do before, what he can do after, and the scene that shows it. In short:
 
-- **Profound Energy:** Profound Strength 1,373 → 4,257 measures (×3.10; a standard True 10 → Spirit 1 is ×2.20); density ×2.48; volume ×1.19; purity 0.92 → 0.97; meridian factor 0.85 → 1.25; output in one breath ×4.56; 3 % of his energy is thunder.
-- **Body:** bare strength 700 → 950 kg; healing ×2.7 faster; thunder resisted 60 %; his own sword aura can no longer cut him.
-- **Blood:** awakening 18 % → 22 %; every manifestation initial → minor, each with its own numbers.
-- **Constitution:** 4 of 9 tribulations; the sheaths' share 27 % → 43 %; one sheath 6.9 → 33.9 measures; Sheath Swords 3 → 6; Space field about 40 m → 90 m.
-- **Sword Intent:** Great early → Great middle; edge 2.50 → 2.99 (4.78 through Hengliu); seven separate lines; thunder in the aura (`SWORD_PATH.md` §3).
-- **Talent:** Tier 1 Perfected → Tier 2 Nascent. **Hengliu:** high-grade Spirit → low-grade Earth Profound Artifact.
+- **Energy:** "dense and heavy", several times an ordinary first level's weight, with refined thunder mixed in; the scarred meridians whole and "wider and tougher than they had ever been" (PAGE, Chapter 17). A Spirit 1 of seventy days was driven back seven steps against his two (PAGE, Chapter 20).
+- **Body:** burns and broken palm healed by waking; a day's wounds heal in hours; his own sword aura can no longer cut him.
+- **Blood:** one more layer woke; every manifestation one step up (Shao Kuan, Spirit 4, stepped back from the aimed presence, PAGE, Chapter 18).
+- **Constitution:** four of nine tribulations; six Sheath Swords at once; the Space field from a practice ground to a square of a hundred people (PAGE, Chapters 15, 19).
+- **Sword Intent:** Great Accomplishment, middle: his lines are his, come home, and now still what they touch (`SWORD_PATH.md` §3).
+- **Talent:** Tier 2, a higher realm's weight learned within three exchanges (PAGE, Chapter 19). **Hengliu:** low-grade Earth Profound Artifact (PAGE, Chapter 18).
 
 The chapters show these as results: what he can do, what heals, what the smith says, what watchers see. The Talent is never named (TALENT §8).
 

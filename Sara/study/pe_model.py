@@ -1,4 +1,4 @@
-"""Profound Energy model (W-163). Reproduces every number in foundation/PROFOUND_ENERGY.md.
+"""Profound Energy model (W-163). Reproduces every number in Sara/study/PE_ARITHMETIC_W163.md (retired W-164: a private consistency check, not a definition).
 
 Usage: python3 Sara/study/pe_model.py [ladder|cast|bt|life|yuan|before|all]
 
