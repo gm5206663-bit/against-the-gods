@@ -258,6 +258,16 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-01 — hundred-and-thirty-eighth pass: defined
+
+- **The author (W-163):** no *got stronger*. For every quality: before, how much, what increased, by how much, every effect. "Tell me what his sword intent is." SWORD_PATH "complete trash". Profound Energy not understood, "almost everything".
+- **Done:**
+  - `foundation/PROFOUND_ENERGY.md`: the parts, the seven measures and their units, the ladder, the fight rules, every person's reserve, Yuan's pace against the page; all numbers from `Sara/study/pe_model.py`;
+  - `foundation/BREAKTHROUGHS.md`: True 10 → Spirit 1, quality by quality, and the Spirit levels;
+  - `foundation/SWORD_PATH.md` rebuilt: his Sword Intent stated, defined and measured;
+  - `HISTORY.md` 138th pass; P-032 for the files that still use words.
+- **My mistake:** I had never defined the thing every scene measures. L100.
+
 ### 2026-12-01 — hundred-and-thirty-seventh pass: the world catalogued and designed
 
 - **The author (W-162):** on the plan, "do". On names canon never gives: "deeply and perfectly", for everything, never half-defined. On the Ironback: "you naturally do".

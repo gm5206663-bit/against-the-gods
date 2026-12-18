@@ -4,6 +4,43 @@
 
 ---
 
+## 138th pass · W-163 · 2026-12-01 · Profound Energy defined, the breakthrough in numbers, his Sword Intent stated
+
+The author (W-163): I still do not understand what he asks. The True → Spirit breakthrough may not be written as *got stronger, all qualities increased*: for each quality, what it was, how much, what increased, by how much, and every effect. "Tell me what his sword intent is." SWORD_PATH is "complete trash". Profound Energy, as a system and in any single person, I do not understand; it is "far worse than imagined" and covers "almost everything".
+
+**My mistakes first:**
+1. **Profound Energy was never defined.** No unit, no measure, no rule for a clash or for recovery. CHARACTER_STATS gave realms and nothing else, so every comparison in a scene was a guess, and two scenes could disagree without any record showing it.
+2. **SWORD_PATH defined his Intent in five words** (*keeps the sword line whole*). There was no stage, no number, and nothing to say how Intent, aura and force differ, although canon uses the three words side by side (Ch.162, 163, 235).
+3. **TRIBULATIONS §4.4 recorded the breakthrough in adjectives**: "stronger again", "denser and purer", "heavier". It also said his Space sense grew *from a room to a whole arena*, but Chapter 15 already shows him placing everyone on a practice ground before the tribulation.
+4. **OC's forward curve was drawn by hand** (Spirit 10 by about day 365). The model gives about day 410.
+5. In the first draft of the new file I put the Ling Yun match at Spirit 2. The page has Spirit 1 ("at the first level of the Spirit Profound Realm you reached my heart once", Chapter 20). I caught it by reading the scene before using it. Every number in that paragraph was recomputed.
+6. **Dates:** the 137th pass is dated 2026-12-01 and the 136th 2026-12-05. Today's calendar date is 2026-12-01, so the earlier passes ran ahead of the calendar. I have not rewritten old dates; this pass carries today's.
+
+**Done:**
+- `foundation/PROFOUND_ENERGY.md` (new):
+  - every part defined from canon: veins, entrances, meridians, Profound Strength, protective energy, bottleneck, qualitative change, medicine levels;
+  - seven measures with units: volume in fills (canon's own Elementary 1 "filled to the brim", Ch.47), density, purity, Profound Strength in measures, flow (canon's "twice as fast", Ch.37), intake, recovery;
+  - the ladder in numbers from Elementary to Sovereign, with walls;
+  - rules for a stroke, a clash (density decides across a realm), a protective layer, a pierce and a beast's hide;
+  - intake fitted to canon's life-lines (Ch.73, Ch.80);
+  - the Profound Energy of fourteen people;
+  - Yuan's pace checked against every dated level on the page.
+- `Sara/study/pe_model.py` (new): produces every number in the file.
+- `foundation/BREAKTHROUGHS.md` (new): True 10 → Spirit 1 in about seventy rows (Profound Energy, body, blood and seven manifestations, constitution, Intent, Talent, Hengliu, arts), each with before, after, change and effects; then the Spirit levels. From now on every breakthrough is entered here before its chapter.
+- `foundation/SWORD_PATH.md` rebuilt:
+  - Intent, aura, edge, force, Sword Mind, Innate Sword Heart, sword spirit and Domain defined, with canon's uses;
+  - the Intent ladder with its marks, and where nine swordsmen stand;
+  - **what his Sword Intent is**: the Returning Current Sword Intent. *A line that leaves him is still his, and it comes home.* Three layers (his, comes home, stills); its numbers before and after; what it does; where it stops; how it grows;
+  - the Returning Current, the Five Returning Forms, the Heaven's Might stages and formations, the Sheath Swords and Hengliu, in numbers, each checked against the page.
+  - The Hengliu record and the milestones are kept (§7, §8).
+- TRIBULATIONS §4.4's adjective table replaced by a pointer and a numeric summary, so there are not two copies. OC's forward curve replaced. Pointers added in POWER_MAP §2 and TALENT. FOUNDATION.md names the two new files. Section references to SWORD_PATH updated (TRIBULATIONS, TERMS, facts.json).
+
+**Not done yet (P-032):**
+- CHARACTER_STATS, NATURAL_TALENTS, TECHNIQUES, TALENT §3–4 and the character files still describe power in words; each line is to take its number from these files or point to them.
+- The beast register in WORLD_DESIGN needs each species' reserve and hide.
+- Qingyue needs her own breakthrough ledger.
+- The constants are my design. The author may change any of them, and then the model is changed with them.
+
 ## 137th pass · W-162 · 2026-12-01 · the world catalogued from canon, the rest designed, the gate built, the Ironback fixed
 
 The author (W-162) answered the W-161 questions. On the plan: "do". On names canon never gives: invent them naturally, "deeply and perfectly", for everything, never half-defined and never nonsense, because Sara "lacks too much" understanding. On the Ironback: "you naturally do".

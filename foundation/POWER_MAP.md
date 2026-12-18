@@ -16,6 +16,8 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 
 ## 2 · Jiang Yuan now
 
+**In numbers (W-163):** Profound Strength 7,282 measures at Spirit 4 (5.45 times a standard Spirit 1); 67.5 % of it out in one breath; a full stroke 2,458; Sword Intent Great, middle, edge 2.99 (4.78 through Hengliu), seven separate lines. Definitions and everyone else's: `PROFOUND_ENERGY.md`; every step before → after: `BREAKTHROUGHS.md`; his Intent: `SWORD_PATH.md` §3.
+
 | Track | Now | What the page has shown | Owner |
 |---|---|---|---|
 | Realm | **Spirit Profound 4** since day 219 (the open practice ground, at the hundredth stroke, no chamber; O088); Spirit 3 on day 194 (the chamber under the main peak, at the hundredth stroke of the Master's task; O087); Spirit 2 on day 172 (O086); Spirit 1 under the fourth Sword Tribulation (about day 143, Chapter 17, O082, O083). Path: True 3 at the wedding; 4 on the wedding night; 5 on night 4; True 6 on day 33; True 10 at the first snow; settled to its edges on the third chamber night, day 224, nothing drawn from the room (Chapter 23, O089) | hunger at dawn (Chapter 04); the dawn of day 5 (Chapter 10); the sheaths ring at the tenth level (Chapter 16); the second stage through on day 165 and Spirit 2 on day 172 (Chapter 20); the barrier felt on the valley floor on day 179 and held down, Spirit 3 on day 194 (Chapter 21) | `STATUS.md`, `TALENT.md` §9 |
