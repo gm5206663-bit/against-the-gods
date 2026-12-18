@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-05 — hundred-and-thirty-sixth pass: an ordinary world
+
+- **The author (W-161):** "killed nine wolves ?… i feel like I'm reading normal World… it's foundation problem… I want you to understand the problem completely".
+- **Done:** the understanding, written with its evidence before any rewrite (`Sara/study/WORLD_GAP_W161.md`; `HISTORY.md` 136th pass; P-031). No chapter changed.
+- **My mistake:** my pages name things as an ordinary world would and watch daily life; canon gives every thing a class, name and rank and measures by power. Nothing in my foundation listed the world's things, and my gates charged names but not plain words. L98.
+
 ### 2026-12-05 — hundred-and-thirty-fifth pass: the W-157 leftovers
 
 - **The author (W-159):** "Continue".

@@ -4,6 +4,18 @@
 
 ---
 
+## 136th pass · W-161 · 2026-12-05 · "killed nine wolves": my pages read like an ordinary world
+
+The author (W-161), on Zhuang Kui's "killed nine wolves of a grown pack" (Chapter 22 Part 1 l.113): "when i read this, i feel like I'm reading normal World… there name of type, rank and others All things… not in just beast name but writeing style… I want you to understand the problem completely". No chapter. The understanding first, before any rewrite.
+
+**My mistake first:** the fault is in my foundation, not in one line. In this world every creature, sword, pill, herb, place and person has a class, a name and a rank, and canon's narrator measures everything by power. My pages, above all the scenes I invented, name things the way an ordinary world would ("wolves", "herbs", "the practice ground", "a man"), and the narration watches daily life (mornings, breakfasts, gates, robes). Measured against canon Ch.1–260: daily texture runs 2.15 per 1,000 words against 0.18; canon's power-measuring words run 0.59 against 4.86; in the Villa wolf chapters bare "wolf" or "wolves" runs 69 times against 6 "Ironback Blue Wolf" and 2 "Profound Beast". A fact went wrong from the same cause: Chapter 16 Part 1 has "young Ironback Blue Wolves" at the True Profound Realm, though canon's Ironback Blue Wolf is a Spirit Profound Beast (Ch.171–172) (P-031, L98).
+
+**Why:** there is no catalogue of the world's things in the foundation, so the records were written in ordinary words ("the third wolf" in 15 record files) and the chapters copied them. My gates charge a capitalised name (term_check UNREGISTERED) and never charge a plain word. Every style rule since W-98 takes something away; none puts the world in. My default voice, when canon gives nothing to adapt, is English realism. W-150 fixed the people, not the world.
+
+**Done:** `Sara/study/WORLD_GAP_W161.md` (canon's systems with chapter cites; the measures; the causes; what fixing it means) and `Sara/study/world_gap_scan.py`, with its line list `Sara/study/WORLD_GAP_W161_LINES.tsv` (1,068 lines to read, a net). No chapter prose changed.
+
+**For the author:** the plan in WORLD_GAP §5 (catalogue, then a rule and a gate, then records, then chapters, worst first); how to name what canon does not name; the Ironback fact.
+
 ## 135th pass · W-159 · 2026-12-05 · the W-157 leftovers: speakers in the records
 
 The author (W-159): "Continue". No chapter. The push of 7b13306 was tried again; GitHub still rejected the token (401). **W-160:** the author gave a new token; both commits pushed (208aaff..fb4696f, confirmed with ls-remote).
