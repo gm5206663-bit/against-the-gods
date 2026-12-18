@@ -67,7 +67,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 | 148 | The route of the second stage of the Heaven's Might Sword Art | the Master | through on day 165 | 19 → 20 |
 | 179 | Gu Yunting's leave for the closed southern ground and a Sound Transmission Talisman | Gu Yunting | returned unbroken | 21 |
 | 179 | Nine cores of the Ironback Blue Wolf pack (eight and the leader's): six at Spirit 1–2 for three Bone Quenching Pellets each, two at Spirit 3 for five each (twenty-eight); the leader's Spirit 4 core for three high-grade Bone Quenching Pellets ("kept for the first three alone" removed W-148: FACT_AUDIT row 22 had taken that rule out of the chapter, not out of this row) | the pellet store's table | taken on days 180–181; healed in four days | 21 |
-| 206 | The third burned wolf's core (Spirit 2) | Ling Jie's kill, Yuan's hunt | written in the beast steward's register under Ling Jie's name, not Yuan's | 22 |
+| 206 | The third burned Ironback's core (Spirit 2) | Ling Jie's kill, Yuan's hunt | written in the beast steward's register under Ling Jie's name, not Yuan's | 22 |
 | 206 | **Five Bone Quenching Pellets given away** (twenty-eight → twenty-three) | Yuan | to the outer disciple with the torn shoulder, Zhuang Kui's brother's grandson, by the beast steward, "from the one who burned the wolf"; the boy keeps the bottle; the pellet store gives what his physician asks, on the Master's word ("the boy's shoulder is the Villa's debt") | 22 |
 | 196–219 | The weekly issue, taken after the strokes instead of before (the Master's task is to bring the energy back by his own road, not by the pellets') | the pellet store | Spirit 4 on day 219 | 22 |
 
@@ -79,7 +79,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 |---|---|---|
 | Sword Management Terrace | free; one sword of his choosing whenever he wants (he keeps Hengliu: "a fool or showing off", Zhuang Kui) | 12, 16 |
 | Training and trial grounds | open; the fourth Sword Tribulation fell on the trial summit | 12, 17 |
-| Herb gardens and profound beast areas | with Gu Yunting's leave; the southern valleys from True 8; the closed inner ground on day 179; the outer valleys for the third wolf on day 206, on the Master's word, after Zhuang Kui asked for the southern valleys to be closed to him (answered before dark, so not closed) | 12, 16, 21, 22 |
+| Herb gardens and profound beast areas | with Gu Yunting's leave; the southern valleys from True 8; the closed inner ground on day 179; the outer valleys for the third burned Ironback on day 206, on the Master's word, after Zhuang Kui asked for the southern valleys to be closed to him (answered before dark, so not closed) | 12, 16, 21, 22 |
 | Sword Manual Pavilion | fourth floor (the personal disciple's right); an inner disciple chooses two arts every two months | 16 |
 | Forging hall | Qiu Shouyi, every tenth day | 16 |
 | Cultivation chamber under the main peak | one day and night a month, from day 164 | 19–21 |

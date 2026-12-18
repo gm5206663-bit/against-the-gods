@@ -4,6 +4,55 @@
 
 ---
 
+## 137th pass · W-162 · 2026-12-01 · the world catalogued from canon, the rest designed, the gate built, the Ironback fixed
+
+The author (W-162) answered the W-161 questions. On the plan: "do". On names canon never gives: invent them naturally, "deeply and perfectly", for everything, never half-defined and never nonsense, because Sara "lacks too much" understanding. On the Ironback: "you naturally do".
+
+**My mistakes first:**
+1. The first draft of the canon catalogue had wrong lines that I caught only by checking every quote before commit.
+   - Two of its "canon" quotes were our own Chapter 13's narration: "A Tyrant Profound Beast had not been seen in the Blue Wind Empire in a thousand years" and the twenty-four-year flower. Canon Ch.43 says neither.
+   - Black Profound Ebony was cited to Ch.9 (it is Ch.28).
+   - The Medicinal Sect was cited to Ch.200 (it is Ch.82–83; Ch.200 prints "Medicine Sect").
+   - Low and high grades of a pellet were cited to Ch.181 (that chapter prints only "Intermediate").
+   - Ch.119 was cited for a Snow Eagle line that is not there.
+   - A purple ring was called "too eye-catching" when Ch.170's shopkeeper reads it as wealth.
+   - All are corrected, and `Sara/study/quote_check.py` now checks every quote in a study file against the chapter it cites. WORLD_SYSTEMS and WORLD_DESIGN pass it, apart from page quotes, which I checked against the chapters by hand.
+2. W-161 said "the third wolf" stood in 15 record files. With "the third burned wolf" counted too, it stood 26 times in 18.
+
+**Done:**
+- `canon/study/WORLD_SYSTEMS.md`: the catalogue, with every quote checked against canon. It covers:
+  - realms as the yardstick;
+  - Common beasts and Profound Beasts, their naming, territories by zone, and the out-of-zone beast as news (Ch.171: "Isn't this the area for True Profound Beasts?");
+  - cores, weapon grades, pill ranks and the Profound Pellet Pavilion's issue by tier (Ch.135, 141);
+  - herbs, rings by colour, talismans and formations, arts by grade, money and the Guild, institutions and tiers, mounts, measures;
+  - how the narration shows all of this.
+- `foundation/WORLD_DESIGN.md`: the complete design, every line marked CANON, PAGE or SARA. It covers:
+  - the seven summits by name and what stands on each;
+  - the disciple tiers (entry, realm, robes, sword, issue, floors, beast areas) and elders by realm;
+  - eleven offices, each with place, keeper, work and record;
+  - the issue and the core table (page rates kept, ladder completed);
+  - two beast areas with zones and steles, and twelve species in the beast register (five canon, seven designed and checked for clashes);
+  - sword grades in the Villa, the gardens, daily life by the Villa's own clock, and the rename table.
+- **The Ironback, decided (WORLD_DESIGN §7):** the True-level pack in Chapter 16 Part 1 becomes **Stoneback Grey Wolves** on the **Thousand Blade Ridges**. Canon Ch.172 imagines exactly such a beast. Raising the area to the Spirit Profound Realm would have put six Spirit beasts against True 6 and erased the fourth month's "first beast of the Spirit Profound Realm".
+  - Changed: Chapter 16 Part 1 l.8, 70, 72, 76, 92; Part 2 footer l.250, 252, 257; Chapter 21 Part 1 l.193 (the Roar's back-reference now sets the two species side by side).
+  - TERMS: seven new rows; the Ironback Blue Wolves row corrected.
+- **WRITING §14** "The world is never a normal world": seven rules.
+- **GENERIC in `tools/lint_prose.py`:**
+  - RATIO: bare beast nouns against named ones, per part. Canon's wolf chapters run at most 7 to 30; ours 22 to 3, 29 to 4, 18 to 1.
+  - FIRST: the first beast of a scene with no species or class nearby.
+  - RETIRED: the generic Villa phrases replaced by WORLD_DESIGN §11.
+  - Calibrated on all canon on disk: no RATIO hit; ten FIRST hits, all idioms, emblems or a skill's image.
+  - Three selftest fixtures; selftest 0 problems.
+  - **It FAILs only from `style.generic_fail_from_chapter` (24).** Chapters 12–23 WARN until their rewrite lands, and then the threshold comes down to 12.
+- "the third wolf" / "the third burned wolf" became "the third burned Ironback" in 18 record files (26 places).
+- Indexes: FOUNDATION.md and CANON.md name the two new files. AUTHOR_WORDS W-162.
+
+**Not done yet (P-031 stays open):**
+- the full rename and rewrite of Chapters 12–23 by WORLD_DESIGN §11 and WRITING §14, each line of `Sara/study/WORLD_GAP_W161_LINES.tsv` read beside its canon chapter;
+- then the invented parts of Chapters 01–11 (with REVISION files for 01–02);
+- then the threshold down to 12;
+- VILLA, RESOURCES, VILLA_THREAD_PLAN and TECHNIQUES still use the generic place names, and are rewritten with the chapters so that records and page change together.
+
 ## 136th pass · W-161 · 2026-12-05 · "killed nine wolves": my pages read like an ordinary world
 
 The author (W-161), on Zhuang Kui's "killed nine wolves of a grown pack" (Chapter 22 Part 1 l.113): "when i read this, i feel like I'm reading normal World… there name of type, rank and others All things… not in just beast name but writeing style… I want you to understand the problem completely". No chapter. The understanding first, before any rewrite.

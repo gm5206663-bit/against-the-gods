@@ -190,7 +190,7 @@ He knew exactly where it was. It had come off its ledge while he fought, and now
 
 Yuan drew breath and roared.
 
-It was the Dragon Roar of his mother's blood, and in the narrow cleft the rock walls threw it back twice over. On the far summits, at the tenth level of the True Profound Realm, a wolf had fallen from the air at that sound. This one was at the fourth level of the Spirit Profound Realm. It checked for half a breath, no more, and its forefeet scraped on the stones. Then it came on again.
+It was the Dragon Roar of his mother's blood, and in the narrow cleft the rock walls threw it back twice over. On the Thousand Blade Ridges a Stoneback Grey Wolf at the tenth level of the True Profound Realm had fallen out of the air at that sound. This was an Ironback Blue Wolf at the fourth level of the Spirit Profound Realm. It checked for half a breath, no more, and its forefeet scraped on the stones. Then it came on again.
 
 Half a breath was enough. Yuan breathed out, and the Dragon Flame Breath came out of him narrowed to the width of a finger, so that every bit of its heat went to one place, and the place was the wolf's left eye.
 

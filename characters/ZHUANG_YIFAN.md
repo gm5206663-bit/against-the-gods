@@ -42,7 +42,7 @@ Not in the novel. Built to canon's scale for one of a great sect's three stronge
 - **Chapter 17:** his sword is one of those that flew to the summit (named in Chapter 19).
 - **Chapter 19 (day 148):** at the square; the full weight of the seventh level drives Yuan back three steps, then one, then none; at the fourth exchange Yuan strikes as Moon Break's weight comes down on the left foot; six Sheath Swords; the arm numbed; the sword on the stone at his feet; his place taken by the inner court's rule.
 - **Chapter 20:** his lost place spoken of at the pellet store ("Now he has Zhuang Yifan's place among the first three").
-- **Chapters 21–22:** not on the page (checked W-148); in Chapter 22 his grandfather's brother's grandson, an outer disciple, is torn by the third wolf and his grandfather asks for the valleys to be closed to Yuan (B-50).
+- **Chapters 21–22:** not on the page (checked W-148); in Chapter 22 his grandfather's brother's grandson, an outer disciple, is torn by the third burned Ironback and his grandfather asks for the valleys to be closed to Yuan (B-50).
 - **Chapter 23:** not on the page (checked W-149).
 
 ## 8 · Forward

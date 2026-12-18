@@ -20,7 +20,7 @@ Not in the novel. Built to canon's scale for a sect elder of a great sect: middl
 
 - **Wants:** his grandson's face back; the boy to fall; the elders to say the heavens hate what they strike.
 - **Fears:** that his line's place in the inner court goes to the Master's disciple for good.
-- **Chapter 22:** his brother's grandson, an outer disciple at True 8, torn at the shoulder by the third burned wolf (day 204); he asked the inner court to close the southern valleys to the Master's disciple and was answered before dark; the grudge now has a cause the Villa saw (B-50).
+- **Chapter 22:** his brother's grandson, an outer disciple at True 8, torn at the shoulder by the third burned Ironback (day 204); he asked the inner court to close the southern valleys to the Master's disciple and was answered before dark; the grudge now has a cause the Villa saw (B-50).
 
 ## 4 · Voice
 

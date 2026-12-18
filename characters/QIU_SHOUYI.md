@@ -50,7 +50,7 @@ Not in the novel. Built to canon's scale: a sect forges and grades its own artif
 - **Chapter 18 (day 147):** reads the blade; the thunder numbs his arm; the line gone; names a low-grade Earth Profound Artifact.
 - **Chapter 20 (about day 178):** "The thunder is fighting the old pattern"; two days at the bellows; the inner pattern re-laid.
 - **Chapter 21:** not on the page; his re-laid pattern carries the thunder through a grown Ironback Blue Wolf's iron ridge and spine on day 179 (checked W-147).
-- **Chapter 22:** not on the page; his re-laid Hengliu turns the third wolf by its iron ridge with the first stage (day 206).
+- **Chapter 22:** not on the page; his re-laid Hengliu turns the third burned Ironback by its iron ridge with the first stage (day 206).
 - **Chapter 23 (day 235):** at the elders' meeting; looks at the ceiling at the witch's line; the Hengliu he re-laid carries Heavenly Star Frenzy's copies (day 228).
 
 ## 8 · Forward

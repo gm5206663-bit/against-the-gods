@@ -38,7 +38,7 @@ Not in the novel. Built to canon's scale for a great sect's inner disciples who 
 - **Chapter 14 (day 16):** Shao Kuan's "six years"; Ling Jie answers him; Gu Yunting names him aside.
 - **Chapter 18 (day 147):** Shao Kuan on the path to the forging hall; his pressure meets the dragon presence; Ling Yun: "Let him pass."
 - **Chapter 20 (day 154):** both at the pellet store: the count of the issue, "Frozen Cloud's son-in-law"; Yuan offers the square; Shao Kuan walks away.
-- **Chapters 21–22:** silent at the pellet store while the steward reads the register (Chapter 21, B-42); not on the page in Chapter 22, where his elder's brother's grandson is the outer disciple the third wolf tore (checked W-148).
+- **Chapters 21–22:** silent at the pellet store while the steward reads the register (Chapter 21, B-42); not on the page in Chapter 22, where his elder's brother's grandson is the outer disciple the third burned Ironback tore (checked W-148).
 - **Chapter 23:** not on the page (checked W-149).
 
 ## 7 · Forward

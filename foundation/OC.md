@@ -144,11 +144,11 @@ This table follows the Chapter 22 footer (`chapters/Chapter_22_Part_2.md` State)
 | Realm | Spirit Profound 4 (day 219, the open practice ground, at the hundredth stroke, no chamber); Spirit 3 since day 194 (the chamber under the main peak); Spirit 2 since day 172; Spirit 1 under the fourth Sword Tribulation (Chapter 17) | O083, O086, O087, O088 |
 | Entrances | 54, tempered by the thunder | O009, O083 |
 | Sword Tribulations | 4; the fifth comes at the Earth Profound Realm | O082 |
-| Sheath Swords | 6 (Chapter 18); one pins the third wolf's forepaw on day 206 (Chapter 22) | O085, O088 |
+| Sheath Swords | 6 (Chapter 18); one pins the third burned Ironback's forepaw on day 206 (Chapter 22) | O085, O088 |
 | Hengliu | low-grade Earth Profound Artifact; inner pattern re-laid for the thunder by Qiu Shouyi (about day 178) | O085 |
 | Heaven's Might Sword Art | the second stage since the night of day 165; the Master's hundred in the chamber; a hundred on open ground (day 219; each one home before the next goes out); Elegant Upheaval at a hundred and some silhouettes without the flaw | O086, O087, O088 |
 | Dragon abilities | minor mastery; last used in the southern valleys on day 179, where the Master's ban does not reach; held back in the outer valleys on day 206 with Ling Jie beside him; Space affinity narrowed up one gully, three hundred paces (day 206) | O077, O088 |
-| Standing | the Master's personal disciple before the whole Villa from day 16; among the inner court's first three since day 148; nine of twelve grown Ironback Blue Wolves alone on day 179; Zhuang Kui's ruling answered before dark with the third wolf, "The Master's disciple keeps his word" (day 206) | B-42, B-43, B-50 |
+| Standing | the Master's personal disciple before the whole Villa from day 16; among the inner court's first three since day 148; nine of twelve grown Ironback Blue Wolves alone on day 179; Zhuang Kui's ruling answered before dark with the third burned Ironback, "The Master's disciple keeps his word" (day 206) | B-42, B-43, B-50 |
 | Holds | the Master's disciple token; his father's old token; the spatial ring with the weekly issue (ten medium Profound Recovering Pellets, three Bone Quenching Pellets, two small Heaven Returning Pellets; no coins); twenty-three Bone Quenching Pellets from the pack's cores (five given to the hurt outer disciple, day 206); the medium-grade Heaven Returning Pellet kept; the elders' gifts; Ling Yun's jade tablet; the letters (Qingyue's three, his grandfather's three); the vest (clawed) | O077; `RESOURCES.md` |
 | Qingyue | Spirit Profound 3 (her third letter, about day 183); the Palace Master's question (B-35); his reply sent north on day 206 | O087, O088 |
 | Virgin Seed | intact | O022 |

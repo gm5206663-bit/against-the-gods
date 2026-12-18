@@ -39,6 +39,15 @@ Profound terms 1.6–9.5 per 1000 words)
   MODERN       modern idioms (okay, guys, stuff, "that's the point"…) — FAIL on a draft
   LIFE         each original scene (footer focal: Jiang Yuan) measured alone: '!' and '…'
                floors and no 'day N' in narration — FAIL from style.life_fail_from_chapter (W-150)
+  GENERIC      the world read as a normal world (W-161, W-162; WRITING §14; canon/study/WORLD_SYSTEMS.md §0):
+               (a) RATIO: bare beast nouns (wolf, beast, boar…) against named ones (species, Profound
+               Beast + realm, Common beast) — 6 or more bare and more than 1.5 bare per named;
+               canon Ch.1–205: no chapter (Ch.88 at most, 5 to 4; the wolf chapters 7 to 30);
+               (b) FIRST: the first beast of a scene in narration with no species or class
+               within six sentences (canon Ch.1–205: 6 hits, all idioms or a skill's image);
+               (c) RETIRED: a generic place phrase that foundation/WORLD_DESIGN.md §11 replaced
+               (config style.generic_retired). FAIL from style.generic_fail_from_chapter on a
+               draft; WARN before it and on an accepted chapter
   PROOF        court logic ("no proof", "can't prove it", "see whose side the clan
                takes") — FAIL on a draft: in ATG power decides truth, not evidence
                (W-64; canon Ch.29; canon/study/POWER_SYSTEM.md §2)
@@ -206,6 +215,64 @@ def shorthand_hits(prose):
     return hits
 
 
+GENERIC_BARE = re.compile(r"\b(wolf|wolves|beasts?|boars?|snakes?|serpents?|lizards?|apes?|leopards?|hawks?|eagles?|pythons?)\b")
+GENERIC_NAMED_CORE = (r"(?i:snow eagle|divine beast)|Profound Beasts?|Profound beasts?|profound beasts?|Common beasts?|normal beasts?|"
+                      r"ordinary (?:wild )?(?:wolf|beast)|wild (?:wolf|beast)|"
+                      r"Ironback|Stoneback|Scarlet Drill|Armored Lizard|Armor Plated|Flame Dragon|Snow Eagle|Storm Hawk|Purgatory|"
+                      r"Black Thread|Single-Horned|String Snake|Flower Carved|Iron-Horn|Blade-Feather|Copper-Tusk|Green Mist|"
+                      r"Rending Claw|Shadow-Step|Stone-Breaking|gr[ae]y wolf|"
+                      r"(?:Elementary|Nascent|True|Spirit|Earth|Sky|Emperor|Tyrant) Profound (?:Beast|beast)|"
+                      r"(?:Elementary|Nascent|True|Spirit|Earth|Sky|Emperor|Tyrant) Profound Realm(?:'s)? beasts?")
+GENERIC_REALM = r"|(?:Elementary|Nascent|True|Spirit|Earth|Sky|Emperor|Tyrant) Profound"
+
+
+def generic_named(extra=(), realm=False):
+    """Species and beast classes; with realm=True also any realm phrase (enough to classify at first sight)."""
+    alts = GENERIC_NAMED_CORE + (GENERIC_REALM if realm else "") + "".join("|" + re.escape(e) for e in extra)
+    return re.compile("(" + alts + ")")
+
+
+def _figurative(sent, m):
+    pre = sent[max(0, m.start() - 40):m.start()].lower()
+    post = sent[m.end():m.end() + 25].lower()
+    return bool(re.search(r"(like|as|than|similar to|resembl\w*|of) (an? |the )?([\w-]+ ){0,3}$", pre)
+                or re.search(r"^ ?(-?like|pattern|seal|mark|image|emblem|battle|howling at the sky|roaring|stewards?\b|register|areas?\b|cores?\b)", post)
+                or re.search(r"\b(what|which) (kind of |sort of )?$", pre)
+                or re.search(r"(illusion\w*|image) of an? ([\w-]+ ){0,2}$", pre))
+
+
+def generic_hits(prose, named, retired, named_realm=None, parts=None):
+    """W-161/W-162: the world written as a normal world. Returns (kind, text) pairs."""
+    out = []
+    text = prose.replace("\u2019", "'")
+    # (a) RATIO in each part (or the whole chapter), speech included: canon's speakers name the beast too (Ch.171)
+    for ptitle, body in (parts or [("", text)]):
+        body = body.replace("\u2019", "'")
+        n_named = len(named.findall(body))
+        stripped = named.sub(" ", body)
+        bare = [m for m in GENERIC_BARE.finditer(stripped)
+                if not re.match(r" ?(stewards?|register|areas?|cores?)\b", stripped[m.end():m.end() + 12])]
+        if len(bare) >= 6 and len(bare) > 1.5 * n_named:
+            out.append(("RATIO", f"{ptitle + ': ' if ptitle else ''}{len(bare)} bare beast nouns against {n_named} named"))
+    # (b) FIRST sight in each scene, narration only
+    for scene in re.split(r"(?m)^#+ .*$", text):
+        narr = re.sub(r'["\u201c][^"\u201d]*["\u201d]', " ", scene)
+        ss = [x for x in re.split(r'(?<=[.!?\u2026])\s+', narr) if x.strip()]
+        for i, sent in enumerate(ss):
+            ms = [m for m in GENERIC_BARE.finditer(sent) if not _figurative(sent, m)]
+            if not ms:
+                continue
+            ctx = " ".join(ss[max(0, i - 6):i + 7])
+            if not (named_realm or named).search(ctx):
+                out.append(("FIRST", sent.strip()[:120]))
+            break
+    # (c) RETIRED generic place phrases
+    for r in retired:
+        for m in re.finditer(r["pattern"], text):
+            out.append(("RETIRED", f"'{m.group(0)}' → {r.get('use', '')}"))
+    return out
+
+
 def unquoted(text):
     return re.sub(r"[\"“][^\"”]*[\"”]", " ", text)
 
@@ -364,6 +431,14 @@ def run():
         if prf:
             msg = f"{tag} PROOF: court logic ('{prf[0]}') — in ATG power decides truth, not evidence; let strength answer (W-64, canon/study/POWER_SYSTEM.md §2)"
             rep.warn(msg) if ch.status == "accepted" else rep.bad(msg)
+        # GENERIC (W-161, W-162): the world read as a normal world
+        gx = style.get("generic_species_extra", [])
+        gn = generic_hits(p, generic_named(gx), style.get("generic_retired", []), generic_named(gx, realm=True), getattr(ch, "parts", None) or None)
+        if gn:
+            eg = "; ".join(f"{k}: {t}" for k, t in gn[:6])
+            msg = (f"{tag} GENERIC: {len(gn)} normal-world line(s) — give the beast its species, realm and level at first sight, "
+                   f"name the Villa's places as foundation/WORLD_DESIGN.md names them (W-161, W-162, WRITING §14), e.g. {eg}")
+            rep.bad(msg) if (ch.num >= style.get("generic_fail_from_chapter", 24) and ch.status != "accepted") else rep.warn(msg)
         # CLARITY (W-98): clipped, elliptical, poetic lines; canon states things in full sentences
         ch_hits = clarity_hits(p)
         cl = len(ch_hits) * 1000 / nw

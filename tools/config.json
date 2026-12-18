@@ -403,6 +403,16 @@
   "life_ellipsis_floor": 1.5,
   "life_fail_from_chapter": 23,
   "visual_fail_from_chapter": 23,
+  "generic_fail_from_chapter": 24,
+  "generic_species_extra": [],
+  "generic_retired": [
+   {"pattern": "\\bpellet store\\b", "use": "the Profound Pellet Pavilion (WORLD_DESIGN \u00a73)"},
+   {"pattern": "\\bpellet hall\\b", "use": "the Medicine Hall (WORLD_DESIGN \u00a73)"},
+   {"pattern": "\\b(?<!Sword )forging hall\\b", "use": "the Sword Forging Hall (WORLD_DESIGN \u00a73)"},
+   {"pattern": "\\bsteward's lodge\\b", "use": "the Beast Register Lodge (WORLD_DESIGN \u00a73)"},
+   {"pattern": "\\bmain peak\\b", "use": "the Peak of the Sky (WORLD_DESIGN \u00a71)"},
+   {"pattern": "\\bfar summits\\b", "use": "the Thousand Blade Ridges (WORLD_DESIGN \u00a75)"}
+  ],
   "attribution_repeat_warn": 8,
   "sentence_cap": 70,
   "summary_markers": [

@@ -292,3 +292,22 @@ The author (W-151): "no good description… You don't even useing Manuha donghua
 5. **The footer says honestly** which pages were actually seen and which were not.
 
 **Gate:** VISUAL in `tools/lint_prose.py` FAILs a draft from `style.visual_fail_from_chapter` (23) whose footer has no VISUAL TEST line or names no manhua or donghua source. It proves only that the line exists; whether the prose stays inside the novel is judged by reading (L90).
+
+## 14 · The world is never a normal world (USER, W-161, W-162)
+
+The author (W-161), on "killed nine wolves": "when i read this,i feel like I'm reading normal World, that's problem… There is no normal wolves… there name of type, rank and others All things". He said (W-162) that what canon does not name is to be invented "deeply and perfectly", for everything, never half-defined and never nonsense. What canon does is catalogued with cites in `canon/study/WORLD_SYSTEMS.md`. What this story adds is designed in `foundation/WORLD_DESIGN.md`.
+
+1. **First sight classifies.** When a beast, a weapon, a pill, a ring or a place first enters a scene, give what canon gives: its name, its class and rank, and what that rank means *here*, measured against the people present ("Even if it were a profound practitioner in the True Profound Realm, it was nearly impossible to evade", Ch.56). After that, a short back-reference ("the wolf", "the sword") is enough. A long run of back-references is re-anchored with the name or the rank, as canon does through a fight (Ch.171–174).
+2. **Speakers name things too.** People in this world think in species and realms. Hunters shout "Iron…… Ironback Blue Wolf!" and "How can a Spirit Profound Beast appear" (Ch.171), and an elder counts kills the same way. Nobody in the Villa says "nine wolves".
+3. **Every thing has its rung.** Beasts are a Common beast of a rank, or a Profound Beast of a realm and level. Weapons are True, Spirit, Earth or Sky Profound, low, middle or high. Pills come in ranks and sizes. Rings are known by colour. A thing written with no rung is a thing from our world.
+4. **Institutions have names; rooms are described.** A hall, summit, zone, office or species is called by its name in WORLD_DESIGN (the Profound Pellet Pavilion, the Peak of the Sky, the Thousand Blade Ridges). A courtyard, yard or path is described. Renaming a place by WORLD_DESIGN §11 is not an addition under §13.3: what an earlier chapter set down stays, and only its name changes.
+5. **Measure against the onlooker and the empire.** Say what the thing means to the people in the scene and to the Blue Wind Empire ("only seven Sky Profound weapons existed", Ch.240; a cyan ring is something "counted using a single hand" in New Moon City, Ch.86). Show who is shocked, who cannot believe it, and what it would cost.
+6. **Daily life comes through the world's clock and the world's idiom.** Issue days, the monthly meeting, half a cup of tea's time. Mornings, breakfasts and errands come in only where they carry the world's terms (WORLD_DESIGN §10). No minutes, wages or plain-English realism.
+7. **New things are designed first, then written.** A species, place, office or object the chapter needs and canon lacks gets its row in WORLD_DESIGN, with name, class, rank, what it does, who uses it and the canon pattern it follows. Then it gets its TERMS row (label SARA). Only then does it go on the page.
+
+**Gate:** GENERIC in `tools/lint_prose.py`:
+- RATIO: bare beast nouns against named ones, per part.
+- FIRST: the first beast of a scene with no species or class nearby.
+- RETIRED: the generic Villa phrases that WORLD_DESIGN §11 replaced, listed in `style.generic_retired`.
+
+Calibrated on canon Ch.1–205: no RATIO hit, and six FIRST hits, all idioms or a skill's image. GENERIC FAILs a draft from `style.generic_fail_from_chapter` and WARNs earlier chapters. That threshold stands at 24 now and comes down to 12 when the W-162 rewrite of Chapters 12–23 lands (PROBLEMS P-031). The gate sees names and ratios only. Whether the world reads like this world is judged by reading each line beside its canon chapter (L98).

@@ -127,6 +127,7 @@ Withdrawn rows stay in `canon/facts.json` with their note. They are never delete
 | `canon/study/DUAL_CULTIVATION.md` | yin, yang, vital essences, cauldrons and every dual-cultivation case; the Yuan–Qingyue design checked (W-34) |
 | `canon/study/XIA_QINGYUE_LIFE.md` | Qingyue's whole canon life, who she is across it, and what it asks of her here (W-34) |
 | `canon/study/HEAVENLY_SWORD_VILLA.md` | the Villa's origin, people, core art, techniques and places; what they mean for Yuan as Ling Yuefeng's disciple (W-69) |
+| `canon/study/WORLD_SYSTEMS.md` | how canon classes, names, ranks and values the world's things (realms as the yardstick, beasts and their zones, cores, weapons, pills, herbs, rings, talismans, arts, money, institutions, mounts, measures) and how the narration shows them; every quote checked by `Sara/study/quote_check.py` (W-162) |
 | `canon/study/DONGHUA_S1_EP01-03.md` | the donghua's episodes 1–3, watched in full: beats, lines, looks and variants with timestamps (W-70) |
 | `canon/SCENE_COVERAGE_002.md` | the same for Chapter 02 (beats 13–24 of the old single Chapter 01, split W-31) |
 | `canon/SCENE_COVERAGE_003.md` | the same for Chapter 03 (beats 25–42, canon Ch.4–6) |

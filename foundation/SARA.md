@@ -258,6 +258,17 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-01 — hundred-and-thirty-seventh pass: the world catalogued and designed
+
+- **The author (W-162):** on the plan, "do". On names canon never gives: "deeply and perfectly", for everything, never half-defined. On the Ironback: "you naturally do".
+- **Done:**
+  - `canon/study/WORLD_SYSTEMS.md` (canon's systems, every quote checked) and `foundation/WORLD_DESIGN.md` (the Villa's summits, tiers, offices, issue, core table, beast areas, twelve species, sword grades, gardens, daily life, rename table);
+  - WRITING §14 and the GENERIC gate (WARN on Chapters 12–23 until rewritten);
+  - Chapter 16's True-level Ironbacks made Stoneback Grey Wolves (WORLD_DESIGN §7);
+  - "the third burned Ironback" in 18 record files.
+  - `HISTORY.md` 137th pass; P-031 still open for the chapter rewrite.
+- **My mistake:** the first catalogue draft put two lines of our own Chapter 13 into canon's mouth, and it had five cites wrong. All were caught by checking every quote before commit. `Sara/study/quote_check.py` now does that. L99.
+
 ### 2026-12-05 — hundred-and-thirty-sixth pass: an ordinary world
 
 - **The author (W-161):** "killed nine wolves ?… i feel like I'm reading normal World… it's foundation problem… I want you to understand the problem completely".
