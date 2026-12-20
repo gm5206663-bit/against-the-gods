@@ -55,15 +55,25 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 
 ### 2.3 Metal and Space affinity
 
-Besides the fire in his blood, Jiang Yuan's Profound Strength has an affinity to two elements, metal and space. He was born with both, as part of the Nine-Tribulation Sword Heart Body (O004). Both have been active in him from birth, as fire is active in a True Dragon's blood (USER, O033; the author, W-31: "like fire affinity"). In this world an affinity is a bond between a man's Profound Strength and an element. The novel speaks of a profound strength with "an extremely strong affinity to fire" (Ch.115), and of a blood that lets a man "master fire attribute profound arts and yield twice the results in half the time" (Ch.112).
+Yuan has an affinity to metal and an affinity to space. Both are part of his Nine-Tribulation Sword Heart Body, and he has had both since birth (O004, O033).
 
-His affinity to metal is why an edge holds better in his hands and his sword aura cuts deeper than another's at his realm. His affinity to space is why he always knows where things stand around him and how far off they are, as a man knows where his own hands are, without looking and without probing anyone's energy. It is also why his cut arrives at exactly the distance he meant, and why a gap in a guard looks wider to him than to anyone else.
+The metal affinity makes his edge sharper. A blade holds its edge better in his hands, and his sword aura cuts deeper than another cultivator's at the same realm.
 
-The page has shown it growing. At the clan gate he knew to the inch where Xiao Yunhai's palm was behind his head, and he did not turn (Chapter 07). On a slope of loose stone in the beast areas he stopped, having seen and heard nothing, because he knew where five beasts stood among the pines above him and that a sixth lay flat in the grass behind a rock (Chapter 16). On the practice square he placed all of about a hundred disciples at once, Zhuang Yifan behind his back among them (Chapter 19). Ling Yun moved too fast for his eyes, so he stopped using his eyes, knew where Ling Yun was in the yard, and went along the line of the stroke instead of across it. Against Elegant Upheaval he held every silhouette on three sides of him at once (Chapter 20). Halfway up a slope in the southern valleys he knew where all twelve Ironback Blue Wolves lay, two hundred metres off in the grass, before one of them showed itself, and he chose the cleft to fight from by it (Chapter 21).
+The space affinity gives him two things. He can feel where things are around him and how far away they are, without looking. And his attacks land at exactly the distance he aims for.
 
-In a gully choked with fallen pines it broke up and showed him only what was near. He turned it up the gully alone, and along that one line it went much further than it reaches across a square. Three hundred paces up it found a wolf lying still under the roots of a fallen pine. While it was narrowed it held that line and lost his sides (Chapter 22). When his own Elegant Upheaval passed a hundred and fifty silhouettes and his eyes could no longer follow them, he laid the lines by his sense of where things stand, and it held to two hundred (Chapter 23).
+At Spirit 4 it reaches this far:
+- Within a sword's length he feels exact positions, to the inch. He knew where a palm was behind his head (Chapter 07).
+- Across an area the size of a practice square he feels everyone at once, about a hundred people, including those behind him (Chapter 19).
+- On open ground he feels hidden beasts about two hundred metres away, even lying still in the grass. He found all twelve wolves of a pack this way before any of them showed itself (Chapter 21).
+- Focused in one direction it reaches further, about three hundred paces. While it is focused he cannot feel his sides (Chapter 22).
+- He can follow an opponent who is too fast for his eyes, by feeling where he is (Chapter 20).
+- He can keep track of two hundred moving sword lines at once (Chapter 23).
 
-It tells him where an Earth Profound master is, not what that master is about to do (Ling Yun, Chapter 20). So far it is a sense and a precision. It does not move him, open space, cut space or hide anything. It deepens with use, and no tier unlocks it. Metal and space each grow toward their Intent and then their laws. At the far end of the space affinity stands the last form of Myriad Swords Return to Origin, whose strike cuts spatial barriers (USER, O010).
+It cannot yet do these things:
+- It tells him where an opponent is, not what the opponent will do (Chapter 20).
+- It does not let him move through space, open it, cut it or hide in it.
+
+It grows stronger the more he uses it, not at a fixed tier. Later it becomes Space Intent, and after that the laws of space. At the end of that road, Myriad Swords Return to Origin will cut through space itself (O010).
 
 ### 2.4 Weapon resonance
 

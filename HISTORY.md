@@ -4,6 +4,21 @@
 
 ---
 
+## 143rd pass · W-168 · 2026-12-01 · plain and direct
+
+The author, of my rewritten opening "Besides the fire in his blood,": "I'm talking about the way you write or explain". I showed him four short samples (plain and direct; told as the novel tells it; explained by someone in the story; a plain statement followed by the scenes). He answered: "First is good but not perfect".
+
+**My mistakes first:**
+1. **I fixed the wrong thing in W-167.** He objected to the way I write and explain. I changed what the affinity was said to be and kept the same roundabout voice: an opening side clause, a simile, a citation in every sentence.
+2. **He had told me this before.** W-164 said the style of writing was the problem. I took that to mean numbers and tables, not my sentences.
+
+**Done:**
+- NATURAL_TALENTS §2.3 rewritten plain and direct. It starts *Yuan has an affinity to metal and an affinity to space*, then says what each gives him, how far the space sense reaches at Spirit 4, what it cannot do yet, and how it grows. Chapters go in brackets at the end of each sentence.
+- HOW_POWER_IS_TOLD rule 10 records the style.
+- "Not perfect" has not been explained. The plain sample was improved by adding the reach, the limits and the growth.
+
+**Still owed:** P-033, written by rule 10 from now on. The files already converted to prose in W-165 and W-166 (CHARACTER_STATS, TALENT, the three power files, OC and the rest) are in the old voice and need the same plain rewrite.
+
 ## 142nd pass · W-167 · 2026-12-01 · the space affinity told as the world tells an affinity
 
 The author asked what Yuan can do with his space affinity. My answer opened "Space came with his Sword Heart Body". He quoted it back: "What is this even way of telling, what nonsense is this".
