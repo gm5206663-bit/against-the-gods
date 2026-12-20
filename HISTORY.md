@@ -4,6 +4,23 @@
 
 ---
 
+## 144th pass · W-169 · 2026-12-01 · the power files rewritten plain and direct
+
+The author: "Now correct everything and use this style" (rule 10, the plain NATURAL_TALENTS §2.3).
+
+**My mistakes first:**
+1. **"Everything" is about 209,000 words** across foundation/, characters/ and canon/study. One pass cannot rewrite it. This pass did the three files the author asked about most, the power files, and the rest is owed.
+2. **The QFORM gate caught four headings of mine** while I wrote: *What changed*, *What did not change*, *Where it was shown*, *How a contest is decided*, and in SWORD_PATH *How it looks and feels*. I restated all of them before committing. The habit is still in my hands.
+
+**Done (rule 10: subject and point first, short sentences, lists where the content is a list, sources in brackets at the end):**
+- `foundation/BREAKTHROUGHS.md` rewritten whole. For True 10 to Spirit 1 it gives the state before, the breakthrough itself, ten changes in a list (energy, meridians, sheaths, body, healing, dragon blood, Talent, dragon presence, space sense, Hengliu), what did not change, the proof in seven scenes, and what is not yet shown. Then come the three Spirit levels and the six steps of writing a breakthrough.
+- `foundation/PROFOUND_ENERGY.md` rewritten whole. It covers the parts of the body, the six measures, the realms, deciding a contest, each person's energy, and the writing rules.
+- `foundation/SWORD_PATH.md` §1–§7 rewritten: the terms, the stages and the swordsmen, Yuan's Sword Intent (its three understandings, its look and feel, before and after the tribulation, its limits, its next growth), the Returning Current and the five forms, the Heaven's Might Sword Art, the Sheath Swords, and Hengliu. §8–§10 (the road of his sword, his father's and his own, writing an exchange) were already plain narrative and are unchanged.
+- Bold-label paragraphs removed from PROFOUND_ENERGY §5 and SWORD_PATH §7.
+- quote_check: no NOT IN except the known false positive "dense and heavy" (our Chapter 17).
+
+**Still owed, by rule 10:** CHARACTER_STATS, TALENT, NATURAL_TALENTS (beyond §2.3), TRIBULATIONS, OC, POWER_MAP, TECHNIQUES and every other foundation file. Then characters/, canon/study and the remaining P-033 tables.
+
 ## 143rd pass · W-168 · 2026-12-01 · plain and direct
 
 The author, of my rewritten opening "Besides the fire in his blood,": "I'm talking about the way you write or explain". I showed him four short samples (plain and direct; told as the novel tells it; explained by someone in the story; a plain statement followed by the scenes). He answered: "First is good but not perfect".

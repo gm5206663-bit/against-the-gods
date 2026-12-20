@@ -258,6 +258,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-01 — hundred-and-forty-fourth pass: the power files, plain
+
+- **The author (W-169):** "Now correct everything and use this style".
+- **Done:** BREAKTHROUGHS and PROFOUND_ENERGY rewritten whole; SWORD_PATH §1–§7.
+- **Owed:** every other file, in this style.
+
 ### 2026-12-01 — hundred-and-forty-third pass: plain and direct
 
 - **The author (W-168):** "I'm talking about the way you write or explain". Of four samples: "First is good but not perfect".
