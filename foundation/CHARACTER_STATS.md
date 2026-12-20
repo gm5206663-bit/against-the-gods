@@ -154,7 +154,7 @@ Written at Spirit 2 (day 172, end of Chapter 20) from what the page has shown. *
 - It does not show what an Earth Profound master is about to do; it shows where he is (Ling Yun, Chapter 20).
 
 
-## 6 · Why he stands above his realm (USER, the author W-68; O046–O051)
+## 6 · His standing above his realm (USER, the author W-68; O046–O051)
 
 The author's reading of the novel, and his ruling: Yuan's foundation is the best it can possibly be for him, and at the same realm he is **almost invincible**. "Almost" is the standing order "nothing is absolute", not a hedge. This replaces archive 29 §9's milder general statement ("markedly more dangerous") as the one general statement §5.2 allows. The rest of the protocol stays: separate axes, and above his realm the scene's causes decide, never an automatic loss.
 

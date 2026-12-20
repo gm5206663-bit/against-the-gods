@@ -6,7 +6,7 @@
 **Author's words (W-66):** offered "rework Ch.04/05 cadence now, and prepare a Ch.01–02 revision for approval", he answered: "Okay".
 **Done on his word (W-70):** the two drafts were copied over the chapters and re-accepted with `tools/accept.py`. Chapter 01 changed twice after that; see `REVISION_2026-12-02_CH01_W80_W86.md`.
 
-## What changes
+## Changes
 
 | Measure | Chapter 01 | Chapter 02 | Canon (novel Ch.4–13) |
 |---|---|---|---|
@@ -17,6 +17,6 @@
 
 **Method (the same as Chapters 04–05, W-66):** clipped runs of narration are joined into compound sentences with commas, semicolons, colons and "and / but / then / so / for / while"; split dialogue clauses are joined; a few full stops become ellipses or exclamations where canon would use them (Che's waking thoughts, Lingxi's chatter, Situ's flattery, Yulong's anger).
 
-## What does not change
+## Unchanged
 
 Every scene title, beat, panel holder and line of meaning; every canon line of Xiao Che and Lingxi; the Xia gate exchange; Xiao Lie at the mirror; the mule and the public stable challenge; the Sword Intent at the wine-shop step; Yulong's slap and "a living one is a handle". Knowledge (S-08) and every Butterfly into Chapters 03–05 stand as checked in `REVISION_2026-12-01_CH01-02_W46.md`.

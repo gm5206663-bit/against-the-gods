@@ -1,6 +1,6 @@
 # RESOURCES — every coin, pellet, core, artifact, gift and place in the story
 
-**Owns: the ledger of every material thing written into the chapters (money, pellets and pills, Profound Cores, herbs, artifacts, gifts, places and access), who gave it, what it cost, what it did, and the canon scale every number must answer to.** Chapter footers ("What he holds", "Received") record the state at each chapter's end; this file collects them in one place and checks them against canon. The techniques Yuan uses are in `TECHNIQUES.md`, and the Villa's people and rules are in `characters/VILLA.md`.
+**Owns: the ledger of every material thing written into the chapters (money, pellets and pills, Profound Cores, herbs, artifacts, gifts, places and access), its giver, its cost, its effect, and the canon scale for every number.** Chapter footers ("What he holds", "Received") record the state at each chapter's end; this file collects them in one place and checks them against canon. The techniques Yuan uses are in `TECHNIQUES.md`, and the Villa's people and rules are in `characters/VILLA.md`.
 
 > Made 2026-12-04 (W-141), when the author asked: "What you ever write Purple Profound Coins and pills and others All things in your original you create". Every row below was taken from the chapter text, not from memory, and checked against the canon prices in §1. Labels: CANON = the novel says it; USER = the author ruled it; WORKING = Sara's invention for the AU, awaiting the author.
 
@@ -87,7 +87,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 ---
 
-## 3 · Qingyue (what reached her from Yuan)
+## 3 · Qingyue (the things that reached her from Yuan)
 
 | Thing | Chapter |
 |---|---|
@@ -115,7 +115,7 @@ What the scale means: 100 Purple is about **33 years** of a household's income; 
 
 ---
 
-## 5 · Checks made on 2026-12-04 (W-141) and what was fixed
+## 5 · Checks made on 2026-12-04 (W-141), and the fixes
 
 1. **The hundred Purple read as weekly.** Chapter 12 put "a hundred Purple Profound Coins" inside the list of "this week's pellets", and its footer listed the coins in "the weekly issue". Chapter 16 said he spent "the hundred Purple Profound Coins he had not touched since his first day", which only works if there was one hundred. Canon's issue (Ch.135) has no coins. **Fixed:** the Master now gives the hundred once, in his own words; the footer says so; VILLA_THREAD_PLAN agrees.
 2. **Two hundred Purple a week for the first three.** Chapter 19 added 200 Purple to the first three's weekly issue. That is about 67 years of a household's income every week, never spent or mentioned again. **Fixed:** the first three's issue is pellets only (Chapter 19 and its footer).

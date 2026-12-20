@@ -1,12 +1,12 @@
 # Study — Heavenly Sword Villa in *Against the Gods*
 
-**Owns: what the novel says about Heavenly Sword Villa (its origin, people, core art, techniques, places and its tie to Frozen Cloud), and what that means for Yuan as Ling Yuefeng's personal disciple (O053).**
+**Owns: the novel's record of Heavenly Sword Villa (its origin, people, core art, techniques, places and its tie to Frozen Cloud), and its bearing on Yuan as Ling Yuefeng's personal disciple (O053).**
 
 Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 223, 227–238, 241–243, 249, 602–603. The fandom wiki page was used as an index only, and every claim below was checked in the chapter it cites. **Re-read W-107 (2026-12-03, novelfull): Ch.200–203 in full**, which added §1b, corrected Ling Jie to "second son" and confirmed the ages. People and the AU design are in `characters/VILLA.md`; Yuan's sword in `foundation/SWORD_PATH.md`.
 
 ---
 
-## 1 · What the Villa is (CANON)
+## 1 · The Villa (CANON)
 
 | Fact | Anchor |
 |---|---|
@@ -15,7 +15,7 @@ Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 2
 | Its founder was the eldest son of a Sovereign Profound practitioner of the **Mighty Heavenly Sword Region** (one of the Four Great Sacred Grounds), sent away because his aptitude was too poor; the Region later accepted the connection, and the Region's elder Ling Kun comes to the tournament | Ch.200–203, 223 |
 | **Core art: the Heaven's Might Sword Art (天威剑诀), which came from the Mighty Heavenly Sword Region**, so the Villa's arts carry a shadow of the Region's **Mighty Heavenly Sword Arts**. Their own ancestor said Frozen Cloud's Frozen End Divine Art was far superior to it | Ch.602 |
 
-## 1b · Where it stands, and how a visitor enters (CANON, Ch.200–203, read W-107)
+## 1b · Its place, and a visitor's entry (CANON, Ch.200–203, read W-107)
 
 | Fact | Anchor |
 |---|---|
@@ -64,7 +64,7 @@ Read 2026-12-02 (W-69), full chapters at inkeast: Ch.160, 200–203, 206, 211, 2
 | Sword Discourse Arena | where the Blue Wind ranking tournament is fought; one main stage and thirty small stages (Ch.203) | Ch.203, 229–238 |
 | Heavenly Sword Ancestral Hall | the most sacred place; it keeps the **Jewel of Icy Song**, Frozen Cloud founder Mu Bingyun's gift: when it breaks, Frozen Cloud is in its thousand-year crisis and the Villa is asked to help | Ch.602 |
 
-## 5 · What this means for Yuan (USER, W-69; WORKING detail under OPEN-18)
+## 5 · For Yuan (USER, W-69; WORKING detail under OPEN-18)
 
 | Point | Design |
 |---|---|

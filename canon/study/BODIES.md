@@ -1,6 +1,6 @@
 # Study — veins, entrances, special bodies and the sword in *Against the Gods*
 
-**Owns: what the novel says about Profound Veins and Entrances, the special constitutions, and the sword path, and how Yuan's Nine-Tribulation Sword Heart Body (O004) sits among them.**
+**Owns: the novel's record of Profound Veins and Entrances, the special constitutions and the sword path, and the place of Yuan's Nine-Tribulation Sword Heart Body (O004) among them.**
 
 Read 2026-12-01 (W-34). Sources: novel Ch.7–9, 37–38, 45–46 (veins and entrances), Ch.214, 225–226 (Qingyue's body and heart), Ch.228, 237 (the Villa's swords), Ch.1192 (fire and ice), Ch.1214 (Nameless), Ch.2061 (the Exquisite Body in the Abyss), Ch.1892 and 1930 (Yuanba's veins), Baidu Baike.
 
@@ -35,7 +35,7 @@ Read 2026-12-01 (W-34). Sources: novel Ch.7–9, 37–38, 45–46 (veins and ent
 | In the God Realm the Sword Monarch Jun Wuming is the Eastern Region's first sword; his only disciple Jun Xilei carries the **Sword Heart** (Yun Che's image is etched on it), the Heartless Sword Domain (in which, by Baike's account, all things become swords; not read in a local chapter) and the Nameless Sword, which she forces with her blood essence | Baike; Ch.1214 |
 | In the Abyss, the Zhetian Divine Nation is a sword nation: the Sword Immortal, seven Sword Venerables, Hua Caili's Heaven-Folding Sword Intent. "Sword Heart" is a recognised state of a swordsman's heart | Baike; Ch.2061 |
 
-## 4 · What this means for Yuan
+## 4 · For Yuan
 
 | Point | Design | Label |
 |---|---|---|

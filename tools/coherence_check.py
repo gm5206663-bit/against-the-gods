@@ -21,6 +21,10 @@ those are records of a moment and are never rewritten)
   VERDICT  no living design file compresses Yuan's power into a realm-equivalent
            verdict ("beats Spirit 3", "on par with True 9"); fights go by the ten axes
            (W-41, CHARACTER_STATS §5; W-93 widened it from Spirit–Emperor to every realm)
+  QFORM    no living doc is framed as questions and answers (the author, W-165: "don't
+           make it like questions and answers"): no title, heading or Owns line that
+           opens with what / how / where / why / who / when / which, and no heading
+           that ends in a question mark. A file states its subject; it answers nobody
 
 Usage: python3 tools/coherence_check.py [--quiet]
 """
@@ -145,6 +149,25 @@ def run():
                 vbad += 1
     if not vbad:
         rep.ok("VERDICT: no living design file compresses Yuan's power into a realm-equivalent verdict")
+
+    # QFORM (the author, W-165): files state their subject; they are never framed as questions and answers
+    qw = r"(?:what|how|where|why|who|when|which)\b"
+    head_q = re.compile(rf"^#+\s+(?:[0-9][0-9a-z.]*\s*·\s*)?{qw}|^#+\s+[A-Z][A-Z_ ]+\s*[:—-]\s*{qw}|^#+ .*\?\s*$", re.I)
+    owns_q = re.compile(rf"^\*\*Owns:\s*{qw}", re.I)
+    qbad = 0
+    study = sorted((C.ROOT / "canon" / "study").glob("*.md")) if (C.ROOT / "canon" / "study").is_dir() else []
+    for p in list(living_docs(C.ROOT)) + study:
+        rel = p.relative_to(C.ROOT).as_posix()
+        if rel.startswith("chapters/"):
+            continue
+        for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+            if rel == "foundation/SARA.md" and line.startswith("### 20"):
+                continue  # dated ledger titles are records of a moment
+            if head_q.search(line) or owns_q.search(line):
+                rep.bad(f"QFORM: {rel}:{n} is framed as a question; state the subject instead: '{line.strip()[:80]}'")
+                qbad += 1
+    if not qbad:
+        rep.ok("QFORM: no living doc is framed as questions and answers")
     return rep
 
 

@@ -394,6 +394,7 @@ MUTATIONS = [
     ("pointer to a missing file", "coherence_check", sub("STORY.md", "**Owns: fixture.**", "**Owns: fixture.** See `foundation/GHOST.md`."), "PATHS", True),
     ("resolved question still awaited", "coherence_check", sub("STORY.md", "**Owns: fixture.**", "**Owns: fixture.** Blocked until OPEN-04 resolves."), "STALE", True),
     ("folder index forgets a file", "coherence_check", write("foundation/FOUNDATION.md", "# F\n**Owns: fixture.**\n\n`TIMELINE.md` only\n"), "INDEX", True),
+    ("heading framed as a question", "coherence_check", write("foundation/ASKED.md", "# ASKED: what the fixture is\n**Owns: fixture.**\n"), "QFORM", True),
     ("token planted in a chapter", "publish_check", sub(CH, "Night came down", "Night came down " + "gh" + "p_" + "A" * 36 + "."), "SECRETS", True),
     ("e-mail address in a chapter", "publish_check", sub(CH, "Night came down", "Write to lan" + "@" + "example.com. Night came down"), "EMAILS", True),
     ("private workshop not ignored", "publish_check", write(".gitignore", "__pycache__/\n"), "PRIVATE", True),

@@ -1,6 +1,6 @@
 # OPENING_MATRIX — canon Ch.1–38, one row per chapter, and the wedding-morning order
 
-**Owns: what happens to each canon chapter of the opening volume in this AU (kept, re-caused, removed or new), which of our chapters carries it, the exact order of the wedding morning, and who knows what at each step of that morning.**
+**Owns: the fate of each canon chapter of the opening volume in this AU (kept, re-caused, removed or new), the chapter of ours that carries it, the exact order of the wedding morning, and the knowledge of every person at each step of that morning.**
 
 `ARC_01.md` owns the span plan and the panels; `BUTTERFLY_EFFECTS.md` the ripples; `KNOWLEDGE.md` the secrets ledger. Source: CANON Ch.1–38, every row read in the English text (Ch.1–6 first; Ch.7–38 by W-102, as the Read column shows). The archive v1.7 files 22, 31, 34 and 36 were the stand-in before that; no row is *outline* now (header brought up to date W-155).
 

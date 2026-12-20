@@ -1,6 +1,6 @@
 # RULES — the gate, the pass, and what failure taught
 
-**Owns: what "done" means.**
+**Owns: the meaning of "done".**
 
 ---
 
@@ -27,8 +27,8 @@
 | 17 | **Knowledge** | a secret in `foundation/KNOWLEDGE.md` is spoken or acted on beside someone listed as not knowing it, with no discovery recorded in the footer `### Discoveries` (LESSONS K5, gate 4) |
 | 18 | **Technique** | an ability appears with no `foundation/TECHNIQUES.md` row; a row lacks type, origin, grade (or "no canon grade stated"), mastery, execution, cost or growth; a feat is graded with an exact realm-equivalent rank (LESSONS K6, K7, E-series) |
 | 19 | **Point of view** | a unit (scene or `* * *` break) has no focal line in `### Panels`; a panel's focal character is not on the page; a non-OC panel cites neither a canon chapter nor an AU row; a panel knows what its holder couldn't (cold read; `WRITING.md` §6) |
-| 20 | **Coherence** | a living doc points at a file that doesn't exist, still treats a resolved OPEN question as open, or a folder index misses a file (`tools/coherence_check.py`; LESSONS B15) |
-| 22 | **Ensemble** | someone who would naturally be there that day (household, family outside the clan, backers, servants, the maid) is missing without a cause; a custom of the day is skipped; a canon line is kept without being re-asked; a removed beat leaves a person with no day (LESSONS L51, L52, L54; SCENE_COVERAGE "Where everyone is") |
+| 20 | **Coherence** | a living doc points at a file that doesn't exist, still treats a resolved OPEN question as open, or a folder index misses a file, or a title, heading or Owns line is framed as a question (`tools/coherence_check.py`; LESSONS B15, L102) |
+| 22 | **Ensemble** | someone who would naturally be there that day (household, family outside the clan, backers, servants, the maid) is missing without a cause; a custom of the day is skipped; a canon line is kept without being re-asked; a removed beat leaves a person with no day (LESSONS L51, L52, L54; SCENE_COVERAGE "The ensemble's places") |
 | 23 | **Backing** | a power acts against someone without weighing who stands behind them, by canon's order (`foundation/POWER_MAP.md` §3b; LESSONS L53, W-84) |
 | 21 | **Public safety** | the public tree holds a credential, an e-mail address, or a private file; `.gitignore` stops excluding a private path (`tools/config.json` `private_paths`) (`tools/publish_check.py`; LESSONS H16) |
 | 24 | **Terms** | a name, term, title or reveal reaches the page before the story or canon has earned it, by a variant name, or from a point of view that cannot know it: Heavenly God's Spiritual Veins in Chapter 10 a chapter before Chu Yueli says it; "Clan Head" for canon's Clan Master; "Space affinity" where the page says his sense of where people stand (`foundation/TERMS.md`; `tools/term_check.py`; WRITING §8.3; LESSONS L59, W-99) |
@@ -46,7 +46,7 @@
                                  POWER_MAP, the newest lessons (config read_first; W-65)
 0b. ensemble                     python3 tools/ensemble_brief.py — answer "Who would naturally be there"
                                  (household, outside family, backers, the day's customs; L54) and fill
-                                 SCENE_COVERAGE "Where everyone is" (L52); POWER_MAP §3b before any power acts (L53)
+                                 SCENE_COVERAGE "The ensemble's places" (L52); POWER_MAP §3b before any power acts (L53)
 1. identify source boundaries   exclude unrelated later/novel passages; the index cutoff is only heuristic
 2. read that span in full       novel text + the manhua pages + the donghua, all three together, every chapter
                                  and every correction (W-79, W-85); test the tools before calling one unreachable (L46)
@@ -182,7 +182,7 @@ COST TEST: PASS — …
 | 12 | `knowledge_check.py` | gate 17 · gate 4 (mechanical half) · K5 |
 | 13 | `technique_ledger.py` | gate 18 · K6, K7, L9 |
 | 14 | `pov_check.py` | gate 19 · L7, L11, L12 |
-| 15 | `coherence_check.py` | gate 20 · B15, G1, G3 |
+| 15 | `coherence_check.py` | gate 20 · B15, G1, G3, L102 |
 | 16 | `publish_check.py` | gate 21 · H16, the no-credentials rule |
 | — | `selftest.py` | H2: every checker proven able to fail |
 

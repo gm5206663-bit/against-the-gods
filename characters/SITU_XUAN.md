@@ -1,6 +1,6 @@
 # Situ Xuan (司徒萱)
 
-**Owns: the governor's daughter: who she was in the timeline the Will erased, who she is in the restored history, and who she is in this AU, with the cause of every difference.**
+**Owns: the governor's daughter in three forms — in the timeline the Will erased, in the restored history, and in this AU — with the cause of every difference.**
 
 Her house (Governor Situ Nan, the physician Situ Yun, the manor's young men) is in `SITU_HOUSE.md`. The Will's intervention is in `foundation/FATE.md`. Sources: novel Ch.1892 (the clearest portrait of her), Ch.1929–1931 (the Will's account), Ch.2, Ch.9 and Ch.22 (her house in the restored history). Rows C032–C034, O036.
 

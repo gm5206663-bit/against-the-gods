@@ -41,7 +41,7 @@
 | 387. Four months pass into winter; Elementary 4; twenty-three seconds; the Iron Sand Vine pellets; techniques after the Nascent Profound Realm; five Sky Profound practitioners | deferred | Ch.48 | read | Chapter 15. The four months are the next chapter's opening, set against Yuan's own four months |
 | 388. — | — | — | — | **Not canon (ours, O078):** S1, Yuan on day 16: the ceremony before the whole Villa in the square of the Heavenly Sword Ancestral Hall and inside it (the Master names him Jiang Yancheng's son; the founder's tablet; tea to the Master and to the Villa Mistress; his name in the register of the Master's line; the three rules; the elders' gifts: Gu Yunting's gift of Yancheng's own disciple token, Ling Wugou's inner vest of profound silk, Qiu Shouyi's look at the mended line on Hengliu's blade and a standing order to bring it to the forging hall every month, pellets and a Profound Core from the other elders; Ling Jie's second match set for day 18, with Yuan ready for it the next morning). S5, day 17: the first lesson in the Heaven's Might Sword Art at dawn on the practice ground below the Master's courtyard |
 
-## Where everyone is (days 16–18; L51, L54)
+## The ensemble's places (days 16–18; L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

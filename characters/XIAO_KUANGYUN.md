@@ -1,6 +1,6 @@
 # Xiao Kuangyun (萧狂云), Xiao Ba, Xiao Jiu
 
-**Owns: the Xiao Sect's visitors: why they come, what they want, what they do.**
+**Owns: the Xiao Sect's visitors: their reasons, their wants, their deeds.**
 
 ---
 

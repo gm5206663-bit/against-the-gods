@@ -49,7 +49,7 @@
 | 415. The scarlet soil burns his feet; one kilometre from the fight; the dragon keeps its attacks away from the cave; he comes round to the north side and runs for the entrance | deferred | Ch.51 | read | Chapter 16. Canon Ch.50 ends as he goes round toward the cave; Ch.51 opens on the scarlet soil, and Chapter 16 opens there after Yuan's four months |
 | 416. — | — | — | — | **Not canon (ours, O079):** S1, Yuan at dawn on day 18: Ling Jie's second match, three exchanges, Gu Yunting judging, Ling Yun and disciples watching. 1: Ling Jie, wary of being read, uses no formation and comes fast with plain strokes and his full Spirit Profound strength; the third stroke goes through Yuan's tired right arm; Ling Jie's. 2: the same plan again; Yuan has met it once and is already moving before each stroke; the Returning Current turns every stroke past him; Divided River ends at Ling Jie's wrist; Yuan's. 3: Ling Jie puts everything into one stroke of the Heaven's Might Sword Art; Yuan, who felt the art's route through his own meridians the day before, knows its energy cannot turn back until the stroke ends; Backwash turns it a finger's width, the stone splits, and before Ling Jie's energy can return Hengliu's point rests under his collarbone; both Yuan's palms split at the thumb; Yuan's. Gu: the art is strong because it does not come back, and weak in the same place. |
 
-## Where everyone is (day 18 at dawn; about day 138; L51, L54)
+## The ensemble's places (day 18 at dawn; about day 138; L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

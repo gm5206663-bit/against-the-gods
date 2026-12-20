@@ -1,6 +1,6 @@
-# Study — how power works on people in *Against the Gods*
+# Study — power at work on people in *Against the Gods*
 
-**Owns: what the novel and manhua show about how strength acts on the weaker side: aura and pressure on the body, realm gaps, backing and status, power over truth, and how the weak behave in front of the strong. The realm ladder itself is C006; who holds which realm is `foundation/POWER_MAP.md`.**
+**Owns: the novel's and manhua's record of strength acting on the weaker side: aura and pressure on the body, realm gaps, backing and status, power over truth, and the conduct of the weak in front of the strong. The realm ladder itself is C006; each person's realm is in `foundation/POWER_MAP.md`.**
 
 Read 2026-12-01 (W-64: "go underground properly in novel, manuha donghua about this power system"). Sources: novel Ch.3, 14, 20, 26, 29, 31, 32, 34, 35 (the English translation on disk, `Sara/study/novel/en/`, W-01); manhua ch.16 (its chapter title, Mystic Connecting Powder) and ch.17 (the theft accusation), viewed page by page (W-04). **Donghua:** ep.1–3 watched in full (2026-12-02, P-005 paid); ep.4, the Xiao Sect episode, read through its English subtitle track with frames (2026-12-02): Moshan's restraint, Kuangyun's anger and the Powder frame are to be re-checked against §1–§3 before Chapter 08.
 
@@ -30,13 +30,13 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manuha donghua about t
 
 **This AU:** Yuan is the city's first genius, at least a full realm above every young man in the clan (Yulong was Nascent 3, O030), Xiao Lie's grandson in all but blood, and the Villa Master's own disciple (O053), bound for Heavenly Sword Villa, the strongest of the Four Great Sects, within days (O056, O063). A lackey of the Second Elder's branch telling him "you have no proof, see whose side the clan takes" is nonsense. The clan takes Yuan's side, or keeps quiet. That line was mine (Chapter 05 draft), and it was wrong.
 
-## 3 · How the weak behave before the strong (CANON)
+## 3 · The weak before the strong (CANON)
 
 - They curb themselves at once, lie, flatter or flee (Yulong before Xiao Lie, Ch.20; Kuangyun before Chu Yueli, Ch.32).
 - Lackeys grovel to their master and hide behind him (Xiao Yang kneels at Yulong's feet after the slap: "I… I clearly threw in the Murdering Heart Powder…", Ch.3).
 - Defiance to a stronger man's face happens only with greater backing behind the speaker, or out of foolishness, and it is answered at once.
 
-## 4 · How canon retaliates (CANON)
+## 4 · Canon's retaliation (CANON)
 
 - Xiao Che on Xiao Yulong, Ch.34: profound strength crippled with one cut, leg tendons severed, tongue and ears cut, the groin pierced; a message written on the wall in blood (Ch.35).
 - Canon does not do proportionate justice. Revenge is total, and the reader is meant to feel the satisfaction of it.
@@ -55,7 +55,7 @@ Read 2026-12-01 (W-64: "go underground properly in novel, manuha donghua about t
 4. **The clan weighs strength and backing.** Elders take the side of whoever is stronger or better connected, and fawn on him. Backing runs upward too: the Xiao Sect (third of the Four Great Sects) will not judge or touch Heavenly Sword Villa's disciple or his wife, because the Villa is the first (W-84, O063, `foundation/POWER_MAP.md` §3b). Weigh who stands behind a person before any power acts against them (L53).
 5. **Damage is real.** Retaliation costs the target something lasting, and the consequences (a hostile branch, fear in the clan, a stronger enemy noticing) are shown, not smoothed over.
 
-## 7 · What lifts a cultivator above his realm (CANON, read 2026-12-02 for W-68)
+## 7 · The causes that lift a cultivator above his realm (CANON, read 2026-12-02 for W-68)
 
 | Fact | Anchor |
 |---|---|

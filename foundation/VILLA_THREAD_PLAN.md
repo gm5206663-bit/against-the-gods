@@ -1,10 +1,10 @@
-# VILLA_THREAD_PLAN: what Yuan's Villa thread was missing, and the plan to rebuild it
+# VILLA_THREAD_PLAN: the gaps in Yuan's Villa thread, and the rebuild plan
 
 **Owns: the rebuild plan for Yuan's Villa thread (Chapters 12–20 and after), written after the author's W-136. It covers his abilities and talents in use; his reputation; the resources, places and gifts he receives; Ling Jie's and Ling Yun's growth; and the checks that keep these from going missing again. Status: WORKING, awaiting the author's word before the chapters are rewritten.**
 
 ---
 
-## 0 · What went wrong
+## 0 · The faults
 
 The author (W-136): "Tell me why he doesn't use his dragon power's and abilities… What about space and others natural telents… What about reputation… Ling Jie growth and development… not even single good thing he received… He doesn't even receive single pill… you don't even checking or planing."
 

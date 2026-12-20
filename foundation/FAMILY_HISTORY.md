@@ -1,6 +1,6 @@
 # FAMILY_HISTORY — Yuan's blood family and the night they died
 
-**Owns: the Jiang and Shen families, the dragon line's origin, the rescue of newborn Qingyue, the Ashen Pine Ravine incident, how Xiao Lie found Yuan, and who knows what about it now.**
+**Owns: the Jiang and Shen families, the dragon line's origin, the rescue of newborn Qingyue, the Ashen Pine Ravine incident, Xiao Lie's finding of Yuan, and the present knowledge of all of it.**
 
 People are in `characters/` (`JIANG_YANCHENG.md`, `SHEN_RUYAN.md`, `SHEN_FAMILY.md`, `XIAO_LIE.md`). Labels as in `characters/README.md`. Source: the author's archive v1.7, files 06, 15 and 27 (revised).
 
@@ -27,7 +27,7 @@ In the Will's restored history this rescue is one real event, not an illusion an
 
 **Who Xiao Ying saved.** In the erased first timeline Xiao Ying spent his strength on the newborn Situ Xuan (Ch.1892); in canon's restored history, on the newborn Qingyue. In this AU Yancheng saves Qingyue, so Xiao Ying spends himself on neither. Situ Xuan lives through a year of Situ Yun's medicine instead (O036, `characters/SITU_XUAN.md` §2).
 
-## 4 · Why the faction hunted them
+## 4 · The faction's reason for the hunt
 
 Ruyan was one of the line's strongest bearers and had married out. Yuan's birth made the question immediate: the faction wanted him registered and raised under Shen authority. A strong descendant raised outside could one day claim the inheritance. Ruyan refused because they treated her child as property; Yancheng refused because his wife and son were not possessions. Shen Ziming warned Ruyan once and slowed the pursuit. Taicang's order: take mother and child alive if possible; kill or disable Yancheng if he obstructs. (WORKING, archive 27 §5.)
 
@@ -46,11 +46,11 @@ Ruyan was one of the line's strongest bearers and had married out. Yuan's birth 
 
 He came after they had gone. He found the broken Veil, heard the boy move under the stone, and dug him out. He confirmed neither parent could be saved, buried them near the ravine, and took Hengliu, the sword case and the few belongings that survived, among them the roll of Ruyan's silver needles in worn red cloth, tucked against the boy under the stone (O062). He raised Yuan as his adopted grandson. Yuan kept the Jiang name. Xiao Lie told him the truth of the adoption as soon as he could understand it. (WORKING, archive 27 §10; USER, O001.)
 
-## 7 · What Yuan remembers
+## 7 · Yuan's memories
 
 Fragments: the smell of hot stone, red light around him, steel breaking, his mother's voice, his father's hand pressing down, and the cool of her needles at his wrists when his blood ran too hot (O062; Chapter 06). Not the formation, not the names, not the reason. The rest he learns only if the story uncovers it.
 
-## 8 · Who knows what (wedding morning → Qingyue's departure)
+## 8 · The knowledge of it (wedding morning → Qingyue's departure)
 
 | Person | Knows | Does not know |
 |---|---|---|

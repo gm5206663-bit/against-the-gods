@@ -1,4 +1,4 @@
-# KNOWLEDGE — who knows, suspects and does not know each secret
+# KNOWLEDGE — every secret, with the people who know it, suspect it or do not
 
 **Owns: the information state of every secret at the current checkpoint, and the discovery paths that may change it.**
 

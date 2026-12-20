@@ -5,7 +5,7 @@ W-78/W-79: "use everything together, completely". brief.py lists what to read; t
 collects what must be *carried*: the last footer's state and live wires, every cast member's
 wants, fears, voice and knowledge, the open butterflies, the author's newest rulings, and the
 two questions of L51. Write from this sheet; tick every line in the chapter's
-SCENE_COVERAGE "Where everyone is" table.
+SCENE_COVERAGE "The ensemble's places" table.
 
     python3 tools/ensemble_brief.py            # for the chapter after the newest drafted one
     python3 tools/ensemble_brief.py > Sara/drafts/ENSEMBLE_CHNN.md
@@ -22,12 +22,12 @@ CAST = [
     ("Xiao Che", "characters/XIAO_CHE.md", ["Wants and fears", "Voice", "Knows / does not know", "Bonds"]),
     ("Xiao Lingxi", "characters/XIAO_LINGXI.md", ["Wants and fears", "Voice", "Knows / does not know"]),
     ("Xiao Lie", "characters/XIAO_LIE.md", ["Wants and fears", "Voice", "Knows / does not know"]),
-    ("Xiao Yulong / Xiao Yang", "characters/XIAO_YULONG.md", ["In this AU", "What they know", "Voice"]),
+    ("Xiao Yulong / Xiao Yang", "characters/XIAO_YULONG.md", ["In this AU", "Their knowledge", "Voice"]),
     ("Xiao Kuangyun and party", "characters/XIAO_KUANGYUN.md", ["In this AU", "Voice", "Xiao Moshan on the page"]),
     ("Chu Yueli", "characters/CHU_YUELI.md", ["In this AU", "On the page", "Voice", "Bonds"]),
     ("Xia Hongyi", "characters/XIA_HONGYI.md", ["In this AU", "Wants and fears", "Voice", "Bonds", "Knows"]),
     ("Xia Yuanba", "characters/XIA_YUANBA.md", ["In this AU", "Wants and fears", "Voice", "Bonds"]),
-    ("Heavenly Sword Villa (Gu Yunting, Ling Yuefeng, Ling Wugou)", "characters/VILLA.md", ["Gu Yunting", "Yuan's standing", "What the Villa knows", "Ling Wugou"]),
+    ("Heavenly Sword Villa (Gu Yunting, Ling Yuefeng, Ling Wugou)", "characters/VILLA.md", ["Gu Yunting", "Yuan's standing", "The Villa's knowledge", "Ling Wugou"]),
     ("Situ Xuan", "characters/SITU_XUAN.md", ["Arc 1", "Voice"]),
     ("The clan, the household and everyone else (whole table)", "characters/MINOR_CAST.md", None),
 ]
@@ -55,7 +55,7 @@ def main():
     out = [f"# ENSEMBLE BRIEF — for Chapter {last.num + 1:02d}", "",
            f"Built from Chapter {last.num:02d}'s footer and the cast cards. Every line below is either "
            "carried onto the page, placed offstage on purpose, or held with a reason in "
-           "SCENE_COVERAGE \"Where everyone is\" (L51).", ""]
+           "SCENE_COVERAGE \"The ensemble's places\" (L51).", ""]
     foot = text.split("## Footer", 1)[-1]
     for name in ("State", "Wires"):
         m = re.search(r"^###\s+" + name + r"\s*$(.*?)(?=^###\s|\Z)", foot, re.M | re.S)

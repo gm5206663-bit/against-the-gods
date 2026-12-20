@@ -1,6 +1,6 @@
 # FOUNDATION — module index
 
-**Owns: the index of foundation/: which module holds what, how they feed each other, and the order to read them in.**
+**Owns: the index of foundation/: each module's holdings, the feeds between them, and their reading order.**
 
 This folder holds the living state of the project. `STORY.md` states the laws; these files hold the people, the plan, the numbers, the positions, the secrets and the divergence ledger. Every file here is named below (`tools/coherence_check.py` fails if one is missing).
 
@@ -27,9 +27,9 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 | `MARRIAGE.md` | Yuan and Qingyue: love before the wedding, the wedding night, the four distinctions, the 54 treatment, the four days before she leaves, the long-distance marriage | XIA_QINGYUE, OC, TALENT; chapters 03–08, 11 |
 | `ROMANCE.md` | love, desire and possessiveness; the intimacy line by age (on the page / off it); the harem's fixed points (O043 Qingyue first; O044 Shui Yingyue) with the rest left to the story; dual cultivation on the page | MARRIAGE, OC; every private scene |
 | `FAMILY_HISTORY.md` | the Jiang and Shen families, the dragon line, the rescue of Qingyue, Ashen Pine Ravine, who knows it | OC, KNOWLEDGE, `characters/` |
-| `SWORD_PATH.md` | what Sword Intent, sword aura, sword force and Sword Mind are, told as canon tells them; the stages of Sword Intent and where every swordsman stands; exactly what Yuan's Sword Intent is, how it looks, what it does and where it stops; the Returning Current and Five Returning Forms, the Heaven's Might stages and formations, the Sheath Swords and Hengliu; his milestones (rewritten W-164) | TECHNIQUES, NATURAL_TALENTS, PROFOUND_ENERGY, BREAKTHROUGHS |
-| `PROFOUND_ENERGY.md` | what Profound Energy and its parts are; how this world measures it (realm and level, age and place, the aura, weight, lasting, whom one can face); what each realm means; how a contest of energies is decided; each person's energy, its nature, weight and what it lets them do (rewritten W-164; the W-163 arithmetic retired to `Sara/study/PE_ARITHMETIC_W163.md`) | CHARACTER_STATS, POWER_MAP, BREAKTHROUGHS, SWORD_PATH |
-| `BREAKTHROUGHS.md` | each of Yuan's breakthroughs told in canon's order (veins, energy, body, senses, aura, whom he can face, what is new), every change as before and after with its scene; True 10 → Spirit 1 in full and the Spirit levels; every future breakthrough entered here before its chapter (rewritten W-164) | TRIBULATIONS, TALENT, OC, PROFOUND_ENERGY |
+| `SWORD_PATH.md` | Sword Intent, sword aura, sword force and the Sword Mind as the novel uses them; the growth of Sword Intent and the place of every swordsman on it; Yuan's Sword Intent, its look and feel, its workings and its limits; the Returning Current and Five Returning Forms, the Heaven's Might stages and formations, the Sheath Swords and Hengliu; the road of his sword (connected prose, W-165) | TECHNIQUES, NATURAL_TALENTS, PROFOUND_ENERGY, BREAKTHROUGHS |
+| `PROFOUND_ENERGY.md` | Profound Energy and its parts; the world's six measures of it (realm and level, age and place, the aura, weight, lasting, the record of fights); the realms the story reaches; the deciding of a contest of energies; each person's energy, its nature, weight and uses (connected prose, W-165; the W-163 arithmetic retired to `Sara/study/PE_ARITHMETIC_W163.md`) | CHARACTER_STATS, POWER_MAP, BREAKTHROUGHS, SWORD_PATH |
+| `BREAKTHROUGHS.md` | each of Yuan's breakthroughs as one connected account, in the novel's order (veins, energy, body, senses, aura, the next fight, the new abilities), with the scenes that prove each change; the fourth Sword Tribulation in full and the Spirit levels; every future breakthrough written here before its chapter (connected prose, W-165) | TRIBULATIONS, TALENT, OC, PROFOUND_ENERGY |
 | `TRIBULATIONS.md` | the Sword Tribulations: what one is, how Yuan endures, absorbs and refines it, and everything each one upgrades (the author's law, O082); the fourth in full (O083) | TALENT, NATURAL_TALENTS, SWORD_PATH, TECHNIQUES |
 | `VILLA_THREAD_PLAN.md` | the W-136 rebuild plan for Yuan's Villa thread: his powers in use, reputation ladder, resources and gifts, Ling Jie's and Ling Yun's growth re-based to canon, and the checks (WORKING, awaiting the author) | NATURAL_TALENTS, TECHNIQUES, VILLA, CHARACTER_STATS, RELATIONSHIPS |
 | `FACT_AUDIT.md` | the research pass over Chapters 01–23 by topic (names, creatures, units, techniques, places, titles, pills and cores, realms): canon anchor, verdict and fix for each; made W-142 |
@@ -45,7 +45,7 @@ This folder holds the living state of the project. `STORY.md` states the laws; t
 
 The people themselves (canon and AU) each have a full file in `characters/` (index: `characters/README.md`). `CAST.md` stays the one-page summary of them.
 
-## How they fit
+## The modules together
 
 ```
 canon/facts.json (C### canon · O### ours)

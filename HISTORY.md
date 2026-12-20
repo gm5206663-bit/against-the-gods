@@ -4,6 +4,24 @@
 
 ---
 
+## 140th pass · W-165 · 2026-12-01 · no file framed as questions and answers
+
+The author (W-165), twice. First: "Thing's never we questions and answers, it's completely wrong way". Then, pointing at two titles, *what Yuan's Sword Intent is, and the sword arts he holds* and *what each of Yuan's breakthroughs changed*: "you don't answering anyone, you should not, you should update files and correct and others All things, don't make it like questions and answers".
+
+**My mistakes first:**
+1. **My files were written as answers.** Their titles and headings were the author's questions turned into statements (*what Yuan's Sword Intent is*, *Where it stops*, *How it showed*). Their tables were forms, with a label on each row and an answer in each cell. Each file opened with a paragraph replying to the author (*The author rejected that too…*). A foundation file states its subject. It answers nobody, and the story of a change belongs in this file, not at the head of the module.
+2. **The habit was everywhere.** About a hundred and twenty titles, headings and Owns lines across foundation/, characters/, canon/ and the root were framed the same way (*What it is*, *How it works*, *Who knows what*, *What this means for Yuan*), some of them for a hundred passes.
+3. **I misread his first message.** I took it to mean only the tables and began rewriting the bodies as prose while keeping question-framed titles. He had to stop me and point at the titles himself.
+4. **My last report ended by asking him** which part felt wrong, which put the work of answering on him again.
+
+**Done:**
+- `foundation/BREAKTHROUGHS.md`, `foundation/SWORD_PATH.md` and `foundation/PROFOUND_ENERGY.md` rewritten as connected prose under noun headings (*BREAKTHROUGHS: Yuan's breakthroughs*; *SWORD_PATH: Yuan's Sword Intent and his sword arts*; *PROFOUND_ENERGY: Profound Energy, its measure in this world, and each person's energy*). No label-and-answer tables, and no reply paragraph at the head. Every quote re-checked; two wrong details mended on the way (the forge "fell silent" was a hiss from every forge; the first Spirit Profound wolf drove him back across the valley twice and then threw him down, not "threw him across the valley twice").
+- Every question-framed title, heading and Owns line in the living files restated as its subject: foundation/ (twenty-eight files, the three rewrites among them), characters/ (eight), canon/study/ (nine), canon/RESEARCH, CANON, RULES, STORY, README, the two REVISION records, the SCENE_COVERAGE tables ("The ensemble's places"), Sara/study notes. `tools/ensemble_brief.py` and `tools/brief.py` follow the new headings.
+- **Gate QFORM** in `tools/coherence_check.py`: no living doc (root, foundation/, canon/, canon/study/, characters/) may have a title, heading or Owns line opening with what / how / where / why / who / when / which, or a heading ending in a question mark. Selftest probe added (104 mutations, 0 problems). README and RULES gate 20 name it.
+- `Sara/study/HOW_POWER_IS_TOLD.md` rule 9.
+
+**Not done yet (P-033):** the *Field | Record* tables of the character files and OC, the *Point | Design* tables of canon/study, STORY_AUDIT's *Q | Question* table, and the form-tables of CHARACTER_STATS, TALENT, TRIBULATIONS, KNOWLEDGE and the rest, to be told as connected accounts; with P-032's power files.
+
 ## 139th pass · W-164 · 2026-12-01 · power told the way the genre tells it
 
 The author (W-164), on the W-163 numbers: still disappointed. The fault is the *style of writing describing*; *it's not how things do*. Check other fan fictions on the web. "I want you to understand": he gave no example, so finding the way was mine to do.

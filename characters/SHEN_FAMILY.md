@@ -31,7 +31,7 @@ Generations before Ruyan, **Shen Zhaoyuan (沈昭远)** found a wounded Scarlet 
 
 Wants the strongest bearers and their children under family control. Three motives: Ruyan married out and took her line with her; Yuan's birth made it immediate (they wanted him registered and raised under Shen authority); a strong descendant outside their control could one day claim the ancestral inheritance. Taicang's order: take Ruyan and the child alive if possible; kill or disable Yancheng if he obstructs. The deaths came from lethal methods once the parents resisted.
 
-## 5 · What they know now
+## 5 · Their knowledge now
 
 | Person | Believes |
 |---|---|

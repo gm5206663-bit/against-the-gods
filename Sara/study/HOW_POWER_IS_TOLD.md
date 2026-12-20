@@ -1,4 +1,4 @@
-# HOW_POWER_IS_TOLD: how this genre defines and describes power, and why my W-163 files did not
+# HOW_POWER_IS_TOLD: the genre's telling of power, and my W-163 and W-164 failures
 
 **Written W-164.** The author read the W-163 files (PROFOUND_ENERGY, BREAKTHROUGHS, SWORD_PATH) and was "still disappointed". Asked what was most wrong, he answered: "Style of writing describeing, it's not how things do, i think you should check others fen fictions on Web", and "I want you to understand". This file is that check: what canon and fan works actually do when they define a breakthrough, Sword Intent or someone's Profound Energy, set beside what I did.
 
@@ -15,13 +15,13 @@ Fan-work text (cited by "part", the work's own chapter number) was fetched as we
 
 ---
 
-## 1 · What I did wrong
+## 1 · My errors
 
 I turned the power system into a spreadsheet. I made up units ("measures", "fills"), constants (density ×1.04 a level, ×2.48 at the gate), multipliers ("edge 2.99", "×1.60 through Hengliu"), thresholds ("numb at 0.3 % of the reserve") and resistances ("thunder resisted 60 %"), and then defined every quality by its number. Nobody in canon or in any fan work I read defines power like that. A reader of this genre cannot see "Profound Strength 4,257 measures". He can see a Spirit 7 disciple's sword lying at Yuan's feet.
 
 The numbers were not even true definitions. They came from constants I invented and then fitted to my own pages. They looked exact, but they said nothing the world itself would say. The author asked what each thing *is*. I answered *how much of it there is*, in a unit that does not exist.
 
-## 2 · How canon defines a breakthrough
+## 2 · The breakthrough in canon
 
 **Yun Che, True → Spirit (Ch.259).** The steps, in order:
 1. **The veins first, from inside.** The energy reaches the brim and goes on rising; then "the sensation that a hurdle had been directly overcome was transmitted from his profound veins".
@@ -38,7 +38,7 @@ The numbers were not even true definitions. They came from constants I invented 
 - The yardstick is people and realms: whom he can beat, how many levels he can cross, whose aura he can read, who reads his.
 - Every change is felt or seen: inside the veins, in the body, in the senses, in the aura, in a fight.
 
-## 3 · How canon defines Sword Intent
+## 3 · Sword Intent in canon
 
 Canon never gives Sword Intent a number. It shows **what it is, how it looks and what it does**:
 - it *surrounds* the swordsman: "The sword intent that surrounded his body and his sword, also exploded as if a flood that broke through a dam" (Ch.234);
@@ -52,7 +52,7 @@ Canon never gives Sword Intent a number. It shows **what it is, how it looks and
 
 **The rule:** a named Sword Intent is the understanding it comes from, plus the one or two things it does that nobody else's does, plus how it looks, how it feels to the enemy and how its stage is judged. That is its definition.
 
-## 4 · How fan works do it
+## 4 · The fan works
 
 - **Strength is a realm-stage and what that stage can do to another.** An onlooker is amazed that someone at the first level of the Spirit Profound Realm hurt a man three levels higher without moving. A tournament roll call lists name, age and realm-stage, and the crowd reacts to the gaps (darvom, parts 45 and 47; my reading notes, paraphrased, not re-checked).
 - **Aura is pressure that someone feels.** A cultivator "concentrated, feeling his opponent's cultivation base: the fifth level"; released aura "turned into an intangible pressure that bore down" on the boy; more energy put into an attack is "greatly increasing its speed, range, and intensity"; the opponent "completely burned through his true essence reserves" (Breaker12, *Against the Heavens*, Chapter 2; re-fetched and checked W-164).
@@ -60,7 +60,7 @@ Canon never gives Sword Intent a number. It shows **what it is, how it looks and
 - **Sword Intent in other xianxia** is told as comprehension with stages, each stage defined by what it lets you do: true Sword Intent lets a swordsman cut down enemies much stronger than himself (*Cultivating Disciples*, part 12). It can be a sword shadow in the mind that grows more solid as the understanding deepens, each level multiplying his fighting strength several times (*Fantasy: I! Accept disciples…*, part 10). The xiuxian0.com guide says it plainly: Intent is not a technique learned from a manual; it is understanding made manifest, and its stages (Awareness, Resonance, Unity) are named by what changes between the swordsman and the sword. (All three paraphrased from my W-164 reading notes; not re-checked.)
 - **The fan wiki** records Yun Che's power in the genre's own unit, the strongest opponent he is known to have matched, realm by realm (Fandom, Yun Che; from a search snippet; the page itself would not load).
 
-## 5 · The rules I take from this (for every foundation file on power)
+## 5 · The rules (for every foundation file on power)
 
 1. **Define a thing by what it is and what it does, in the world's words.** Not by a unit I made up.
 2. **Measure in the world's units only.** These are realm and level; "several times"; how many levels he can fight across, and against whom; steps driven back; how many swords; distances, breaths and days where the page shows them; how many people see it and what they say.
@@ -70,9 +70,14 @@ Canon never gives Sword Intent a number. It shows **what it is, how it looks and
 6. **For Yuan, "whom he can face" is never a general equivalence.** The author's law (W-41; `CHARACTER_STATS.md` §5) forbids compressing his power into a level he "equals": the ten axes and the scene's causes decide each fight, and the only general statement is *at the same realm he is almost invincible* (W-68, as `CHARACTER_STATS.md` §5.2 records it). The genre's measure is kept as his record of fights shown: steps given, blades turned, arms numbed, who won.
 7. **Every claim points to a scene.** If no scene shows it yet, it is marked as design, with the scene where it will first show.
 8. **No hidden spreadsheet in a foundation file.** The W-163 arithmetic stays in `Sara/study/` as a private consistency check (`PE_ARITHMETIC_W163.md`, `pe_model.py`). It is not a definition, and no foundation file quotes it.
+9. **Never framed as questions and answers** (the author, W-165). A file states its subject and tells it as one connected account. No title, heading or Owns line opening with *what*, *how*, *where*, *why* or *who*. No form whose rows are labels and whose cells are answers (*Weight of the energy | before | after | how it shows*). No file written as a reply to the author: the history of a change lives in HISTORY, not at the head of the file. The coherence gate (QFORM) checks the headings.
 
-## 6 · What changed because of this file (W-164)
+## 6 · The files changed by it (W-164, W-165)
 
+- W-165: `foundation/BREAKTHROUGHS.md`, `foundation/SWORD_PATH.md` and `foundation/PROFOUND_ENERGY.md` rewritten again as connected prose under noun headings, with no label-and-answer tables and no reply paragraph at the head. Every question-framed title, heading and Owns line in the living files (foundation/, characters/, canon/, canon/study/, the root) restated as its subject; the QFORM gate added to `tools/coherence_check.py` with a selftest probe.
+- Still in form-tables, owed: the *Field | Record* tables of the character files, the *Point | Design* tables of canon/study, OC's *Field | Record*, STORY_AUDIT's *Q | Question* table, and the files listed below.
+
+W-164:
 - `foundation/BREAKTHROUGHS.md` rewritten by rules 3, 6 and 7.
 - `foundation/SWORD_PATH.md` rewritten whole (§1–§10) by rules 1, 2, 4 and 6: no edge numbers, no measures, no percentages. §7b now says what Hengliu's grade changed, in words.
 - `foundation/PROFOUND_ENERGY.md` rewritten by rules 1, 2, 5 and 6. The W-163 file was moved (git mv) to `Sara/study/PE_ARITHMETIC_W163.md`, with a header saying it is retired as a definition.

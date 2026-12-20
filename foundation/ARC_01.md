@@ -32,7 +32,7 @@ Canon content began as the archive's outline (W-07, file 34) plus the then-provi
 
 **Status (W-147):** arc 1 is written (Chapters 01–11, canon Ch.1–38). This plan is now the historical record of the arc and does not change with later chapters; arc 2's plan is `ARC_02.md`, and the current state is `STATUS.md`.
 
-## 3 · What the arc must pay before it ends
+## 3 · The arc's debts, paid before it ends
 
 | Debt | Where it's paid | Label |
 |---|---|---|

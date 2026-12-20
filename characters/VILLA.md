@@ -1,6 +1,6 @@
 # Heavenly Sword Villa: the sect, Yuan's standing, and its people (Ling Yuefeng, Gu Yunting, Qiu Shouyi and the rest)
 
-**Owns: Yuan's sect as a whole: what it is, what his standing gives him, what the Villa knows, and the index of its people.** Each person's full record is in their own file (§2), split out W-146 so that a person's file keeps up with the chapters (P-019). The canon study (people, the Heaven's Might Sword Art, every technique and place, with anchors) is `canon/study/HEAVENLY_SWORD_VILLA.md`.
+**Owns: Yuan's sect as a whole: its nature, the gifts of his standing, the Villa's knowledge, and the index of its people.** Each person's full record is in their own file (§2), split out W-146 so that a person's file keeps up with the chapters (P-019). The canon study (people, the Heaven's Might Sword Art, every technique and place, with anchors) is `canon/study/HEAVENLY_SWORD_VILLA.md`.
 
 ---
 
@@ -49,7 +49,7 @@
 - **Who knows (S-13):** now the whole Villa (the ceremony, day 16), Floating Cloud City (the Xia caravan, Chapter 20) and the New Moon Profound Palace (Chapter 21); `foundation/KNOWLEDGE.md` S-13 is the current row. *Before the move (kept as written):* Yuan, Xiao Lie, Gu Yunting, the Master; Qingyue. The clan knows only that the Villa will take him in a month (Chapter 03; Chu Yueli, Chapter 04). The Master sends Ling Wugou early, on word of the hall (Chapter 06; the word went by the white-jade sword-token Gu Yunting left with Xiao Lie, used on the night of day 2, and the answer came at dawn on day 4: O065, Chapter 08), and Yuan leaves on day 5 (O056); the Master announced his disciple at the ceremony on day 16, before the whole Villa, as Jiang Yancheng's son (Chapter 14, O078, B-43).
 - Lives in Floating Cloud City until Qingyue leaves on day 5 (O055), finishes his family duties, then moves (USER, O020).
 
-## 5 · What the Villa knows
+## 5 · The Villa's knowledge
 
 **Now (end of Chapter 23; Chapter 22 adds the third burned Ironback and Zhuang Kui's answered demand, B-50; Chapter 23 adds the elders' meeting of day 235, the demand withdrawn and the witch's line given, B-52):** besides what is below, the whole Villa saw the fourth Sword Tribulation come down on the summit and the Terrace's swords fly to him (Chapter 17); the elders met over it and the Master ruled that it stays inside the Villa (Chapter 19); the Villa Mistress knows his wife is Chu Yueli's disciple (Chapter 13, B-40). The current rows are `foundation/KNOWLEDGE.md` S-13, S-14 and S-16.
 

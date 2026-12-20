@@ -1,6 +1,6 @@
 # Xiao Yulong (萧玉龙) and Xiao Yang (萧阳)
 
-**Owns: the poisoner and his hand: who they are, the changed motive, what they know.**
+**Owns: the poisoner and his hand: the two men, the changed motive, their knowledge.**
 
 ---
 
@@ -22,7 +22,7 @@
 
 **Night 4 (Chapter 10, O069):** goes with Kuangyun only as his one-handed attendant; in the Guest Hall boasts of the porridge and plans Che's road and Lingxi in a year; Che stabs him under the navel (nothing left to break), then, alone, cuts out his tongue and the tendons of his left hand and both legs. Mute, unable to write or walk; the Sect will not take him. WORKING (O069)
 
-## 3 · What they know
+## 3 · Their knowledge
 
 | | Knows | Does not know |
 |---|---|---|

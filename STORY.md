@@ -58,7 +58,7 @@ The current working checkpoint is **the end of Chapter 23** (canon Ch.63–64; C
 
 ---
 
-## 4 · Where the story stands
+## 4 · The story's present point
 
 **Working position:** Chapters 01–02 (canon Ch.1–3) accepted by the author (W-33; Chapter 01's W-86 fix re-accepted W-91); both revised under the W-99 to W-113 REVISION records and awaiting re-acceptance; Chapters 03–11 (canon Ch.4–38, the whole of arc 1) drafted; Chapter 12 (canon Ch.39–42, the first chapter of arc 2: the road and the Villa) drafted W-105; Chapter 13 (canon Ch.43–46) drafted W-109; Chapter 14 (canon Ch.47–48 to the shop) drafted W-111; Chapters 15 and 16 (canon Ch.48 end – Ch.52) drafted W-114. Chapter 03 (canon Ch.4–6, drafted W-36): Xiao Che has woken as Yun Che; only he knows it was poison, and Yuan, Xia Hongyi and Qingyue have each seen that he changed. Yuan has received his bride, made the three bows and held his anger at the Elders' barbs because her cold through the sash asked him to. In the bridal chamber she has read him and laid two fingers over his heart; the fourth level of True Profound, held shut since dawn, has begun to open. Yulong waits.
 

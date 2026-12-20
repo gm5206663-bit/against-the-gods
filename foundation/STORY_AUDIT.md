@@ -1,10 +1,10 @@
-# STORY_AUDIT: what is wrong, what is missing, and what is worth taking (Chapters 01–20)
+# STORY_AUDIT: faults, gaps and things worth taking (Chapters 01–20)
 
 **Owns: Sara's own audit of the whole story and its records after the author's W-137 ("understand more, find problems and mistakes, collect things good and others many things yourself"). It lists the problems found in the chapters, the mistakes found in the foundation records, the world that has not moved, the good material collected from canon and from the archive, and what this adds to `VILLA_THREAD_PLAN.md`. WORKING. No chapter is rewritten until the author says so.**
 
 ---
 
-## 0 · How this audit was done
+## 0 · Method
 
 The author would not list what was missing: "That' you need to find yourself." So I did not start from the W-136 list. I checked from four directions:
 
@@ -137,7 +137,7 @@ A realm below Qingyue's at the tournament is not a weakness, because "almost inv
 
 ---
 
-## 7 · What this adds to VILLA_THREAD_PLAN
+## 7 · Additions to VILLA_THREAD_PLAN
 
 The plan's §2–§5 stand. This audit adds:
 
@@ -166,7 +166,7 @@ The plan's §2–§5 stand. This audit adds:
 
 ---
 
-## 8 · What is fixed now, and what waits for the author
+## 8 · Fixed now, and waiting for the author
 
 - **Fixed now (records and rules only):**
   - F1–F9;

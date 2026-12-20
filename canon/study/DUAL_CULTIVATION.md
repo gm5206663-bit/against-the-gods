@@ -1,6 +1,6 @@
 # Study — yin, yang and dual cultivation in *Against the Gods*
 
-**Owns: what the novel says about dual cultivation, vital yin and primordial yang, cauldrons, and the Frozen Cloud rule; and how the Yuan–Qingyue design (MARRIAGE §2–§7, O017, O019, O022) stands against it.**
+**Owns: the novel's record of dual cultivation, vital yin and primordial yang, cauldrons and the Frozen Cloud rule; and the Yuan–Qingyue design (MARRIAGE §2–§7, O017, O019, O022) measured against it.**
 
 Read 2026-12-01 (W-34). Sources: novel Ch.7, 32, 193, 226, 382, 665, 852, 2061; Baidu Baike entries for Mu Xuanyin, Chu Yuechan, Feng Xue'er and Qianye Ying'er (W-03).
 

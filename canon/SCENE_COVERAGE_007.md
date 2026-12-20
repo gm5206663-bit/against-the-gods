@@ -52,7 +52,7 @@
 
 **Not canon (ours):** Xiao Che follows Yuan to the gate and is told the porridge is still his; Xiao Lie at the grave speaks of the wedding-morning collapse instead of canon's "Che'er is married" (W-78); Qingyue keeps the reach from Yuan (Chapter 06, O058); Lingxi saw it and tells; the cut at the gate and the burst meridians (O058, B-28); Xiao Lie's aura over the Clan Master; "let them judge", and at five Moshan's refusal to judge the Villa's disciple (W-84, O063, D14); "your father would have taken the head"; "tell me the same day"; fourteen entrances on night 3 (O019, O055); Moshan on the Clan Master's roof watching Yuan's window.
 
-## Where everyone is (day 3; from `tools/ensemble_brief.py`, L51)
+## The ensemble's places (day 3; from `tools/ensemble_brief.py`, L51)
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|

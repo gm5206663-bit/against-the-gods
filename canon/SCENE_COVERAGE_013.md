@@ -53,7 +53,7 @@
 | 365. He cannot go back to Cyan Forest Town (Kuangyun will link the two deaths to him) and walks the other way, into the range | retained | Ch.46 | read | S5 end, as an ongoing process |
 | 366. — | — | — | — | **Not canon (ours, O076, O077):** S1, Yuan on the morning of day 7: Gu Yunting and the Five Returning Forms on the practice ground below the Master's courtyard; the Master's correction of the turn from Backwash into Divided River; the Sheath Sword held behind his back where his eyes cannot reach it; Ling Jie's challenge answered at once (W-110: the deferral withdrawn); three exchanges judged by Gu Yunting with the Master watching (canon's three strikes, Ch.162–163, as the model; Elegant Upheaval, Ch.163); "Senior Brother"; Ling Yun's wound medicine (O077). S3, day 8: Ling Yun shows him the Sword Management Terrace (Ch.203, 230), the Sword Discourse Arena (Ch.203), the training and trial grounds, the herb gardens and beast areas (Ch.200), the Ancestral Hall (Ch.602), and gives him the jade tablet; night 8, True 5 settles in the cultivation room (O077). Day 9 evening: the Villa Mistress, Xuanyuan Yufeng, comes to his courtyard with Ling Jie and the Villa's gifts, asks about his family and his wife, and hears from Yuan himself that his wife is Chu Yueli's disciple at Frozen Cloud; her coldness; Yuan's answer; Gu Yunting's warning about the name Chu (B-40) |
 
-## Where everyone is (days 7, 9 and 10; L51, L54)
+## The ensemble's places (days 7, 9 and 10; L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

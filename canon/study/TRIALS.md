@@ -1,6 +1,6 @@
 # Study — the Phoenix and Dragon God trials, and Yuan's Dragon-Phoenix God bloodline
 
-**Owns: what the novel says about the Phoenix trial and the Dragon God's Trial, and the design for the author's fixed future: Yuan takes part in both and makes a Dragon-Phoenix God bloodline (O041, O042, OPEN-19).**
+**Owns: the novel's record of the Phoenix trial and the Dragon God's Trial, and the design for the author's fixed future: Yuan takes part in both and makes a Dragon-Phoenix God bloodline (O041, O042, OPEN-19).**
 
 **Sources.** W-48 (2026-12-01) read Ch.106–110, 180, 181, 191, 192, 450 and 457 in the inkeast translation. **W-108 (2026-12-03) read the whole arcs on disk** (wuxiaworld.eu text, private `Sara/study/novel/en/`): Ch.101–125 (the Phoenix arc and its aftermath), Ch.165–199 (the road to the Wasteland, the whole Dragon God's Trial, the return), Ch.286, 315–317, 382, 450–451, 457–458, 557, 852, 1192, 1223, 1256. Every anchor below was re-checked on the page in W-108. The fan wiki is not used here.
 
@@ -49,7 +49,7 @@
 | 2 · Arrows of the Phoenix | a rain of fire arrows to survive | Ch.109, Ch.110 |
 | 3 · Corruption of the Heart's Flame | a trial of the heart, unrelated to flame. The spirit's hint ("If you are firm enough towards the pursuit for power") is **a deliberate false hint**. The illusion is built from the challenger's own happiest memories. Whoever hurts the person they love most to gain strength fails, because they lack affection; whoever refuses passes. Yun Che refused to strike Su Ling'er and passed perfectly | Ch.110, Ch.111, Ch.112 |
 
-### 2.4 · What a pass gives
+### 2.4 · The gifts of a pass
 
 | Fact | Anchor |
 |---|---|
@@ -92,7 +92,7 @@
 | 2 · The endless plain | kill 99,999 profound beasts within one year. Any cause counts; Yun Che used poison and fire and finished in under five months | Ch.187, Ch.191 |
 | 3 · Character | "We would never let our bloodline be passed onto a human of inferior morals"; Yun Che passed by never once thinking of abandoning the woman with him | Ch.191 |
 
-### 3.4 · What a pass gives
+### 3.4 · The gifts of a pass
 
 | Fact | Anchor |
 |---|---|
@@ -102,7 +102,7 @@
 | Only the Evil God's Water Seed lets ice and fire coexist perfectly in one body | Ch.193 |
 | The Azure Dragon's request: find a sword, in a lifetime if need be | Ch.193 |
 
-## 4 · Why the fusion is possible, and what it costs (CANON basis)
+## 4 · The fusion: its grounds and its cost (CANON basis)
 
 - **No canon rule says dragon and phoenix bloodlines reject each other.** The rejection rule is for the three supreme divine flames: the Vermillion Bird, the Phoenix and the Golden Crow reject one another unless one erases the other's divine blood (Ch.1223). Similar flames "either repel each other or mix" (Ch.1223).
 - **Dragon and phoenix are paired in canon.** The Golden Crow Spirit names a "Dragon Phoenix Dual Cultivation": Yun Che's Dragon God blood greatly aids the awakening of Feng Xue'er's phoenix bloodline (Ch.852).
@@ -113,7 +113,7 @@
 - **In Yuan the Adaptation Talent makes them mix and then join** into one new line (TALENT "Fuses", O032). By WRITING §9 it is never free: the two fires repel before they mix, the Dragon God blood fights his veins while it fuses, and he pays for it on the page.
 - Yuan has no fire immunity and no Evil God Fire Seed, so every fusion is harder for him than it was for Yun Che.
 
-## 5 · What this leaves open in canon for Yuan (CANON constraints, W-108)
+## 5 · Canon's openings for Yuan (CANON constraints, W-108)
 
 | Constraint | Consequence for Yuan | Anchor |
 |---|---|---|

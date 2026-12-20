@@ -31,7 +31,7 @@ Arc 2 opens on the afternoon of day 5, when the two brothers are on different ro
 
 **Count:** open. Ch.51 onward is now on disk from a second source (wuxiaworld.eu, W-111 onward; `Sara/study/novel/en/`), so each later span is read in full before its row is planned (P-006, closed W-153: no canon row is provisional now).
 
-## 3 · What the arc must pay
+## 3 · The arc's debts
 
 | Debt | Where it's paid | Label |
 |---|---|---|

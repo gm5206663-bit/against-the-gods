@@ -1,6 +1,6 @@
 # OC: Jiang Yuan (江远), the author's original character
 
-**Owns: who the author's original character is: identity, foundations, voice law, never-list and current checkpoint state. Techniques live in `TECHNIQUES.md`, secrets in `KNOWLEDGE.md`, rows in `canon/facts.json`.**
+**Owns: the author's original character: identity, foundations, voice law, never-list and current checkpoint state. Techniques live in `TECHNIQUES.md`, secrets in `KNOWLEDGE.md`, rows in `canon/facts.json`.**
 
 > **STATUS: PLACED (OPEN-01 resolved 2026-12-01)** from the author's own Yuan ATG archive v1.7 and its 38–40 update (map: `canon/SOURCE_ARCHIVE.md`). Nothing here is copied from it. This is Sara's synthesis, and the archive keeps the detail. Where the two disagree, the archive's newest controlling file wins, unless Sara has text-checked canon against it (see `PROBLEMS.md` P-004).
 
@@ -39,7 +39,7 @@ PLACED: Jiang Yuan
 | Sect | Heavenly Sword Villa, joined after the marriage; she stays Frozen Cloud | USER | O012 |
 | Appearance | Exceptionally handsome; the designed specifics are in the Appearance section below | USER | O008, O026 |
 
-### Appearance — designed from what made him (Sara, delegated 2026-12-01)
+### Appearance — designed from his origins (Sara, delegated 2026-12-01)
 
 Each feature comes from his parents, his foundations or his life. The probes in `tools/config.json` check that it appears on the page (E11), and it changes as he grows (E12).
 
@@ -118,7 +118,7 @@ He can be kind, cruel, selfish, compassionate, jealous, proud, resentful, tender
 - Never an inborn Dragon God bloodline (his inborn line is the Scarlet Flame True Dragon, O005); never Sky Poison Pearl methods or the Villa's three famous swords. Dragon God and phoenix power gained through the trials are the author's future (W-47, O041), on the trials' own rules (O042).
 - Never narrated in modern, technical, game or corporate words (lint locks, archive file 12 §10).
 
-## Checkpoint state — day 5, when Qingyue leaves (both sixteen; O055)
+## Checkpoint state — day 5, Qingyue's departure (both sixteen; O055)
 
 | Line | Value | Label | Row |
 |---|---|---|---|

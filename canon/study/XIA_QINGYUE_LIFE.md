@@ -1,6 +1,6 @@
 # Study — Xia Qingyue's whole life in the novel
 
-**Owns: Qingyue's canon life from birth to the newest chapters, what kind of person each stage shows, and what that asks of her in this AU.**
+**Owns: Qingyue's canon life from birth to the newest chapters, the person each stage shows, and its demands on her in this AU.**
 
 Read 2026-12-01 (W-34). Sources: novel Ch.1–9, 37–38, 214, 225–226, 256, 275, 665, 1275, 1288, 1307, 1481, 1525–1528, 1738, 1924, 1926, 1929–1931, 2061, 2165; Baidu Baike *Xia Qingyue* (updated 2026-11-14) and *Against the Gods* (latest chapter listed: 2203). Chapters cited only through Baike or the wiki are re-read before a chapter of ours spends them.
 
@@ -25,7 +25,7 @@ Read 2026-12-01 (W-34). Sources: novel Ch.1–9, 37–38, 214, 225–226, 256, 2
 | The truth | Yun Che learns she was the Artifact; her fate "the most sorrowful". "I'm just… a tool… a wish… a medium…" He names her Empress posthumously; the God Realm becomes Yun-Yue | | Ch.1924, 1929–1931 |
 | The Abyss | Saved without memory by Shenwu Youluan; made the Eternal Night Divine Daughter, Shen Wuyi, because of her Exquisite Body; Divine Extinction 6 within twenty years; beats Dian Jiuzhi at the Pure Land Convention, draws with Hua Caili. Keeps the half-burned marriage contract all along. Learns her name from it and from Yun Che (the line she says then was read only in a secondary source and is not quoted here; W-156) | the one thing she never let go of was the marriage | Baike; Ch.2165 |
 
-## 2 · Who she is, across all of it
+## 2 · Her character, across all of it
 
 1. **She acts instead of saying.** Every great act of love in her life is a deed done in silence: the month's delay, the lotus credit, the cut hair, the divorce, the swapped planet, the fall.
 2. **She takes the cost onto herself** and lets others hate her for it.
@@ -34,7 +34,7 @@ Read 2026-12-01 (W-34). Sources: novel Ch.1–9, 37–38, 214, 225–226, 256, 2
 5. **Her talent breaks rules**: arts above her realm, domains early, an art finished without its bloodline.
 6. **Her fate is misfortune**, and the novel's last word on her so far is that she is still alive and still holding the contract.
 
-## 3 · What this asks of her in this AU
+## 3 · Its demands on her in this AU
 
 The author (W-34): *Qingyue is an important character in this fan fiction and in Yuan's life* (O037).
 

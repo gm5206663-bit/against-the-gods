@@ -1,6 +1,6 @@
 # TALENT — Jiang Yuan's Adaptation Talent
 
-**Owns: what Yuan's Adaptation Talent is, how it acts on his natural talents, how it grows with him, where it stands now, and how it is written.** His natural talents themselves are in `NATURAL_TALENTS.md`.
+**Owns: Yuan's Adaptation Talent: its nature, its action on his natural talents, its growth with him, its present stage, and its writing.** His natural talents themselves are in `NATURAL_TALENTS.md`.
 
 Holder: Jiang Yuan · Checkpoint: day 235, age sixteen (end of Chapter 23; the ledger is §9.1)
 
@@ -10,7 +10,7 @@ Basis: the author's rulings (facts.json O003–O005, O009, O013, O017, O019, O02
 
 ---
 
-## 1 · What it is
+## 1 · The Talent
 
 Adaptation Talent is Yuan's innate talent. He was born with it, it is permanent, and it is part of his whole existence.
 
@@ -39,7 +39,7 @@ The Adaptation Talent acts on them in four ways:
 
 The Adaptation Talent grows stronger as Yuan grows. When his realm rises, when he passes a Sword Tribulation, when his bloodline advances, when his comprehension deepens or his soul strengthens, the Talent becomes stronger too. A stronger Talent then makes his next growth faster and deeper. This cycle continues without end.
 
-### 3.1 What grows
+### 3.1 Growth
 
 | | Meaning |
 |---|---|
@@ -49,7 +49,7 @@ The Adaptation Talent grows stronger as Yuan grows. When his realm rises, when h
 | **Precision** | How exactly it improves what he needs |
 | **Firmness** | How strongly his improvements hold against outside force: seals, pressure, soul attacks |
 
-### 3.2 What makes it grow
+### 3.2 Causes of growth
 
 | Yuan's growth | What becomes stronger |
 |---|---|
@@ -61,7 +61,7 @@ The Adaptation Talent grows stronger as Yuan grows. When his realm rises, when h
 | A stronger soul | Firmness, and how much it can handle at once |
 | Experience: battles, defeats, journeys, new worlds | Speed, and how well one lesson carries over to others |
 
-### 3.3 What the story shows because of it
+### 3.3 Its marks on the story
 
 - **Breakthroughs settle fast.** After a breakthrough he adjusts to the new realm faster than others.
 - **Walls break wide.** At a bottleneck nothing is wasted, so when he breaks through, the step can be larger than normal.
@@ -146,7 +146,7 @@ The first three tiers each hold three of the nine Sword Tribulations, so the Tal
 
 ---
 
-## 5 · How it works
+## 5 · Workings
 
 ### 5.1 In a scene
 

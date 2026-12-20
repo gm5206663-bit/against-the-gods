@@ -80,7 +80,7 @@
 | 608. Che ignores it: "my wife had guaranteed this to me before; she definitely wouldn't object to me getting another wife." | altered | Ch.62 | read | S7 end. O088: "There is one at home," … "And she promised me herself that she wouldn't mind at all if I found a few more."; Lingxi promised no such thing (USER W-29); manhua ch.53 "won't mind if I find a few more" agrees with the shape |
 | 609. — | — | — | — | **Not canon (ours, O088; W-44, W-45, W-110, W-115/116, W-122, W-136):** S2, Yuan's reply to Qingyue; Ling Jie at dawn with his sword; the two men the elders sent and the two burned wolves killed; the third lost in the outer valleys and an outer disciple of Zhuang Kui's line torn; Zhuang Kui's demand in Gu Yunting's hall; Gu Yunting takes the fault; the core before dark; the Master's word; S4, the hunt with Ling Jie (Space narrowed under concentration; the first stage and a Sheath Sword; the dragon held back; Ling Jie's moved crossing, the flat of his blade and the kill); "keeps his word"; the five pellets; S6, the mornings, Elegant Upheaval to a hundred and some, a hundred on open ground, Spirit 4 on day 219, the Master's correction (STORY_AUDIT M7) |
 
-## Where everyone is (L51, L54)
+## The ensemble's places (L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

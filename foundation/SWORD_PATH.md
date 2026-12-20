@@ -1,279 +1,186 @@
-# SWORD_PATH: what Yuan's Sword Intent is, and every sword art he holds
+# SWORD_PATH: Yuan's Sword Intent and his sword arts
 
-**Owns: what Sword Intent, sword aura, sword force, Sword Mind and the Innate Sword Heart are; the stages of Sword Intent and where every swordsman in the story stands; exactly what Yuan's Sword Intent is, what it does, how it looks and feels, and where it stops; his father's Returning Current Profound Art and Five Returning Forms; the Heaven's Might Sword Art and its formations as he holds them; the Sheath Swords; Hengliu; his milestones; and what is his father's and what is his own.**
+**Owns: Sword Intent, sword aura, sword force, the Sword Mind and the Innate Sword Heart; the growth of Sword Intent and the place of every swordsman in the story on that road; Yuan's Sword Intent, with its look and feel, its workings and its limits; his father's Returning Current Profound Art and Five Returning Forms; the Heaven's Might Sword Art and its formations in his hands; the Sheath Swords; Hengliu; the road of his sword from his first practice sword; and the line between his father's legacy and his own.**
 
-**Rewritten W-164.** The author called the file as it stood before W-163 *complete trash*. The W-163 rebuild answered with invented numbers (*edge 2.99*, *×1.60 through Hengliu*, *numb at 0.3 % of the reserve*), and the author rejected that as well: *it's not how things do*. Canon never measures Sword Intent with a number. It says what the Intent is, how it looks, what it does to the enemy and how a man who knows judges its stage (Ch.163, 230, 234, 236, 237, 238; `Sara/study/HOW_POWER_IS_TOLD.md` §3). This file does the same.
 
-**Labels.** CANON = the novel (chapter checked in `Sara/study/novel/en/`). PAGE = our chapters. USER = the author's ruling. WORKING = an approved design not yet fully on the page. SARA = my design where nothing shows it yet.
+**Sources** follow the sentence they support: our chapters (Chapter 19), the novel (Ch.236), the author's ruling (USER, O052), an approved design not yet fully on the page (WORKING), or my own design (SARA).
 
 Other owners: the canon Villa in `canon/study/HEAVENLY_SWORD_VILLA.md`; Yancheng in `characters/JIANG_YANCHENG.md`; the techniques' rows in `TECHNIQUES.md`; the inborn sword talent in `NATURAL_TALENTS.md` §2.2; the Sword Tribulations in `TRIBULATIONS.md`; each breakthrough in `BREAKTHROUGHS.md`; Profound Energy in `PROFOUND_ENERGY.md`.
 
 ---
 
-## 1 · The words
+## 1 · Intent, aura, force and Mind
 
-Canon uses three words for three things, often in one sentence: "This sword force and sword intent shocked Yun Che's heart" (Ch.162); a sword "entirely coated with an intense sword aura" (Ch.163); Ling Yun's "sword beams that was transformed from his profound strength and sword intent" (Ch.235).
+The novel uses three words for three different things, often in one breath: "This sword force and sword intent shocked Yun Che's heart" (Ch.162); a sword "entirely coated with an intense sword aura" (Ch.163); Ling Yun's "sword beams that was transformed from his profound strength and sword intent" (Ch.235).
 
-**Sword Intent (剑意)** is a swordsman's understanding of the sword, held as will. It is not energy. It decides what the energy does when it leaves through a sword: how it cuts, which line it takes, how long it keeps that line, and whether the sword moves as part of the man.
-- It **surrounds** a swordsman who releases it: "The sword intent that surrounded his body and his sword, also exploded as if a flood that broke through a dam" (Ch.234). At its strongest it is "intense enough that it almost turned solid" (Ch.237).
-- It **guards the mind**: Ling Yun "had always guarded his mind with sword intent" (Ch.236).
-- It can be **gathered into one blow**: "a single sword! It was a definite killing blow which gathered all of Ling Jie's sword intent" (Ch.163).
-- It can **move a sword without a hand**: one of Ling Jie's two swords is "wielded by spiritual sword intent" (Ch.230).
-- It has **stages, and the stages are not the realm**: "The sword intent in his hands is already at such a fearsome level at only the sixth level of the Spirit Profound Realm" (Ch.230). It has a top: "perfect comprehension of sword intent" (Ch.238).
-- **A named Sword Intent** is defined by what it understands and by what it does that no other does. Far ahead in canon, the Heaven Breaker Sword Intent is known for one thing above all: it makes an opponent's Profound Energy as brittle as paper (Ch.2144, from a web search W-164, paraphrased; not on disk, to be checked).
+**Sword Intent** is a swordsman's understanding of the sword, held as will. It is not energy. It decides what his energy does once it leaves through a sword: how it cuts, which line it takes, how long it keeps that line, and whether the sword moves as a part of him or as a thing in his hand. A man who releases it is surrounded by it, and the people near him feel it. "The sword intent that surrounded his body and his sword, also exploded as if a flood that broke through a dam" (Ch.234). At its strongest it is "intense enough that it almost turned solid" (Ch.237). Ling Yun "had always guarded his mind with sword intent" (Ch.236). Ling Jie gathers all of it into one blow, "a definite killing blow which gathered all of Ling Jie's sword intent" (Ch.163), and moves his second sword with no hand on it at all, one "wielded by spiritual sword intent" (Ch.230). Its depth is not the realm. The Villa's elders were shaken that "The sword intent in his hands is already at such a fearsome level at only the sixth level of the Spirit Profound Realm" (Ch.230). It has a summit, "perfect comprehension of sword intent" (Ch.238). A Sword Intent that has a name is known by the one thing it does that no other does. Far ahead in the novel, the Heaven Breaker Sword Intent is known above all for making an opponent's Profound Energy as brittle as paper (Ch.2144, from a web search W-164, paraphrased; not on disk, to be checked).
 
-**Sword aura (剑气)** is Profound Energy given an edge by the Intent. It is the part that cuts, and it costs energy. It is felt on the skin before it touches: "the faint pain of the sharp sword aura scrape his face and arms" (Ch.74). It coats a blade (Ch.163). It can leave the blade as a sword light or a sword beam (Ch.229, 235).
+**Sword aura** is Profound Energy given an edge by the Intent. It is the part that cuts, and it costs energy. A man feels it on his skin before it touches him, "the faint pain of the sharp sword aura scrape his face and arms" (Ch.74). It coats a blade (Ch.163), and it can leave the blade as a sword light or a sword beam (Ch.229, 235).
 
-**Sword force (剑势)** is the gathered momentum and pressure of a stroke. It is what the air, the ground and the watchers show: "a large distortion appeared in the air as an incomparable sword force was released" (Ch.236). It pushes; it does not cut.
+**Sword force** is the gathered weight and pressure of a stroke, and it is what the air, the ground and the watchers show: "a large distortion appeared in the air as an incomparable sword force was released" (Ch.236). It pushes. It does not cut.
 
-**Sword Mind (剑心)** is the steadiness with which the mind holds the Intent (USER, O024: "Mind stable, developing"). A developing Mind holds its lines for a while and then frays. A complete one holds them as long as the energy lasts.
+**The Sword Mind** is how steadily the mind holds the Intent. Yuan's is "Mind stable, developing" (USER, O024). A developing Mind holds its lines for an exchange and then begins to fray. A complete one holds them as long as the energy lasts.
 
-**Innate Sword Heart.** This is inborn, part of the Nine-Tribulation Sword Heart Body (USER, O039), not a stage. Another man's Sword Intent finds nothing in him to press on, fear auras do not take hold, and heart demons do not form (`NATURAL_TALENTS.md` §2.2).
+**The Innate Sword Heart** is not a stage of anything. It is inborn, a part of the Nine-Tribulation Sword Heart Body (USER, O039). Another man's Sword Intent finds nothing in Yuan to press on, auras of fear do not take hold of him, and heart demons do not form in him (`NATURAL_TALENTS.md` §2.2).
 
-**Sword spirit and Domain**, to keep them apart: a sword spirit is a soul in a weapon (Dragon Fault, Ch.317), and Hengliu has none (USER, O014). A Domain is a power for the Emperor Profound Realm and above (Ch.316). Qingyue breaks that law (Ch.238–239).
+Two more things must be kept apart from all of this. A sword spirit is a soul living in a weapon, like the Dragon Fault's (Ch.317), and Hengliu has none (USER, O014). A Domain is a power of the Emperor Profound Realm and above (Ch.316). Qingyue breaks that law with her Nine Profound Exquisite Body (Ch.316, 238–239).
 
 ---
 
-## 2 · The stages of Sword Intent
+## 2 · The growth of Sword Intent, and the swordsmen of the story
 
-Each stage is defined by what changes between the man and the sword, and by what a watcher who knows can see. (SARA ladder; the canon marks are named.)
+Sword Intent grows by understanding, and each step is known by what changes between the man and his sword and by what a watcher who knows can see (SARA, on the novel's marks).
 
-| Stage | What the swordsman understands | What a watcher sees | What it lets him do |
-|---|---|---|---|
-| **Sword skill only** | the forms | correct strokes | cut as hard as his energy and steel allow |
-| **Entry** (入门) | that a stroke has a will in it | the sword follows simple lines without hesitation | strike a little harder than his realm, and miss less |
-| **Minor Accomplishment** (小成) | the forms as one exchange, not separate moves | sword aura seen on the blade; the skin of a man near the stroke stings | cut a man's protective energy that his plain strength would not |
-| **Great Accomplishment** (大成), early | the sword as part of him | man and sword move "as if it and him were a single entity" (Ch.162, Ling Jie at fifteen); the aura stands off the steel | fight a cultivator some levels above him and win, if the gap is not a realm; his Intent guards his mind (Ch.236) |
-| **Great Accomplishment**, middle | the sword as part of him, and his Intent carries a second nature of its own | that nature shows in what the aura does: fire burns, cold seals, Yuan's thunder numbs | the second nature works on whatever the aura enters, even through a blocking blade |
-| **Great Accomplishment**, late | the Mind complete: every line held as long as the energy lasts | the Intent almost solid round him when released (Ch.237) | many sword lights at once at full strength (Ling Yun's Heavenly Star Frenzy "more than ten times" Ling Jie's, Ch.234) |
-| **Perfect** (圆满) | the whole sword path he walks | the swordsman's own aura no longer wavers at all | with the pinnacle of a realm, the **Sword Spirit Doppelganger**, a second self with "the same profound energy and skills" (Ch.238). Destroyed, it leaves him unconscious more than six hours (Ch.239) |
-| **Domain** | — | the field itself is the sword | Emperor Profound Realm and above (Ch.316) |
+A man who has **only sword skill** has learned the forms and cuts as hard as his energy and steel allow. Nothing more goes into the stroke than his arm puts there.
 
-**Separate lines.** Every swordsman holds **one** line that decides for itself: the sword in his hand. Formations make many swords from one decision: Elegant Upheaval's silhouettes and Heavenly Star Frenzy's copies move by the art's pattern. A sword moved by Intent, as Ling Jie moves his second sword (Ch.230), is a second line, and it costs the whole of a genius's attention. Only the Nine-Tribulation Sword Heart Body holds many lines at once, each with its own target and its own decision: Hengliu and the Sheath Swords (§6).
+At **Entry** he has understood that a stroke has a will in it. His sword follows its line without hesitation, and he strikes a little harder than his realm and misses less.
 
-**Where each swordsman stands (end of Chapter 23):**
+At **Minor Accomplishment** the forms have become one exchange to him instead of separate moves. Sword aura can be seen on his blade, and the skin of a man near the stroke stings. He can cut through protective energy that his plain strength would not break.
 
-| Swordsman | Stage | Why | Label |
-|---|---|---|---|
-| Ling Yuefeng | beyond Perfect; a sword Domain within his realm's law | Villa Master, Emperor Profound (`POWER_MAP.md`); never shown until the story needs it | SARA on CANON |
-| Gu Yunting | Perfect | a Sky Profound elder of a sword sect | SARA |
-| Jiang Yancheng (at the ravine) | Great, late | Earth 4 at about thirty-five; the Returning Current's maker | SARA |
-| Ling Yun | Great, late; Perfect by the tournament | canon shows his perfect comprehension and the Doppelganger at twenty (Ch.238) | CANON + SARA |
-| Ling Jie | Great, early | "as if it and him were a single entity… He was only fifteen" (Ch.162) | CANON |
-| **Jiang Yuan** | **Great, middle** since the fourth Sword Tribulation | §3 | SARA on USER (O024) |
-| Zhuang Yifan | Minor | an inner disciple of good talent at twenty-two; his Intent pressed on nothing in Yuan (PAGE, Chapter 19) | SARA |
-| an ordinary inner disciple | Entry or Minor | | SARA |
+At **Great Accomplishment** the sword has become part of him. Man and sword move "as if it and him were a single entity" (Ch.162, of Ling Jie at fifteen). The aura stands off the steel, and his Intent guards his mind (Ch.236). A swordsman here can fight a cultivator some levels above him if the gap is not a whole realm. Further into Great Accomplishment, his Intent takes on a second nature of its own, and that nature shows in what the aura does: fire burns, cold seals, and Yuan's thunder numbs, even through a blocking blade. At the end of Great Accomplishment the Mind is complete. Every line holds as long as the energy lasts, the Intent is almost solid round him when he releases it (Ch.237), and he can throw many sword lights at once at full strength. Ling Yun's Heavenly Star Frenzy is "more than ten times" Ling Jie's (Ch.234).
+
+At **Perfect** he understands the whole sword path he walks, and his aura no longer wavers at all. With the pinnacle of a realm under him he can make the **Sword Spirit Doppelganger**, a second self with "the same profound energy and skills" (Ch.238). If it is destroyed, he lies unconscious more than six hours (Ch.239). Beyond Perfect lies the Domain of the Emperor Profound Realm, where the field itself becomes the sword (Ch.316).
+
+There is a thing that holds at every stage. Every swordsman holds **one** line that decides for itself, the sword in his hand. Formations make many swords from a single decision: Elegant Upheaval's silhouettes and Heavenly Star Frenzy's copies move by the art's pattern, not each by its own choice. A sword moved by Intent, as Ling Jie moves his second (Ch.230), is a second line, and it takes the whole attention of a genius. Only the Nine-Tribulation Sword Heart Body holds many lines at once, each with its own target and its own decision. In Yuan those lines are Hengliu and the Sheath Swords (§6).
+
+**The swordsmen of the story, at the end of Chapter 23.** The Villa Master, Ling Yuefeng, an Emperor Profound cultivator (`POWER_MAP.md`), stands beyond Perfect with a sword Domain within his realm's law, and is never shown at full until the story needs him (SARA on the novel). Gu Yunting, a Sky Profound elder of a sword sect, is Perfect (SARA). Yuan's father, Jiang Yancheng, was late in Great Accomplishment at the ravine, at the fourth level of the Earth Profound Realm at about thirty-five, and he made the Returning Current (SARA). Ling Yun is late in Great Accomplishment now and will be Perfect by the tournament, where the novel shows his perfect comprehension and his Doppelganger at twenty (Ch.238). Ling Jie is early in Great Accomplishment: "as if it and him were a single entity… He was only fifteen" (Ch.162). Zhuang Yifan, a good talent at twenty-two, is at Minor Accomplishment, and his Intent found nothing to press on in Yuan (Chapter 19). An ordinary inner disciple is at Entry or Minor (SARA). Yuan himself stands in the middle of Great Accomplishment, and has since the fourth Sword Tribulation (SARA, on USER O024). §3 gives the grounds.
 
 ---
 
-## 3 · What Yuan's Sword Intent is
+## 3 · Yuan's Sword Intent
 
-### 3.1 Its name and its understanding
-
-**The Returning Current Sword Intent (回川剑意).**
+### The Returning Current Sword Intent (回川剑意)
 
 > **A line that leaves him is still his, and it comes home.**
 
-His father gave it its road: the Returning Current, where everything a stroke does not spend goes back along the arm (WORKING, archive 28). His body gave it its owner: fifty-four sheaths of sword aura inside him, and a sword that is part of him (USER, O004, O052). The fourth Sword Tribulation gave it a second nature, its thunder (O083).
+Three things made it. His father gave it its road: the Returning Current, along which everything a stroke does not spend goes back up the arm (WORKING, archive 28). His body gave it its owner: fifty-four sheaths of sword aura inside him, and a sword that is part of him (USER, O004, O052). The fourth Sword Tribulation gave it a second nature, its thunder (USER, O083). Out of those three his Intent understands three things, and each one can be seen in a fight.
 
-So his Intent understands three things, and each one shows in a fight:
+**A line that leaves him is still his.** When another swordsman's aura leaves his blade, it is gone from him. It flies on its line until it lands or fades. When Yuan's leaves him, he still holds it, and so a Sheath Sword can change its line halfway. Against Ling Yun at full strength, Ling Yun's energy broke five of six in the air, and "The sixth had changed its line halfway, and it went past his guard and touched the cloth over his heart and vanished" (Chapter 20). Because each line is his own decision, six Sheath Swords take six targets at once. Zhuang Yifan had six swords at his body and Hengliu at his throat in the same breath (Chapter 19). Because the aura is his, it no longer cuts him. As a child it cut his meridians from inside, and since the fourth tribulation the scars are gone (Chapter 17). And Hengliu, which is part of him, answers before he has finished meaning it (USER, O052).
 
-**1. A line that leaves him is still his.** When another swordsman's sword aura leaves the blade, it is gone. It flies on its line until it lands or fades. When Yuan's leaves him, he still holds it.
-- A Sheath Sword can **change its line halfway**. Against Ling Yun at full strength, Ling Yun's energy broke five of six in the air; "The sixth had changed its line halfway, and it went past his guard and touched the cloth over his heart and vanished" (PAGE, Chapter 20).
-- Six Sheath Swords take **six targets at once**, each its own decision. Zhuang Yifan had six swords at his body and Hengliu at his throat in the same breath (PAGE, Chapter 19).
-- **His own sword aura does not cut him any more.** As a child it cut his meridians from inside; the scars are gone since the fourth tribulation (PAGE, Chapter 17).
-- **Hengliu answers before he has finished meaning it.** It is part of him (USER, O052).
+**It comes home.** What a stroke does not spend goes back to him. His father's art brings the energy of each stroke home along the arm, which is how he struck more than six hundred second-stage strokes in a night, each one home before the next went out (Chapter 23). An unspent Sheath Sword goes back into its sheath, as the three at Xiao Bo's throat "dimmed and vanished" (Chapter 06). The same understanding turned outward is Backwash: it sends an enemy's committed force on along its own line, away from him (§4).
 
-**2. It comes home.** What a stroke does not spend goes back to him.
-- His father's art brings the energy of a stroke home along the arm. More than six hundred second-stage strokes in a night, each one home before the next went out (PAGE, Chapter 23).
-- An unspent Sheath Sword goes back into its sheath; the three at Xiao Bo's throat "dimmed and vanished" (PAGE, Chapter 06).
-- **Backwash** sends an enemy's committed force on along its own line, away from him (§4.2).
+**What it touches is stilled.** Since the fourth tribulation the refined thunder runs through his sword aura, and whatever the aura enters goes numb. It goes through a blocking blade into the hand behind it. "Zhuang Yifan's right arm went numb from the fingers to the shoulder in an instant", and his sword fell and slid across the square to Yuan's feet (Chapter 19). Ling Jie, at the same level, met him blade to blade, and his "arm went numb to the shoulder at once, and for an instant his fingers would not close" (Chapter 20). It is in Hengliu's steel even at rest: Qiu Shouyi only read the pattern, and "my arm went numb up to the elbow" (Chapter 18). A strong man shakes it off in a breath or two, a weak one more slowly. It numbs a limb, never the whole body, and it is never control of a mind.
 
-**3. What it touches is stilled.** Since the fourth tribulation, the refined thunder runs through his sword aura, and **whatever the aura enters goes numb.**
-- It goes through a blocking blade into the hand behind it: "Zhuang Yifan's right arm went numb from the fingers to the shoulder in an instant", and his sword fell and slid across the square to Yuan's feet (PAGE, Chapter 19).
-- Ling Jie, same level, blade to blade: his "arm went numb to the shoulder at once, and for an instant his fingers would not close" (PAGE, Chapter 20).
-- It is in Hengliu's steel even at rest: Qiu Shouyi, reading the pattern, "my arm went numb up to the elbow" (PAGE, Chapter 18).
-- The numbness lasts a breath or two in a strong man, longer in a weak one. It is not paralysis of the whole body and never mind control.
+It is not a water power, nor a law that turns any attack, nor a Domain, nor a technique learned from a manual. It is his understanding, and his arts are the ways it shows.
 
-**What it is not:** water power, a law that turns any attack, a Domain, or a technique learned from a manual. It is his understanding, and the arts express it.
+### Its look and feel
 
-### 3.2 How it looks and feels
+At rest he looks lazy, and nothing about him says sword (USER, `OC.md`). When he releases the Intent, the people round him feel it on their skin (USER, `OC.md`). It never shows as light round him; the page does not give his Intent a glow (W-121). The man he fights feels it differently. A stroke that looked turned comes back. The sword he broke was not the one that reached him. His arm stops answering the moment their blades meet, and he stands as Zhuang Yifan stood, with his arm hanging, "and could not even bend down to pick it up" (Chapter 19). Another swordsman's Intent feels nothing at all. Ling Jie's formation Intent found nothing in him to press on (Chapter 13; the Innate Sword Heart). A master judges it by what it did to him. Ling Yun, after three exchanges at the first level of the Earth Profound Realm: "at the first level of the Spirit Profound Realm you reached my heart once against the Earth Profound Realm. I won the tournament at seventeen at the ninth level of the Spirit Profound Realm, and I could not have done that" (Chapter 20).
 
-- **To a watcher:** at rest he looks lazy, and nothing about him says sword (USER, `OC.md`). When he releases the Intent, the people round him feel it on their skin (USER, `OC.md`). It does not show as light round him; the page never gives his Intent a glow (W-121).
-- **To the man he fights:** a stroke that looked turned comes back; a sword he broke was not the one that reached him; his arm stops answering the moment their blades meet. Zhuang Yifan stood with his arm hanging numb, "and could not even bend down to pick it up" (PAGE, Chapter 19).
-- **To another swordsman's Intent:** nothing to press on. Ling Jie's formation Intent at Chapter 13 found nothing in him (the Innate Sword Heart, §1).
-- **To a master:** Ling Yun, after three exchanges at Earth 1: "at the first level of the Spirit Profound Realm you reached my heart once against the Earth Profound Realm. I won the tournament at seventeen at the ninth level of the Spirit Profound Realm, and I could not have done that" (PAGE, Chapter 20).
+### Before and after the fourth Sword Tribulation
 
-### 3.3 Its stage, before and after the fourth Sword Tribulation
+Before the tribulation his Intent stood early in Great Accomplishment. He had reached that when the Severing first carried real Intent against an opponent who committed (§8). It understood two things then, that his lines are his and that they come home. He held Hengliu and three Sheath Swords on simple assigned lines, his aura lay close on the steel, and his Mind held its lines for a short exchange. What the page showed of it then was two exchanges taken from the Villa Master's son, five levels above him, at the fifth level of the True Profound Realm (Chapters 13, 15). At the tenth, it showed his first Spirit Profound beast killed, after it had driven him back across the valley floor twice and thrown him down (Chapter 16).
 
-| | Before (True 10) | After (Spirit 1, and now at Spirit 4) |
-|---|---|---|
-| **Stage** | Great Accomplishment, early. Reached when the Severing first carried real Intent against a foe who commits (§8) | **Great Accomplishment, middle.** His Intent now carries its own second nature, the thunder |
-| **Its three parts** | his, and comes home | his, comes home, **and stills** |
-| **Lines held at once** | Hengliu and three Sheath Swords, on simple assigned lines | Hengliu and **six**, each with its own target; a Sheath Sword can change its line once in flight |
-| **The Mind** | stable, developing: the lines hold for a short exchange | steadier: all seven lines held at once in one exchange (PAGE, Chapter 19); still developing |
-| **Sword aura on Hengliu** | close on the steel | standing off the edge; the wind of one second-stage stroke at the empty air "reached the far wall of the courtyard, ten metres away" (PAGE, Chapter 20) |
-| **What the page showed** | at True 5, two exchanges to one against the Villa Master's son, five levels up (PAGE, Chapters 13, 15); at True 10, his first Spirit Profound beast killed after it had thrown him across the valley twice (PAGE, Chapter 16) | six levels up, Zhuang Yifan's sword on the stone at his feet; the same level, Ling Jie thrown back seven steps; a realm up, one touch on Ling Yun's robe in a match Yuan lost (PAGE, Chapters 19–20). Each fight is decided by its ten axes, not by a level he equals (the author, W-41; `CHARACTER_STATS.md` §5) |
+The thunder gave it its third understanding, and with it the middle of Great Accomplishment. Now he holds Hengliu and six Sheath Swords, each with its own target, and a Sheath Sword can change its line once in flight. His Mind is steadier: all seven lines held at once through one exchange (Chapter 19), though it is still developing. The aura stands off Hengliu's edge, and the wind of one second-stage stroke at empty air "reached the far wall of the courtyard, ten metres away" (Chapter 20). The page has shown it since in three fights. Six levels up, Zhuang Yifan's sword lay on the stone at his feet. At the same level, Ling Jie was thrown back seven steps. A realm up, he touched Ling Yun's robe once in a match he lost (Chapters 19–20). Each of those fights was decided by its own causes, not by a level he "equals" (the author, W-41; `CHARACTER_STATS.md` §5).
 
-### 3.4 Where it stops
+### Its limits
 
-- **It does not break an Earth Profound guard by force.** It reaches past a guard, not through it: the sixth Sheath Sword went round Ling Yun's guard, and Ling Yun's first stroke still threw Yuan across the yard (PAGE, Chapter 20). Intent sharpens energy; it does not make a smaller reserve into a larger one.
-- **Seven lines, no more**, until the sheaths are tempered again and the Sword Mind is complete.
-- **No Sword Spirit Doppelganger.** That needs perfect comprehension and the pinnacle of a realm (Ch.238).
-- **No Domain** (Ch.316), unless the author rules otherwise.
-- **Formation copies do not come home.** Heavenly Star Frenzy's copies are spent when they land (PAGE, Chapter 23). His Intent holds his own lines, not copies the art threw.
-- **The thunder stills a limb, not a man.** A strong man shakes it off in a breath or two. It does nothing to a beast's hide that the edge does not first open.
+It reaches past a guard. It does not go through one. Against an Earth Profound guard it has no force of its own to break it: the sixth Sheath Sword went round Ling Yun's guard, and Ling Yun's first stroke still threw Yuan across the yard (Chapter 20). Intent sharpens energy; it cannot turn a smaller reserve into a larger one. He holds seven lines and no more until the sheaths are tempered again and the Mind is complete. He has no Doppelganger, which needs perfect comprehension and a realm's pinnacle (Ch.238), and no Domain (Ch.316) unless the author rules otherwise. Heavenly Star Frenzy's copies do not come home, because the art threw them and they are spent when they land (Chapter 23). His Intent holds his own lines, not an art's copies. And the thunder stills a limb, not a man. It does nothing to a beast's hide that the edge has not first opened.
 
-### 3.5 How it grows (WORKING)
+### Its next growth (WORKING)
 
-| Next mark | What it needs | What changes |
-|---|---|---|
-| Great, late | a complete Sword Mind: seven lines held as long as his energy lasts | his Intent near solid when released; many lines at full strength for a whole fight |
-| more lines | the fifth Sword Tribulation tempering the sheaths again (`TRIBULATIONS.md` §5) | set when it happens, by what the sheaths can hold |
-| Perfect | the whole of the Returning Current's road understood: every line out comes home with nothing lost and no time wasted on the road | with a realm's pinnacle, the Doppelganger becomes possible |
+The end of Great Accomplishment needs a complete Mind, seven lines held as long as his energy lasts. When he has it, his Intent will stand almost solid round him when released, and he will hold many lines at full strength through a whole fight. More lines will come only when the fifth Sword Tribulation tempers the sheaths again (`TRIBULATIONS.md` §5), and how many is decided then by what the sheaths can hold. Perfect means understanding the whole of the Returning Current's road: every line that goes out comes home with nothing lost and no time wasted on the way. With a realm's pinnacle under him, that is when the Doppelganger becomes possible.
 
 ---
 
 ## 4 · His father's Returning Current (WORKING, archive 28)
 
-### 4.1 The Returning Current Profound Art (回川玄诀)
+### The Returning Current Profound Art (回川玄诀)
 
-A cultivation method that lays a road for Profound Energy out through the arm and the sword and back. **What a stroke does not spend comes home along it.**
-- A stroke into empty air spends almost nothing. A stroke that cuts spends what it destroys: opening a grown Ironback under the jaw spends little of a second-stage stroke, so most of it comes home.
-- **Time on the road:** on his father's short road through the arm, about a breath and a half. The Heaven's Might Sword Art runs on the Master's longer road, "out from the heart and down the arm and back by a different way, longer" (PAGE, Chapter 19). By the Villa's art alone it comes back "only after the stroke has ended, and slowly" (PAGE, Chapter 20). Joined to the Returning Current, four breaths and a little more (PAGE, Chapter 23). The Master's next task: shorten it "by bringing it home faster" (PAGE, Chapter 23).
-- **What breaks it:** a stroke begun before the last is home ("For one breath his meridians were empty", PAGE, Chapter 21); a line the art did not hold, whose energy flew on and was lost (three of eleven against the pack, PAGE, Chapter 21).
-- **The Master's rule:** "each one home before the next goes out is the art" (PAGE, Chapter 22).
+The Returning Current is a cultivation method that lays a road for Profound Energy out through the arm and the sword and back again, and whatever a stroke does not spend comes home along it. A stroke into empty air spends almost nothing. A stroke that cuts spends what it destroys, so opening a grown Ironback under the jaw spends only a little of a second-stage stroke, and most of it comes home.
 
-### 4.2 The Five Returning Forms (五回剑式)
+The road takes time. On his father's own short road through the arm, the energy is home in about a breath and a half. The Heaven's Might Sword Art runs on the Master's longer road, "out from the heart and down the arm and back by a different way, longer" (Chapter 19). By the Villa's art alone the energy comes back "only after the stroke has ended, and slowly" (Chapter 20). When the two are joined, it is home in four breaths and a little more (Chapter 23), and the Master's next task for him is to shorten that "by bringing it home faster" (Chapter 23).
 
-| # | Form | What it does | What it costs him | Its limit |
-|---|---|---|---|---|
-| 1 | Opening Current (启流) | a low-to-high cut that tests the guard and draws the first answer | little; it comes home at once | it tests; it does not kill |
-| 2 | Backwash (回涌) | a short angled contact that guides a committed blade off the centre line, sending its force on along its own line | very little, but its window is a fraction of a breath | it turns a blow several times its own weight, not a realm's: Ling Yun's Earth Profound stroke was turned "a finger's width, no more. The rest of it threw him across the yard" (PAGE, Chapter 20) |
-| 3 | Divided River (分川) | two crossing lines at the weapon hand and the upper body; the foe must choose | a quarter of a full stroke | each line alone is light |
-| 4 | Cut the Shoal (断汊) | a close thrust after a pass step outside the attack line, into a real opening | a little more than Opening Current | needs the opening to be real |
-| 5 | Return to the Deep (归渊) | everything gathered into one direct line of Intent | almost everything in one breath | if avoided, the energy is on the road twice as long, and for a few breaths he is nearly empty |
-| — | **Five Returns, One Severing (五回一断)** | all five as one continuous exchange, not a sixth form; more goes out than he holds, because forms 1–4 come home while 5 gathers | | needs room to read one opponent. The Five-Ember Formation took that room from Yancheng |
+Two things break it. One is a stroke begun before the last is home: "For one breath his meridians were empty" (Chapter 21). The other is a line the art did not hold, whose energy flies on and is lost, as three of eleven were against the pack (Chapter 21). The Master put the whole of it in one sentence: "each one home before the next goes out is the art" (Chapter 22).
 
-**Strong against** heavy, committed, direct attackers. **Weak against** many angles at once, and a foe who will not commit.
+### The Five Returning Forms (五回剑式)
 
-**Mastery** (SARA, inside `TECHNIQUES.md`'s "minor to great depending on the form", O016): Backwash, Opening Current and Divided River great; Cut the Shoal and Return to the Deep minor.
+His father's five forms are meant to be one exchange, each opening the next.
+
+**Opening Current** (启流) is a cut from low to high that tests the guard and draws the first answer. It costs little and comes home at once. It tests; it does not kill.
+
+**Backwash** (回涌) is a short angled contact that guides a committed blade off the centre line and sends its force on along its own line. It costs almost nothing, but its moment is a fraction of a breath. It can turn a blow several times its own weight, but not a realm's: Ling Yun's Earth Profound stroke was turned "a finger's width, no more. The rest of it threw him across the yard" (Chapter 20).
+
+**Divided River** (分川) sends two crossing lines, one at the weapon hand and one at the body, and the opponent must choose. It costs a quarter of a full stroke, and each line alone is light.
+
+**Cut the Shoal** (断汊) is a close thrust after a step outside the line of attack, into an opening that has to be real. It costs a little more than Opening Current.
+
+**Return to the Deep** (归渊) gathers everything into one direct line of Intent and spends almost all of it in a breath. If the opponent avoids it, the energy is on the road twice as long, and for a few breaths Yuan is nearly empty.
+
+Run together as one continuous exchange, the five are **Five Returns, One Severing** (五回一断). It is not a sixth form. More goes out in it than he holds, because the first four come home while the fifth gathers. It needs room to read a single opponent, and that room is exactly what the Five-Ember Formation took from his father. The forms are strong against a heavy, committed, direct attacker and weak against many angles at once, or against a man who will not commit. Backwash, Opening Current and Divided River are at great mastery in his hands, and Cut the Shoal and Return to the Deep at minor (SARA, within `TECHNIQUES.md`'s *minor to great depending on the form*, O016).
 
 ---
 
-## 5 · The Heaven's Might Sword Art and its formations, as Yuan holds them (CANON art; PAGE progress)
+## 5 · The Heaven's Might Sword Art and its formations, as Yuan holds them
 
-| Art | Since | What it does in his hands | Shown | Its limit |
-|---|---|---|---|---|
-| First stage | day 29; the Master's mark is "when it stops turning back by itself" (PAGE, Chapter 14) | a Villa stroke with the Villa's weight | met Ling Jie's (PAGE, Chapter 15); turned a burned Ironback by its iron ridge (PAGE, Chapter 22) | |
-| Second stage | the night of day 165 (PAGE, Chapter 20) | "about twice the Profound Energy of the first"; the groove it leaves is "more than twice as deep" (PAGE, Chapter 20) | eleven against the pack (PAGE, Chapter 21); six hundred in a night (PAGE, Chapter 23) | "After three strokes your meridians will be empty" without his father's art (the Master, PAGE, Chapter 20) |
-| Elegant Upheaval | given day 172 (PAGE, Chapter 20) | one stroke's force spread across many silhouettes, each laid where no other will meet it | sixty, then a hundred and some (PAGE, Chapter 22); two hundred (PAGE, Chapter 23) | each silhouette is light; it covers every place the foe can go, and a man who blocks one line takes the others |
-| Heavenly Star Frenzy | begun day 228 (PAGE, Chapter 23) | the sword tossed up and its copies rained down | nineteen copies (PAGE, Chapter 23) | the copies are spent and do not come home. Ling Jie throws about a hundred and Ling Yun more than a thousand at the tournament (CANON, Ch.229, 234) |
+He took the **first stage** on day 29, and the Master's mark for it was "when it stops turning back by itself" (Chapter 14). It gave him a Villa stroke with the Villa's weight. With it he met Ling Jie's (Chapter 15) and, much later, turned a burned Ironback by its iron ridge (Chapter 22).
+
+The **second stage** came on the night of day 165. It carries "about twice the Profound Energy of the first", and the groove it leaves is "more than twice as deep" (Chapter 20). That weight is why three of them empty him without his father's art: "After three strokes your meridians will be empty" (the Master, Chapter 20). With the Returning Current he struck eleven against the pack (Chapter 21) and six hundred in a night (Chapter 23).
+
+**Elegant Upheaval**, given on day 172 (Chapter 20), spreads one stroke's force across many silhouettes, each laid where no other will meet it. Each silhouette is light, but together they cover every place the opponent can go, and a man who blocks one line takes the others. Yuan laid sixty at first, then a hundred and some (Chapter 22), then two hundred (Chapter 23).
+
+**Heavenly Star Frenzy**, begun on day 228, tosses the sword up and rains its copies down. He reached nineteen copies (Chapter 23). The copies are spent and do not come home. At the tournament in the novel Ling Jie throws about a hundred and Ling Yun far more (Ch.229, 234).
 
 ---
 
 ## 6 · The Sheath Swords: Myriad Swords Return to Origin (USER, O010)
 
-**What one is:** sword aura from one of his fifty-four sheaths, formed into a sword outside his body, "no longer than a forearm" (PAGE, Chapter 06). It is a line of his own: it takes its own target, and since the fourth tribulation it can change its line once in flight. If it is not spent, it goes back into its sheath.
+A Sheath Sword is sword aura from one of his fifty-four sheaths, formed into a sword outside his body, "no longer than a forearm" (Chapter 06). It is a line of his own. It takes its own target, and if it is not spent it goes back into its sheath.
 
-| | True 10 | Since Spirit 1 |
-|---|---|---|
-| **How many at once** | three | **six** (PAGE, Chapter 19) |
-| **How they move** | on simple assigned lines | each its own target; one change of line in flight (PAGE, Chapters 19–20) |
-| **How fast** | quick enough to stop at an Elder's throat, brow and heart before he could move (PAGE, Chapter 06) | six appeared "one after another, in the time it takes to blink" (PAGE, Chapter 19) |
-| **What one does** | at True 3, three at a Spirit 1 Elder's throat drew a single bead of blood, his protective energy already down (PAGE, Chapter 06) | it carries the thunder. At Spirit 1 one reached the cloth over an Earth Profound genius's heart and cut his robe, not his skin (PAGE, Chapter 20). At Spirit 4 one pinned a Spirit 2 wolf's forepaw (PAGE, Chapter 22) |
-| **What stops one** | a stronger man's energy breaks it in the air | the same: Ling Yun broke five of six with one turn of his blade (PAGE, Chapter 20). A Sheath Sword pierces; it does not push |
-| **A spent sheath** | refills slowly from the veins | refills faster, through the wider meridians (SARA) |
+At the True Profound Realm he could raise three at once, on simple assigned lines. They were already fast enough to stop at an Elder's throat, brow and heart before the man could move, and at the third level of the True Profound Realm three at the throat of a first-level Spirit Profound Elder drew a single bead of blood, his protective energy already down (Chapter 06). Since the fourth tribulation he raises six, "one after another, in the time it takes to blink" (Chapter 19). Each takes its own target and can change its line once in flight, and each carries the thunder. At the first level of the Spirit Profound Realm one reached the cloth over an Earth Profound genius's heart and cut his robe, not his skin (Chapter 20). At the fourth level one pinned a Spirit Profound wolf's forepaw to the ground (Chapter 22). A Sheath Sword pierces; it does not push. A stronger man's energy breaks it in the air, as Ling Yun broke five of six with one turn of his blade (Chapter 20). A spent sheath refills from the veins, and faster now through the wider meridians (SARA).
 
-**At its far end** (USER, O010): all fifty-four sheath-mouths at once, as fifty-four separate swords or one merged strike. Through the Space affinity (O033) the strike cuts spatial barriers.
+At its far end, all fifty-four sheath-mouths open at once, as fifty-four separate swords or one merged strike, and through the Space affinity the strike cuts spatial barriers (USER, O010, O033).
 
 ---
+
 ## 7 · Hengliu Sword (衡流剑) (USER name, O014; WORKING detail, archive 28 §6–10)
 
-| Field | Record |
-|---|---|
-| Grade | low-grade Earth Profound Artifact since the fourth Sword Tribulation (the thunder closed the mended line and reforged the inner pattern; Qiu Shouyi, day 147, Chapter 18; O083, O085); before it a high-grade Spirit Profound Artifact, forged and restored |
-| Maker | Qiu Shouyi, senior smith of the Villa's forging hall |
-| Why forged | Yancheng's old sword kept breaking its edge at the end of the Severing; Qiu studied his wrist, forearm and energy and forged Hengliu to hold balance through the return stroke |
-| Paid with | Yancheng's Villa contribution and years of service |
-| Form | one-handed straight double-edged jian; slightly narrow through the middle, broadening toward the last third for a strong thrusting point; simple guard curved slightly toward the blade; dark wood grip in black cord; plain dark lacquered scabbard with one metal fitting at the mouth |
-| Look | muted silver-grey; a fine line on the blade where Qiu Shouyi mended the crack (WORKING); no engravings, no gems |
-| Inside | refined Profound Iron and compatible high-grade Spirit metal, tuned to the Returning Current art; ores not given invented names |
-| Not | a sacred Villa sword; Dragon Fault; home to a sealed soul or divine legacy |
+Qiu Shouyi, the senior smith of the Villa's forging hall, forged Hengliu for Jiang Yancheng because his old sword kept breaking its edge at the end of the Severing. Qiu studied Yancheng's wrist, forearm and energy and made a sword that would hold its balance through the return stroke, and Yancheng paid for it with his Villa contribution and years of service. It is a one-handed straight double-edged jian, slightly narrow through the middle and broadening toward the last third for a strong thrusting point. Its simple guard curves a little toward the blade, its grip is dark wood bound in black cord, and its scabbard is plain dark lacquer with one metal fitting at the mouth. The steel is a muted silver-grey, with no engravings and no gems. Inside, refined Profound Iron is joined with a compatible high-grade Spirit metal, tuned to the Returning Current; its ores are not given invented names. It is not a sacred Villa sword, not the Dragon Fault, and it holds no sealed soul or divine legacy.
 
-### Its history
+At Ashen Pine Ravine, Taicang's palm cracked it from the middle of the blade toward the guard, chipped it near the tip and ruptured its inner pattern. It stayed in one piece but was unsafe for Return to the Deep. From four to seven Yuan kept it wrapped and learned its weight under supervision, its edge cared for and the crack left alone. At eight a local smith stabilised the chip and secured the guard, preserving it and nothing more. At fourteen Xiao Lie took him to the Villa, where Qiu Shouyi recognised his own work and restored the inner pattern with matching Profound Iron, leaving a fine line on the blade (WORKING). By sixteen it was back to its full performance and closely attuned to him. He releases more of his power through it than through any other sword, and in his hands it performs above its grade (USER, O049). On day 2 of the story it hung on the chamber wall while Xiao Bo pressed Yuan in the hall, and it trembled and knocked against the wall, and Qingyue saw it and knew (Chapter 06, O052). That was the resonance of the body and path it is joined to, not a mind. A mind may come later, slowly, as an immature consciousness waking in the steel (USER, O014).
 
-| When | What happened |
-|---|---|
-| Ashen Pine Ravine | Taicang's palm: a long crack down the blade from the middle toward the guard, chip near the tip, inner pattern ruptured; one piece, unsafe for Return to the Deep |
-| Yuan 4–7 | wrapped and stored; Yuan learns its weight under supervision; edge cared for, crack untouched |
-| Yuan 8 | a local smith stabilises the chip and secures the guard; preservation only |
-| Yuan 14 | Xiao Lie takes Yuan to the Villa; Qiu Shouyi recognises his own work and restores the inner pattern with matching Profound Iron; a fine line stays on the blade |
-| Yuan 16 | restored to full original performance; closely attuned to Yuan and **directly connected to him**: he releases more power through it than through any other sword, and in his hands it performs above its grade (USER, O049); **part of him**, carrying tribulation thunder (USER, O052, §7a); no consciousness yet |
-| Yuan 16, day 2 | on the chamber wall while Xiao Bo presses Yuan in the hall, it trembles on the wall and knocks against it; Qingyue sees it and knows (Chapter 06, O052). The body-and-path resonance of §7a, not a mind |
-| Forward | a gradual inner awakening toward an immature consciousness (USER, O014) |
+The fourth Sword Tribulation made it what it is now. The thunder closed the mended line and reforged the inner pattern, and Qiu Shouyi named it a low-grade Earth Profound Artifact on day 147 (Chapter 18; O083, O085). Before, it was a high-grade Spirit Profound Artifact, the best a Spirit Profound swordsman of a great sect carries. Now it is a weapon rare in the whole Blue Wind Empire, which for a branch sect would be the greatest treasure of the house (Chapter 18). In his hands it is still above its grade, for the same reason as before (O049). His aura loses less on the way to its edge, and the edge holds harder against hide and guard. The novel calls a great grade between weapons "like the difference between the heavens and earth" at the gate between Earth and Sky (Ch.186), and the step from Spirit to Earth is the smaller one. It answers his Intent faster than it did (the W-118 design). The thunder stays in the steel, so a master who reads its pattern goes numb to the elbow (Chapter 18), and Yuan's cuts carry it when he wills. Its inner pattern was laid again for the thunder about day 178 (Chapter 20). It has no mind yet (USER, O014).
 
-Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the 54 sheaths inside Yuan; any consciousness the sword grows later.
+Keep four things apart: Hengliu's grade; the Intent Yuan sends through it; the fifty-four sheaths inside Yuan; and any consciousness the sword grows later.
 
-### 7b · What the grade changed (grades CANON words)
+### Hengliu is part of him (USER, the author W-69, O052)
 
-| | High-grade Spirit Profound Artifact (to day 143) | Low-grade Earth Profound Artifact (since day 143; named day 147) |
-|---|---|---|
-| **What the grade means** | the best a Spirit Profound swordsman of a great sect carries | rare in the whole Blue Wind Empire; for a branch sect it would be a treasure of the house (PAGE, Chapter 18) |
-| **In his hands** | above its grade, because it is joined to him (USER, O049) | above its grade for the same reason |
-| **What it gives his strokes** | the edge of good steel under a good Intent | his sword aura loses less on the way to the edge, and the edge holds harder against hide and guard. A great realm between weapons is "like the difference between the heavens and earth" at the Earth–Sky gate (Ch.186); Spirit to Earth is the smaller step |
-| **Answers his Intent** | quickly, as an arm answers | faster (the W-118 design) |
-| **Thunder in the steel** | none | a standing charge: an Earth Profound master who reads its pattern goes numb to the elbow (PAGE, Chapter 18); his cuts carry it when he wills |
-| **The mended line** | Qiu Shouyi's fine line | gone (PAGE, Chapter 17); the inner pattern re-laid for the thunder about day 178 (PAGE, Chapter 20) |
-| **Mind** | none (USER, O014) | none (USER, O014) |
+The author said the bond is "far deeper" than blood. Hengliu is part of Yuan, joined to his Sword Heart Body and his sword path. It answers his body and his path as his own arm does. It is not a tool he picks up, and since it has no consciousness (O014), what joins them is the body and the path, not a mind in the blade. **If it breaks, Yuan pays a very heavy price**: the break goes into his Sword Heart Body and his sword path. It is never written as a lost weapon he replaces, and a scene that puts Hengliu in danger puts Yuan in danger.
 
-### 7a · Hengliu is part of him (USER, the author W-69, O052)
+Hengliu carries thunder, and it carries tribulation: the thunder of his Sword Tribulations. Each one came down on him, and the sword that is part of him took its share and kept it. Six are still ahead, and at each one he will endure the thunder, absorb it and refine it, and the sword will take its share and rise with him (the author, W-117, O082). On the page the thunder is told by what it does, in plain words, "Ling Jie's arm went numb to the shoulder" (Chapter 20). The sword itself gets no invented images: no light running along it, no glowing lines, no crackle nobody established. An effect appears only when the author or the plot has set it up (W-121, L73). Hengliu may ring or shiver at his breakthrough or his tribulation, because that is the body and path it is joined to, not consciousness. Under O052 a ring from the sword itself is allowed, and Chapter 04 does not need changing. The Villa's own instantaneous finisher, Extreme Lightning, is a thunder sword (Ch.229, 237; `canon/study/HEAVENLY_SWORD_VILLA.md` §3). His sword and his master's art suit each other, and what grows from that is left open.
 
-The author: the bond is "far deeper" than blood. **Hengliu is part of Yuan**, joined to his Sword Heart Body and his sword path.
+---
 
-| Point | Rule |
-|---|---|
-| Part of him | it answers his body and his path as his own arm does; it is not a tool he picks up. Without consciousness (O014): what joins them is the body and the path, not a mind in the blade |
-| **If it breaks** | **Yuan pays a very heavy price**: the break goes into his Sword Heart Body and his sword path. Never written as a lost weapon he replaces. A scene that puts Hengliu in danger puts Yuan in danger |
-| **Thunder** | Hengliu carries thunder power, and tribulation: the tribulation thunder of his Sword Tribulations. Each tribulation of the Nine-Tribulation body came down on him, and the sword that is part of him took its share and kept it. Six tribulations are still ahead. At each one he endures the thunder, absorbs it and refines it, and the sword takes its share and upgrades with him (the author, W-117, O082). At the fourth, on his step into the Spirit Profound Realm, the fine line on the blade is gone and Hengliu rises to a low-grade Earth Profound Artifact (WORKING, O083; `TRIBULATIONS.md` §4) |
-| On the page | state what the thunder does in plain words, as a plain effect ("Ling Jie's arm went numb to the shoulder", PAGE, Chapter 20); no invented sensory images of the sword itself (no light running along it, no glowing lines, no crackles nobody established). An effect appears only when the author or the plot has set it up (W-121, L73) |
-| A resonance is allowed | Hengliu may ring or shiver with his breakthrough or his tribulation: that is the body and path it is joined to, not consciousness. (The W-38 correction moved Ch.04's ring to the sheaths; under O052 a ring from the sword itself is also allowed, and Ch.04 does not need changing.) |
-| The Villa's thunder | the Villa's own instantaneous finisher, Extreme Lightning, is a thunder sword (Ch.229, 237; `canon/study/HEAVENLY_SWORD_VILLA.md` §3). His sword and his master's art suit each other; what grows from that is open |
-| Grade | low-grade Earth Profound Artifact since the fourth Sword Tribulation (§7b); what it does in his hands is above that (O049) |
+## 8 · The road of his sword (WORKING, archive 29; USER where cited)
 
-## 8 · Yuan's milestones (WORKING, archive 29; USER where cited)
+Yuan had his first small practice sword at about three, under his father. He showed an unusual ease with balance and line, and after long practice he felt the first pain of sword aura inside him. His parents died when he was four, and his training stopped. Xiao Lie started it again at four and five with handling, stance, grip, drawing and sheathing, the care of Hengliu, and the simplest moves of the forms.
 
-| Age | Sword | Cultivation |
-|---|---|---|
-| ~3 | first small practice sword under Yancheng; unusual ease with balance and line; first internal sword aura pain after repeated practice | |
-| 4 | parents die; training pauses | |
-| 4–5 | Xiao Lie restarts: handling, stance, grip, drawing and sheathing, care of Hengliu, the simplest moves of the forms | |
-| 6 | | Elementary 1; **first Sword Tribulation**; severe internal pain |
-| 9 | | Nascent 1; **second Tribulation**, worse |
-| 10 | forms 1–3 physically exact | |
-| ~11 | Sword Intent first visible (**Entry**, §2); understands the forms as one exchange | |
-| 13 | | True 1; **third Tribulation**, worst of his childhood |
-| childhood | the thirty-entrance threshold: open sheaths start carrying the sword aura; the constant self-cutting ends | |
-| 14 | all five forms linked in practice (**Minor**, §2); Hengliu restored | entrances keep opening |
-| ~15 | Sword Mind becomes distinct; Gu Yunting's test; Ling Yuefeng comes to see him and takes him as his own disciple | O053 |
-| by 16 | the Severing with real Intent against a foe who commits (**Great, early**, §2); three Sheath Swords | **all 54 open** (USER, O009); True 3 at the wedding (USER, O017) |
-| 16, the wedding and after | Body as the Blade at the gate: two fingers, one sweep, Yulong's wrist (Chapter 07); the three Sheath Swords before the Elder council (Chapter 06) | True 4 on the wedding night (Chapter 04); True 5 on night 4 (Chapter 10, O055) |
-| 16, at the Villa (Chapters 12–16) | the turn from Backwash into Divided River corrected (day 7); Ling Jie beaten on day 7 and day 18; the Heaven's Might Sword Art, first stage on day 29, and the winter's task of joining it to the Returning Current; the whole Five Returning Forms with a Sheath Sword behind him, held without looking | True 6 on day 33 → **True 10 at the first snow** (O081); the fifty-four sheaths ring for the **fourth Tribulation**, which comes when he steps into the Spirit Profound Realm: the design and everything it upgrades are in `TRIBULATIONS.md` (O082, O083) |
-| 16, the fourth Tribulation (Chapter 17) | nine strokes taken through Hengliu; the Terrace's swords come to him (O084); the first joined stroke: the Heaven's Might Sword Art out, the Returning Current back; Hengliu's line gone | **Spirit 1, fourth Tribulation** (O082, O083) |
-| 16, after the Tribulation (Chapters 18–21; brought up W-146) | Hengliu named low-grade Earth Profound by Qiu Shouyi (day 147, Chapter 18); six Sheath Swords and the thunder in his sword aura against Zhuang Yifan (day 148, Chapter 19); the second stage of the Heaven's Might Sword Art on the night of day 165 and Elegant Upheaval given on day 172 (Chapter 20); Hengliu's inner pattern re-laid for the thunder (about day 178); eleven second-stage strokes against the pack, eight brought back by the Returning Current (day 179); the Master's hundred in the chamber; Elegant Upheaval at a few dozen silhouettes without the flaw (day 195, Chapter 21) | Spirit 2 on day 172; **Spirit 3 on day 194** (O086, O087) |
-| 16, Chapter 23 (days 220–235; W-149) | the third chamber night (day 224): nothing drawn from the room, four breaths and a little more counted for a stroke's energy to come home, the fault found (the next stroke began when the energy passed the shoulder, before his Profound Veins), more than six hundred each one home; a hundred each one home on open ground (day 225; the Master: shorten it by bringing it home faster); Elegant Upheaval at two hundred (day 228); Heavenly Star Frenzy shown once and begun: a dozen copies by noon of day 228, nineteen on day 234; copies spent do not come home | O089 |
-| 16, Chapter 22 (days 196–219; W-148) | a hundred second-stage strokes on open ground, each brought back by his father's art, the hundredth out before the ninety-ninth was home (the Master: "each one home before the next goes out is the art"); Spirit 4 at the hundredth on day 219; Elegant Upheaval from sixty to a hundred and some, each line laid where no other will meet it; the third burned Ironback turned by its ridge with the first stage and pinned by a Sheath Sword so that Ling Jie can kill it | O088 |
+At six he reached the first level of the Elementary Profound Realm, and the **first Sword Tribulation** came down on him with severe pain inside. At nine, on reaching the Nascent Profound Realm, the **second** came, worse. By ten his body could make the first three forms exactly. At about eleven his Sword Intent first became visible, at Entry, when he understood the forms as one exchange. At thirteen, on reaching the True Profound Realm, the **third Tribulation** came, the worst of his childhood. The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey. Xiao Lie's medicine and gentle circulation helped it settle, and it never disabled him. Somewhere in those years his open entrances passed thirty, and the open sheaths began to carry the sword aura, so the constant cutting from inside ended.
 
-The pain was real: fever-heat, trembling, lost sleep, a sword hand that would not obey; Xiao Lie's medicine and gentle circulation helped it settle. It never disabled him.
+At fourteen he linked all five forms in practice, which is Minor Accomplishment, and Hengliu was restored. At about fifteen his Sword Mind became distinct. Gu Yunting tested him, and Ling Yuefeng came to see him and took him as his own disciple (O053). By sixteen the Severing carried real Intent against an opponent who committed, which put him early in Great Accomplishment, and he could raise three Sheath Swords. All fifty-four entrances were open (USER, O009), and he stood at the third level of the True Profound Realm at the wedding (USER, O017).
 
-## 9 · What is Yancheng's and what is Yuan's
+At the wedding and after, he used Body as the Blade at the gate, two fingers and one sweep to Yulong's wrist (Chapter 07). He showed the three Sheath Swords before the Elder council (Chapter 06). He reached the fourth level on the wedding night (Chapter 04) and the fifth on night 4 (Chapter 10, O055).
 
-- **Inherited:** the Returning Current art, Intent and forms; Hengliu; the notes.
-- **Yuan's own:** the Nine-Tribulation Sword Heart Body (O004); **Myriad Swords Return to Origin (万剑归源)**: the 54 entrances are sheaths; the art releases all 54 sheath-mouths at once; 54 autonomous Sheath Swords can each take a target or merge into one strike; at its far end, through the Space affinity (O033), the strike cuts spatial barriers. At sixteen: three Sheath Swords, simple assigned lines, or merged into one short strike (USER, O010). Not a sixth form of his father's method; not a Villa secret.
-- His father's method is where he began, not his limit. He may change its order or build new principles from it.
+At the Villa, in Chapters 12 to 16, the turn from Backwash into Divided River was corrected on day 7, and he took Ling Jie on day 7 and again on day 18. He took the first stage of the Heaven's Might Sword Art on day 29, with the winter's task of joining it to the Returning Current, and he could run the whole Five Returning Forms with a Sheath Sword behind him without looking. He climbed from the sixth level on day 33 to the **tenth at the first snow** (O081). The fifty-four sheaths rang for the **fourth Tribulation**, which would come when he stepped into the Spirit Profound Realm (O082, O083; `TRIBULATIONS.md`).
+
+In Chapter 17 he took the nine strokes through Hengliu. The Terrace's swords came to him (O084), and he made the first joined stroke, the Heaven's Might Sword Art out and the Returning Current back. Hengliu's line was gone, and he stood at the first level of the Spirit Profound Realm (O082, O083).
+
+After it, in Chapters 18 to 21, Qiu Shouyi named Hengliu a low-grade Earth Profound Artifact on day 147. On day 148 he brought six Sheath Swords and the thunder in his aura against Zhuang Yifan. He took the second stage of the Heaven's Might Sword Art on the night of day 165, and Elegant Upheaval was given to him on day 172, the day of the second level. Hengliu's inner pattern was laid again for the thunder about day 178. On day 179 he struck eleven second-stage strokes against the pack and brought eight home. He did the Master's hundred in the chamber and reached the **third level on day 194**. On day 195 he laid Elegant Upheaval at a few dozen silhouettes without the flaw (O086, O087).
+
+In Chapter 22, days 196 to 219, he struck a hundred second-stage strokes on open ground, each brought back by his father's art. The hundredth went out before the ninety-ninth was home, and the Master told him, "each one home before the next goes out is the art". He reached the fourth level at the hundredth on day 219. Elegant Upheaval grew from sixty to a hundred and some, each line laid where no other would meet it. He turned the third burned Ironback by its ridge with the first stage and pinned it with a Sheath Sword so that Ling Jie could kill it (O088).
+
+In Chapter 23, days 220 to 235, came the third chamber night, day 224. He drew nothing from the room, counted four breaths and a little more for a stroke's energy to come home, and found the fault: the next stroke began when the energy passed the shoulder, before it reached his veins. Then he struck more than six hundred, each one home. The next day he struck a hundred on open ground, each one home, and the Master told him to shorten the road by bringing it home faster. He laid Elegant Upheaval at two hundred on day 228. Heavenly Star Frenzy was shown to him once and begun, a dozen copies by noon of day 228 and nineteen by day 234, and the copies spent do not come home (O089).
+
+---
+
+## 9 · His father's and his own
+
+From his father he inherited the Returning Current art, its Intent and its forms, Hengliu, and the notes. His own is the Nine-Tribulation Sword Heart Body (O004), and with it **Myriad Swords Return to Origin (万剑归源)**. His fifty-four entrances are sheaths, and the art opens all fifty-four sheath-mouths at once. Fifty-four Sheath Swords can each take a target or merge into one strike, and at its far end, through the Space affinity (O033), the strike cuts spatial barriers. At sixteen it was three Sheath Swords on simple assigned lines, or merged into one short strike (USER, O010). It is not a sixth form of his father's method, and not a Villa secret. His father's method is where he began, not his limit, and he may change its order or build new principles from it.
+
+---
 
 ## 10 · Writing a sword exchange
 
-Show the movement, the grip, the form and where it came from, whether and how Intent is released, what the opponent's blade and energy do, what a watcher can and cannot see, and what it costs. No empty labels (*control type*, *burst*), no modern terms. Perception, comprehension, execution and mastery are four different things (archive 12 §3–4).
+Show the movement, the grip, the form and where it came from. Show whether and how the Intent is released, what the opponent's blade and energy do, what a watcher can and cannot see, and what it costs. Use no empty labels (*control type*, *burst*) and no modern terms. Perception, comprehension, execution and mastery are four different things (archive 12 §3–4).
 
-Tell a stroke the way canon does (§1; `Sara/study/HOW_POWER_IS_TOLD.md`): what the Intent looks like round him, what the aura does to the other man's blade and arm, what the force does to the air and the ground, how many steps someone gives, what the watchers say, and what it costs him. No numbers beyond steps, paces, breaths, swords and levels.
+Tell a stroke the way the novel does: what the Intent is like round him, what the aura does to the other man's blade and arm, what the force does to the air and the ground, how many steps someone gives, what the watchers say, and what it costs him. Use no numbers beyond steps, paces, breaths, swords and levels.

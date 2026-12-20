@@ -46,7 +46,7 @@
 | 485a. "Who can have a disciple like me?" … "It must be a blessing accumulated over several lifetimes" / "If you don't brag for a day, you will die." | added | donghua ep.7 (19:01–19:42) | viewed | S4. The novel's month and numbers govern; the donghua's "Unless absolutely necessary" … "It's best not to try" (the Heretic God's realms) is not carried |
 | 485b. — | — | — | — | **Not canon (ours, O085, O084; the author's law O082; W-119 "Okay"; W-122):** S1 (Chapter 18's S4 before the W-129 split), the square at dawn; the hook-nosed elder's grandson (Spirit 7) asks for pointers, the elder judges; driven back, three exchanges, the numbed arm, six Sheath Swords; the draw refused by Gu Yunting; the sword thrown back; Ling Jie defers; S3 (Chapter 18's S6), the Villa Mistress says it to his face and is answered; the elders' meeting and the Master's ruling; the route of the second stage; the night in the cultivation room (the dragon abilities at minor mastery) |
 
-## Where everyone is (L51, L54)
+## The ensemble's places (L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

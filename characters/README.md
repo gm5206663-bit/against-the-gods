@@ -1,6 +1,6 @@
 # characters — one file per person
 
-**Owns: the full record of every person who matters to the story except Yuan: who they are in the novel, what this AU changes about them and why, what they want, how they speak, what they know, and where they stand with everyone else.**
+**Owns: the full record of every person who matters to the story except Yuan: each one's self in the novel, this AU's changes to them and the causes, their wants, their speech, their knowledge, and their standing with everyone else.**
 
 Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `foundation/NATURAL_TALENTS.md`). The short rosters for arc 1 and arc 2 are `foundation/CAST.md` (§1 and §1b, current to Chapter 23); the web between people is `foundation/RELATIONSHIPS.md`. This folder holds the depth behind both.
 
@@ -48,7 +48,7 @@ Jiang Yuan's own file is `foundation/OC.md` (with `foundation/TALENT.md` and `fo
 | `SITU_HOUSE.md` | Situ Nan, Situ Yun, the manor | the governor's house; the physician of Chapter 01 |
 | `MINOR_CAST.md` | everyone else on stage | the Xiao elders, Xiao Ying, Yin Long, Fen Moli, the New Moon City minor cast and others |
 
-## How each file is built
+## The build of each file
 
 Every full character file uses these sections, in this order, so a scene can be checked quickly. Shorter files (the dead parents, the families, the minor cast, the Sect's party) keep only the sections that apply to them:
 

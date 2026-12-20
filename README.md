@@ -1,6 +1,6 @@
 # Against the Gods
 
-**Owns: the map — where everything is, how to start, and which tool does what.**
+**Owns: the map — the place of everything, the way in, and every tool's job.**
 
 Single working folder for the **Against the Gods** adaptation of the Chinese web novel *Ni Tian Xie Shen* (《逆天邪神》, Mars Gravity) and the author's OC, **Jiang Yuan**: the "Yuan — Against the Gods" AU, rebuilt here from the author's own archive (`canon/SOURCE_ARCHIVE.md`).
 
@@ -75,7 +75,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | 12 | `tools/knowledge_check.py` | who knows what: every secret has probes and a discovery path; secrets spoken beside the unaware are flagged unless a discovery is recorded |
 | 13 | `tools/technique_ledger.py` | every ability classified (type, origin, grade or 'no canon grade stated', mastery, execution, cost, growth); config skills classified; no withdrawn rank-equivalence wording |
 | 14 | `tools/pov_check.py` | point of view: one focal line per unit (scene or `* * *` break) in the footer `### Panels`; the focal character is on the page; every panel cites Ch.N or AU with an O/D row; OC share reported |
-| 15 | `tools/coherence_check.py` | the files work as one system: every path a living doc names exists; no resolved OPEN question treated as open; every foundation/, canon/ and characters/ file in its folder index |
+| 15 | `tools/coherence_check.py` | the files work as one system: every path a living doc names exists; no resolved OPEN question treated as open; every foundation/, canon/ and characters/ file in its folder index; no realm-equivalent verdict on Yuan; no title, heading or Owns line framed as a question (QFORM, W-165) |
 | 16 | `tools/publish_check.py` | the public tree is safe: no credentials, no e-mail addresses, Sara's private files ignored and untracked (they are versioned locally by `tools/private_history.py`) |
 | 17 | `tools/term_check.py` | every term is earned on the page: no variant names, nothing held back used early, every multi-word term registered with its source and introduction in `foundation/TERMS.md`, canon order kept unless an `early:` reason is given, and no narration naming a secret its focal character lacks |
 | — | `tools/cite_check.py` | report only (W-155, rebuilt W-156): every quote in `foundation/`, `characters/`, `canon/study/` and `STORY.md` looked up in the chapter it cites (canon Ch.N in the private English, our Chapter NN in `chapters/`); classes OK, KNOWN, OURS-AS-CH, ELSEWHERE, NO-TEXT, MISSING, NOWHERE, and since W-157 FOOTER-ONLY (found in our chapters only in header or footer lines, which are our notes, not text) and LOG-ONLY (found only in HISTORY, PROBLEMS, LESSONS or the SARA files, which repeat quotes while recording fixes); a quote with no chapter cited is searched in every chapter, local canon, AUTHOR_WORDS and the other records and is NOWHERE if found in none; on-purpose quotes (old wordings in correction logs, rule examples, manhua and donghua panels) are listed with their reason in `tools/cite_check_known.tsv`; `-v` lists OK and KNOWN too; a quote cited to our Chapter NN is OK only if it stands in that chapter's prose; exit 1 on any class but OK and KNOWN; run before writing a quote or citation into a record (L94, L95) |
@@ -83,7 +83,7 @@ Run everything: `python3 tools/run_all.py` (add `--selftest` to red-test the che
 | — | `tools/selftest.py` | mutation red-tests prove each checker still turns red; warn probes prove the report-only layer still responds (counts printed by the run) |
 | — | `tools/run_all.py` | runs every layer, aggregates honestly |
 | — | `tools/brief.py` | next-chapter cockpit: §0 read-first list, real blockers, state, owed beats, use-everything board (`--write` saves to `Sara/`) |
-| — | `tools/ensemble_brief.py` | the carry sheet (W-79): last footer's state and live wires, every cast member's wants, fears, voice and knowledge, open butterflies, the author's newest words, and L51's two questions; filled into SCENE_COVERAGE "Where everyone is" |
+| — | `tools/ensemble_brief.py` | the carry sheet (W-79): last footer's state and live wires, every cast member's wants, fears, voice and knowledge, open butterflies, the author's newest words, and L51's two questions; filled into SCENE_COVERAGE "The ensemble's places" |
 | — | `tools/accept.py` | records the **author's** acceptance of a chapter (hash-protected) |
 | — | `tools/index_chapters.py` | chapter list from the cards |
 | — | `tools/seal.py` | regenerates MANIFEST.sha256 |

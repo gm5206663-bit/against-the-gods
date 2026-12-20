@@ -56,7 +56,7 @@
 
 **Owed elsewhere:** Ch.37–38 (Xiao Ying's grave, Kuangyun's departure with Chengzhi, the tablet for Sikong Han, Ling Wugou, Chu Yueli's look at all fifty-four, Yuanba's veins, the farewells; and the Clan Master's suspicion of the Fifth Elder's house meeting a Frozen Cloud fairy who was in Yuan's room all night, B-34) → Chapter 11.
 
-## Where everyone is (night 4; `tools/ensemble_brief.py`, L51, L54)
+## The ensemble's places (night 4; `tools/ensemble_brief.py`, L51, L54)
 
 | Who | Where, and what they want tonight | On the page? |
 |---|---|---|

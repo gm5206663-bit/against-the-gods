@@ -61,7 +61,7 @@
 | 279. "After I'm gone, Yuanba will also head toward New Moon City by himself and enter the New Moon Profound Palace. I hope he won't get bullied" | altered | Ch.38 | read | O071: Yuanba says it himself at the gate (S4) and Qingyue repeats the hope on the flight (S5) |
 | 280. — | — | — | — | **Not canon (ours):** in S2, after the bargain, Yuan repays night 4 by opening six of Chu Yueli's sealed Profound Entrances and clearing the meridians to them, carrying Qingyue's Profound Energy through the grown paired circulation (O072, the author W-103; B-37); the Clan Master at the Fifth Elder's gate with Che's name and Yuan's (B-34); Chu Yueli's alibi spoken aloud; Ling Wugou's arrival, his first bow, the white-jade token returned (O065, O071); Ling Wugou's word for the family left behind (B-27); Yuan's farewell to Xiao Lie and Lingxi; Kuangyun's plan for Che's road stopped by Moshan (O069, O071); the fork and the parting (O056) |
 
-## Where everyone is (day 5; L51, L54)
+## The ensemble's places (day 5; L51, L54)
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|

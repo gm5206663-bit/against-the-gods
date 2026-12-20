@@ -51,7 +51,7 @@
 
 **Owed elsewhere (AUDIT_W85 § Owed to Chapter 08, re-placed by span):** Chu Yueli's cause on day 4 (the gift argument and Qingyue's plea for Lingxi), the ruling and Reflection Gorge through clan law → Chapter 09 (Ch.31–32). Ling Wugou's arrival → day 5 (O056, O065), Chapter 10–11. Chu Yueli reading Yuanba's veins and Qingyue's farewell to him → Ch.38, Chapter 11. Night 4 (the last eighteen, True 5) → after Ch.32, Chapter 09 or 10. The Situ match, quietly dead: Situ Nan and his daughter stand among the city's heads (S2); nothing in the span asks more.
 
-## Where everyone is (day 4; from `tools/ensemble_brief.py`, L51, L54)
+## The ensemble's places (day 4; from `tools/ensemble_brief.py`, L51, L54)
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|

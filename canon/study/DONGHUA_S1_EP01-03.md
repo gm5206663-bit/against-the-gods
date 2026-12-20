@@ -1,6 +1,6 @@
 # Study — the donghua 逆天邪神 (2023), episodes 1–3, watched in full
 
-**Owns: what the official donghua shows in episodes 1–3 (beats, staging, looks, lines, with timestamps), how it maps to the novel, where it varies, and what Chapters 01–06 take from it.**
+**Owns: the official donghua's episodes 1–3 (beats, staging, looks, lines, with timestamps), their map to the novel, their variations, and Chapters 01–06's borrowings from them.**
 
 Watched 2026-12-02 (W-70, the author: "Try"). Source: iQIYI's official international site iq.com, album 逆天邪神 (2023), ep.1 at 480P, ep.2–3 at 360P. Each episode was read as frame sheets (one frame every 10–15 s) and as its burned-in Chinese subtitles (one strip every 2.5 s), start to finish. No audio transcript. Video stayed in /tmp and is not kept (W-19). Witness **W-05**. **The novel governs** wherever they differ (`CANON.md` §3).
 

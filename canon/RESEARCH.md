@@ -1,10 +1,10 @@
-# RESEARCH — what has been read, what is owed, and the reading plan
+# RESEARCH — the reading done, the reading owed, and the reading plan
 
 **Owns: the research findings, source limits, the reading plan, and corrected deductions with their consequences for the serial.**
 
 ---
 
-## 1 · What has actually been examined
+## 1 · The sources actually examined
 
 Brought to the end of Chapter 23 (W-149; the novel Ch.63–64 in English and Chinese, the manhua ch.54–55 page by page, the donghua ep.8 refetch blocked in W-149 and done in W-153 through another client, cues 175–320 read; rows name the Chapter 23 reading). Brought to the end of Chapter 22 (W-148; the novel, manhua and donghua rows name the Chapter 22 reading). Brought to the end of Chapter 21 (W-147): the rows below that end with "(W-147)" record what was read after W-90; the older rows are kept as written, and where an older row says a reading is *owed*, the newer row says whether it was paid.
 

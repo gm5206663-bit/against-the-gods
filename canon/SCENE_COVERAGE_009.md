@@ -50,7 +50,7 @@
 
 **Owed elsewhere:** night 4 (the last eighteen, True 5, O055) and Ch.33–36 (Che's night: the Star Concealing Pill, Yulong, the fires; the gorge visit and the history re-placed to the Fifth Elder's courtyard, since there is no gorge, B-30, D16) → Chapter 10. Ling Wugou's arrival, the Sect's choice of Chengzhi, Chu Yueli's discovery of the 54, Yuanba's veins and the farewells → day 5, Chapter 11 (Ch.37–38).
 
-## Where everyone is (day 4, from the expulsion to dusk; `tools/ensemble_brief.py`, L51, L54)
+## The ensemble's places (day 4, from the expulsion to dusk; `tools/ensemble_brief.py`, L51, L54)
 
 | Who | Where, and what they want today | On the page? |
 |---|---|---|

@@ -6,7 +6,7 @@ Built 2026-12-01 (W-62: "I think you should do to possible for you, Sara you are
 
 ---
 
-## 1 · Why it is a foundation
+## 1 · Romance as a foundation
 
 - **Canon:** Yun Che's road runs through the women he loves. Several of his breakthroughs come through dual cultivation (Ch.193 Chu Yuechan; Feng Xue'er; Mu Xuanyin). Jealousy, rivalry, devotion and loss between his women drive whole arcs.
 - **This AU:** Yuan is bold and openly possessive (OC Philosophy; W-50). Desire is one of the things he never pretends away ("I want you, I've wanted you for years, and I'm not going to act as if I don't", Chapter 04). A romance written timidly would erase his personality (W-45).
@@ -23,7 +23,7 @@ Built 2026-12-01 (W-62: "I think you should do to possible for you, Sara you are
 - Euphemism doesn't move the line. `tools/config.json` locks catch the common ones in prose.
 - In the canon timeline the cast reaches 18 after Floating Cloud City and the first sect years (Yun Che enters the story at 16). Adult scenes belong there or later, never pulled earlier by changing ages for that purpose.
 
-## 3 · How Yuan loves (OC Philosophy; USER O043)
+## 3 · Yuan's way of loving (OC Philosophy; USER O043)
 
 1. **His taste:** strong, beautiful women (O043). Strength means more than a realm: will, pride, skill, a spine.
 2. **Qingyue is first in his heart, always.** That never changes (O043). Whoever else comes into his life, she stays first.

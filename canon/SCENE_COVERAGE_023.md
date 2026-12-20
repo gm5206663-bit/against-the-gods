@@ -76,7 +76,7 @@
 | 665. The medium clans tremble | retained | Ch.64 | read | S7 end |
 | 666. — | — | — | — | **Not canon (ours, O089; W-44, W-45, W-115/116, W-122, W-136):** S2, the third monthly night in the chamber (day 224) with the room shut out; the half breath found by counting; more than six hundred strokes each one home; a hundred on open ground (day 225); the Master's next task. S4, Elegant Upheaval at two hundred (day 228); Heavenly Star Frenzy shown once by the Master and begun (a dozen, then nineteen copies that cut); the cost rule; Ling Jie from three crossings to two. S6, the elders' meeting (day 235): the register; Ling Jie's first Spirit Profound beast; Zhuang Kui withdraws the matter of the valleys (B-50); the Master's report; the witch's line given in front of the elders (B-52, B-40); Gu Yunting on the steps; the first line of the next letter |
 
-## Where everyone is (L51, L54)
+## The ensemble's places (L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

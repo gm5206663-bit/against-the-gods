@@ -50,7 +50,7 @@
 | 475. "do not become complacent just because your profound strength has sharply increased" … "you must further consolidate your present profound strength" … "Before then, go take care of this Flame Dragon's body"; the faint concern | retained | Ch.55 | read | S3 end |
 | 486. — | — | — | — | **Not canon (ours, O085; the author's law O082; W-119 "Okay"; W-122):** S2, the meal; the Master's two bottles (a medium-grade Heaven Returning Pellet kept; ten high-grade Profound Recovering Pellets); the disciples' envy on the path, answered; Qiu Shouyi reads the pattern, the thunder numbs his arm, a low-grade Earth Profound Artifact. The square (S4) and the Villa Mistress (S6) moved to Chapter 19 in the W-129 split |
 
-## Where everyone is (L51, L54)
+## The ensemble's places (L51, L54)
 
 | Who | Where, and what they want | On the page? |
 |---|---|---|

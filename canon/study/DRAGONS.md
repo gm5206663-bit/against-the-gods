@@ -1,6 +1,6 @@
 # Study — dragons and dragon blood in *Against the Gods*
 
-**Owns: what the novel says about the dragon race, True Dragon blood, the Dragon God's legacy and the Virgin Dragon Seed, and what that means for Yuan's Scarlet Flame True Dragon bloodline (O005).**
+**Owns: the novel's record of the dragon race, True Dragon blood, the Dragon God's legacy and the Virgin Dragon Seed, and its bearing on Yuan's Scarlet Flame True Dragon bloodline (O005).**
 
 Read 2026-12-01 (W-34). Sources: novel Ch.192 (the blood and the Seed, quoted), Ch.193 (the union), Ch.316 (marrow and soul), Ch.557 (the Chiyang family), Ch.852 (yang and the Phoenix), Ch.1192 and Ch.1223 (fire and ice, two flames), Ch.1256 (the Dragon Emperor), the fan wiki pages *Dragon God Legacy*, *Scarlet Dragon*, *Dragon God Realm*, and Baidu Baike. Wiki statements are W-03 and are re-read on the page before a chapter spends them. **W-108 re-read every novel anchor here on the page** (Ch.192, 193, 286, 316, 557, 852, 1192, 1223, 1256) and corrected four (see §5).
 
@@ -35,7 +35,7 @@ Read 2026-12-01 (W-34). Sources: novel Ch.192 (the blood and the Seed, quoted), 
 - The Vermillion Bird, the Phoenix and the Golden Crow are "three supreme divine flames that reject one another"; unless one erases the other divine blood, none can have affinity with the other two (Ch.1223). Similar flames "either repel each other or mix". In Yun Che the Golden Crow and Phoenix flames blend into a new crimson flame (Ch.1223).
 - **No canon rule makes dragon and phoenix bloodlines reject each other.** The Golden Crow Spirit pairs them: "Dragon Phoenix Dual Cultivation" (Ch.852).
 
-## 4 · What this means for Yuan
+## 4 · For Yuan
 
 Yuan's line (O005: complete, pure Scarlet Flame True Dragon, human-born) is **not** the Dragon God's. It is a True Dragon line of the Fire element: the same family of being as the Scarlet Dragon of the Blue Wind ranges and the Chiyang family's Scorching Sunfire Dragon. His inborn line is not Dragon God blood. In the future he takes part in the Dragon God trials and makes a Dragon-Phoenix God bloodline (W-47, O041; `TRIALS.md`).
 

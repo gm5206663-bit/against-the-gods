@@ -1,6 +1,6 @@
 # CAST — the canon people of arc 1
 
-**Owns: the one-page summary of the canon cast as Sara writes them.** Each person's full record is in `characters/` (index `characters/README.md`). Who each person is at the wedding morning, what they want, how they sound, and which beats belong to their panel (`WRITING.md` §6). Facts cite their rows; anything not yet read is marked *to read*, never guessed. Yuan is in `OC.md`, the web between people is in `RELATIONSHIPS.md`, and who knows what is in `KNOWLEDGE.md`.
+**Owns: the one-page summary of the canon cast as Sara writes them.** Each person's full record is in `characters/` (index `characters/README.md`). Each person at the wedding morning: their self, their wants, their sound, and the beats that belong to their panel (`WRITING.md` §6). Facts cite their rows; anything not yet read is marked *to read*, never guessed. Yuan is in `OC.md`, the web between people is in `RELATIONSHIPS.md`, and every person's knowledge is in `KNOWLEDGE.md`.
 
 <!-- Voice and want notes are Sara's reading of the character (WORKING) until the span is read; then they are corrected in place. -->
 

@@ -1,4 +1,4 @@
-# WORLD_STATE — who and what is where
+# WORLD_STATE — the people and things of the world, and their places
 
 **Owns: the spatial and political state of the world at the current checkpoint.**
 

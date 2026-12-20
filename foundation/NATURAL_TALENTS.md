@@ -1,6 +1,6 @@
 # NATURAL TALENTS — Jiang Yuan
 
-**Owns: Yuan's natural talents — what each one is, where it comes from, where it stands now, how it grows — and every natural talent the Adaptation Talent creates.**
+**Owns: Yuan's natural talents — each one's nature, origin, present stage and growth — and every natural talent the Adaptation Talent creates.**
 
 Holder: Jiang Yuan · Checkpoint: day 235, age sixteen (end of Chapter 23; brought up W-147, W-148, W-149); §2 "At sixteen" describes the wedding morning unless a chapter is cited
 
@@ -10,7 +10,7 @@ How the Adaptation Talent strengthens, harmonizes and creates natural talents is
 
 ---
 
-## 1 · What a natural talent is
+## 1 · Natural talents
 
 A natural talent is an inborn aptitude. In the novel, a cultivator's talent is judged by the quality of his Profound Veins, his comprehension, his constitution and his bloodline. Two people can train the same art for the same years and end far apart because of it.
 
@@ -104,7 +104,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 
 ## 3 · Created natural talents
 
-### 3.1 How one is created
+### 3.1 Creation
 
 When Yuan does something again and again with genuine desire, the Adaptation Talent first improves the skill. Then the skill becomes instinct, and the instinct becomes a natural talent, part of him exactly as if he had been born with it.
 

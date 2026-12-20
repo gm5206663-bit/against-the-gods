@@ -104,7 +104,7 @@ The author: "How many times i need don't put your morden thing's here,use canon 
 | "pellet store" | the Villa's place to exchange cores for pellets | the Profound Palace's "Profound Pellet Pavilion" (Ch.135) | that name belongs to the Palace; the Villa's own hall is not named by canon |
 | Stages of the Heaven's Might Sword Art | first and second stage ("layer" until W-144) | canon names forms, and measures progress in an art by stages | the measure of his progress (O078, O086) before he is taught the forms |
 
-## 4 · How to keep it right
+## 4 · Keeping it right
 
 - A new canon-sourced term is matched against the English text of the chapter it cites before it goes into `TERMS.md`; if the words are not there, the Chinese is read.
 - Every size, weight and distance uses the novel's own units.

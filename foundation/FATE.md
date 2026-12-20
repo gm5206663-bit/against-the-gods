@@ -1,6 +1,6 @@
 # FATE — the Ancestral Will, the Artifact of Fate and the Chain in this AU
 
-**Owns: what the Will did in canon, in order; what the Artifact and the Chain are; how Yancheng, Yuan and the marriage sit inside the restored history; how Yuan changes Yun Che's fate; what the Will knows; and what the young characters know when Qingyue leaves (day 5, O055).**
+**Owns: the Will's acts in canon, in order; the Artifact and the Chain; the place of Yancheng, Yuan and the marriage inside the restored history; Yuan's effect on Yun Che's fate; the Will's knowledge; and the young characters' knowledge at Qingyue's departure (day 5, O055).**
 
 Lingxi's two layers are in `characters/XIAO_LINGXI.md`; Qingyue's construction in `characters/XIA_QINGYUE.md`; the Talent's reach in `TALENT.md`. Source: archive v1.7 files 17, 18, 24, 32 (revised), 35; CANON Ch.1930–1931 (C024 and related rows).
 
@@ -43,7 +43,7 @@ The original death is the cause that woke the Will. It does not happen again on 
 - Yuan is now one of the people she values most, so he is a possible route for her misfortune. INFERENCE from the canon list
 - Not a curse aura, not a schedule of disasters, not a command to love Yun Che. Every misfortune needs a real cause on the page.
 
-## 5 · How Yuan changes Yun Che's fate (shown through causes, never declared)
+## 5 · Yuan's effect on Yun Che's fate (shown through causes, never declared)
 
 | | Change |
 |---|---|
@@ -65,11 +65,11 @@ The Adaptation Talent is part of Yuan's whole existence and ultimately reaches f
 
 When a Chain event reaches him, write the real cause, what he wants, how his whole existence meets it, and the result. "Luck cannot be made from nothing" describes the Will's present state, not Yuan's ceiling.
 
-## 7 · What the Will knows (O021)
+## 7 · The Will's knowledge (O021)
 
 Knows: its intervention, the Artifact, the intended link, the balance. Cannot control the Artifact's future. **Not established, so not written:** that it watches events, watches Yuan, understands the Talent, or revises its plan. Whether it ever notices the divergence stays open until a scene earns it.
 
-## 8 · When Qingyue leaves (day 5, O055)
+## 8 · Qingyue's departure (day 5, O055)
 
 | Who | Knows |
 |---|---|

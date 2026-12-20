@@ -1,4 +1,4 @@
-# POWER_MAP: what everyone can do, and what everyone knows, as of the end of Chapter 23
+# POWER_MAP: everyone's power and knowledge at the end of Chapter 23
 
 **Owns: one page that brings together every power record, as it stands at the newest drafted chapter. It decides nothing new. Each line points to the file that owns the detail; if they disagree, the owning file wins and this page is wrong.**
 
@@ -91,7 +91,7 @@ The early Wuxiaworld translation of Ch.2 says that Xiao Lie, at the Spirit 10 pe
 - Yun Che at Nascent 1 stands a whole realm and more below him by level (the rest of the Nascent Profound Realm, all of the True Profound Realm and the first three levels of the Spirit Profound Realm lie between Nascent 1 and Spirit 4: one whole realm, the True, and parts of two others; W-148 changed this line to "two whole realms and more", which was wrong, and W-149 restored it); his strength is the Pearl, the crimson veins and Jasmine, not his level.
 - Ling Yun at Earth 1 stands a realm above him; Zhuang Yifan at Spirit 7 four levels above, beaten on day 148 at Spirit 1.
 
-## 3b · Backing: who stands behind whom (W-84, O063)
+## 3b · Backing (W-84, O063)
 
 Realm is not the only weight. Before any person or power acts against someone, ask who stands behind the target, by canon's own order.
 
@@ -105,7 +105,7 @@ Realm is not the only weight. Before any person or power acts against someone, a
 
 **Consequence:** the Xiao Sect and the clan's sensible elders do not target Yuan or his wife. Pressure flows to those he loves who have no such backing (Lingxi, Xiao Lie, Che), and through the clan's own law, where the Villa has no say. Only fools ignore this (Kuangyun is restrained by Moshan), and a fool's temptation is a risk, not a plan.
 
-## 4 · Who knows what (the full ledger is `KNOWLEDGE.md`)
+## 4 · Knowledge (the full ledger is `KNOWLEDGE.md`)
 
 | Secret | Who knows it now |
 |---|---|

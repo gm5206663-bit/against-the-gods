@@ -4,7 +4,7 @@
 
 ---
 
-## 1 · Who he was
+## 1 · The man
 
 | Field | Record | Label |
 |---|---|---|
@@ -38,7 +38,7 @@ Passing near Floating Cloud City, he drove off road raiders attacking the Xia ca
 
 He chose the road because it led toward Xiao Lie. Shen Taicang's force and Shen Yushen's Five-Ember Locking Formation caught them. He broke two of the five positions; Taicang's palm cracked Hengliu's blade while Yancheng turned an attack away from Ruyan with Backwash; he died holding the breach. Full account: `foundation/FAMILY_HISTORY.md` §5.
 
-## 6 · What he left Yuan
+## 6 · His legacy to Yuan
 
 Hengliu; the sword case; written notes on the Five Returning Forms; his white-jade disciple token, its Profound Imprint faded at his death (Xiao Lie sent it back to the Villa, as the token of a dead disciple must be sent back; Gu Yunting asked to keep it and gave it to Yuan at the ceremony on day 16, Chapter 14, O078); the friendships with Xiao Lie, Xia Hongyi and Gu Yunting; the promise; the Villa's memory of his name. Not his soul, not a sealed spirit.
 

@@ -1,4 +1,4 @@
-# WORLD DESIGN: the Villa, its grounds, its beasts and its workings, where canon is silent (W-162)
+# WORLD DESIGN: the Villa, its grounds, its beasts and its workings, in canon's silences (W-162)
 
 **Owns: every name, rank, office, rule and species that this story needs and canon never gives, designed as one system in canon's pattern.** What canon itself says is `canon/study/WORLD_SYSTEMS.md` (the catalogue; every pattern below points into it as **WS §n**) and `canon/study/HEAVENLY_SWORD_VILLA.md` (the Villa's canon facts, **HSV §n**). Coins, gifts and what Yuan holds are `foundation/RESOURCES.md`. A name from this file goes onto the page only with a TERMS Ledger row (label SARA, source `WORLD_DESIGN §n`), added in the pass that puts it there. The rule for the page is `WRITING.md` §14.
 
@@ -82,7 +82,7 @@ Each office has its place, its keeper, its work, and the record it keeps. Canon 
 
 **Where a chapter says** "pellet store" it becomes the Profound Pellet Pavilion; "pellet hall" becomes the Medicine Hall; "forging hall" becomes the Sword Forging Hall; "the steward's lodge" becomes the Beast Register Lodge; "the chamber under the main peak" becomes the Sky Vein Chamber; "main peak" becomes the Peak of the Sky. The steward who reads the month at the elders' meeting is the Chief Steward (§11).
 
-## 4 · How resources move
+## 4 · The movement of resources
 
 **PAGE and CANON (RESOURCES §1–2):** issues go by tier, by grade and kind, never by larger count, and never coins (Ch.135, 141; W-144). The Master's disciple draws canon's Inner Palace issue weekly.
 

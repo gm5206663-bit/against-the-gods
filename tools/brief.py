@@ -59,7 +59,7 @@ def build():
         w("- none configured (tools/config.json read_first)")
     w()
     w("## 0b · Then run `python3 tools/ensemble_brief.py` (L52, L54)")
-    w("- answer its \"Who would naturally be there\" list and fill SCENE_COVERAGE \"Where everyone is\"; read POWER_MAP §3b before any power acts (L53)")
+    w("- answer its \"Who would naturally be there\" list and fill SCENE_COVERAGE \"The ensemble's places\"; read POWER_MAP §3b before any power acts (L53)")
     w()
     w("## 1 · Position")
     if newest:

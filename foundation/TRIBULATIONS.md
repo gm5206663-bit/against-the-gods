@@ -1,6 +1,6 @@
-# TRIBULATIONS — Yuan's Sword Tribulations and what each one changes
+# TRIBULATIONS — Yuan's Sword Tribulations and their changes
 
-**Owns: what a Sword Tribulation of the Nine-Tribulation Sword Heart Body is, how it comes, how Yuan meets it, and everything it upgrades in him. Also the full design of the fourth Sword Tribulation.** The body itself is in `OC.md` and `NATURAL_TALENTS.md` §2.2. Hengliu's history is in `SWORD_PATH.md`, and the Talent's tiers are in `TALENT.md` §4. The rows are in `canon/facts.json` (O004, O052, O082, O083, O084).
+**Owns: the Sword Tribulation of the Nine-Tribulation Sword Heart Body: its nature, its coming, Yuan's meeting of it, and everything it upgrades in him. Also the full design of the fourth Sword Tribulation.** The body itself is in `OC.md` and `NATURAL_TALENTS.md` §2.2. Hengliu's history is in `SWORD_PATH.md`, and the Talent's tiers are in `TALENT.md` §4. The rows are in `canon/facts.json` (O004, O052, O082, O083, O084).
 
 <!-- SYNC: written W-117 (2026-12-04), at the end of Chapter 16 (True 10, the sheaths ringing). Brought up to Chapter 23 W-149: no tribulation in Chapter 23 (no realm or level gained; Spirit 4 settled). Brought up to Chapter 22 W-148: no tribulation in Chapter 22 (Spirit 4 is a level, not a realm). Brought up to Chapter 21 W-146: the fourth was written in Chapter 17 and its results shown in Chapters 18–19; none in Chapters 20–21 (§7). -->
 
@@ -22,7 +22,7 @@ So every Sword Tribulation works like this:
 
 A tribulation is the biggest single change in his growth at each realm. A chapter that shows one must show the change in every foundation, and the files must record it.
 
-## 2 · What a Sword Tribulation is (O004 USER; the form is WORKING, built from what the page has already shown)
+## 2 · The Sword Tribulation (O004 USER; the form is WORKING, built from what the page has already shown)
 
 - **When:** at the moment each of the nine mortal realms is first established, from the Elementary Profound Realm to the Sovereign Profound Realm. There are nine in all (O004).
 - **From inside:** the sword aura in all fifty-four sheaths rises at once and turns on his own meridians. This is the childhood pain multiplied many times over. On the night of his Third Tribulation at thirteen, "the sword aura went wild again, far worse than ever before" (Chapter 03).
@@ -74,7 +74,7 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 - **The range's Profound Energy** is drawn toward the summit like water to a drain. The cultivation rooms on the six summits feel the pull.
 - **When it ends.** As the cloud breaks, the rings of swords stand still in the air around him while he refines. When he wakes from refining, he lets them go. Each one goes back to its rack or its owner. Some of the disciples' swords are slow to leave him.
 
-### 4.3 What it costs
+### 4.3 Its cost
 
 - Burns along both arms and across his chest.
 - Meridians torn and rebuilt.
@@ -83,7 +83,7 @@ Each of them opened entrances: "they had opened one at a time, each under a Swor
 - A day and a night of refining, three days of sleep, the fever and the hunger.
 - The whole Villa has seen a thing no one in Blue Wind has a name for (§6).
 
-### 4.4 What it upgrades: everything (the author's list, then all things)
+### 4.4 Its upgrades: everything (the author's list, then all things)
 
 **The whole account lives in `BREAKTHROUGHS.md` §1 (rewritten W-164).** This section once held a table of adjectives ("stronger again", "denser and purer"), and W-163 replaced it with invented numbers. The author rejected both. `BREAKTHROUGHS.md` now tells each change as canon tells a breakthrough: what he could do before, what he can do after, and the scene that shows it. In short:
 
@@ -106,7 +106,7 @@ The chapters show these as results: what he can do, what heals, what the smith s
 
 Each one: he endures it, absorbs it and refines it, and afterwards everything in him grows, upgrades or evolves (O082). Hengliu takes its share of every one (O052).
 
-## 6 · What the world sees (butterflies to carry when it is written)
+## 6 · The world's view (butterflies to carry when it is written)
 
 - **The Villa:** a tribulation cloud over its own summit, around the Master's disciple. The swords of the Sword Management Terrace and the disciples' own swords left their places and flew to him, so every disciple on the mountain felt it in his own hand. This cannot be kept from anyone inside the Villa. No one in Blue Wind has heard of a Sword Tribulation. The elders work out again what the Master has taken in. The Master keeps the matter inside the Villa.
 - **The Villa Mistress:** another thing about her husband's disciple that she cannot place (B-40).
@@ -114,7 +114,7 @@ Each one: he endures it, absorbs it and refines it, and afterwards everything in
 - **Outside:** a cloud over Heavenly Sword Mountain can be seen from a long way off. Who hears of it, and what they make of it, is decided when it is written.
 - **Knowledge:** a new secret, that his body calls down a tribulation at each realm. Those present learn it. The Villa at large learns only that something happened on the summit.
 
-## 7 · Where it is written
+## 7 · Its chapters
 
 | Chapter | What |
 |---|---|

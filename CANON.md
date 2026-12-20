@@ -1,4 +1,4 @@
-# CANON — how we know it
+# CANON — the evidence and its grades
 
 **Owns: the evidence.** The rows themselves live in `canon/facts.json`, one row per fact, each naming its witnesses and its grade. This file owns what a witness is, which ones we have, what is contested, what is ours, what has been withdrawn, and the index of the `canon/` folder.
 
@@ -37,7 +37,7 @@ Do not claim a witness you have not actually consulted. When a source is read, i
 
 ---
 
-## 3 · What is contested
+## 3 · Contested facts
 
 | Contest | Witnesses | Ruling |
 |---|---|---|
@@ -88,7 +88,7 @@ When two sources disagree, record the contest (§3), rule it, keep the ruling. D
 
 ---
 
-## 6 · What a chapter may spend
+## 6 · A chapter's spending limits
 
 A chapter may only spend a fact that has a row. If prose needs a fact no row holds, go back to the source and add the row first. Adaptation staging used on the page (a costume, a room, a gesture) is noted in the chapter's `canon/SCENE_COVERAGE_NNN.md` with its witness (W-04/W-05). `tools/check.py` enforces the citations.
 

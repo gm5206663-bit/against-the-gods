@@ -1,4 +1,4 @@
-# TERMS — every named term on the page, and how the page earned it
+# TERMS — every named term on the page, and the scene that earned it
 
 **Owns: the names, terms, titles and held-back reveals that may appear in chapter prose; `tools/term_check.py` (Layer 17) enforces it.**
 

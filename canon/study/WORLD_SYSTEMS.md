@@ -1,6 +1,6 @@
 # Study: the world's systems in *Against the Gods* (W-161)
 
-**Owns: what the novel says about how the world's *things* are classed, named, ranked and valued: beasts, cores, weapons, pills, herbs and materials, rings and tools, arts, mounts, places, institutions, and how people measure one another. Also how the narration shows all of it.** How power acts on people is `POWER_SYSTEM.md`. Coins and gifts in our story are `foundation/RESOURCES.md`. What I design for the places and things canon does not name is `foundation/WORLD_DESIGN.md`. The rule for the page is `WRITING.md` §14.
+**Owns: the novel's classing, naming, ranking and valuing of the world's *things*: beasts, cores, weapons, pills, herbs and materials, rings and tools, arts, mounts, places, institutions, and people's measure of one another. Also the narration's showing of all of it.** Power acting on people is `POWER_SYSTEM.md`. Coins and gifts in our story are `foundation/RESOURCES.md`. My designs for the places and things canon does not name are `foundation/WORLD_DESIGN.md`. The rule for the page is `WRITING.md` §14.
 
 Read 2026-12-01 from `Sara/study/novel/en/` (canon Ch.1–205, 226, 229–242), every line below found in the chapter it cites. Canon English is the Wuxiaworld-line translation. Its words are given where they matter ("Profound Beast", "rank", "grade").
 
@@ -128,7 +128,7 @@ In this world nothing is just a thing. A wolf is a **Common beast of some rank**
 - Metres, kilometres, hours and days in the translation (Ch.170, 171). Short times are told in the world's own idiom: "half a cup of tea's time" (Ch.90), "a few breaths of time" (Ch.146).
 - Rarity is told in the empire's history: "the first Emperor Profound beast that had been slain since an innumerable amount of years" (Ch.56); "Sky Profound Weapons; there were probably only ten in the entire Blue Wind Empire!" (Ch.186).
 
-## 13 · How the narration shows the systems
+## 13 · The systems in the narration
 
 - **First sight classifies.** Class, name, rank and meaning (§0). Then the back-reference.
 - **It measures against the onlooker.** "Even if it were a profound practitioner in the True Profound Realm, it was nearly impossible to evade" (Ch.56). "absolutely not something the four of them could handle" (Ch.171). "This was undoubtedly the greatest line-up Yun Che had faced up until now" (Ch.174).
