@@ -61,7 +61,7 @@
 
 ## How I work (the method)
 
-- **Before writing:** run `tools/brief.py` and read its §0 list. Run `tools/ensemble_brief.py` and answer "Who would naturally be there" (L54). Read the canon span in full with the manhua pages and the donghua, all three together; test a tool before calling a source unreachable (L46). Read POWER_MAP §3b before any power acts (L53). Fill the coverage inventory and "Where everyone is".
+- **Before writing:** run `tools/brief.py` and read its §0 list. Run `tools/ensemble_brief.py` and answer "Who would naturally be there" (L54). Read the canon span in full with the manhua pages and the donghua, all three together; test a tool before calling a source unreachable (L46). Read POWER_MAP §3b before any power acts (L53). Fill the coverage inventory and "The ensemble's places".
 - **While writing:** dramatize the source beats in order; keep canon apart from what we invented; Yuan drives his scenes.
 - **After writing:** `tools/run_all.py`, then a cold read against a canon page. **Green tools are not quality.**
 - **Every change moves every file it touches** in the same pass (RULES §2, §5).

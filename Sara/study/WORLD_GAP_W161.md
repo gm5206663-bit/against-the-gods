@@ -6,7 +6,7 @@ Made 2026-12-05. Read: canon Ch.42, 56, 57, 58, 134, 170–174, 203 and 230 from
 
 ---
 
-## 1 · What the author pointed at
+## 1 · The author's pointer
 
 Zhuang Kui, Chapter 22 Part 1 l.113: *"The whole Villa has heard how the Master's disciple went alone into a closed ground and killed nine wolves of a grown pack… to run mad into the valleys where boys of the True Profound Realm hunt!"*
 
@@ -14,7 +14,7 @@ The author: "when i read this, i feel like I'm reading normal World… There is 
 
 In this world a Villa elder does not talk about "wolves". He talks about **Ironback Blue Wolves**, which are **Spirit Profound Beasts**, a **pack** of them, and a leader at a given **level**. In canon's world every creature, plant, pill, weapon, place and person sits inside a system of classes, names and ranks. People think and talk in those terms. My page names the animal the way a farmer on Earth would.
 
-## 2 · How canon builds its world: every thing has a class, a name and a rank
+## 2 · Canon's world-building: every thing has a class, a name and a rank
 
 **The rule canon follows:** at first sight a thing gets its class, its name and its rank, and what that rank means. After that a short back-reference is fine.
 - Ch.56: "an ash-gray wolf as tall as a man appeared… It was a Nascent Profound Beast of the first rank. In the Scarlet Dragon Mountain Range, it was considered a menace and Elementary Profound Beasts did not dare to enter its territory." After that, "the gray wolf".
@@ -36,7 +36,7 @@ In this world a Villa elder does not talk about "wolves". He talks about **Ironb
 
 Canon's named world terms (capitalised multi-word names other than people's names) run at **20–22 per 1,000 words** in comparable stretches (Ch.31–65, 160–205, 229–242). It has 404 distinct names in Ch.31–65 and 559 in Ch.160–205.
 
-## 3 · What my pages do instead (measured)
+## 3 · My pages instead (measured)
 
 **3a · Things without class, name or rank.** In the Villa scenes (all invented by me), the wolves are almost never Ironback Blue Wolves or Profound Beasts:
 
@@ -88,7 +88,7 @@ Side by side, the same kind of scene:
 
 **3d · Where it is worst.** In the scenes canon supplies (the Che thread), canon's names come with the scene and the density is close to canon's (Chapters 15 Part 2, 18, 19 Part 1 and 20 run at 20–26 per 1,000 words). In the scenes I invent (the Villa, the wedding mule, mornings in Floating Cloud City), the world drops away. Named terms fall to 5–8 per 1,000 words in Chapters 02, 05 and 17 Part 2, against canon's 20–22.
 
-## 4 · Why: the fault is in my foundation
+## 4 · The cause: the fault is in my foundation
 
 1. **There is no catalogue of the world's things.** POWER_SYSTEM covers how power acts on people. RESOURCES covers coins and gifts. TERMS is a list of words. Nothing in the foundation says that beasts have a class and a rank, swords a grade, pills a rank, and places a name and an owner. So the records were written in ordinary words ("the third wolf"), and the chapters copied the records.
 2. **My gates charge for names and never charge for plain words.** `term_check` makes every capitalised name earn a Ledger row with a canon cite and an early-use reason (UNREGISTERED). A plain "wolf", "herbs", "the practice ground" or "a man" costs nothing and passes every gate. Every system I built pushed the prose towards the plain word.
@@ -97,7 +97,7 @@ Side by side, the same kind of scene:
 5. **W-150 fixed the people, not the world.** STYLE_GAP_W150 gave the people their voices back. It never asked whether the world around them was this world.
 6. **A small one:** lint_prose's MODERN list bans "basically", which canon's translation uses (13 per 100,000 words).
 
-## 5 · What fixing it means (for the author's choice; nothing done yet)
+## 5 · The fix (for the author's choice; nothing done yet)
 
 1. **A catalogue first, from canon's text.** A study file of the world's systems with chapter cites: beast classes and ranks and the beasts canon names in this region, cores, weapon and artifact grades, pill ranks, herbs and materials, mounts, places and institutions, and how people are measured. Every number is found in the text first.
 2. **Names for what canon does not name.** For places, offices and beasts that are mine (the Villa's grounds, the beast areas), I need a rule: use canon's name where canon has one; otherwise make a name in canon's pattern, register it in TERMS as SARA, and keep it the same everywhere. **The author's call.**

@@ -15,7 +15,7 @@ Made 2026-12-05. Read: canon Ch.161–162 (Ling Jie meets Lan Xueruo and Yun Che
 | **Xuanyuan Yufeng** | graceful, with "a meaningful smile"; quick temper ("her crescent eyebrows slanted"); sneers at her husband in private over Chu Yuechan; dotes on her sons; speaks of herself as "Yufeng" (Ch.202) | "pleasant first, cold underneath", one note in every scene |
 | **Jiang Yuan** | (the author's) playful, bold, cheeky, greedy for strength, possessive of Qing Lian, laughs and boasts (`foundation/OC.md`) | quiet, dutiful, "Yes, Master"; his best line "I learned to count", delivered flat; he rarely laughed, boasted or thought of his wife inside a scene |
 
-## 2 · What the narration does
+## 2 · The narration's habits
 
 | Canon | Mine |
 |---|---|
@@ -39,7 +39,7 @@ Canon Ch.1–60 runs a median of about 7 '!' per 1000. The chapter averages hid 
 
 35 original scenes in Chapters 01–22 fall under the floors (LIFE warnings, `python3 tools/lint_prose.py`). The numbers are only a tripwire: a scene can carry exclamation marks and still be dead. The real test is §12's reading beside canon's own scene.
 
-## 4 · Why it happened
+## 4 · The cause
 
 - My corrections for earlier complaints (no melodrama, no modern quips, no similes, no "poetic") were applied as subtraction, and I subtracted the life along with the faults. Canon is not restrained; it is loud, warm, funny and plain.
 - I wrote the Villa from my records (days, counts, receipts) and not from the people.
