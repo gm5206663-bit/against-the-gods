@@ -33,11 +33,7 @@ A tribulation is the biggest single change in his growth at each realm. A chapte
 
 ## 3 · The first three (history; SWORD_PATH §8)
 
-| # | Age | Realm established | What the page knows |
-|---|---|---|---|
-| 1 | 6 | Elementary 1 | severe internal pain (SWORD_PATH) |
-| 2 | 9 | Nascent 1 | worse than the first |
-| 3 | 13 | True 1 | the worst of his childhood; Qingyue held his hands and pressed Frozen Cloud ice into his meridians in secret (Chapter 03, O040) |
+The first came at six, when he established the first level of the Elementary Profound Realm. The page knows it only as severe pain inside him (SWORD_PATH). The second, at nine, established the first level of the Nascent Profound Realm and was worse than the first. The third, at thirteen, established the first level of the True Profound Realm. It was the worst of his childhood. Qingyue held his hands and pressed Frozen Cloud ice into his meridians in secret (Chapter 03, O040).
 
 Each of them opened entrances: "they had opened one at a time, each under a Sword Tribulation" (Chapter 06). Hengliu carries the thunder of all three.
 
@@ -98,11 +94,7 @@ The chapters show these as results: what he can do, what heals, what the smith s
 
 ## 5 · The later tribulations (forward; the law holds for every one)
 
-| # | Realm | Tier | Note |
-|---|---|---|---|
-| 5 | Earth 1 | 2 | heavier than the fourth; the law of §1 again |
-| 6 | Sky 1 | 2 → its end | closes Tier 2's three |
-| 7–9 | Emperor, Tyrant, Sovereign | 3 | the ninth completes the mortal cycle of the body (TALENT §4.3) |
+The fifth comes at the first level of the Earth Profound Realm, with the Talent at Tier 2. It is heavier than the fourth, and the law of §1 holds again. The sixth comes at the first level of the Sky Profound Realm and closes Tier 2's three. The seventh, eighth and ninth come at the Emperor, Tyrant and Sovereign Realms, at Tier 3, and the ninth completes the mortal cycle of the body (TALENT §4.3).
 
 Each one: he endures it, absorbs it and refines it, and afterwards everything in him grows, upgrades or evolves (O082). Hengliu takes its share of every one (O052).
 
@@ -116,10 +108,8 @@ Each one: he endures it, absorbs it and refines it, and afterwards everything in
 
 ## 7 · Its chapters
 
-| Chapter | What |
-|---|---|
-| 16 | the sign: True 10, the sheaths ring (written) |
-| 17 | the fourth Sword Tribulation, alternating with canon Ch.53–54 (the blood, Jasmine's tears, the Seed): **written** (W-119). The results not yet shown on the page: the six Sheath Swords, the dragon abilities, the techniques he made, the created talent of thunder, Hengliu's grade (Chapter 18) |
-| 18–19 | the results tested and seen, alternating with canon Ch.55 (Chapter 18) and Ch.56 (Chapter 19): **written** (W-123, O085; split W-129: Qiu Shouyi in Chapter 18, the rest in Chapter 19): Qiu Shouyi names a low-grade Earth Profound Artifact; six Sheath Swords and the thunder in his sword aura against Zhuang Yifan, Zhuang Kui's grandson (Spirit 7); the Villa's answer (the elders, the Master's ruling, the Villa Mistress to his face); the dragon abilities in the cultivation room. Not yet on the page: Entrance-Opening by Asking at minor (needs a patient), the paired circulation's gain (needs Qingyue), the created talent of thunder by name of its use, the joined stroke repeated |
-| 20–21 | no Sword Tribulation: Spirit 2 (day 172) and Spirit 3 (day 194) are levels inside the Spirit Profound Realm, and a tribulation comes only at a new realm (§2). The thunder taken in shows in his sword aura and in Hengliu against the pack (Chapter 21). The fifth comes when he steps into the Earth Profound Realm (§5) |
-| 22 | no Sword Tribulation: Spirit 4 (day 219, on open ground) is a level inside the Spirit Profound Realm (§2); the fifth waits at the gate of the Earth Profound Realm (§5); O088 |
+Chapter 16 gave the sign: True 10, and the sheaths ringing (written). Chapter 17 is the fourth Sword Tribulation, alternating with canon Ch.53–54 (the blood, Jasmine's tears, the Seed), **written** in W-119. It left its results for later chapters to show: the six Sheath Swords, the dragon abilities, the techniques he made, the created talent of thunder and Hengliu's grade (Chapter 18).
+
+Chapters 18 and 19 test those results and let the Villa see them, alternating with canon Ch.55 in Chapter 18 and Ch.56 in Chapter 19. Both are **written** (W-123, O085; split in W-129, with Qiu Shouyi in Chapter 18 and the rest in Chapter 19). Qiu Shouyi names a low-grade Earth Profound Artifact. Six Sheath Swords and the thunder in his sword aura meet Zhuang Yifan, Zhuang Kui's grandson, at Spirit 7. Then comes the Villa's answer: the elders, the Master's ruling, and the Villa Mistress to his face. The dragon abilities are tried in the cultivation room. Four things have not yet reached the page. Entrance-Opening by Asking at minor mastery needs a patient, and the gain in the paired circulation needs Qingyue. The created talent of thunder has not been named by its use, and the joined stroke has not been repeated.
+
+Chapters 20 and 21 bring no Sword Tribulation. Spirit 2 on day 172 and Spirit 3 on day 194 are levels inside the Spirit Profound Realm, and a tribulation comes only at a new realm (§2). The thunder he took in shows in his sword aura and in Hengliu against the pack (Chapter 21). Chapter 22 brings none either: Spirit 4, on day 219 on open ground, is a level inside the same realm (§2; O088). The fifth waits at the gate of the Earth Profound Realm (§5).

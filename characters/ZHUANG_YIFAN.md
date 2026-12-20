@@ -10,11 +10,7 @@ Not in the novel. Built to canon's scale for one of a great sect's three stronge
 
 ## 2 · In this AU
 
-| Field | Record | Label |
-|---|---|---|
-| Age, realm | twenty-two; the seventh level of the Spirit Profound Realm; fifteen years with the sword | WORKING |
-| Place | one of the inner court's first three until day 148 | WORKING (O085) |
-| Art | Moon Break, the fastest form of the Heaven's Might Absolute Sword (canon Ch.230), with a weak step at the end of the stroke | CANON (the form) + WORKING (his use) |
+Zhuang Yifan is twenty-two, at the seventh level of the Spirit Profound Realm, with fifteen years of the sword behind him (WORKING). Until day 148 he was one of the inner court's first three (WORKING, O085). His art is Moon Break, the fastest form of the Heaven's Might Absolute Sword (the form CANON, Ch.230), and in his hands it has a weak step at the end of the stroke (WORKING).
 
 ## 3 · Wants and fears (end of Chapter 23)
 

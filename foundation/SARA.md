@@ -258,6 +258,18 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **W-91:** the author left Gu Yunting to me (O064, away at the Villa), re-accepted Chapter 01 and allowed the housekeeping (git gc: 12 MB to 1.1 MB). I did not adopt the W-76 table: it was the third realm-equivalence table (L32).
 - **W-92 ("Continue"):** root files. STORY §4 still had two whispered methods and the wrong transmitter scene. README's latest chapter was Chapter 01. RULES lacked the ensemble and backing gates (now 22, 23) and the full footer format. LESSONS K14 still called Yuan an unbacked junior disciple (struck). A REVISION record for the W-80/W-86 edits to the accepted Chapter 01 had never been written. Lesson L55. This ledger is now in chronological order.
 
+### 2026-12-01 — hundred-and-forty-second pass: an affinity is a bond with an element
+
+- **The author (W-167):** "What is this even way of telling, what nonsense is this", of my "Space came with his Sword Heart Body".
+- **Done:** NATURAL_TALENTS §2.3 rewritten as connected prose in the novel's way of stating an affinity.
+- **My mistake:** I said where the affinity came from and never said what it is.
+
+### 2026-12-01 — hundred-and-forty-first pass: told as accounts
+
+- **The author (W-166):** "So do".
+- **Done:** every table in CHARACTER_STATS, TALENT, NATURAL_TALENTS and TRIBULATIONS, and all but the label key in OC, now told as connected accounts. Also the *Point | Design* tables of canon/study, STORY_AUDIT's decision table and seven character files' Field tables.
+- **My mistakes:** the W-165 report claimed quotes checked that were not, though all three proved sound. One conversion orphaned a quote in SWORD_PATH; cite_check caught it.
+
 ### 2026-12-01 — hundred-and-fortieth pass: stated, not answered
 
 - **The author (W-165):** "don't make it like questions and answers"; "you don't answering anyone, you should not".

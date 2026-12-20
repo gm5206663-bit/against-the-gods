@@ -19,7 +19,7 @@ The novel uses three words for three different things, often in one breath: "Thi
 
 **Sword force** is the gathered weight and pressure of a stroke, and it is what the air, the ground and the watchers show: "a large distortion appeared in the air as an incomparable sword force was released" (Ch.236). It pushes. It does not cut.
 
-**The Sword Mind** is how steadily the mind holds the Intent. Yuan's is "Mind stable, developing" (USER, O024). A developing Mind holds its lines for an exchange and then begins to fray. A complete one holds them as long as the energy lasts.
+**The Sword Mind** is how steadily the mind holds the Intent. Yuan's is stable and still developing (USER, O024; OC, the day-5 checkpoint). A developing Mind holds its lines for an exchange and then begins to fray. A complete one holds them as long as the energy lasts.
 
 **The Innate Sword Heart** is not a stage of anything. It is inborn, a part of the Nine-Tribulation Sword Heart Body (USER, O039). Another man's Sword Intent finds nothing in Yuan to press on, auras of fear do not take hold of him, and heart demons do not form in him (`NATURAL_TALENTS.md` §2.2).
 

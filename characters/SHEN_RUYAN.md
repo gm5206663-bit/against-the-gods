@@ -6,22 +6,11 @@
 
 ## 1 · The woman
 
-| Field | Record | Label |
-|---|---|---|
-| Name | Shen Ruyan (沈如烟) | USER (O006, name approved) |
-| Family | daughter of Shen Wenyuan, patriarch of the Shen; younger sister of Shen Ziming | WORKING (archive 27 §4) |
-| Line | one of the strongest living bearers of the Shen Scarlet Flame Dragon inheritance | WORKING (archive 27 §3) |
-| Cultivation | human Fire-Attribute cultivator; Earth Profound 2 at death | USER (O006); WORKING (archive 27 §6) |
-| Character | intelligent, self-directed, strong-willed; knew the inheritance better than most of her generation and refused the faction's claim on her marriage and child | USER (O006); WORKING |
+Shen Ruyan (沈如烟; USER, O006, the name approved) was the daughter of Shen Wenyuan, patriarch of the Shen, and the younger sister of Shen Ziming (WORKING, archive 27 §4). She was one of the strongest living bearers of the Shen Scarlet Flame Dragon inheritance (WORKING, archive 27 §3), a human Fire-Attribute cultivator who died at the second level of the Earth Profound Realm (USER, O006; WORKING, archive 27 §6). She was intelligent, self-directed and strong-willed. She knew the inheritance better than most of her generation, and she refused the faction's claim on her marriage and her child (USER, O006; WORKING).
 
 ## 2 · Her arts (WORKING, archive 27 §6)
 
-| Art | Type | What it does |
-|---|---|---|
-| Scarlet Scale Profound Art (赤鳞玄诀) | family cultivation method | runs Fire Profound Energy through the meridians and uses the dragon nature to harden the body |
-| Scarlet Scale Guard (赤鳞护身) | defensive skill | overlapping scale-shaped layers of Fire energy close to the body; not literal scales |
-| Coiling Dragon Flame (盘龙焰) | attack / covering skill | a curling stream of Fire that forces a foe to move and covers a retreat; cannot hold a stronger cultivator |
-| Scarlet Dragon Veil (赤龙隐幕) | last art | spends her remaining dragon vitality to lay a thin hidden shell that masks heat and Dragon Aura; it hid Yuan under the stone shelf and cost her life |
+Her family's cultivation method was the **Scarlet Scale Profound Art** (赤鳞玄诀). It runs Fire Profound Energy through the meridians and uses the dragon nature to harden the body. From it she drew the **Scarlet Scale Guard** (赤鳞护身), overlapping scale-shaped layers of Fire energy laid close to the body; they are not literal scales. Her attacking and covering skill was **Coiling Dragon Flame** (盘龙焰), a curling stream of Fire that forces a foe to move and covers a retreat, though it cannot hold a stronger cultivator. Her last art was the **Scarlet Dragon Veil** (赤龙隐幕). It spends the remaining dragon vitality to lay a thin hidden shell that masks heat and Dragon Aura. It hid Yuan under the stone shelf, and it cost her life.
 
 ## 3 · Her love
 

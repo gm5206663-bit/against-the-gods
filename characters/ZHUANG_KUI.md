@@ -10,11 +10,7 @@ Not in the novel. Built to canon's scale for a sect elder of a great sect: middl
 
 ## 2 · In this AU
 
-| Field | Record | Label |
-|---|---|---|
-| Age, realm | a hundred and twenty; the middle levels of the Earth Profound Realm | WORKING |
-| Line | his line has trained more inner disciples than any other elder's; Shao Kuan and Fang Lie train under it; his grandson Zhuang Yifan is its best | WORKING (O086) |
-| Position | that the Master's line take no one below the Spirit Profound Realm; his line's place at the top of the inner court | WORKING (O078) |
+Zhuang Kui is a hundred and twenty years old and stands in the middle levels of the Earth Profound Realm (WORKING). His line has trained more inner disciples than any other elder's. Shao Kuan and Fang Lie train under it, and his grandson Zhuang Yifan is its best (WORKING, O086). He holds that the Master's line should take no one below the Spirit Profound Realm, and he guards his own line's place at the top of the inner court (WORKING, O078).
 
 ## 3 · Wants and fears (end of Chapter 23)
 

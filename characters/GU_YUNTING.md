@@ -10,15 +10,11 @@ Not in the novel. He is a Heavenly Sword Villa elder of this story, built to can
 
 ## 2 · In this AU
 
-| Field | Record | Label |
-|---|---|---|
-| Rank | elder; Sky Profound (level not fixed) | WORKING |
-| History | trained beside Jiang Yancheng; knows the Returning Current Profound Art | WORKING |
-| First meeting | Yuan about fifteen, in Floating Cloud City on other business; Xiao Lie showed him Hengliu and the boy's practice | USER (O020) |
-| The test | Hengliu; the Five Returning Forms in sequence; real Sword Intent; Gu attacked from shifting angles and never committed, and Yuan dropped his planned finish and changed his footwork. That was the pass | WORKING |
-| Recommendation | reported to the Villa Master, who came to see for himself | USER (O053) |
-| The wedding days | away at the Villa; his word came with Ling Wugou; the white-jade sword-token he left with Xiao Lie carried the word of the hall | SARA (delegated, W-91; O064, O065) |
-| Now | teaches Yuan on the Master's behalf; gives or withholds leave for the herb gardens, the beast areas and the southern valleys; judges his matches | WORKING (O077) |
+Gu Yunting is an elder of Heavenly Sword Villa in the Sky Profound Realm; his level is not fixed (WORKING). He trained beside Jiang Yancheng and knows the Returning Current Profound Art (WORKING).
+
+He first met Yuan when the boy was about fifteen. He had come to Floating Cloud City on other business, and Xiao Lie showed him Hengliu and the boy's practice (USER, O020). He tested him there with Hengliu, the Five Returning Forms in sequence and real Sword Intent. Gu attacked from shifting angles and never committed, and Yuan dropped his planned finish and changed his footwork. That was the pass (WORKING). Gu reported it to the Villa Master, who came to see for himself (USER, O053).
+
+Through the wedding days he was away at the Villa. His word came with Ling Wugou, and the white-jade sword-token he had left with Xiao Lie carried the word of the hall (SARA, delegated W-91; O064, O065). Now he teaches Yuan on the Master's behalf, gives or withholds leave for the herb gardens, the beast areas and the southern valleys, and judges his matches (WORKING, O077).
 
 
 ## 3 · Wants and fears (end of Chapter 23)

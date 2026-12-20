@@ -126,14 +126,14 @@ A realm below Qingyue's at the tournament is not a weakness, because "almost inv
 
 ## 6 · Questions I can answer myself (OPEN-18), and the answers I have chosen
 
-| Q | Question | My decision (WORKING) |
-|---|---|---|
-| Q1 | Does Yuan ask the Villa to look for Che? | **Yes, once, in the third month.** The answer, true at the time, is that no youth called Yun Che has reached New Moon City. He writes it to no one in Floating Cloud City, so as not to frighten Lingxi. The silence becomes his worry, which he does not show. |
-| Q2 | Does Floating Cloud City hear of the ceremony? | **Yes, by the second caravan.** Lingxi's second letter (Ch20) carries the city's change: the Clan Master's house shut and quiet; Elders calling at Xiao Lie's gate. Xiao Lie's own line in the letter is brief and dry. |
-| Q3 | Does Yuan have a bloodline method? | **No.** His mother's Scarlet Scale Profound Art died with her. His manifestations grow by blood, tribulation and the Talent. A method may come later by a real cause (the Shen faction, a dragon legacy). Never by convenience. |
-| Q4 | Does the Shen faction learn of him? | **Not yet.** The ceremony's name is a slow trace. I record it in WORLD_STATE E09 with its trigger (a Villa disciple of Yancheng's name heard in the north) and leave it held. It may only move with a cause on the page. |
-| Q5 | Does the Terrace sword get chosen? | **He refuses it on the page.** "Hengliu is enough!" (Chapter 16). Every sword on the Terrace has already flown to him once, and the elders "asked whose swords they are" (Chapter 19) is answered by his refusal. That is a reputation step and a choice in his own voice. |
-| Q6 | The profound silk vest? | **It turns a beast's claw** in the first Spirit Profound hunt, and he sends Ling Wugou his thanks. |
+My decisions on six open points (WORKING):
+
+- **The search for Che.** Yuan asks the Villa to look for Che once, in the third month. The answer, true at the time, is that no youth called Yun Che has reached New Moon City. He writes it to no one in Floating Cloud City, so as not to frighten Lingxi, and the silence becomes a worry he does not show.
+- **The ceremony's news at home.** Floating Cloud City hears of the ceremony by the second caravan. Lingxi's second letter (Chapter 20) carries the city's change: the Clan Master's house shut and quiet, and Elders calling at Xiao Lie's gate. Xiao Lie's own line in the letter is brief and dry.
+- **A bloodline method.** He has none. His mother's Scarlet Scale Profound Art died with her, and his manifestations grow by blood, tribulation and the Talent. A method may come later by a real cause, such as the Shen faction or a dragon legacy, never by convenience.
+- **The Shen faction.** It has not learned of him yet. The ceremony's naming of him is a slow trace, recorded in WORLD_STATE E09 with its trigger (a Villa disciple of Yancheng's name heard in the north) and held. It moves only with a cause on the page.
+- **The Terrace sword.** He refuses it on the page: "Hengliu is enough!" (Chapter 16). Every sword on the Terrace has already flown to him once, and his refusal answers the elders who "asked whose swords they are" (Chapter 19). It is a step in his reputation and a choice in his own voice.
+- **The profound silk vest.** It turns a beast's claw in his first Spirit Profound hunt, and he sends Ling Wugou his thanks.
 
 ---
 

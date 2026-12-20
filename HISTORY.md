@@ -4,6 +4,43 @@
 
 ---
 
+## 142nd pass · W-167 · 2026-12-01 · the space affinity told as the world tells an affinity
+
+The author asked what Yuan can do with his space affinity. My answer opened "Space came with his Sword Heart Body". He quoted it back: "What is this even way of telling, what nonsense is this".
+
+**My mistakes first:**
+1. **"Space came with his Sword Heart Body" says nothing.** It treats space as an object that arrived with something else. The novel never talks that way. An affinity is a bond between a man's Profound Strength and an element: "an extremely strong affinity to fire" (Ch.115), arts mastered "twice the results in half the time" (Ch.112). My answer never said what the affinity *is*.
+2. **The answer was talk about the files** ("You ruled", "the files say", "Nothing in between is fixed yet") instead of telling him about Yuan.
+3. **The same fault was in the file.** NATURAL_TALENTS §2.3 was bold-label bullets (*Source:*, *At sixteen:*, *Now:*, *In a scene:*, *Grows into:*), and its account said "Space shows in his sense of distance".
+
+**Done:** NATURAL_TALENTS §2.3 rewritten as connected prose. It states the affinity as the novel states one, then its effects, then each scene in order (Chapters 07, 16, 19, 20, 21, 22, 23), then its limits and where it grows. The quotes are checked: Ch.112 and Ch.115 in the canon text, and "like fire affinity" in AUTHOR_WORDS l.274.
+
+**Still owed:** P-033 as listed in the 141st pass. The other bold-label bullets in NATURAL_TALENTS §2 and elsewhere are the same fault.
+
+## 141st pass · W-166 · 2026-12-01 · form-tables told as accounts (first part)
+
+The author (W-166), answering the W-165 report that said the form-tables were still owed: "So do".
+
+**My mistakes first:**
+1. **The W-165 report said every quote had been re-checked. It had not.** Three quote_check hits were still open: PROFOUND_ENERGY "the newly widened veins", SWORD_PATH "Ling Jie's arm went numb to the shoulder" and BREAKTHROUGHS "dense and heavy". I have now checked them. All three are on our own pages, correctly cited (Chapter 18 l.40, Chapter 20 Part 1 l.112, Chapter 17 Part 2), and the Ch.192 line beside the first is in the canon text. The report's claim was still made before the check.
+2. **Turning one table into prose broke a quote somewhere else.** SWORD_PATH quoted "Mind stable, developing" from OC's old Field table. When the table became prose the words were gone, and cite_check found the quote NOWHERE. SWORD_PATH now states it plainly and cites O024 and OC's day-5 checkpoint.
+3. **The dates.** These records carry 2026-12-01, the session date I am given. The machine clock and the commits read 2026-12-18 and 2026-12-20 for W-162 to W-165. I have changed no date. The author can tell me which to use.
+4. **The bold-label bullets were not touched.** Bullets of the form "**Help:** …" in TRIBULATIONS and other files are the same label-and-answer habit in a different shape.
+
+**Done (P-033, first part; P-032 power files):**
+- Rewritten as connected prose, labels kept inline in parentheses:
+  - `foundation/CHARACTER_STATS.md`: every table. §1 and §2 are now told person by person, §3 as the ravine, §4 track by track, §5.1 axis by axis, and §5.3 as the fights in order. §5.4 is his modes and §6 the seven causes.
+  - `foundation/TALENT.md`: all twelve tables, the §9 growth record among them, now told chapter by chapter.
+  - `foundation/NATURAL_TALENTS.md` and `foundation/TRIBULATIONS.md`: every table.
+  - `foundation/OC.md`: the Field, Appearance and both checkpoint tables, the personality table and the Placed OCs table. Only the authority-label key remains.
+  - `foundation/STORY_AUDIT.md`: the six-point decision table.
+  - canon/study: the *Point | Design* tables of BODIES, DRAGONS, HEAVENLY_SWORD_VILLA, TRIALS (four) and XIA_QINGYUE_LIFE.
+  - characters/: the Field tables of GU_YUNTING, HAN_SONG, QIU_SHOUYI, ZHUANG_KUI, ZHUANG_YIFAN, JIANG_YANCHENG and SHEN_RUYAN; JIANG_YANCHENG's sword bullets; SHEN_RUYAN's Art table.
+- Headings restated where they named a form: CHARACTER_STATS §5.3 *The fights so far*, §5.4 *His modes at Spirit 2, and the reach of Space*; TALENT §9 *His record*, §9.3 *His growth, chapter by chapter*; NATURAL_TALENTS §3.3 *His created talents*.
+- Gates: run_all 0 FAIL / 27 WARN; cite_check NOWHERE 0; selftest 104 mutations, 0 problems; QFORM PASS.
+
+**Still owed (P-033):** the remaining character-file tables (about 540 table lines across thirty-six files; MINOR_CAST, README, SITU_XUAN, XIA_QINGYUE, XIAO_CHE and the rest), then POWER_MAP, TECHNIQUES, RESOURCES, WORLD_DESIGN, FACT_AUDIT, STORY_AUDIT's other tables, VILLA_THREAD_PLAN, CAST and BUTTERFLY. The machine ledgers (KNOWLEDGE's Ledger, TERMS, TECHNIQUES's main table) are read by gates. Each will be converted together with its tool, or kept and named as a ledger. The bold-label bullets come after the tables.
+
 ## 140th pass · W-165 · 2026-12-01 · no file framed as questions and answers
 
 The author (W-165), twice. First: "Thing's never we questions and answers, it's completely wrong way". Then, pointing at two titles, *what Yuan's Sword Intent is, and the sword arts he holds* and *what each of Yuan's breakthroughs changed*: "you don't answering anyone, you should not, you should update files and correct and others All things, don't make it like questions and answers".

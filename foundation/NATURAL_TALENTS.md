@@ -16,12 +16,7 @@ A natural talent is an inborn aptitude. In the novel, a cultivator's talent is j
 
 Yuan's natural talents come from four places:
 
-| Source | Talents it gives |
-|---|---|
-| Profound Veins and Profound Entrances | cultivation talent |
-| Nine-Tribulation Sword Heart Body (O004) | sword talent; Metal and Space affinity; weapon resonance |
-| Scarlet Flame True Dragon bloodline (O005) | Fire affinity; dragon physique |
-| Born with him | comprehension (*approved*) |
+His Profound Veins and Profound Entrances give him his cultivation talent. The Nine-Tribulation Sword Heart Body (O004) gives his sword talent, his Metal and Space affinity and his weapon resonance. The Scarlet Flame True Dragon bloodline (O005) gives his Fire affinity and his dragon physique. His comprehension was born with him (*approved*).
 
 Life adds more: talents the Adaptation Talent **creates** from repeated experience (§3), and bloodlines, energies or inheritances he acquires, which it can **fuse** with his own (O032).
 
@@ -60,11 +55,15 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 
 ### 2.3 Metal and Space affinity
 
-- **Source:** Nine-Tribulation Sword Heart Body (O004).
-- **At sixteen:** both are inborn and active, the way Fire is active from his blood (O033). Metal shows in his sword work. Space shows in his sense of distance and position.
-- **Now (end of Chapter 23, W-149):** **Space sense used to lay a formation for the first time:** at a hundred and fifty silhouettes he could no longer watch them all, laid them by the sense he had always had of where things stood around him, and it held to two hundred (day 228). **End of Chapter 22:** **narrowed under concentration for the first time** (day 206): turned up one gully only, it reaches further along that line than across a square, and finds a wolf lying still under a fallen pine three hundred paces up (`CHARACTER_STATS.md` §5.4). Before it: Space knows where all twelve wolves are, and the two that go up over the wall of the cleft (Chapter 21); every silhouette of Elegant Upheaval held on three sides (Chapter 20); a practice square of about a hundred people (Chapter 19).
-- **In a scene:** a blade's edge holds better in his hands. He knows where everyone in a room stands without turning. His cut arrives exactly where he meant it, at the distance he meant. A gap in a guard looks wider to him than to others.
-- **Grows into:** Metal Intent and Space Intent, then their laws. Space grows with use; no tier unlocks it. Its far end is Myriad Swords' spatial cut (O010).
+Besides the fire in his blood, Jiang Yuan's Profound Strength has an affinity to two elements, metal and space. He was born with both, as part of the Nine-Tribulation Sword Heart Body (O004). Both have been active in him from birth, as fire is active in a True Dragon's blood (USER, O033; the author, W-31: "like fire affinity"). In this world an affinity is a bond between a man's Profound Strength and an element. The novel speaks of a profound strength with "an extremely strong affinity to fire" (Ch.115), and of a blood that lets a man "master fire attribute profound arts and yield twice the results in half the time" (Ch.112).
+
+His affinity to metal is why an edge holds better in his hands and his sword aura cuts deeper than another's at his realm. His affinity to space is why he always knows where things stand around him and how far off they are, as a man knows where his own hands are, without looking and without probing anyone's energy. It is also why his cut arrives at exactly the distance he meant, and why a gap in a guard looks wider to him than to anyone else.
+
+The page has shown it growing. At the clan gate he knew to the inch where Xiao Yunhai's palm was behind his head, and he did not turn (Chapter 07). On a slope of loose stone in the beast areas he stopped, having seen and heard nothing, because he knew where five beasts stood among the pines above him and that a sixth lay flat in the grass behind a rock (Chapter 16). On the practice square he placed all of about a hundred disciples at once, Zhuang Yifan behind his back among them (Chapter 19). Ling Yun moved too fast for his eyes, so he stopped using his eyes, knew where Ling Yun was in the yard, and went along the line of the stroke instead of across it. Against Elegant Upheaval he held every silhouette on three sides of him at once (Chapter 20). Halfway up a slope in the southern valleys he knew where all twelve Ironback Blue Wolves lay, two hundred metres off in the grass, before one of them showed itself, and he chose the cleft to fight from by it (Chapter 21).
+
+In a gully choked with fallen pines it broke up and showed him only what was near. He turned it up the gully alone, and along that one line it went much further than it reaches across a square. Three hundred paces up it found a wolf lying still under the roots of a fallen pine. While it was narrowed it held that line and lost his sides (Chapter 22). When his own Elegant Upheaval passed a hundred and fifty silhouettes and his eyes could no longer follow them, he laid the lines by his sense of where things stand, and it held to two hundred (Chapter 23).
+
+It tells him where an Earth Profound master is, not what that master is about to do (Ling Yun, Chapter 20). So far it is a sense and a precision. It does not move him, open space, cut space or hide anything. It deepens with use, and no tier unlocks it. Metal and space each grow toward their Intent and then their laws. At the far end of the space affinity stands the last form of Myriad Swords Return to Origin, whose strike cuts spatial barriers (USER, O010).
 
 ### 2.4 Weapon resonance
 
@@ -108,13 +107,7 @@ Life adds more: talents the Adaptation Talent **creates** from repeated experien
 
 When Yuan does something again and again with genuine desire, the Adaptation Talent first improves the skill. Then the skill becomes instinct, and the instinct becomes a natural talent, part of him exactly as if he had been born with it.
 
-| Stage | What it means |
-|---|---|
-| 1 · Practice | He does it for real, repeatedly, and wants it |
-| 2 · Skill | He becomes good at it faster than others would |
-| 3 · Instinct | It comes without thought |
-| 4 · Natural talent | An innate aptitude, permanent, part of his body and soul |
-| 5 · Growing talent | It grows with him from then on, like his inborn talents |
+It begins in practice: he does it for real, repeatedly, and wants it. Practice becomes skill, and he grows good at it faster than others would. Skill becomes instinct, and it comes without thought. Instinct becomes a natural talent, an innate aptitude, permanent, part of his body and soul. From then on it is a growing talent and rises with him like his inborn talents. The stages are numbered one to five in that order.
 
 **Rules:**
 
@@ -124,40 +117,33 @@ When Yuan does something again and again with genuine desire, the Adaptation Tal
 - It grows with Yuan through every later tier of the Adaptation Talent.
 - It may join an inborn talent and strengthen it (example: vein treatment joins his cultivation talent).
 
-### 3.2 Likely in arc 1 (written in arc 1; the stage each reached is in the §3.3 ledger, current to Chapter 23)
+### 3.2 Likely in arc 1 (written in arc 1; the stage each reached is in §3.3, current to Chapter 23)
 
-| Repeated experience | Natural talent it can become | When |
-|---|---|---|
-| Opening and purifying Qingyue's 33 sealed entrances on nights 2–4 (O019, O061) | perceiving and treating Profound Veins | begun (Chapters 06–07) |
-| Paired circulation with Qingyue (O017, O022) | harmony in dual cultivation; ease with ice-natured energy | from the wedding night onward |
-| Physical intimacy with Qingyue, again and again | a natural talent in intimacy | after adulthood (O022) |
-| Facing the same fighting style many times | reading that style | whenever it happens |
-| Working with the smith on Hengliu (O014, O016) | forging | if he keeps at it; at the end of Chapter 22 (unchanged since Chapter 20) he has worked the bellows two days while Qiu Shouyi re-laid the pattern (Chapter 20), not yet a practice |
+Opening and purifying Qingyue's thirty-three sealed entrances on nights 2–4 (O019, O061) can become a talent for perceiving and treating Profound Veins, and it has begun (Chapters 06–07). Paired circulation with Qingyue from the wedding night onward (O017, O022) can become harmony in dual cultivation and ease with ice-natured energy. Physical intimacy with Qingyue, again and again, can become a natural talent in intimacy after adulthood (O022). Facing the same fighting style many times can become the reading of that style, whenever it happens. Working with the smith on Hengliu (O014, O016) can become forging if he keeps at it. At the end of Chapter 22, unchanged since Chapter 20, he has worked the bellows for two days while Qiu Shouyi re-laid the pattern (Chapter 20), which is not yet a practice.
 
-### 3.3 Ledger
+### 3.3 His created talents
 
-| Natural talent | From | Stage (§3.1) | First seen | Latest change |
-|---|---|---|---|---|
-| Harmony in paired circulation (ice beside fire) | created by the Adaptation Talent from contact with Qingyue's cold: seven, thirteen, the wedding sedan, the first paired circulation (WORKING, OPEN-18) | 1 · Practice | Chapter 03 (the sedan: heat and cold lie side by side without fighting) | Chapter 04: a whole night of paired circulation; her current refined into his own and returned; True 3 → 4. Chapters 06–07: the Scarlet Flame thread takes on her cold and runs beside her current ("ran beside her Frozen Cloud Profound Energy without resistance", Chapter 07). Chapter 11 (dawn, day 5; O072): grown once more, and carrying her energy through it he opens six of Chu Yueli's sealed entrances (B-37). Chapter 12: alone, without her, it does not run (B-37). No change since: she is at Frozen Cloud (W-137 audit) |
-| Perceiving and treating Profound Veins | created by the Adaptation Talent from opening her entrances (O019, O061) | 1 · Practice | Chapter 06 (the map of all 54 and the first opening) | Chapter 07: fourteen in one night, each needle set at the right depth without searching; he stops before a fifteenth would tear her channels. Chapters 08–10: the last of her entrances opened on nights 3–4; Chapter 11: Chu Yueli examines all fifty-four and names the Heavenly God's Spiritual Veins (O070), and six of her own are opened through the paired circulation (B-37). Since the fourth Sword Tribulation his sense of another's channels is finer (TRIBULATIONS §4.4). Not used at the Villa yet (STORY_AUDIT A15) |
-| Thunder (taking in and refining tribulation thunder) | created by the Adaptation Talent from four Sword Tribulations' thunder taken in and refined (O083; TRIBULATIONS §4.4) | 2 · Skill | Chapter 17 (the nine strokes carried round by the Returning Current and refined) | Chapter 19: the thunder in his sword aura numbs Zhuang Yifan's sword arm from fingers to shoulder; Chapter 18: Hengliu's thunder numbs the arm of whoever reads its pattern; Chapter 21: a second-stage stroke with the thunder goes through a grown Ironback Blue Wolf's iron ridge and spine, where at True 9 the blade slid off a back like it (Chapter 16) |
-| Reading a style met many times (Ling Jie's) | created by the Adaptation Talent from facing Ling Jie most mornings for four months (§3.2 "facing the same fighting style many times") | 1 · Practice | Chapter 16 (in the first weeks Ling Jie sometimes took one exchange of three; from the third month he took none) | Chapter 20: on day 149 he expects Ling Jie to open with the first stage of the Heaven's Might Sword Art, and Ling Jie does (Ling Jie has also learned where Backwash will meet him). Not yet entered before this audit (W-137); the rebuild shows it as a scene (STORY_AUDIT A15); Chapter 23: tells Ling Jie his crossings are down to two from three (day 228) |
+**Harmony in paired circulation, ice beside fire,** is created by the Adaptation Talent from his contact with Qingyue's cold: at seven, at thirteen, in the wedding sedan, and in the first paired circulation (WORKING, OPEN-18). It stands at the first stage, practice. It was first seen in Chapter 03, in the sedan, where heat and cold lay side by side without fighting. In Chapter 04 a whole night of paired circulation refined her current into his own and returned it, and he rose from True 3 to 4. In Chapters 06–07 the Scarlet Flame thread took on her cold and ran beside her current, "ran beside her Frozen Cloud Profound Energy without resistance" (Chapter 07). At dawn on day 5 (Chapter 11, O072) it grew once more, and carrying her energy through it he opened six of Chu Yueli's sealed entrances (B-37). In Chapter 12, alone, it did not run (B-37). It has not changed since, because she is at Frozen Cloud (W-137 audit).
+
+**Perceiving and treating Profound Veins** is created by the Adaptation Talent from opening her entrances (O019, O061), and stands at the first stage, practice. It was first seen in Chapter 06, with the map of all fifty-four and the first opening. In Chapter 07 he opened fourteen in one night, each needle set at the right depth without searching, and stopped before a fifteenth would have torn her channels. In Chapters 08–10 he opened the last of her entrances on nights 3 and 4. In Chapter 11 Chu Yueli examined all fifty-four and named the Heavenly God's Spiritual Veins (O070), and six of her own were opened through the paired circulation (B-37). Since the fourth Sword Tribulation his sense of another's channels is finer (TRIBULATIONS §4.4). He has not used it at the Villa yet (STORY_AUDIT A15).
+
+**Thunder**, the taking in and refining of tribulation thunder, is created by the Adaptation Talent from four Sword Tribulations' thunder taken in and refined (O083; TRIBULATIONS §4.4). It stands at the second stage, skill. It was first seen in Chapter 17, when the Returning Current carried the nine strokes round and refined them. In Chapter 18 Hengliu's thunder numbed the arm of whoever read its pattern. In Chapter 19 the thunder in his sword aura numbed Zhuang Yifan's sword arm from fingers to shoulder. In Chapter 21 a second-stage stroke with the thunder went through a grown Ironback Blue Wolf's iron ridge and spine, where at True 9 his blade had slid off a back like it (Chapter 16).
+
+**Reading a style met many times**, Ling Jie's, is created by the Adaptation Talent from facing Ling Jie most mornings for four months (§3.2), and stands at the first stage, practice. It was first seen in Chapter 16. In the first weeks Ling Jie sometimes took one exchange of three, and from the third month he took none. In Chapter 20, on day 149, Yuan expected Ling Jie to open with the first stage of the Heaven's Might Sword Art, and Ling Jie did, though Ling Jie had also learned where Backwash would meet him. This talent was not entered here before the W-137 audit, and the rebuild shows it as a scene (STORY_AUDIT A15). In Chapter 23, on day 228, he told Ling Jie his crossings were down from three to two.
 
 ---
 
 ## 4 · Growth by tier
 
-The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them. Each Sword Tribulation raises every one of them at once, because he absorbs and refines the tribulation and the Talent carries it into everything (the author, W-117, O082). The fourth (Tier 1 → 2) is set out talent by talent in `TRIBULATIONS.md` §4.4, with a new created talent of thunder (O083). The table shows the likely direction. Opportunities, change and fusion can alter any of it (O032).
+The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rises with them. Each Sword Tribulation raises every one of them at once, because he absorbs and refines the tribulation and the Talent carries it into everything (the author, W-117, O082). The fourth (Tier 1 → 2) is set out talent by talent in `TRIBULATIONS.md` §4.4, with a new created talent of thunder (O083). What follows is the likely direction. Opportunities, change and fusion can alter any of it (O032).
 
-| Talent | Tier 1 (left at Chapter 17) | Tier 2 (now) | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Cultivation | 54 entrances open; True 3 → 4 (True 5 on night 4; True 10 at the first snow, O081) | Spirit–Sky (**now**: Spirit 4 since day 219, Chapter 22, O088; Spirit 3 on day 194, Chapter 21, O087; Spirit 1 at the fourth Sword Tribulation, Chapter 17) | Emperor–Sovereign | Divine realms |
-| Sword | Intent strong; Mind developing; tribulations 1–3 | Mind complete; tribulations 4–6 (**now**: the fourth passed; six Sheath Swords; Intent carries the thunder) | Domain; tribulations 7–9 | Sword laws |
-| Metal and Space | both active: Metal in the edge, Space in distance and position (O033) | both deepen with use | Both at Intent | Both at law |
-| Weapon resonance | all weapons answer; Hengliu used | many blades | command of many blades | weapons answer his will |
-| Fire | broad resistance; easy Fire arts | Scarlet Flame fire | Fire Intent | Fire laws |
-| Dragon physique | seven manifestations, initial | manifestations grow (**now**: minor since Chapter 17; first in a fight against the pack, Chapter 21) | open (O032) | open (O032) |
-| Comprehension | arts and forms | Intent | laws | the Great Dao |
+His **cultivation** talent at Tier 1, which he left in Chapter 17, opened all fifty-four entrances and carried him from True 3 to 4, to True 5 on night 4 and True 10 at the first snow (O081). At Tier 2 it carries him through the Spirit, Earth and Sky Profound Realms. He is **now** at Spirit 4, since day 219 (Chapter 22, O088), after Spirit 3 on day 194 (Chapter 21, O087) and Spirit 1 at the fourth Sword Tribulation (Chapter 17). At Tier 3 it reaches from the Emperor to the Sovereign Realm, and at Tier 4 the divine realms.
+
+His **sword** talent at Tier 1 held a strong Intent and a Mind still developing, through tribulations one to three. Tier 2 brings the Mind complete through tribulations four to six. **Now** the fourth is passed, he has six Sheath Swords, and the Intent carries the thunder. Tier 3 brings the Domain through tribulations seven to nine, and Tier 4 the laws of the sword.
+
+**Metal and Space** were both active at Tier 1, Metal in the edge, Space in distance and position (O033). At Tier 2 both deepen with use, at Tier 3 both reach Intent, and at Tier 4 both reach law. **Weapon resonance** made every weapon answer him at Tier 1, though he used only Hengliu. It reaches many blades at Tier 2, command of many blades at Tier 3, and weapons that answer his will at Tier 4. **Fire** gave him broad resistance and easy Fire arts at Tier 1. It becomes Scarlet Flame fire at Tier 2, Fire Intent at Tier 3 and the laws of fire at Tier 4.
+
+His **dragon physique** held seven manifestations at initial mastery at Tier 1. They grow at Tier 2; **now** they have stood at minor mastery since Chapter 17 and were first used in a fight against the pack (Chapter 21). Tiers 3 and 4 stay open (O032). His **comprehension** works on arts and forms at Tier 1, on Intent at Tier 2, on laws at Tier 3 and on the Great Dao at Tier 4.
 
 ---
 
@@ -168,4 +154,4 @@ The tiers are the Adaptation Talent's (`TALENT.md` §4). Each inborn talent rise
 - Every reaction to Yuan accounts for his talent and his looks (O031).
 - A created talent appears in the prose only after the repetition is on the page.
 
-**After each chapter:** update §2 if an inborn talent changed; move any created talent through §3.3; log the growth in `TALENT.md` §9.
+**After each chapter:** update §2 if an inborn talent changed; move any created talent on through §3.3; log the growth in `TALENT.md` §9.

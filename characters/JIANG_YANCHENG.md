@@ -6,25 +6,17 @@
 
 ## 1 · The man
 
-| Field | Record | Label |
-|---|---|---|
-| Name | Jiang Yancheng (江延成) | USER (O006, name approved) |
-| Family | the Jiang family: modest, respected Blue Wind cultivators with a sword tradition; no hidden treasure, no great clan behind them | WORKING (archive 27 §2) |
-| Sect | Heavenly Sword Villa, entered young on sword talent; a respected swordsman, trusted with serious work and with teaching basics; not an elder, never near the sacred swords; never of the Master's line (he said it had too many rules, Gu Yunting, Chapter 14) | USER (O006); WORKING (archive 28 §1) |
-| Realm at death | Earth Profound 4; about thirty-five | WORKING (archive 27 §7) |
-| Friends | Xiao Lie; Xia Hongyi; Gu Yunting trained alongside him; Seventh Uncle Liu, his hunting friend, who never let him carry the heavier pack (toasted first at the wedding, Chapter 04) | USER; WORKING (archive 30 §1) |
-| Wife | Shen Ruyan, chosen against her family's faction | USER (O006) |
+Jiang Yancheng (江延成; USER, O006, the name approved) came of the Jiang family, modest and respected Blue Wind cultivators with a sword tradition, with no hidden treasure and no great clan behind them (WORKING, archive 27 §2). He entered Heavenly Sword Villa young on his sword talent and became a respected swordsman, trusted with serious work and with teaching the basics. He was never an elder, never near the sacred swords, and never of the Master's line, which he said had too many rules (Gu Yunting, Chapter 14; USER, O006; WORKING, archive 28 §1). He died at the fourth level of the Earth Profound Realm, at about thirty-five (WORKING, archive 27 §7).
 
-## 2 · His sword
+His friends were Xiao Lie and Xia Hongyi. Gu Yunting trained alongside him, and Seventh Uncle Liu, his hunting friend, never let him carry the heavier pack and was toasted first at the wedding (Chapter 04; USER; WORKING, archive 30 §1). He married Shen Ruyan against her family's faction (USER, O006).
 
-- **Returning Current Profound Art (回川玄诀):** keeps Profound Energy returning steadily through the arms and sword hand. A swordsman's cultivation method, not a law that bends any attack.
-- **Returning Current Sword Intent (回川剑意):** keeps his sword line whole through every change of angle and contact. Not water power.
-- **The principle:** test the opponent, turn their blade off its strongest line, step outside it, return along the line they opened, then finish with everything gathered. Strong against heavy direct attackers; weak against several angles at once or a foe who will not commit.
-- **Five Returning Forms (五回剑式):** Opening Current (启流), Backwash (回涌), Divided River (分川), Cut the Shoal (断汊), Return to the Deep (归渊). Linked in one exchange they are **Five Returns, One Severing (五回一断)**, his strongest stroke.
-- **Sword Mind:** firm and tested, not perfected.
-- **Hengliu Sword (衡流剑):** forged for him by Qiu Shouyi after his old sword kept breaking at the end of the Severing; paid for with years of Villa service. Full record: `foundation/SWORD_PATH.md`.
+## 2 · His sword (WORKING, archive 28)
 
-All WORKING (archive 28).
+His cultivation method was the **Returning Current Profound Art** (回川玄诀). It keeps Profound Energy returning steadily through the arms and the sword hand: a swordsman's method, not a law that bends any attack. His **Returning Current Sword Intent** (回川剑意) kept his sword line whole through every change of angle and contact. It is not a water power. Yuan's Intent grew from it into something of his own (`foundation/SWORD_PATH.md` §3).
+
+He fought by one principle. Test the opponent, turn his blade off its strongest line, step outside it, return along the line he opened, then finish with everything gathered. It made him strong against heavy direct attackers and weak against several angles at once, or against a man who would not commit. His five forms carry that principle: Opening Current (启流), Backwash (回涌), Divided River (分川), Cut the Shoal (断汊) and Return to the Deep (归渊). Linked in one exchange they are **Five Returns, One Severing** (五回一断), his strongest stroke. His Sword Mind was firm and tested, not perfected.
+
+Qiu Shouyi forged **Hengliu** (衡流剑) for him after his old sword kept breaking at the end of the Severing, and he paid for it with years of Villa service. Its full record is in `foundation/SWORD_PATH.md` §7.
 
 ## 3 · Character
 

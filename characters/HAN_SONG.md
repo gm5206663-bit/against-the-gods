@@ -10,11 +10,7 @@ Not in the novel. Built to canon's scale for an old sect elder: late Earth Profo
 
 ## 2 · In this AU
 
-| Field | Record | Label |
-|---|---|---|
-| Age, realm | more than a hundred and forty; the late levels of the Earth Profound Realm | WORKING |
-| History | taught the sword in the outer court when Jiang Yancheng came up; one of the elders who trained beside Yancheng's generation | WORKING (B-43) |
-| Charge | keeps the Sword Manual Pavilion (its fourth floor, Chapter 16) | WORKING (O080) |
+Han Song is more than a hundred and forty years old and stands in the late levels of the Earth Profound Realm (WORKING). He taught the sword in the outer court when Jiang Yancheng came up, one of the elders who trained beside Yancheng's generation (WORKING, B-43). He keeps the Sword Manual Pavilion, whose fourth floor Yuan climbs in Chapter 16 (WORKING, O080).
 
 ## 3 · Wants and fears
 
